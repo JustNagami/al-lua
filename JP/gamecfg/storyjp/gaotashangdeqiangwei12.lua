@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-camelot",
 			sequence = {
@@ -20,27 +20,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_559",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_559",
 			say = "エリザベスがロイヤルの仲間たちを率いて発った4時間後。「ヘレナ」と「メンフィス」はアヴァロンに到着した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "そして「META」のエリザベスが残したクイーンズライト号の車両に乗り込み、一行はミスDと共に銀鏡の湖の湖底へと向かった。",
@@ -59,12 +59,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-undead",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ミスDとミスDボイスデータの二重アナウンスの中で、車両の扉がゆっくりと開いた。",
-			bgm = "theme-undead",
 			location = {
 				"銀鏡の湖・「クジラ」内部",
 				3
@@ -74,17 +74,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "「ヘレナ」と「メンフィス」が先に外に出て安全を確認すると、ミスDと「クジラ」の内部へと足を踏み入れた。",
@@ -106,10 +106,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "助手、なあ助手！見ろ見ろ！これがあたしのクジラだ！",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうだ、デカいだろ！「エリザベス」の車両よりずっとデカいだろ～！",
 			typewriter = {
 				speed = 0.05,
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "列車から降りた途端、ミスＤはすぐに得意げにはしゃぎはじめた。実際は何も知らないのに、何でも知ってるかのように振舞っている。",
@@ -171,10 +171,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わかった――行くぞ、くっつき虫。助手は真面目な仕事があるからな！",
 			typewriter = {
 				speed = 0.05,
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ミスDをなだめた後、この空間をしっかりと見渡すことにした。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "不規則な混乱エリア――というのがこの空間への第一印象だった。",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "「エリザベス」に安全探索可能地域だと認定されたこの空間は、南北約300m、東西約200mの幅がある。",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一番高いところは100m近く、一番低いところだと2m足らずだという。",
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "特に奇妙な光景と言えば、この空間内の設備と構造物はすべて天井と接しており、まるで地面に向けてぶら下がっているような構造になっていることだ。",
@@ -266,10 +266,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "明らかにね",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "他に何かないかしら……どこかに既視感を覚えたり、何か思い出したりとかは？",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そう",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ねえ指揮官、床をバラしてみたら制御パネルが出てきたの。ちょっと権限の認証を試してみない？",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "こほん……構造を分析したうえで安全にバラしてるわ。使い終わったらちゃんと元に戻すから！",
 			typewriter = {
 				speed = 0.05,
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "「メンフィス」に続いて、床に現れた制御パネルの前にきた。",
@@ -376,27 +376,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "制御パネルに変化はない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "肝心な時にはいつも役立ってくれたアンチエックスシステムの内部権限認証だったが、ここではなぜか動かなかった。",
@@ -444,10 +444,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "着いた時からハッキングを仕掛けてみたわ",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "収穫はというと……一つだけね。前にデビルがここを支配下に置いた時……プロテクトレイヤーにいろいろと詰め込んだみたい",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "時間をかけて一つ一つ解除していかなきゃね",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あくどいでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -539,10 +539,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "指揮官、また制御パネルが出てきたわ。もう一度試してみない？",
 			typewriter = {
 				speed = 0.05,
@@ -576,29 +576,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			shakeTime = 2,
-			say = "――――――！",
 			bgm = "theme-arbitrator-tower",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "――――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -622,10 +622,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "なんか……震えてるような",
 			typewriter = {
 				speed = 0.05,
@@ -636,10 +636,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわあああ！！！まずい、クジラがまた逃げちゃうよ！！！",
 			typewriter = {
 				speed = 0.05,
@@ -647,8 +647,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -673,10 +673,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだ、そうだ！あたしのクジラを起動させたのは誰だ！いったい誰だ！",
 			typewriter = {
 				speed = 0.05,
@@ -687,10 +687,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……状況がおかしいわ。指揮官、すぐに撤退すべきよ",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだった……はやく出ないと！でないとクジラに連れていかれる！！！",
 			typewriter = {
 				speed = 0.05,
@@ -712,8 +712,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			shakeTime = 2,
@@ -724,8 +724,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "まるで未知なる目的地を目指して抜錨しようとしてるように、クジラが身じろぐ頻度が急速に増えた。",
@@ -735,8 +735,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "震動と共に、「ヘレナ」も「メンフィス」もクイーンズライト号の車両の姿もどんどん朧げになっていく。まるで存在がクジラに拒絶されているかのように……",
@@ -749,10 +749,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……嵌められたわ。「メンフィス」、私から離れないで",
 			typewriter = {
 				speed = 0.05,
@@ -776,10 +776,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "言われなくたって…コンパイラー、行きなさい――",
 			typewriter = {
 				speed = 0.05,
@@ -787,10 +787,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "青い奔流が流れると、コンパイラーはその艤装とともに具現化した。",
 			typewriter = {
 				speed = 0.05,
@@ -860,29 +860,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			shakeTime = 2,
-			say = "ますます震動が激しくなる中、「ヘレナ」と「メンフィス」の姿が全く見えなくなった。かろうじて側にいるコンパイラーとミスＤの存在を感じるが……",
 			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "ますます震動が激しくなる中、「ヘレナ」と「メンフィス」の姿が全く見えなくなった。かろうじて側にいるコンパイラーとミスＤの存在を感じるが……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -890,8 +890,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "やがてすべての音が消えた。",
@@ -901,8 +901,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "世界は純白へと変わり――",

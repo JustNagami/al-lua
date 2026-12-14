@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0.2,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "优米雅武技对轻技能tag",
 	stack = 1,

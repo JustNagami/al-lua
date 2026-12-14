@@ -1,14 +1,14 @@
 pg = pg or {}
 pg.island_ship_skill = {
 	[100101] = {
-		upgrade_unlock = 5,
 		name = "干劲十足Lv1",
+		upgrade_desc = "",
+		group = 1001,
+		upgrade_unlock = 5,
+		desc = "在农场工作时，设施内所有角色体力消耗减少5%,暂存数量增加5",
 		id = 100101,
 		icon = "props/skill",
-		group = 1001,
-		upgrade_desc = "",
 		level = 1,
-		desc = "在农场工作时，设施内所有角色体力消耗减少5%,暂存数量增加5",
 		trigger_type = {
 			{
 				1,
@@ -45,14 +45,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100102] = {
-		upgrade_unlock = 10,
 		name = "干劲十足Lv2",
+		upgrade_desc = "体力消耗减少7%，暂存数量增加7",
+		group = 1001,
+		upgrade_unlock = 10,
+		desc = "在农场工作时，设施内所有角色体力消耗减少7%,暂存数量增加7",
 		id = 100102,
 		icon = "props/skill",
-		group = 1001,
-		upgrade_desc = "体力消耗减少7%，暂存数量增加7",
 		level = 2,
-		desc = "在农场工作时，设施内所有角色体力消耗减少7%,暂存数量增加7",
 		trigger_type = {
 			{
 				1,
@@ -89,14 +89,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100103] = {
-		upgrade_unlock = 15,
 		name = "干劲十足Lv3",
+		upgrade_desc = "体力消耗减少10%，暂存数量增加10",
+		group = 1001,
+		upgrade_unlock = 15,
+		desc = "在农场工作时，设施内所有角色体力消耗减少10%,暂存数量增加10",
 		id = 100103,
 		icon = "props/skill",
-		group = 1001,
-		upgrade_desc = "体力消耗减少10%，暂存数量增加10",
 		level = 3,
-		desc = "在农场工作时，设施内所有角色体力消耗减少10%,暂存数量增加10",
 		trigger_type = {
 			{
 				1,
@@ -117,14 +117,14 @@ pg.island_ship_skill = {
 		upgrade_cost = {}
 	},
 	[100201] = {
-		upgrade_unlock = 5,
 		name = "巧夺天工Lv1",
+		upgrade_desc = "",
+		group = 1002,
+		upgrade_unlock = 5,
+		desc = "在农场工作时，自身生产时间缩短15%",
 		id = 100201,
 		icon = "props/skill",
-		group = 1002,
-		upgrade_desc = "",
 		level = 1,
-		desc = "在农场工作时，自身生产时间缩短15%",
 		trigger_type = {
 			{
 				1,
@@ -157,14 +157,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100202] = {
-		upgrade_unlock = 10,
 		name = "巧夺天工Lv2",
+		upgrade_desc = "",
+		group = 1002,
+		upgrade_unlock = 10,
+		desc = "在农场工作时，自身生产时间缩短20%",
 		id = 100202,
 		icon = "props/skill",
-		group = 1002,
-		upgrade_desc = "",
 		level = 2,
-		desc = "在农场工作时，自身生产时间缩短20%",
 		trigger_type = {
 			{
 				1,
@@ -197,14 +197,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100203] = {
-		upgrade_unlock = 15,
 		name = "巧夺天工Lv3",
+		upgrade_desc = "",
+		group = 1002,
+		upgrade_unlock = 15,
+		desc = "在农场工作时，自身生产时间缩短25%",
 		id = 100203,
 		icon = "props/skill",
-		group = 1002,
-		upgrade_desc = "",
 		level = 3,
-		desc = "在农场工作时，自身生产时间缩短25%",
 		trigger_type = {
 			{
 				1,
@@ -221,14 +221,14 @@ pg.island_ship_skill = {
 		upgrade_cost = {}
 	},
 	[100301] = {
-		upgrade_unlock = 5,
 		name = "占坑一Lv1",
+		upgrade_desc = "",
+		group = 1003,
+		upgrade_unlock = 5,
+		desc = "在农场工作1小时后，设施内所有角色生产时间缩短5%",
 		id = 100301,
 		icon = "props/skill",
-		group = 1003,
-		upgrade_desc = "",
 		level = 1,
-		desc = "在农场工作1小时后，设施内所有角色生产时间缩短5%",
 		trigger_type = {
 			{
 				1,
@@ -270,14 +270,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100302] = {
-		upgrade_unlock = 10,
 		name = "占坑一Lv2",
+		upgrade_desc = "",
+		group = 1003,
+		upgrade_unlock = 10,
+		desc = "在农场工作1小时后，设施内所有角色生产时间缩短7%",
 		id = 100302,
 		icon = "props/skill",
-		group = 1003,
-		upgrade_desc = "",
 		level = 2,
-		desc = "在农场工作1小时后，设施内所有角色生产时间缩短7%",
 		trigger_type = {
 			{
 				1,
@@ -319,14 +319,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100303] = {
-		upgrade_unlock = 15,
 		name = "占坑一Lv3",
+		upgrade_desc = "",
+		group = 1003,
+		upgrade_unlock = 15,
+		desc = "在农场工作1小时后，设施内所有角色生产时间缩短10%",
 		id = 100303,
 		icon = "props/skill",
-		group = 1003,
-		upgrade_desc = "",
 		level = 3,
-		desc = "在农场工作1小时后，设施内所有角色生产时间缩短10%",
 		trigger_type = {
 			{
 				1,
@@ -352,14 +352,14 @@ pg.island_ship_skill = {
 		upgrade_cost = {}
 	},
 	[100401] = {
-		upgrade_unlock = 5,
 		name = "占坑二Lv1",
+		upgrade_desc = "",
+		group = 1004,
+		upgrade_unlock = 5,
+		desc = "工作1小时后，有5%概率产出2倍产物",
 		id = 100401,
 		icon = "props/skill",
-		group = 1004,
-		upgrade_desc = "",
 		level = 1,
-		desc = "工作1小时后，有5%概率产出2倍产物",
 		trigger_type = {
 			{
 				2,
@@ -398,14 +398,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100402] = {
-		upgrade_unlock = 10,
 		name = "占坑二Lv2",
+		upgrade_desc = "",
+		group = 1004,
+		upgrade_unlock = 10,
+		desc = "工作1小时后，有7%概率产出2倍产物",
 		id = 100402,
 		icon = "props/skill",
-		group = 1004,
-		upgrade_desc = "",
 		level = 2,
-		desc = "工作1小时后，有7%概率产出2倍产物",
 		trigger_type = {
 			{
 				2,
@@ -444,14 +444,14 @@ pg.island_ship_skill = {
 		}
 	},
 	[100403] = {
-		upgrade_unlock = 15,
 		name = "占坑二Lv3",
+		upgrade_desc = "",
+		group = 1004,
+		upgrade_unlock = 15,
+		desc = "工作1小时后，有10%概率产出2倍产物",
 		id = 100403,
 		icon = "props/skill",
-		group = 1004,
-		upgrade_desc = "",
 		level = 3,
-		desc = "工作1小时后，有10%概率产出2倍产物",
 		trigger_type = {
 			{
 				2,

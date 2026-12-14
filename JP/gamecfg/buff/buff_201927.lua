@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026风帆四期 雾霭回廊 敌方buff",
 	init_effect = "",
+	name = "2026风帆四期 雾霭回廊 敌方buff",
+	time = 0,
 	stack = 1,
 	id = 201927,
 	picture = "",
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 300
+				number = 300,
+				attr = "dodgeRate"
 			}
 		}
 	}

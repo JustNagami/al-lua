@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_tower",
+			bgm = "battle-siren-centraltower",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大洋の真の支配者は「塔」の中で、各海域に隠されている監視機構を通して戦場全体を見下している。",
-			bgm = "battle-siren-centraltower",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "その目線は西大洋の無数の光ではなく、東の大洋――それも「東煌」周辺に注がれている。",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "意思決定シーケンスを経て、テスターはすかさず各機構に指示を飛ばした。",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "…しかしいつまで経っても各機構から指示受領の反応が返ってこない。",
@@ -222,28 +222,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_tower",
+			bgm = "theme-arbitrator-tower",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「主機」が位置する鋼の都市に一点の青い光が現れ――",
-			bgm = "theme-arbitrator-tower",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,8 +251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "瞬く間に光の奔流となり、都市全体に行き渡ったあと――",
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "再び光の点となり、現れた位置で消えていった。",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "再び各指令機構に指示を飛ばすと、今度はちゃんとフィードバックが上がってきた。",
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "実験場βではあまり投入されなかった最新鋭の量産艦、その大規模生産がついに始まった。",
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "戦いは、まさに一触即発である――",

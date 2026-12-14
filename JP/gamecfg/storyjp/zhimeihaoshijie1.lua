@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_endingsong_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "エリザベスの効率的な采配によって、アイリスに到着するより前に「ロイヤルの記念観艦式に出席するように」という指示が届いた。",
+			bgName = "bg_endingsong_3",
 			bgm = "level03",
+			say = "エリザベスの効率的な采配によって、アイリスに到着するより前に「ロイヤルの記念観艦式に出席するように」という指示が届いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_endingsong_3",
 			hidePaintObj = true,
 			say = "専用機はそのままロイヤルへ――エリザベスが長らく滞在してるために、もはや第二の行政中枢となりつつあるスカパ・フロー泊地に向かった。",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -54,8 +54,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -78,8 +78,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_322",
 			hidePaintObj = true,
 			say = "応接室に入るなり、クジラのぬいぐるみを抱えた少女がこちらに飛びついてきた。",
@@ -115,10 +115,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん♪あのうるさいやつは、なんか知らないけど勝手に消えちゃった！",
 			typewriter = {
 				speed = 0.05,
@@ -126,8 +126,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -139,10 +139,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから今はどこへでも行ける～！",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しょうがないけどさ……「エリザベス」が外に出ちゃダメって！ひどいよね！",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "べーっ！",
 			typewriter = {
 				speed = 0.05,
@@ -240,27 +240,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_322",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_322",
 			say = "紅茶を味わいながら、穏やかで優雅な空気の中で時間が静かに過ぎていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_322",
 			hidePaintObj = true,
 			say = "天域アマハラで起こった出来事、「META」のヘレナからの言葉を伝えると、エリザベスはしばらく黙り込み、何かを考え込むような表情を見せた。",
@@ -412,10 +412,10 @@ return {
 			portrait = 202120,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
+			actorName = "ベルファスト",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ベルファスト",
+			hidePaintObj = true,
 			say = "かしこまりました、陛下",
 			typewriter = {
 				speed = 0.05,
@@ -426,26 +426,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（あれほど念を押したということは、やはり何か起きると考えてよさそうだな……）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -505,8 +505,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -524,8 +524,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -533,12 +533,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
-			say = "眠りにつく前、メンフィスからメッセージが届いた。",
 			bgm = "theme-partydress",
+			say = "眠りにつく前、メンフィスからメッセージが届いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -563,10 +563,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実はこっちでちょっとすごい発見があって",
 			typewriter = {
 				speed = 0.05,
@@ -607,26 +607,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……なんだか思わせぶりだな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -647,28 +647,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_706",
+			bgm = "qe-ova-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "？？？·？？？",
-			bgm = "qe-ova-10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "光が消えると、目に映ったのは明るいキャンパス風景だった。",
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "ふと、眼の前に白いワンピースを纏った少女がいることに気付いた。",
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "少女はまるで最初からいたかのような溶け込み具合だった。",
@@ -777,10 +777,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900481,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "休暇中",
 			typewriter = {
 				speed = 0.05,
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "ワンピースの少女は、突然遠くの木の下に移動したかと思えば、次の瞬間にはさらに奥の木のそばに立っていた。",
@@ -815,10 +815,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900481,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -826,8 +826,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "少女は何も言わず、並木の間を軽やかに駆け抜けていく。",
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "残像の軌跡を追うように、自分もキャンパスの中を走り出した。",
@@ -848,8 +848,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "奥へ進むにつれ、心の奥にひとつの考えが浮かんだ。",
@@ -898,8 +898,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "少女の移動速度が一気に上がった。自分はその背を追いかけ、さらに足を速めた。",
@@ -909,8 +909,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "そうして角を曲がった、その瞬間――",
@@ -920,27 +920,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_499",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_499",
 			say = "世界が一瞬で純白に塗りつぶされ、少女も学校もすべてが消えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -948,20 +948,20 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

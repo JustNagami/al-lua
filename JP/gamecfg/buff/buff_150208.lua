@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "进水",
 	time = 18.1,
+	name = "进水",
+	init_effect = "",
 	picture = "",
 	desc = "U31水雷战列减速",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "velocity",
-				number = -2000
+				number = -2000,
+				attr = "velocity"
 			}
 		}
 	}

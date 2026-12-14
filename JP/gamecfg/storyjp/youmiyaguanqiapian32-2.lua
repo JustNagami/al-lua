@@ -6,28 +6,28 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_650",
-			actor = 11300040,
 			dir = 1,
+			bgName = "star_level_bg_650",
+			bgm = "yumia-az-battle",
+			actor = 11300040,
 			nameColor = "#A9F548FF",
 			say = "……みなさん気をつけてください。あそこにいるのが、戦う相手だと思います……っ！",
-			bgm = "yumia-az-battle",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_650",
 			nameColor = "#FF9B93",
 			dir = 1,
@@ -47,8 +47,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "weixu_baojian_2",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_650",
 			nameColor = "#FF9B93",
 			dir = 1,
@@ -103,8 +103,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "weixu_baojian_2",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_650",
 			nameColor = "#FF9B93",
 			dir = 1,
@@ -185,8 +185,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "weixu_baojian_2",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -210,8 +210,8 @@ return {
 			bgName = "star_level_bg_650",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "（ピッピー）――みんな気をつけて、敵がこっちに突っ込んでくるよ！",
 			soundeffect = "event:/ui/koushao",
+			say = "（ピッピー）――みんな気をつけて、敵がこっちに突っ込んでくるよ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

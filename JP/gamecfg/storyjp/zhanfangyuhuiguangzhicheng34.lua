@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgmDelay = 2,
-			mode = 1,
-			asideType = 3,
-			stopbgm = true,
 			blackBg = true,
+			mode = 1,
+			bgmDelay = 2,
 			bgm = "story-startravel",
+			stopbgm = true,
+			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -43,20 +43,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
-			say = "決心がついて、休憩室のドアを開けた。",
 			bgm = "story-richang-sooth",
+			say = "決心がついて、休憩室のドアを開けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "部屋の中の様子はほぼ出発時と同じ。迎えてくれる仲間たちの姿もない。",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信端末",
+			side = 2,
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"思い、酔いしれて\n\n<size=45>四 優しさの秘密</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ドメーヌ・レストラン",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			dir = 1,
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "そんな光と影の狭間に佇んでいるダンケルクは優しくもミステリアスな雰囲気を帯びていた。",
@@ -82,10 +82,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今日、指揮官を招待したのは……ただ気分転換してほしかっただけじゃないわ",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ずっと思ってたの…「指揮官だけのためのお菓子」をどうやって作ろうかって",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官だけのために拘り抜いて作ってみたいの",
 			typewriter = {
 				speed = 0.05,
@@ -163,10 +163,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちゃんとメモを取ってるの",
 			typewriter = {
 				speed = 0.05,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "丁寧にノートを開いて、こちらに中身を見せた。",
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "そこには、いくつかの美しい手描きのお菓子のデザイン案が挟まれていた。",
@@ -199,10 +199,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……前に描いておいた下書きよ",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今日のインスピレーション、そしてあなたの好みを参考にもう少し調整をかけていくつもり",
 			typewriter = {
 				speed = 0.05,
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "紙の上には、いくつものお菓子が描かれていて、細かいところにたくさんの工夫が散りばめられているのが見て取れる。",
@@ -264,10 +264,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあ、どれもまだ調整の余地があるけどね",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ダンケルクに任せるよ。お菓子のことならお菓子のプロに決めてもらうのが一番だ",
 			typewriter = {
 				speed = 0.05,
@@ -299,13 +299,13 @@ return {
 			}
 		},
 		{
-			actor = 904010,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 904010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも、もし指揮官のアイデアをもらえれば…",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――自分のために作ってくれるなら、一緒に考えないとね",
 			typewriter = {
 				speed = 0.05,
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "ダンケルクと並んで座り、テーブルにノートを広げて、お菓子のレシピを一つ一つ見直していった。",
@@ -386,10 +386,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん……新鮮な白ぶどうを使ったムースミルフィーユを作るつもりだったけど…",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "サクサクのパイ生地とムースの間に、爽やかな白ぶどうのジュレを挟み込んで……",
 			typewriter = {
 				speed = 0.05,
@@ -466,10 +466,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ホワイトプラムのジュレとムースのケーキもありね",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "豊かな口当たりはそのままで、味がもう少し軽やかになるわ",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あとこれも、元々はカベルネの芳醇な香りを生かしたババケーキを作ろうと思ってたけど",
 			typewriter = {
 				speed = 0.05,
@@ -521,10 +521,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも……もっと大胆な組み合わせを試してみるのもいいかなって気がしてきたわ",
 			typewriter = {
 				speed = 0.05,
@@ -548,10 +548,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "たとえば……カベルネジャムのタルトに、軽く炙った塩キャラメルクランチをふりかけてみるとか",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "芳醇な甘みに、ほんのりと塩気を効かせられるかなって",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さすが指揮官、ちゃんと分かってくれるのね",
 			typewriter = {
 				speed = 0.05,
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "ダンケルクはペンを走らせた。",
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "その指先はわずかに震えていて……抑えきれない高揚感を物語っていた。",

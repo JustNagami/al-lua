@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"タカオ・スタディー\n\n<size=45>七 最後の「修行」</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
-			say = "次の日、高雄から連絡のあった待ち合わせ場所にやってきた。",
 			bgm = "story-richang-8",
+			say = "次の日、高雄から連絡のあった待ち合わせ場所にやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,10 +53,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こほん。計画を練る段階で、確かにそういった場所も考慮に入れたが",
 			typewriter = {
 				speed = 0.05,
@@ -67,10 +67,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかし、改めて指揮官殿の言葉を考え、そしてこの頃の拙者の行いを見直し…",
 			typewriter = {
 				speed = 0.05,
@@ -81,10 +81,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やはり修行…いや、「でーと」の場所は訓練場がふさわしいという結論に辿り着いた",
 			typewriter = {
 				speed = 0.05,
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "高雄は恥ずかしそうに顔を背け、こちらから少し距離を取った。",
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "こちらの質問に答える代わりに、高雄は静かに腰に差した刀を握りしめた。",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "刃が鋭く空を切り裂き、心地良い風切音を立てた。",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "まるで異なる世界の領域に入ったかのように、その瞳には静かな覚悟が宿っている。",
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "まるで厳々たる連峰の如くのように、その凛とした姿は柳絮(りゅうじょ)のように軽やかでありながら、堅実さと力強さを伺わせる。",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "振り下ろす一刀とともに紅葉が空を舞う。詩情溢れる演舞は見る者の心を揺さぶり、惹き込む。",
@@ -209,28 +209,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_601",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いかがだったろうか。指揮官殿",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "残心、納刀――刃が鞘に収まるときの音は、恋人の囁きのよう。",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "高雄はゆっくりと目を開け、こちらに視線を向けた。その口元にかすかに笑顔がこぼれた。",
@@ -273,10 +273,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "気に入ってもらえたようでよかった…",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うまく役に立ったと言えよう",
 			typewriter = {
 				speed = 0.05,
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "高雄は頷き、目の前の席に腰を掛けた。",
@@ -349,10 +349,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この前、指揮官殿が拙者には「別べクトルの女子力」があると教えてくれた",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから拙者は、己が最も得意するものを「でーと」の題目とした",
 			typewriter = {
 				speed = 0.05,
@@ -377,10 +377,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「目まぐるしい世で美の瞬間を見出す」からはかけ離れているが……",
 			typewriter = {
 				speed = 0.05,
@@ -391,10 +391,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官殿との「でーと」が叶ったのをせめてもの慰めとしよう",
 			typewriter = {
 				speed = 0.05,
@@ -451,8 +451,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "いつの間にか、高雄にこちらの手を握られた。",
@@ -462,8 +462,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "剣の道を進んできた彼女の手のひらは、今やこっちの手のひらとぴったりくっついている。",
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_601",
 			hidePaintObj = true,
 			say = "唇から伝わってくる柔らかな温かさ。どこまでも愛しい存在に感じられる、ほのかな香り。",
@@ -487,10 +487,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官殿、拙者も同じ思いなのだ",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_601",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "探さなくても、そなたと一緒過ごす時間は、いつも「美の瞬間」に溢れている――",
 			typewriter = {
 				speed = 0.05,

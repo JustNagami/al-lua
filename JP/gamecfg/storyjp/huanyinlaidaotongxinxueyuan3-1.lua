@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_599",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Z43が無我夢中で一曲歌い終えると、音楽室の仲間たちは次々と元に戻った――",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん…？今、とても不思議なメロディが聞こえたような…いや…おおよそ「メロディ」と呼べないかもしれないけど……",
 			painting = {
 				alpha = 0.3,
@@ -54,10 +54,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何かヘンなものが頭の中に入り込んできて…わわ、髪の毛がぐちゃぐちゃになっちゃってる……！",
 			painting = {
 				alpha = 0.3,
@@ -72,10 +72,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妾、夢にうなされていたよう……",
 			painting = {
 				alpha = 0.3,
@@ -122,10 +122,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ…はぁ…うん！私、歌いきっちゃった……って違う！",
 			painting = {
 				alpha = 0.3,
@@ -140,10 +140,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "クックックッ、宿命の人よ、これこそがこの私、悪を裏切りし者（レブル）の力だ！",
 			painting = {
 				alpha = 0.3,
@@ -158,10 +158,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら？この設備から指揮官の声が聞こえるわよ？もしかして指揮官、執務室から私たちを覗き見してるの？",
 			painting = {
 				alpha = 0.3,
@@ -176,10 +176,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あまり近寄らないでね～。指揮官はあくまで私だけを見てるんだから～。ね？指揮官？",
 			painting = {
 				alpha = 0.3,
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			say = "カメラの向きが変わり、画面いっぱいにU-31の笑顔が映ったかとおもいきや、リトルたちが一斉に割り込んで挨拶をしてきた。一人を除いて……",
@@ -205,10 +205,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今の髪型は絶対に指揮官に見せられない――！",
 			painting = {
 				alpha = 0.3,
@@ -255,10 +255,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「あら～、エンタープライズもいたの？」",
 			painting = {
 				alpha = 0.3,
@@ -305,10 +305,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "了解～",
 			painting = {
 				alpha = 0.3,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			say = "ドアの前まで来たU-31だが、入ってきた時とは違い、どんなに力いっぱい開けようとしてもびくともしない。",
@@ -334,10 +334,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれ…おかしい。指揮官、ドアが開かなくなった？",
 			painting = {
 				alpha = 0.3,
@@ -371,10 +371,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「やっぱり最終手段の爆破でいくしかないねー。んじゃみんな～スピーカーを全部ぶっ壊しちゃって～」",
 			painting = {
 				alpha = 0.3,
@@ -427,10 +427,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん……砲撃を放ったら、教室ごと吹っ飛んじゃうかも",
 			painting = {
 				alpha = 0.3,
@@ -445,10 +445,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "も、もう喉がガラガラだからこれ以上歌わせるのはカンベンして……",
 			painting = {
 				alpha = 0.3,
@@ -460,8 +460,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -473,10 +473,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ、分かった！じゃみんなでユニットを組もうよ！",
 			painting = {
 				alpha = 0.3,
@@ -491,10 +491,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101266,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「ユニット」……面白そう",
 			painting = {
 				alpha = 0.3,
@@ -509,10 +509,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも…ここにいる艦船の中で、音楽が得意なのはフリードリヒだけよ",
 			painting = {
 				alpha = 0.3,
@@ -527,10 +527,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでも演奏よりも指揮の方みたいだし…",
 			painting = {
 				alpha = 0.3,
@@ -545,10 +545,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "基礎的な音楽理論なら、皆に教えられるけど…あまり時間がなさそうね",
 			painting = {
 				alpha = 0.3,
@@ -592,12 +592,12 @@ return {
 			}
 		},
 		{
-			actor = 102210,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やったー、ミュージックだ～！楽しくやっちゃおう～！",
 			painting = {
 				alpha = 0.3,
@@ -612,10 +612,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも一体何の曲にしたらいいのかしら？",
 			painting = {
 				alpha = 0.3,
@@ -630,10 +630,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん、私――いや、悪を裏切りし者（レブル）にふさわしい、ヘヴィメタルに決まってる！",
 			painting = {
 				alpha = 0.3,
@@ -648,10 +648,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えー……うるさいから嫌だよー",
 			painting = {
 				alpha = 0.3,
@@ -663,8 +663,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -673,12 +673,12 @@ return {
 			}
 		},
 		{
-			actor = 101266,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヘヴィメタル……疲れる。別のにして",
 			painting = {
 				alpha = 0.3,
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			say = "なかなか結論を出せない「キラキラリトルスター」だが、結局皆揃ってカメラの方を見て、外にいるみんなに助言を求めた。",
@@ -704,10 +704,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「メタル、わらべうた、フォーク、ポップス。好きなのを演奏していいと思うのー」",
 			painting = {
 				alpha = 0.3,
@@ -722,10 +722,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「とにかく楽しくやって、メロディを遮るぐらい勢いを出せばいいのー」",
 			painting = {
 				alpha = 0.3,
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "学園放送",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -764,10 +764,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指揮官、今の聞いた？！誰かがこっちの行動を監視してる！",
 			painting = {
 				alpha = 0.3,
@@ -808,10 +808,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは一体…わあぁぁ、あなたたち、どこから来たの！",
 			painting = {
 				alpha = 0.3,
@@ -823,8 +823,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -833,8 +833,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "趣味嗜好・石膏オフニャ",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -845,8 +845,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss04",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -865,8 +865,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "趣味嗜好・石膏オフニャ",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -877,8 +877,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss04",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -895,9 +895,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -914,9 +914,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -933,9 +933,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -952,9 +952,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -973,8 +973,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "趣味嗜好・石膏オフニャ",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -985,8 +985,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss04",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1003,9 +1003,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1022,9 +1022,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1041,9 +1041,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1060,9 +1060,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1079,9 +1079,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1098,9 +1098,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1117,9 +1117,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1136,9 +1136,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1155,9 +1155,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1174,9 +1174,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "youeryuan_boss04",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1236,10 +1236,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「は、はいにゃ！」",
 			painting = {
 				alpha = 0.3,
@@ -1289,8 +1289,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "趣味嗜好・石膏オフニャ",
+			side = 2,
 			bgName = "star_level_bg_599",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1312,10 +1312,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……石膏像みたいな変なオフニャね。しかも手に持った楽器を振り回してるの",
 			painting = {
 				alpha = 0.3,
@@ -1327,12 +1327,12 @@ return {
 			}
 		},
 		{
-			actor = 403120,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……もしかして、私たちと勝負する気？",
 			painting = {
 				alpha = 0.3,
@@ -1347,10 +1347,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ、それじゃ「キラキラリトルスター」だって負けないよ！",
 			painting = {
 				alpha = 0.3,
@@ -1362,8 +1362,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1375,10 +1375,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_599",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――いざ、音楽で勝負を！",
 			painting = {
 				alpha = 0.3,

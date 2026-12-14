@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION21049",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION21049",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "前に非常食を買いに行った時にちょっと気になって、このキャットフードを買ってみた",
 			typewriter = {
 				speed = 0.05,
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "でもカチカチで味も変だから、ずっと放置してた",
 			typewriter = {
 				speed = 0.05,
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "近くで子猫の鳴き声が聞こえたら、エサをあげてね",
 			typewriter = {
 				speed = 0.05,
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "「にゃーー」じゃなくて「にゃ～にゃ～」ね。これがお腹空いてる時の鳴き声",
 			typewriter = {
 				speed = 0.05,

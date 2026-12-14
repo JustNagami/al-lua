@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10031",
 	mode = 9,
+	id = "ISLANDTALK10031",
 	map = {
 		{
 			100300,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "物流スタッフ",
 			animation = "nod",
 			characterId = 100300,
 			say = "建材、工具、補給品……港で手に入るものなら、全力で手配するからね～",
-			subName = "物流スタッフ",
 			face2Face = {
 				{
 					0,

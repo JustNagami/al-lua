@@ -1,8 +1,8 @@
 return {
-	id = 201554,
-	name = "2025风帆三期 SP BOSS召唤自爆",
 	cd = 0,
+	name = "2025风帆三期 SP BOSS召唤自爆",
 	painting = 0,
+	id = 201554,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

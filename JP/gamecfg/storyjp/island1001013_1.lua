@@ -4,25 +4,25 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――……あ！いた！",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			characterId = 0,
-			say = "――人目を気にするようにして……怪しいな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――人目を気にするようにして……怪しいな",
+			characterId = 0,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "――きっと何か企んでるんだろう。後を付けてみよう！",
 			animation = "nod",
 			characterId = 0,
-			say = "――きっと何か企んでるんだろう。後を付けてみよう！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO22015",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO22015",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 20707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_implacable_hello15/drom3d_implacable_hello15",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "力を抜いて……。癒やしを求めたかったり、ただ時間を浪費したいだけだったり何でも……とことん付き合ってあげるわ",
-			voice = "event:/dorm/drom3d_implacable_hello15/drom3d_implacable_hello15",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -198,8 +198,8 @@ function var_0_0.OnInit(arg_11_0)
 				end
 
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					toggleStatus = true,
 					showStopRemind = true,
+					toggleStatus = true,
 					type = MSGBOX_TYPE_HELP,
 					helps = i18n("island_urgent_notice"),
 					onYes = var_20_0,

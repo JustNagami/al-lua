@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "votefes-start",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "卒業後、バイクに夢中になったナビィは教習を受けて免許を取った。",
-			bgm = "votefes-start",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "彼女は風を切って駆け抜ける刺激の虜になった――",
@@ -47,27 +47,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg31",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg31",
 			say = "澄み渡った青い海は、太陽の光を浴びてきらきらと輝いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			say = "数羽のカモメが青空を旋回しながら、時折美しい鳴き声を響かせている。",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			say = "バイクに寄りかかっているナビィ。黒のライダースーツがそのしなやかなボディラインをより一層際立たせていた。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			say = "口元に少し悪戯っぽい笑みを宿らせながら、ナビィはどこか誇らしげな視線を投げてきた。",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			say = "潮風が海岸線をなぞるように、そっと頬を撫でていく。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg31",
 			hidePaintObj = true,
 			say = "エンジンの轟音が響き、二人を乗せたバイクは遥か彼方へと走り出した。",

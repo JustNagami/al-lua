@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DDAILYCONVERSATION2018",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION2018",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "え？普段でもアイドルモードの能代が見たい？",
@@ -22,10 +22,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
+			nameColor = "#FFFFFF",
 			say = "な、なんてことを言い出すかと思ったら……",
 			typewriter = {
 				speed = 0.05,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "でもあなたの要望なら、断る理由はありません",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "少し準備させてください。ここであなただけのためのプライベートライブを…ね？",

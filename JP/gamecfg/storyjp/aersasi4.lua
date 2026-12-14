@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"アルザス、オーバーヒート！\n\n<size=45>四 室外訓練…開始！</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "感情の制御を必死に行おうとしたアルザスだったが、自分の声援もむなしく一瞬で爆発してしまった……",
+			side = 2,
 			bgm = "story-richang-7",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "感情の制御を必死に行おうとしたアルザスだったが、自分の声援もむなしく一瞬で爆発してしまった……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,12 +44,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "被害を受けた執務室を一緒になんとか片付けると、気分転換させようと彼女を外に連れ出した。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,12 +71,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "外に出てきても、アルザスは俯いたままそわそわしていて落ち着きがない様子だ。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,8 +103,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――いや…自分が急に声をかけなかったら、うまくいってたかもしれないよ？",
 			fontsize = 39,
+			say = "――いや…自分が急に声をかけなかったら、うまくいってたかもしれないよ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -131,8 +131,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――それはどうかな？ほら、二人っきりだったし、感覚も普段より敏感になっていたんじゃない？",
 			fontsize = 39,
+			say = "――それはどうかな？ほら、二人っきりだったし、感覚も普段より敏感になっていたんじゃない？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,8 +144,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――あ。だから最近よく暴走するのかも",
 			fontsize = 39,
+			say = "――あ。だから最近よく暴走するのかも",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -172,8 +172,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――今は外だし、アルザスも外の空気を吸って、気を紛らわそうよ",
 			fontsize = 39,
+			say = "――今は外だし、アルザスも外の空気を吸って、気を紛らわそうよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -195,24 +195,24 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "一生懸命深呼吸をし始めたアルザス。不器用で可愛らしい姿が微笑ましく、さっきよりだいぶ落ち着いたようだ。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "そう思った時、一羽の小鳥が彼女の肩に乗った。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "肩の小鳥を見て、アルザスも少しうれしくなっているようだ。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -266,8 +266,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "――触ってみたら？",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,8 +279,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――新しい体験をたくさんすることで、感情モジュールの制御力も上がるかもよ？",
 			fontsize = 39,
+			say = "――新しい体験をたくさんすることで、感情モジュールの制御力も上がるかもよ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -302,12 +302,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "手を伸ばし、アルザスは小鳥のふさふさとした背中を撫でてみた。緊張で固くなっていたその表情は少し綻んだように見えた。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -319,37 +319,37 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "（よかった。さっきよりだいぶ落ち着いたようだ）",
 			fontsize = 39,
+			say = "（よかった。さっきよりだいぶ落ち着いたようだ）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "徐々に肩の力を抜いたアルザスと肩を並べて、小道を歩きながら新鮮な空気を楽しんだ。",
+			side = 2,
 			bgm = "story-richang-5",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "徐々に肩の力を抜いたアルザスと肩を並べて、小道を歩きながら新鮮な空気を楽しんだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "二人で他愛のない会話をしていると、向こうから見覚えのある姿が見えてきた。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -389,8 +389,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――アルザスのおかげで、仕事が早く終わったからな",
 			fontsize = 39,
+			say = "――アルザスのおかげで、仕事が早く終わったからな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -412,14 +412,14 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "うん。指揮官を守る刃としてアルザス、コンディションが絶好調！",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "うん。指揮官を守る刃としてアルザス、コンディションが絶好調！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -441,35 +441,35 @@ return {
 			}
 		},
 		{
-			actor = 901050,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "ずっと大丈夫だって信じてるよ！ぺーちゃんの手伝いに行かないとだから、またね！",
 			fontsize = 39,
+			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ずっと大丈夫だって信じてるよ！ぺーちゃんの手伝いに行かないとだから、またね！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
-			say = "フルーレが視界からいなくなるまで見送った後も、アルザスは相変わらず元気いっぱいの様子だった。",
-			fontsize = 39
+			fontsize = 39,
+			say = "フルーレが視界からいなくなるまで見送った後も、アルザスは相変わらず元気いっぱいの様子だった。"
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "（だいぶ経ったし、フルーレとも普通に話していた…今のうちにもう一回彼女を励ましてみよう）",
 			fontsize = 39,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（だいぶ経ったし、フルーレとも普通に話していた…今のうちにもう一回彼女を励ましてみよう）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -486,40 +486,40 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
-			say = "アルザスの肩を軽くポンポンと叩いて、彼女を励ましてみた。",
+			side = 2,
 			optionFlag = 1,
-			fontsize = 39,
+			say = "アルザスの肩を軽くポンポンと叩いて、彼女を励ましてみた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			fontsize = 39,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（……アルザスの感情モジュールがやっと安定してきたところだ。今は止そう）",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
-			say = "結局アルザスの肩を軽くポンポンすることに留めた。",
+			side = 2,
 			optionFlag = 2,
-			fontsize = 39,
+			say = "結局アルザスの肩を軽くポンポンすることに留めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -531,8 +531,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "――こうしてのんびり散歩できたのはアルザスのおかげだよ",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -544,8 +544,8 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――だから、例え感情モジュールをまだ制御しきれなくても、アルザスはもう十分頼りになる優秀な秘書艦なんだ",
 			fontsize = 39,
+			say = "――だから、例え感情モジュールをまだ制御しきれなくても、アルザスはもう十分頼りになる優秀な秘書艦なんだ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -617,20 +617,20 @@ return {
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
 			side = 2,
-			say = "――アルザス？もう少し我慢だ！今すぐ連れ帰るから！",
 			fontsize = 39,
+			say = "――アルザス？もう少し我慢だ！今すぐ連れ帰るから！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "またも体温が上がり始めたアルザスの体を支えながら、急いで執務室に向かった。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -214,16 +214,16 @@ return {
 							buffList = {},
 							phase = {
 								{
-									index = 0,
 									switchType = 1,
 									switchTo = 1,
+									index = 0,
 									switchParam = 1.5,
 									addWeapon = {}
 								},
 								{
-									index = 1,
 									switchParam = 8,
 									switchTo = 2,
+									index = 1,
 									switchType = 1,
 									addWeapon = {
 										3303107
@@ -231,10 +231,10 @@ return {
 									removeWeapon = {}
 								},
 								{
-									switchType = 1,
+									switchParam = 10,
 									switchTo = 3,
 									index = 2,
-									switchParam = 10,
+									switchType = 1,
 									setAI = 70098,
 									addWeapon = {
 										3303108,
@@ -245,9 +245,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchParam = 2,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3303112
@@ -258,9 +258,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchParam = 12,
 									switchTo = 5,
+									index = 4,
 									switchType = 1,
 									addWeapon = {
 										3303110,
@@ -269,10 +269,10 @@ return {
 									removeWeapon = {}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 1,
 									index = 5,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 70093,
 									addWeapon = {},
 									removeWeapon = {
@@ -310,11 +310,11 @@ return {
 	fleet_prefab = {
 		vanguard_unitList = {
 			{
-				tmpID = 801054,
 				configId = 801054,
+				level = 120,
 				skinId = 801050,
 				id = 1,
-				level = 120,
+				tmpID = 801054,
 				equipment = {
 					21613,
 					25053,
@@ -322,15 +322,15 @@ return {
 				},
 				properties = {
 					cannon = 400,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 400,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -349,11 +349,11 @@ return {
 				}
 			},
 			{
-				tmpID = 802044,
 				configId = 802044,
+				level = 120,
 				skinId = 802040,
 				id = 2,
-				level = 120,
+				tmpID = 802044,
 				equipment = {
 					11273,
 					15253,
@@ -361,15 +361,15 @@ return {
 				},
 				properties = {
 					cannon = 400,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 400,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -388,11 +388,11 @@ return {
 				}
 			},
 			{
-				tmpID = 403044,
 				configId = 403044,
+				level = 120,
 				skinId = 403041,
 				id = 3,
-				level = 120,
+				tmpID = 403044,
 				equipment = {
 					7313,
 					5653,
@@ -400,15 +400,15 @@ return {
 				},
 				properties = {
 					cannon = 400,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 400,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -425,11 +425,11 @@ return {
 		},
 		main_unitList = {
 			{
-				tmpID = 804014,
 				configId = 804014,
+				level = 120,
 				skinId = 804010,
 				id = 1,
-				level = 120,
+				tmpID = 804014,
 				equipment = {
 					14473,
 					21633,
@@ -437,15 +437,15 @@ return {
 				},
 				properties = {
 					cannon = 600,
-					air = 0,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 600,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -472,11 +472,11 @@ return {
 				}
 			},
 			{
-				tmpID = 206084,
 				configId = 206084,
+				level = 120,
 				skinId = 206080,
 				id = 2,
-				level = 120,
+				tmpID = 206084,
 				equipment = {
 					27333,
 					28413,
@@ -484,15 +484,15 @@ return {
 				},
 				properties = {
 					cannon = 600,
-					air = 600,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 600,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -515,11 +515,11 @@ return {
 				}
 			},
 			{
-				tmpID = 807024,
 				configId = 807024,
+				level = 120,
 				skinId = 807020,
 				id = 3,
-				level = 120,
+				tmpID = 807024,
 				equipment = {
 					91231,
 					91353,
@@ -527,15 +527,15 @@ return {
 				},
 				properties = {
 					cannon = 600,
-					air = 600,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 600,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {

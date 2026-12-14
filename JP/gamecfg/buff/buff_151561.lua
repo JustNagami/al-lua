@@ -1,12 +1,12 @@
 return {
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "red",
+	id = 151561,
+	time = 0,
 	picture = "",
 	desc = "提高航速",
 	stack = 1,
-	id = 151561,
+	color = "red",
 	icon = 151560,
 	last_effect = "",
 	blink = {

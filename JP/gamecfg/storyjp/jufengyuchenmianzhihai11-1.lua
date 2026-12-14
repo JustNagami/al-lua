@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_1",
+			bgm = "story-temepest-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一行が残骸を辿ってフネを進めると、いつの間にか海霧が晴れ「眠りし海」の真の姿が視界に入った。",
-			bgm = "story-temepest-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "戦闘の痕跡はだんだん密度を増し、そして硝煙の匂いもまたどんどん濃くなっていく。",
@@ -59,11 +59,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ここの戦闘はまだ終わったばかり！ガンズウェイはこの海域にいるに違いない！",
@@ -73,12 +73,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "その時、空に黄色の花火――信号弾が爆ぜた。",
@@ -171,11 +171,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "え？あんなに大きいフネが苦戦なんてしなさそうけど？",
@@ -275,12 +275,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "信号が打ち上げられた辺りに近づくにつれ、戦闘の音がはっきりと聞こえるようになった。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "そこには一度出会った時の余裕もなく、敵に囲まれ手負いの「宝船」の姿があった。",
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それにほら！今助けたら恩を売れるでしょう？",
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "運良くうちのテンペスタ船団に引き込めたら百人力だし！",
@@ -451,11 +451,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ほかのみんなは陣形を組んでわたしに続いて！",

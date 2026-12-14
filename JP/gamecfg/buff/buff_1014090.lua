@@ -43,12 +43,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1014090,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "除恶务尽-肇和",
 	stack = 1,
-	id = 1014090,
+	color = "yellow",
 	icon = 14090,
 	last_effect = ""
 }

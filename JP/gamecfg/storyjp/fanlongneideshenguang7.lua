@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "神の武器庫9号の視察を終えてから、マルコ・ポーロは大聖堂の法聖執務室に引きこもって対策を練ることに全力を注いできた。",
-			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "同時に、法聖が担うべき仕事も一切怠ることはなかった。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "一週間があっという間に過ぎていった。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "対策案こそまとまっていないものの、山積みだった教会の仕事はすべて片付けた。",
@@ -70,12 +70,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
-			say = "（コンコン）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "（コンコン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ああ⋯⋯カルドゥッチね。仕事はもうこれで全部ね？もうないわね？",
@@ -124,11 +124,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はぁ⋯⋯足りないわ。全然足りない。もっと仕事をして、もっとデータと資料を集めないと⋯⋯",
@@ -153,11 +153,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "このままじゃ、偉大なる対抗策なんていつできることか！",
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "フィレンツェ共和国",
+			fontsize = 24,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯余計なこと言わないで",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -213,14 +213,14 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "フィレンツェ共和国",
+			fontsize = 24,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "変なことを言わないの。こんなに勤勉な法聖猊下に対してただただ尊敬の念しか――",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（まあ⋯⋯それだとしたら、なおさらしっかりチェックしておく必要があるわ！）",
@@ -361,23 +361,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_546",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "列車は規則的な音を発しながら、艦船たちを乗せてフィレンツェへ向かっている。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "仲間たちの様子を、マルコ・ポーロは一人見つめている。",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "ジョズエ・カルドゥッチは一人詩の構想を練っていて、そのそばではラファエロが車窓の風景から新たな作品を思い描いているようだ。",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "護衛を担当するマッジョーレ・バラッカは、押しかけてきた記者のアルフレード・オリアーニと、大発明家ダ・ヴィンチとワイワイと会話に花を咲かせていた。",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "よく知る声を聞きながら、張り詰めていた精神がほぐれていくのを感じる。",
@@ -437,8 +437,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "再び「選ばれた」興奮、未知の世界での孤独、セイレーンの陰謀に脅かされる緊張感、数日の激務の疲れ⋯⋯",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "さまざまな感情が押し寄せるなか、マルコ・ポーロは深い眠りに落ちていった。",
@@ -459,28 +459,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_545",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "輝かしい朝日の中、整然とした軍勢が今まさに、指導者の閲兵を受けている。",
-			bgm = "theme-marcopolo",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -504,10 +504,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "法聖在位100周年を記念した閲兵式を長い時間かけて準備してきた。必ずやご期待に応えてみせる！",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よろしい！大儀よ、ヴェネト、リットリオ！",
 			typewriter = {
 				speed = 0.05,
@@ -558,10 +558,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よろしい♪それで？私の杖は？",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おーっほっほっほっほっほー！",
 			typewriter = {
 				speed = 0.05,
@@ -601,12 +601,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_545",
+			side = 2,
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（パシャリ）",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -631,10 +631,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アルフレード、さっきの写真はまだポーズを決めきれてないからノーカンよ！撮り直しよ！撮り直し！",
 			typewriter = {
 				speed = 0.05,
@@ -642,12 +642,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はは！すべて法聖猊下のご指示どおりに！",
 			typewriter = {
 				speed = 0.05,
@@ -655,8 +655,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -668,10 +668,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それからラファエロとダ・ヴィンチ、絵の構図もしっかり考えておいてちょうだい！",
 			typewriter = {
 				speed = 0.05,
@@ -692,12 +692,12 @@ return {
 			}
 		},
 		{
-			actor = 608020,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 608020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お任せあれ、猊下！",
 			typewriter = {
 				speed = 0.05,
@@ -705,8 +705,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -756,10 +756,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ⋯⋯いいわね。そのあとは？もう一度編成を読み上げなさい",
 			typewriter = {
 				speed = 0.05,
@@ -846,10 +846,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それって⋯⋯オブザーバー、テスター、ピュリファイアー、オミッター、それからコンパイラー？！",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あいつらも私の号令に従ってるの？",
 			typewriter = {
 				speed = 0.05,
@@ -892,10 +892,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっ。神って⋯じゃあ私は？",
 			typewriter = {
 				speed = 0.05,
@@ -924,10 +924,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "い、いや――私は操り人形なんかじゃない！",
 			typewriter = {
 				speed = 0.05,
@@ -935,8 +935,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -948,10 +948,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あんなセイレーンの神なんて偽物だし、天使なんて嘘っぱちよ！",
 			typewriter = {
 				speed = 0.05,
@@ -973,9 +973,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "猊下、天使たちがあなたの声を聞いています。どうか落ち着いて！",
 			typewriter = {
 				speed = 0.05,
@@ -992,10 +992,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私こそが「神」の使者であり、選ばれた者だわ！",
 			typewriter = {
 				speed = 0.05,
@@ -1035,10 +1035,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "偉大なるマルコ・ポーロ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「神」よ――私に敵を滅ぼす力を！",
 			typewriter = {
 				speed = 0.05,
@@ -1088,11 +1088,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あ、悪夢⋯⋯？最初はいい夢だったはずなのに⋯⋯",
@@ -1117,11 +1117,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ところで、列車が止まってるみたいだけど⋯⋯？",
@@ -1177,11 +1177,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あのふたり、安全確認を待たなくていいの？",
@@ -1262,11 +1262,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "こっちがのんびり構えている間にも、敵は行動を起こしているかもしれないわ。早く動かないと",
@@ -1276,11 +1276,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ちょうどさっきの夢で、少し状況打開のアイデアを思いついたから⋯",

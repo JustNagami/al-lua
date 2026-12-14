@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 201390,
-			side = 2,
 			bgName = "bg_story_tower",
-			bgm = "yumia-az-battle",
+			side = 2,
 			dir = 1,
+			soundeffect = "event:/ui/koushao",
+			bgm = "yumia-az-battle",
+			actor = 201390,
 			nameColor = "#A9F548FF",
 			say = "（ピッピー）――みんな見て！ここにも塔の一部があるよ！",
-			soundeffect = "event:/ui/koushao",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -99,28 +99,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_story_tower",
+			side = 2,
+			oldPhoto = true,
+			bgm = "battle-dos-onstage",
 			nameColor = "#A9F548FF",
 			say = "ピュリっちは塔の頂上部分にある入り口をじっと見つめていた。",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -212,28 +212,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_story_tower",
-			actor = 11300010,
 			dir = 1,
+			bgName = "bg_story_tower",
+			bgm = "yumia-az-battle",
+			actor = 11300010,
 			nameColor = "#A9F548FF",
 			say = "維持機構……",
-			bgm = "yumia-az-battle",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			say = "バン――",
 			typewriter = {
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			say = "ユミアが突然銃を放ち、前方にある折りたたまれたはしごを落とした。",
 			typewriter = {

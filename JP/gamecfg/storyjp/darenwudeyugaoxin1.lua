@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "真夏の昼下がり。外では熱気が立ちのぼっている中、執務室の中は涼やかな風が流れていた。",
-			bgm = "story-richang-6",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "書類に目を通し始めようとしたその時、物がぶつかる音とともに、タタタッとした足音が廊下からどんどん近づいてきた。",
@@ -75,10 +75,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、指揮官！一大事よ！",
 			typewriter = {
 				speed = 0.05,
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "「バンッ」と勢いよく執務室の扉が開けられると、焦った様子の天津風が金色のラメと赤いリボンで飾られた一通の封筒を目の前に叩きつけてきた。",
@@ -100,10 +100,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これ、島風の部屋の机の上で見つけた！",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "間違いなく予告状よ！",
 			typewriter = {
 				speed = 0.05,
@@ -141,10 +141,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう！さっき島風の部屋に行ってみたら、誰もいなかった！",
 			typewriter = {
 				speed = 0.05,
@@ -155,10 +155,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "誘拐されたに決まってる！だからこの綺麗な手紙は予告状ってわけ！",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あり得ない！あの子が用事で出かけてるなら、あたしが知らないわけ……コホン！",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほら、ラメとか凝った封蝋とか高級そうな赤いリボン…こんなのどう見ても島風っぽくないでしょ！",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは間違いなく、島風を誘拐したヤツが残していったものよ！",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかもこの予告状を残した人は、絶対に「センスのいい偉いやつ」に違いない！",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ……そうなの？",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "コホン。天津風様は島風の身を案じるあまり、言葉選びを間違えただけよ！",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、早く封筒を開けて中を見ること！",
 			typewriter = {
 				speed = 0.05,
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "こちらの反応を待たず、天津風はどこからともなく小刀を取り出し、割らないように慎重に封蝋を切り離した。",
@@ -388,10 +388,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、ほら！やっぱり島風は誘拐されてた！",
 			typewriter = {
 				speed = 0.05,
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "金粉が散りばめられ、お香の薫りを漂わせるその手紙には、一文だけが記されていた。",
@@ -410,12 +410,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -432,18 +432,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ビックリマークを3つも使って……よほど一人で旧倉庫に来てほしいらしいな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -454,10 +454,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……誘拐犯じゃなくて、島風を誘拐した「センスのいい偉いやつ」だ！",
 			typewriter = {
 				speed = 0.05,
@@ -481,10 +481,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "待って！一人で行くなんて危なすぎる！あたしも一緒に行ってやる！",
 			typewriter = {
 				speed = 0.05,
@@ -534,10 +534,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あーーダメダメ！艦船も一人だけよ！",
 			typewriter = {
 				speed = 0.05,
@@ -548,10 +548,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃないと、じゃないと……うぇーん、「センスのいい偉いやつ」が機嫌を損ねて、島風が危ないのー！",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うんうん。そうそう！",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん！この天津風の助けがあれば、絶対に島風を助け出せるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ指揮官、今すぐ出発だ！",
 			typewriter = {
 				speed = 0.05,

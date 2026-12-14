@@ -1,7 +1,7 @@
 return {
-	time = 1,
-	name = "2026国际服周年 前哨剧情战 召唤物",
 	init_effect = "",
+	name = "2026国际服周年 前哨剧情战 召唤物",
+	time = 1,
 	stack = 1,
 	id = 201645,
 	picture = "",

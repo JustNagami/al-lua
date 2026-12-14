@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "story-ironblood-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "パーティーの前。城の書斎で今まさに激しい議論が行われていた。",
-			bgm = "story-ironblood-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "キーヒヒヒ……それ以前にゲッツの案は保守的すぎるよ",
@@ -89,11 +89,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "病魔にひどく侵されてるようなこんな帝国には、劇薬を使った荒療治が最適だと思わない？",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あたしの知る限り、レーゲンスブルクの大聖堂には少なくとも一枚はあるし、ニュルンベルク市の宝物庫には七枚以上もあるんだから！",
@@ -175,11 +175,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "埃を被らせておくよりも、あたしたちが使った方が有意義でしょ！",
@@ -247,11 +247,11 @@ return {
 			}
 		},
 		{
-			actor = 401140,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 401140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ええと……みんなの分を盗むのは…ど、どうかな……？",
@@ -289,20 +289,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
-			say = "トントントン――",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "トントントン――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "この議論が決定的な結論を得た直後、突然ドアの外からノックの音が聞こえた。",
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "やがて鍵穴に鍵が差し込まれて、閉ざされていた書斎のドアが開いた。",
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "貴様らが「深潜」に拘る理由は、黒き領域の弱点を分析し、黒き領域の侵攻方向を予測するためだろうことはわかってる",
@@ -424,11 +424,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "だから以前プリンツ・モーリッツが買い付けたものの使用を黙認したじゃない",
@@ -498,11 +498,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "帝国の防壁の強度については、もうすぐ解決できるかもしれない……貴様らには活躍してもらうつもりだ",
@@ -512,12 +512,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -539,19 +539,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "出征前の晩餐会に参加した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "オイゲンとクレマンソーたちは自然にパーティーに溶け込んでいるようだ。",
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "皆各々に様々な話題を通してこの世界の情報を収集している。自分はというと、料理を楽しむことくらいしかできなかった。",
@@ -663,11 +663,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "さて紹介しよう。こちらは自由騎士のゲッツ・フォン・ベルリヒンゲン、プリンツ・モーリッツ、Z14よ",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "「レーゲンスブルク」は三人の艦船をそれぞれ紹介してくれた。",
@@ -715,28 +715,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_hrr_1",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ゲッツは黒き領域の調査計画を説明してくれた。",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -744,8 +744,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "こちらが持つ保護バリアがあれば黒き領域の水面上で行動できるように、黒き領域内部は決して生命が立ち入れない区域ではない。",
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "深潜祝福状という、黒き領域と共に各大聖堂に出現した聖物を持っていれば、安全にその中に「潜る」ことができるという。",
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "彼女たちはそれを利用し、敵を理解したいそうだ。",
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "だが代償なのか、これらの聖物を使うと帝国の防壁全体の強度が弱まってしまう、という問題点もあるらしい。",
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "そのため、彼女たちは帝国の防壁の安定につながる「戴冠式」の問題を解決するまでは、この計画を保留にしているようだ。",
@@ -799,11 +799,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "bg_hrr_1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "ブランデンブルクへ向かうなら、彼女たちと同行するといい",
@@ -813,11 +813,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "bg_hrr_1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "貴様がやろうとしていることは、決して大聖堂の中で古文書を読み上げるだけみたいな簡単なことではないからな…",

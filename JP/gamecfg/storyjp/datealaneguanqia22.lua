@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_211",
+			bgm = "theme-dos",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "迷宮の縁には、肉眼でもわかるほどの空間の歪みが生じていたため、我々は無闇に近づこうとしなかった。",
-			bgm = "theme-dos",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "琴里は飛行艦の速度を極限まで落とし、シールドの限界を試しつつ慎重に進みながら、迷宮外を隈なくスキャンしていった。",
@@ -51,10 +51,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "待って。——琴里、左のモニターをアップに",
 			typewriter = {
 				speed = 0.05,
@@ -65,10 +65,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "む、あれは……狂三、か？ 動いていないぞ。まさか死んで……？",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最初から一緒じゃなかったから、てっきり私たちと違って、巻き込まれていないとばかり……",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさかこんなところにいたなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "モニターには、洋装を纏った少女の死体が鮮明に映し出されていた。",
@@ -118,10 +118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こ、これは……あなたたちの仲間なの……？！",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そんな……遅れた……とにかく、早く母港の病院まで運ばないと！",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ……先に説明しておくべきだったわね",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "メンフィス、そして指揮官。あれは恐らく――狂三の分身体の死体よ。もちろん、だからといって気にするな……とは言えないけれど",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう。死体の様子からして、かなり厄介な事柄に遭遇した可能性が高い",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫でしょうか、狂三さん……",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それじゃまた手分けして進むのはどうかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分かったわ、それで行きましょ",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！",
 			typewriter = {
 				speed = 0.05,

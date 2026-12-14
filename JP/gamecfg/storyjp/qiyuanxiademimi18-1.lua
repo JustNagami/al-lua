@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "theme-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第三階層・忘れ去られた地",
-			bgm = "theme-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "暗夜の魔宮の大型転送魔法陣を使い、一行は淵層の最深部まで辿り着くことができた。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "南西方向を眺めると、エルダーエルフ王国の都市遺跡は半分ほど砂に埋もれていた。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "風の中から微かに鉄靴が石を踏むような音が聞こえる。その音を辿ると、古びた旗が月明かりの下で風に靡いていた。",
@@ -72,10 +72,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "随分と荒れ果てているわね……あっ、指揮官、あっちを見て！",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "ル・アルディが都市遺跡の奥を指差した。そこには、空に向かって淡い青色の光が伸びている塔があった",
@@ -97,10 +97,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もしかして……あれが伝説に残っている第三階層の「寂滅の魔法塔」？",
 			typewriter = {
 				speed = 0.05,
@@ -134,27 +134,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "廃墟と化した城壁を越え、驚くほど順調に都市エリアに入ることができた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -165,10 +165,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至って順調ね…ここは危険な魔物どころか、生き物さえいないような……？",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "誰かが定期的にメンテナンスをしているみたいですね",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "――誰が使ってるんだろう？",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前……いや、後ろにも気配が！？",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "左も右も……私たち、完全に包囲されてるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "眠りについていた都市が目覚めた。",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "黒い衣装を身にまとう人影が傀儡のように列をなし、虚ろな気配のまま一斉に歩み出した。同じ動き、同じ顔、まるで夜に蠢く怪異のようで……",

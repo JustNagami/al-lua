@@ -294,14 +294,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "野蛮颂歌",
 	time = 0,
-	color = "blue",
+	name = "野蛮颂歌",
+	init_effect = "",
+	id = 150920,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150920,
+	color = "blue",
 	icon = 150920,
 	last_effect = ""
 }

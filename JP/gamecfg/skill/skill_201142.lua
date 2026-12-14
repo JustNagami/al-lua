@@ -46,8 +46,8 @@ return {
 			}
 		}
 	},
-	id = 201142,
-	name = "2024风帆二期活动 T2怪群",
 	cd = 0,
-	painting = 0
+	name = "2024风帆二期活动 T2怪群",
+	painting = 0,
+	id = 201142
 }

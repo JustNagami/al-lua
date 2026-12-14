@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 18591,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				rant = 2000,
-				target = "TargetSelf",
 				skill_id = 18591,
+				target = "TargetSelf",
 				quota = 3
 			}
 		}
@@ -37,12 +37,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 18590,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 18590,
+	color = "red",
 	icon = 19590,
 	last_effect = ""
 }

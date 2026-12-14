@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
-			say = "アルザスたちとマルティリウムから帰還後、ユニオン上層部から連絡が来て2日半が経った。",
 			bgm = "story-richang-light",
+			say = "アルザスたちとマルティリウムから帰還後、ユニオン上層部から連絡が来て2日半が経った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "1日目、つまり連絡を受けた当日中に、「大洋での異常事態が収束しつつあり、現在事後調査を行っている」との続報が来た。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "2日目、「情報収集に努めよ」との連絡が各陣営にそれぞれ届いた。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "そして今、メンフィスたちがまとめた情報が自分の目の前にある。",
@@ -132,10 +132,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "参考になりそうな情報はこんなところね。統計的なものにはなるけど",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…あとは噂、流言、デマ、都市伝説と絡むものばっかりね",
 			typewriter = {
 				speed = 0.05,
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "メンフィスは手に持っている端末を操作し始め――さっきよりもずっと多くの資料がこっちの端末に送られてきた。",
@@ -220,10 +220,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "各陣営のみんなが協力してくれているおかげよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "ガタンゴトン、と列車が進む時に発するリズムのいい音は、こういった「フィクション」を読むのに最適だ。",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "エウロパの夏。車窓の外では牧歌的な風景がどこまでも続いていく。",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "そして、なぜ自分がアイリスの聖都の会議に出ているのではなく、こうして列車に乗っているかというと……",
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "すべては昨日のある出来事からである――",
@@ -275,9 +275,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_541",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "7月23日。執務室",
 			typewriter = {
@@ -291,17 +291,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,10 +337,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと、アイリスでの合同演習への参加招待みたいね",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これよ。よかったら確認して",
 			typewriter = {
 				speed = 0.05,
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "ヘレナからアイリスの封蝋が施されている封筒を受け取った",
@@ -400,10 +400,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あまりにも急な話だったから、こっちも裏で調べておいたわ",
 			typewriter = {
 				speed = 0.05,
@@ -472,9 +472,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_546",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官専用車両・今",
 			typewriter = {
@@ -482,17 +482,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -559,10 +559,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こっちの情報源なんてたかが知れているし、それを聞くならサラトガちゃんに聞いたほうが早いんじゃない？",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…そうだ。一つあったわ。確か指揮官が「エリザベス」に付き合わされた時のことだけど…",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "重桜が急に変わったみたいよ？",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指導者格の艦船たちでようやく話がついたのか、再結成について急に前向きになったのよ",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "聞けば、色んな陣営に高級なプレゼントも贈ったとか…",
 			typewriter = {
 				speed = 0.05,
@@ -675,12 +675,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
-			say = "（トントン）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "（トントン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -690,10 +690,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どちら様？",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 802030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しがない魔女のギシャンよ。リシュリュー様から一緒に食事でもいかが、とのお誘いだわ",
 			typewriter = {
 				speed = 0.05,
@@ -743,10 +743,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_546",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 802030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "心配することはないわ～。ヘレナたちの分もあとで届けるから",
 			typewriter = {
 				speed = 0.05,

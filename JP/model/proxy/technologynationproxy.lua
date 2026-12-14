@@ -85,8 +85,8 @@ end
 function var_0_0.updateTecItem(arg_5_0, arg_5_1, arg_5_2, arg_5_3, arg_5_4, arg_5_5)
 	if not arg_5_0.techList[arg_5_1] then
 		arg_5_0.techList[arg_5_1] = {
-			completeID = 0,
 			rewardedID = 0,
+			completeID = 0,
 			studyID = arg_5_3,
 			finishTime = arg_5_4
 		}

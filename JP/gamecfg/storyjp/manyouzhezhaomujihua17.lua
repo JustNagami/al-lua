@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "セーフハウスの中、ホログラムマップに味方を示す光が二つしかなく、広々としたマップに対してひどく心細く見えた。",
+			bgName = "star_level_bg_148",
 			bgm = "story-wanderingcity-pv",
+			say = "セーフハウスの中、ホログラムマップに味方を示す光が二つしかなく、広々としたマップに対してひどく心細く見えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,10 +31,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、こちらの戦力は……少なすぎます。このままでは計画したような混乱を引き起こすのは難しいでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -68,27 +68,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_137",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_137",
 			say = "作戦は夜が最も深まった頃に開始された。変電所への過負荷で眩い青白い電弧が迸り、夜空を引き裂いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "その一瞬の隙を突き、雲龍とセーフハウスを立ち去った。",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "だが、それからわずか三分後――",
@@ -121,10 +121,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "およよ～？こんな時間に、二人は散歩にでも出かけるのー？",
 			typewriter = {
 				speed = 0.05,
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "海沿いの巨大スクリーンにロング・アイランドが映し出された。片手で頬杖をつきながら、もう片方の手にはコントローラーを握っている。",
@@ -159,10 +159,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さん、これでゲームはおしまいなの～",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次のテストは、もっと人を呼んで一緒にクエストしよう♪だってそのほうが盛り上がるのー！",
 			typewriter = {
 				speed = 0.05,
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "ロング・アイランドが指を鳴らすと、自分と雲龍の体は徐々に崩れ、無数のデータの破片となってゲームに消え去った。",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -233,20 +233,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "激しい解離感が潮のように押し寄せ、また一瞬で引いた。目を開けるより先に、明石の悲鳴が聞こえてきた。",
+			bgName = "bg_story_task_2",
 			bgm = "bgm-waterwave",
+			say = "激しい解離感が潮のように押し寄せ、また一瞬で引いた。目を開けるより先に、明石の悲鳴が聞こえてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -277,10 +277,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかもわざわざメッセージを送って煽ってきたにゃ！！！",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、助けてにゃ……サーバーがロング・アイランドに完全ロックされちゃったにゃ……",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ワンダリング・シティは……もうロング・アイランドのものになっちゃったにゃ……",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分かったにゃ！！……ってにゃ？！",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官！抜いちゃダメにゃ！そんなことしたらテストデータが全部パーになっちゃうにゃ！！",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃ！じゃあすぐ電源を引っこ抜いてくるにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -446,8 +446,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -456,11 +456,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

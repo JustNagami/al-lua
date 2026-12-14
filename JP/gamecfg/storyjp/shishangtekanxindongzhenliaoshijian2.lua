@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_138",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-relax",
+			hideRecordIco = true,
 			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "深夜の医務室。ニューオリンズの臨時助手として、最後の一束になったカルテを整理していた。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,10 +86,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ニューオリンズもお疲れさま。もう遅いし早めに戻って休もう",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――まだ終わってない仕事があるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――どこか具合が悪いの？",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ほかの先生を呼んでこようか？",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――たしかに体温がちょっと高いかも。でもまだ正常の範囲内かな",
 			typewriter = {
 				speed = 0.05,
@@ -359,14 +359,14 @@ return {
 			}
 		},
 		{
-			actor = 103122,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "ニューオリンズは袖を少しだけ捲り上げ、白い手首が見えるように差し出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,14 +386,14 @@ return {
 			}
 		},
 		{
-			actor = 103122,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "言われた通り、ニューオリンズの手首に指先を添えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -420,10 +420,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――脈は……少し速い",
 			typewriter = {
 				speed = 0.05,

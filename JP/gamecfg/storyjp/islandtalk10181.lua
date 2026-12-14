@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10181",
 	mode = 9,
+	id = "ISLANDTALK10181",
 	map = {
 		{
 			101800,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "いけす管理人",
 			animation = "hi",
 			characterId = 101800,
 			say = "ふにゃ…指揮官、魚の養殖でもやってみます？分からないことがあったらいつでもわたくしに聞いてくださいまし！",
-			subName = "いけす管理人",
 			face2Face = {
 				{
 					0,

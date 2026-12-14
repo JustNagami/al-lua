@@ -6,15 +6,15 @@ return {
 			style = {
 				text = "ここをタップすればエリアを変更できるわ",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -439,
+				dir = 1,
 				posX = 277,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone"
 			}
 		},
 		{
@@ -23,22 +23,22 @@ return {
 			style = {
 				text = "「ダイニング」をタップすると、シリアスを呼び寄せられるわ",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -285,
+				dir = 1,
 				posX = 147,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List/Table",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List/Table"
 					}
 				}
 			},
 			ui = {
+				pathIndex = 1,
 				lineMode = 2,
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List",
-				pathIndex = 1
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/base/right/Zone/List"
 			}
 		}
 	}

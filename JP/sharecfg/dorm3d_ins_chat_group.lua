@@ -154,9 +154,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220101] = {
 		ship_group = 20220,
 		name = "安らぎ",
-		id = 20220101,
-		type = "1",
 		unlock_desc = "シリアスの部屋を1回訪問する",
+		type = "1",
+		id = 20220101,
 		content = {
 			1,
 			2,
@@ -180,9 +180,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220102] = {
 		ship_group = 20220,
 		name = "二度目の勘違い",
-		id = 20220102,
-		type = "1",
 		unlock_desc = "シリアスの部屋のアイテムを20個収集する",
+		type = "1",
+		id = 20220102,
 		content = {
 			18,
 			19,
@@ -204,9 +204,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220103] = {
 		ship_group = 20220,
 		name = "また元気に",
-		id = 20220103,
-		type = "1",
 		unlock_desc = "シリアスの部屋でシリアスを10回タッチする",
+		type = "1",
+		id = 20220103,
 		content = {
 			33,
 			34,
@@ -229,9 +229,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220104] = {
 		ship_group = 20220,
 		name = "記録",
-		id = 20220104,
-		type = "1",
 		unlock_desc = "シリアスの部屋で写真を2回撮る",
+		type = "1",
+		id = 20220104,
 		content = {
 			49,
 			50,
@@ -251,9 +251,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220105] = {
 		ship_group = 20220,
 		name = "願い",
-		id = 20220105,
-		type = "1",
 		unlock_desc = "（夜）シリアスをタッチする",
+		type = "1",
+		id = 20220105,
 		content = {
 			62,
 			63,
@@ -275,9 +275,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221101] = {
 		ship_group = 30221,
 		name = "お望みであれば……",
-		id = 30221101,
-		type = "1",
 		unlock_desc = "能代の部屋を1回訪問する",
+		type = "1",
+		id = 30221101,
 		content = {
 			77,
 			78,
@@ -299,9 +299,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221102] = {
 		ship_group = 30221,
 		name = "頼り",
-		id = 30221102,
-		type = "1",
 		unlock_desc = "能代の部屋のアイテムを20個収集する",
+		type = "1",
+		id = 30221102,
 		content = {
 			92,
 			93,
@@ -324,9 +324,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221103] = {
 		ship_group = 30221,
 		name = "話題",
-		id = 30221103,
-		type = "1",
 		unlock_desc = "能代の部屋で能代と15回会話する",
+		type = "1",
+		id = 30221103,
 		content = {
 			108,
 			109,
@@ -349,9 +349,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221104] = {
 		ship_group = 30221,
 		name = "未来へ",
-		id = 30221104,
-		type = "1",
 		unlock_desc = "能代の部屋で能代を10回タッチする",
+		type = "1",
+		id = 30221104,
 		content = {
 			124,
 			125,
@@ -373,9 +373,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221105] = {
 		ship_group = 30221,
 		name = "月が綺麗ですね",
-		id = 30221105,
-		type = "1",
 		unlock_desc = "（夜）能代の部屋で写真を1回撮る",
+		type = "1",
+		id = 30221105,
 		content = {
 			139,
 			140,
@@ -398,9 +398,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903101] = {
 		ship_group = 19903,
 		name = "寝る前に",
-		id = 19903101,
-		type = "1",
 		unlock_desc = "アンカレッジの部屋を1回訪問する",
+		type = "1",
+		id = 19903101,
 		content = {
 			155,
 			156,
@@ -425,9 +425,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903102] = {
 		ship_group = 19903,
 		name = "いちばんほしい",
-		id = 19903102,
-		type = "1",
 		unlock_desc = "アンカレッジの部屋を2日間訪問する",
+		type = "1",
+		id = 19903102,
 		content = {
 			173,
 			174,
@@ -453,9 +453,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903103] = {
 		ship_group = 19903,
 		name = "とくべつなのは……",
-		id = 19903103,
-		type = "1",
 		unlock_desc = "アンカレッジの部屋を4日間訪問する",
+		type = "1",
+		id = 19903103,
 		content = {
 			192,
 			193,
@@ -481,9 +481,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903104] = {
 		ship_group = 19903,
 		name = "失ったヒミツ",
-		id = 19903104,
-		type = "1",
 		unlock_desc = "アンカレッジの部屋のアイテムを20個収集する",
+		type = "1",
+		id = 19903104,
 		content = {
 			211,
 			212,
@@ -513,9 +513,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903105] = {
 		ship_group = 19903,
 		name = "もっとほしい",
-		id = 19903105,
-		type = "1",
 		unlock_desc = "アンカレッジの部屋でアンカレッジを10回タッチする",
+		type = "1",
+		id = 19903105,
 		content = {
 			234,
 			235,
@@ -541,9 +541,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903106] = {
 		ship_group = 19903,
 		name = "「ありがとう」の意味",
-		id = 19903106,
-		type = "1",
 		unlock_desc = "アンカレッジにプレゼントを5回贈る",
+		type = "1",
+		id = 19903106,
 		content = {
 			253,
 			254,
@@ -569,9 +569,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903107] = {
 		ship_group = 19903,
 		name = "好きの理由",
-		id = 19903107,
-		type = "1",
 		unlock_desc = "アンカレッジのミニゲームでスコア3達成",
+		type = "1",
+		id = 19903107,
 		content = {
 			272,
 			273,
@@ -596,9 +596,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903108] = {
 		ship_group = 19903,
 		name = "お返し",
-		id = 19903108,
-		type = "1",
 		unlock_desc = "（夜）アンカレッジにプレゼントを贈る",
+		type = "1",
+		id = 19903108,
 		content = {
 			290,
 			291,
@@ -624,9 +624,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517101] = {
 		ship_group = 10517,
 		name = "目覚めたらあなたがほしい",
-		id = 10517101,
-		type = "1",
 		unlock_desc = "ニュージャージーの部屋を1日訪問する",
+		type = "1",
+		id = 10517101,
 		content = {
 			309,
 			310,
@@ -652,9 +652,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517102] = {
 		ship_group = 10517,
 		name = "スケジュール管理",
-		id = 10517102,
-		type = "1",
 		unlock_desc = "ニュージャージーの部屋を4日訪問する",
+		type = "1",
+		id = 10517102,
 		content = {
 			327,
 			328,
@@ -682,9 +682,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517103] = {
 		ship_group = 10517,
 		name = "アクション映画",
-		id = 10517103,
-		type = "1",
 		unlock_desc = "ニュージャージーの部屋を7日訪問する",
+		type = "1",
+		id = 10517103,
 		content = {
 			348,
 			349,
@@ -708,9 +708,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517104] = {
 		ship_group = 10517,
 		name = "彼女の秘密",
-		id = 10517104,
-		type = "1",
 		unlock_desc = "ニュージャージーの部屋でアイテムを20個集める",
+		type = "1",
+		id = 10517104,
 		content = {
 			365,
 			366,
@@ -738,9 +738,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707101] = {
 		ship_group = 30707,
 		name = "二人だけの世界",
-		id = 30707101,
-		type = "1",
 		unlock_desc = "大鳳の部屋を1回訪問する",
+		type = "1",
+		id = 30707101,
 		content = {
 			386,
 			387,
@@ -758,9 +758,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707102] = {
 		ship_group = 30707,
 		name = "ゆっくり流れる時間",
-		id = 30707102,
-		type = "1",
 		unlock_desc = "大鳳の部屋を2日間訪問する",
+		type = "1",
+		id = 30707102,
 		content = {
 			397,
 			398,
@@ -780,9 +780,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707103] = {
 		ship_group = 30707,
 		name = "愛情弁当",
-		id = 30707103,
-		type = "1",
 		unlock_desc = "大鳳の部屋を4日間訪問する",
+		type = "1",
+		id = 30707103,
 		content = {
 			410,
 			411,
@@ -802,9 +802,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707104] = {
 		ship_group = 30707,
 		name = "害虫駆除計画",
-		id = 30707104,
-		type = "1",
 		unlock_desc = "大鳳の部屋のアイテムを20個収集する",
+		type = "1",
+		id = 30707104,
 		content = {
 			423,
 			424,
@@ -822,9 +822,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707105] = {
 		ship_group = 30707,
 		name = "ツーショット",
-		id = 30707105,
-		type = "1",
 		unlock_desc = "大鳳の部屋で大鳳と3回「タッチ」する",
+		type = "1",
+		id = 30707105,
 		content = {
 			434,
 			435,
@@ -842,9 +842,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707106] = {
 		ship_group = 30707,
 		name = "こたつ",
-		id = 30707106,
-		type = "1",
 		unlock_desc = "大鳳にプレゼントを5回贈る",
+		type = "1",
+		id = 30707106,
 		content = {
 			445,
 			446,
@@ -868,9 +868,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707107] = {
 		ship_group = 30707,
 		name = "いつもの洗濯",
-		id = 30707107,
-		type = "1",
 		unlock_desc = "大鳳の部屋を7日間訪問する",
+		type = "1",
+		id = 30707107,
 		content = {
 			462,
 			463,
@@ -890,9 +890,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707108] = {
 		ship_group = 30707,
 		name = "話題とお茶",
-		id = 30707108,
-		type = "1",
 		unlock_desc = "大鳳の部屋で大鳳と15回「会話」する",
+		type = "1",
+		id = 30707108,
 		content = {
 			475,
 			476,
@@ -915,9 +915,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707109] = {
 		ship_group = 30707,
 		name = "依存とマッサージ",
-		id = 30707109,
-		type = "1",
 		unlock_desc = "大鳳の部屋で大鳳と5回「タッチ」する",
+		type = "1",
+		id = 30707109,
 		content = {
 			491,
 			492,
@@ -939,9 +939,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707110] = {
 		ship_group = 30707,
 		name = "貴重な品物",
-		id = 30707110,
-		type = "1",
 		unlock_desc = "大鳳にプレゼントを10回贈る",
+		type = "1",
+		id = 30707110,
 		content = {
 			506,
 			507,
@@ -963,9 +963,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905101] = {
 		ship_group = 49905,
 		name = "就寝前の「あいさつ」",
-		id = 49905101,
-		type = "1",
 		unlock_desc = "エーギルの部屋を1回訪問する",
+		type = "1",
+		id = 49905101,
 		content = {
 			521,
 			522,
@@ -988,9 +988,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905102] = {
 		ship_group = 49905,
 		name = "アクアリウム？",
-		id = 49905102,
-		type = "1",
 		unlock_desc = "エーギルの部屋を2日間訪問する",
+		type = "1",
+		id = 49905102,
 		content = {
 			537,
 			538,
@@ -1019,9 +1019,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905103] = {
 		ship_group = 49905,
 		name = "ラッキーアイテム",
-		id = 49905103,
-		type = "1",
 		unlock_desc = "エーギルの部屋を4日間訪問する",
+		type = "1",
+		id = 49905103,
 		content = {
 			559,
 			560,
@@ -1049,9 +1049,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905104] = {
 		ship_group = 49905,
 		name = "見つかってないもの",
-		id = 49905104,
-		type = "1",
 		unlock_desc = "エーギルの部屋のアイテムを20個収集する",
+		type = "1",
+		id = 49905104,
 		content = {
 			580,
 			581,
@@ -1078,9 +1078,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905105] = {
 		ship_group = 49905,
 		name = "依存症",
-		id = 49905105,
-		type = "1",
 		unlock_desc = "エーギルの部屋でエーギルと3回「タッチ」する",
+		type = "1",
+		id = 49905105,
 		content = {
 			600,
 			601,
@@ -1106,9 +1106,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905106] = {
 		ship_group = 49905,
 		name = "残されたものは、持っていかれるから",
-		id = 49905106,
-		type = "1",
 		unlock_desc = "エーギルにプレゼントを5回贈る",
+		type = "1",
+		id = 49905106,
 		content = {
 			619,
 			620,
@@ -1128,9 +1128,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905107] = {
 		ship_group = 49905,
 		name = "負けず嫌い",
-		id = 49905107,
-		type = "1",
 		unlock_desc = "エーギルの部屋を7日間訪問する",
+		type = "1",
+		id = 49905107,
 		content = {
 			632,
 			633,
@@ -1155,9 +1155,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905108] = {
 		ship_group = 49905,
 		name = "星が堕ちぬ夜",
-		id = 49905108,
-		type = "1",
 		unlock_desc = "エーギルの部屋でエーギルと15回「会話」する",
+		type = "1",
+		id = 49905108,
 		content = {
 			650,
 			651,
@@ -1189,9 +1189,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905109] = {
 		ship_group = 49905,
 		name = "特別なおもてなし",
-		id = 49905109,
-		type = "1",
 		unlock_desc = "エーギルの部屋でエーギルと5回「タッチ」する",
+		type = "1",
+		id = 49905109,
 		content = {
 			675,
 			676,
@@ -1216,9 +1216,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905110] = {
 		ship_group = 49905,
 		name = "ピントの「ズレ」",
-		id = 49905110,
-		type = "1",
 		unlock_desc = "エーギルにプレゼントを10回贈る",
+		type = "1",
+		id = 49905110,
 		content = {
 			693,
 			694,
@@ -1244,9 +1244,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902101] = {
 		ship_group = 79902,
 		name = "車、発進",
-		id = 79902101,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋を1回訪問する",
+		type = "1",
+		id = 79902101,
 		content = {
 			712,
 			713,
@@ -1270,9 +1270,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902102] = {
 		ship_group = 79902,
 		name = "ナヒーモフのケーブルだよ",
-		id = 79902102,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋を2日間訪問する",
+		type = "1",
+		id = 79902102,
 		content = {
 			729,
 			730,
@@ -1294,9 +1294,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902103] = {
 		ship_group = 79902,
 		name = "一緒に釣りに行こう",
-		id = 79902103,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋を4日間訪問する",
+		type = "1",
+		id = 79902103,
 		content = {
 			744,
 			745,
@@ -1319,9 +1319,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902104] = {
 		ship_group = 79902,
 		name = "部屋の中の変数",
-		id = 79902104,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋のアイテムを20個収集する",
+		type = "1",
+		id = 79902104,
 		content = {
 			760,
 			761,
@@ -1341,9 +1341,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902105] = {
 		ship_group = 79902,
 		name = "指揮官に科学的に巻き付く方法",
-		id = 79902105,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋でアドミラル・ナヒーモフと3回「タッチ」する",
+		type = "1",
+		id = 79902105,
 		content = {
 			773,
 			774,
@@ -1362,9 +1362,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902106] = {
 		ship_group = 79902,
 		name = "好感度システム",
-		id = 79902106,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフにプレゼントを5回贈る",
+		type = "1",
+		id = 79902106,
 		content = {
 			833,
 			834,
@@ -1382,9 +1382,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902107] = {
 		ship_group = 79902,
 		name = "突然の雨",
-		id = 79902107,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋を7日間訪問する",
+		type = "1",
+		id = 79902107,
 		content = {
 			799,
 			800,
@@ -1400,9 +1400,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902108] = {
 		ship_group = 79902,
 		name = "猫の習性",
-		id = 79902108,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋でアドミラル・ナヒーモフと15回「会話」する",
+		type = "1",
+		id = 79902108,
 		content = {
 			808,
 			809,
@@ -1422,9 +1422,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902109] = {
 		ship_group = 79902,
 		name = "疲れを癒す",
-		id = 79902109,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフの部屋でアドミラル・ナヒーモフと5回「タッチ」する",
+		type = "1",
+		id = 79902109,
 		content = {
 			821,
 			822,
@@ -1443,9 +1443,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902110] = {
 		ship_group = 79902,
 		name = "真剣に働く魅力",
-		id = 79902110,
-		type = "1",
 		unlock_desc = "アドミラル・ナヒーモフにプレゼントを10回贈る",
+		type = "1",
+		id = 79902110,
 		content = {
 			785,
 			786,
@@ -1466,9 +1466,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707101] = {
 		ship_group = 20707,
 		name = "祈り",
-		id = 20707101,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋を1回訪問する",
+		type = "1",
+		id = 20707101,
 		content = {
 			844,
 			845,
@@ -1489,9 +1489,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707102] = {
 		ship_group = 20707,
 		name = "特別な寝かしつけ",
-		id = 20707102,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋を2日間訪問する",
+		type = "1",
+		id = 20707102,
 		content = {
 			858,
 			859,
@@ -1509,9 +1509,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707103] = {
 		ship_group = 20707,
 		name = "オーダーメイドの服",
-		id = 20707103,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋を4日間訪問する",
+		type = "1",
+		id = 20707103,
 		content = {
 			869,
 			870,
@@ -1529,9 +1529,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707104] = {
 		ship_group = 20707,
 		name = "深く知る",
-		id = 20707104,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋のアイテムを20個収集する",
+		type = "1",
+		id = 20707104,
 		content = {
 			880,
 			881,
@@ -1555,9 +1555,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707105] = {
 		ship_group = 20707,
 		name = "休日のセラピー",
-		id = 20707105,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋でインプラカブルと3回「タッチ」する",
+		type = "1",
+		id = 20707105,
 		content = {
 			897,
 			898,
@@ -1576,9 +1576,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707106] = {
 		ship_group = 20707,
 		name = "唯一の特別な贈り物",
-		id = 20707106,
-		type = "1",
 		unlock_desc = "インプラカブルにプレゼントを5回贈る",
+		type = "1",
+		id = 20707106,
 		content = {
 			909,
 			910,
@@ -1598,9 +1598,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707107] = {
 		ship_group = 20707,
 		name = "長く続く祈り",
-		id = 20707107,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋を7日間訪問する",
+		type = "1",
+		id = 20707107,
 		content = {
 			922,
 			923,
@@ -1616,9 +1616,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707108] = {
 		ship_group = 20707,
 		name = "夜更かしはダメ",
-		id = 20707108,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋でインプラカブルと15回「会話」する",
+		type = "1",
+		id = 20707108,
 		content = {
 			931,
 			932,
@@ -1637,9 +1637,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707109] = {
 		ship_group = 20707,
 		name = "ミルクティーとスペシャルなお茶",
-		id = 20707109,
-		type = "1",
 		unlock_desc = "インプラカブルの部屋でインプラカブルと5回「タッチ」する",
+		type = "1",
+		id = 20707109,
 		content = {
 			943,
 			944,
@@ -1658,9 +1658,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707110] = {
 		ship_group = 20707,
 		name = "美を見出す",
-		id = 20707110,
-		type = "1",
 		unlock_desc = "インプラカブルにプレゼントを10回贈る",
+		type = "1",
+		id = 20707110,
 		content = {
 			955,
 			956,

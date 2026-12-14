@@ -1,14 +1,14 @@
 return {
-	init_effect = "xipeier_meta_sign",
-	name = "2024鲁梅活动 EX 希佩尔支援",
 	time = 0,
-	last_effect = "kalvbudisi_xuanwo",
+	name = "2024鲁梅活动 EX 希佩尔支援",
+	init_effect = "xipeier_meta_sign",
+	last_effect_cld_scale = true,
 	picture = "",
 	desc = "",
 	stack = 1,
 	id = 201228,
 	icon = 201228,
-	last_effect_cld_scale = true,
+	last_effect = "kalvbudisi_xuanwo",
 	effect_list = {
 		{
 			type = "BattleBuffAura",
@@ -30,9 +30,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201228,
 				time = 0.1,
-				target = "TargetSelf",
-				skill_id = 201228
+				target = "TargetSelf"
 			}
 		},
 		{

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_182",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "中央エリアのお城近くまでやってくると、花火ショーはまさに最高潮に達していた。",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "次々と打ち上げられた花火が漆黒の夜空で絢爛な華を咲かせている。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "赤、そして金色の光が広がっては流星のごとく落ちていく。",
@@ -94,12 +94,12 @@ return {
 			}
 		},
 		{
-			actor = 305060,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うんうん！",
 			typewriter = {
 				speed = 0.05,
@@ -112,12 +112,12 @@ return {
 			}
 		},
 		{
-			actor = 305060,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "長門姉、あれ見て！きれい…！",
 			typewriter = {
 				speed = 0.05,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "夜空に咲く色彩たちを眺めて、隣に立っている華奢な少女は思わず口元が緩んでいた。",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "（パシャッ）",
@@ -178,12 +178,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おお！長門さんが微笑んでいる姿が可愛いからつい！",
 			typewriter = {
 				speed = 0.05,
@@ -191,8 +191,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -204,10 +204,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ポラでもこんなに映えた写真が撮れるなんて、さっすがうち！",
 			typewriter = {
 				speed = 0.05,
@@ -215,8 +215,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -228,10 +228,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官も、ほら！",
 			typewriter = {
 				speed = 0.05,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "アルフレードはインスタントカメラからプリントされた写真をこちらに渡してくれた。",
@@ -260,12 +260,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ、そうでしょうそうでしょう！",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "そう思いながら天城の方に振り向くと、彼女は残念そうな表情でそっと頷いていた。",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "いつの間にか、一回目の花火ショーがそろそろ終盤に差し掛かっていた。",
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "無数の花火が一斉に打ち上がり、夜空に素敵な絵巻を描き出した。",
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "（トン）",
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "その時、ライトアップされていた遊園地はお城の一角を除いて真っ暗になった。",
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "そして、お城の表面に光と影が踊り出し、懐かしい思い出を次々と映し出していく。",
@@ -439,12 +439,12 @@ return {
 			}
 		},
 		{
-			actor = 108080,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 108080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ……わたしの大切な思い出……うぅぅぅ……",
 			typewriter = {
 				speed = 0.05,
@@ -452,8 +452,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -478,10 +478,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あは☆撮り溜めといたシーンは、こうやって使うんだよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "思いっきり遊んだ後は、一緒に過ごした日々を振り返って～",
 			typewriter = {
 				speed = 0.05,
@@ -506,10 +506,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ……日常とはいえ、私たちと指揮官様の間で積み重ねた、大切な思い出ですね",
 			typewriter = {
 				speed = 0.05,
@@ -517,8 +517,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "光と影はなおも変わりゆく。声と光が完璧に調和し、一つ一つの物語を語り続ける。",
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "周りのライトの明るさがゆっくりと増していき、柔らかい光がお城の周り、そして仲間たちの笑顔を照らした。",
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "最後に特別な花火が夜空に咲き、レーザーショーを完璧に締めくくった。",
@@ -566,10 +566,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、この感動はやはり一回目でしか味わえないですよね",
 			typewriter = {
 				speed = 0.05,
@@ -628,12 +628,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え、なになに？私にも教えてー！",
 			typewriter = {
 				speed = 0.05,
@@ -641,8 +641,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -651,27 +651,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_182",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_182",
 			say = "閉園前にやることを話し合いながら、仲間たちは続々と離れていった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -679,8 +679,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "そして、中央エリアに最後まで残ったのは――",
@@ -693,10 +693,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301324,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しゅきかん！睦月、まだまだあそびたぁい！",
 			typewriter = {
 				speed = 0.05,
@@ -704,8 +704,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -729,10 +729,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301324,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "つかれてない！ゆうえんち、たのしいから！",
 			typewriter = {
 				speed = 0.05,
@@ -740,8 +740,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -789,10 +789,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様はもしや、天城と赤城の体力が持たないと…？",
 			typewriter = {
 				speed = 0.05,
@@ -803,10 +803,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それならご心配なく。天城はむしろもう少し遊びたいぐらいですから",
 			typewriter = {
 				speed = 0.05,
@@ -827,12 +827,12 @@ return {
 			}
 		},
 		{
-			actor = 301324,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301324,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やったぁ！あそびにいこー！",
 			typewriter = {
 				speed = 0.05,
@@ -840,8 +840,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -862,8 +862,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "遊園地で見たアトラクションを一通り思い浮かべ、目的地の候補の目途が立った。",

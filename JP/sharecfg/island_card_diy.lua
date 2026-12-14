@@ -28,173 +28,173 @@ pg.base.island_card_diy = {}
 
 ;(function()
 	pg.base.island_card_diy[4001] = {
-		tech_id = 0,
+		resource = "islandphoto/4001",
 		name = "基本",
-		desc = "基本",
 		type = 4,
 		id = 4001,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4001",
+		tech_id = 0,
+		desc = "基本",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4002] = {
-		tech_id = 0,
+		resource = "islandphoto/4002",
 		name = "ニュージャージー (イメージ)",
-		desc = "ニュージャージー (イメージ)",
 		type = 4,
 		id = 4002,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4002",
+		tech_id = 0,
+		desc = "ニュージャージー (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4003] = {
-		tech_id = 0,
+		resource = "islandphoto/4003",
 		name = "サラトガ (イメージ)",
-		desc = "サラトガ (イメージ)",
 		type = 4,
 		id = 4003,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4003",
+		tech_id = 0,
+		desc = "サラトガ (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4004] = {
-		tech_id = 0,
+		resource = "islandphoto/4004",
 		name = "フッド (イメージ)",
-		desc = "フッド (イメージ)",
 		type = 4,
 		id = 4004,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4004",
+		tech_id = 0,
+		desc = "フッド (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4005] = {
-		tech_id = 0,
+		resource = "islandphoto/4005",
 		name = "ユニコーン (イメージ)",
-		desc = "ユニコーン (イメージ)",
 		type = 4,
 		id = 4005,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4005",
+		tech_id = 0,
+		desc = "ユニコーン (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4006] = {
-		tech_id = 0,
+		resource = "islandphoto/4006",
 		name = "チェシャー (イメージ)",
-		desc = "チェシャー (イメージ)",
 		type = 4,
 		id = 4006,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4006",
+		tech_id = 0,
+		desc = "チェシャー (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4007] = {
-		tech_id = 0,
+		resource = "islandphoto/4007",
 		name = "島風 (イメージ)",
-		desc = "島風 (イメージ)",
 		type = 4,
 		id = 4007,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4007",
+		tech_id = 0,
+		desc = "島風 (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4008] = {
-		tech_id = 0,
+		resource = "islandphoto/4008",
 		name = "天城ちゃん (イメージ)",
-		desc = "天城ちゃん (イメージ)",
 		type = 4,
 		id = 4008,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4008",
+		tech_id = 0,
+		desc = "天城ちゃん (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4009] = {
-		tech_id = 0,
+		resource = "islandphoto/4009",
 		name = "大鳳 (イメージ)",
-		desc = "大鳳 (イメージ)",
 		type = 4,
 		id = 4009,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4009",
+		tech_id = 0,
+		desc = "大鳳 (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4010] = {
-		tech_id = 0,
+		resource = "islandphoto/4010",
 		name = "明石 (イメージ)",
-		desc = "明石 (イメージ)",
 		type = 4,
 		id = 4010,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4010",
+		tech_id = 0,
+		desc = "明石 (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4011] = {
-		tech_id = 0,
+		resource = "islandphoto/4011",
 		name = "プリンツ・オイゲン (イメージ)",
-		desc = "プリンツ・オイゲン (イメージ)",
 		type = 4,
 		id = 4011,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4011",
+		tech_id = 0,
+		desc = "プリンツ・オイゲン (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4012] = {
-		tech_id = 0,
+		resource = "islandphoto/4012",
 		name = "応瑞 (イメージ)",
-		desc = "応瑞 (イメージ)",
 		type = 4,
 		id = 4012,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4012",
+		tech_id = 0,
+		desc = "応瑞 (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4013] = {
-		tech_id = 0,
+		resource = "islandphoto/4013",
 		name = "肇和 (イメージ)",
-		desc = "肇和 (イメージ)",
 		type = 4,
 		id = 4013,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4013",
+		tech_id = 0,
+		desc = "肇和 (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4014] = {
-		tech_id = 0,
+		resource = "islandphoto/4014",
 		name = "レオナルド・ダ・ヴィンチ (イメージ)",
-		desc = "レオナルド・ダ・ヴィンチ (イメージ)",
 		type = 4,
 		id = 4014,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4014",
+		tech_id = 0,
+		desc = "レオナルド・ダ・ヴィンチ (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4015] = {
-		tech_id = 0,
+		resource = "islandphoto/4015",
 		name = "タシュケント (イメージ)",
-		desc = "タシュケント (イメージ)",
 		type = 4,
 		id = 4015,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4015",
+		tech_id = 0,
+		desc = "タシュケント (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4016] = {
-		tech_id = 0,
+		resource = "islandphoto/4016",
 		name = "ル・マラン (イメージ)",
-		desc = "ル・マラン (イメージ)",
 		type = 4,
 		id = 4016,
 		icon = "islandprops/morensuipian",
-		resource = "islandphoto/4016",
+		tech_id = 0,
+		desc = "ル・マラン (イメージ)",
 		jump_page = {}
 	}
 	pg.base.island_card_diy[4017] = {
-		tech_id = 0,
+		resource = "islandphoto/4017",
 		name = "エリート模擬士",
-		desc = "模擬戦闘の新星の認証カード",
 		type = 4,
 		id = 4017,
 		icon = "islandprops/card_4017",
-		resource = "islandphoto/4017",
+		tech_id = 0,
+		desc = "模擬戦闘の新星の認証カード",
 		jump_page = {
 			{
 				"シーズンーー模擬戦闘",
@@ -203,13 +203,13 @@ pg.base.island_card_diy = {}
 		}
 	}
 	pg.base.island_card_diy[4018] = {
-		tech_id = 0,
+		resource = "islandphoto/4018",
 		name = "エース模擬士",
-		desc = "模擬戦闘の達人の認証カード",
 		type = 4,
 		id = 4018,
 		icon = "islandprops/card_4018",
-		resource = "islandphoto/4018",
+		tech_id = 0,
+		desc = "模擬戦闘の達人の認証カード",
 		jump_page = {
 			{
 				"シーズンーー模擬戦闘",

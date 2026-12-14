@@ -4,16 +4,16 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
 			spacing = 30,
-			asideType = 4,
-			rectAlpha = 0,
 			blackBg = true,
 			bgm = "story-date-light",
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -33,9 +33,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_490",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_490",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -71,12 +71,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どうしてか常に黒い靄に包まれ、声は聞こえるものの、姿は見えない謎の女性が到着した。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -86,8 +86,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -108,28 +108,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_110",
+			bgm = "story-dailyfuture-upspeed",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "リョウコは打ち合わせの場所として、アンカレッジ歴史博物館を選んだ。",
-			bgm = "story-dailyfuture-upspeed",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -153,10 +153,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "また実験用の資金が必要になった？それとも規則外の「特別な協力」が必要？",
 			typewriter = {
 				speed = 0.05,
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_110",
 			hidePaintObj = true,
 			say = "この貴婦人のことをすっかり忘れているせいか、この独特な切り出しに対する返答はすぐに思いつかなかった。",
@@ -178,10 +178,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "リョウコさん、指揮官は今回の失神事件の後遺症に悩まされていて……",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "赤城と似てるわね……",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_110",
 			hidePaintObj = true,
 			say = "こんな時には意外な名前を耳にした。",
@@ -256,10 +256,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "概ねあなたと同じような状況よ……記憶が混乱して、多くのことを忘れてしまっているわ",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "皆、今回の失神事件と前回のものを同列に語ってるけど、実際のところ今回の方がはるかに深刻よ",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "把握している症例を見ると、私は今回の後遺症を重度に応じてS、A、B、C、D、Eの6段階に分類してるわ",
 			typewriter = {
 				speed = 0.05,
@@ -324,10 +324,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "つまり、今回は下から2番目だから軽度ってわけ",
 			typewriter = {
 				speed = 0.05,
@@ -338,10 +338,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして、赤城の場合はB級に該当するわ",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "A級は深刻なトラウマを受け、一夜にして躁病や統合失調症などの精神疾患が発症するケースよ。もちろん、希死念慮も含まれているわ",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうした人々はほぼ全員、特別観察病棟に収容されている",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あいにく私の直感はよく当たるものでね……精神と意識領域の研究に投資したのも、いわゆる「直感」の発生原因を探るためだったから",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうよ",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_110",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900533,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……私は既にあれで痛い目を見たからね",
 			typewriter = {
 				speed = 0.05,
@@ -510,28 +510,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "リョウコも他の人類と同様に、目の前の世界が「真実」であり、ただ少し調査が必要な「不審点」があると考えている。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "彼女に同行しているのは「霞」と「神通」だった。",
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "彼女たちと話してみると、この世界に対する態度は、昨日の「メンフィス」や「ヴェスタル」と同じだった。",
@@ -561,8 +561,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "ここ数日で、この世界の「真実」を身をもって感じ取ることができている。",
@@ -572,8 +572,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "また、こうして自然に情報を語る理事会メンバーも、過去のどんな状況でも見たことがない。",
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "もしかすると、「メンフィス」たちの言う通り、これは本当に「真実」の世界なのかもしれない。",
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "そもそも、彼女たちに自分を騙す理由があるだろうか？",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "……「ヘレナ」がどうやってこれを成し遂げたのかは分からない。現に今も心の中に疑問を抱き続けている。",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "リョウコの調査や他の委員たちの疑念と同じように。",
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "おそらく「ヘレナ」と「塔」のデータに欠落があるか、あるいは自分の考えつかない他の理由があるのかもしれないが……",
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "たとえこれが「真実」の世界だとしても……",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "この完璧な未来には――欠陥が存在しているのだ。",

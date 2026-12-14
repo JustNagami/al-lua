@@ -30,8 +30,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 111060,
+				target = "TargetSelf",
 				countType = 111060
 			}
 		},
@@ -59,12 +59,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 111060,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111060,
+	color = "yellow",
 	icon = 111040,
 	last_effect = ""
 }

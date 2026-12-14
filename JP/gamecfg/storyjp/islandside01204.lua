@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01204",
 	mode = 10,
+	id = "ISLANDSIDE01204",
 	map = {
 		{
 			100700,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "ルシタニアの剪定バサミが壊れたんですね？",
 			animation = "doubt",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "ルシタニアの剪定バサミが壊れたんですね？",
 			face2Face = {
 				{
 					0,
@@ -35,18 +35,27 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "――なんだか、驚きがなさそうな口ぶりだね",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "そうですね。前回の注文から随分と経ってますし",
 			animation = "think",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "そうですね。前回の注文から随分と経ってますし",
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "むしろ、今まで壊れなかったことに驚いてますよ",
+			subName = "森の管理人",
+			characterId = 100700,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,27 +63,18 @@ return {
 		},
 		{
 			subName = "森の管理人",
-			characterId = 100700,
-			say = "むしろ、今まで壊れなかったことに驚いてますよ",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			say = "少し待ってください。新しいものを作ってきますので",
 			characterId = 100700,
 			animation = "talk",
-			subName = "森の管理人",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "あ、お金はご心配なく、ルシタニアにつけておきますから",
 			subName = "森の管理人",
 			characterId = 100700,
-			say = "あ、お金はご心配なく、ルシタニアにつけておきますから",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DDAILYCONVERSATION2023",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION2023",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30221,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
+			nameColor = "#FFFFFF",
 			say = "静かですね。風が吹き抜ける音まではっきりと聞こえます",
 			typewriter = {
 				speed = 0.05,
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "あなたと一緒にこの静けさを楽しめるなんて、本当に幸せ",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "これからの日々も、今日のように静かで幸せでありますように…",

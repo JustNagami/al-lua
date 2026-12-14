@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -46,21 +46,21 @@ return {
 			}
 		},
 		{
-			actor = 201240,
-			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201240,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんなジャベリンのこと、誇りに思ってるよ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			say = "駅のホームで、未来への尽きない想像に思いを馳せるジャベリンの髪を、そよ風がなびかせていた。",
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			say = "朝日の中でキラキラと輝く銀白色の列車がホームへと入るその姿は、まるで未来へ放たれる一本の矢のようだった。",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			say = "ジャベリンは深呼吸をして、荷物を持って列車へ乗り、遠ざかっていく家族と過去へ力いっぱい手を振った。",
@@ -309,28 +309,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_170",
+			bgm = "story-nonightcity",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "車内はそれなりに混んでいたが、コーヒーの香りが漂ってきたことでジャベリンの気分は明るくなった。",
-			bgm = "story-nonightcity",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "席につくと、車内の照明が暗くなり――ほどなくして、目的地である新紀元シティNO.7のホロマップが乗客たちの前に浮かび上がった。",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "莫大な人員と物資と資金を投じ、何十年もの歳月をかけて造られた巨大都市ですから",
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これほどの規模の大都市なのに、ほかに6つもあるんです",
@@ -403,11 +403,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ああ、そんな気がしてました。私はZ23（ニーミ）と言います。あなたと同じ新卒です",
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……かくかくしかじか。ですから、志望企業リスト・通勤マップ・賃貸エリアの優先順位や、向こう3ヶ月の就職活動計画もまとめてあります",
@@ -444,11 +444,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "夢の業界に働きたいなら、これぐらい準備しないと",
@@ -471,13 +471,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
 			actor = 899050,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "エリート社員？はぁ……一発で成功する幻想なんて捨てて、まずは苦労する覚悟を固めましょう",
 			typewriter = {
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "その時、向かいの席でノートPCのキーボードを凄まじい勢いで叩いていた少女が手を止めた。",
@@ -512,11 +512,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふふ……でも、情熱や夢を抱くことは、いいことだと思いますよ",
@@ -526,11 +526,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私のように奨学金を借りて進学をして……（中略）……結局税金も医療費の請求も信用情報も何もかもおざなりにしなければ……",
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "黒髪の少女は自分の経歴を長々と振り返り終えると、どんよりした空気をまとい始めた。",
@@ -551,11 +551,11 @@ return {
 			}
 		},
 		{
-			actor = 401140,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 401140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そ、それより……あたしはやっぱり「妖異」のほうが怖い……",
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "反対側の一人席に座ってる少女が、手に持っている『都市サバイバルガイド』をおずおずと見せた。",
@@ -589,11 +589,11 @@ return {
 			}
 		},
 		{
-			actor = 401231,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 401231,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……知らないのですか？",
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "Z23は意外そうな表情を浮かべたが、何か言葉を発する前に列車の車内アナウンスに遮られた。",
@@ -614,8 +614,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "アナウンス",
+			side = 2,
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -626,8 +626,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "アナウンス",
+			side = 2,
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -638,11 +638,11 @@ return {
 			}
 		},
 		{
-			actor = 899050,
 			side = 2,
 			bgName = "star_level_bg_170",
 			factiontag = "乗客",
 			dir = 1,
+			actor = 899050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "駅に着くたびに、このアナウンスが流れるの。慣れれば気にならないわ",
@@ -667,8 +667,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "短いトンネルを抜けると――ミラーガラスとステンレスだらけの摩天楼の森が窓の外に広がっていた。",
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "やがて列車は速度を落とし、ゆっくりとホームへ入っていった。",

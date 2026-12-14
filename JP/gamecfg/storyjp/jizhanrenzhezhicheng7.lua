@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_129",
-			say = "緊急修理を経て、米蔵の最後の穴がようやく塞がれ、城内の糧食事情が再び軌道に戻った。",
 			bgm = "sk-az-pv2",
+			say = "緊急修理を経て、米蔵の最後の穴がようやく塞がれ、城内の糧食事情が再び軌道に戻った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_129",
 			say = "蔵の戸を締めようとしたその時、ガサガサとした音が聞こえた。",
 			typewriter = {
@@ -82,11 +82,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
-			actor = 301921,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301921,
 			nameColor = "#A9F548FF",
 			say = "樹冠から忍者の少女が顔を出し、辺りを慎重に見渡した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,11 +132,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――怪しい忍者を捕獲した……おにぎりの罠はやっぱり有効だ",
 			typewriter = {
 				speed = 0.05,
@@ -147,11 +147,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――何をしにきたのかを白状するがよい",
 			typewriter = {
 				speed = 0.05,
@@ -198,11 +198,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――教えてくれたら、好きなだけおにぎりを食べていいよ",
 			typewriter = {
 				speed = 0.05,
@@ -260,11 +260,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――「忍者五人衆」……？",
 			typewriter = {
 				speed = 0.05,
@@ -275,11 +275,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――五人衆って言うけど、おそらくは最低の人数だよな…もしかしたら6人も7人もいるかもしれない……",
 			typewriter = {
 				speed = 0.05,
@@ -290,11 +290,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――城の修理を急がなきゃ",
 			typewriter = {
 				speed = 0.05,

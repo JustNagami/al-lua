@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-temepest-2",
 			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-temepest-2",
 			nameColor = "#A9F548FF",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "爆発音が響き渡る中、巨大なロード級骸骨獣は水中へと沈んでいった。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "その後、狂ったように暴れていた骸骨獣の群れも徐々に落ち着き始め、頭が倒れたのを見ると次々と撤退していった。",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "一行はこのとき、大灯台で輝いていた光が、いつの間にか再び消えていることに気付いた。",
 			typewriter = {
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "ロイヤル・フォーチュンは大灯台での出来事を手短に説明した。",
 			typewriter = {

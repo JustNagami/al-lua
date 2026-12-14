@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DGIFTAVG14041",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTAVG14041",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 49905,
-			side = 2,
 			wait = 1,
-			hidePaintObj = true,
-			nameColor = "#FFFFFF",
-			say = "指揮官、ちょっと付き合ってくれる？",
+			side = 2,
+			actorName = 49905,
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice1/drom3d_aegir_gift_timeline01_voice1",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "指揮官、ちょっと付き合ってくれる？",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -53,28 +53,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "新しいグラスに相応しい、とっておきの一本を用意したわ",
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice2/drom3d_aegir_gift_timeline01_voice2",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "新しいグラスに相応しい、とっておきの一本を用意したわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "今日はこの極上の味を味わわせてやるわ",
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice3/drom3d_aegir_gift_timeline01_voice3",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "今日はこの極上の味を味わわせてやるわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "ふふふ、そうよ。ありがたく享受なさい",
 			voice = "event:/dorm/drom3d_aegir_gift_timeline01_voice4/drom3d_aegir_gift_timeline01_voice4",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "ふふふ、そうよ。ありがたく享受なさい",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_hrr_1",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "battle-theemperoriv-question",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "神聖な光が空より降り注ぎ、最後の塔がこの世から消え去った。",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "しかし……",
 			typewriter = {
@@ -86,9 +86,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 9706050,
 			nameColor = "#FFC960",
 			say = "……悪意の影は消えるどころか、もっと狂暴化してますわ！？",
@@ -97,17 +97,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "局面は再び混迷を迎えた。",
 			typewriter = {
@@ -165,17 +165,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "塔がすべて消え、世界を覆うほとんどの黒き領域が無害の灰になった。",
 			typewriter = {
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "だが敵が繰り出した最後の反撃は非常に厄介だ。",
 			typewriter = {
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "敵1体の戦闘力は貧弱で、容易に殲滅することができる。",
 			typewriter = {
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "しかし、その数はあまりにも膨大。蝗害のような攻勢は帝国の防壁を崩壊間近まで追い詰めた。",
 			typewriter = {
@@ -411,12 +411,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_hrr_1",
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

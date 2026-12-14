@@ -7,9 +7,9 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				target = "TargetSelf",
-				skill_id = 30483,
 				nationality = 4,
+				skill_id = 30483,
+				target = "TargetSelf",
 				check_target = {
 					"TargetNationalityFriendly",
 					"TargetShipTypeFriendly"
@@ -57,14 +57,14 @@ return {
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 30482,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 30482,
+	color = "red",
 	icon = 30480,
 	last_effect = ""
 }

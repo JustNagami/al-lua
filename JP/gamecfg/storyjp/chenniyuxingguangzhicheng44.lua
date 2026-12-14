@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "battle-starcity-rhythm",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_543",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_543",
 			say = "避難所とも呼べそうな、とある空間の中——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,10 +64,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "コレット？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほんとに怖い場所だったし……怖い人だった……",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101491,
 			actorName = "ブリストル？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "謎の外部の協力者だよ",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101491,
 			actorName = "ブリストル？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今度は潜伏しなくてもいい……うん、追いかけるべき重要な手がかりが見つかったからね",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "コレット？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……まさか？",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "コレット？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの子はナラクに引き裂かれたんじゃ……目の前で……",
 			typewriter = {
 				speed = 0.05,

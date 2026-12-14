@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-tempest-marching",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -163,11 +163,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "「幽霊」のテンペスタ",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私はアルゴーしか操れないし、そもそもそっちが先に襲ってきたじゃないか！",
@@ -224,9 +224,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -236,17 +236,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -254,11 +254,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "すぐ武装解除して投降すれば、命と財産は取らずに残してやる！",
@@ -268,11 +268,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "分かった！降参！",
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はいはい、「命と財産を取らない」約束はちゃんと守ってね～",
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "どうしてか赤髪の少女から視線が向けられた気がした。",
@@ -471,11 +471,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あたしはポーツマウス・アドベンチャー！そしてこの子はアミティ！",
@@ -605,11 +605,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "「幽霊」のテンペスタ",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ん？結局私はシロになったのか？",
@@ -649,11 +649,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あははは……すまない！被害はちゃんと弁償するからここは許して！",
@@ -738,11 +738,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "弁償の話はあとでもいいけど、まずは一つ質問に答えてもらうわ",
@@ -752,11 +752,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "？はい？",
@@ -781,27 +781,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "波が揺れる水平線の向こうから、巨影が次々と現れた――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -814,8 +814,8 @@ return {
 			bgName = "star_level_bg_504",
 			factiontag = "？？？",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（ゴォオオオオオオ――）",
 			typewriter = {
@@ -824,8 +824,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.75
@@ -859,8 +859,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

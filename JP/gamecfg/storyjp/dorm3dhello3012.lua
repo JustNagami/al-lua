@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO3012",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO3012",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Anchorage_other/drom3d_Anchorage_hello12",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "よかった、{dorm3d}……きた！アンカレッジ、ずっと……ずっと……よこになって、{dorm3d}、まってた！けど……ねむくなって……",
-			voice = "event:/dorm/drom3d_Anchorage_other/drom3d_Anchorage_hello12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

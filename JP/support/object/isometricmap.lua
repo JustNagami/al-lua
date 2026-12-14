@@ -61,12 +61,12 @@ end
 
 function var_0_1.CreateItem(arg_7_0, arg_7_1, arg_7_2, arg_7_3)
 	return {
+		maxY = 0,
+		sortedFlag = true,
 		maxX = 0,
 		posY = 0,
-		sortedFlag = true,
-		maxY = 0,
-		posZ = 0,
 		posX = 0,
+		posZ = 0,
 		ob = arg_7_3,
 		sizeX = arg_7_1,
 		sizeY = arg_7_2,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "空をも覆う砂塵嵐が襲ってくる前に、なんとか町にたどり着いた。",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "しかし、建物はどこも扉と窓を硬く閉ざしていて、暗くなっている中ではどれが宿屋かわからない。",
@@ -44,10 +44,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "指揮官",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――とりあえず適当に近くの民家に泊めてもらおう",
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -120,8 +120,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "砂塵の幽霊",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "？？？？？",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "よそ者よ……入りたまえ",
 			typewriter = {
@@ -130,28 +130,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-richang-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "闇に包まれた部屋。部屋の主が手に提げているランプが唯一の光源だ。",
-			bgm = "story-richang-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -159,11 +159,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "砂塵の幽霊",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "コホン…わしはブリストル。よそ者よ、お主も賞金に惹かれてやってきたのか？",
@@ -229,28 +229,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "数十年前。町の鉱山の中――",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -288,11 +288,11 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "努力家の炭鉱夫",
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "爆薬をいっぱい詰め込んで岩をぶっ飛ばせばいいでしょう？はい…終わったからもう寝るよ",
@@ -377,12 +377,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_500",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "ドドドドドドカーーーーン！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "詰め込まれすぎた爆薬の爆発で坑道が崩落し、炭鉱夫たちを飲み込んだ――",
@@ -439,11 +439,11 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "努力家の炭鉱夫",
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あー。インペロが呪うよ。金鉱と労働を呪っちゃうぞー",
@@ -498,11 +498,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "真面目な炭鉱夫",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私たちのパートも撮り終わった？よかったぁこれでやっと休めるよー",
@@ -512,30 +512,30 @@ return {
 			}
 		},
 		{
-			actor = 0,
+			factiontag = "指揮官",
 			side = 2,
 			bgName = "bg_story_task",
-			factiontag = "指揮官",
+			bgm = "story-richang-4",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――随分と適当な呪いだな……",
-			bgm = "story-richang-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "そう言いながら、ブリストルは自分を建物の一隅に案内した。",
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ランプから放たれる弱々しい光が、押し入れの中を明るく照らした。",
@@ -595,11 +595,11 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "カースド・ウサウサ",
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……この役、ラフィー、好き……",
@@ -609,11 +609,11 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "カースド・ウサウサ",
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……Zzzzz……",
@@ -636,11 +636,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "砂塵の幽霊",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "寝ているウサギは元々、サンディエゴ町長の姪のラフィーだった",
@@ -665,11 +665,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "砂塵の幽霊",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それ以来、町長は鉱山にある幽霊を鎮めるために懸賞金をかけた",
@@ -692,8 +692,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一瞬だけ考え込んでいた自分だったが、それを懸賞金に興味ありと見られたのか――",
@@ -703,8 +703,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ブリストルは窓の外を一瞥すると、こちらを扉の外に押し出した。",
@@ -742,8 +742,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "こちらの呼びかけには応じず、ブリストルは扉を硬く閉ざした。",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "目も開けられないほどの暴風の後、砂塵嵐はようやく過ぎ去った。",
@@ -764,8 +764,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "再び周りを見渡すと、建物たちの姿ががらっと変わった。",
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "乗ってきた馬は酒場の裏にある馬小屋でのんびりと草を食べている。",
@@ -799,8 +799,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "……いつ馬小屋に入れたのか、記憶に全くない。",
@@ -810,8 +810,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ランプを持つブリストルも、謎の眠れるウサギもどこにもいない。",
@@ -821,8 +821,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "さっきは幻覚でも見ていたのか……？",

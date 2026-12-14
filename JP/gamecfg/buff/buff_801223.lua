@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				bulletRange = 200,
 				weaponRange = 200,
+				bulletRange = 200,
 				index = {
 					3
 				}
@@ -37,8 +37,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -69,8 +69,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -101,8 +101,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -133,8 +133,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -165,8 +165,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -197,8 +197,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -229,8 +229,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -261,8 +261,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -293,8 +293,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -325,8 +325,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 200,
 					weaponRange = 200,
+					bulletRange = 200,
 					index = {
 						3
 					}
@@ -349,14 +349,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801223,
 	picture = "",
 	desc = "副炮射程提升，装备效率提高",
 	stack = 1,
-	id = 801223,
+	color = "red",
 	icon = 801220,
 	last_effect = ""
 }

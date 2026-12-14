@@ -18,8 +18,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = -110,
 				posX = 200,
 				text = var_0_0[1]
@@ -85,8 +85,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = -110,
 				posX = 200,
 				text = var_0_0[2]
@@ -122,8 +122,8 @@ return {
 			ui = {
 				path = "/UICamera/Canvas/UIMain/DockyardUI(Clone)/main/ship_container/ships/308031",
 				image = {
-					isChild = true,
 					source = "content/ship_icon",
+					isChild = true,
 					target = "content/ship_icon",
 					isRelative = true
 				}
@@ -137,8 +137,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = -110,
 				posX = 200,
 				text = var_0_0[3]
@@ -147,8 +147,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = -110,
 				posX = 200,
 				text = var_0_0[4]
@@ -172,11 +172,11 @@ return {
 		},
 		{
 			ui = {
-				path = "/UICamera/Canvas/UIMain/DockyardUI(Clone)/main/ship_container/ships",
 				pathIndex = 0,
+				path = "/UICamera/Canvas/UIMain/DockyardUI(Clone)/main/ship_container/ships",
 				image = {
-					isChild = true,
 					source = "content/ship_icon",
+					isChild = true,
 					target = "content/ship_icon",
 					isRelative = true
 				}
@@ -185,8 +185,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = -110,
 				posX = 200,
 				text = var_0_0[5]

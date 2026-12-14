@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_181",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "休日の昼下がり、久しぶりにのんびりしようと一人で遊園地にやってきた。",
+			bgName = "star_level_bg_181",
 			bgm = "story-richang-1",
+			say = "休日の昼下がり、久しぶりにのんびりしようと一人で遊園地にやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "そんな中、見慣れない建物に目が止まった。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "入口にぼろぼろの木の看板が立っていて、そこにはこう書かれていた――",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "「白夜ヴィラ――時代を超えた怪談が集まるホラースポット！超スリリング！超怖い！」",
@@ -101,10 +101,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これまで人々は、怪談の本当の怖さをちっともわかってなかった……でも今は違う！",
 			typewriter = {
 				speed = 0.05,
@@ -115,10 +115,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この広大すぎる会場と贅沢すぎる予算、そしてあたしの誰にも負けない怪談センスをフル活用して……",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…と、今まさに絶賛テスト中なんだ♪",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "プリンツ・モーリッツがかなり大げさに話すおかげで、「脱出ゲーム」への興味が沸いてきた。",
@@ -206,10 +206,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "キーヒヒヒ♪指揮官のその目、分かるよ〜♪じゃあ、ついてきて！",
 			typewriter = {
 				speed = 0.05,
@@ -230,28 +230,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_670",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "プリンツ・モーリッツに手を引かれ、建物の中へ連れ込まれた。内装を見る限り小さなクリニックのようだ。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "薄暗い照明の中、彼女は病床を一台をこちらのすぐそばに押してきた。",
@@ -273,10 +273,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "準備できたら、アイマスクして横になって♪",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これから、伝説の白夜ヴィラ病院へご案内するから……",
 			typewriter = {
 				speed = 0.05,
@@ -311,19 +311,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "どこにいるのか全く見当もつかないまま、暗闇の中に放り込まれてしばらく経った気がした。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "theme-hospitalnight-mystic",
+			blackBg = true,
+			say = "どこにいるのか全く見当もつかないまま、暗闇の中に放り込まれてしばらく経った気がした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "ギィッと扉の軋む音に続いて、2つのハイヒールの足音がそれぞれ前後からこちらへ近づいてきた。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_baiye_cg1",
 			mode = 1,
+			bgName = "bg_baiye_cg1",
 			sequence = {
 				{
 					"",
@@ -363,9 +363,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_baiye_cg1",
 			hidePaintObj = true,
 			say = "アイマスクが外され、数秒かけて目の前の光景に目を慣らすと、ようやく周りの様子が見えてきた……",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シュパーブ",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "院長",
 			dir = 1,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "プリマス",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "ナース長",
 			dir = 1,
@@ -412,8 +412,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シュパーブ",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "院長",
 			dir = 1,
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シュパーブ",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "院長",
 			dir = 1,
@@ -440,27 +440,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_baiye_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_baiye_cg2",
 			say = "シュパーブは素早くカーテンを閉めた。そしてスルスルと物音がしばらく響いたのち、カーテンが再び開けられた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "プリマス",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "ナース長",
 			dir = 1,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シュパーブ",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院長",
 			dir = 1,
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シュパーブ",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院長",
 			dir = 1,
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シュパーブ",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院長",
 			dir = 1,
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "プリマス",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "ナース長",
 			dir = 1,
@@ -551,8 +551,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "プリマス",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "ナース長",
 			dir = 1,
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シュパーブ",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院長",
 			dir = 1,
@@ -579,8 +579,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

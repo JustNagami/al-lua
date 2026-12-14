@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_670",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "プリマスの協力で、無事に病室を抜け出した。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "空は暗く、暗い廊下に病室からいくつか微かな光が漏れ出ていた。",
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "ナース長",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はい、みんなシュパーブ院長の「手術」リストに載っている患者さんです",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "プリマスは全ての病室の鍵を開けた。すると病室から慌ただしい足音が聞こえてきた。",
@@ -120,8 +120,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -137,8 +137,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.5,
 					dur = 0.1,
 					number = 3
@@ -154,8 +154,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 3,
 					dur = 0.1,
 					number = 3
@@ -163,12 +163,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_670",
+			soundeffect = "event:/ui/tiji",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/ui/tiji",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "扉が開いた瞬間、病院着のサンタフェが飛び出してきて、そのままこちらの胸に突っ込んできた。",
@@ -241,10 +241,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょっと待って……なんで怖い看護師長も一緒にいるの？！まさか、指揮官はもう改造されてヤツらの仲間にされちゃったの？！",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			portrait = 401110,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
+			actorName = "Z11",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "Z11",
+			hidePaintObj = true,
 			say = "な、何があったんですか……？",
 			typewriter = {
 				speed = 0.05,
@@ -312,8 +312,8 @@ return {
 			bgName = "star_level_bg_670",
 			factiontag = "普通の患者",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "サリー",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "お手伝いが必要でしょうか？",
 			typewriter = {
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "別の病室の患者たちも物音に気づき、おそるおそる顔を出してきた。",
@@ -333,27 +333,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_309",
 			say = "全員で集まり、簡単に情報を交換した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -364,10 +364,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃははは～超ド級のウワサが隠されてる場所を知ってるってモーリッツが言ってたから、テスト参加したんだけど…",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもこんなに怖い場所だったなんて聞いてないよ……！",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わ、わたし、たまたまモーリッツに会ったら、いきなり手伝ってほしいって言われて……",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お願いされたら、わ、わたし断れなくて……そのままアイマスクされて、ここに連れてこられちゃって……",
 			typewriter = {
 				speed = 0.05,
@@ -460,27 +460,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_309",
 			say = "数時間後――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -506,10 +506,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぁあああ……あれ……？今、何時……？",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzzzzz……",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え、えぇっ？！だ、大丈夫ですよ……？",
 			typewriter = {
 				speed = 0.05,
@@ -611,10 +611,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actorName = "皆",
 			say = "出発！",
 			typewriter = {
@@ -631,28 +631,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_670",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官……なんだか、急に雰囲気がこわくなった気がしない……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -673,10 +673,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この廊下、どうしてこんなに長いの……ずっと歩いてるのに全然突き当りが見えない……",
 			typewriter = {
 				speed = 0.05,
@@ -684,8 +684,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "左右からサンタフェとZ11がこちらの腕にしがみつき、プリマスも負けじと後ろから首に抱きついてきた……",
@@ -695,8 +695,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "そのポジションのまま、ゆっくりと廊下を進み続けた。",
@@ -709,10 +709,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前の部屋は……洗面所？",
 			typewriter = {
 				speed = 0.05,
@@ -738,10 +738,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさか……閉じ込められた……！？",
 			typewriter = {
 				speed = 0.05,
@@ -824,8 +824,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "サリーが話し終えると同時に、鐘の音が突然鳴り始め、がらんとした重い音が病院の奥に響き渡った。",
@@ -866,10 +866,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ、そうですよ……！蛇口に触らなければきっと大丈夫！そう考えればそんなに怖くないかも…",
 			typewriter = {
 				speed = 0.05,
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "（――――！）",
@@ -888,8 +888,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "その時、洗面所から轟音のような水の音が聞こえてきた。いつの間にかサリーが真面目に顔を洗っていた。",
@@ -902,10 +902,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きゃああああ！！！何やってるの！？蛇口を開けちゃダメでしょう？！",
 			typewriter = {
 				speed = 0.05,
@@ -929,8 +929,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 2500,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 0
@@ -938,8 +938,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "細長い影",
 			dir = 1,
@@ -952,8 +952,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "言い終わるやいなや、洗面所の窓に巨大な細長い影が現れ、そのまま大きな爪を繰り出しサリーを窓の外へと引きずり出した。",
@@ -966,10 +966,10 @@ return {
 			portrait = 102341,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
+			actorName = "サンタフェ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "サンタフェ",
+			hidePaintObj = true,
 			say = "わあーっ！サリー！",
 			typewriter = {
 				speed = 0.05,
@@ -980,10 +980,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ままま窓の外に化物が！逃げて！",
 			typewriter = {
 				speed = 0.05,
@@ -991,8 +991,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -1000,8 +1000,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "状況を理解するより先に、皆に引っ張られて暗闇の中を走り出していた。",
@@ -1013,28 +1013,28 @@ return {
 		{
 			expression = 10,
 			side = 2,
-			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_670",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "し、指揮官……もう走れない……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1060,10 +1060,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわーん……サリーも連れ去られちゃったし、このままじゃあたしたちも全滅だよ……",
 			typewriter = {
 				speed = 0.05,
@@ -1097,8 +1097,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "他の皆が足を止め、後ろの「化物」をじっと観察し始めた。",
@@ -1108,8 +1108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "細長い影の化物はふらふらと小刻みな足取りで、牛歩でこちらへ迫ってきている。",
@@ -1134,8 +1134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "化物の揺れ幅がますます大きく、今にも倒れそうになり……",
@@ -1145,12 +1145,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_670",
+			soundeffect = "event:/ui/baozha1",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/ui/baozha1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1196,14 +1196,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_670",
 			factiontag = "細長い影？",
 			dir = 1,
-			actorName = "撫順&飛雲&伏波",
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			actor = 501020,
+			actorName = "撫順&飛雲&伏波",
 			hidePaintObj = true,
 			say = "わわわ……！",
 			typewriter = {
@@ -1240,8 +1240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "轟音ととも「化物」が倒れ、そこから3つの小さな影が這い出してきた。",
@@ -1309,8 +1309,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = -2500
@@ -1318,8 +1318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "三人は「化物」のきぐるみを引きずりながら、廊下の先の暗闇へ一目散に消えていった。",

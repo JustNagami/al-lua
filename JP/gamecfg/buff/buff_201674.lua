@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025列克星敦II活动 剧情战2 触发后排弹幕",
 	init_effect = "",
+	name = "2025列克星敦II活动 剧情战2 触发后排弹幕",
+	time = 0,
 	stack = 8,
 	id = 201674,
 	picture = "",

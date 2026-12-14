@@ -4,24 +4,24 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "（ん？ここが宝の島……か？）",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――なんだか様子がおかしい気が……",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――とりあえず周りを見てみよう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

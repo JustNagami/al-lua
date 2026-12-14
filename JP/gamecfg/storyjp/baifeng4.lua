@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_190",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "目当ての香りが無事見つかったため、白鳳は机の上を片付けた。",
+			bgName = "star_level_bg_190",
 			bgm = "story-richang-10",
+			say = "目当ての香りが無事見つかったため、白鳳は机の上を片付けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -99,10 +99,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あのひとときを封じ込めるのですから、白鳳ひとりで完結するわけにはいきませんわ",
 			typewriter = {
 				speed = 0.05,
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "白鳳が隣へ寄り添うように正座し、調合を終えた原料が入っている鉢を、そっとこちらに差し出してきた。",
@@ -163,10 +163,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では、一緒に練り上げましょう",
 			typewriter = {
 				speed = 0.05,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "手ほどきに従って、しっとりと滑らかな団子状の練材をさらに練り合わせていく。",
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "次の瞬間、白鳳の両手が左右から重なり、手の甲をしっかりと包み込んだ。",
@@ -212,10 +212,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様、私に合わせてくださいませ",
 			typewriter = {
 				speed = 0.05,
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "白鳳の手に包まれたまま、彼女と共にこね、押し、丸めていく。",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "時折、白鳳の指先がくすぐったくあるが…練香が徐々に掌の中で形が整っていく。",
@@ -261,10 +261,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もし指揮官様もこの香のように、白鳳がゆっくり、じっくりと味わわせてくださって、その本質に触らせてくださるのでしたら……",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どれほど心惹かれることでしょうねぇ",
 			typewriter = {
 				speed = 0.05,
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "執着にも似たひたむきさを滲ませながら、白鳳は愛おしそうに囁いた。",
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "幾度も捏ねられた練香は、次第に綺麗な球に近づき、まるでお互いの息吹が溶け込んでいるかのように温かみを感じ取れた。",
@@ -324,10 +324,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "練香は、白鳳と指揮官様の体温と記憶を吸い込んでいますわ",
 			typewriter = {
 				speed = 0.05,

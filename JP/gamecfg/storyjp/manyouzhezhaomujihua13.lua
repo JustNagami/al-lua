@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_starsea_core_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "夜が更けゆく中、街の各所へ散ったワンダラーたちは配置につき、こちらの指示と同時に動き出した――",
+			bgName = "bg_starsea_core_1",
 			bgm = "story-antarctica-serious",
+			say = "夜が更けゆく中、街の各所へ散ったワンダラーたちは配置につき、こちらの指示と同時に動き出した――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "けたたましい警報が都市のあちこちで鳴り響く。その一瞬の隙を突き、雲龍と研究所へ潜入した。",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "…零号協議のキーを挿入できる端末はすぐにあった。",
@@ -53,10 +53,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さて……ここからは私がサプライズをあげる番ですね。指揮官～♪",
 			typewriter = {
 				speed = 0.05,
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "突如名寄は一歩踏み出し、自分と雲龍の間に割り込むと、雲龍を突き飛ばした。",
@@ -78,10 +78,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指揮官、危ない――！",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "時すでに遅し。重厚なシャッターが降り、雲龍の叫び声は完全に遮られた。",
@@ -102,28 +102,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_starsea_core_3",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、指揮官の驚いた顔も素敵です～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -134,10 +134,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「一体何を企んでいるのか」……そう考えていますね？",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "答えは至ってシンプル――",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "結末はすでに決まっていましたから～",
 			typewriter = {
 				speed = 0.05,
@@ -189,10 +189,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも、これ以上シナリオ通りに進めたら……物語は終わってしまいます",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_3",
 			hidePaintObj = true,
 			say = "名寄は電気を携えた尻尾で操作パネルを叩き壊した。「成功」の結末に至る道は永遠に断たれた。",
@@ -214,10 +214,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでは困りますよ。まだまだ指揮官と心ゆくまで戯れたいですもの……",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ということで、もう一度最初からやり直そ？♪",
 			typewriter = {
 				speed = 0.05,
@@ -242,10 +242,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうすれば、私たち……ずっと、ずーっと一緒にいられますよ？",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_starsea_core_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ずっとずーっと……",
 			typewriter = {
 				speed = 0.05,
@@ -280,11 +280,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

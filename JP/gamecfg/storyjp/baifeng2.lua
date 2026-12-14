@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_190",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "母港・白鳳の部屋",
+			bgName = "star_level_bg_190",
 			bgm = "story-richang-quiet",
+			say = "母港・白鳳の部屋",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "白鳳に案内され、丁寧に整えられた部屋に入った。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "優しい光が障子に差し込み、室内には互いの息遣いが聞こえるほど静かだった。",
@@ -82,10 +82,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "無防備に足を踏み入れてくださるなんて……ふふ、心が弾んでしまいますわ♪",
 			typewriter = {
 				speed = 0.05,
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "白鳳は火鉢の前に優雅に佇み、こちらへと手を向けた。",
@@ -107,10 +107,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "風雅を留めようとするなら、重桜の流儀に則り、ひとつひとつ丁寧に進めませんと",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "香りを作る前に、まずは「聞香の礼」を執り行っていただきますわ",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まずは外気に染まったその上着を脱いでいただきます",
 			typewriter = {
 				speed = 0.05,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "白鳳はこちらの耳元で囁くと、こちらの上着を脱がせた。",
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "その所作とともに、彼女の纏う仄かな香が一層濃く周囲に漂い始める。",
@@ -210,10 +210,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "背筋を伸ばし、心を無にして、煩悩を悉く外へと置いて出してくださいませ",
 			typewriter = {
 				speed = 0.05,
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "言われた通り姿勢を正すと、白鳳がその隙に背後へと回り込んだ。ひんやりとした手がそっと肩へと置かれ、背筋をなぞるように滑り落ちていく。",
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "優しく導かれ、強張っていた肩と首の力がほぐれていく。",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "白鳳は木桶を持ってきて、そっと座卓の上に置いた。ぬるま湯が入っていて花びらが浮かんでいた。",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "丁寧で落ち着いた所作で、白鳳がそっとこちらの手を取り、ぬるま湯にゆっくりと浸からせた。",
@@ -333,10 +333,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指先にまだ書類と潮風の匂いが残っていますわね",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "白鳳の香りだけが残るよう……隅々まで洗い落して差し上げますわ",
 			typewriter = {
 				speed = 0.05,
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "ぬるま湯の中で、白鳳の指先の感触が鮮明に伝わってくる。",
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "「お清め」が終わり、白鳳が絹の手ぬぐいで丁寧にこちらの手の水気を拭い取った後、なんだか室内の温度が少し上がったように感じた。",
@@ -409,10 +409,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様、目を閉じて……白鳳の呼吸を感じ、合わせてみてくださいませ",
 			typewriter = {
 				speed = 0.05,
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "目を閉じると、白鳳の温度が間近に伝わってくる。艶やかな香りに包まれ、感覚が自然と研ぎ澄まされていった。",
@@ -430,8 +430,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -442,10 +442,10 @@ return {
 			portrait = 307160,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			actorName = "白鳳",
+			hidePaintObj = true,
 			say = "そう……吸って……吐いて……",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			portrait = 307160,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			actorName = "白鳳",
+			hidePaintObj = true,
 			say = "白鳳に任せて、何も考えないようにして",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			portrait = 307160,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			actorName = "白鳳",
+			hidePaintObj = true,
 			say = "呼吸を重ね、己の鼻識を澄ませてくださいませ",
 			typewriter = {
 				speed = 0.05,
@@ -481,20 +481,20 @@ return {
 			}
 		},
 		{
-			actor = 307160,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では、いよいよ佳境へと移らせていただきますわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0

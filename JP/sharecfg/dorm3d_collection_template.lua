@@ -524,14 +524,14 @@ pg.base.dorm3d_collection_template = {}
 
 ;(function()
 	pg.base.dorm3d_collection_template[1] = {
-		text = "dorm3d_sirius_table",
 		name = "電子レンジ",
 		award = 0,
 		time = 0,
-		id = 1,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item5",
 		desc = "シリアスが自ら用意した電子レンジ。長期間使っているのに、使い古された感じが一切なく、何故か見るたびに、新品同様の状態になっている。",
+		text = "dorm3d_sirius_table",
+		id = 1,
+		icon = "3Ddrom_tianlangxing_item5",
 		model = {
 			"fbx/litmap_04/pre_db_electrical01"
 		},
@@ -545,14 +545,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[2] = {
-		text = "dorm3d_sirius_table",
 		name = "コーヒーマシン",
 		award = 0,
 		time = 0,
-		id = 2,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item6",
 		desc = "シリアスが毎朝のコーヒーを用意するのに使うコーヒーマシン。機械には彼女の指が触れた痕跡が残っている。",
+		text = "dorm3d_sirius_table",
+		id = 2,
+		icon = "3Ddrom_tianlangxing_item6",
 		model = {
 			"fbx/litmap_04/pre_db_electrical07"
 		},
@@ -566,14 +566,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[3] = {
-		text = "dorm3d_sirius_table",
 		name = "メリージェーン靴",
 		award = 0,
 		time = 1,
-		id = 3,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item2",
 		desc = "シリアスが普段から愛用しているヒールのメリージェーン。丁寧に手入れされているため、革は柔らかな光を纏っている。",
+		text = "dorm3d_sirius_table",
+		id = 3,
+		icon = "3Ddrom_tianlangxing_item2",
 		model = {
 			"fbx/litmap_01/pre_db_shoe01"
 		},
@@ -587,14 +587,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[4] = {
-		text = "dorm3d_sirius_table",
 		name = "装飾用の壁掛け",
 		award = 0,
 		time = 0,
-		id = 4,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item8",
 		desc = "青いネクタイをつけている茶トラ。滲み出る優雅さには、愛嬌のある間抜けさも混じっている。おそらく部屋の主はこのような可愛らしいものが好きなのだろう。",
+		text = "dorm3d_sirius_table",
+		id = 4,
+		icon = "3Ddrom_tianlangxing_item8",
 		model = {
 			"fbx/litmap_03/pre_db_billboard06d"
 		},
@@ -608,14 +608,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[5] = {
-		text = "dorm3d_sirius_chair",
 		name = "トースター",
 		award = 0,
 		time = 1,
-		id = 5,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item9",
 		desc = "料理初心者に実用的なブレックファスト・マシン。ポチっと押すだけで、温かくて柔らかいトーストが出来上がり。——もちろん、ちゃんと焼き加減の設定ができるようになってから。",
+		text = "dorm3d_sirius_chair",
+		id = 5,
+		icon = "3Ddrom_tianlangxing_item9",
 		model = {
 			"no_bake_prop/pre_db_electrical02"
 		},
@@ -629,14 +629,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[6] = {
-		text = "dorm3d_sirius_chair",
 		name = "ゴミ箱",
 		award = 0,
 		time = 1,
-		id = 6,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item10",
 		desc = "どこにでもある、何の変哲もない、ただのゴミ箱。……。…………。やはりどう見ても、それ以上でもそれ以下でもない、普通のゴミ箱だ。",
+		text = "dorm3d_sirius_chair",
+		id = 6,
+		icon = "3Ddrom_tianlangxing_item10",
 		model = {
 			"no_bake_prop/pre_db_pail01"
 		},
@@ -650,14 +650,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[7] = {
-		text = "dorm3d_sirius_chair",
 		name = "空の額縁",
 		award = 0,
 		time = 0,
-		id = 7,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item17",
 		desc = "まだ写真が入っていない空の額縁。シンプルだが一応柄があり、そこまで地味に見えない。",
+		text = "dorm3d_sirius_chair",
+		id = 7,
+		icon = "3Ddrom_tianlangxing_item17",
 		model = {
 			"fbx/litmap_03/pre_db_billboard02"
 		},
@@ -671,14 +671,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[8] = {
-		text = "dorm3d_sirius_chair",
 		name = "蝶の標本",
 		award = 0,
 		time = 0,
-		id = 8,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item12",
 		desc = "青い翅にある模様は、打ち寄せる波のようでありながら、海を駆け巡るシリアスの、風になびく髪のようでもある。今度暇なときに、シリアスを誘って浜辺の散策に出掛けよう。",
+		text = "dorm3d_sirius_chair",
+		id = 8,
+		icon = "3Ddrom_tianlangxing_item12",
 		model = {
 			"fbx/litmap_03/pre_db_billboard03 (1)"
 		},
@@ -692,14 +692,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[9] = {
-		text = "dorm3d_sirius_chair",
 		name = "フロアランプ",
 		award = 0,
 		time = 0,
-		id = 9,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item15",
 		desc = "ソファの横に置かれたフロアランプ。シリアスの気配りによって電球は目に優しいタイプに。たまにはここで書類仕事をしてみよう。",
+		text = "dorm3d_sirius_chair",
+		id = 9,
+		icon = "3Ddrom_tianlangxing_item15",
 		model = {
 			"fbx/litmap_03/pre_db_chandelier06"
 		},
@@ -713,14 +713,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[10] = {
-		text = "dorm3d_sirius_bed",
 		name = "パンのセット",
 		award = 0,
 		time = 1,
-		id = 10,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item16",
 		desc = "シリアスの手作りと思しきクロワッサンとサンドイッチ。見た目も香りも至って普通だが、シリアスに勧められるまで、こちらからは味見しないでおこう……",
+		text = "dorm3d_sirius_bed",
+		id = 10,
+		icon = "3Ddrom_tianlangxing_item16",
 		model = {
 			"fbx/litmap_04/pre_db_food01b"
 		},
@@ -734,14 +734,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[11] = {
-		text = "dorm3d_sirius_bed",
 		name = "カジュアルな読み物",
 		award = 0,
 		time = 1,
-		id = 11,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item25",
 		desc = "サイドテーブルの上に開かれた一冊の本。どうやらシリアスの最近の愛読書らしい。ざっと数ページめくってみると、あるメイドとその主人の間の禁断の恋を描いている小説のようだった。",
+		text = "dorm3d_sirius_bed",
+		id = 11,
+		icon = "3Ddrom_tianlangxing_item25",
 		model = {
 			"no_bake_prop/pre_db_book01"
 		},
@@ -755,14 +755,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[12] = {
-		text = "dorm3d_sirius_bath",
 		name = "ワイングラス",
 		award = 0,
 		time = 1,
-		id = 12,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item14",
 		desc = "ワイングラス、そして飲料水。シリアスのメイドのご奉仕が如実に伝わっている。「ワイングラスで優雅に水を召し上がる」のはさすがに面倒だ。今度はやはり普通のグラスをいくつか用意させよう。",
+		text = "dorm3d_sirius_bath",
+		id = 12,
+		icon = "3Ddrom_tianlangxing_item14",
 		model = {
 			"no_bake_prop/pre_db_tableware07"
 		},
@@ -776,14 +776,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[13] = {
-		text = "dorm3d_sirius_bath",
 		name = "勇者の剣のレプリカ",
 		award = 0,
 		time = 0,
-		id = 13,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item11",
 		desc = "母港バーチャルリアリティ大冒険で大ヒットしたコラボグッズ。台座には「台所用」と書いてある。なるほど、道理でシリアスが部屋に置いてあるやつと重さがまるで違うわけだ…",
+		text = "dorm3d_sirius_bath",
+		id = 13,
+		icon = "3Ddrom_tianlangxing_item11",
 		model = {
 			"no_bake_prop/pre_db_decoration02"
 		},
@@ -797,14 +797,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[14] = {
-		text = "dorm3d_sirius_bath",
 		name = "生け花の習作・I",
 		award = 0,
 		time = 0,
-		id = 14,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item19",
 		desc = "シリアスの生け花の習作。花は一色のみだがバランスよく配置されている。後で少し広い場所に移動させよう。",
+		text = "dorm3d_sirius_bath",
+		id = 14,
+		icon = "3Ddrom_tianlangxing_item19",
 		model = {
 			"fbx/litmap_04/pre_db_ceram05 (1)"
 		},
@@ -818,14 +818,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[15] = {
-		text = "dorm3d_sirius_bed",
 		name = "枕辺の本",
 		award = 0,
 		time = 1,
-		id = 15,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item20",
 		desc = "ベッドサイドに置かれている本の山。意外なことに料理本ではなく、戦略と奉仕の技術に関する本だらけだ。中にはシリアスの読書ノートも挟まれており、内容からするとこの2つをうまく組み合わせて、より優秀なメイドになれるよう研究に励んでいるようだ。",
+		text = "dorm3d_sirius_bed",
+		id = 15,
+		icon = "3Ddrom_tianlangxing_item20",
 		model = {
 			"fbx/litmap_01/pre_db_book08"
 		},
@@ -839,14 +839,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[16] = {
-		text = "dorm3d_sirius_bed",
 		name = "ドレッサー",
 		award = 0,
 		time = 0,
-		id = 16,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item22",
 		desc = "シリアスがこちらの出迎えに急いでいたせいか、リップのフタを閉めるのを忘れている。閉めておいてあげよう！",
+		text = "dorm3d_sirius_bed",
+		id = 16,
+		icon = "3Ddrom_tianlangxing_item22",
 		model = {
 			"no_bake_prop/pre_db_dressingtablecomponents01"
 		},
@@ -860,14 +860,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[17] = {
-		text = "dorm3d_sirius_bed",
 		name = "ジュエリーボックス",
 		award = 0,
 		time = 0,
-		id = 17,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item18",
 		desc = "高価なロイヤルジュエリー。シリアスが身につけたことは一度もなく、ずっと展示ケースに大切に保管している。",
+		text = "dorm3d_sirius_bed",
+		id = 17,
+		icon = "3Ddrom_tianlangxing_item18",
 		model = {
 			"no_bake_prop/pre_db_jewelrybox01"
 		},
@@ -881,14 +881,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[18] = {
-		text = "dorm3d_sirius_bed",
 		name = "生け花の習作・II",
 		award = 0,
 		time = 0,
-		id = 18,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item26",
 		desc = "質素な黄色いバラ。テーブルの飾りとして明るい雰囲気を与えてくれている。結局シリアスは、どの花が好きなんだろう。",
+		text = "dorm3d_sirius_bed",
+		id = 18,
+		icon = "3Ddrom_tianlangxing_item26",
 		model = {
 			"fbx/litmap_02/pre_db_ceram10_01"
 		},
@@ -902,14 +902,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[19] = {
-		text = "dorm3d_sirius_bed",
 		name = "ミステリー小説",
 		award = 0,
 		time = 1,
-		id = 19,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item28",
 		desc = "まだ開封されていないミステリー小説。どうやらシリアスは最近、このジャンルに興味がないようだ。",
+		text = "dorm3d_sirius_bed",
+		id = 19,
+		icon = "3Ddrom_tianlangxing_item28",
 		model = {
 			"fbx/litmap_02/pre_db_book02"
 		},
@@ -923,14 +923,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[20] = {
-		text = "dorm3d_sirius_bed",
 		name = "柴犬のぬいぐるみ",
 		award = 0,
 		time = 1,
-		id = 20,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item29",
 		desc = "ぬいぐるみのお腹の部分に「明石製・匠の技」と書かれている。シリアス自身も普段から明石の店に通っているようだ。",
+		text = "dorm3d_sirius_bed",
+		id = 20,
+		icon = "3Ddrom_tianlangxing_item29",
 		model = {
 			"fbx/litmap_03/pre_db_toy03"
 		},
@@ -944,14 +944,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[21] = {
-		text = "dorm3d_sirius_bath",
 		name = "夏の思い出",
 		award = 0,
 		time = 0,
-		id = 21,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item30",
 		desc = "先日シリアスと一緒に海で行った時、彼女が使っていた浮き輪。部屋のとても目立った場所に置かれている。メイドだから自ら泳ぎに行きたいと申し出ることも憚られるかもしれないが…今度はこちらから誘ってみよう。",
+		text = "dorm3d_sirius_bath",
+		id = 21,
+		icon = "3Ddrom_tianlangxing_item30",
 		model = {
 			"no_bake_prop/pre_db_toy02"
 		},
@@ -965,14 +965,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[22] = {
-		text = "dorm3d_sirius_bath",
 		name = "予定帳ボックス",
 		award = 0,
 		time = 0,
-		id = 22,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item31",
 		desc = "よくある仕事用の書類収納ボックス。シリアスによると、中のスケジュール帳にはメイドの仕事の予定がびっしりと書き込まれているそうだ。カバーに付けられているタグには半分消えかかった筆跡が見える。――「ご主人様としたい■■■■」後半の文字はほぼ完全に消えている。",
+		text = "dorm3d_sirius_bath",
+		id = 22,
+		icon = "3Ddrom_tianlangxing_item31",
 		model = {
 			"no_bake_prop/pre_db_paperskin01"
 		},
@@ -986,14 +986,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[23] = {
-		text = "dorm3d_sirius_bath",
 		name = "水やりポット",
 		award = 0,
 		time = 0,
-		id = 23,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item27",
 		desc = "部屋の観葉植物や花を元気にするじょうろ。…ではなく、どう見えてもティーポットだ。シリアスは一体どのような経緯でこれで水をやり始めたのだろう？",
+		text = "dorm3d_sirius_bath",
+		id = 23,
+		icon = "3Ddrom_tianlangxing_item27",
 		model = {
 			"no_bake_prop/pre_db_smalltool02"
 		},
@@ -1007,14 +1007,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[24] = {
-		text = "dorm3d_sirius_bed",
 		name = "ナイトライト",
 		award = 0,
 		time = 2,
-		id = 24,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item32",
 		desc = "可愛らしいデザインのナイトライト。夜中に起きた時にうっかり転ばないよう、シリアスが特別に用意したもの。温かい光は彼女の笑顔を思い浮かべさせる。",
+		text = "dorm3d_sirius_bed",
+		id = 24,
+		icon = "3Ddrom_tianlangxing_item32",
 		model = {
 			"no_bake_prop/pre_db_desklamp02"
 		},
@@ -1028,14 +1028,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[25] = {
-		text = "dorm3d_sirius_bed",
 		name = "サングラス",
 		award = 0,
 		time = 2,
-		id = 25,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item33",
 		desc = "シリアスと泳ぎに海辺に行った時、彼女がかけていたサングラス。手の届くところに置かれている。",
+		text = "dorm3d_sirius_bed",
+		id = 25,
+		icon = "3Ddrom_tianlangxing_item33",
 		model = {
 			"no_bake_prop/pre_db_glasses01"
 		},
@@ -1049,14 +1049,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[26] = {
-		text = "dorm3d_sirius_bath",
 		name = "ボディローション",
 		award = 0,
 		time = 2,
-		id = 26,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item34",
 		desc = "シリアスがお風呂上がりに使うボディローション。その淡い香りは時々、部屋の入口にも漂っている。",
+		text = "dorm3d_sirius_bath",
+		id = 26,
+		icon = "3Ddrom_tianlangxing_item34",
 		model = {
 			"no_bake_prop/pre_db_cosmetic15"
 		},
@@ -1070,14 +1070,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[27] = {
-		text = "dorm3d_sirius_bed",
 		name = "アロマ",
 		award = 0,
 		time = 2,
-		id = 27,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item35",
 		desc = "優しい花の香りを漂わせている、シリアスが丁寧に選んだ室内用アロマディフューザー。精神をリラックスさせ、ストレスを和らげる効果があるそうだ。",
+		text = "dorm3d_sirius_bed",
+		id = 27,
+		icon = "3Ddrom_tianlangxing_item35",
 		model = {
 			"no_bake_prop/pre_db_cosmetic14"
 		},
@@ -1091,14 +1091,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[28] = {
-		text = "dorm3d_sirius_chair",
 		name = "白いタオル",
 		award = 0,
 		time = 2,
-		id = 28,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item36",
 		desc = "まだ少し湿った感じが残っている、無造作に置かれた白いタオル。もしかして…シリアスはバスルームから出たばかり…？",
+		text = "dorm3d_sirius_chair",
+		id = 28,
+		icon = "3Ddrom_tianlangxing_item36",
 		model = {
 			"no_bake_prop/pre_db_towel10"
 		},
@@ -1112,14 +1112,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[29] = {
-		text = "dorm3d_sirius_bed",
 		name = "指揮官の心を掴む方法・Ⅱ",
 		award = 0,
 		time = 2,
-		id = 29,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item37",
 		desc = "シリアスがベッドサイドに置いている本。…それにしても、なぜここでこの本を見かけるのだろう。…2作目なんてあったの？",
+		text = "dorm3d_sirius_bed",
+		id = 29,
+		icon = "3Ddrom_tianlangxing_item37",
 		model = {
 			"no_bake_prop/pre_db_book10"
 		},
@@ -1133,14 +1133,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[30] = {
-		text = "dorm3d_sirius_chair",
 		name = "飲みかけミルク",
 		award = 0,
 		time = 2,
-		id = 30,
 		room_id = 1,
-		icon = "3Ddrom_tianlangxing_item38",
 		desc = "テーブルの上に置かれた、まだ半分ほどミルクが残っているグラス。グラスの縁には薄い唇の跡が付いている。",
+		text = "dorm3d_sirius_chair",
+		id = 30,
+		icon = "3Ddrom_tianlangxing_item38",
 		model = {
 			"no_bake_prop/pre_db_drink01"
 		},
@@ -1154,14 +1154,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[31] = {
-		text = "dorm3d_collection_beach",
 		name = "華麗な砂のお城",
 		award = 0,
 		time = 0,
-		id = 31,
 		room_id = 4,
-		icon = "3Ddrom_beach_item1",
 		desc = "日光の下で金色に輝く砂の城は、その細部に至るまで作り手の頑張りが表れている。どれほどの心血を注いだかが想像できる。潮が満ちて壊されないことを願うばかりだ。",
+		text = "dorm3d_collection_beach",
+		id = 31,
+		icon = "3Ddrom_beach_item1",
 		model = {
 			"no_bake_prop/pre_dp_toy05_01"
 		},
@@ -1175,14 +1175,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[32] = {
-		text = "dorm3d_collection_beach",
 		name = "砂遊びセット",
 		award = 0,
 		time = 0,
-		id = 32,
 		room_id = 4,
-		icon = "3Ddrom_beach_item2",
 		desc = "砂浜に落ちていたシャベルとバケツ。つい先ほどまで誰かがここで砂遊びをしていたようだ。今度誰かを誘って砂の彫刻大会をやってるのも良いかもしれない。",
+		text = "dorm3d_collection_beach",
+		id = 32,
+		icon = "3Ddrom_beach_item2",
 		model = {
 			"no_bake_prop/pre_db_smalltool09_01"
 		},
@@ -1196,14 +1196,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[33] = {
-		text = "dorm3d_collection_beach",
 		name = "海風を感じるギター",
 		award = 0,
 		time = 0,
-		id = 33,
 		room_id = 4,
-		icon = "3Ddrom_beach_item3",
 		desc = "持ち主に忘れ去られた木製のギター。ギターの胴体に海風の塩気が残っている。弦を弾くとまるで波の音が和音のように聞こえる。",
+		text = "dorm3d_collection_beach",
+		id = 33,
+		icon = "3Ddrom_beach_item3",
 		model = {
 			"no_bake_prop/pre_guitar02"
 		},
@@ -1217,14 +1217,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[34] = {
-		text = "dorm3d_collection_beach",
 		name = "誰かの飲みかけ",
 		award = 0,
 		time = 0,
-		id = 34,
 		room_id = 4,
-		icon = "3Ddrom_beach_item4",
 		desc = "半分ほど飲み物が残っているグラス。まだ冷たさが残っているようで、外側の水滴がゆっくりと滴り落ちている。誰のものだったにせよ、今はこの砂浜のものになった。",
+		text = "dorm3d_collection_beach",
+		id = 34,
+		icon = "3Ddrom_beach_item4",
 		model = {
 			"no_bake_prop/pre_db_drink06_01"
 		},
@@ -1238,14 +1238,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[35] = {
-		text = "dorm3d_collection_beach",
 		name = "サーフボード",
 		award = 0,
 		time = 0,
-		id = 35,
 		room_id = 4,
-		icon = "3Ddrom_beach_item5",
 		desc = "無造作に置かれた数枚のサーフボード。ボードの擦り傷は波とのぶつかりあった過去を物語っている。今度は誰かを誘ってサーフィンを一緒にやってみるのもいいかもしれない。",
+		text = "dorm3d_collection_beach",
+		id = 35,
+		icon = "3Ddrom_beach_item5",
 		model = {
 			"no_bake_prop/pre_db_sportinggoods04a_01"
 		},
@@ -1259,14 +1259,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[36] = {
-		text = "dorm3d_collection_beach",
 		name = "クーラーボックス",
 		award = 0,
 		time = 0,
-		id = 36,
 		room_id = 4,
-		icon = "3Ddrom_beach_item6",
 		desc = "小さくて可愛らしいクーラーボックス。中には何かのパーティーのためのものなのか、様々な飲み物やおやつがぎっちりと詰め込まれている。それにしても持ち主はどこに行ったのだろう。",
+		text = "dorm3d_collection_beach",
+		id = 36,
+		icon = "3Ddrom_beach_item6",
 		model = {
 			"fbx/litmap06/box/pre_plasticbox01_2"
 		},
@@ -1280,14 +1280,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[37] = {
-		text = "dorm3d_collection_beach",
 		name = "浮き輪",
 		award = 0,
 		time = 0,
-		id = 37,
 		room_id = 4,
-		icon = "3Ddrom_beach_item7",
 		desc = "砂浜に静かに横たわっている明るい黄色と青色の浮き輪。少し古びているが、浮き輪としての機能は全く損なわれていない。",
+		text = "dorm3d_collection_beach",
+		id = 37,
+		icon = "3Ddrom_beach_item7",
 		model = {
 			"no_bake_prop/pre_db_sportinggoods02_01"
 		},
@@ -1301,14 +1301,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[38] = {
-		text = "dorm3d_collection_beach",
 		name = "ゴミ箱",
 		award = 0,
 		time = 0,
-		id = 38,
 		room_id = 4,
-		icon = "3Ddrom_beach_item8",
 		desc = "シンプルなデザインのゴミ箱。ビーチでもゴミを適当に捨ててはならない。青い海だけでなく砂浜も大切に守らないと。",
+		text = "dorm3d_collection_beach",
+		id = 38,
+		icon = "3Ddrom_beach_item8",
 		model = {
 			"no_bake_prop/pre_db_trashcan02"
 		},
@@ -1322,14 +1322,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[39] = {
-		text = "dorm3d_collection_beach",
 		name = "ランタン",
 		award = 0,
 		time = 0,
-		id = 39,
 		room_id = 4,
-		icon = "3Ddrom_beach_item9",
 		desc = "シンプルなデザインのランタン。夜になると灯りがともされ、夜のビーチに温かな光を添えてくれる。まるで人々を幻想的な夜の散歩に誘っているかのようだ。",
+		text = "dorm3d_collection_beach",
+		id = 39,
+		icon = "3Ddrom_beach_item9",
 		model = {
 			"fbx/litmap04/pre_desklamp01"
 		},
@@ -1343,14 +1343,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[51] = {
-		text = "dorm3d_noshiro_chair",
 		name = "花見団子",
 		award = 0,
 		time = 0,
-		id = 51,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item1",
 		desc = "美味しそうなお団子が陶製の小皿に置かれ、\nテーブルクロスの柄と見事に調和している。\n後で彼女と一緒に味わおう。",
+		text = "dorm3d_noshiro_chair",
+		id = 51,
+		icon = "3Ddrom_nengdai_item1",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/table/pre_db_tableware14"
 		},
@@ -1364,14 +1364,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[52] = {
-		text = "dorm3d_noshiro_chair",
 		name = "菱餅",
 		award = 0,
 		time = 0,
-		id = 52,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item2",
 		desc = "草、雪、桃の花\n 健康、純潔、厄除け\n もっちりとした食感の中に、彼女の想いが込められて……",
+		text = "dorm3d_noshiro_chair",
+		id = 52,
+		icon = "3Ddrom_nengdai_item2",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/table/pre_db_tableware15"
 		},
@@ -1385,14 +1385,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[53] = {
-		text = "dorm3d_noshiro_bed",
 		name = "開かれた本",
 		award = 0,
 		time = 1,
-		id = 53,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item3",
 		desc = "重桜伝統の茶道作法について書かれた本。\nページの角は少し古びている。\n能代はよくこの本を読み返しているようで、\n後ろのページには几帳面なメモが残されている。",
+		text = "dorm3d_noshiro_bed",
+		id = 53,
+		icon = "3Ddrom_nengdai_item3",
 		model = {
 			"fbx/litmap_03/day/pre_db_book01"
 		},
@@ -1406,14 +1406,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[54] = {
-		text = "dorm3d_noshiro_bed",
 		name = "寝具",
 		award = 0,
 		time = 0,
-		id = 54,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item4",
 		desc = "きちんと畳まれた寝具。\n角の揃え方が持ち主の真面目さをよく表している。",
+		text = "dorm3d_noshiro_bed",
+		id = 54,
+		icon = "3Ddrom_nengdai_item4",
 		model = {
 			"fbx/litmap_04/pre_db_quilt01"
 		},
@@ -1427,14 +1427,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[55] = {
-		text = "dorm3d_noshiro_bed",
 		name = "制服",
 		award = 0,
 		time = 0,
-		id = 55,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item5",
 		desc = "壁に飾っている制服。\n普段着ているのと寸分違わず、\n能代にとってお気に入りのようだ。",
+		text = "dorm3d_noshiro_bed",
+		id = 55,
+		icon = "3Ddrom_nengdai_item5",
 		model = {
 			"fbx/litmap_03/pre_db_cloth02_01"
 		},
@@ -1448,14 +1448,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[56] = {
-		text = "dorm3d_noshiro_chair",
 		name = "重桜菓子",
 		award = 0,
 		time = 0,
-		id = 56,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item6",
 		desc = "美しく盛り付けられた重桜菓子の詰め合わせ。\n一つ一つが能代の手作り。\n彼女の想いに応えるよう、後でしっかり頂こう！",
+		text = "dorm3d_noshiro_chair",
+		id = 56,
+		icon = "3Ddrom_nengdai_item6",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/table/pre_db_tableware13"
 		},
@@ -1469,14 +1469,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[57] = {
-		text = "dorm3d_noshiro_chair",
 		name = "風鈴",
 		award = 0,
 		time = 0,
-		id = 57,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item7",
 		desc = "窓辺に飾られている風鈴。\nそよ風に揺られて涼やかな音色を奏でている。\n能代曰く、夏の暑さを紛らわす最高の方法の一つだそうだ。",
+		text = "dorm3d_noshiro_chair",
+		id = 57,
+		icon = "3Ddrom_nengdai_item7",
 		model = {
 			"fbx/litmap_03/pre_db_curtain04"
 		},
@@ -1490,14 +1490,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[58] = {
-		text = "dorm3d_noshiro_table",
 		name = "風鈴・II",
 		award = 0,
 		time = 0,
-		id = 58,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item8",
 		desc = "ガラスの風鈴より深みのある音色を奏でる。\n能代が意図的に別々の場所に飾ったのは、\n二つの音色それぞれの風情を出すため。",
+		text = "dorm3d_noshiro_table",
+		id = 58,
+		icon = "3Ddrom_nengdai_item8",
 		model = {
 			"fbx/litmap_03/pre_db_decoration06"
 		},
@@ -1511,14 +1511,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[59] = {
-		text = "dorm3d_noshiro_table",
 		name = "ショッピングバッグ",
 		award = 0,
 		time = 0,
-		id = 59,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item9",
 		desc = "コーヒーショップのロゴが印刷された紙袋。\nただの買い物袋に過ぎないにしても、\n能代はそれを大切にしているようだ。",
+		text = "dorm3d_noshiro_table",
+		id = 59,
+		icon = "3Ddrom_nengdai_item9",
 		model = {
 			"fbx/litmap_03/pre_db_bag01"
 		},
@@ -1532,14 +1532,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[60] = {
-		text = "dorm3d_noshiro_bed",
 		name = "重桜着物",
 		award = 0,
 		time = 0,
-		id = 60,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item10",
 		desc = "金糸の刺繍が施された振袖、\n衣桁に飾っているだけでも上品さが伝わってくる。\n能代のお気に入りの衣装のようで、\n着て外出する時はいつも細心の注意を払っている。",
+		text = "dorm3d_noshiro_bed",
+		id = 60,
+		icon = "3Ddrom_nengdai_item10",
 		model = {
 			"fbx/litmap_03/pre_db_frame06"
 		},
@@ -1553,14 +1553,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[61] = {
-		text = "dorm3d_noshiro_chair",
 		name = "プリザーブドフラワー",
 		award = 0,
 		time = 0,
-		id = 61,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item11",
 		desc = "ガラスドームに保管されているバラ。\n花弁は鮮やかな色合いを保っている。",
+		text = "dorm3d_noshiro_chair",
+		id = 61,
+		icon = "3Ddrom_nengdai_item11",
 		model = {
 			"fbx/litmap_03/day/pre_db_decoration07"
 		},
@@ -1574,14 +1574,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[62] = {
-		text = "dorm3d_noshiro_chair",
 		name = "盆栽",
 		award = 0,
 		time = 0,
-		id = 62,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item12",
 		desc = "小さな松の盆栽。\nシンプルながら趣がある枝ぶり。\n能代は毎日時間をかけて手入れをし、\nこの自然の芸術を最高の状態に保っている。",
+		text = "dorm3d_noshiro_chair",
+		id = 62,
+		icon = "3Ddrom_nengdai_item12",
 		model = {
 			"fbx/litmap_03/pre_db_bonsai03_01"
 		},
@@ -1595,14 +1595,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[63] = {
-		text = "dorm3d_noshiro_chair",
 		name = "水琴窟",
 		award = 0,
 		time = 0,
-		id = 63,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item13",
 		desc = "竹製のししおどしが部屋の隅に佇んでおり、\n竹筒に水が溜まった時、澄んだ音を奏でる。",
+		text = "dorm3d_noshiro_chair",
+		id = 63,
+		icon = "3Ddrom_nengdai_item13",
 		model = {
 			"fbx/litmap_03/pre_db_noshirohostel01_02"
 		},
@@ -1616,14 +1616,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[64] = {
-		text = "dorm3d_noshiro_table",
 		name = "重桜傘",
 		award = 0,
 		time = 0,
-		id = 64,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item14",
 		desc = "畳まれた重桜傘が壁に立て掛けられている。\n能代が外出時によく持ち歩く。\nもちろん、雨の日に限るが。",
+		text = "dorm3d_noshiro_table",
+		id = 64,
+		icon = "3Ddrom_nengdai_item14",
 		model = {
 			"fbx/litmap_03/pre_db_decoration05_01"
 		},
@@ -1637,14 +1637,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[65] = {
-		text = "dorm3d_noshiro_chair",
 		name = "座蒲",
 		award = 0,
 		time = 0,
-		id = 65,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item15",
 		desc = "薄い色の丸い座蒲。\n見た目は硬そうだが、座ると意外と快適。\n執務室にも一つ置いてみようかな……？",
+		text = "dorm3d_noshiro_chair",
+		id = 65,
+		icon = "3Ddrom_nengdai_item15",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/table/pre_db_chair08"
 		},
@@ -1658,14 +1658,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[66] = {
-		text = "dorm3d_noshiro_table",
 		name = "寿司盛り合わせ",
 		award = 0,
 		time = 0,
-		id = 66,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item16",
 		desc = "盛り付けられた寿司…とその他色々。\nバランも繊細に仕上げられており、\n能代の細やかな心遣いが感じ取れる。\nしかしまさか裏巻きまで……\nそこまで伝統に拘っていないのはちょっと意外だ。",
+		text = "dorm3d_noshiro_table",
+		id = 66,
+		icon = "3Ddrom_nengdai_item16",
 		model = {
 			"fbx/no_bake_pay_prop/diningroom/pre_db_tableware12_01"
 		},
@@ -1679,14 +1679,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[67] = {
-		text = "dorm3d_noshiro_chair",
 		name = "桜の小枝",
 		award = 0,
 		time = 0,
-		id = 67,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item17",
 		desc = "テーブルに置かれている桜の小枝。\nピンクの花が枝に寄り添い、\n春の趣を出してくれる。",
+		text = "dorm3d_noshiro_chair",
+		id = 67,
+		icon = "3Ddrom_nengdai_item17",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/table/pre_db_flowers04"
 		},
@@ -1700,14 +1700,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[68] = {
-		text = "dorm3d_noshiro_bed",
 		name = "本の山",
 		award = 0,
 		time = 0,
-		id = 68,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item18",
 		desc = "積み上げられている本。\n茶道以外にも、華道や礼儀作法の本がある。\n挟まれた栞から判断するに、\n能代は新しい生け花の技法を学んでいるようだ。",
+		text = "dorm3d_noshiro_bed",
+		id = 68,
+		icon = "3Ddrom_nengdai_item18",
 		model = {
 			"fbx/litmap_03/pre_db_book04_01"
 		},
@@ -1721,14 +1721,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[70] = {
-		text = "dorm3d_noshiro_bed",
 		name = "やかん",
 		award = 0,
 		time = 0,
-		id = 70,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item19",
 		desc = "普通のやかん。\n能代がよくお茶を淹れる時に使っているもの。\n長く使われているようだが、いい感じに手入れされている。",
+		text = "dorm3d_noshiro_bed",
+		id = 70,
+		icon = "3Ddrom_nengdai_item19",
 		model = {
 			"fbx/litmap_02/pre_db_tableware09"
 		},
@@ -1742,14 +1742,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[72] = {
-		text = "dorm3d_noshiro_bed",
 		name = "掛け軸",
 		award = 0,
 		time = 0,
-		id = 72,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item20",
 		desc = "巻物が書斎の隅に置かれ、\n紐は几帳面に結ばれている。\n広げられてはいないが、\n能代の細やかさが伝わってくる。\n",
+		text = "dorm3d_noshiro_bed",
+		id = 72,
+		icon = "3Ddrom_nengdai_item20",
 		model = {
 			"fbx/litmap_03/pre_db_cupboard08_01"
 		},
@@ -1763,14 +1763,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[71] = {
-		text = "dorm3d_sirius_chair",
 		name = "石灯籠",
 		award = 0,
 		time = 1,
-		id = 71,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item21",
 		desc = "重桜の伝統的な庭園灯籠をモチーフとした石材調のフロアライト。\n落ち着いた雰囲気を醸し出してくれる。",
+		text = "dorm3d_sirius_chair",
+		id = 71,
+		icon = "3Ddrom_nengdai_item21",
 		model = {
 			"fbx/litmap_03/day/pre_db_noshirohostel01_lamp02"
 		},
@@ -1784,14 +1784,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[76] = {
-		text = "dorm3d_noshiro_bed",
 		name = "加湿器",
 		award = 0,
 		time = 2,
-		id = 76,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item24",
 		desc = "白い加湿器が静かに動いており、\n時折かすかな振動音を立てている。\n能代が部屋の隅に置いたおかげで、湿った空気をゆっくりと広げている。\n彼女曰く、肌にいいのだそうだ。",
+		text = "dorm3d_noshiro_bed",
+		id = 76,
+		icon = "3Ddrom_nengdai_item24",
 		model = {
 			"fbx/litmap_03/night/pre_db_electrical08"
 		},
@@ -1805,14 +1805,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[77] = {
-		text = "dorm3d_noshiro_bed",
 		name = "スキンケアオイル",
 		award = 0,
 		time = 2,
-		id = 77,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item25",
 		desc = "ガラス瓶の中のオイルが淡い香りを漂わせている。\n能代によると、椿から抽出されたものだという。\n彼女のお気に入りの一品でもある。",
+		text = "dorm3d_noshiro_bed",
+		id = 77,
+		icon = "3Ddrom_nengdai_item25",
 		model = {
 			"fbx/litmap_03/night/pre_db_cosmetic10"
 		},
@@ -1826,14 +1826,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[78] = {
-		text = "dorm3d_noshiro_bed",
 		name = "香水瓶",
 		award = 0,
 		time = 2,
-		id = 78,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item26",
 		desc = "シンプルなデザインの香水瓶。\nガラスから柔らかな光を反射している。\nよく見ると、以前能代にプレゼントしたものだ。",
+		text = "dorm3d_noshiro_bed",
+		id = 78,
+		icon = "3Ddrom_nengdai_item26",
 		model = {
 			"fbx/litmap_03/night/pre_db_cosmetic01_01/pre_db_cosmetic01c"
 		},
@@ -1847,14 +1847,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[79] = {
-		text = "dorm3d_noshiro_bed",
 		name = "アロマディフューザー",
 		award = 0,
 		time = 2,
-		id = 79,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item27",
 		desc = "ふんわりと香りが広がり、\n繊細な芳香が部屋に満ちている。\n能代からいつも感じる香りだ。",
+		text = "dorm3d_noshiro_bed",
+		id = 79,
+		icon = "3Ddrom_nengdai_item27",
 		model = {
 			"fbx/litmap_04/night/pre_db_cosmetic02a_01"
 		},
@@ -1868,14 +1868,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[74] = {
-		text = "dorm3d_noshiro_bed",
 		name = "行灯",
 		award = 0,
 		time = 2,
-		id = 74,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item23",
 		desc = "角に置かれている四角い木製の行灯。\n灯心からの光が障子紙を通して柔らかさを演出する。\n能代が心を込めて選んだ部屋のインテリアの一つ。",
+		text = "dorm3d_noshiro_bed",
+		id = 74,
+		icon = "3Ddrom_nengdai_item23",
 		model = {
 			"fbx/litmap_03/night/pre_db_chandelier11_on"
 		},
@@ -1889,14 +1889,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[75] = {
-		text = "dorm3d_noshiro_chair",
 		name = "フロアスタンド",
 		award = 0,
 		time = 2,
-		id = 75,
 		room_id = 2,
-		icon = "3Ddrom_nengdai_item22",
 		desc = "柔らかな光を放つシンプルな重桜風フロアスタンド。\nカバーの下には小さな風鈴の飾りが吊り下げられており、\n能代と一緒にここで静かな時間を過ごしている。",
+		text = "dorm3d_noshiro_chair",
+		id = 75,
+		icon = "3Ddrom_nengdai_item22",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/pre_db_chandelier08_on"
 		},
@@ -1910,14 +1910,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[101] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "風船と額縁",
 		award = 0,
 		time = 0,
-		id = 101,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item1",
 		desc = "選ばれた風船に飾られた銀色の額縁。\nアンカレッジはこの組み合わせをとても気に入っているようだ。\nウサギのリボンには、彼女が整理した時についたシワが残っている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 101,
+		icon = "3Ddrom_ankeleiqi_item1",
 		model = {
 			"fbx/litmap_02/pre_db_billboard14"
 		},
@@ -1931,14 +1931,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[102] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "御伽ティーセット",
 		award = 0,
 		time = 0,
-		id = 102,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item2",
 		desc = "ウサギの形のティーポットと小さなティーカップ。\nアンカレッジはいつも大事に使っている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 102,
+		icon = "3Ddrom_ankeleiqi_item2",
 		model = {
 			"fbx/litmap_02/pre_db_ceram11_group01"
 		},
@@ -1952,14 +1952,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[103] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "願いのボード",
 		award = 0,
 		time = 0,
-		id = 103,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item3",
 		desc = "壁に掛けられたチョークボード。\nアンカレッジはよくそこに小さな目標を書き込んでいる。\n時々、可愛らしい落書きの跡も見かける。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 103,
+		icon = "3Ddrom_ankeleiqi_item3",
 		model = {
 			"fbx/litmap_02/pre_db_blackboard01"
 		},
@@ -1973,14 +1973,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[104] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "知識の宝庫",
 		award = 0,
 		time = 0,
-		id = 104,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item4",
 		desc = "本棚にきちんと並べられたおとぎ話の本。\nすべての本はカバーで丁寧に覆われ、\nアンカレッジ独自に分類したラベルも付けられている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 104,
+		icon = "3Ddrom_ankeleiqi_item4",
 		model = {
 			"fbx/litmap_02/pre_db_book15_group01"
 		},
@@ -1994,14 +1994,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[105] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "お城の収納",
 		award = 0,
 		time = 0,
-		id = 105,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item5",
 		desc = "おとぎ話の城をモチーフとした書類用収納。\nアンカレッジはさまざまなノートや大事な書類をそこに保管している。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 105,
+		icon = "3Ddrom_ankeleiqi_item5",
 		model = {
 			"fbx/litmap_02/pre_db_cupboard18"
 		},
@@ -2015,14 +2015,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[106] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "古いピアノ",
 		award = 0,
 		time = 0,
-		id = 106,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item6",
 		desc = "部屋の片隅にあるクラシックピアノ。\nアンカレッジが練習中の楽譜が置かれており、\n譜面には彼女がまじめに付けたメモが残っている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 106,
+		icon = "3Ddrom_ankeleiqi_item6",
 		model = {
 			"fbx/litmap_02/pre_db_musicalInstrument02"
 		},
@@ -2036,14 +2036,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[107] = {
-		text = "dorm3d_Ankeleiqi_entertainmentarea",
 		name = "クレヨン絵",
 		award = 0,
 		time = 0,
-		id = 107,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item7",
 		desc = "机の上に置かれたクレヨン絵。\nアンカレッジの目に映った最も美しい景色が描かれ、\nこの絵の中の人物は⋯指揮官⋯？",
+		text = "dorm3d_Ankeleiqi_entertainmentarea",
+		id = 107,
+		icon = "3Ddrom_ankeleiqi_item7",
 		model = {
 			"fbx/litmap_02/pre_db_paper02_group01"
 		},
@@ -2057,14 +2057,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[108] = {
-		text = "dorm3d_Ankeleiqi_bed",
 		name = "目覚まし時計",
 		award = 0,
 		time = 0,
-		id = 108,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item8",
 		desc = "シンプルなデザインの目覚まし時計。\nアンカレッジはそれをベッドサイドに置き、\n毎日の大切な時間を逃さないよう気をつけている。",
+		text = "dorm3d_Ankeleiqi_bed",
+		id = 108,
+		icon = "3Ddrom_ankeleiqi_item8",
 		model = {
 			"fbx/no_bake_pay_prop/bedroom/pre_db_clock02"
 		},
@@ -2078,14 +2078,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[109] = {
-		text = "dorm3d_Ankeleiqi_bed",
 		name = "おもちゃ箱",
 		award = 0,
 		time = 0,
-		id = 109,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item9",
 		desc = "可愛らしいデザインの収納ボックス。\nアンカレッジは様々な小物をその中に収めている。",
+		text = "dorm3d_Ankeleiqi_bed",
+		id = 109,
+		icon = "3Ddrom_ankeleiqi_item9",
 		model = {
 			"fbx/litmap_02/pre_db_basket04_group01"
 		},
@@ -2099,14 +2099,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[110] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "夏の浮き輪",
 		award = 0,
 		time = 0,
-		id = 110,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item10",
 		desc = "星のシンボルが飾られている浮き輪。\nアンカレッジが選んだ夏の必需品。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 110,
+		icon = "3Ddrom_ankeleiqi_item10",
 		model = {
 			"fbx/litmap_02/pre_db_toy07"
 		},
@@ -2120,14 +2120,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[111] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "初心者の包丁",
 		award = 0,
 		time = 0,
-		id = 111,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item11",
 		desc = "手を切らない特殊な初心者向け包丁。\n最近アンカレッジは野菜を切る動作を真剣に練習していて、\n将来美味しい料理が作れるようになることを夢見ているようだ。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 111,
+		icon = "3Ddrom_ankeleiqi_item11",
 		model = {
 			"fbx/litmap_02/pre_db_kitchenware08_group01"
 		},
@@ -2141,14 +2141,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[112] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "御伽の絵本",
 		award = 0,
 		time = 0,
-		id = 112,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item12",
 		desc = "ハードカバーのおとぎ話の絵本。\nアンカレッジが大切に保管している。\nページに彼女が愛読した形跡が見られる。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 112,
+		icon = "3Ddrom_ankeleiqi_item12",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/pre_db_book11a"
 		},
@@ -2162,14 +2162,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[113] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "モフモフぬい",
 		award = 0,
 		time = 0,
-		id = 113,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item13",
 		desc = "ナイトキャップをかぶっているペンギンのぬいぐるみ。\nアンカレッジはソファの最も目立つ場所に置き、\n小さなペンギンが見守ってくれる中で、良い夢を見られるように願っているようだ。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 113,
+		icon = "3Ddrom_ankeleiqi_item13",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/pre_db_toy06"
 		},
@@ -2183,14 +2183,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[114] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "サボテン",
 		award = 0,
 		time = 0,
-		id = 114,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item14",
 		desc = "可愛らしいサボテン。\n植木鉢には鮮やかな色のものが選ばれ、\n小さくも元気な命に温もりを添えている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 114,
+		icon = "3Ddrom_ankeleiqi_item14",
 		model = {
 			"fbx/litmap_02/pre_db_flowerpot10"
 		},
@@ -2204,14 +2204,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[115] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "キッチンセット",
 		award = 0,
 		time = 0,
-		id = 115,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item15",
 		desc = "おままごと用の調理器具セット。\nアンカレッジはそれを専用の棚に整然と並べている。\nうーん⋯料理は彼女にはまだ少し早いようだ⋯",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 115,
+		icon = "3Ddrom_ankeleiqi_item15",
 		model = {
 			"fbx/litmap_02/pre_db_kitchenware01"
 		},
@@ -2225,14 +2225,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[116] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "シャチチェア",
 		award = 0,
 		time = 0,
-		id = 116,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item16",
 		desc = "シャチをモチーフとしたロッキングチェア。\nアンカレッジのお気に入りの場所の一つ。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 116,
+		icon = "3Ddrom_ankeleiqi_item16",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/pre_db_chair16"
 		},
@@ -2246,14 +2246,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[117] = {
-		text = "dorm3d_Ankeleiqi_bed",
 		name = "物入れ",
 		award = 0,
 		time = 0,
-		id = 117,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item17",
 		desc = "籐で編まれた収納かご。\nアンカレッジは日用品をそこに収納している。",
+		text = "dorm3d_Ankeleiqi_bed",
+		id = 117,
+		icon = "3Ddrom_ankeleiqi_item17",
 		model = {
 			"fbx/litmap_02/pre_db_basket05"
 		},
@@ -2267,14 +2267,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[118] = {
-		text = "dorm3d_Ankeleiqi_bed",
 		name = "クジラぬいぐるみ",
 		award = 0,
 		time = 0,
-		id = 118,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item18",
 		desc = "青いクジラのぬいぐるみ。まんまるな目とフレンドリーな笑顔がチャームポイント。\nこういうぬいぐるみを集めるのが好きなようだ。今度また何個か贈ってあげよう！",
+		text = "dorm3d_Ankeleiqi_bed",
+		id = 118,
+		icon = "3Ddrom_ankeleiqi_item18",
 		model = {
 			"fbx/no_bake_pay_prop/bedroom/pre_db_toy10"
 		},
@@ -2288,14 +2288,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[119] = {
-		text = "dorm3d_Ankeleiqi_entertainmentarea",
 		name = "小さな黒板",
 		award = 0,
 		time = 0,
-		id = 119,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item19",
 		desc = "黒板に子供らしい文字が書かれている。\n1+1=♡\nこれはどういう意味なんだろう⋯？",
+		text = "dorm3d_Ankeleiqi_entertainmentarea",
+		id = 119,
+		icon = "3Ddrom_ankeleiqi_item19",
 		model = {
 			"fbx/no_bake_pay_prop/entertainmentarea/pre_db_blackboard02"
 		},
@@ -2309,14 +2309,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[120] = {
-		text = "dorm3d_Ankeleiqi_entertainmentarea",
 		name = "サイコロクッション",
 		award = 0,
 		time = 0,
-		id = 120,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item20",
 		desc = "サイコロの形をした淡い色のクッション。\nかわいいエイのシンボルがあり、\n柔らかなカラーリングとも違った安らぎをもたらしている。",
+		text = "dorm3d_Ankeleiqi_entertainmentarea",
+		id = 120,
+		icon = "3Ddrom_ankeleiqi_item20",
 		model = {
 			"fbx/no_bake_pay_prop/entertainmentarea/pre_db_toy12"
 		},
@@ -2330,14 +2330,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[121] = {
-		text = "dorm3d_Ankeleiqi_entertainmentarea",
 		name = "思い出の写真",
 		award = 0,
 		time = 0,
-		id = 121,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item21",
 		desc = "ロープネットと木製のクリップで、大切な写真が飾られている。\nそれぞれの格子にはアンカレッジとの愛おしい思い出が詰まっている。",
+		text = "dorm3d_Ankeleiqi_entertainmentarea",
+		id = 121,
+		icon = "3Ddrom_ankeleiqi_item21",
 		model = {
 			"fbx/litmap_02/pre_db_decoration12"
 		},
@@ -2351,14 +2351,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[122] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "傘入れ",
 		award = 0,
 		time = 1,
-		id = 122,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item22",
 		desc = "簡素な造形の傘入れ。\nアンカレッジはきっちりと傘を中に入れ、\n雨に備えている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 122,
+		icon = "3Ddrom_ankeleiqi_item22",
 		model = {
 			"fbx/litmap_02/day/pre_db_decoration11"
 		},
@@ -2372,14 +2372,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[123] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "魔法瓶",
 		award = 0,
 		time = 1,
-		id = 123,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item23",
 		desc = "明るい色の魔法瓶。\nアンカレッジは、寒い日に温かい飲み物を入れて使っている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 123,
+		icon = "3Ddrom_ankeleiqi_item23",
 		model = {
 			"fbx/litmap_02/day/pre_db_tableware26"
 		},
@@ -2393,14 +2393,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[124] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "ステッカー",
 		award = 0,
 		time = 1,
-		id = 124,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item24",
 		desc = "可愛い饅頭と星のステッカー。\nあまり目立たない場所に貼られていて、\n部屋にちょっとした活気を添えている。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 124,
+		icon = "3Ddrom_ankeleiqi_item24",
 		model = {
 			"fbx/litmap_02/day/pre_db_cupboard19_01"
 		},
@@ -2414,14 +2414,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[125] = {
-		text = "dorm3d_Ankeleiqi_bed",
 		name = "ベッドライト",
 		award = 0,
 		time = 2,
-		id = 125,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item25",
 		desc = "精緻な作りのベッドライト。\nアンカレッジは寝る前にいつも柔らかい明るさに調節し、\nその温かな光が心地よい夢を届けてくれる。",
+		text = "dorm3d_Ankeleiqi_bed",
+		id = 125,
+		icon = "3Ddrom_ankeleiqi_item25",
 		model = {
 			"fbx/no_bake_pay_prop/bedroom/pre_db_desklamp03"
 		},
@@ -2435,14 +2435,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[126] = {
-		text = "dorm3d_Ankeleiqi_bed",
 		name = "クジラライト",
 		award = 0,
 		time = 2,
-		id = 126,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item26",
 		desc = "ザトウクジラの形をした天井照明。\nアンカレッジはベッドに横たわる時によくそれを見つめ、\n夢の海底世界にいるかのような雰囲気がある。",
+		text = "dorm3d_Ankeleiqi_bed",
+		id = 126,
+		icon = "3Ddrom_ankeleiqi_item26",
 		model = {
 			"fbx/no_bake/pre_db_anchoragehostel01_lamp01_night"
 		},
@@ -2456,14 +2456,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[127] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "饅頭マグカップ",
 		award = 0,
 		time = 2,
-		id = 127,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item27",
 		desc = "饅頭をモチーフとしたマグカップ。\nアンカレッジにとって最も目立つ場所に置かれており、\n彼女の愛着をはっきりと感じられる。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 127,
+		icon = "3Ddrom_ankeleiqi_item27",
 		model = {
 			"fbx/no_bake_pay_prop/livingroom/pre_db_tableware24"
 		},
@@ -2477,14 +2477,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[128] = {
-		text = "dorm3d_Ankeleiqi_chair",
 		name = "バスタオル",
 		award = 0,
 		time = 2,
-		id = 128,
 		room_id = 3,
-		icon = "3Ddrom_ankeleiqi_item28",
 		desc = "きれいに畳まれたバスタオル。\nタオルをぐるぐると巻きつけたアンカレッジの姿は、\nふわふわとした雲を思わせる。",
+		text = "dorm3d_Ankeleiqi_chair",
+		id = 128,
+		icon = "3Ddrom_ankeleiqi_item28",
 		model = {
 			"fbx/litmap_02/night/pre_db_towel01_group01"
 		},
@@ -2498,14 +2498,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[1101] = {
-		text = "dorm3d_xinzexi_table",
 		name = "キャラメルポップコーン",
 		award = 0,
 		time = 0,
-		id = 1101,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item1",
 		desc = "電子レンジから取り出したばかりのキャラメルポップコーン。\n琥珀色の甘いキャラメルがたっぷりかかっていて、\n彼女が映画を見るときに必携するおやつ。",
+		text = "dorm3d_xinzexi_table",
+		id = 1101,
+		icon = "3Ddrom_xinzexi_item1",
 		model = {
 			"fbx/litmap_01/pre_db_electrical18"
 		},
@@ -2519,14 +2519,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[1102] = {
-		text = "dorm3d_xinzexi_table",
 		name = "ハートエプロン",
 		award = 0,
 		time = 0,
-		id = 1102,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item2",
 		desc = "キッチンの隅に掛けられたエプロン。\n正面にはシンプルながらもポップで可愛いウサギが飾られている。\n料理も掃除も、彼女はいつも元気いっぱいの姿でこなしている。",
+		text = "dorm3d_xinzexi_table",
+		id = 1102,
+		icon = "3Ddrom_xinzexi_item2",
 		model = {
 			"fbx/litmap_01/pre_db_cloth05"
 		},
@@ -2540,14 +2540,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[1103] = {
-		text = "dorm3d_xinzexi_table",
 		name = "ジューサー",
 		award = 0,
 		time = 0,
-		id = 1103,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item3",
 		desc = "パワフルなジューサー。\n毎朝、彼女は色とりどりのフルーツを放り込み、\nあっという間にカラフルでフレッシュなジュースを作り出す。",
+		text = "dorm3d_xinzexi_table",
+		id = 1103,
+		icon = "3Ddrom_xinzexi_item3",
 		model = {
 			"fbx/litmap_01/pre_db_electrical13"
 		},
@@ -2561,14 +2561,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[1104] = {
-		text = "dorm3d_xinzexi_table",
 		name = "いちごのボウル",
 		award = 0,
 		time = 0,
-		id = 1104,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item4",
 		desc = "ボウルの中には、大粒で瑞々しいいちごがたっぷり。\n一粒一粒がキラキラとした雫をまとっている。\n彼女の指先がいちごへと伸び——\nひと口食べるその前に、ときめきをそっと収めておこう。",
+		text = "dorm3d_xinzexi_table",
+		id = 1104,
+		icon = "3Ddrom_xinzexi_item4",
 		model = {
 			"fbx/litmap_01/pre_db_fruit01"
 		},
@@ -2582,14 +2582,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[1105] = {
-		text = "dorm3d_xinzexi_table",
 		name = "レンジフード",
 		award = 0,
 		time = 0,
-		id = 1105,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item5",
 		desc = "キッチンに欠かせないレンジフード。\nあのおなじみのゴォーっという音は、\nニュージャージーが腕をふるっている証拠なのだ！",
+		text = "dorm3d_xinzexi_table",
+		id = 1105,
+		icon = "3Ddrom_xinzexi_item5",
 		model = {
 			"fbx/litmap_01/pre_db_newjerseyhostel01_cupboard01"
 		},
@@ -2603,14 +2603,14 @@ pg.base.dorm3d_collection_template = {}
 		}
 	}
 	pg.base.dorm3d_collection_template[1106] = {
-		text = "dorm3d_xinzexi_table",
 		name = "レモンウォーター",
 		award = 0,
 		time = 0,
-		id = 1106,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item6",
 		desc = "ひんやり爽やかなレモンウォーター入りのピッチャー。\n甘さと酸っぱさがちょうどいいバランスで、\n角砂糖のような優しさがそっと溶け込んでいる。",
+		text = "dorm3d_xinzexi_table",
+		id = 1106,
+		icon = "3Ddrom_xinzexi_item6",
 		model = {
 			"no_bake_pay_prop/kitchen/pre_db_tableware28_group"
 		},
@@ -2626,14 +2626,14 @@ pg.base.dorm3d_collection_template = {}
 end)()
 ;(function()
 	pg.base.dorm3d_collection_template[1107] = {
-		text = "dorm3d_xinzexi_table",
 		name = "デイリージャケット",
 		award = 0,
 		time = 0,
-		id = 1107,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item7",
 		desc = "ニュージャージーの普段着。軽くて上品なジャケット。\nジャケットを脱いで、椅子の背にさっとかける——\nそれこそ彼女のただいまの合図なのだ。",
+		text = "dorm3d_xinzexi_table",
+		id = 1107,
+		icon = "3Ddrom_xinzexi_item7",
 		model = {
 			"fbx/litmap_01/pre_db_cloth06"
 		},
@@ -2647,14 +2647,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1108] = {
-		text = "dorm3d_xinzexi_table",
 		name = "トースター",
 		award = 0,
 		time = 0,
-		id = 1108,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item8",
 		desc = "キュートな柄が入ったトースター。\nスイッチをポンと押せば、きつね色のサクサクトーストがポンと飛び出す。\nジャム、はちみつ、バターをのせれば……\nパーフェクトな朝ごはんのできあがり！",
+		text = "dorm3d_xinzexi_table",
+		id = 1108,
+		icon = "3Ddrom_xinzexi_item8",
 		model = {
 			"fbx/litmap_01/pre_db_electrical10_01"
 		},
@@ -2668,14 +2668,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1109] = {
-		text = "dorm3d_xinzexi_table",
 		name = "ジャングルブリーズ",
 		award = 0,
 		time = 0,
-		id = 1109,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item9",
 		desc = "すっと背を伸ばすサンスベリアの鉢植え。\n部屋の隅で静かに葉を広げ、\n深呼吸するたびに、みずみずしい生命の気配が感じられる。",
+		text = "dorm3d_xinzexi_table",
+		id = 1109,
+		icon = "3Ddrom_xinzexi_item9",
 		model = {
 			"fbx/litmap_01/pre_db_bonsai13"
 		},
@@ -2689,14 +2689,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1110] = {
-		text = "dorm3d_xinzexi_table",
 		name = "りんごタルト",
 		award = 0,
 		time = 0,
-		id = 1110,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item10",
 		desc = "ニュージャージーがティータイム用に用意したりんごタルト。\n「ハニーと一緒に食べる前に、まずは味見しないとね〜」\nそう言いながら、彼女は口元についたアイシングをペロッと舐めた。",
+		text = "dorm3d_xinzexi_table",
+		id = 1110,
+		icon = "3Ddrom_xinzexi_item10",
 		model = {
 			"fbx/litmap_01/pre_db_food16_group"
 		},
@@ -2710,14 +2710,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1111] = {
-		text = "dorm3d_xinzexi_chair",
 		name = "掃除ロボット",
 		award = 0,
 		time = 0,
-		id = 1111,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item11",
 		desc = "部屋をきれいにしてくれる、かわいい掃除ロボット。\nホコリだけじゃなく、日々の暮らしの痕跡もまでもコツコツ集めてくれる。",
+		text = "dorm3d_xinzexi_chair",
+		id = 1111,
+		icon = "3Ddrom_xinzexi_item11",
 		model = {
 			"fbx/litmap_01/pre_db_electrical17"
 		},
@@ -2731,14 +2731,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1112] = {
-		text = "dorm3d_xinzexi_chair",
 		name = "ウルトラHDテレビ",
 		award = 0,
 		time = 0,
-		id = 1112,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item12",
 		desc = "55インチのスクリーンが光れば、\nそれは彼女にとって、どこへでも行けるドア。\n今日はド派手な爆発アクション？\nそれともユニオンの街角での、雨の中のキスシーン？",
+		text = "dorm3d_xinzexi_chair",
+		id = 1112,
+		icon = "3Ddrom_xinzexi_item12",
 		model = {
 			"fbx/litmap_01/pre_db_appliances06"
 		},
@@ -2752,14 +2752,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1113] = {
-		text = "dorm3d_xinzexi_chair",
 		name = "ファッション雑誌",
 		award = 0,
 		time = 0,
-		id = 1113,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item13",
 		desc = "何度も読み返されたような数冊のファッション雑誌が、\nリビングのテーブルの上で重なっている。\nここは彼女の「おしゃれ補給所」。\nインスピレーションはいつだって突然に。",
+		text = "dorm3d_xinzexi_chair",
+		id = 1113,
+		icon = "3Ddrom_xinzexi_item13",
 		model = {
 			"no_bake_pay_prop/livingroom/pre_db_book05_group"
 		},
@@ -2773,14 +2773,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1114] = {
-		text = "dorm3d_xinzexi_chair",
 		name = "ハンドバッグ",
 		award = 0,
 		time = 0,
-		id = 1114,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item14",
 		desc = "無造作に置かれた上品なハンドバッグ。\n中には小物がぎっしり。\n今日もこの子と一緒に、たくさんの場所へ冒険に出かけたみたい。",
+		text = "dorm3d_xinzexi_chair",
+		id = 1114,
+		icon = "3Ddrom_xinzexi_item14",
 		model = {
 			"no_bake_pay_prop/livingroom/pre_db_bag05"
 		},
@@ -2794,14 +2794,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1115] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "アウトドアウェア",
 		award = 0,
 		time = 0,
-		id = 1115,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item15",
 		desc = "屋外スポーツウェア一式。\n元気いっぱいのニュージャージーは、\nすぐにでもハードな有酸素運動に挑む勢いだ！",
+		text = "dorm3d_xinzexi_bed",
+		id = 1115,
+		icon = "3Ddrom_xinzexi_item15",
 		model = {
 			"fbx/litmap_01/pre_db_bag03_group"
 		},
@@ -2815,14 +2815,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1116] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "Big Jプレート",
 		award = 0,
 		time = 0,
-		id = 1116,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item16",
 		desc = "中にはドラゴンがいる！\n無許可での立ち入りは禁止だ！\n「……ん？ハニー、来てくれたの！？さ、早く入って入って〜！」",
+		text = "dorm3d_xinzexi_bed",
+		id = 1116,
+		icon = "3Ddrom_xinzexi_item16",
 		model = {
 			"fbx/litmap_01/pre_db_newjerseyhostel01_billboard01_1"
 		},
@@ -2836,14 +2836,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1117] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "ハンガーラック",
 		award = 0,
 		time = 0,
-		id = 1117,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item17",
 		desc = "デートのための服を選ぶ時、\nどの服も「あたしを選んで！」と訴えかけてくるようだ。\n甘い選択問題は、思ったよりもずっと難しい。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1117,
+		icon = "3Ddrom_xinzexi_item17",
 		model = {
 			"fbx/litmap_01/pre_db_cloth07_group"
 		},
@@ -2857,14 +2857,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1118] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "クリアトートバッグ",
 		award = 0,
 		time = 0,
-		id = 1118,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item18",
 		desc = "コスメやメイクライトが入った透明なトートバッグ。\n彼女の日々の通勤や旅行でのマストアイテムであり、\nいつでもどこでもメイク直しをサポートしてくれる！",
+		text = "dorm3d_xinzexi_bed",
+		id = 1118,
+		icon = "3Ddrom_xinzexi_item18",
 		model = {
 			"fbx/litmap_01/pre_db_bag06"
 		},
@@ -2878,14 +2878,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1119] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "ぴょこぴょこウサ耳",
 		award = 0,
 		time = 0,
-		id = 1119,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item19",
 		desc = "着ける人の気分にあわせて、ぴょこぴょこ動く個性的なウサ耳アクセ。\n彼女のお気に入りアクセサリーのひとつ。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1119,
+		icon = "3Ddrom_xinzexi_item19",
 		model = {
 			"fbx/litmap_01/pre_db_headgear01"
 		},
@@ -2899,14 +2899,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1120] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "エアコン",
 		award = 0,
 		time = 0,
-		id = 1120,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item21",
 		desc = "人類史上、最高の発明のひとつと称される存在。\n室温を快適な温度に整え、\n心と体を癒す最高のくつろぎコーナーを作り出してくれる。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1120,
+		icon = "3Ddrom_xinzexi_item21",
 		model = {
 			"fbx/litmap_01/pre_db_appliances01"
 		},
@@ -2920,14 +2920,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1121] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "空気清浄機",
 		award = 0,
 		time = 0,
-		id = 1121,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item22",
 		desc = "部屋の隅で静かに働く空気清浄機。\nその止まることのない安定した稼働で、\nひとつひとつの深呼吸が、贅沢な時間に変わる。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1121,
+		icon = "3Ddrom_xinzexi_item22",
 		model = {
 			"fbx/litmap_01/pre_db_appliances03"
 		},
@@ -2941,14 +2941,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1122] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "クールドリンク",
 		award = 0,
 		time = 0,
-		id = 1122,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item23",
 		desc = "ひんやりと冷気をまとった2つのアイスとドリンク。\n一人でゆっくり味わっても、\n大切な人と分け合っても——\nその一口一口が、幸せのカタチ。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1122,
+		icon = "3Ddrom_xinzexi_item23",
 		model = {
 			"fbx/litmap_01/pre_db_food03_group"
 		},
@@ -2962,14 +2962,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1123] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "オーディオ機器",
 		award = 0,
 		time = 0,
-		id = 1123,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item24",
 		desc = "スタイリッシュで持ち運びも楽々なスピーカー。\nクラシックからロックまで数々の音楽が内蔵されていて、\nいつでもどこでも、ぴったりなメロディがあなたを待っている。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1123,
+		icon = "3Ddrom_xinzexi_item24",
 		model = {
 			"fbx/litmap_01/pre_db_electrical03"
 		},
@@ -2983,14 +2983,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1124] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "うさぎナイトライト",
 		award = 0,
 		time = 2,
-		id = 1124,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item25",
 		desc = "うさぎモチーフの小さなかわいいらしいナイトライト。\nほのかに青い光を灯しながら、\n暗がりの中でもニュージャージーの足元を優しく照らし、\n夜をそっと導いてくれる。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1124,
+		icon = "3Ddrom_xinzexi_item25",
 		model = {
 			"fbx/litmap_01/night/pre_db_newjerseyhostel01_lamp01a_on"
 		},
@@ -3004,14 +3004,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1125] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "ダンベル",
 		award = 0,
 		time = 0,
-		id = 1125,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item26",
 		desc = "程よい重さのダンベル一組。\n彼女のトレーニングニーズにぴったりのアイテム。\nしたたる汗の一滴一滴に、\n昨日よりちょっと成長した自分の姿が見える。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1125,
+		icon = "3Ddrom_xinzexi_item26",
 		model = {
 			"no_bake_pay_prop/livingroom/pre_db_sportinggoods06_group"
 		},
@@ -3025,14 +3025,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1126] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "カールアイロン",
 		award = 0,
 		time = 0,
-		id = 1126,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item27",
 		desc = "スタイリッシュなデザインのカールアイロン。\nヘアセット時の頼れる相棒。\n……使い終わったら、ちゃんと電源を抜くのを忘れずに！",
+		text = "dorm3d_xinzexi_bed",
+		id = 1126,
+		icon = "3Ddrom_xinzexi_item27",
 		model = {
 			"fbx/litmap_01/pre_db_electrical15"
 		},
@@ -3046,14 +3046,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1127] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "黒ストッキング",
 		award = 0,
 		time = 2,
-		id = 1127,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item28",
 		desc = "彼女の部屋には、行きたい場所を持つストッキングたちがいる。\nこれは今月、彼女がなくした「7足目」のストッキングらしい。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1127,
+		icon = "3Ddrom_xinzexi_item28",
 		model = {
 			"fbx/litmap_01/night/pre_db_sock01"
 		},
@@ -3067,14 +3067,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1128] = {
-		text = "dorm3d_xinzexi_bed",
 		name = "スキンケアセット",
 		award = 0,
 		time = 2,
-		id = 1128,
 		room_id = 11,
-		icon = "3Ddrom_xinzexi_item29",
 		desc = "機能性バツグンのスキンケアアイテム一式。\nニュージャージーの美肌実験場とも言えるセット。\nいろんなアイテムを組み合わせて、\n思いがけないツヤ肌レシピが誕生することも。",
+		text = "dorm3d_xinzexi_bed",
+		id = 1128,
+		icon = "3Ddrom_xinzexi_item29",
 		model = {
 			"fbx/litmap_01/night/pre_db_cosmetic17"
 		},
@@ -3088,14 +3088,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1201] = {
-		text = "dorm3d_dafeng_bed",
 		name = "磁器",
 		award = 0,
 		time = 0,
-		id = 1201,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item1",
 		desc = "繊細で複雑な模様が施された白磁。大切に手入れされ、表面は塵ひとつなく輝いている。",
+		text = "dorm3d_dafeng_bed",
+		id = 1201,
+		icon = "3Ddrom_dafeng_item1",
 		model = {
 			"fbx/litmap_01/pre_db_ceram23"
 		},
@@ -3109,14 +3109,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1202] = {
-		text = "dorm3d_dafeng_bed",
 		name = "下校後の甘い時間",
 		award = 0,
 		time = 2,
-		id = 1202,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item2",
 		desc = "袖章付きの制服にスカート。普段の赤い装束とは違い、たまに見せるこの装いも新鮮だ。",
+		text = "dorm3d_dafeng_bed",
+		id = 1202,
+		icon = "3Ddrom_dafeng_item2",
 		model = {
 			"fbx/litmap_01/night/pre_db_cloth11"
 		},
@@ -3130,14 +3130,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1203] = {
-		text = "dorm3d_dafeng_bed",
 		name = "禁断の宴",
 		award = 0,
 		time = 0,
-		id = 1203,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item3",
 		desc = "優雅な赤いパーティードレス。生地は軽やかで柔らか。大鳳が餐会などの特別な場に出る時に好んで身につける。",
+		text = "dorm3d_dafeng_bed",
+		id = 1203,
+		icon = "3Ddrom_dafeng_item3",
 		model = {
 			"fbx/litmap_01/pre_db_cloth10"
 		},
@@ -3151,14 +3151,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1204] = {
-		text = "dorm3d_dafeng_bed",
 		name = "木製収納箱",
 		award = 0,
 		time = 0,
-		id = 1204,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item4",
 		desc = "大鳳のコレクションがひとつひとつ収められた小さな木箱。中には愛する人との思い出が詰まっている。",
+		text = "dorm3d_dafeng_bed",
+		id = 1204,
+		icon = "3Ddrom_dafeng_item4",
 		model = {
 			"fbx/litmap_01/pre_db_woodbox03"
 		},
@@ -3172,14 +3172,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1205] = {
-		text = "dorm3d_dafeng_bed",
 		name = "ミニ盆栽",
 		award = 0,
 		time = 0,
-		id = 1205,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item5",
 		desc = "葉は艶やかで生き生きとしていて、枝ぶりも整えられた小さな盆栽。手間ひまかけた手入れがうかがえる。",
+		text = "dorm3d_dafeng_bed",
+		id = 1205,
+		icon = "3Ddrom_dafeng_item5",
 		model = {
 			"fbx/litmap_01/pre_db_bonsai20"
 		},
@@ -3193,14 +3193,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1206] = {
-		text = "dorm3d_dafeng_table",
 		name = "鳳凰の髪飾り",
 		award = 0,
 		time = 0,
-		id = 1206,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item6",
 		desc = "化粧台に置かれた鳳凰の髪飾り。普段身につけているものと全く同じで、そのお気に入り具合が分かる。",
+		text = "dorm3d_dafeng_table",
+		id = 1206,
+		icon = "3Ddrom_dafeng_item6",
 		model = {
 			"fbx/litmap_01/pre_db_headgear02"
 		},
@@ -3214,14 +3214,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1207] = {
-		text = "dorm3d_dafeng_table",
 		name = "下駄",
 		award = 0,
 		time = 0,
-		id = 1207,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item7",
 		desc = "底に模様が彫られた伝統的な下駄。たまに履いて外を歩けば、その足音は軽やかに響く。",
+		text = "dorm3d_dafeng_table",
+		id = 1207,
+		icon = "3Ddrom_dafeng_item7",
 		model = {
 			"fbx/litmap_01/pre_db_shoe02"
 		},
@@ -3235,14 +3235,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1208] = {
-		text = "dorm3d_dafeng_bed",
 		name = "大鳳の本",
 		award = 0,
 		time = 0,
-		id = 1208,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item8",
 		desc = "文学からミリタリーまで多彩なジャンルを揃えた本たち。…中には少し変わった内容の本も混じっている模様？",
+		text = "dorm3d_dafeng_bed",
+		id = 1208,
+		icon = "3Ddrom_dafeng_item8",
 		model = {
 			"fbx/litmap_01/pre_db_book19"
 		},
@@ -3256,14 +3256,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1209] = {
-		text = "dorm3d_dafeng_chair",
 		name = "清らかなアロマ",
 		award = 0,
 		time = 2,
-		id = 1209,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item9",
 		desc = "ほのかな花の香りを放つアロマ。大鳳は就寝前につけ、部屋を穏やかな空気で満たすようにしている。",
+		text = "dorm3d_dafeng_chair",
+		id = 1209,
+		icon = "3Ddrom_dafeng_item9",
 		model = {
 			"fbx/litmap_01/night/pre_db_decoration17"
 		},
@@ -3277,14 +3277,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1210] = {
-		text = "dorm3d_dafeng_chair",
 		name = "キャットタワー",
 		award = 0,
 		time = 0,
-		id = 1210,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item10",
 		desc = "可愛いデザインのキャットタワー、頂上にはおもちゃのボールが吊るされている。…大鳳は猫でも飼おうとしているのかな？",
+		text = "dorm3d_dafeng_chair",
+		id = 1210,
+		icon = "3Ddrom_dafeng_item10",
 		model = {
 			"fbx/litmap_01/pre_db_decoration04"
 		},
@@ -3298,14 +3298,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1211] = {
-		text = "dorm3d_dafeng_bed",
 		name = "アロマキャンドル",
 		award = 0,
 		time = 2,
-		id = 1211,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item11",
 		desc = "照明と装飾を兼ねたキャンドル。大鳳はアロマの精油を加えたようで、温かい光で室内を照らすと同時に、ほのかなラベンダーの香りが感じられる。",
+		text = "dorm3d_dafeng_bed",
+		id = 1211,
+		icon = "3Ddrom_dafeng_item11",
 		model = {
 			"fbx/litmap_01/night/pre_db_decoration19"
 		},
@@ -3319,14 +3319,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1212] = {
-		text = "dorm3d_dafeng_chair",
 		name = "新鮮な花",
 		award = 0,
 		time = 0,
-		id = 1212,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item12",
 		desc = "鮮やかな色の花々が窓辺に整然と並べられている。大鳳が毎日手入れしているようで、常に瑞々しさを保っている。",
+		text = "dorm3d_dafeng_chair",
+		id = 1212,
+		icon = "3Ddrom_dafeng_item12",
 		model = {
 			"fbx/litmap_01/pre_db_flowerpot16"
 		},
@@ -3340,14 +3340,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1213] = {
-		text = "dorm3d_dafeng_chair",
 		name = "モノクロキャットボウル",
 		award = 0,
 		time = 0,
-		id = 1213,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item13",
 		desc = "用途を分けるために色分けされた、新品のモノクロの猫用ボウル。",
+		text = "dorm3d_dafeng_chair",
+		id = 1213,
+		icon = "3Ddrom_dafeng_item13",
 		model = {
 			"fbx/litmap_01/pre_db_tableware44"
 		},
@@ -3361,14 +3361,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1214] = {
-		text = "dorm3d_dafeng_table",
 		name = "フルーツ盛り合わせ",
 		award = 0,
 		time = 0,
-		id = 1214,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item14",
 		desc = "テーブルのトレイに乗せられている、フルーツの盛り合わせ。常に新鮮で美味しそうな果物が並び、いつでも来客をおもてなしできるようにしている。",
+		text = "dorm3d_dafeng_table",
+		id = 1214,
+		icon = "3Ddrom_dafeng_item14",
 		model = {
 			"no_bake_pay_prop/kitchen/pre_db_df_kitchen01_0/pre_db_tableware47"
 		},
@@ -3382,14 +3382,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1215] = {
-		text = "dorm3d_dafeng_table",
 		name = "大型冷蔵庫",
 		award = 0,
 		time = 0,
-		id = 1215,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item15",
 		desc = "大型の冷蔵庫。中には果物や野菜、お菓子や飲み物がぎっしり詰まっている。大鳳はよく中身を入れ替え、色んな味覚に対応できるようにしている。",
+		text = "dorm3d_dafeng_table",
+		id = 1215,
+		icon = "3Ddrom_dafeng_item15",
 		model = {
 			"fbx/litmap_01/pre_db_appliances08"
 		},
@@ -3403,14 +3403,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1216] = {
-		text = "dorm3d_dafeng_table",
 		name = "セラミック包丁",
 		award = 0,
 		time = 0,
-		id = 1216,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item16",
 		desc = "高品質なセラミック包丁。使い勝手がよく、彼女の愛情弁当作りに欠かせない愛用品。",
+		text = "dorm3d_dafeng_table",
+		id = 1216,
+		icon = "3Ddrom_dafeng_item16",
 		model = {
 			"no_bake/pre_db_kitchenware25"
 		},
@@ -3424,14 +3424,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1217] = {
-		text = "dorm3d_dafeng_table",
 		name = "やかん",
 		award = 0,
 		time = 0,
-		id = 1217,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item17",
 		desc = "シンプルなやかん。お茶を淹れるためによく使うが、最初の頃はうっかり火傷してしまうこともあったらしい。",
+		text = "dorm3d_dafeng_table",
+		id = 1217,
+		icon = "3Ddrom_dafeng_item17",
 		model = {
 			"fbx/litmap_01/pre_db_kitchenware19"
 		},
@@ -3445,14 +3445,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1218] = {
-		text = "dorm3d_dafeng_chair",
 		name = "手まり",
 		award = 0,
 		time = 2,
-		id = 1218,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item18",
 		desc = "精巧な手まり。長らく飾りとして置かれている。そろそろ遊び方を教えてもらうのもいいかもしれない…",
+		text = "dorm3d_dafeng_chair",
+		id = 1218,
+		icon = "3Ddrom_dafeng_item18",
 		model = {
 			"fbx/litmap_01/night/pre_db_toy15"
 		},
@@ -3466,14 +3466,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1219] = {
-		text = "dorm3d_dafeng_chair",
 		name = "クッション椅子",
 		award = 0,
 		time = 0,
-		id = 1219,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item19",
 		desc = "濃色の丸い座布団。座り心地は良いが高さが低く、畳の上に置くしかないようだ。",
+		text = "dorm3d_dafeng_chair",
+		id = 1219,
+		icon = "3Ddrom_dafeng_item19",
 		model = {
 			"fbx/litmap_01/pre_db_chair28"
 		},
@@ -3487,14 +3487,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1220] = {
-		text = "dorm3d_dafeng_table",
 		name = "マグロ寿司",
 		award = 0,
 		time = 2,
-		id = 1220,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item20",
 		desc = "新鮮なマグロの寿司。愛する人のために用意された特別な一品で、ほかにも盛り合わせがある。",
+		text = "dorm3d_dafeng_table",
+		id = 1220,
+		icon = "3Ddrom_dafeng_item20",
 		model = {
 			"no_bake_pay_prop/kitchen/pre_db_df_kitchen01_0/pre_db_food22"
 		},
@@ -3508,14 +3508,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1221] = {
-		text = "dorm3d_dafeng_table",
 		name = "愛情弁当",
 		award = 0,
 		time = 2,
-		id = 1221,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item21",
 		desc = "9つの仕切りにおかずが詰められた豪華な重箱。種類豊富で栄養バランスも抜群、一度食べれば忘れられない味。",
+		text = "dorm3d_dafeng_table",
+		id = 1221,
+		icon = "3Ddrom_dafeng_item21",
 		model = {
 			"no_bake_pay_prop/kitchen/pre_db_df_kitchen01_0/pre_db_food23"
 		},
@@ -3529,14 +3529,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1222] = {
-		text = "dorm3d_dafeng_table",
 		name = "木製収納",
 		award = 0,
 		time = 0,
-		id = 1222,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item22",
 		desc = "玄関に置かれている木製の小さな収納棚。中には彼女のものが整然と並んでいる。",
+		text = "dorm3d_dafeng_table",
+		id = 1222,
+		icon = "3Ddrom_dafeng_item22",
 		model = {
 			"fbx/litmap_01/pre_db_cupboard29"
 		},
@@ -3550,14 +3550,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1223] = {
-		text = "dorm3d_dafeng_table",
 		name = "キッチンツールセット",
 		award = 0,
 		time = 0,
-		id = 1223,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item23",
 		desc = "フライパンやお玉、へらなどを揃えた精巧なキッチンツールセット。どれも清潔に壁に掛けられている。",
+		text = "dorm3d_dafeng_table",
+		id = 1223,
+		icon = "3Ddrom_dafeng_item23",
 		model = {
 			"fbx/litmap_01/pre_db_kitchenware21"
 		},
@@ -3571,14 +3571,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1224] = {
-		text = "dorm3d_dafeng_bed",
 		name = "和扇",
 		award = 0,
 		time = 0,
-		id = 1224,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item24",
 		desc = "赤い伝統的な重桜扇。面に描かれている雁と白い桜は、大鳳自身があしらったものだという。",
+		text = "dorm3d_dafeng_bed",
+		id = 1224,
+		icon = "3Ddrom_dafeng_item24",
 		model = {
 			"fbx/litmap_01/pre_db_decoration16b"
 		},
@@ -3592,14 +3592,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1225] = {
-		text = "dorm3d_dafeng_bed",
 		name = "書道机",
 		award = 0,
 		time = 0,
-		id = 1225,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item25",
 		desc = "シンプルな書道机。机上には宣紙が置かれ、時折ここで書や絵をたしなむ。",
+		text = "dorm3d_dafeng_bed",
+		id = 1225,
+		icon = "3Ddrom_dafeng_item25",
 		model = {
 			"fbx/litmap_01/pre_db_table19"
 		},
@@ -3613,14 +3613,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1226] = {
-		text = "dorm3d_dafeng_chair",
 		name = "装飾花",
 		award = 0,
 		time = 0,
-		id = 1226,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item26",
 		desc = "淡い色合いの装飾花。バランス良く整えられ、毎日丁寧に手入れされている。",
+		text = "dorm3d_dafeng_chair",
+		id = 1226,
+		icon = "3Ddrom_dafeng_item26",
 		model = {
 			"fbx/litmap_01/pre_db_flowerpot19"
 		},
@@ -3634,14 +3634,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1227] = {
-		text = "dorm3d_dafeng_table",
 		name = "レンジフード",
 		award = 0,
 		time = 0,
-		id = 1227,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item27",
 		desc = "コンロ上に設置されたレンジフード。実用的かつ高性能で、稼働音も静か。",
+		text = "dorm3d_dafeng_table",
+		id = 1227,
+		icon = "3Ddrom_dafeng_item27",
 		model = {
 			"fbx/litmap_01/pre_db_dafeng01_rangehood01"
 		},
@@ -3655,14 +3655,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1228] = {
-		text = "dorm3d_dafeng_chair",
 		name = "扇形フレーム",
 		award = 0,
 		time = 0,
-		id = 1228,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item28",
 		desc = "装飾用の扇形フレーム。目を引く場所に飾られ、一瞬で視線を奪う。",
+		text = "dorm3d_dafeng_chair",
+		id = 1228,
+		icon = "3Ddrom_dafeng_item28",
 		model = {
 			"no_bake_pay_prop/entertainment/pre_db_df_entertainment_01_0/pre_db_billboard27"
 		},
@@ -3676,14 +3676,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1229] = {
-		text = "dorm3d_dafeng_chair",
 		name = "猫の掛け絵",
 		award = 0,
 		time = 0,
-		id = 1229,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item29",
 		desc = "目立つ場所に飾られていて、可愛らしい猫が描かれた掛け絵。生き生きとした筆致で、描き手の猫好きがよく分かる。",
+		text = "dorm3d_dafeng_chair",
+		id = 1229,
+		icon = "3Ddrom_dafeng_item29",
 		model = {
 			"fbx/litmap_01/pre_db_wallscrolls03"
 		},
@@ -3697,14 +3697,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1230] = {
-		text = "dorm3d_dafeng_table",
 		name = "精巧な磁器",
 		award = 0,
 		time = 0,
-		id = 1230,
 		room_id = 12,
-		icon = "3Ddrom_dafeng_item30",
 		desc = "種類豊富な精巧な磁器。複雑な模様が施され、滑らかな手触りに思わず触れたくなる。",
+		text = "dorm3d_dafeng_table",
+		id = 1230,
+		icon = "3Ddrom_dafeng_item30",
 		model = {
 			"fbx/litmap_01/pre_db_ceram18"
 		},
@@ -3718,14 +3718,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1601] = {
-		text = "dorm3d_collection_cafe",
 		name = "看板メニュー",
 		award = 0,
 		time = 0,
-		id = 1601,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item1",
 		desc = "多彩なドリンクメニューで、カフェの特色が一目瞭然。\nオリジナリティ溢れる心が込められた一杯は、独特な好みでも満足できる。",
+		text = "dorm3d_collection_cafe",
+		id = 1601,
+		icon = "3Ddrom_cafe_item1",
 		model = {
 			"fbx/litmap_03/pre_db_billboard16_2"
 		},
@@ -3735,14 +3735,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1602] = {
-		text = "dorm3d_collection_cafe",
 		name = "案内ボード",
 		award = 0,
 		time = 0,
-		id = 1602,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item2",
 		desc = "便利なシンボルが、カフェの温かい片隅へと案内してくれる。第一印象の演出は大事。",
+		text = "dorm3d_collection_cafe",
+		id = 1602,
+		icon = "3Ddrom_cafe_item2",
 		model = {
 			"fbx/litmap_03/pre_db_billboard13"
 		},
@@ -3752,14 +3752,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1603] = {
-		text = "dorm3d_collection_cafe",
 		name = "暖色キャンドル",
 		award = 0,
 		time = 0,
-		id = 1603,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item3",
 		desc = "柔らかく優しい光で、心温まるロマンチックな雰囲気をもつ。カフェタイムに「ほっと」なフィーリング。",
+		text = "dorm3d_collection_cafe",
+		id = 1603,
+		icon = "3Ddrom_cafe_item3",
 		model = {
 			"fbx/litmap_03/pre_db_desklamp06_1"
 		},
@@ -3769,14 +3769,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1604] = {
-		text = "dorm3d_collection_cafe",
 		name = "レジカウンター",
 		award = 0,
 		time = 0,
-		id = 1604,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item4",
 		desc = "モニターはタッチパネル仕様で、シンプルながら機能的なデザイン。注文も会計もスピーディー。",
+		text = "dorm3d_collection_cafe",
+		id = 1604,
+		icon = "3Ddrom_cafe_item4",
 		model = {
 			"fbx/litmap_03/pre_db_electrical19"
 		},
@@ -3786,14 +3786,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1605] = {
-		text = "dorm3d_collection_cafe",
 		name = "幾何学ボトル",
 		award = 0,
 		time = 0,
-		id = 1605,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item5",
 		desc = "一本一本に匠の心が込められたボトル。見た目も実用性も、コーヒータイムをより上品に演出してくれる。",
+		text = "dorm3d_collection_cafe",
+		id = 1605,
+		icon = "3Ddrom_cafe_item5",
 		model = {
 			"fbx/litmap_03/pre_db_drink03_1"
 		},
@@ -3803,14 +3803,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1606] = {
-		text = "dorm3d_collection_cafe",
 		name = "チョコドーナツ",
 		award = 0,
 		time = 0,
-		id = 1606,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item6",
 		desc = "サクサクもちもちのドーナツ。美味しい定番スイーツ。\n一口ごとに後を引く美味しさで、味覚に最高の喜びを与えてくれる。",
+		text = "dorm3d_collection_cafe",
+		id = 1606,
+		icon = "3Ddrom_cafe_item6",
 		model = {
 			"fbx/litmap_03/pre_db_food07"
 		},
@@ -3820,14 +3820,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1607] = {
-		text = "dorm3d_collection_cafe",
 		name = "カクテルセット",
 		award = 0,
 		time = 0,
-		id = 1607,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item7",
 		desc = "プロの道具で作られたカクテルは、ナイトタイムを彩らせる。",
+		text = "dorm3d_collection_cafe",
+		id = 1607,
+		icon = "3Ddrom_cafe_item7",
 		model = {
 			"fbx/litmap_03/pre_db_frame23_group"
 		},
@@ -3837,14 +3837,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1608] = {
-		text = "dorm3d_collection_cafe",
 		name = "ナプキン",
 		award = 0,
 		time = 0,
-		id = 1608,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item8",
 		desc = "やわらかなナプキンで、いつでもニーズに答えてくれる。",
+		text = "dorm3d_collection_cafe",
+		id = 1608,
+		icon = "3Ddrom_cafe_item8",
 		model = {
 			"fbx/litmap_03/pre_db_tableware30_4"
 		},
@@ -3854,14 +3854,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1609] = {
-		text = "dorm3d_collection_cafe",
 		name = "マスコット彫刻",
 		award = 0,
 		time = 0,
-		id = 1609,
 		room_id = 16,
-		icon = "3Ddrom_cafe_item9",
 		desc = "カフェのマスコットの彫刻。",
+		text = "dorm3d_collection_cafe",
+		id = 1609,
+		icon = "3Ddrom_cafe_item9",
 		model = {
 			"fbx/litmap_03/pre_db_publiccafe01_statue01"
 		},
@@ -3871,14 +3871,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1401] = {
-		text = "dorm3d_aijier_chair",
 		name = "レトロ蓄音機",
 		award = 0,
 		time = 0,
-		id = 1401,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item1",
 		desc = "精巧なレトロ蓄音機。そのクリアな音質はクラシックレコードの再生に最適。",
+		text = "dorm3d_aijier_chair",
+		id = 1401,
+		icon = "3Ddrom_aijier_item1",
 		model = {
 			"fbx/litmap_01/pre_db_decoration25"
 		},
@@ -3892,14 +3892,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1402] = {
-		text = "dorm3d_aijier_chair",
 		name = "古典的な燭台",
 		award = 0,
 		time = 2,
-		id = 1402,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item2",
 		desc = "精巧にデザインされた三本立てキャンドルスタンド。真鍮色の台座に三本の長いキャンドルが立っており、温かく柔らかな光を放っている。",
+		text = "dorm3d_aijier_chair",
+		id = 1402,
+		icon = "3Ddrom_aijier_item2",
 		model = {
 			"fbx/litmap_01/night/pre_db_decoration26_on"
 		},
@@ -3913,14 +3913,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1403] = {
-		text = "dorm3d_aijier_table",
 		name = "レコードコレクション",
 		award = 0,
 		time = 0,
-		id = 1403,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item3",
 		desc = "厳選されたレコードコレクション。ジャケットデザインは秀逸でジャンルも多彩。蓄音機で再生するのにピッタリだ。",
+		text = "dorm3d_aijier_table",
+		id = 1403,
+		icon = "3Ddrom_aijier_item3",
 		model = {
 			"fbx/litmap_05/pre_db_decoration28"
 		},
@@ -3934,14 +3934,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1404] = {
-		text = "dorm3d_aijier_table",
 		name = "ツインベル目覚まし",
 		award = 0,
 		time = 0,
-		id = 1404,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item4",
 		desc = "ベッドサイドにある目覚まし時計。澄んだ音色が夢まですり抜け、深い眠りから目を覚ましてくれる。",
+		text = "dorm3d_aijier_table",
+		id = 1404,
+		icon = "3Ddrom_aijier_item4",
 		model = {
 			"fbx/litmap_05/pre_db_clock04"
 		},
@@ -3955,14 +3955,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1405] = {
-		text = "dorm3d_aijier_chair",
 		name = "カッパーグラス",
 		award = 0,
 		time = 2,
-		id = 1405,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item5",
 		desc = "優雅な銅製グラス。美しい曲線的なシルエットを持ち、赤ワインやリキュールなどを味わう際によく使われる。",
+		text = "dorm3d_aijier_chair",
+		id = 1405,
+		icon = "3Ddrom_aijier_item5",
 		model = {
 			"fbx/litmap_01/night/pre_db_decoration23"
 		},
@@ -3976,14 +3976,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1406] = {
-		text = "dorm3d_aijier_chair",
 		name = "ティーカップ",
 		award = 0,
 		time = 0,
-		id = 1406,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item6",
 		desc = "陶磁器のティーカップ。シンプルながらも精緻なデザインで、ソーサーと一緒にティータイムを至福の時間に変えてくれる。",
+		text = "dorm3d_aijier_chair",
+		id = 1406,
+		icon = "3Ddrom_aijier_item6",
 		model = {
 			"no_bake_pay_prop/livingroom/pre_db_aijier_living01_0/pre_db_ceram28_group02/pre_db_ceram28a"
 		},
@@ -3997,14 +3997,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1407] = {
-		text = "dorm3d_aijier_chair",
 		name = "壁掛け額縁",
 		award = 0,
 		time = 0,
-		id = 1407,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item7",
 		desc = "額縁に飾られている絵。数々の古典的な芸術作品が、室内に芸術的な雰囲気を添えている。",
+		text = "dorm3d_aijier_chair",
+		id = 1407,
+		icon = "3Ddrom_aijier_item7",
 		model = {
 			"fbx/litmap_01/pre_db_billboard_group"
 		},
@@ -4018,14 +4018,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1408] = {
-		text = "dorm3d_aijier_bed",
 		name = "木製クローゼット",
 		award = 0,
 		time = 0,
-		id = 1408,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item8",
 		desc = "広々とした木製クローゼット。その表面には模様が施され、内部も十分なスペースを備えており、様々な衣類が収納されている。",
+		text = "dorm3d_aijier_bed",
+		id = 1408,
+		icon = "3Ddrom_aijier_item8",
 		model = {
 			"fbx/litmap_01/pre_db_cupboard38"
 		},
@@ -4039,14 +4039,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1409] = {
-		text = "dorm3d_aijier_bed",
 		name = "手鏡",
 		award = 0,
 		time = 0,
-		id = 1409,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item9",
 		desc = "綺麗な模様が彫刻された手鏡。表面は滑らかで光沢があり、毎日の身支度をより便利で優雅なものにしてくれる。",
+		text = "dorm3d_aijier_bed",
+		id = 1409,
+		icon = "3Ddrom_aijier_item9",
 		model = {
 			"no_bake_pay_prop/entertainment/pre_db_aje_entertainment01_0/pre_db_mirror05"
 		},
@@ -4060,14 +4060,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1410] = {
-		text = "dorm3d_aijier_chair",
 		name = "装飾画A",
 		award = 0,
 		time = 0,
-		id = 1410,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item10",
 		desc = "精巧な装飾画。油絵の技法で描かれた風景がリアルに表現され、画家の卓越した技量が感じられる。",
+		text = "dorm3d_aijier_chair",
+		id = 1410,
+		icon = "3Ddrom_aijier_item10",
 		model = {
 			"fbx/litmap_01/pre_db_billboard32"
 		},
@@ -4081,14 +4081,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1411] = {
-		text = "dorm3d_aijier_chair",
 		name = "装飾画B",
 		award = 0,
 		time = 0,
-		id = 1411,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item11",
 		desc = "精巧な装飾画。油絵の技法で描かれた風景がリアルに表現され、画家の卓越した技量が感じられる。",
+		text = "dorm3d_aijier_chair",
+		id = 1411,
+		icon = "3Ddrom_aijier_item11",
 		model = {
 			"fbx/litmap_01/pre_db_billboard31"
 		},
@@ -4102,14 +4102,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1412] = {
-		text = "dorm3d_aijier_bed",
 		name = "ジュエリーケース",
 		award = 0,
 		time = 1,
-		id = 1412,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item12",
 		desc = "精緻なデザインのジュエリーケース。内部のスペースは間仕切りが施されており、エーギルの様々なジュエリーを収納している。",
+		text = "dorm3d_aijier_bed",
+		id = 1412,
+		icon = "3Ddrom_aijier_item12",
 		model = {
 			"no_bake_pay_prop/entertainment/pre_db_aje_entertainment01_0/pre_db_jewelrybox02"
 		},
@@ -4123,14 +4123,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1413] = {
-		text = "dorm3d_aijier_table",
 		name = "トランクケース",
 		award = 0,
 		time = 0,
-		id = 1413,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item13",
 		desc = "実用的なトランクケース。柔らかくも耐久性のある素材で、容量も大きい。普段の外出や日帰り旅行などでよく使われている。",
+		text = "dorm3d_aijier_table",
+		id = 1413,
+		icon = "3Ddrom_aijier_item13",
 		model = {
 			"fbx/litmap_03/pre_db_bag08"
 		},
@@ -4144,14 +4144,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1414] = {
-		text = "dorm3d_aijier_table",
 		name = "小型キャビネット",
 		award = 0,
 		time = 0,
-		id = 1414,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item14",
 		desc = "小型のキャビネット。内部には引き出しと仕切りが設けられ、本や書類などが収納されている。",
+		text = "dorm3d_aijier_table",
+		id = 1414,
+		icon = "3Ddrom_aijier_item14",
 		model = {
 			"fbx/litmap_05/pre_db_cupboard39"
 		},
@@ -4165,14 +4165,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1415] = {
-		text = "dorm3d_aijier_chair",
 		name = "壁炉",
 		award = 0,
 		time = 0,
-		id = 1415,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item15",
 		desc = "大理石で作られた黒の暖炉。滑らかでひんやりとしているさわり心地。いつでも火を着けられるように薪も用意されている。",
+		text = "dorm3d_aijier_chair",
+		id = 1415,
+		icon = "3Ddrom_aijier_item15",
 		model = {
 			"fbx/litmap_01/pre_db_fireplace02"
 		},
@@ -4186,14 +4186,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1416] = {
-		text = "dorm3d_aijier_chair",
 		name = "フロアランプ",
 		award = 0,
 		time = 0,
-		id = 1416,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item16",
 		desc = "高さのあるフロアランプ。透光性のあるシェードから柔らかな光が外へと広がっている。",
+		text = "dorm3d_aijier_chair",
+		id = 1416,
+		icon = "3Ddrom_aijier_item16",
 		model = {
 			"fbx/litmap_01/day/pre_db_floorlamp04_2"
 		},
@@ -4207,14 +4207,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1417] = {
-		text = "dorm3d_aijier_bed",
 		name = "生花",
 		award = 0,
 		time = 0,
-		id = 1417,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item17",
 		desc = "丹精込めて作られた生花の花束。赤と白のバラがぎっしりと飾られており、清々しい花の香りが漂っている。",
+		text = "dorm3d_aijier_bed",
+		id = 1417,
+		icon = "3Ddrom_aijier_item17",
 		model = {
 			"fbx/litmap_01/pre_db_flowers17"
 		},
@@ -4228,14 +4228,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1418] = {
-		text = "dorm3d_aijier_chair",
 		name = "装飾花",
 		award = 0,
 		time = 0,
-		id = 1418,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item18",
 		desc = "くすんだ色合いをしている装飾花。珍しい種類であるため、特殊な品物の装飾に用いられるようだ。",
+		text = "dorm3d_aijier_chair",
+		id = 1418,
+		icon = "3Ddrom_aijier_item18",
 		model = {
 			"fbx/litmap_01/pre_db_flowers18"
 		},
@@ -4249,14 +4249,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1419] = {
-		text = "dorm3d_aijier_bed",
 		name = "アロマキャンドル",
 		award = 0,
 		time = 2,
-		id = 1419,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item19",
 		desc = "照明と装飾の両方を兼ね備えたキャンドル。温かく柔らかな明かりと清々しい香りを放っている。",
+		text = "dorm3d_aijier_bed",
+		id = 1419,
+		icon = "3Ddrom_aijier_item19",
 		model = {
 			"fbx/litmap_01/night/pre_db_decoration24_on"
 		},
@@ -4270,14 +4270,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1420] = {
-		text = "dorm3d_aijier_bed",
 		name = "スクエアキャビネット",
 		award = 0,
 		time = 0,
-		id = 1420,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item20",
 		desc = "二段式の木製キャビネット。表面に模様が施されており、内部には彼女の様々な小物が収納されている。",
+		text = "dorm3d_aijier_bed",
+		id = 1420,
+		icon = "3Ddrom_aijier_item20",
 		model = {
 			"fbx/litmap_01/pre_db_cupboard37"
 		},
@@ -4291,14 +4291,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1421] = {
-		text = "dorm3d_aijier_table",
 		name = "ウォールランプ",
 		award = 0,
 		time = 0,
-		id = 1421,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item21",
 		desc = "シンプルなウォールランプ。部屋の照明として用いられ、空間に温もりを添えている。",
+		text = "dorm3d_aijier_table",
+		id = 1421,
+		icon = "3Ddrom_aijier_item21",
 		model = {
 			"fbx/litmap_05/pre_db_aijier_lamp01_7"
 		},
@@ -4312,14 +4312,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1422] = {
-		text = "dorm3d_aijier_bed",
 		name = "化粧品セット",
 		award = 0,
 		time = 1,
-		id = 1422,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item22",
 		desc = "化粧品セット。見た目は上品で、品質も中々、彼女の普段使いの定番品となっている。",
+		text = "dorm3d_aijier_bed",
+		id = 1422,
+		icon = "3Ddrom_aijier_item22",
 		model = {
 			"no_bake_pay_prop/entertainment/pre_db_aje_entertainment01_0/pre_db_cosmetic19"
 		},
@@ -4333,14 +4333,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1423] = {
-		text = "dorm3d_aijier_bed",
 		name = "雑誌？",
 		award = 0,
 		time = 0,
-		id = 1423,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item23",
 		desc = "美しく装丁された一冊の本。暇な時に読むそうで、聞いた話では何かの雑誌らしい？",
+		text = "dorm3d_aijier_bed",
+		id = 1423,
+		icon = "3Ddrom_aijier_item23",
 		model = {
 			"fbx/litmap_01/book_group"
 		},
@@ -4354,14 +4354,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1424] = {
-		text = "dorm3d_aijier_table",
 		name = "油絵",
 		award = 0,
 		time = 0,
-		id = 1424,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item24",
 		desc = "名匠による精巧な油絵。彼女が特に好きな作品の一つでもある。",
+		text = "dorm3d_aijier_table",
+		id = 1424,
+		icon = "3Ddrom_aijier_item24",
 		model = {
 			"fbx/litmap_05/pre_db_billboard29a"
 		},
@@ -4375,14 +4375,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[1425] = {
-		text = "dorm3d_aijier_chair",
 		name = "金のトロフィー",
 		award = 0,
 		time = 0,
-		id = 1425,
 		room_id = 14,
-		icon = "3Ddrom_aijier_item25",
 		desc = "何らかの功績で授与された金色のトロフィー。無作為に置かれているため、あまり大事にされていないようだ。",
+		text = "dorm3d_aijier_chair",
+		id = 1425,
+		icon = "3Ddrom_aijier_item25",
 		model = {
 			"fbx/litmap_01/pre_db_decoration21"
 		},
@@ -4396,14 +4396,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2101] = {
-		text = "dorm3d_naximofu_chair",
 		name = "ロケットモデル",
 		award = 0,
 		time = 0,
-		id = 2101,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item1",
 		desc = "精巧なロケットのミニチュアモデル。部屋にSF風な雰囲気を添えてくれる",
+		text = "dorm3d_naximofu_chair",
+		id = 2101,
+		icon = "3Ddrom_naximofu_item1",
 		model = {
 			"fbx/litmap_03/day/pre_db_decoration32"
 		},
@@ -4417,14 +4417,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2102] = {
-		text = "dorm3d_naximofu_chair",
 		name = "丸みのある陶磁器",
 		award = 0,
 		time = 0,
-		id = 2102,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item2",
 		desc = "オレンジと黄色の丸みのある陶磁器。釉薬は滑らかで色鮮やか、並べると互いを引き立てる",
+		text = "dorm3d_naximofu_chair",
+		id = 2102,
+		icon = "3Ddrom_naximofu_item2",
 		model = {
 			"fbx/litmap_03/day/pre_db_ceram29"
 		},
@@ -4438,14 +4438,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2103] = {
-		text = "dorm3d_naximofu_chair",
 		name = "ガラスの酒瓶",
 		award = 0,
 		time = 2,
-		id = 2103,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item3",
 		desc = "ガラスの酒瓶。シンプルでシャープな瓶の中には「命の水」が見える",
+		text = "dorm3d_naximofu_chair",
+		id = 2103,
+		icon = "3Ddrom_naximofu_item3",
 		model = {
 			"fbx/litmap_03/night/pre_db_drink18"
 		},
@@ -4459,14 +4459,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2104] = {
-		text = "dorm3d_naximofu_chair",
 		name = "レトロテレビ",
 		award = 0,
 		time = 0,
-		id = 2104,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item4",
 		desc = "どっしりとしたレトロテレビ。ノブやボタンが揃っていて、どこかノスタルジックな雰囲気がある",
+		text = "dorm3d_naximofu_chair",
+		id = 2104,
+		icon = "3Ddrom_naximofu_item4",
 		model = {
 			"fbx/litmap_03/day/pre_db_electrical25"
 		},
@@ -4480,14 +4480,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2105] = {
-		text = "dorm3d_naximofu_bed",
 		name = "柔らかタオル",
 		award = 0,
 		time = 2,
-		id = 2105,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item5",
 		desc = "肌触りが優しいバスタオル。吸水性に優れた仕様",
+		text = "dorm3d_naximofu_bed",
+		id = 2105,
+		icon = "3Ddrom_naximofu_item5",
 		model = {
 			"fbx/litmap_03/night/pre_db_towel02_01"
 		},
@@ -4501,14 +4501,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2106] = {
-		text = "dorm3d_naximofu_bed",
 		name = "二段キャビネット",
 		award = 0,
 		time = 0,
-		id = 2106,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item6",
 		desc = "シンプルで実用的な二段キャビネット。扉の開閉がスムーズで、日用品の収納にぴったり",
+		text = "dorm3d_naximofu_bed",
+		id = 2106,
+		icon = "3Ddrom_naximofu_item6",
 		model = {
 			"fbx/litmap_03/day/pre_db_cupboard42"
 		},
@@ -4522,14 +4522,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2107] = {
-		text = "dorm3d_naximofu_bed",
 		name = "ネコ耳ボールチェア",
 		award = 0,
 		time = 0,
-		id = 2107,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item7",
 		desc = "クッションが詰まったボールチェアにネコ耳のデコレーション。座り心地がよくて、どこかキュートな雰囲気",
+		text = "dorm3d_naximofu_bed",
+		id = 2107,
+		icon = "3Ddrom_naximofu_item7",
 		model = {
 			"fbx/litmap_03/day/pre_db_chair30"
 		},
@@ -4543,14 +4543,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2108] = {
-		text = "dorm3d_naximofu_bed",
 		name = "レコード盤",
 		award = 0,
 		time = 0,
-		id = 2108,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item8",
 		desc = "クラシックなレコード盤。表面のグルーヴがくっきりしていて、プレーヤーにセットすると心地よいメロディーが流れ出す",
+		text = "dorm3d_naximofu_bed",
+		id = 2108,
+		icon = "3Ddrom_naximofu_item8",
 		model = {
 			"fbx/litmap_03/day/pre_db_decoration30"
 		},
@@ -4564,14 +4564,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2109] = {
-		text = "dorm3d_naximofu_bed",
 		name = "ぶら下がりポンポン",
 		award = 0,
 		time = 0,
-		id = 2109,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item9",
 		desc = "紐でぶら下がった小さなポンポン。軽く触れるだけで揺れ動き、愛らしくてストレス解消にもなる",
+		text = "dorm3d_naximofu_bed",
+		id = 2109,
+		icon = "3Ddrom_naximofu_item9",
 		model = {
 			"fbx/litmap_03/day/pre_db_toy18_7"
 		},
@@ -4585,14 +4585,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2110] = {
-		text = "dorm3d_naximofu_bed",
 		name = "ティッシュボックス",
 		award = 0,
 		time = 0,
-		id = 2110,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item10",
 		desc = "かわいいネコの形のティッシュボックス。ティッシュを取る動作も楽しくなる",
+		text = "dorm3d_naximofu_bed",
+		id = 2110,
+		icon = "3Ddrom_naximofu_item10",
 		model = {
 			"fbx/litmap_03/day/pre_db_plasticbox03"
 		},
@@ -4606,14 +4606,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2111] = {
-		text = "dorm3d_naximofu_chair",
 		name = "オレンジライト",
 		award = 0,
 		time = 0,
-		id = 2111,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item11",
 		desc = "暖かいオレンジ色のシェードに包まれた丸型の壁面ライト。点灯すると光が柔らかく広がり、部屋に温もりを添えてくれる",
+		text = "dorm3d_naximofu_chair",
+		id = 2111,
+		icon = "3Ddrom_naximofu_item11",
 		model = {
 			"fbx/litmap_03/day/pre_db_walllamp02"
 		},
@@ -4627,14 +4627,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2112] = {
-		text = "dorm3d_naximofu_bed",
 		name = "観葉植物盆栽Ⅰ",
 		award = 0,
 		time = 0,
-		id = 2112,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item12",
 		desc = "クラシックな陶磁器の鉢に茂った観葉植物。青々とした葉が部屋に自然の活気をもたらす",
+		text = "dorm3d_naximofu_bed",
+		id = 2112,
+		icon = "3Ddrom_naximofu_item12",
 		model = {
 			"fbx/litmap_03/day/pre_db_flowerpot26_1"
 		},
@@ -4648,14 +4648,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2113] = {
-		text = "dorm3d_naximofu_chair",
 		name = "段ボール爪とぎ",
 		award = 0,
 		time = 0,
-		id = 2113,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item13",
 		desc = "段ボール素材の爪とぎ。表面には使い込まれた浅い爪跡がある",
+		text = "dorm3d_naximofu_chair",
+		id = 2113,
+		icon = "3Ddrom_naximofu_item13",
 		model = {
 			"fbx/litmap_03/day/pre_db_toy17_1"
 		},
@@ -4669,14 +4669,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2114] = {
-		text = "dorm3d_naximofu_chair",
 		name = "天吊りテレビ",
 		award = 0,
 		time = 0,
-		id = 2114,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item14",
 		desc = "天井に吊るされたテレビ。仰向けで見られるので、楽な姿勢で快適に過ごせる",
+		text = "dorm3d_naximofu_chair",
+		id = 2114,
+		icon = "3Ddrom_naximofu_item14",
 		model = {
 			"fbx/litmap_03/day/pre_db_electrical27"
 		},
@@ -4692,14 +4692,14 @@ end)()
 end)()
 ;(function()
 	pg.base.dorm3d_collection_template[2115] = {
-		text = "dorm3d_naximofu_chair",
 		name = "本の山",
 		award = 0,
 		time = 0,
-		id = 2115,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item15",
 		desc = "無造作に積まれた本の山。最近の読書の足跡が刻まれている",
+		text = "dorm3d_naximofu_chair",
+		id = 2115,
+		icon = "3Ddrom_naximofu_item15",
 		model = {
 			"fbx/litmap_03/day/pre_db_book30_1"
 		},
@@ -4713,14 +4713,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2116] = {
-		text = "dorm3d_naximofu_chair",
 		name = "ネコ用食器セット",
 		award = 0,
 		time = 0,
-		id = 2116,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item16",
 		desc = "清潔で実用的な、陶磁器の小さなお碗。エサ用と水用が並べて置かれている",
+		text = "dorm3d_naximofu_chair",
+		id = 2116,
+		icon = "3Ddrom_naximofu_item16",
 		model = {
 			"fbx/litmap_03/day/pre_db_tableware55"
 		},
@@ -4734,14 +4734,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2117] = {
-		text = "dorm3d_naximofu_bed",
 		name = "暖色デスクランプ",
 		award = 0,
 		time = 2,
-		id = 2117,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item17",
 		desc = "コンパクトなデスクランプ。安定した柔らかな光でデスクの一角を照らす",
+		text = "dorm3d_naximofu_bed",
+		id = 2117,
+		icon = "3Ddrom_naximofu_item17",
 		model = {
 			"fbx/litmap_03/night/pre_db_desklamp07_on"
 		},
@@ -4755,14 +4755,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2118] = {
-		text = "dorm3d_naximofu_bed",
 		name = "テクノロジックライト",
 		award = 0,
 		time = 2,
-		id = 2118,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item18",
 		desc = "ペンダント型のデザインの照明。広がる光が下の空間をくまなく照らしてくれる",
+		text = "dorm3d_naximofu_bed",
+		id = 2118,
+		icon = "3Ddrom_naximofu_item18",
 		model = {
 			"fbx/litmap_03/night/pre_db_chandelier28_on"
 		},
@@ -4776,14 +4776,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2119] = {
-		text = "dorm3d_naximofu_chair",
 		name = "低型キャビネット",
 		award = 0,
 		time = 0,
-		id = 2119,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item19",
 		desc = "ロープロファイルの収納キャビネット。リビングの日用品を収納できる",
+		text = "dorm3d_naximofu_chair",
+		id = 2119,
+		icon = "3Ddrom_naximofu_item19",
 		model = {
 			"fbx/litmap_03/day/pre_db_cupboard40"
 		},
@@ -4797,14 +4797,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2120] = {
-		text = "dorm3d_naximofu_chair",
 		name = "エレベーターボタン",
 		award = 0,
 		time = 0,
-		id = 2120,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item20",
 		desc = "ぽつんと置かれているエレベーターのボタン。思わず押してみたくなる",
+		text = "dorm3d_naximofu_chair",
+		id = 2120,
+		icon = "3Ddrom_naximofu_item20",
 		model = {
 			"fbx/litmap_03/day/pre_db_naximofu_button01"
 		},
@@ -4818,14 +4818,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2121] = {
-		text = "dorm3d_naximofu_chair",
 		name = "テーブル&スツール",
 		award = 0,
 		time = 0,
-		id = 2121,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item21",
 		desc = "丸テーブルと丸スツール。ちょうどいい高さで、午後のひとときにぴったりな組み合わせ",
+		text = "dorm3d_naximofu_chair",
+		id = 2121,
+		icon = "3Ddrom_naximofu_item21",
 		model = {
 			"fbx/litmap_03/day/pre_db_naximofu_table02_01"
 		},
@@ -4839,14 +4839,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2122] = {
-		text = "dorm3d_naximofu_bed",
 		name = "角型スピーカー",
 		award = 0,
 		time = 0,
-		id = 2122,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item22",
 		desc = "ワイヤレス接続対応の角型スピーカー。いつでも好きな音楽を再生できる",
+		text = "dorm3d_naximofu_bed",
+		id = 2122,
+		icon = "3Ddrom_naximofu_item22",
 		model = {
 			"fbx/litmap_03/day/pre_db_electrical21_01"
 		},
@@ -4860,14 +4860,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2123] = {
-		text = "dorm3d_naximofu_chair",
 		name = "観葉植物盆栽Ⅱ",
 		award = 0,
 		time = 0,
-		id = 2123,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item23",
 		desc = "クラシックな陶磁器の鉢に茂った観葉植物。青々とした葉が部屋に自然の活気をもたらす",
+		text = "dorm3d_naximofu_chair",
+		id = 2123,
+		icon = "3Ddrom_naximofu_item23",
 		model = {
 			"fbx/litmap_03/day/pre_db_flowerpot26"
 		},
@@ -4881,14 +4881,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2124] = {
-		text = "dorm3d_naximofu_bed",
 		name = "レコードプレーヤー",
 		award = 0,
 		time = 0,
-		id = 2124,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item24",
 		desc = "前衛的なデザインのスタンド型レコードプレーヤー。現代的でありながら、温かみのある音色を出す",
+		text = "dorm3d_naximofu_bed",
+		id = 2124,
+		icon = "3Ddrom_naximofu_item24",
 		model = {
 			"fbx/litmap_03/day/pre_db_decoration31"
 		},
@@ -4902,14 +4902,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2125] = {
-		text = "dorm3d_naximofu_chair",
 		name = "ふかふかネコベッド",
 		award = 0,
 		time = 0,
-		id = 2125,
 		room_id = 21,
-		icon = "3Ddrom_naximofu_item25",
 		desc = "クッションが敷き詰められている丸型のネコベッド。入ったら出たくなくなる",
+		text = "dorm3d_naximofu_chair",
+		id = 2125,
+		icon = "3Ddrom_naximofu_item25",
 		model = {
 			"fbx/litmap_03/day/pre_db_bed06_1"
 		},
@@ -4923,14 +4923,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2201] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "憩いのテーブルセット",
 		award = 0,
 		time = 0,
-		id = 2201,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item1",
 		desc = "小ぶりなテーブルとスツールのセット。ひと休みしたり、静かに語り合ったりするのにぴったり",
+		text = "dorm3d_yuanchou_bed",
+		id = 2201,
+		icon = "3Ddrom_yuanchou_item1",
 		model = {
 			"fbx/litmap_01/pre_db_table23a"
 		},
@@ -4944,14 +4944,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2202] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "花咲くフラワーベース",
 		award = 0,
 		time = 0,
-		id = 2202,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item2",
 		desc = "陶製の器に活けられた花と葉が幾重にも広がり、室内に鮮やかな彩りを添えている",
+		text = "dorm3d_yuanchou_bed",
+		id = 2202,
+		icon = "3Ddrom_yuanchou_item2",
 		model = {
 			"fbx/litmap_01/pre_db_flowers17_01"
 		},
@@ -4965,14 +4965,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2203] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "ペデスタルプレート",
 		award = 0,
 		time = 0,
-		id = 2203,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item3",
 		desc = "金色の模様が施されたペデスタルプレート。飾りとして置くだけでも、空間に華美な雰囲気を添えてくれる",
+		text = "dorm3d_yuanchou_chair",
+		id = 2203,
+		icon = "3Ddrom_yuanchou_item3",
 		model = {
 			"fbx/litmap_01/pre_db_tableware58"
 		},
@@ -4986,14 +4986,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2204] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "宵闇のデスクランプ",
 		award = 0,
 		time = 2,
-		id = 2204,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item4",
 		desc = "繊細な装飾を施したデスクランプ。照明としてだけでなく、部屋の一角を彩るインテリアにも",
+		text = "dorm3d_yuanchou_bed",
+		id = 2204,
+		icon = "3Ddrom_yuanchou_item4",
 		model = {
 			"fbx/litmap_01/night/pre_db_desklamp12_on"
 		},
@@ -5007,14 +5007,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2205] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "建築風景画",
 		award = 0,
 		time = 0,
-		id = 2205,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item5",
 		desc = "美しく額装された、建物が描かれた風景画。眺めていると、どこか遠い場所へ思いを馳せたくなる",
+		text = "dorm3d_yuanchou_chair",
+		id = 2205,
+		icon = "3Ddrom_yuanchou_item5",
 		model = {
 			"fbx/litmap_01/pre_db_billboard38_02"
 		},
@@ -5028,14 +5028,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2206] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "キャンドルスタンド",
 		award = 0,
 		time = 0,
-		id = 2206,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item6",
 		desc = "シンプルなシルエットのキャンドルスタンド。蝋燭が灯す小さな炎を穏やかで厳かなものに引き立てる",
+		text = "dorm3d_yuanchou_chair",
+		id = 2206,
+		icon = "3Ddrom_yuanchou_item6",
 		model = {
 			"fbx/litmap_01/pre_db_decoration26_01_on"
 		},
@@ -5049,14 +5049,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2207] = {
-		text = "dorm3d_yuanchou_table",
 		name = "静謐のファウンテン",
 		award = 0,
 		time = 0,
-		id = 2207,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item7",
 		desc = "浅く広がる水景が静けさをたたえ、辺りの空気まで涼しく感じられる",
+		text = "dorm3d_yuanchou_table",
+		id = 2207,
+		icon = "3Ddrom_yuanchou_item7",
 		model = {
 			"no_bake_pay_prop/chamber/pre_db_yuanchou01_chamber02_0"
 		},
@@ -5070,14 +5070,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2208] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "廊下のコンソールキャビネット",
 		award = 0,
 		time = 0,
-		id = 2208,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item8",
 		desc = "収納とディスプレイを兼ねたコンソールキャビネット。廊下の片隅をすっきりと整えながら、暮らしに温もりを添える",
+		text = "dorm3d_yuanchou_bed",
+		id = 2208,
+		icon = "3Ddrom_yuanchou_item8",
 		model = {
 			"fbx/litmap_01/pre_db_cupboard49"
 		},
@@ -5091,14 +5091,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2209] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "対の陶器飾り",
 		award = 0,
 		time = 0,
-		id = 2209,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item9",
 		desc = "寄り添うように並ぶ大小二つの陶器。素朴な見た目の中にどこか味わい深い趣をにじませている",
+		text = "dorm3d_yuanchou_chair",
+		id = 2209,
+		icon = "3Ddrom_yuanchou_item9",
 		model = {
 			"fbx/litmap_01/pre_db_decoration39"
 		},
@@ -5112,14 +5112,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2210] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "クッションベンチ",
 		award = 0,
 		time = 0,
-		id = 2210,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item10",
 		desc = "柔らかなクッションが敷かれている、ちょっとした憩いに便利なベンチ",
+		text = "dorm3d_yuanchou_chair",
+		id = 2210,
+		icon = "3Ddrom_yuanchou_item10",
 		model = {
 			"fbx/litmap_01/pre_db_chair39a_01"
 		},
@@ -5133,14 +5133,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2211] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "ハイスツール",
 		award = 0,
 		time = 0,
-		id = 2211,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item11",
 		desc = "細身で軽やかな印象のハイスツール。展示台として使えば、上に置いたオブジェクトも自然と注目の的になるだろう",
+		text = "dorm3d_yuanchou_bed",
+		id = 2211,
+		icon = "3Ddrom_yuanchou_item11",
 		model = {
 			"fbx/litmap_01/pre_db_frame31_1"
 		},
@@ -5154,14 +5154,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2212] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "重厚なベンチ",
 		award = 0,
 		time = 0,
-		id = 2212,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item12",
 		desc = "どっしりとしたシルエットのベンチ。落ち着いた佇まいが、確かな安らぎをもたらしてくれる",
+		text = "dorm3d_yuanchou_bed",
+		id = 2212,
+		icon = "3Ddrom_yuanchou_item12",
 		model = {
 			"fbx/litmap_01/pre_db_chair39"
 		},
@@ -5175,14 +5175,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2213] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "饅頭の彫像",
 		award = 0,
 		time = 0,
-		id = 2213,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item13",
 		desc = "台座つきの饅頭像。ひときわ目を引く姿がほっこりするような親近感を与える",
+		text = "dorm3d_yuanchou_chair",
+		id = 2213,
+		icon = "3Ddrom_yuanchou_item13",
 		model = {
 			"fbx/litmap_01/pre_db_yuanchou_sculptures01"
 		},
@@ -5196,14 +5196,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2214] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "暖炉付きマントルピース",
 		award = 0,
 		time = 0,
-		id = 2214,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item14",
 		desc = "暖かさを提供するだけでなく、さまざまなオブジェクトを飾る場所にもなる。実用性に優れた、部屋の中心的存在",
+		text = "dorm3d_yuanchou_chair",
+		id = 2214,
+		icon = "3Ddrom_yuanchou_item14",
 		model = {
 			"fbx/litmap_01/pre_db_fireplace04"
 		},
@@ -5217,14 +5217,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2215] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "白磁の花瓶",
 		award = 0,
 		time = 0,
-		id = 2215,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item15",
 		desc = "大小二つの白い花瓶。統一感の中にほどよい変化を生み出している",
+		text = "dorm3d_yuanchou_bed",
+		id = 2215,
+		icon = "3Ddrom_yuanchou_item15",
 		model = {
 			"fbx/litmap_01/pre_db_ceram30a"
 		},
@@ -5238,14 +5238,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2216] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "ガラス扉のキャビネット",
 		award = 0,
 		time = 0,
-		id = 2216,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item16",
 		desc = "4枚のガラス扉を備えたディスプレイキャビネット。重厚な木の質感の中に軽やかさと抜け感をあしらった",
+		text = "dorm3d_yuanchou_bed",
+		id = 2216,
+		icon = "3Ddrom_yuanchou_item16",
 		model = {
 			"fbx/litmap_01/pre_db_cupboard50"
 		},
@@ -5259,14 +5259,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2217] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "廊下のローボード",
 		award = 0,
 		time = 0,
-		id = 2217,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item17",
 		desc = "廊下の壁沿いに置かれている、定番の木製ローボード。控えめだが安心できる存在感で、日々の品々の収納を担ってくれる",
+		text = "dorm3d_yuanchou_chair",
+		id = 2217,
+		icon = "3Ddrom_yuanchou_item17",
 		model = {
 			"fbx/litmap_01/pre_db_table27"
 		},
@@ -5280,14 +5280,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2218] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "金色の細口ポット",
 		award = 0,
 		time = 0,
-		id = 2218,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item18",
 		desc = "すらりと伸びている首が特徴の、華やかな金属製の壺。端正で気品ある存在感を放っている",
+		text = "dorm3d_yuanchou_chair",
+		id = 2218,
+		icon = "3Ddrom_yuanchou_item18",
 		model = {
 			"fbx/litmap_01/pre_db_decoration22_1"
 		},
@@ -5301,14 +5301,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2219] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "浅型コンポート",
 		award = 0,
 		time = 0,
-		id = 2219,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item19",
 		desc = "実用性と芸術性を兼ね備えた浅型のコンポート皿。飲み物やスイーツを入れるとまた違う趣を感じさせる",
+		text = "dorm3d_yuanchou_bed",
+		id = 2219,
+		icon = "3Ddrom_yuanchou_item19",
 		model = {
 			"fbx/litmap_01/pre_db_decoration37b"
 		},
@@ -5322,14 +5322,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2220] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "ラウンドアート",
 		award = 0,
 		time = 0,
-		id = 2220,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item20",
 		desc = "丸みを帯びたフレームが絵を柔らかく包み、切り取られた世界をより優雅に演出する。壁に飾ると雰囲気を和ませてくれる",
+		text = "dorm3d_yuanchou_chair",
+		id = 2220,
+		icon = "3Ddrom_yuanchou_item20",
 		model = {
 			"fbx/litmap_01/pre_db_billboard49_01"
 		},
@@ -5343,14 +5343,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2221] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "二段ボンベチェスト",
 		award = 0,
 		time = 0,
-		id = 2221,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item21",
 		desc = "シンプルな造りの二段チェスト。手の届きやすい場所に小物をきっちり収められる",
+		text = "dorm3d_yuanchou_chair",
+		id = 2221,
+		icon = "3Ddrom_yuanchou_item21",
 		model = {
 			"fbx/litmap_01/pre_db_cupboard35"
 		},
@@ -5364,14 +5364,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2222] = {
-		text = "dorm3d_yuanchou_chair",
 		name = "ソフトライトフロアランプ",
 		award = 0,
 		time = 0,
-		id = 2222,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item22",
 		desc = "部屋の中を明るくするだけでなく、空間を温かな雰囲気で包み込んでくれる",
+		text = "dorm3d_yuanchou_chair",
+		id = 2222,
+		icon = "3Ddrom_yuanchou_item22",
 		model = {
 			"fbx/litmap_01/day/pre_db_floorlamp04_01"
 		},
@@ -5385,14 +5385,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2223] = {
-		text = "dorm3d_yuanchou_table",
 		name = "壁掛けキャンドルホルダー",
 		award = 0,
 		time = 0,
-		id = 2223,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item23",
 		desc = "壁にしっかり据えられているキャンドルホルダー。光源としての役目以外にも細かい気配りを感じられる",
+		text = "dorm3d_yuanchou_table",
+		id = 2223,
+		icon = "3Ddrom_yuanchou_item23",
 		model = {
 			"fbx/litmap_01/day/pre_db_walllamp03b_1"
 		},
@@ -5406,14 +5406,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2225] = {
-		text = "dorm3d_yuanchou_bed",
 		name = "ベッドサイドチェスト",
 		award = 0,
 		time = 0,
-		id = 2225,
 		room_id = 22,
-		icon = "3Ddrom_yuanchou_item25",
 		desc = "素朴ながらも便利なチェスト。落ち着いた意匠の収納インテリア",
+		text = "dorm3d_yuanchou_bed",
+		id = 2225,
+		icon = "3Ddrom_yuanchou_item25",
 		model = {
 			"fbx/litmap_01/pre_db_cupboard51"
 		},
@@ -5427,14 +5427,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2601] = {
-		text = "dorm3d_collection_carwash",
 		name = "高画質テレビ",
 		award = 0,
 		time = 0,
-		id = 2601,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item1",
 		desc = "薄型ボディで大画面の高画質テレビ。鮮明な映像で、没入感のある視聴体験と空間へのなじみやすさを両立している。",
+		text = "dorm3d_collection_carwash",
+		id = 2601,
+		icon = "3Ddrom_carwash_item1",
 		model = {
 			"fbx/litmap_05/pre_db_appliances09"
 		},
@@ -5444,14 +5444,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2602] = {
-		text = "dorm3d_collection_carwash",
 		name = "ストリートスケボ",
 		award = 0,
 		time = 0,
-		id = 2602,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item2",
 		desc = "オーダーメイドのストリートスケートボード。滑りは安定し、ターンも軽快。移動にもスポーツにもうってつけの一台。",
+		text = "dorm3d_collection_carwash",
+		id = 2602,
+		icon = "3Ddrom_carwash_item2",
 		model = {
 			"fbx/litmap_05/pre_db_sportinggoods08_02"
 		},
@@ -5461,14 +5461,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2603] = {
-		text = "dorm3d_collection_carwash",
 		name = "ダブルヘッドコーヒーマシン",
 		award = 0,
 		time = 0,
-		id = 2603,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item3",
 		desc = "多機能なダブルヘッドコーヒーマシン。一度に二杯分を同時抽出でき、ほんのわずかな時間で淹れたてが楽しめる。",
+		text = "dorm3d_collection_carwash",
+		id = 2603,
+		icon = "3Ddrom_carwash_item3",
 		model = {
 			"fbx/litmap_05/pre_db_electrical23_group_01"
 		},
@@ -5478,14 +5478,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2604] = {
-		text = "dorm3d_collection_carwash",
 		name = "栄誉のトロフィー",
 		award = 0,
 		time = 0,
-		id = 2604,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item4",
 		desc = "レースで勝ち取った栄誉のトロフィー。コースを風のように駆け抜けた末につかんだ、栄光の証。",
+		text = "dorm3d_collection_carwash",
+		id = 2604,
+		icon = "3Ddrom_carwash_item4",
 		model = {
 			"fbx/litmap_05/pre_db_decoration33c_02"
 		},
@@ -5495,14 +5495,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2605] = {
-		text = "dorm3d_collection_carwash",
 		name = "ワインセット",
 		award = 0,
 		time = 0,
-		id = 2605,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item5",
 		desc = "ワインを嗜むための道具がひと通りそろい、いつでもどこでもテイスティングのひとときを。",
+		text = "dorm3d_collection_carwash",
+		id = 2605,
+		icon = "3Ddrom_carwash_item5",
 		model = {
 			"fbx/litmap_05/pre_db_tableware56_group_1"
 		},
@@ -5512,14 +5512,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2606] = {
-		text = "dorm3d_collection_carwash",
 		name = "優勝のトロフィー",
 		award = 0,
 		time = 0,
-		id = 2606,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item6",
 		desc = "金メッキの優勝トロフィー。最高峰のレースを制した一流ドライバーに贈られる。",
+		text = "dorm3d_collection_carwash",
+		id = 2606,
+		icon = "3Ddrom_carwash_item6",
 		model = {
 			"fbx/litmap_05/pre_db_decoration34"
 		},
@@ -5529,14 +5529,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2607] = {
-		text = "dorm3d_collection_carwash",
 		name = "キャッチスティック",
 		award = 0,
 		time = 0,
-		id = 2607,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item7",
 		desc = "反応力を試すキャッチスティックゲーム。反射神経を効果的に鍛えられる。",
+		text = "dorm3d_collection_carwash",
+		id = 2607,
+		icon = "3Ddrom_carwash_item7",
 		model = {
 			"no_bake/pre_db_entertainment01"
 		},
@@ -5546,14 +5546,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2608] = {
-		text = "dorm3d_collection_carwash",
 		name = "レーシングシミュレーター",
 		award = 0,
 		time = 0,
-		id = 2608,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item8",
 		desc = "本物に迫る運転体験を備えたレーシングシミュレーター。コース外でのトレーニングに最適。",
+		text = "dorm3d_collection_carwash",
+		id = 2608,
+		icon = "3Ddrom_carwash_item8",
 		model = {
 			"no_bake/pre_db_cw_racingsim01"
 		},
@@ -5563,14 +5563,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2609] = {
-		text = "dorm3d_collection_carwash",
 		name = "プロのレーシングスーツ",
 		award = 0,
 		time = 0,
-		id = 2609,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item9",
 		desc = "ドライバー必須のプロ仕様レーシングスーツ。難燃素材で耐火性能がよく、さらに摩耗や衝撃にもよく耐えるなどと抜群の性能を持つ。",
+		text = "dorm3d_collection_carwash",
+		id = 2609,
+		icon = "3Ddrom_carwash_item9",
 		model = {
 			"fbx/litmap_05/pre_db_cloth12_1"
 		},
@@ -5580,14 +5580,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_collection_template[2610] = {
-		text = "dorm3d_collection_carwash",
 		name = "マシン洗浄セット",
 		award = 0,
 		time = 0,
-		id = 2610,
 		room_id = 26,
-		icon = "3Ddrom_carwash_item10",
 		desc = "レースのピットでおなじみの洗浄用具。扱いやすく、洗浄効果も一流。",
+		text = "dorm3d_collection_carwash",
+		id = 2610,
+		icon = "3Ddrom_carwash_item10",
 		model = {
 			"fbx/litmap_05/pre_db_electrical16"
 		},

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024阿尔萨斯活动 亡语回血",
 	time = 0.5,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 亡语回血",
+	init_effect = "",
+	id = 200927,
 	picture = "",
 	desc = "",
 	stack = 99,
-	id = 200927,
+	color = "yellow",
 	icon = 200927,
 	last_effect = "Health",
 	effect_list = {

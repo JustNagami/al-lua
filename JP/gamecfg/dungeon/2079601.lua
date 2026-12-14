@@ -339,11 +339,11 @@ return {
 	fleet_prefab = {
 		vanguard_unitList = {
 			{
-				tmpID = 702134,
 				configId = 702134,
+				level = 125,
 				skinId = 702130,
 				id = 1,
-				level = 125,
+				tmpID = 702134,
 				equipment = {
 					31320,
 					45253,
@@ -351,15 +351,15 @@ return {
 				},
 				properties = {
 					cannon = 800,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 600,
 					durability = 50000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {
@@ -380,11 +380,11 @@ return {
 		},
 		main_unitList = {
 			{
-				tmpID = 705114,
 				configId = 705114,
+				level = 125,
 				skinId = 705110,
 				id = 1,
-				level = 125,
+				tmpID = 705114,
 				equipment = {
 					3317601,
 					22293,
@@ -392,15 +392,15 @@ return {
 				},
 				properties = {
 					cannon = 500,
-					air = 0,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 200
 				},
 				skills = {
@@ -423,11 +423,11 @@ return {
 				}
 			},
 			{
-				tmpID = 705104,
 				configId = 705104,
+				level = 125,
 				skinId = 705100,
 				id = 2,
-				level = 125,
+				tmpID = 705104,
 				equipment = {
 					3317601,
 					22293,
@@ -435,15 +435,15 @@ return {
 				},
 				properties = {
 					cannon = 500,
-					air = 0,
-					antiaircraft = 250,
+					reload = 600,
+					luck = 99,
 					torpedo = 0,
 					durability = 50000,
-					reload = 600,
-					armor = 0,
+					air = 0,
 					dodge = 50,
+					antiaircraft = 250,
 					speed = 20,
-					luck = 99,
+					armor = 0,
 					hit = 200
 				},
 				skills = {

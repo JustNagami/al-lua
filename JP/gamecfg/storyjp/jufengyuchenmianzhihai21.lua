@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
+			bgm = "theme-tempest-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "テンペスタ船団集会地・しばらくして――",
-			bgm = "theme-tempest-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,11 +33,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "聞いて！ここまで来る途中、わたしたちの「眠りし海」での冒険譚を話してる人たちがたくさんいたよ！",
@@ -77,11 +77,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「白鯆」のテンペスタ",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ちなみに話によると、二人のトレジャーハンターが広めてたらしいよ？",
@@ -91,11 +91,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ドルフィン！例の件は順調だった？",
@@ -135,11 +135,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それよりトレジャーハンターって…もしかしてポーツとアミティ？",
@@ -164,11 +164,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふふふ、このまま船団の知名度が上がり続ければ……",
@@ -299,8 +299,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -339,11 +339,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "直感だ",
@@ -368,11 +368,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「鹿角」のテンペスタ",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そう言えば、ガンズウェイを女神教会に送り届けたって聞いたけど…そっちは順調だったの？",
@@ -472,11 +472,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もう行っちゃうの？なにか飲んでいかない？",
@@ -591,11 +591,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "「白鯆」のテンペスタ",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "とっても楽しみ！",

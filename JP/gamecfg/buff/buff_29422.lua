@@ -8,20 +8,20 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 29422
+				skill_id = 29422,
+				target = "TargetSelf"
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 29422,
 	picture = "",
 	desc = "进入战斗后，触发专属弹幕-I168II",
 	stack = 1,
-	id = 29422,
+	color = "red",
 	icon = 29420,
 	last_effect = ""
 }

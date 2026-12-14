@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
-			say = "船内で手伝えることはもうないことを確認し、今度は自分も無人島に上陸した。",
 			bgm = "main-seaandsun",
+			say = "船内で手伝えることはもうないことを確認し、今度は自分も無人島に上陸した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -64,12 +64,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "誰かー！ラフィーちゃんが溺れているよーー！助けてーーー！！！",
 			painting = {
 				alpha = 0.3,
@@ -81,8 +81,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
 			say = "ジャベリンの指し示す方向に向かって足早に駆け寄ると、仰向けに水面に浮かんでいるラフィーの姿が見えた。",
@@ -114,12 +114,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、ラフィーちゃんが…！",
 			painting = {
 				alpha = 0.3,
@@ -131,8 +131,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -175,12 +175,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "了解です！（小声）",
 			painting = {
 				alpha = 0.3,
@@ -192,12 +192,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ…ラフィーちゃん、例の大きなウミガメに乗って寝ていただけだったんですね…びっくりしました",
 			painting = {
 				alpha = 0.3,
@@ -208,17 +208,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
 			say = "ジャベリンと話していると、ラフィーが目を覚ました。",
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "んぅ…指揮官にジャベリン…どうして起こしたの……",
 			painting = {
 				alpha = 0.3,
@@ -266,12 +266,12 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ラフィー、眠い…二度寝する…Zzz…",
 			painting = {
 				alpha = 0.3,
@@ -283,12 +283,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ダメだよラフィーちゃん！寝るならもっと安全な場所で寝よう？",
 			painting = {
 				alpha = 0.3,
@@ -300,12 +300,12 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ラフィー…動きたくない…このままがいい…",
 			painting = {
 				alpha = 0.3,
@@ -329,27 +329,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_summerisland_map",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_summerisland_map",
 			say = "ジャベリンと一緒にラフィーをウミガメの背中から砂浜にある安全な場所に移しあと、散策を再開した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
 			say = "いつの間にか花畑の近くまで来ていたようだ。",
@@ -368,12 +368,12 @@ return {
 			}
 		},
 		{
-			actor = 502030,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれ、そこにいるのって…指揮官？",
 			painting = {
 				alpha = 0.3,
@@ -388,10 +388,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さん、こんにちは",
 			painting = {
 				alpha = 0.3,
@@ -403,12 +403,12 @@ return {
 			}
 		},
 		{
-			actor = 502020,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官ー！指揮官も一緒に花の冠を作らない？花月がとても上手なのよ！",
 			painting = {
 				alpha = 0.3,
@@ -420,8 +420,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
 			say = "花畑にいる花月、平海、寧海の3人が手招きしている。",
@@ -456,10 +456,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですか…なら指揮官さん、少しだけ待っていただけませんか？",
 			painting = {
 				alpha = 0.3,
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "平海、寧海、一緒に大きな花冠を作って指揮官さんにプレゼントするのはいかがでしょう？",
 			painting = {
 				alpha = 0.3,
@@ -489,13 +489,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			actorName = "二人",
+			side = 0,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
+			hideOther = true,
 			actor = 502020,
 			nameColor = "#A9F548FF",
-			side = 0,
+			hidePaintObj = true,
 			say = "いいね！ いいわよ！",
 			subActors = {
 				{
@@ -511,27 +511,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_summerisland_map",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_summerisland_map",
 			say = "3人が協力して作ったゴージャスな花冠を頭にかぶり、無人島を散策し続けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -551,12 +551,12 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "火山よ、このマルコ・ポーロが戻ってきたわ！",
 			painting = {
 				alpha = 0.3,
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "マルコ・ポーロの象徴が、このサディアに征服された火山にまだ残っているわね。うん、よろしいっ！",
 			painting = {
 				alpha = 0.3,
@@ -602,10 +602,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのまさかよ！ダ・ヴィンチをここに連れてきたのはまさにこのため！さあ、彫像を早く母港に持ち帰って、このマルコ・ポーロの名を広めていくわよ！",
 			painting = {
 				alpha = 0.3,
@@ -620,10 +620,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官も来たわね。君も彫像を持ち帰るのはいい案だと思うでしょ？",
 			painting = {
 				alpha = 0.3,
@@ -635,8 +635,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
 			say = "自分のことに気づいたマルコ・ポーロは、当然の如くこう尋ねてきた。",
@@ -682,12 +682,12 @@ return {
 			}
 		},
 		{
-			actor = 905020,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――マルコ・ポーロ。像のことについて、私にいい案があるわ",
 			painting = {
 				alpha = 0.3,
@@ -714,10 +714,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おお？なら君のその「いい案」、早く聞かせてもらおうかしら",
 			painting = {
 				alpha = 0.3,
@@ -732,10 +732,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "栄光を示すなら、この像をここに置いておく方がいいのでは？",
 			painting = {
 				alpha = 0.3,
@@ -750,10 +750,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうすれば、今後ここに来る仲間たちは皆、「サディアのマルコ・ポーロがこの火山を征服した」ことを知るでしょう",
 			painting = {
 				alpha = 0.3,
@@ -768,10 +768,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それと、今回のバカンスの記念を残したいなら、船上に新しい像を建てるのはどうかしら？",
 			painting = {
 				alpha = 0.3,
@@ -786,10 +786,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "運搬に適した大きさと重さに抑えられるだけでなく、古い像より有意義よ。だって出発前の船上にも無人島にも新しい像なんてなかったでしょう？",
 			painting = {
 				alpha = 0.3,
@@ -804,10 +804,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうね…確かに価値のある提案よ！ダ・ヴィンチ、付いてきて！クルーズ船上で像を建てるのにもっとふさわしい場所を探すわ！",
 			painting = {
 				alpha = 0.3,
@@ -819,12 +819,12 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今すぐにね！",
 			painting = {
 				alpha = 0.3,
@@ -839,9 +839,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええええ—！マルコ・ポーロ、待って—！",
 			typewriter = {
 				speed = 0.05,
@@ -849,8 +849,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -859,8 +859,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
 			say = "マルコ・ポーロとダ・ヴィンチは火山エリアから離れていった。そして、取り残されたクレマンソーといえば……",
@@ -885,10 +885,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "多分、私はマルコ・ポーロが何を望んでいるのか、よくわかるのかもしれないわ？",
 			painting = {
 				alpha = 0.3,
@@ -903,10 +903,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、彼女ってああ見えて人付き合いがいいのよ。指揮官もそれは知ってるんじゃない？",
 			painting = {
 				alpha = 0.3,
@@ -933,10 +933,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さて、本題だけど、指揮官に情報を伝えに来たわ",
 			painting = {
 				alpha = 0.3,
@@ -951,10 +951,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Z23たちは前の当番から引き継ぎ作業を終えて、今は現場で最後の確認をしてるとこよ",
 			painting = {
 				alpha = 0.3,
@@ -969,10 +969,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これでこの無人島のインフラもほぼ完成したし…",
 			painting = {
 				alpha = 0.3,
@@ -984,12 +984,12 @@ return {
 			}
 		},
 		{
-			actor = 905020,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もうすぐ物資備蓄基地として、正常に生産・運用できるようになるわよ",
 			painting = {
 				alpha = 0.3,
@@ -1016,10 +1016,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_summerisland_map",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいえ、結構よ。確認完了の記録文書はZ23からメンフィスに引き渡されるから、指揮官はのんびり過ごしてればいいわ",
 			painting = {
 				alpha = 0.3,
@@ -1031,27 +1031,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_summerisland_map",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_summerisland_map",
 			say = "クレマンソーと別れた後、無人島の海鳥の営巣地に来た。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1071,27 +1071,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_summerisland_map",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_summerisland_map",
 			say = "少し日が暮れ、みんな次々とクルーズ船に戻った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1099,8 +1099,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map",
 			hidePaintObj = true,
 			say = "自分はというと、無人島を少し回って時間を潰してから、クルーズ船に戻った。",

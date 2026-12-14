@@ -6,8 +6,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.045
+				number = 0.045,
+				attr = "cri"
 			}
 		}
 	},
@@ -19,8 +19,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.045
+					number = 0.045,
+					attr = "cri"
 				}
 			}
 		}
@@ -33,8 +33,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.052
+					number = 0.052,
+					attr = "cri"
 				}
 			}
 		}
@@ -47,8 +47,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.06
+					number = 0.06,
+					attr = "cri"
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.07
+					number = 0.07,
+					attr = "cri"
 				}
 			}
 		}
@@ -75,8 +75,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.077
+					number = 0.077,
+					attr = "cri"
 				}
 			}
 		}
@@ -89,8 +89,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.085
+					number = 0.085,
+					attr = "cri"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.095
+					number = 0.095,
+					attr = "cri"
 				}
 			}
 		}
@@ -117,8 +117,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.102
+					number = 0.102,
+					attr = "cri"
 				}
 			}
 		}
@@ -131,8 +131,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.11
+					number = 0.11,
+					attr = "cri"
 				}
 			}
 		}
@@ -145,20 +145,20 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.12
+					number = 0.12,
+					attr = "cri"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801614,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801614,
+	color = "red",
 	icon = 801610,
 	last_effect = ""
 }

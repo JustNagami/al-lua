@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 150772,
-				cloak_state = 0,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				cloak_state = 0
 			}
 		}
 	},
@@ -33,14 +33,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150770,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150770,
+	color = "red",
 	icon = 150770,
 	last_effect = ""
 }

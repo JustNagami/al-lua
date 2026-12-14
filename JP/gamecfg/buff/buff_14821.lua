@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiSubPower",
-				number = 500
+				number = 500,
+				attr = "antiSubPower"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 500
+				number = 500,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -34,8 +34,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_8",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_TAG_EHC_T_8"
 			}
 		},
 		{
@@ -45,8 +45,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_17",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_TAG_EHC_T_17"
 			}
 		},
 		{
@@ -55,8 +55,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_8",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_FROM_TAG_2_T_8"
 			}
 		},
 		{
@@ -65,8 +65,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_17",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_FROM_TAG_2_T_17"
 			}
 		}
 	},
@@ -78,8 +78,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 500
+					number = 500,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -88,8 +88,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -99,8 +99,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -110,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -120,8 +120,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -130,74 +130,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "antiSubPower",
-					number = 610
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 610
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.066
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.066
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -210,8 +144,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 720
+					number = 610,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -220,8 +154,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 720
+					number = 610,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -231,8 +165,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.082
+					number = 0.066,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -242,8 +176,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.082
+					number = 0.066,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -252,8 +186,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -262,8 +196,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -276,8 +210,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 830
+					number = 720,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -286,8 +220,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 830
+					number = 720,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -297,8 +231,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.1
+					number = 0.082,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -308,8 +242,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.1
+					number = 0.082,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -318,8 +252,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -328,8 +262,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -342,8 +276,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 940
+					number = 830,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -352,8 +286,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 940
+					number = 830,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -363,8 +297,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.116
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -374,8 +308,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.116
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -384,8 +318,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -394,8 +328,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -408,8 +342,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1050
+					number = 940,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -418,8 +352,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1050
+					number = 940,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -429,8 +363,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.132
+					number = 0.116,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -440,8 +374,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.132
+					number = 0.116,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -450,8 +384,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -460,8 +394,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -474,8 +408,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1160
+					number = 1050,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -484,8 +418,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1160
+					number = 1050,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -495,8 +429,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.15
+					number = 0.132,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -506,8 +440,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.15
+					number = 0.132,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -516,8 +450,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -526,8 +460,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -540,8 +474,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1270
+					number = 1160,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -550,8 +484,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1270
+					number = 1160,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -561,8 +495,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.166
+					number = 0.15,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -572,8 +506,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.166
+					number = 0.15,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -582,8 +516,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -592,8 +526,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -606,8 +540,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1380
+					number = 1270,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -616,8 +550,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1380
+					number = 1270,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -627,8 +561,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.182
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -638,8 +572,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.182
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -648,8 +582,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -658,8 +592,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
@@ -672,8 +606,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1500
+					number = 1380,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -682,8 +616,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1500
+					number = 1380,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -693,8 +627,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_8",
-					number = 0.2
+					number = 0.182,
+					attr = "DMG_TAG_EHC_T_8"
 				}
 			},
 			{
@@ -704,8 +638,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_17",
-					number = 0.2
+					number = 0.182,
+					attr = "DMG_TAG_EHC_T_17"
 				}
 			},
 			{
@@ -714,8 +648,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_8",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
 				}
 			},
 			{
@@ -724,15 +658,81 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_T_17",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1500,
+					attr = "antiSubPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1500,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_8"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_17"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_8"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_T_17"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

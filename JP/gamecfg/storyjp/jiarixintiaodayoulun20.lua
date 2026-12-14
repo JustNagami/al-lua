@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_148",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "スケジュールに書かれた時間通りに弾薬庫にやってきた。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,12 +33,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "史上最強の戦力を誇る軍事組織ですから、いつどこでも戦闘は大変重要なものです",
 			painting = {
 				alpha = 0.3,
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "カチッ。照明がついたと同時に、光と影が交差する場所からシェフィールドはゆっくり歩き出した。",
@@ -64,10 +64,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "小さなミスも命取りになりかねません。ゆえに戦場では常に全身全霊で臨むべきです",
 			painting = {
 				alpha = 0.3,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "シェフィールドのほかに、ネバダとメンフィスも姿を現した。",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "しかしこの三人の格好といえば、とても「史上最強の戦力を誇る軍事組織」とは思えない。",
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "メイドのエージェント、カウボーイ、私服姿のハッカー。そもそも武器を持っているのはシェフィールドとネバダだけだ。",
@@ -112,12 +112,12 @@ return {
 			}
 		},
 		{
-			actor = 102161,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こほん。言おうとしていることは分かるわ。でも私たちの実力を信じてちょうだい",
 			painting = {
 				alpha = 0.3,
@@ -129,12 +129,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あはは！そうだ。今はカウボーイの格好しているけど、いつも通り戦えるさ！",
 			painting = {
 				alpha = 0.3,
@@ -149,10 +149,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ご主人様はよもやシェフィールドたちの実力を疑っているのではないでしょうね？",
 			painting = {
 				alpha = 0.3,
@@ -224,12 +224,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ありません。ご主人様がそこまで自信があるようでしたら、敵から装備を奪い取ってみたらいかがでしょう",
 			painting = {
 				alpha = 0.3,
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おお！それはいいな！血が湧きたつぜ",
 			painting = {
 				alpha = 0.3,
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "話を進めている傍らで、メンフィスは手持ちのタブレットを素早く操作していた。",
@@ -269,12 +269,12 @@ return {
 			}
 		},
 		{
-			actor = 102161,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "信号遮断完了。前方通路オールクリアよ",
 			painting = {
 				alpha = 0.3,
@@ -286,12 +286,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チームコード141、護衛任務を開始します。ご主人様、これからこの交戦エリアを突破しますので、はぐれずに付いてきてください",
 			painting = {
 				alpha = 0.3,
@@ -309,12 +309,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はは、いい返事だな！",
 			painting = {
 				alpha = 0.3,
@@ -326,27 +326,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "メンフィスがソビエツキー・ソユーズたちの信号を遮断できたから、せめて次のセーフハウスまでは楽勝だと思いきや――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -354,12 +354,12 @@ return {
 			}
 		},
 		{
-			actor = 718011,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "君たちはすでに包囲されているわ！大人しく降参しなさい！",
 			painting = {
 				alpha = 0.3,
@@ -374,10 +374,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちっ。もう嗅ぎ付けられましたか…",
 			painting = {
 				alpha = 0.3,
@@ -398,17 +398,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -416,12 +416,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ネバダ",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "メンフィス、得意のハッキングスキルでなんとかしてくれないか？",
 			painting = {
 				alpha = 0.3,
@@ -433,12 +433,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メンフィス",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…向こうにネットと接続して機能する設備なんてないわ。ハッキングしようがないの",
 			painting = {
 				alpha = 0.3,
@@ -450,12 +450,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メンフィス",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだ。通話チャンネルをダウンさせてみるわ――少なくとも時間稼ぎにはなるわね",
 			painting = {
 				alpha = 0.3,
@@ -539,12 +539,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メンフィス",
+			side = 2,
 			bgName = "bg_niceship_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ダメよ。そこに侵入する者はすぐにTBに勘づかれ返り討ちにされるから、もって30秒が限界よ",
 			painting = {
 				alpha = 0.3,
@@ -568,27 +568,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "監視カメラでクロンシュタットの居場所を突き止めると、シェフィールドとネバダに合図を出した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -596,12 +596,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かしこまりました",
 			painting = {
 				alpha = 0.3,
@@ -613,12 +613,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "任せな！",
 			painting = {
 				alpha = 0.3,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "ネバダがカバーファイアを放ち、その間シェフィールドは目にも見えない速さでクロンシュタットの後ろに回り込んだ。",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "コンコンコン",
@@ -664,8 +664,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "飛び交う銃声の中でも、地面を叩くハイヒールが鮮明に伝わってくる。",
@@ -678,10 +678,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同志指揮官、先ほどもう伝えたはずですが――あなたたちはすでに包囲されていますよ",
 			painting = {
 				alpha = 0.3,
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "演習前に用意したホッキョクウサギのぬいぐるみをソビエツキー・ソユーズに投げつけた。",
@@ -737,10 +737,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……！",
 			painting = {
 				alpha = 0.3,
@@ -755,10 +755,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぁ…何という愛くるしさ…！！",
 			painting = {
 				alpha = 0.3,
@@ -770,12 +770,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			painting = {
 				alpha = 0.3,
@@ -790,10 +790,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官の言う秘密兵器はこれのことだったのね…",
 			painting = {
 				alpha = 0.3,
@@ -805,12 +805,12 @@ return {
 			}
 		},
 		{
-			actor = 105019,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは…意外な一面が見れたな…",
 			painting = {
 				alpha = 0.3,
@@ -822,12 +822,12 @@ return {
 			}
 		},
 		{
-			actor = 202081,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この隙に早くこの場から離れましょう",
 			painting = {
 				alpha = 0.3,
@@ -839,27 +839,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_148",
 			say = "こうしてセキュリティ演習はかなりおかしな展開で幕を閉じた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -867,8 +867,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "「セキュリティ」には何の影響もなかったように思えるが…まあみんな楽しんだようだし、それで十分だろう。",
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "少し休んだら、またほかのところを回ってみよう。",

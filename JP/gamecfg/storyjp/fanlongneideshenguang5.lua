@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "穏やかな日差しのもと、フィレンツェの街並みはいつもと変わらず活気にあふれている。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "そんな人々に見過ごされがちな影の一角で、赤い服を纏った少女が遠方の盟友と会話を交わしていた。",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "赤い服の少女は、遠くの賑わう街並みを見やり、わずかに首を振った。",

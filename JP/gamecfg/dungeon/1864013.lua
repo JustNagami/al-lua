@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -242,17 +242,17 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 20006
 								},
 								{
-									switchType = 1,
+									switchParam = 8,
 									switchTo = 3,
 									index = 1,
-									switchParam = 8,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3214003,
@@ -261,16 +261,16 @@ return {
 									}
 								},
 								{
-									switchParam = 2,
+									switchType = 1,
 									switchTo = 4,
 									index = 3,
-									switchType = 1,
+									switchParam = 2,
 									setAI = 75016
 								},
 								{
-									index = 4,
 									switchParam = 12,
 									switchTo = 5,
+									index = 4,
 									switchType = 1,
 									addWeapon = {
 										3214006,
@@ -283,9 +283,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchParam = 11,
 									switchTo = 6,
+									index = 5,
 									switchType = 1,
 									addWeapon = {
 										3214008,
@@ -297,9 +297,9 @@ return {
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 1,
+									index = 6,
 									switchParam = 3.5,
 									removeWeapon = {
 										3214008,

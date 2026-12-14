@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026莫洛托夫SP 剧情战 血量监测",
 	init_effect = "",
+	name = "2026莫洛托夫SP 剧情战 血量监测",
+	time = 0,
 	stack = 1,
 	id = 201955,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.1,
-				target = "TargetSelf",
 				skill_id = 200364,
+				target = "TargetSelf",
 				quota = 1
 			}
 		},

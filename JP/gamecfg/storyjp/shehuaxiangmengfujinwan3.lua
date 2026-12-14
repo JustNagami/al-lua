@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>雲の上の波しぶき</size>",
@@ -17,22 +17,22 @@ return {
 			}
 		},
 		{
-			actor = 201355,
-			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = "login",
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "し、指揮官……来てくれたんですね……！",
 			bgm = "story-richang-light",
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "し、指揮官……来てくれたんですね……！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,14 +44,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201355,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "風が雲間を掠め、水面にさざ波を立てる午後。ジェーナスからの誘いを受け、ホテルの最上階にあるプールにやってきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -62,14 +62,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201355,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ジェーナスはプールの中ではなく、プールサイドのサマーベッドから、怯えた目でプールの外縁を見つめていた――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,14 +80,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "最上階からの風景は、空とほとんど溶け合うほどの眺めで、遥か彼方まで続く海岸線と賑やかな街並みが広がっていた。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "最上階からの風景は、空とほとんど溶け合うほどの眺めで、遥か彼方まで続く海岸線と賑やかな街並みが広がっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,10 +101,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_660",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――すごい見晴らしだな。ジェーナス、一緒に眺めてみない？",
 			typewriter = {
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "……あぅ、そ、その……",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ご、ごめんなさい……さっきからずっと……ここから起き上がれなくて……",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "風が強くて……クッションを離したら、ジェーナス、どこかへ吹き飛ばされちゃいそうで……",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ごめんなさい、指揮官……！",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ジェーナスからお誘いしたのに……プールに入ることもできなくて……",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			withoutActorName = true,
 			dir = 1,
+			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201355,
 			nameColor = "#A9F548FF",
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――気にしないで",
 			typewriter = {
@@ -285,14 +285,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ジェーナスの手はひんやりとしてて汗が滲んでいて、体はまるで怯えた仔猫のように震え続けていた。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "ジェーナスの手はひんやりとしてて汗が滲んでいて、体はまるで怯えた仔猫のように震え続けていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,10 +306,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_660",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――大丈夫。自分がちゃんと掴んでるから危なくないよ",
 			typewriter = {
@@ -322,14 +322,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "包み込むようにその手を握りしめ、もう片方の手で額の汗を拭ってあげた。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "包み込むようにその手を握りしめ、もう片方の手で額の汗を拭ってあげた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -340,14 +340,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "そのおかげか、体を少し強ばらせていたジェーナスは素直に身を委ねてくれた。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "そのおかげか、体を少し強ばらせていたジェーナスは素直に身を委ねてくれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -362,10 +362,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――目を閉じて。風の音を聞いて、手の温もりだけに集中して",
 			typewriter = {
@@ -381,10 +381,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "はい……指揮官の手……あたたかいです……",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――さあ、一緒に深呼吸しよう。吸って……ゆっくり吐いて……",
 			typewriter = {
@@ -457,10 +457,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ふぅ……少し、大丈夫になってきたかも……",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――じゃあプールサイドをちょっと歩いてみる？",
 			typewriter = {
@@ -496,10 +496,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――外は見なくても大丈夫。ずっと手を引いてあげるから",
 			typewriter = {
@@ -515,10 +515,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "はい……指揮官がいれば安心できます……！",
 			typewriter = {
 				speed = 0.05,
@@ -591,10 +591,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = "touch2",
 			say = "――一瞬だけ手を離すよ。大丈夫、目の前にいるから",
 			typewriter = {
@@ -610,10 +610,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "はい……ジェーナス、怖くない……ジェーナス、あなたならできる……！",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指揮官がそばにいてくれてるから……ジェーナス、勇気を貰えてるから……！",
 			typewriter = {
 				speed = 0.05,
@@ -665,10 +665,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "雲が……手で届きそうなところに……！それに遠くの海も……きらきらしてて……ジェーナス……勇気を出せました……！",
 			typewriter = {
 				speed = 0.05,
@@ -702,10 +702,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指揮官が励ましてくれたおかげで、こんなきれいな景色を見られて……ジェーナス、すごく嬉しいです……！だから……",
 			typewriter = {
 				speed = 0.05,
@@ -720,10 +720,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "こ……このまま、ジェーナスともう少し一緒にいてくれますか……？ちょっとだけでも……",
 			typewriter = {
 				speed = 0.05,

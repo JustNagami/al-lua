@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
-			say = "浴室からカサコソと妙な物音が聞こえ、不思議に思って扉の前までやってきた。",
 			bgm = "bar-soft",
+			say = "浴室からカサコソと妙な物音が聞こえ、不思議に思って扉の前までやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "すると……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "湯気のせいだろうか、彼女の頬はほんのり赤く染まっている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,10 +165,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "――……なるほど…",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,10 +179,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "――というよりさっき、何かが倒れる音がしたけど大丈夫だった？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -315,14 +315,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "ヘレナはきょとんと目を見開き、ずっと探していたものがすぐ足元にあったことに気づいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,14 +358,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "立ち上がった瞬間に体がふらつき、勢いのままガラス戸にぶつかってしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -376,10 +376,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "――ヘレナ、大丈夫か？やっぱ中に入って手伝おうか？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

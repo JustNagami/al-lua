@@ -5,8 +5,8 @@ var_0_0.DISPLAY = {
 	BATTLE = "Battle"
 }
 var_0_0.STORY_ICON2_NODE_IDS = {
-	[202] = true,
 	[204] = true,
+	[202] = true,
 	[203] = true
 }
 

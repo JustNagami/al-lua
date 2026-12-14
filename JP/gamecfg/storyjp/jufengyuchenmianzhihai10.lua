@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "旧世界と新世界の境界線の果て――そんな人跡未踏ともいえる海域に着くまで数日かかった。",
-			bgm = "story-tempest-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,9 +33,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			}
 		},
@@ -55,11 +55,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ってわけで各艦減速ぅ！衝突しないよう距離を取ってー",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンは海図を確認しつつ指示を飛ばした。",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "そして各艦の準備が終わると、テンペスタ船団は海霧の中に突入した。",
@@ -91,28 +91,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_1",
+			bgm = "battle-nightmare-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "霧に入っていくと周りの雰囲気も不穏さを帯びていき、海も空も外の世界とは違う様相を呈し始めた。",
-			bgm = "battle-nightmare-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -120,15 +120,15 @@ return {
 			},
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = false
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "何もない海を進んでいたにも関わらず、まるで突如違う空間に入ったような――",
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "海霧を肌で感じ取ると、一つの考えが脳裏によぎった。",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "「この空間は自らの気配とルール――自我を持っている」",
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "（カタン、カタン）",
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "フネが海を進んでいくと、周りからかと漂流物とぶつかる音が続々と聞こえてきた。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "アミティから白けた反応をされ、ポーツは気まずそうに海賊帽子に手をかけた。",
@@ -311,11 +311,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ま、まあ！…今のはただの冗談！",

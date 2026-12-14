@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_2",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "薔薇の塔が光を放ったその時、コンパイラーが構築した指揮中枢にたどり着いた。",
-			bgm = "story-antix-past",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "そこのモニターには驚くべき味方戦力が表示されていた。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "わずか数時間だけで、コンパイラーはすでに準備を終わらせていた。",
@@ -293,27 +293,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "storymap_qiangweizhanqu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "storymap_qiangweizhanqu",
 			say = "目標は時間稼ぎだが、とはいえ全戦力を薔薇の塔に集中するわけにはいかない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "storymap_qiangweizhanqu",
 			hidePaintObj = true,
 			say = "複数の作戦区域という縦深が存在し、敵に統一された指揮系統がない以上、まずは各作戦区域で敵を迎撃して遅滞させるのが得策だ。",
@@ -332,10 +332,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ここの地理に精通している「グロリアス」に薔薇の塔の中で全体を統括させつつ、エリザベス、ベルファスト、ヴァンガードと一緒に第1作戦区域の防衛に配置した。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "ここの地理に精通している「グロリアス」に薔薇の塔の中で全体を統括させつつ、エリザベス、ベルファスト、ヴァンガードと一緒に第1作戦区域の防衛に配置した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -348,10 +348,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第2・3・6作戦区域はコンパイラーのセイレーン艦隊と、セイレーンとの共闘に長ける「レナウン」「レパルス」が担当する。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,10 +365,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして、自分とミスDもコンパイラーに協力する形になっている。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -382,10 +382,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "第4作戦区域の防衛はライオンたちが担う。メセケテットによる機動性を活かし、戦機を上手く見つけてくれるだろう。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "第4作戦区域の防衛はライオンたちが担う。メセケテットによる機動性を活かし、戦機を上手く見つけてくれるだろう。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -400,10 +400,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "第5作戦区域は広大なため「クイーンズライト号」を頼みとし、「META」のエリザベス一行に任せた。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "第5作戦区域は広大なため「クイーンズライト号」を頼みとし、「META」のエリザベス一行に任せた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,10 +419,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "そのほか、コンパイラーは周辺作戦区域と海域のセイレーン施設を稼働させており、広範囲でのかく乱を行っている。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "そのほか、コンパイラーは周辺作戦区域と海域のセイレーン施設を稼働させており、広範囲でのかく乱を行っている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -441,29 +441,29 @@ return {
 			}
 		},
 		{
-			actor = 900230,
-			side = 2,
 			bgName = "bg_gaotaqiangwei_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「グロリアス」からの戦闘開始連絡を受信",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

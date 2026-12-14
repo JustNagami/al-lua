@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "那不勒斯王国·边境",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "辺境要塞の指揮室。永夜の女帝は最新の情報を取りまとめていた。",
-			bgm = "story-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,11 +50,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "うむ。「永夜の旗」の展開は順調。すでにミラノ公国を含む五ヵ国が完全に永夜に覆われてるね",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "約束通り、ミラノ公国は動かず、ジェノヴァ艦隊はすでにフィレンツェ共和国へ向かっている",
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "ベネチア共和国も二手に分かれ、教国領内へと進軍を開始した。「永夜の旗」を掲げるのは時間の問題だろう",
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "聖座の不意を上手く突けたが⋯⋯マルコ・ポーロを仕留められなかったのは残念だ",
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "確かに残念ね",
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "神の預言によって生まれた艦船の法聖⋯彼女の戦闘力を少し甘く見すぎていた",
@@ -134,11 +134,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "それと、トレントが言及していた、あの奇妙な「瓦解の力」というのも気がかりで⋯⋯",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "聖座側はあの「鍵」を手がかりに、より強力な神の兵器を着々と制御し始めているのかもしれないわ",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "それともう一つだ",
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "先日開かれた神の武器庫9号の中に新型の神の軍団が封印されていることが確認された。その戦闘能力は未知数だ",
@@ -190,11 +190,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "つまり、これから先、我々は想定以上の数の神の軍団と交戦する可能性が高い",
@@ -204,11 +204,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "この情報をカブールにも共有しよう。ミラノ公国がどう出るかを探ってみないと",
@@ -218,11 +218,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "⋯⋯とにかく、「永夜の旗」は最重要よ",
@@ -232,11 +232,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "各地に掲げる「永夜の旗」で、「神光の織網」を完全に「永夜の領域」へ変えられなければ、我々は神の軍団と互角に渡り合う力を得られないのだから",
@@ -246,11 +246,11 @@ return {
 			}
 		},
 		{
-			actor = 9705070,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "マルコ・ポーロが見せた力は、「永夜の領域」にとって脅威になり得る",
@@ -260,11 +260,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "総指揮はあなたに任せるわ",
@@ -274,11 +274,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "私はこれから前線へ赴き、ローマ城を強襲する。法聖に直接会ってくるわ",

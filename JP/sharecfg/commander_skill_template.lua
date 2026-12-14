@@ -117,8 +117,8 @@ pg.base.commander_skill_template = {}
 
 ;(function()
 	pg.base.commander_skill_template[10011] = {
-		desc_world = "装備艦隊に駆逐艦が3隻存在している場合、前衛艦隊の雷装を上昇させる（効果中・効果は戦術補助ステータスによる）",
 		name = "31ぶんぶん",
+		desc_world = "装備艦隊に駆逐艦が3隻存在している場合、前衛艦隊の雷装を上昇させる（効果中・効果は戦術補助ステータスによる）",
 		next_id = 10012,
 		exp = 1,
 		prev_id = 0,
@@ -134,8 +134,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10012] = {
-		desc_world = "指揮ニャとして装備され、戦闘開始時に前衛艦隊の2番目の艦船が駆逐艦である場合、1度だけ特殊弾幕Ⅰを展開する",
 		name = "31ぶんぶん",
+		desc_world = "指揮ニャとして装備され、戦闘開始時に前衛艦隊の2番目の艦船が駆逐艦である場合、1度だけ特殊弾幕Ⅰを展開する",
 		next_id = 10013,
 		exp = 3,
 		prev_id = 10011,
@@ -153,8 +153,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10013] = {
-		desc_world = "特殊弾幕Ⅰを特殊弾幕Ⅱに強化する",
 		name = "31ぶんぶん",
+		desc_world = "特殊弾幕Ⅰを特殊弾幕Ⅱに強化する",
 		next_id = 0,
 		exp = 0,
 		prev_id = 10012,
@@ -173,8 +173,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10021] = {
-		desc_world = "敵主力艦隊もしくは偵察艦隊と交戦時、艦隊の戦艦・巡洋戦艦・航空戦艦の命中がアップ（効果大・効果は戦術補助ステータスによる）",
 		name = "RDぼこぼこ ",
+		desc_world = "敵主力艦隊もしくは偵察艦隊と交戦時、艦隊の戦艦・巡洋戦艦・航空戦艦の命中がアップ（効果大・効果は戦術補助ステータスによる）",
 		next_id = 10022,
 		exp = 1,
 		prev_id = 0,
@@ -190,8 +190,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10022] = {
-		desc_world = "所属艦隊の旗艦が戦艦・巡洋戦艦・航空戦艦である場合、旗艦の与えるダメージがアップ(効果は指揮補助ステータスによる)",
 		name = "RDぼこぼこ ",
+		desc_world = "所属艦隊の旗艦が戦艦・巡洋戦艦・航空戦艦である場合、旗艦の与えるダメージがアップ(効果は指揮補助ステータスによる)",
 		next_id = 10023,
 		exp = 3,
 		prev_id = 10021,
@@ -209,8 +209,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10023] = {
-		desc_world = "艦隊の戦艦・巡洋戦艦・航空戦艦の回避・対空がアップ(效果中・効果は指揮補助ステータスによる)",
 		name = "RDぼこぼこ ",
+		desc_world = "艦隊の戦艦・巡洋戦艦・航空戦艦の回避・対空がアップ(效果中・効果は指揮補助ステータスによる)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 10022,
@@ -230,8 +230,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11011] = {
-		desc_world = "指揮ニャとして装備されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "SELFりみたー",
+		desc_world = "指揮ニャとして装備されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 11012,
 		exp = 1,
 		prev_id = 0,
@@ -247,8 +247,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11012] = {
-		desc_world = "前衛艦隊の先頭が駆逐艦である場合、戦闘開始時に戦闘可能な先頭駆逐艦が敵艦に接近した時、一度だけオフニャ弾幕-Ⅰを発動する",
 		name = "SELFりみたー",
+		desc_world = "前衛艦隊の先頭が駆逐艦である場合、戦闘開始時に戦闘可能な先頭駆逐艦が敵艦に接近した時、一度だけオフニャ弾幕-Ⅰを発動する",
 		next_id = 11013,
 		exp = 3,
 		prev_id = 11011,
@@ -266,8 +266,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11013] = {
-		desc_world = "オフニャ弾幕Ⅰ　を　オフニャ弾幕Ⅱ　に強化する",
 		name = "SELFりみたー",
+		desc_world = "オフニャ弾幕Ⅰ　を　オフニャ弾幕Ⅱ　に強化する",
 		next_id = 0,
 		exp = 0,
 		prev_id = 11012,
@@ -285,8 +285,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11021] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の装填を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "LUCKばたばた",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の装填を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 11022,
 		exp = 1,
 		prev_id = 0,
@@ -302,8 +302,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の回避・対空を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "LUCKばたばた",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の回避・対空を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 11023,
 		exp = 3,
 		prev_id = 11021,
@@ -321,8 +321,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11023] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		name = "LUCKばたばた",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 11022,
@@ -342,8 +342,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の装填を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "空母補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の装填を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 12012,
 		exp = 1,
 		prev_id = 0,
@@ -359,8 +359,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "空母補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 12013,
 		exp = 3,
 		prev_id = 12011,
@@ -378,8 +378,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12013] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "空母補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 12012,
@@ -399,8 +399,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12021] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "電探偵察にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 12022,
 		exp = 1,
 		prev_id = 0,
@@ -416,8 +416,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "電探偵察にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 12023,
 		exp = 3,
 		prev_id = 12021,
@@ -435,8 +435,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12023] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "電探偵察にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 12022,
@@ -456,8 +456,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の火力・対空を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		name = "ロイヤルタッチ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の火力・対空を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		next_id = 20012,
 		exp = 1,
 		prev_id = 0,
@@ -473,8 +473,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の全員の火力を戦闘開始後30秒間上昇させる（効果中・効果は戦術補助ステータスによる）",
 		name = "ロイヤルタッチ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の全員の火力を戦闘開始後30秒間上昇させる（効果中・効果は戦術補助ステータスによる）",
 		next_id = 20013,
 		exp = 3,
 		prev_id = 20011,
@@ -492,8 +492,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20013] = {
-		desc_world = "装備艦隊の戦艦・巡洋戦艦・航空戦艦に与えるダメージを上昇させる（効果は戦術補助ステータスによる）",
 		name = "ロイヤルタッチ",
+		desc_world = "装備艦隊の戦艦・巡洋戦艦・航空戦艦に与えるダメージを上昇させる（効果は戦術補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 20012,
@@ -513,8 +513,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20021] = {
-		desc_world = "指揮ニャとして装備されている場合、艦隊の戦艦・巡洋戦艦・航空戦艦の火力・対空がアップ（效果中・効果は指揮補助ステータスによる)",
 		name = "ロイヤルケーキ ",
+		desc_world = "指揮ニャとして装備されている場合、艦隊の戦艦・巡洋戦艦・航空戦艦の火力・対空がアップ（效果中・効果は指揮補助ステータスによる)",
 		next_id = 20022,
 		exp = 1,
 		prev_id = 0,
@@ -530,8 +530,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20022] = {
-		desc_world = "指揮ニャとして装備され、艦隊にロイヤル所属艦船が4隻以上ある場合、戦闘開始時発動：30秒間味方前衛艦隊の受けるダメージを軽減する（効果は兵站補助ステータスによる)",
 		name = "ロイヤルケーキ ",
+		desc_world = "指揮ニャとして装備され、艦隊にロイヤル所属艦船が4隻以上ある場合、戦闘開始時発動：30秒間味方前衛艦隊の受けるダメージを軽減する（効果は兵站補助ステータスによる)",
 		next_id = 20023,
 		exp = 3,
 		prev_id = 20021,
@@ -549,8 +549,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20023] = {
-		desc_world = "指揮ニャとして装備されている場合、味方ロイヤル艦船の回避がアップ（効果大・効果は兵站補助ステータスによる)",
 		name = "ロイヤルケーキ ",
+		desc_world = "指揮ニャとして装備されている場合、味方ロイヤル艦船の回避がアップ（効果大・効果は兵站補助ステータスによる)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 20022,
@@ -570,8 +570,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "マネーキャッチ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 21012,
 		exp = 1,
 		prev_id = 0,
@@ -587,8 +587,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21012] = {
-		desc_world = "参謀ニャとして装備されている場合、輸送艦隊との戦闘で装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果大・効果は戦術補助ステータスによる）",
 		name = "マネーキャッチ",
+		desc_world = "参謀ニャとして装備されている場合、輸送艦隊との戦闘で装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果大・効果は戦術補助ステータスによる）",
 		next_id = 21013,
 		exp = 3,
 		prev_id = 21011,
@@ -606,8 +606,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21013] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の雷装を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		name = "マネーキャッチ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の雷装を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21012,
@@ -627,8 +627,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21021] = {
-		desc_world = "参謀ニャとして装備されている場合、偵察艦隊との戦闘で装備艦隊の駆逐艦の命中を上昇させる（効果中・効果は戦術補助ステータスによる）",
 		name = "スカウトキャッチ",
+		desc_world = "参謀ニャとして装備されている場合、偵察艦隊との戦闘で装備艦隊の駆逐艦の命中を上昇させる（効果中・効果は戦術補助ステータスによる）",
 		next_id = 21022,
 		exp = 1,
 		prev_id = 0,
@@ -644,8 +644,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "スカウトキャッチ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 21023,
 		exp = 3,
 		prev_id = 21021,
@@ -663,8 +663,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21023] = {
-		desc_world = "敵偵察艦隊が装備艦隊周辺3マス以内に存在する場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "スカウトキャッチ",
+		desc_world = "敵偵察艦隊が装備艦隊周辺3マス以内に存在する場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21022,
@@ -684,8 +684,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21031] = {
-		desc_world = "参謀ニャとして装備されている場合、艦隊の軽空母・空母の命中がアップ（効果小・効果は戦術補助ステータスによる)",
 		name = "ウォッチキャッチ ",
+		desc_world = "参謀ニャとして装備されている場合、艦隊の軽空母・空母の命中がアップ（効果小・効果は戦術補助ステータスによる)",
 		next_id = 21032,
 		exp = 1,
 		prev_id = 0,
@@ -701,8 +701,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21032] = {
-		desc_world = "敵偵察艦隊が装備艦隊周辺2マス以内に存在する場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "ウォッチキャッチ ",
+		desc_world = "敵偵察艦隊が装備艦隊周辺2マス以内に存在する場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 21033,
 		exp = 3,
 		prev_id = 21031,
@@ -720,8 +720,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21033] = {
-		desc_world = "参謀ニャとして装備されている場合、艦隊の軽空母・空母の航空がアップ(效果中・効果は指揮補助ステータスによる)",
 		name = "ウォッチキャッチ ",
+		desc_world = "参謀ニャとして装備されている場合、艦隊の軽空母・空母の航空がアップ(效果中・効果は指揮補助ステータスによる)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21032,
@@ -741,8 +741,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21041] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "ドッジキャッチ ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 21042,
 		exp = 1,
 		prev_id = 0,
@@ -758,8 +758,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21042] = {
-		desc_world = "参謀ニャとして装備されている場合、艦隊の戦艦・巡洋戦艦・航空戦艦の装填がアップ(效果小・効果は指揮補助ステータスによる)",
 		name = "ドッジキャッチ ",
+		desc_world = "参謀ニャとして装備されている場合、艦隊の戦艦・巡洋戦艦・航空戦艦の装填がアップ(效果小・効果は指揮補助ステータスによる)",
 		next_id = 21043,
 		exp = 3,
 		prev_id = 21041,
@@ -777,8 +777,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21043] = {
-		desc_world = "参謀ニャとして装備されている場合、艦隊のロイヤル艦船の火力がアップ(效果小・効果は戦術補助ステータスによる)",
 		name = "ドッジキャッチ ",
+		desc_world = "参謀ニャとして装備されている場合、艦隊のロイヤル艦船の火力がアップ(效果小・効果は戦術補助ステータスによる)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21042,
@@ -798,8 +798,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の装填を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "戦艦補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の装填を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 22012,
 		exp = 1,
 		prev_id = 0,
@@ -815,8 +815,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の命中を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "戦艦補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の命中を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 22013,
 		exp = 3,
 		prev_id = 22011,
@@ -834,8 +834,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22013] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の火力を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "戦艦補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の火力を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 22012,
@@ -855,8 +855,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22021] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "巡洋戦術にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 22022,
 		exp = 1,
 		prev_id = 0,
@@ -872,8 +872,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "巡洋戦術にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 22023,
 		exp = 3,
 		prev_id = 22021,
@@ -891,8 +891,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22023] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "巡洋戦術にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 22022,
@@ -912,8 +912,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空・装填を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "反撃毛玉拳",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空・装填を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 30012,
 		exp = 1,
 		prev_id = 0,
@@ -929,8 +929,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の空母・軽空母の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "反撃毛玉拳",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の空母・軽空母の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 30013,
 		exp = 3,
 		prev_id = 30011,
@@ -948,8 +948,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30013] = {
-		desc_world = "戦闘開始時、装備艦隊の主力艦隊が空母（もしくは軽空母）一隻のみである場合、最初の航空攻撃の装填が8%アップし、一度だけ航空攻撃隊に雷撃機を追加する",
 		name = "反撃毛玉拳",
+		desc_world = "戦闘開始時、装備艦隊の主力艦隊が空母（もしくは軽空母）一隻のみである場合、最初の航空攻撃の装填が8%アップし、一度だけ航空攻撃隊に雷撃機を追加する",
 		next_id = 0,
 		exp = 0,
 		prev_id = 30012,
@@ -969,8 +969,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30021] = {
-		desc_world = "指揮ニャとして装備されている場合、艦隊の軽巡・重巡・超甲巡の火力・雷装がアップ（効果中・効果は戦術補助ステータスによる）)",
 		name = "鉄底尻尾突 ",
+		desc_world = "指揮ニャとして装備されている場合、艦隊の軽巡・重巡・超甲巡の火力・雷装がアップ（効果中・効果は戦術補助ステータスによる）)",
 		next_id = 30022,
 		exp = 1,
 		prev_id = 0,
@@ -986,8 +986,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30022] = {
-		desc_world = "指揮ニャとして装備されている場合、艦隊周囲2マス内に敵主力艦隊が存在している場合、旗艦の受けるダメージを軽減する(効果は指揮補助ステータスによる)",
 		name = "鉄底尻尾突 ",
+		desc_world = "指揮ニャとして装備されている場合、艦隊周囲2マス内に敵主力艦隊が存在している場合、旗艦の受けるダメージを軽減する(効果は指揮補助ステータスによる)",
 		next_id = 30023,
 		exp = 3,
 		prev_id = 30021,
@@ -1005,8 +1005,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30023] = {
-		desc_world = "指揮ニャとして装備されている場合、主力艦隊との戦闘開始後30秒間、艦隊の軽巡・重巡・超甲巡の命中・回避がアップ(效果大・効果は戦術補助ステータスによる)",
 		name = "鉄底尻尾突 ",
+		desc_world = "指揮ニャとして装備されている場合、主力艦隊との戦闘開始後30秒間、艦隊の軽巡・重巡・超甲巡の命中・回避がアップ(效果大・効果は戦術補助ステータスによる)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 30022,
@@ -1026,8 +1026,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "必殺三段腹",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 31012,
 		exp = 1,
 		prev_id = 0,
@@ -1043,8 +1043,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		name = "必殺三段腹",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽空母・空母の航空を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		next_id = 31013,
 		exp = 3,
 		prev_id = 31011,
@@ -1062,8 +1062,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31013] = {
-		desc_world = "装備艦隊の旗艦が軽空母・空母である場合、戦闘開始15秒後特殊先制航空攻撃を行う",
 		name = "必殺三段腹",
+		desc_world = "装備艦隊の旗艦が軽空母・空母である場合、戦闘開始15秒後特殊先制航空攻撃を行う",
 		next_id = 0,
 		exp = 0,
 		prev_id = 31012,
@@ -1083,8 +1083,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31021] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "直感野生勘",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 31022,
 		exp = 1,
 		prev_id = 0,
@@ -1100,8 +1100,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果中・効果は兵站補助ステータスによる）",
 		name = "直感野生勘",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果中・効果は兵站補助ステータスによる）",
 		next_id = 31023,
 		exp = 3,
 		prev_id = 31021,
@@ -1119,8 +1119,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31023] = {
-		desc_world = "参謀ニャとして装備されていており、かつ前衛艦隊が駆逐艦一隻のみで編成されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果大・効果は指揮補助ステータスによる）",
 		name = "直感野生勘",
+		desc_world = "参謀ニャとして装備されていており、かつ前衛艦隊が駆逐艦一隻のみで編成されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果大・効果は指揮補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 31022,
@@ -1140,8 +1140,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "巡洋指揮にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 32012,
 		exp = 1,
 		prev_id = 0,
@@ -1157,8 +1157,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の雷装を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "巡洋指揮にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の雷装を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 32013,
 		exp = 3,
 		prev_id = 32011,
@@ -1176,8 +1176,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32013] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の雷装を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "巡洋指揮にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の雷装を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 32012,
@@ -1197,8 +1197,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32021] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の命中を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "戦艦補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の命中を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 32022,
 		exp = 1,
 		prev_id = 0,
@@ -1214,8 +1214,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の対空を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "戦艦補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の対空を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 32023,
 		exp = 3,
 		prev_id = 32021,
@@ -1233,8 +1233,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32023] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の火力を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "戦艦補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の火力を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 32022,
@@ -1254,8 +1254,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40011] = {
-		desc_world = "装備艦隊の潜水艦・潜水空母の雷装を上昇させる（効果小・効果は指揮・兵站補助ステータスによる）",
 		name = "静寂のシュトース",
+		desc_world = "装備艦隊の潜水艦・潜水空母の雷装を上昇させる（効果小・効果は指揮・兵站補助ステータスによる）",
 		next_id = 40012,
 		exp = 1,
 		prev_id = 0,
@@ -1271,8 +1271,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40012] = {
-		desc_world = "指揮ニャとして装備されている場合、装備艦隊の潜水艦の潜航力が15アップ",
 		name = "静寂のシュトース",
+		desc_world = "指揮ニャとして装備されている場合、装備艦隊の潜水艦の潜航力が15アップ",
 		next_id = 40013,
 		exp = 3,
 		prev_id = 40011,
@@ -1290,8 +1290,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40013] = {
-		desc_world = "指揮ニャとして装備されている場合、装備艦隊の潜水艦隊旗艦が戦場に到達した場合、特殊魚雷攻撃を行う",
 		name = "静寂のシュトース",
+		desc_world = "指揮ニャとして装備されている場合、装備艦隊の潜水艦隊旗艦が戦場に到達した場合、特殊魚雷攻撃を行う",
 		next_id = 0,
 		exp = 0,
 		prev_id = 40012,
@@ -1311,8 +1311,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40021] = {
-		desc_world = "参謀ニャとして装備されている場合、艦隊の戦艦・巡洋戦艦・航空戦艦の火力・命中がアップ（効果中・効果は指揮補助ステータスによる)",
 		name = "根性のぐりゅっく ",
+		desc_world = "参謀ニャとして装備されている場合、艦隊の戦艦・巡洋戦艦・航空戦艦の火力・命中がアップ（効果中・効果は指揮補助ステータスによる)",
 		next_id = 40022,
 		exp = 1,
 		prev_id = 0,
@@ -1328,8 +1328,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40022] = {
-		desc_world = "参謀ニャとして装備され、装備艦隊の旗艦が戦艦・巡洋戦艦・航空戦艦である場合、戦闘開始後20秒のとき50％で特殊弾幕を展開する",
 		name = "根性のぐりゅっく ",
+		desc_world = "参謀ニャとして装備され、装備艦隊の旗艦が戦艦・巡洋戦艦・航空戦艦である場合、戦闘開始後20秒のとき50％で特殊弾幕を展開する",
 		next_id = 40023,
 		exp = 3,
 		prev_id = 40021,
@@ -1347,8 +1347,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40023] = {
-		desc_world = "参謀ニャとして装備されている場合、主力艦隊と交戦時、艦隊の戦艦・巡洋戦艦・航空戦艦の受けるダメージを軽減し(効果は兵站補助ステータスによる)、装填をアップさせる（効果中・効果は兵站補助ステータスによる）",
 		name = "根性のぐりゅっく ",
+		desc_world = "参謀ニャとして装備されている場合、主力艦隊と交戦時、艦隊の戦艦・巡洋戦艦・航空戦艦の受けるダメージを軽減し(効果は兵站補助ステータスによる)、装填をアップさせる（効果中・効果は兵站補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 40022,
@@ -1368,8 +1368,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "海のリッター",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 41012,
 		exp = 1,
 		prev_id = 0,
@@ -1385,8 +1385,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の命中を上昇させる（効果中・効果は戦術補助ステータスによる）",
 		name = "海のリッター",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の戦艦・巡洋戦艦・航空戦艦の命中を上昇させる（効果中・効果は戦術補助ステータスによる）",
 		next_id = 41013,
 		exp = 3,
 		prev_id = 41011,
@@ -1404,8 +1404,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41013] = {
-		desc_world = "敵主力艦隊と戦闘時、味方旗艦が受けるダメージを軽減させる（効果は戦術補助ステータスによる）",
 		name = "海のリッター",
+		desc_world = "敵主力艦隊と戦闘時、味方旗艦が受けるダメージを軽減させる（効果は戦術補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 41012,
@@ -1425,8 +1425,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41021] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の潜水艦・潜水空母の雷装を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "海のエードゥル",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の潜水艦・潜水空母の雷装を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 41022,
 		exp = 1,
 		prev_id = 0,
@@ -1442,8 +1442,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の潜水艦・潜水空母の命中を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		name = "海のエードゥル",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の潜水艦・潜水空母の命中を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		next_id = 41023,
 		exp = 3,
 		prev_id = 41021,
@@ -1461,8 +1461,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41023] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の潜水艦の潜航力が5アップ",
 		name = "海のエードゥル",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の潜水艦の潜航力が5アップ",
 		next_id = 0,
 		exp = 0,
 		prev_id = 41022,
@@ -1482,8 +1482,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41031] = {
-		desc_world = "参謀ニャとして装備されている場合、艦隊の潜水艦・潜水空母の雷装がアップ(效果小・効果は指揮補助ステータスによる)",
 		name = "海のヴェヒター ",
+		desc_world = "参謀ニャとして装備されている場合、艦隊の潜水艦・潜水空母の雷装がアップ(效果小・効果は指揮補助ステータスによる)",
 		next_id = 41032,
 		exp = 1,
 		prev_id = 0,
@@ -1499,8 +1499,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41032] = {
-		desc_world = "参謀ニャとして装備されている場合、艦隊の潜水艦・潜水母艦の回避がアップ(效果中・効果は指揮補助ステータスによる)",
 		name = "海のヴェヒター ",
+		desc_world = "参謀ニャとして装備されている場合、艦隊の潜水艦・潜水母艦の回避がアップ(效果中・効果は指揮補助ステータスによる)",
 		next_id = 41033,
 		exp = 3,
 		prev_id = 41031,
@@ -1518,8 +1518,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41033] = {
-		desc_world = "潜水艦隊の参謀ニャとして装備されている場合、旗艦が戦艦・巡洋戦艦・航空戦の艦隊が装備艦隊の潜水支援を発動した時、味方潜水艦・潜水母艦の命中がアップ(效果中・効果は指揮補助ステータスによる)",
 		name = "海のヴェヒター ",
+		desc_world = "潜水艦隊の参謀ニャとして装備されている場合、旗艦が戦艦・巡洋戦艦・航空戦の艦隊が装備艦隊の潜水支援を発動した時、味方潜水艦・潜水母艦の命中がアップ(效果中・効果は指揮補助ステータスによる)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 41032,
@@ -1539,8 +1539,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42011] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "巡洋補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の回避を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 42012,
 		exp = 1,
 		prev_id = 0,
@@ -1556,8 +1556,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42012] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "巡洋補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 42013,
 		exp = 3,
 		prev_id = 42011,
@@ -1575,8 +1575,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42013] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "巡洋補給にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の軽巡・重巡・超巡の火力を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 42012,
@@ -1596,8 +1596,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42021] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		name = "駆逐指揮にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の回避を上昇させる（効果小・効果は指揮補助ステータスによる）",
 		next_id = 42022,
 		exp = 1,
 		prev_id = 0,
@@ -1613,8 +1613,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42022] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		name = "駆逐指揮にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の命中を上昇させる（効果小・効果は戦術補助ステータスによる）",
 		next_id = 42023,
 		exp = 3,
 		prev_id = 42021,
@@ -1632,8 +1632,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42023] = {
-		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		name = "駆逐指揮にゃ",
+		desc_world = "参謀ニャとして装備されている場合、装備艦隊の駆逐艦の雷装を上昇させる（効果小・効果は兵站補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 42022,
@@ -1653,8 +1653,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960011] = {
-		desc_world = "装備艦隊の戦艦・巡洋戦艦・航空戦艦・風帆Mの火力を上昇させる（効果中、効果は指揮ステータスによる）",
 		name = "果てへレッツゴー",
+		desc_world = "装備艦隊の戦艦・巡洋戦艦・航空戦艦・風帆Mの火力を上昇させる（効果中、効果は指揮ステータスによる）",
 		next_id = 960012,
 		exp = 0,
 		prev_id = 0,
@@ -1676,8 +1676,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960012] = {
-		desc_world = "装備艦隊に風帆艦船がいる場合、味方旗艦が受けるダメージを軽減する（効果は戦術ステータスによる）",
 		name = "果てへレッツゴー",
+		desc_world = "装備艦隊に風帆艦船がいる場合、味方旗艦が受けるダメージを軽減する（効果は戦術ステータスによる）",
 		next_id = 960013,
 		exp = 0,
 		prev_id = 960011,
@@ -1699,8 +1699,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960013] = {
-		desc_world = "装備艦隊の風帆V、風帆Mの回避を上昇させる（効果大、効果は戦術ステータスによる）",
 		name = "果てへレッツゴー",
+		desc_world = "装備艦隊の風帆V、風帆Mの回避を上昇させる（効果大、効果は戦術ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960012,
@@ -1722,8 +1722,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960021] = {
-		desc_world = "装備艦隊の軽巡・重巡・超巡・風帆Vの命中を上昇させる（効果中、効果は指揮ステータスによる）",
 		name = "私掠らいせんしー",
+		desc_world = "装備艦隊の軽巡・重巡・超巡・風帆Vの命中を上昇させる（効果中、効果は指揮ステータスによる）",
 		next_id = 960022,
 		exp = 0,
 		prev_id = 0,
@@ -1743,8 +1743,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960022] = {
-		desc_world = "装備艦隊から3マス以内の距離に敵偵察艦隊がいる場合、装備艦隊の風帆Vの回避がアップ（効果小、効果は指揮ステータスによる）",
 		name = "私掠らいせんしー",
+		desc_world = "装備艦隊から3マス以内の距離に敵偵察艦隊がいる場合、装備艦隊の風帆Vの回避がアップ（効果小、効果は指揮ステータスによる）",
 		next_id = 960023,
 		exp = 0,
 		prev_id = 960021,
@@ -1764,8 +1764,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960023] = {
-		desc_world = "装備艦隊に風帆艦船がいる場合、味方軽巡・重巡・風帆Vが受けるダメージを軽減する（効果は戦術ステータスによる）",
 		name = "私掠らいせんしー",
+		desc_world = "装備艦隊に風帆艦船がいる場合、味方軽巡・重巡・風帆Vが受けるダメージを軽減する（効果は戦術ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960022,
@@ -1785,8 +1785,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960031] = {
-		desc_world = "潜水艦隊の指揮ニャとして装備されている場合、装備艦隊の潜航力+5",
 		name = "さむ・ざ・らっしゅ",
+		desc_world = "潜水艦隊の指揮ニャとして装備されている場合、装備艦隊の潜航力+5",
 		next_id = 960032,
 		exp = 0,
 		prev_id = 0,
@@ -1806,8 +1806,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960032] = {
-		desc_world = "潜水艦隊の指揮ニャとして装備されている場合、戦闘開始時味方の風帆艦船の耐久が上限の2％分回復する",
 		name = "さむ・ざ・らっしゅ",
+		desc_world = "潜水艦隊の指揮ニャとして装備されている場合、戦闘開始時味方の風帆艦船の耐久が上限の2％分回復する",
 		next_id = 960033,
 		exp = 0,
 		prev_id = 960031,
@@ -1827,8 +1827,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960033] = {
-		desc_world = "潜水艦隊の指揮ニャとして装備されている場合、装備艦隊の潜水艦、潜水母艦、風帆Sの命中がアップ（効果中、効果は戦術ステータスによる）",
 		name = "さむ・ざ・らっしゅ",
+		desc_world = "潜水艦隊の指揮ニャとして装備されている場合、装備艦隊の潜水艦、潜水母艦、風帆Sの命中がアップ（効果中、効果は戦術ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960032,
@@ -1848,8 +1848,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960041] = {
-		desc_world = "艦隊に風帆艦船がいる場合、味方前衛艦隊が受けるダメージを軽減する（効果は指揮補助ステータスによる）",
 		name = "ファンシーりゃくだつー",
+		desc_world = "艦隊に風帆艦船がいる場合、味方前衛艦隊が受けるダメージを軽減する（効果は指揮補助ステータスによる）",
 		next_id = 960042,
 		exp = 0,
 		prev_id = 0,
@@ -1871,8 +1871,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960042] = {
-		desc_world = "指揮ニャとして装備されている場合、艦隊全員の火力がアップする（効果中・効果は戦術補助ステータスによる）",
 		name = "ファンシーりゃくだつー",
+		desc_world = "指揮ニャとして装備されている場合、艦隊全員の火力がアップする（効果中・効果は戦術補助ステータスによる）",
 		next_id = 960043,
 		exp = 0,
 		prev_id = 960041,
@@ -1894,8 +1894,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960043] = {
-		desc_world = "艦隊メンバーが戦闘中ダメージを受け耐久が上限の30％を下回った場合に1度だけ、その艦の耐久を上限の5％分回復する",
 		name = "ファンシーりゃくだつー",
+		desc_world = "艦隊メンバーが戦闘中ダメージを受け耐久が上限の30％を下回った場合に1度だけ、その艦の耐久を上限の5％分回復する",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960042,
@@ -1917,8 +1917,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960051] = {
-		desc_world = "潜水艦隊の艦船に装備されている場合、艦隊の潜水艦の潜航力が5アップ",
 		name = "こつこつルール",
+		desc_world = "潜水艦隊の艦船に装備されている場合、艦隊の潜水艦の潜航力が5アップ",
 		next_id = 960052,
 		exp = 0,
 		prev_id = 0,
@@ -1938,8 +1938,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960052] = {
-		desc_world = "潜水艦隊に装備されている場合、戦闘開始時艦隊の風帆Sの火力、潜水艦・潜水空母の雷装を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		name = "こつこつルール",
+		desc_world = "潜水艦隊に装備されている場合、戦闘開始時艦隊の風帆Sの火力、潜水艦・潜水空母の雷装を上昇させる（効果中・効果は指揮補助ステータスによる）",
 		next_id = 960053,
 		exp = 0,
 		prev_id = 960051,
@@ -1959,8 +1959,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960053] = {
-		desc_world = "所属艦隊に「ロイヤル・フォーチュン」がいる場合、戦闘開始時に1度だけ特殊弾幕を展開する",
 		name = "こつこつルール",
+		desc_world = "所属艦隊に「ロイヤル・フォーチュン」がいる場合、戦闘開始時に1度だけ特殊弾幕を展開する",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960052,
@@ -1980,8 +1980,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960061] = {
-		desc_world = "装備艦隊の戦艦・巡洋戦艦・航空戦艦・風帆Mの火力を上昇させる（効果中、効果は戦術ステータスによる）",
 		name = "未了のれじぇんど",
+		desc_world = "装備艦隊の戦艦・巡洋戦艦・航空戦艦・風帆Mの火力を上昇させる（効果中、効果は戦術ステータスによる）",
 		next_id = 960062,
 		exp = 0,
 		prev_id = 0,
@@ -2001,8 +2001,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960062] = {
-		desc_world = "主力艦隊と交戦する時、装備艦隊の戦艦・正規空母・風帆Mの命中を上昇させる（効果中、効果は戦術ステータスによる）",
 		name = "未了のれじぇんど",
+		desc_world = "主力艦隊と交戦する時、装備艦隊の戦艦・正規空母・風帆Mの命中を上昇させる（効果中、効果は戦術ステータスによる）",
 		next_id = 960063,
 		exp = 0,
 		prev_id = 960061,
@@ -2022,8 +2022,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960063] = {
-		desc_world = "装備艦隊にクイーン・アンズ・リベンジがいる場合、戦闘開始時に一度だけ特殊弾幕を展開する",
 		name = "未了のれじぇんど",
+		desc_world = "装備艦隊にクイーン・アンズ・リベンジがいる場合、戦闘開始時に一度だけ特殊弾幕を展開する",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960062,
@@ -2043,8 +2043,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960071] = {
-		desc_world = "参謀にゃとして装備されている場合、装備艦隊の軽巡・重巡・超巡・風帆Vの回避を上昇させる（効果小、効果は補助ステータスによる）",
 		name = "海賊紳士の伝説",
+		desc_world = "参謀にゃとして装備されている場合、装備艦隊の軽巡・重巡・超巡・風帆Vの回避を上昇させる（効果小、効果は補助ステータスによる）",
 		next_id = 960072,
 		exp = 0,
 		prev_id = 0,
@@ -2066,8 +2066,8 @@ pg.base.commander_skill_template = {}
 end)()
 ;(function()
 	pg.base.commander_skill_template[960072] = {
-		desc_world = "参謀にゃとして装備されている場合、装備艦隊の前衛艦隊の火力を上昇させる（効果小、効果は補助ステータスによる）",
 		name = "海賊紳士の伝説",
+		desc_world = "参謀にゃとして装備されている場合、装備艦隊の前衛艦隊の火力を上昇させる（効果小、効果は補助ステータスによる）",
 		next_id = 960073,
 		exp = 0,
 		prev_id = 960071,
@@ -2087,8 +2087,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960073] = {
-		desc_world = "装備艦隊の旗艦か前衛艦隊先頭艦が戦闘中にダメージを受け、耐久が上限の50％を下回った場合に1度だけ、耐久が上限の5％分回復する",
 		name = "海賊紳士の伝説",
+		desc_world = "装備艦隊の旗艦か前衛艦隊先頭艦が戦闘中にダメージを受け、耐久が上限の50％を下回った場合に1度だけ、耐久が上限の5％分回復する",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960072,
@@ -2108,8 +2108,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960081] = {
-		desc_world = "装備艦隊の軽巡・駆逐・風帆Vの回避を上昇させる（効果中、効果は補助ステータスによる）",
 		name = "迅速と勇気",
+		desc_world = "装備艦隊の軽巡・駆逐・風帆Vの回避を上昇させる（効果中、効果は補助ステータスによる）",
 		next_id = 960082,
 		exp = 0,
 		prev_id = 0,
@@ -2135,8 +2135,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960082] = {
-		desc_world = "装備艦隊の軽巡・駆逐・風帆Vの命中を上昇させる（効果中、効果は指揮ステータスによる）",
 		name = "迅速と勇気",
+		desc_world = "装備艦隊の軽巡・駆逐・風帆Vの命中を上昇させる（効果中、効果は指揮ステータスによる）",
 		next_id = 960083,
 		exp = 0,
 		prev_id = 960081,
@@ -2162,8 +2162,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960083] = {
-		desc_world = "装備艦隊に風帆艦船がいる、または前衛艦隊が1隻のみの場合、前衛艦隊が受けるダメージを軽減する（効果は補助ステータスによる）",
 		name = "迅速と勇気",
+		desc_world = "装備艦隊に風帆艦船がいる、または前衛艦隊が1隻のみの場合、前衛艦隊が受けるダメージを軽減する（効果は補助ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960082,
@@ -2189,8 +2189,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960091] = {
-		desc_world = "装備艦隊に風帆艦船がいる場合、戦闘開始時に一度だけ特殊弾幕を展開する",
 		name = "予言に耳を",
+		desc_world = "装備艦隊に風帆艦船がいる場合、戦闘開始時に一度だけ特殊弾幕を展開する",
 		next_id = 960092,
 		exp = 0,
 		prev_id = 0,
@@ -2210,8 +2210,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960092] = {
-		desc_world = "指揮ニャとして装備されている場合、装備艦隊の前衛艦隊の火力を上昇させる（効果小、効果は指揮ステータスによる）",
 		name = "予言に耳を",
+		desc_world = "指揮ニャとして装備されている場合、装備艦隊の前衛艦隊の火力を上昇させる（効果小、効果は指揮ステータスによる）",
 		next_id = 960093,
 		exp = 0,
 		prev_id = 960091,
@@ -2231,8 +2231,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960093] = {
-		desc_world = "指揮ニャとして装備されている場合、装備艦隊の風帆艦船の命中を上昇させる（効果小、効果は指揮ステータスによる）",
 		name = "予言に耳を",
+		desc_world = "指揮ニャとして装備されている場合、装備艦隊の風帆艦船の命中を上昇させる（効果小、効果は指揮ステータスによる）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960092,

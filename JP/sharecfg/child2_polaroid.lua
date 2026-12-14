@@ -231,13 +231,13 @@ pg.base.child2_polaroid = {}
 
 ;(function()
 	pg.base.child2_polaroid[1] = {
-		pic = "polaroid_oceana_1_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_1_1_b",
-		id = 1,
 		group = 1,
 		title = "夏の庭園",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_1_1",
+		character = 1,
+		id = 1,
 		desc = {
 			1001,
 			1002
@@ -247,13 +247,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[2] = {
-		pic = "polaroid_oceana_1_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_1_2_b",
-		id = 2,
 		group = 1,
 		title = "夏の庭園",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_1_2",
+		character = 1,
+		id = 2,
 		desc = {
 			1001,
 			1002
@@ -263,13 +263,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[3] = {
-		pic = "polaroid_oceana_1_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_1_3_b",
-		id = 3,
 		group = 1,
 		title = "夏の庭園",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_1_3",
+		character = 1,
+		id = 3,
 		desc = {
 			1001,
 			1002
@@ -279,13 +279,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[4] = {
-		pic = "polaroid_oceana_2_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_2_1_b",
-		id = 4,
 		group = 2,
 		title = "白い謎",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_2_1",
+		character = 1,
+		id = 4,
 		desc = {
 			1003,
 			1004
@@ -295,13 +295,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[5] = {
-		pic = "polaroid_oceana_2_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_2_2_b",
-		id = 5,
 		group = 2,
 		title = "白い謎",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_2_2",
+		character = 1,
+		id = 5,
 		desc = {
 			1003,
 			1004
@@ -311,13 +311,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[6] = {
-		pic = "polaroid_oceana_2_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_2_3_b",
-		id = 6,
 		group = 2,
 		title = "白い謎",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_2_3",
+		character = 1,
+		id = 6,
 		desc = {
 			1003,
 			1004
@@ -327,13 +327,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[7] = {
-		pic = "polaroid_oceana_3_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_3_1_b",
-		id = 7,
 		group = 3,
 		title = "遠望",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_3_1",
+		character = 1,
+		id = 7,
 		desc = {
 			1005,
 			1006
@@ -343,13 +343,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[8] = {
-		pic = "polaroid_oceana_3_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_3_2_b",
-		id = 8,
 		group = 3,
 		title = "遠望",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_3_2",
+		character = 1,
+		id = 8,
 		desc = {
 			1005,
 			1006
@@ -359,13 +359,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[9] = {
-		pic = "polaroid_oceana_3_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_3_3_b",
-		id = 9,
 		group = 3,
 		title = "遠望",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_3_3",
+		character = 1,
+		id = 9,
 		desc = {
 			1005,
 			1006
@@ -375,13 +375,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[10] = {
-		pic = "polaroid_oceana_4_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_4_1_b",
-		id = 10,
 		group = 4,
 		title = "桜の並木道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_4_1",
+		character = 1,
+		id = 10,
 		desc = {
 			1007,
 			1008
@@ -391,13 +391,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[11] = {
-		pic = "polaroid_oceana_4_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_4_2_b",
-		id = 11,
 		group = 4,
 		title = "桜の並木道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_4_2",
+		character = 1,
+		id = 11,
 		desc = {
 			1007,
 			1008
@@ -407,13 +407,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[12] = {
-		pic = "polaroid_oceana_4_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_4_3_b",
-		id = 12,
 		group = 4,
 		title = "桜の並木道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_4_3",
+		character = 1,
+		id = 12,
 		desc = {
 			1007,
 			1008
@@ -423,13 +423,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[13] = {
-		pic = "polaroid_oceana_5_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_5_1_b",
-		id = 13,
 		group = 5,
 		title = "初雪を受けとめて",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_5_1",
+		character = 1,
+		id = 13,
 		desc = {
 			1009,
 			1010
@@ -439,13 +439,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[14] = {
-		pic = "polaroid_oceana_5_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_5_2_b",
-		id = 14,
 		group = 5,
 		title = "初雪を受けとめて",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_5_2",
+		character = 1,
+		id = 14,
 		desc = {
 			1009,
 			1010
@@ -455,13 +455,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[15] = {
-		pic = "polaroid_oceana_5_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_5_3_b",
-		id = 15,
 		group = 5,
 		title = "初雪を受けとめて",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_5_3",
+		character = 1,
+		id = 15,
 		desc = {
 			1009,
 			1010
@@ -471,13 +471,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[16] = {
-		pic = "polaroid_oceana_6_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_6_1_b",
-		id = 16,
 		group = 6,
 		title = "鳥居の道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_6_1",
+		character = 1,
+		id = 16,
 		desc = {
 			1011,
 			1012
@@ -487,13 +487,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[17] = {
-		pic = "polaroid_oceana_6_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_6_2_b",
-		id = 17,
 		group = 6,
 		title = "鳥居の道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_6_2",
+		character = 1,
+		id = 17,
 		desc = {
 			1011,
 			1012
@@ -503,13 +503,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[18] = {
-		pic = "polaroid_oceana_6_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_6_3_b",
-		id = 18,
 		group = 6,
 		title = "鳥居の道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_6_3",
+		character = 1,
+		id = 18,
 		desc = {
 			1011,
 			1012
@@ -519,13 +519,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[19] = {
-		pic = "polaroid_oceana_7_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_7_1_b",
-		id = 19,
 		group = 7,
 		title = "灯りの下",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_7_1",
+		character = 1,
+		id = 19,
 		desc = {
 			1013,
 			1014
@@ -535,13 +535,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[20] = {
-		pic = "polaroid_oceana_7_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_7_2_b",
-		id = 20,
 		group = 7,
 		title = "灯りの下",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_7_2",
+		character = 1,
+		id = 20,
 		desc = {
 			1013,
 			1014
@@ -551,13 +551,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[21] = {
-		pic = "polaroid_oceana_7_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_7_3_b",
-		id = 21,
 		group = 7,
 		title = "灯りの下",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_7_3",
+		character = 1,
+		id = 21,
 		desc = {
 			1013,
 			1014
@@ -567,13 +567,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[22] = {
-		pic = "polaroid_oceana_8_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_8_1_b",
-		id = 22,
 		group = 8,
 		title = "林間散歩",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_8_1",
+		character = 1,
+		id = 22,
 		desc = {
 			1015,
 			1016
@@ -583,13 +583,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[23] = {
-		pic = "polaroid_oceana_8_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_8_2_b",
-		id = 23,
 		group = 8,
 		title = "林間散歩",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_8_2",
+		character = 1,
+		id = 23,
 		desc = {
 			1015,
 			1016
@@ -599,13 +599,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[24] = {
-		pic = "polaroid_oceana_8_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_8_3_b",
-		id = 24,
 		group = 8,
 		title = "林間散歩",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_8_3",
+		character = 1,
+		id = 24,
 		desc = {
 			1015,
 			1016
@@ -615,13 +615,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[25] = {
-		pic = "polaroid_oceana_9_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_9_1_b",
-		id = 25,
 		group = 9,
 		title = "黄金の荒野",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_9_1",
+		character = 1,
+		id = 25,
 		desc = {
 			1017,
 			1018,
@@ -632,13 +632,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[26] = {
-		pic = "polaroid_oceana_9_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_9_2_b",
-		id = 26,
 		group = 9,
 		title = "黄金の荒野",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_9_2",
+		character = 1,
+		id = 26,
 		desc = {
 			1017,
 			1018,
@@ -649,13 +649,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[27] = {
-		pic = "polaroid_oceana_9_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_9_3_b",
-		id = 27,
 		group = 9,
 		title = "黄金の荒野",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_9_3",
+		character = 1,
+		id = 27,
 		desc = {
 			1017,
 			1018,
@@ -666,13 +666,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[28] = {
-		pic = "polaroid_oceana_10_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_10_1_b",
-		id = 28,
 		group = 10,
 		title = "二つの道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_10_1",
+		character = 1,
+		id = 28,
 		desc = {
 			1020,
 			1021
@@ -682,13 +682,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[29] = {
-		pic = "polaroid_oceana_10_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_10_2_b",
-		id = 29,
 		group = 10,
 		title = "二つの道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_10_2",
+		character = 1,
+		id = 29,
 		desc = {
 			1020,
 			1021
@@ -698,13 +698,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[30] = {
-		pic = "polaroid_oceana_10_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_10_3_b",
-		id = 30,
 		group = 10,
 		title = "二つの道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_10_3",
+		character = 1,
+		id = 30,
 		desc = {
 			1020,
 			1021
@@ -714,13 +714,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[31] = {
-		pic = "polaroid_oceana_11_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_11_1_b",
-		id = 31,
 		group = 11,
 		title = "舟遊び",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_11_1",
+		character = 1,
+		id = 31,
 		desc = {
 			1022,
 			1023
@@ -730,13 +730,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[32] = {
-		pic = "polaroid_oceana_11_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_11_2_b",
-		id = 32,
 		group = 11,
 		title = "舟遊び",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_11_2",
+		character = 1,
+		id = 32,
 		desc = {
 			1022,
 			1023
@@ -746,13 +746,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[33] = {
-		pic = "polaroid_oceana_11_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_11_3_b",
-		id = 33,
 		group = 11,
 		title = "舟遊び",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_11_3",
+		character = 1,
+		id = 33,
 		desc = {
 			1022,
 			1023
@@ -762,13 +762,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[34] = {
-		pic = "polaroid_oceana_12_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_12_1_b",
-		id = 34,
 		group = 12,
 		title = "潮の音",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_12_1",
+		character = 1,
+		id = 34,
 		desc = {
 			1024,
 			1025
@@ -778,13 +778,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[35] = {
-		pic = "polaroid_oceana_12_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_12_2_b",
-		id = 35,
 		group = 12,
 		title = "潮の音",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_12_2",
+		character = 1,
+		id = 35,
 		desc = {
 			1024,
 			1025
@@ -794,13 +794,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[36] = {
-		pic = "polaroid_oceana_12_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_12_3_b",
-		id = 36,
 		group = 12,
 		title = "潮の音",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_12_3",
+		character = 1,
+		id = 36,
 		desc = {
 			1024,
 			1025
@@ -810,13 +810,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[37] = {
-		pic = "polaroid_oceana_13_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_13_1_b",
-		id = 37,
 		group = 13,
 		title = "朝霧の森",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_13_1",
+		character = 1,
+		id = 37,
 		desc = {
 			1026,
 			1027
@@ -826,13 +826,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[38] = {
-		pic = "polaroid_oceana_13_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_13_2_b",
-		id = 38,
 		group = 13,
 		title = "朝霧の森",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_13_2",
+		character = 1,
+		id = 38,
 		desc = {
 			1026,
 			1027
@@ -842,13 +842,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[39] = {
-		pic = "polaroid_oceana_13_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_13_3_b",
-		id = 39,
 		group = 13,
 		title = "朝霧の森",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_13_3",
+		character = 1,
+		id = 39,
 		desc = {
 			1026,
 			1027
@@ -858,13 +858,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[40] = {
-		pic = "polaroid_oceana_14_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_14_1_b",
-		id = 40,
 		group = 14,
 		title = "古木と提灯",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_14_1",
+		character = 1,
+		id = 40,
 		desc = {
 			1028,
 			1029,
@@ -875,13 +875,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[41] = {
-		pic = "polaroid_oceana_14_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_14_2_b",
-		id = 41,
 		group = 14,
 		title = "古木と提灯",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_14_2",
+		character = 1,
+		id = 41,
 		desc = {
 			1028,
 			1029,
@@ -892,13 +892,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[42] = {
-		pic = "polaroid_oceana_14_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_14_3_b",
-		id = 42,
 		group = 14,
 		title = "古木と提灯",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_14_3",
+		character = 1,
+		id = 42,
 		desc = {
 			1028,
 			1029,
@@ -909,13 +909,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[43] = {
-		pic = "polaroid_oceana_15_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_15_1_b",
-		id = 43,
 		group = 15,
 		title = "かくれんぼの午後",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_15_1",
+		character = 1,
+		id = 43,
 		desc = {
 			1031,
 			1032
@@ -925,13 +925,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[44] = {
-		pic = "polaroid_oceana_15_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_15_2_b",
-		id = 44,
 		group = 15,
 		title = "かくれんぼの午後",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_15_2",
+		character = 1,
+		id = 44,
 		desc = {
 			1031,
 			1032
@@ -941,13 +941,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[45] = {
-		pic = "polaroid_oceana_15_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_15_3_b",
-		id = 45,
 		group = 15,
 		title = "かくれんぼの午後",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_15_3",
+		character = 1,
+		id = 45,
 		desc = {
 			1031,
 			1032
@@ -957,13 +957,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[46] = {
-		pic = "polaroid_oceana_16_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_16_1_b",
-		id = 46,
 		group = 16,
 		title = "橋からの眺め",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_16_1",
+		character = 1,
+		id = 46,
 		desc = {
 			1033,
 			1034
@@ -973,13 +973,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[47] = {
-		pic = "polaroid_oceana_16_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_16_2_b",
-		id = 47,
 		group = 16,
 		title = "橋からの眺め",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_16_2",
+		character = 1,
+		id = 47,
 		desc = {
 			1033,
 			1034
@@ -989,13 +989,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[48] = {
-		pic = "polaroid_oceana_16_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_16_3_b",
-		id = 48,
 		group = 16,
 		title = "橋からの眺め",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_16_3",
+		character = 1,
+		id = 48,
 		desc = {
 			1033,
 			1034
@@ -1005,13 +1005,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[52] = {
-		pic = "polaroid_oceana_18_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_18_1_b",
-		id = 52,
 		group = 18,
 		title = "湖に映った笑顔",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_18_1",
+		character = 1,
+		id = 52,
 		desc = {
 			1035,
 			1036,
@@ -1022,13 +1022,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[53] = {
-		pic = "polaroid_oceana_18_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_18_2_b",
-		id = 53,
 		group = 18,
 		title = "湖に映った笑顔",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_18_2",
+		character = 1,
+		id = 53,
 		desc = {
 			1035,
 			1036,
@@ -1039,13 +1039,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[54] = {
-		pic = "polaroid_oceana_18_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_18_3_b",
-		id = 54,
 		group = 18,
 		title = "湖に映った笑顔",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_18_3",
+		character = 1,
+		id = 54,
 		desc = {
 			1035,
 			1036,
@@ -1056,13 +1056,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[55] = {
-		pic = "polaroid_oceana_19_1",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_19_1_b",
-		id = 55,
 		group = 19,
 		title = "洞口の疑問",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_19_1",
+		character = 1,
+		id = 55,
 		desc = {
 			1038,
 			1039,
@@ -1073,13 +1073,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[56] = {
-		pic = "polaroid_oceana_19_2",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_19_2_b",
-		id = 56,
 		group = 19,
 		title = "洞口の疑問",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_19_2",
+		character = 1,
+		id = 56,
 		desc = {
 			1038,
 			1039,
@@ -1090,13 +1090,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[57] = {
-		pic = "polaroid_oceana_19_3",
-		character = 1,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_oceana_19_3_b",
-		id = 57,
 		group = 19,
 		title = "洞口の疑問",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_oceana_19_3",
+		character = 1,
+		id = 57,
 		desc = {
 			1038,
 			1039,
@@ -1107,13 +1107,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[101] = {
-		pic = "polaroid_explorer_1_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_1_1_b",
-		id = 101,
 		group = 101,
 		title = "初めての船出",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_1_1",
+		character = 2,
+		id = 101,
 		desc = {
 			3600101,
 			3600102
@@ -1123,13 +1123,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[102] = {
-		pic = "polaroid_explorer_1_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_1_2_b",
-		id = 102,
 		group = 101,
 		title = "初めての船出",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_1_2",
+		character = 2,
+		id = 102,
 		desc = {
 			3600101,
 			3600102
@@ -1139,13 +1139,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[103] = {
-		pic = "polaroid_explorer_1_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_1_3_b",
-		id = 103,
 		group = 101,
 		title = "初めての船出",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_1_3",
+		character = 2,
+		id = 103,
 		desc = {
 			3600101,
 			3600102
@@ -1155,13 +1155,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[104] = {
-		pic = "polaroid_explorer_2_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_2_1_b",
-		id = 104,
 		group = 102,
 		title = "池畔の祈り",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_2_1",
+		character = 2,
+		id = 104,
 		desc = {
 			3600201,
 			3600202
@@ -1171,13 +1171,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[105] = {
-		pic = "polaroid_explorer_2_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_2_2_b",
-		id = 105,
 		group = 102,
 		title = "池畔の祈り",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_2_2",
+		character = 2,
+		id = 105,
 		desc = {
 			3600201,
 			3600202
@@ -1187,13 +1187,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[106] = {
-		pic = "polaroid_explorer_2_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_2_3_b",
-		id = 106,
 		group = 102,
 		title = "池畔の祈り",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_2_3",
+		character = 2,
+		id = 106,
 		desc = {
 			3600201,
 			3600202
@@ -1203,13 +1203,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[107] = {
-		pic = "polaroid_explorer_3_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_3_1_b",
-		id = 107,
 		group = 103,
 		title = "水面の倒影",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_3_1",
+		character = 2,
+		id = 107,
 		desc = {
 			3600301,
 			3600302
@@ -1219,13 +1219,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[108] = {
-		pic = "polaroid_explorer_3_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_3_2_b",
-		id = 108,
 		group = 103,
 		title = "水面の倒影",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_3_2",
+		character = 2,
+		id = 108,
 		desc = {
 			3600301,
 			3600302
@@ -1235,13 +1235,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[109] = {
-		pic = "polaroid_explorer_3_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_3_3_b",
-		id = 109,
 		group = 103,
 		title = "水面の倒影",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_3_3",
+		character = 2,
+		id = 109,
 		desc = {
 			3600301,
 			3600302
@@ -1251,13 +1251,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[110] = {
-		pic = "polaroid_explorer_4_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_4_1_b",
-		id = 110,
 		group = 104,
 		title = "カモメの声",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_4_1",
+		character = 2,
+		id = 110,
 		desc = {
 			3600401,
 			3600402
@@ -1267,13 +1267,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[111] = {
-		pic = "polaroid_explorer_4_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_4_2_b",
-		id = 111,
 		group = 104,
 		title = "カモメの声",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_4_2",
+		character = 2,
+		id = 111,
 		desc = {
 			3600401,
 			3600402
@@ -1283,13 +1283,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[112] = {
-		pic = "polaroid_explorer_4_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_4_3_b",
-		id = 112,
 		group = 104,
 		title = "カモメの声",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_4_3",
+		character = 2,
+		id = 112,
 		desc = {
 			3600401,
 			3600402
@@ -1299,13 +1299,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[113] = {
-		pic = "polaroid_explorer_5_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_5_1_b",
-		id = 113,
 		group = 105,
 		title = "凪の湖",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_5_1",
+		character = 2,
+		id = 113,
 		desc = {
 			3600501,
 			3600502
@@ -1315,13 +1315,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[114] = {
-		pic = "polaroid_explorer_5_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_5_2_b",
-		id = 114,
 		group = 105,
 		title = "凪の湖",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_5_2",
+		character = 2,
+		id = 114,
 		desc = {
 			3600501,
 			3600502
@@ -1331,13 +1331,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[115] = {
-		pic = "polaroid_explorer_5_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_5_3_b",
-		id = 115,
 		group = 105,
 		title = "凪の湖",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_5_3",
+		character = 2,
+		id = 115,
 		desc = {
 			3600501,
 			3600502
@@ -1347,13 +1347,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[116] = {
-		pic = "polaroid_explorer_6_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_6_1_b",
-		id = 116,
 		group = 106,
 		title = "湖上の舟遊び",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_6_1",
+		character = 2,
+		id = 116,
 		desc = {
 			3600601,
 			3600602
@@ -1363,13 +1363,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[117] = {
-		pic = "polaroid_explorer_6_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_6_2_b",
-		id = 117,
 		group = 106,
 		title = "湖上の舟遊び",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_6_2",
+		character = 2,
+		id = 117,
 		desc = {
 			3600601,
 			3600602
@@ -1379,13 +1379,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[118] = {
-		pic = "polaroid_explorer_6_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_6_3_b",
-		id = 118,
 		group = 106,
 		title = "湖上の舟遊び",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_6_3",
+		character = 2,
+		id = 118,
 		desc = {
 			3600601,
 			3600602
@@ -1395,13 +1395,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[119] = {
-		pic = "polaroid_explorer_7_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_7_1_b",
-		id = 119,
 		group = 107,
 		title = "遠方",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_7_1",
+		character = 2,
+		id = 119,
 		desc = {
 			3600701,
 			3600702
@@ -1411,13 +1411,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[120] = {
-		pic = "polaroid_explorer_7_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_7_2_b",
-		id = 120,
 		group = 107,
 		title = "遠方",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_7_2",
+		character = 2,
+		id = 120,
 		desc = {
 			3600701,
 			3600702
@@ -1427,13 +1427,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[121] = {
-		pic = "polaroid_explorer_7_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_7_3_b",
-		id = 121,
 		group = 107,
 		title = "遠方",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_7_3",
+		character = 2,
+		id = 121,
 		desc = {
 			3600701,
 			3600702
@@ -1443,13 +1443,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[122] = {
-		pic = "polaroid_explorer_8_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_8_1_b",
-		id = 122,
 		group = 108,
 		title = "揺らめく光",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_8_1",
+		character = 2,
+		id = 122,
 		desc = {
 			3600801,
 			3600802
@@ -1459,13 +1459,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[123] = {
-		pic = "polaroid_explorer_8_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_8_2_b",
-		id = 123,
 		group = 108,
 		title = "揺らめく光",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_8_2",
+		character = 2,
+		id = 123,
 		desc = {
 			3600801,
 			3600802
@@ -1475,13 +1475,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[124] = {
-		pic = "polaroid_explorer_8_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_8_3_b",
-		id = 124,
 		group = 108,
 		title = "揺らめく光",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_8_3",
+		character = 2,
+		id = 124,
 		desc = {
 			3600801,
 			3600802
@@ -1491,13 +1491,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[125] = {
-		pic = "polaroid_explorer_9_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_9_1_b",
-		id = 125,
 		group = 109,
 		title = "星空の下で",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_9_1",
+		character = 2,
+		id = 125,
 		desc = {
 			3600901,
 			3600902
@@ -1507,13 +1507,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[126] = {
-		pic = "polaroid_explorer_9_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_9_2_b",
-		id = 126,
 		group = 109,
 		title = "星空の下で",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_9_2",
+		character = 2,
+		id = 126,
 		desc = {
 			3600901,
 			3600902
@@ -1523,13 +1523,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[127] = {
-		pic = "polaroid_explorer_9_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_9_3_b",
-		id = 127,
 		group = 109,
 		title = "星空の下で",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_9_3",
+		character = 2,
+		id = 127,
 		desc = {
 			3600901,
 			3600902
@@ -1539,13 +1539,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[128] = {
-		pic = "polaroid_explorer_10_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_10_1_b",
-		id = 128,
 		group = 110,
 		title = "ページの静けさ",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_10_1",
+		character = 2,
+		id = 128,
 		desc = {
 			3601001,
 			3601002
@@ -1555,13 +1555,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[129] = {
-		pic = "polaroid_explorer_10_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_10_2_b",
-		id = 129,
 		group = 110,
 		title = "ページの静けさ",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_10_2",
+		character = 2,
+		id = 129,
 		desc = {
 			3601001,
 			3601002
@@ -1571,13 +1571,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[130] = {
-		pic = "polaroid_explorer_10_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_10_3_b",
-		id = 130,
 		group = 110,
 		title = "ページの静けさ",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_10_3",
+		character = 2,
+		id = 130,
 		desc = {
 			3601001,
 			3601002
@@ -1587,13 +1587,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[131] = {
-		pic = "polaroid_explorer_11_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_11_1_b",
-		id = 131,
 		group = 111,
 		title = "指先の波紋",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_11_1",
+		character = 2,
+		id = 131,
 		desc = {
 			3601101,
 			3601102
@@ -1603,13 +1603,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[132] = {
-		pic = "polaroid_explorer_11_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_11_2_b",
-		id = 132,
 		group = 111,
 		title = "指先の波紋",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_11_2",
+		character = 2,
+		id = 132,
 		desc = {
 			3601101,
 			3601102
@@ -1619,13 +1619,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[133] = {
-		pic = "polaroid_explorer_11_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_11_3_b",
-		id = 133,
 		group = 111,
 		title = "指先の波紋",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_11_3",
+		character = 2,
+		id = 133,
 		desc = {
 			3601101,
 			3601102
@@ -1635,13 +1635,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[134] = {
-		pic = "polaroid_explorer_12_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_12_1_b",
-		id = 134,
 		group = 112,
 		title = "石積み",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_12_1",
+		character = 2,
+		id = 134,
 		desc = {
 			3601201,
 			3601202
@@ -1651,13 +1651,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[135] = {
-		pic = "polaroid_explorer_12_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_12_2_b",
-		id = 135,
 		group = 112,
 		title = "石積み",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_12_2",
+		character = 2,
+		id = 135,
 		desc = {
 			3601201,
 			3601202
@@ -1667,13 +1667,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[136] = {
-		pic = "polaroid_explorer_12_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_12_3_b",
-		id = 136,
 		group = 112,
 		title = "石積み",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_12_3",
+		character = 2,
+		id = 136,
 		desc = {
 			3601201,
 			3601202
@@ -1683,13 +1683,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[137] = {
-		pic = "polaroid_explorer_13_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_13_1_b",
-		id = 137,
 		group = 113,
 		title = "アザラシとの遭遇",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_13_1",
+		character = 2,
+		id = 137,
 		desc = {
 			3601301,
 			3601302
@@ -1699,13 +1699,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[138] = {
-		pic = "polaroid_explorer_13_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_13_2_b",
-		id = 138,
 		group = 113,
 		title = "アザラシとの遭遇",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_13_2",
+		character = 2,
+		id = 138,
 		desc = {
 			3601301,
 			3601302
@@ -1715,13 +1715,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[139] = {
-		pic = "polaroid_explorer_13_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_13_3_b",
-		id = 139,
 		group = 113,
 		title = "アザラシとの遭遇",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_13_3",
+		character = 2,
+		id = 139,
 		desc = {
 			3601301,
 			3601302
@@ -1731,13 +1731,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[140] = {
-		pic = "polaroid_explorer_14_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_14_1_b",
-		id = 140,
 		group = 114,
 		title = "漂流瓶",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_14_1",
+		character = 2,
+		id = 140,
 		desc = {
 			3601401,
 			3601402
@@ -1747,13 +1747,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[141] = {
-		pic = "polaroid_explorer_14_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_14_2_b",
-		id = 141,
 		group = 114,
 		title = "漂流瓶",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_14_2",
+		character = 2,
+		id = 141,
 		desc = {
 			3601401,
 			3601402
@@ -1763,13 +1763,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[142] = {
-		pic = "polaroid_explorer_14_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_14_3_b",
-		id = 142,
 		group = 114,
 		title = "漂流瓶",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_14_3",
+		character = 2,
+		id = 142,
 		desc = {
 			3601401,
 			3601402
@@ -1779,13 +1779,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[143] = {
-		pic = "polaroid_explorer_15_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_15_1_b",
-		id = 143,
 		group = 115,
 		title = "落葉の小道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_15_1",
+		character = 2,
+		id = 143,
 		desc = {
 			3601501,
 			3601502
@@ -1795,13 +1795,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[144] = {
-		pic = "polaroid_explorer_15_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_15_2_b",
-		id = 144,
 		group = 115,
 		title = "落葉の小道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_15_2",
+		character = 2,
+		id = 144,
 		desc = {
 			3601501,
 			3601502
@@ -1811,13 +1811,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[145] = {
-		pic = "polaroid_explorer_15_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_15_3_b",
-		id = 145,
 		group = 115,
 		title = "落葉の小道",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_15_3",
+		character = 2,
+		id = 145,
 		desc = {
 			3601501,
 			3601502
@@ -1827,13 +1827,13 @@ pg.base.child2_polaroid = {}
 		}
 	}
 	pg.base.child2_polaroid[146] = {
-		pic = "polaroid_explorer_16_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_16_1_b",
-		id = 146,
 		group = 116,
 		title = "湖心でのひととき",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_16_1",
+		character = 2,
+		id = 146,
 		desc = {
 			3601601,
 			3601602
@@ -1845,13 +1845,13 @@ pg.base.child2_polaroid = {}
 end)()
 ;(function()
 	pg.base.child2_polaroid[147] = {
-		pic = "polaroid_explorer_16_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_16_2_b",
-		id = 147,
 		group = 116,
 		title = "湖心でのひととき",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_16_2",
+		character = 2,
+		id = 147,
 		desc = {
 			3601601,
 			3601602
@@ -1861,13 +1861,13 @@ end)()
 		}
 	}
 	pg.base.child2_polaroid[148] = {
-		pic = "polaroid_explorer_16_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_16_3_b",
-		id = 148,
 		group = 116,
 		title = "湖心でのひととき",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_16_3",
+		character = 2,
+		id = 148,
 		desc = {
 			3601601,
 			3601602
@@ -1877,13 +1877,13 @@ end)()
 		}
 	}
 	pg.base.child2_polaroid[149] = {
-		pic = "polaroid_explorer_17_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_17_1_b",
-		id = 149,
 		group = 117,
 		title = "降雪の後",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_17_1",
+		character = 2,
+		id = 149,
 		desc = {
 			3601701,
 			3601702
@@ -1893,13 +1893,13 @@ end)()
 		}
 	}
 	pg.base.child2_polaroid[150] = {
-		pic = "polaroid_explorer_17_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_17_2_b",
-		id = 150,
 		group = 117,
 		title = "降雪の後",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_17_2",
+		character = 2,
+		id = 150,
 		desc = {
 			3601701,
 			3601702
@@ -1909,13 +1909,13 @@ end)()
 		}
 	}
 	pg.base.child2_polaroid[151] = {
-		pic = "polaroid_explorer_17_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_17_3_b",
-		id = 151,
 		group = 117,
 		title = "降雪の後",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_17_3",
+		character = 2,
+		id = 151,
 		desc = {
 			3601701,
 			3601702
@@ -1925,13 +1925,13 @@ end)()
 		}
 	}
 	pg.base.child2_polaroid[152] = {
-		pic = "polaroid_explorer_18_1",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_18_1_b",
-		id = 152,
 		group = 118,
 		title = "のんびりな気持ち",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_18_1",
+		character = 2,
+		id = 152,
 		desc = {
 			3601801,
 			3601802
@@ -1941,13 +1941,13 @@ end)()
 		}
 	}
 	pg.base.child2_polaroid[153] = {
-		pic = "polaroid_explorer_18_2",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_18_2_b",
-		id = 153,
 		group = 118,
 		title = "のんびりな気持ち",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_18_2",
+		character = 2,
+		id = 153,
 		desc = {
 			3601801,
 			3601802
@@ -1957,13 +1957,13 @@ end)()
 		}
 	}
 	pg.base.child2_polaroid[154] = {
-		pic = "polaroid_explorer_18_3",
-		character = 2,
+		condition = "おでかけ・観光旅行",
 		pic_2 = "polaroid_explorer_18_3_b",
-		id = 154,
 		group = 118,
 		title = "のんびりな気持ち",
-		condition = "おでかけ・観光旅行",
+		pic = "polaroid_explorer_18_3",
+		character = 2,
+		id = 154,
 		desc = {
 			3601801,
 			3601802

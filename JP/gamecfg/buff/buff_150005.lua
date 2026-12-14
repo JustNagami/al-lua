@@ -16,9 +16,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 150005,
 				minTargetNumber = 2,
 				target = "TargetSelf",
-				skill_id = 150005,
 				check_target = {
 					"TargetAllHelp",
 					"TargetNationality"
@@ -35,9 +35,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 150006,
 				maxTargetNumber = 1,
 				target = "TargetSelf",
-				skill_id = 150006,
 				check_target = {
 					"TargetAllHelp",
 					"TargetNationality"
@@ -62,12 +62,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150005,
 	time = 5,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150005,
+	color = "blue",
 	icon = 150000,
 	last_effect = ""
 }

@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "theme-fogsea",
 			bgName = "star_level_bg_504",
 			say = "数を増した幽霊船の灯火が海霧を照らし、新しい航路が続々と現れた。",
-			bgm = "theme-fogsea",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "海霧の中に見え隠れする灯りを頼りに航路をしばらく進むと、灯りの分布が分かれた。",
 			typewriter = {
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "ヤーンバアデンがいきなり甲板から飛び出すと、落ちながら刃を振るい、海面の下から躍り上がった影を斬り裂いた。",
 			typewriter = {
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "巨大な水柱が上がり、フネがわずかに揺れた。",
 			typewriter = {
@@ -197,8 +197,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

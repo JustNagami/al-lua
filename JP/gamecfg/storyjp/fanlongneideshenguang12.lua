@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "扉の向こうの「記録」から戻ってくると、遠方に見えていたシルエットにもう少し近づいた気がした。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "「審判者計画」。オースタ博士と自分、そしてもしかするとアンジュ博士も⋯さらには思い出せない多くの旧友までも携わっていた計画。",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "オブザーバーは「未来のために変化を求める巨大プロジェクト」だと言って、彼女が担当していた実験の記録を多く提供してくれた。",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "「META」のエリザベスは「自然選択、適者生存」という言葉でまとめていた。",
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "そして「ヘレナ」は「アンジュ博士の選択を信じて」とだけ言い、それ以上は何も語ろうとしなかった。",
@@ -172,27 +172,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "そう考えていると、道の先にまた一つ新しい扉が現れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "扉に触れた瞬間、目の前の世界が一変した――",
@@ -211,25 +211,25 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "暗雲の下で海面が燃えている。",
 			bgm = "battle-executor-type1",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "暗雲の下で海面が燃えている。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -316,13 +316,13 @@ return {
 			}
 		},
 		{
-			actor = 9703040,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 9703040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "つくづく放棄するのは勿体ない拠点だ⋯⋯セイレーンがリセットを完了させた実験場の世界は本来、最大の盲点であるはずなのに",
 			typewriter = {
 				speed = 0.05,
@@ -330,13 +330,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抵抗はやめなさい。そのまま降伏したら？",
 			typewriter = {
 				speed = 0.05,
@@ -359,13 +359,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "フッ、ちゃんと手順どおり降伏を勧めたわ。その気がないなら――",
 			typewriter = {
 				speed = 0.05,
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -456,13 +456,13 @@ return {
 			}
 		},
 		{
-			actor = 9703040,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 9703040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "この実験場に残った存在か、それとも別の実験場から飛び込んできたのか⋯⋯？！",
 			typewriter = {
 				speed = 0.05,
@@ -485,29 +485,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "遠い彼方には、巨大な嵐が形を成しつつある――",
 			bgm = "theme-objectx-spread",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "遠い彼方には、巨大な嵐が形を成しつつある――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -518,9 +518,9 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嵐の下では、妖しげな青い光を放つ流体物質が海を覆っている――",
 			typewriter = {
 				speed = 0.05,
@@ -528,8 +528,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -546,9 +546,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -565,9 +565,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -584,9 +584,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -603,9 +603,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -627,9 +627,9 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その上に無数の「個」がうごめき、ざわついているように見える。",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -655,9 +655,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -674,9 +674,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -693,9 +693,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -712,9 +712,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -731,9 +731,9 @@ return {
 					}
 				},
 				{
-					delay = 1.7,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 1.7,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -750,9 +750,9 @@ return {
 					}
 				},
 				{
-					delay = 1.9,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 1.9,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -791,13 +791,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チッ⋯⋯作戦目標を変更する。偽相獣を迎撃するわ",
 			typewriter = {
 				speed = 0.05,
@@ -886,30 +886,30 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			dir = 1,
+			bgName = "star_level_bg_595",
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "フン、運がいいやつもいれば悪いやつもいるもんね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -917,13 +917,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "偽相獣がこっちに突っ込んでくるなんて",
 			typewriter = {
 				speed = 0.05,
@@ -931,13 +931,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ハイエロファント、いつも通りよ。わたしが「ハイエロファント・ロッド」を増幅させるから",
 			typewriter = {
 				speed = 0.05,
@@ -945,13 +945,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "できるだけ早く中和を行い、侵食が広がるのを防いで！",
 			typewriter = {
 				speed = 0.05,
@@ -959,24 +959,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "溢れている光は色褪せはしなかった。",
-			bgm = "theme-underheaven",
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -988,8 +988,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "自分はいまだ扉の中の世界にいるのだが、気づけば扉の内側の景色は外側と変わらなくなっていた。",
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "純白の世界に響く斉唱の声が、耳を包み込む。",
@@ -1010,8 +1010,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "どういうわけか、聞き慣れない奇妙な音節が、今だけは不思議と穏やかに聞こえる。",
@@ -1021,8 +1021,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斉唱の声",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -1046,8 +1046,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斉唱の声",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -1071,8 +1071,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斉唱の声",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",

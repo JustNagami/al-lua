@@ -27,8 +27,8 @@ return {
 				"onFoeAircraftDying"
 			},
 			arg_list = {
-				countTarget = 2,
 				killer = "child",
+				countTarget = 2,
 				countType = 152620
 			}
 		},
@@ -56,12 +56,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152620,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152620,
+	color = "red",
 	icon = 152620,
 	last_effect = ""
 }

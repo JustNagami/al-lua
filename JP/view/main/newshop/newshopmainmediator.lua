@@ -313,9 +313,9 @@ function var_0_0.OpenGiftActLayer(arg_34_0, arg_34_1)
 				return var_36_5:hasNonLimitSkin(arg_38_0)
 			end)
 			local var_36_7 = {
-				isMonthCard = false,
-				isChargeType = false,
 				isLocalPrice = false,
+				isChargeType = false,
+				isMonthCard = false,
 				commodity = var_36_1,
 				icon = var_36_2:getIcon(),
 				name = var_36_2:getName(),

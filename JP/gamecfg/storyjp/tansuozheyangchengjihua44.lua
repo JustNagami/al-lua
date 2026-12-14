@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "長い間ローラーの心に響き続けていた旋律が、彼女の両手で実現された。",
 			bgm = "qe-ova-3",
+			say = "長い間ローラーの心に響き続けていた旋律が、彼女の両手で実現された。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "彼女はピアニストになる道を選び、世界中に彼女の心の声を届けることにした。",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg13",
 			mode = 1,
+			bgName = "bg_project_explorer_cg13",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "……まるで朝日の輝きが雲を突き破るかのような旋律で、演奏が終わると、夢から目覚めたかのような時間だった。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "演奏を終えたローラーに、力強く称賛の拍手を送った。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "彼女の耳が次第に赤らんでいく。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "顔を綻ばせると、ローラーは再び馴染み深い旋律を奏で始めた。",

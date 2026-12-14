@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "FFS-指挥-炮击II具体效果",
 	time = 0,
-	color = "yellow",
+	name = "FFS-指挥-炮击II具体效果",
+	init_effect = "",
+	id = 40522,
 	picture = "",
 	desc = "FFS-指挥-炮击II具体效果",
 	stack = 1,
-	id = 40522,
+	color = "yellow",
 	icon = 40520,
 	last_effect = "",
 	effect_list = {

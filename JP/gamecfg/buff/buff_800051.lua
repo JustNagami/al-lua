@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 2000
+				number = 2000,
+				attr = "airPower"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1000
+					number = 1000,
+					attr = "airPower"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1110
+					number = 1110,
+					attr = "airPower"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1220
+					number = 1220,
+					attr = "airPower"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1330
+					number = 1330,
+					attr = "airPower"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1440
+					number = 1440,
+					attr = "airPower"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1550
+					number = 1550,
+					attr = "airPower"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1660
+					number = 1660,
+					attr = "airPower"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1770
+					number = 1770,
+					attr = "airPower"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1880
+					number = 1880,
+					attr = "airPower"
 				}
 			}
 		}
@@ -152,20 +152,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2000
+					number = 2000,
+					attr = "airPower"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 800051,
+	time = 0,
 	picture = "",
 	desc = "提高航空属性",
 	stack = 1,
-	id = 800051,
+	color = "red",
 	icon = 800050,
 	last_effect = ""
 }

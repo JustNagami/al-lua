@@ -1,29 +1,29 @@
 return {
-	id = "ISLANDSIDE00709",
 	mode = 10,
+	id = "ISLANDSIDE00709",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――これがブレーメンのレシピに違いない",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――ずいぶん念入りにしまってたんだな……",
 			animation = "talk",
 			characterId = 0,
-			say = "――ずいぶん念入りにしまってたんだな……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――どんなはちみつ水なんだろう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

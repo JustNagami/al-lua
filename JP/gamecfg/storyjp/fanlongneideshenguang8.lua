@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "扉の向こうの「記録」から戻ってくると、遠方に見えていたシルエットが、少しだけはっきりとしたように感じられた。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,27 +63,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "心の中でそんなことを思い浮かべてると、道の先にまた新しい扉が姿を現した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "扉に触れた瞬間、目の前の世界が一変した――",
@@ -102,25 +102,25 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "銀白色の海面を艦隊が高速で航行している。",
+			oldPhoto = true,
 			bgm = "battle-thehierophantv",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "銀白色の海面を艦隊が高速で航行している。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -132,13 +132,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "ProjectM",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
+			hidePaintObj = true,
 			say = "「ハイエロファント」、あと3分ほどで救難信号の発信地点に到着する",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "今のところ、生存反応は確認できてないわ",
 			typewriter = {
@@ -161,13 +161,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "ProjectM",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
+			hidePaintObj = true,
 			say = "⋯⋯ええ、わかってるわ。妨害があまりに激しいから、検知結果が当てにならないの",
 			typewriter = {
 				speed = 0.05,
@@ -175,13 +175,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "―――――！",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "―――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -230,10 +230,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "警告。救難信号海域にて偽相獣艦隊を確認。待ち伏せをしているらしい",
 			typewriter = {
@@ -245,10 +245,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "警告。全艦のシステムから偽相獣による妨害を検知。やはり罠ね",
 			typewriter = {
@@ -260,10 +260,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "実験型「ハイエロファント・ロッド」の使用状況を確認",
 			typewriter = {
@@ -272,13 +272,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "ProjectM",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
+			hidePaintObj = true,
 			say = "ハイエロファント、妨害が弱まりつつあるわ",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "――うん、同時に妨害発生源の消失も確認した",
 			typewriter = {
@@ -304,10 +304,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "実験型「ハイエロファント・ロッド」の使用完了。データ収集完了。「ツングースカ隕石サンプル」に異常なし",
 			typewriter = {
@@ -316,13 +316,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "ProjectM",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
+			hidePaintObj = true,
 			say = "実験型「ハイエロファント・ロッド」の使用状況を確認",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "瓦解特性：ホワイト。観測成功",
 			typewriter = {
@@ -348,10 +348,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "攻撃効果を確認。空中および水面の偽相体X付着エリアが崩壊中",
 			typewriter = {
@@ -363,10 +363,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			oldPhoto = true,
-			actorName = "ProjectM",
-			actor = 900465,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
 			hidePaintObj = true,
 			say = "実験型「ハイエロファント・ロッド」の使用完了。データ収集完了。「ツングースカ隕石サンプル」に異常なし",
 			typewriter = {
@@ -375,13 +375,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "ProjectM",
+			bgName = "star_level_bg_595",
 			oldPhoto = true,
+			actor = 900465,
+			actorName = "ProjectM",
+			hidePaintObj = true,
 			say = "ハイエロファント、次の行動地点の座標が届いた。コースを修正中よ――",
 			typewriter = {
 				speed = 0.05,

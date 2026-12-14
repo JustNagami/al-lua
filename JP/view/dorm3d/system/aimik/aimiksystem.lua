@@ -118,8 +118,8 @@ function var_0_0.EnterTimelineAimIKStatus(arg_15_0, arg_15_1)
 		arg_15_0.triggerAction = System.Action(function()
 			arg_15_0:Emit(Dorm3dRoomTemplateScene.TRIGGER_TIMELINE_PLAYER_EVENT, {
 				intParameter = 1919810,
-				stringParameter = "TimelineSelect",
-				floatParameter = 0
+				floatParameter = 0,
+				stringParameter = "TimelineSelect"
 			})
 			arg_15_0:ExitTimelineAimIKStatus()
 		end)

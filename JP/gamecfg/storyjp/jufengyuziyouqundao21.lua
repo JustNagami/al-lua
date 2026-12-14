@@ -7,27 +7,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――……ここは？",
 			bgm = "theme-seaandsun-soft",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――……ここは？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "目を開くと、なぜか砂浜にいた。",
@@ -89,28 +89,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_106",
+			bgm = "main-seaandsun",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "声の主を意識した瞬間、ロイヤル・フォーチュンはすでに駆け寄ってきていた。",
-			bgm = "main-seaandsun",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -118,12 +118,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわああ～！指揮官だああああ～！",
 			typewriter = {
 				speed = 0.05,
@@ -135,8 +135,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = -2500
@@ -147,10 +147,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当に久しぶり～！まさか夢の中で会えるなんてね～！",
 			typewriter = {
 				speed = 0.05,
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "声の主、目の前にいる少女はテンペスタ船団の団長ことロイヤル・フォーチュンだ。",
@@ -198,10 +198,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう！私もコンパスの光に導かれて来たんだよ！",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あのコンパスは今指揮官の手元にあるの！？",
 			typewriter = {
 				speed = 0.05,
@@ -252,10 +252,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "違う違う。私のは木を削って自分で作ったんだよ！",
 			typewriter = {
 				speed = 0.05,
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンは粗削りの木製コンパスを取り出してアピールして見せた。",
@@ -298,10 +298,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どう？完璧でしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -325,10 +325,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふん！全然似せれてないと思ってるでしょ！見かけはどうだっていいもん。使えさえすればいいんだから！",
 			typewriter = {
 				speed = 0.05,
@@ -349,27 +349,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_106",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_106",
 			say = "ロイヤル・フォーチュンと多くの情報交換をした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "二つの世界の時間の流れが異なること、トレジャーハンターの二人組が母港の艦隊と遭遇したこと。",
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンたちは今、自由群島での宝探し中でたくさんの船材骸骨獣に囲まれていること。",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "女神教会が女神級の旧世遺産を探していること。",
@@ -439,10 +439,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさかあの子……嘘ついてたの！？",
 			typewriter = {
 				speed = 0.05,
@@ -479,10 +479,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは……「たーみなる」！？",
 			typewriter = {
 				speed = 0.05,
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "いつの間にか波の音が止み、空間全体がゆっくりと崩れ始めた。",
@@ -556,10 +556,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうみたい……",
 			typewriter = {
 				speed = 0.05,
@@ -622,10 +622,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんな感じで……ええい〜！",
 			typewriter = {
 				speed = 0.05,
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンは突然両腕を広げて、強く抱きついてきた。",
@@ -644,13 +644,13 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_106",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorScale = 1.5,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こうしてぎゅって抱きしめたら……夢が覚めても……一緒にいられるかな……",
 			typewriter = {
 				speed = 0.05,
@@ -662,27 +662,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "ささやき声と共に、視界が眩い白い光に包まれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

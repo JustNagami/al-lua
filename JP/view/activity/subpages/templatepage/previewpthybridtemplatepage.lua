@@ -192,8 +192,8 @@ function var_0_0.initBtn(arg_5_0)
 
 				if var_31_2 and var_31_3 and var_31_4 then
 					pg.MsgboxMgr.GetInstance():ShowMsgBox({
-						hideNo = true,
 						yesText = "text_confirm",
+						hideNo = true,
 						type = MSGBOX_TYPE_DROP_ITEM,
 						content = i18n(var_31_4),
 						name = i18n(var_31_3),

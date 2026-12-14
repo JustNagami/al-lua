@@ -15,9 +15,9 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillSetCloak",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillSetCloak",
 			target_choise = {
 				"TargetSelf"
 			},

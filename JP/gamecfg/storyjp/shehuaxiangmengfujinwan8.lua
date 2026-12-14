@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>紅月が幻夢を想い耽る</size>",
@@ -17,22 +17,22 @@ return {
 			}
 		},
 		{
-			actor = 405071,
-			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "login",
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "これは、指揮官閣下のために誂えた特別な夢……",
 			bgm = "story-ghostnight-fascinsting",
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "これは、指揮官閣下のために誂えた特別な夢……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,28 +53,28 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ゲッツに誘われ、彼女の言う体感型VRとやらを体験することになった。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "ゲッツに誘われ、彼女の言う体感型VRとやらを体験することになった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "再び目を開けると、摩天楼の高層階の部屋の中におり、ガラスのカーテンウォールに向かって立っていた。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "再び目を開けると、摩天楼の高層階の部屋の中におり、ガラスのカーテンウォールに向かって立っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -114,10 +114,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 405071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――楽しそうだね……？",
 			typewriter = {
@@ -139,28 +139,28 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "クスッと笑みを綻ばせ、ゲッツの尻尾は水を抜けるようにガラスを越えてこちらへと伸びてきた。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "クスッと笑みを綻ばせ、ゲッツの尻尾は水を抜けるようにガラスを越えてこちらへと伸びてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "目の前を横切ったそれは、胸元でくるくると円を描くと、最後にこちらの手首へと絡みついた。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "目の前を横切ったそれは、胸元でくるくると円を描くと、最後にこちらの手首へと絡みついた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ほら……境界がもう曖昧になり始めていますわ……",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指揮官閣下も、確かめてみてはいかがですか？",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ちゃんと届いたようですね",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "まったく疎ましくも、素敵なガラスですこと……",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "思うがままに指揮官閣下を眺めさせてくれながら……生殺しのように、あなたを味わわせてくれないのですから",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 405071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――こちら側には来れないのか？",
 			typewriter = {
@@ -383,14 +383,14 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "その言葉に呼応しているかのように、肌を寄せるガラスの隔たりはどんどん薄まっているように感じた。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "その言葉に呼応しているかのように、肌を寄せるガラスの隔たりはどんどん薄まっているように感じた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -415,10 +415,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "捕まえましたわ……指揮官閣下♪",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "親愛なる指揮官閣下♪",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "私をどうもてなすか、もうお決めになりまして？",
 			typewriter = {
 				speed = 0.05,
@@ -532,10 +532,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ええ、その調子……",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "どうか、私の渇きを癒してくださいませ……♪",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "私が満足するまで、止めることを許しませんわ♡",
 			typewriter = {
 				speed = 0.05,

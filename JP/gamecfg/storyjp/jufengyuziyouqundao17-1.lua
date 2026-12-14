@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_504",
-			say = "テンペスタ船団とトレジャーハンターは港を離れ、暴風の中で残骸が漂流してきている方向を遡っていた。",
+			side = 2,
 			bgm = "battle-nightmare-theme",
+			nameColor = "#A9F548FF",
+			say = "テンペスタ船団とトレジャーハンターは港を離れ、暴風の中で残骸が漂流してきている方向を遡っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "しかし、自由群島から離れてすぐ、骸骨獣の群れの襲撃に遭った。",
 			typewriter = {

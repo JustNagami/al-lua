@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = -1500
+				number = -1500,
+				attr = "cannonPower"
 			}
 		}
 	},
@@ -22,9 +22,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 10,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

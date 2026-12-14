@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "鬱蒼とした森の奥に隠されている城の前から不気味な歌声が聞こえてきた。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "顔を真っ赤にして酔っ払っている悪魔の少女が、歌を口ずさみながら巨大な蜘蛛の網を手入れしていた。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "息を殺して木陰に身を隠し、気づかれる前に離れようとしたが――",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "数歩進んだところで、今度は少女のいる方向から悲鳴が聞こえた。",
@@ -132,10 +132,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このポーツマウス・アドベンチャーが、自分が仕掛けた罠にかかるなんて！",
 			typewriter = {
 				speed = 0.05,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "振り向くと、悪魔少女のポーツは蜘蛛の糸に引っ掛かり、身動きが取れなくなっていた。",
@@ -170,10 +170,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こうなると分かってたらあんなに飲まなかったのにぃ…！",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええい、えええ――！",
 			typewriter = {
 				speed = 0.05,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "もがけばもがくほど、糸は容赦なくポーツに絡みつき、彼女の自由を奪っていった。",
@@ -209,10 +209,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ…まさかポーツ、自分で仕掛けた罠に捕まったまま一晩過ごすことになるの！？",
 			typewriter = {
 				speed = 0.05,
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "あまりの悔しさと無念さから、真っ赤な顔でプンプンさせているポーツ。",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -260,10 +260,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（助けた見返りに身の安全を保証してもらえれば、悪い取引ではないだろう）",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -298,10 +298,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（彼女が動けない今こそ好機…早くここから離れよう！）",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			optionFlag = 3,
@@ -324,10 +324,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（しかし…今身を隠している場所はちょっと危ういかも…）",
 			typewriter = {
 				speed = 0.05,
@@ -335,8 +335,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "（バキッ）",
@@ -346,8 +346,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "あれこれ考え事をしていると、近くの枯れ枝を踏んでしまい、かすかな物音を立ててしまった。",
@@ -373,10 +373,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ！そこ！誰かいるでしょう！？",
 			typewriter = {
 				speed = 0.05,
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "案の定、悪魔は見逃してはくれなかった。",
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -474,8 +474,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_174",
 			dir = 1,
+			bgName = "star_level_bg_174",
 			bgm = "story-oldcastle-carnival",
 			actor = 900462,
 			nameColor = "#A9F548FF",
@@ -486,17 +486,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "ほんのちょっぴり泣きそうな声だ。",
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "もしさっき一部始終を見ていなかったら、その演技に引っかかる可能性だって……いや、ないか。",
@@ -555,10 +555,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！もちろんです！",
 			typewriter = {
 				speed = 0.05,
@@ -582,10 +582,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっ！どうしてそれを？",
 			typewriter = {
 				speed = 0.05,
@@ -596,10 +596,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "っていうか、なんであたしが悪魔だってわかったの…？",
 			typewriter = {
 				speed = 0.05,
@@ -623,10 +623,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ふん、バレたら仕方ない！",
 			typewriter = {
 				speed = 0.05,
@@ -637,10 +637,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃああたしのお腹に手を置いてみて！そしたら契約を結べるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -648,8 +648,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "言われた通りに、彼女のお腹に手を置いた。",
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "すると、じんわりと温かい感覚が全身を駆け巡り、やがてその熱は手の甲に集まり、奇妙な模様を浮かび上がらせた。",
@@ -673,10 +673,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "契約完了っと！でもちょっとくすぐったいね……",
 			typewriter = {
 				speed = 0.05,
@@ -699,28 +699,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_174",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ～自由になった感じって最高～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -744,10 +744,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？待って待って、それは無理だよ！",
 			typewriter = {
 				speed = 0.05,
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "解放された少女にいとも簡単に両手を押さえつけられた。その異様な怪力は、こっちの抵抗すら許さなかった。",
@@ -782,10 +782,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "危害を加えずに森から出るまでは護衛するって契約したけど、時間までは指定してないよ？",
 			typewriter = {
 				speed = 0.05,
@@ -796,10 +796,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "つまりポーツがその気になれば、例えば1万年後でもいいってこと！",
 			typewriter = {
 				speed = 0.05,
@@ -810,10 +810,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くっくっくー…罠にかかった哀れな旅人よ。悪魔ポーツは欲張りなんだよ♥",
 			typewriter = {
 				speed = 0.05,
@@ -824,10 +824,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900462,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あんたのことをずっと守ってあげるから、代わりにあんたのすべてをもらってやる～♥",
 			typewriter = {
 				speed = 0.05,

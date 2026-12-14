@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK10",
 	mode = 10,
+	id = "ISLANDDAILYTASK10",
 	map = {
 		{
 			100800,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "指揮官のお仕事は、やはりいつも通り早いですね……",
 			animation = "talk",
 			characterId = 100800,
 			subName = "商店街管理人",
-			say = "指揮官のお仕事は、やはりいつも通り早いですね……",
 			face2Face = {
 				{
 					0,
@@ -35,19 +35,19 @@ return {
 			}
 		},
 		{
+			say = "まさに商店街に不足していたものです、数量もぴったりです",
 			subName = "商店街管理人",
 			characterId = 100800,
-			say = "まさに商店街に不足していたものです、数量もぴったりです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "本当に助かりました。今の商店街の繁栄は指揮官の支援あってこそです",
 			animation = "clap",
 			characterId = 100800,
 			subName = "商店街管理人",
-			say = "本当に助かりました。今の商店街の繁栄は指揮官の支援あってこそです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

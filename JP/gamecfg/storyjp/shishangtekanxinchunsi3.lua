@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "部屋に入ると、微かな香りが鼻をくすぐった。部屋の中は細部まで丁寧に装飾されている。",
 			bgm = "china-party",
+			say = "部屋に入ると、微かな香りが鼻をくすぐった。部屋の中は細部まで丁寧に装飾されている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "雅やかな雰囲気を静かに楽しもうと思った時、ふと悠然とした音楽が流れ始めた。",
 			typewriter = {
@@ -45,42 +45,42 @@ return {
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "音の方向から、華やかな東煌風の舞踏衣装を身にまとうニュージャージーが軽やかに舞い降りてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "東煌の刺繍が施されている裾がなびき、腰のリボンは生き生きと空を踊る。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "整然とした動きの中、最後の音色が止むと同時に優雅に動きを止め、そのままこちらに歩み寄ってきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -129,11 +129,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 105173,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――美しすぎて…目が離せなかったよ",
 			typewriter = {
 				speed = 0.05,
@@ -141,12 +141,12 @@ return {
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "ふふふ、ハニーが見惚れている姿を見ると、あたしのサプライズは大成功って感じかな？",
 			typewriter = {
@@ -174,11 +174,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 105173,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――もしかして……特別に用意してくれたのか？セットも、この衣装も……",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			spine = true,
 			dir = 1,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105173,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――それにしても衣装も装飾もかなり作り込まれていてすごいな…準備も相当大変だったんじゃ？",
 			typewriter = {
 				speed = 0.05,
@@ -244,14 +244,14 @@ return {
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "ニュージャージーはこちらの手を取り、期待に満ちた瞳で見てきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,42 +286,42 @@ return {
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "手のひらは温かく柔らかく、体から漂ってきた甘い香りが、不思議と心を和ませた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "最初は不慣れだった自分も、ニュージャージーの根気強いリードのおかげで次第にリズムをつかみ、やがて彼女と息の合ったステップを踏むようになった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "ちょうど互いがリズムに乗り始めた頃、ニュージャージーの髪飾りが腰のリボンに絡まってしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -342,14 +342,14 @@ return {
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "近づいて解こうとしたその時、ニュージャージーが突然こっちの胸に飛び込んで抱きしめてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -402,10 +402,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105173,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――えっと……",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105173,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――うん。どっちも好きだな",
 			typewriter = {
 				speed = 0.05,
@@ -470,56 +470,56 @@ return {
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "柔らかい声で、愛の約束をしてくれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "降り注ぐ月光が二人のシルエットを銀色に彩らせていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "ニュージャージーは甘えるようにこちらに寄り添い、その姿はまるで愛らしい猫のようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105173,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105173,
 			nameColor = "#A9F548FF",
 			say = "この瞬間を永遠に留めておきたい――そんな気持ちで胸がいっぱいになりそうだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

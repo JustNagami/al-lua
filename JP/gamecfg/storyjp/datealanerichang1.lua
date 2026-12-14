@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "dal-az-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ヨークタウンはハムマンとシムスに、ラタトスクの司令官・五河琴里を紹介し、手伝ってほしい作戦の内容を伝えた……",
-			bgm = "dal-az-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "で、その検証のために実際のデータが必要なのよ。というわけで、「友情ポイント大作戦」を始めるわ。準備はいい？",
 			typewriter = {
 				speed = 0.05,
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "二人は何も言い返さないまま、そっと視線の端で互いをうかがった。",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "琴里は二人の様子に気づき、棒付きキャンディをくわえたまま、なるほどと言わんばかりの表情を見せる。",
@@ -134,13 +134,13 @@ return {
 			}
 		},
 		{
-			actor = 101240,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_529",
-			actorName = "シムス＆ハムマン",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 101240,
+			actorName = "シムス＆ハムマン",
 			hidePaintObj = true,
 			say = "じゃ、じゃあ早く始めるわよ！",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 101250,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -161,27 +161,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "商店街に到着し、ハムマンとシムスは共に作戦を進めた。そして少し離れた場所ではヨークタウンと琴里がデータを記録・観測していく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -205,10 +205,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ。そういうのが存外大切なものなのよ。心のつながりは、日常の小さな積み重ねで育つものだから",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "むしろ些細な出来事こそ、仲を深める大事なきっかけになるわよ",
 			typewriter = {
 				speed = 0.05,
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "モニターのグラフを確かめて、ヨークタウンはひとまず胸をなで下ろした。",
@@ -283,10 +283,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのとおり。最後は――相手へのプレゼント選びよ！",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ、友情ポイントがどこまで伸びるか、楽しみなところね",
 			typewriter = {
 				speed = 0.05,
@@ -311,10 +311,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アクセサリーショップで選び始めたわ。……あら？",
 			typewriter = {
 				speed = 0.05,
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "その瞬間、琴里の端末が警告音を鳴らし、パネル上の各グラフが次々と下り坂を描き始める。",
@@ -336,10 +336,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "友情ポイントが急降下してる……？",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふむ……おかしいわね。携行型端末のバグかしら……？",
 			typewriter = {
 				speed = 0.05,
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "不安げな表情のまま、ヨークタウンは二人の元へと足早に向かっていった。",
@@ -387,28 +387,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_171",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん……見たところバグはなさそうだけど……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "琴里が端末を点検し終えたところへ、言い争いながらハムマンとシムスが戻ってきた。ヨークタウンは困ったように二人を見つめている。",
@@ -456,10 +456,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ごめんなさい、琴里さん。店に一つしかなかった品を、二人とも気に入ってしまって……それでちょっと口喧嘩になって…",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こうなると……やっぱり友情ポイントは下がってしまうわよね？",
 			typewriter = {
 				speed = 0.05,
@@ -481,8 +481,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "琴里はキャンディをくわえたまま、肩をすくめて苦笑した。",
@@ -495,10 +495,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あー……なるほど。そういうこと",
 			typewriter = {
 				speed = 0.05,
@@ -509,10 +509,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "心配ないわ。喧嘩するほど仲がいいって言うし。適度な言い争いは、相手に心を開いているからできることよ",
 			typewriter = {
 				speed = 0.05,
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "ちょうどその時、端末が小さい音を発し、モニターの数値は正常値に復帰ーー友情ポイントのグラフは一気に上昇に転じた。",
@@ -547,10 +547,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、ここまで来たら、もう\"親友\"と呼んでも差し支えないわね",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふっ、でも良質なデータがばっちり取れたわ。さて――この後の一対一のデート指導、どっちからいく？",
 			typewriter = {
 				speed = 0.05,

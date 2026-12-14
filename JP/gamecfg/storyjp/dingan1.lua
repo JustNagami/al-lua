@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"投資して、しかして破綻せよ\n\n<size=45>一 危機意識</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_515",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "図書館",
+			bgName = "star_level_bg_515",
 			bgm = "story-richang-1",
+			say = "図書館",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "午後の図書館は、ほこりの落ちる音も聞こえそうなほど静かだった。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "分厚い計画書を置いて一息つこうとしたその時、書棚の脇に思いがけない人影が映った。",
@@ -60,10 +60,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん……",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "定安は分厚い本を見ながら、眉をひそめていた。手元には腰の高さほどに本が積まれている。",
@@ -111,10 +111,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指、指揮官様！？ どうしてここに？",
 			typewriter = {
 				speed = 0.05,
@@ -138,9 +138,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――定安は？なんだかすごく深刻そうな様子だけど……",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――競合相手に遭遇したとか？",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――何か悩み事？……それか疲れてるとか？",
 			typewriter = {
 				speed = 0.05,
@@ -201,13 +201,13 @@ return {
 			}
 		},
 		{
-			actor = 519010,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "疲れてはいませんよ……ただ個人的な悩みがありまして…",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "偉そうに聞こえるかもしれませんが……",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ご存知の通り、私は貿易・投資の分野ではそれなりに順調にやってきました……だからこそ、余計に不安になるのです",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい、ことわざに曰く「憂患に生き、安楽に死す」",
 			typewriter = {
 				speed = 0.05,
@@ -273,10 +273,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私はずっと損をしないという安心感の中にいました。しかし、それ自体に最大のリスクがあったのかもしれません",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その通りです！今の私にとっては、成功の方法を学ぶより失敗を理解する方が重要かと",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "彼女の表情はとても真剣だった。",
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは「イノベーターのジレンマ」と呼ばれる現象です。過去の成功が時に未来を受け入れる最大の足枷となることもあります",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい、類似する事例は数多く載っています。でも……読めば読むほど違和感を覚えるんです",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ビジネスの巨頭の話であれ、新興のテクノロジー企業の話であれ、どれもまるで他人の事故報告書を読んでいるようで…",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "例えば……苦戦中や失敗したビジネスを現地で視察してみるとか？でも、いきなり聞き込みするのも失礼ですし……",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっ、指揮官様と一緒に？本当にいいんですか？ご用事の邪魔になりませんか？",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ～指揮官様がそうおっしゃるなら……明日のリサーチはしっかり準備しておきますね",
 			typewriter = {
 				speed = 0.05,

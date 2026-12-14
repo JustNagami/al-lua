@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 450
+				number = 450,
+				attr = "airPower"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 450
+				number = 450,
+				attr = "loadSpeed"
 			}
 		}
 	},
@@ -36,8 +36,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 450
+					number = 450,
+					attr = "airPower"
 				}
 			},
 			{
@@ -46,32 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 450
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "airPower",
-					number = 520
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 520
+					number = 450,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -84,8 +60,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 600
+					number = 520,
+					attr = "airPower"
 				}
 			},
 			{
@@ -94,8 +70,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 520,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -108,8 +84,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 700
+					number = 600,
+					attr = "airPower"
 				}
 			},
 			{
@@ -118,8 +94,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 700
+					number = 600,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -132,8 +108,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 770
+					number = 700,
+					attr = "airPower"
 				}
 			},
 			{
@@ -142,8 +118,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 770
+					number = 700,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -156,8 +132,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 850
+					number = 770,
+					attr = "airPower"
 				}
 			},
 			{
@@ -166,8 +142,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 850
+					number = 770,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -180,8 +156,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 950
+					number = 850,
+					attr = "airPower"
 				}
 			},
 			{
@@ -190,8 +166,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 950
+					number = 850,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -204,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1020
+					number = 950,
+					attr = "airPower"
 				}
 			},
 			{
@@ -214,8 +190,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1020
+					number = 950,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -228,8 +204,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1100
+					number = 1020,
+					attr = "airPower"
 				}
 			},
 			{
@@ -238,8 +214,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1100
+					number = 1020,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -252,8 +228,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1200
+					number = 1100,
+					attr = "airPower"
 				}
 			},
 			{
@@ -262,15 +238,39 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1200
+					number = 1100,
+					attr = "loadSpeed"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1200,
+					attr = "airPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1200,
+					attr = "loadSpeed"
+				}
+			}
+		}
+	},
 	name = "属性变更",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "属性提升",
 	stack = 1,

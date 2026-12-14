@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "danmachi-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "艤装を装備したとたん、ヘスティアは打って変わって勇んで前に出て行く。",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "進みながらアクセルジャンプを決め、海を満喫しているヘスティア。一方リューは海上の遠方にいるモンスターをじっと見つめていた。",
@@ -127,14 +127,14 @@ return {
 			}
 		},
 		{
-			actor = 102050,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "その時、リューさんは初めて海の上のセイレーンを見たのよね？",
 			bgm = "danmachi-az-story",
+			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "その時、リューさんは初めて海の上のセイレーンを見たのよね？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -146,17 +146,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -167,10 +167,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、陸の上と比べて攻撃方法が色々でしたが、見た目はそれほど変わりませんでした",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "セイレーンの装備も艤装だから、海の上で戦ったほうが有利ね。私たちも苦戦を強いられることがあったわ",
 			typewriter = {
 				speed = 0.05,

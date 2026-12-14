@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
-			say = "数日前、この地にまつわる呪いの謎を調査するために、クロンシュタットと一緒にこの廃村にやってきた。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "数日前、この地にまつわる呪いの謎を調査するために、クロンシュタットと一緒にこの廃村にやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "しかし今日、彼女は約束の時間になっても姿を見せなかったので、様子を見に行くことにした。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "トントントン――",
 			typewriter = {
@@ -109,9 +109,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_542",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_542",
 			hideRecordIco = true,
 			actor = 718012,
 			nameColor = "#A9F548FF",
@@ -121,17 +121,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -199,10 +199,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_542",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……数日調査しても何もなかったのに、唯一の異常がまさかこれとは…",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_542",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――まさか……",
 			typewriter = {
 				speed = 0.05,
@@ -370,10 +370,10 @@ return {
 			bgName = "star_level_bg_542",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――安心して、ずっと傍にいるから",
 			typewriter = {
 				speed = 0.05,

@@ -7,23 +7,23 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-underheaven",
-			say = "―――――！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "―――――！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "jiaotang_white_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -92,9 +92,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "jiaotang_white_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -111,9 +111,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "jiaotang_white_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -130,9 +130,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "jiaotang_white_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -149,9 +149,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "jiaotang_white_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3

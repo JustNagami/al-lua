@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "汚染された川を上流に向かい遡っていくと、一行は廃棄された村落に着いた。",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今回のメッセージ……残しておく意味はあったのかな……？",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ユ、ユミアさん。川の水源は、巨大な滝から来てるみたいです……！",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "腐食性のある水も……多分あの滝と同じところから来てるんだと思います",
 			typewriter = {
 				speed = 0.05,
@@ -91,10 +91,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "水が集まって湖みたいになってますね。どうにかしてここを越えないと……",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "水の中に入っちゃいけないわけだから……やっぱり船を取ってきてもいい？",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "反対――！",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "艤装を展開すればいいのでは？わざわざ取りに戻らなくても……？",
 			typewriter = {
 				speed = 0.05,
@@ -183,27 +183,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_500",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_500",
 			say = "眩い光とともに、ギャラントが身に着けていた艤装が消え、その代わりに湖に一隻のフネーー駆逐艦が姿を現した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -214,10 +214,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは……すごいですね",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わっ！あんなに大きい船が一瞬で！どうやって出したの！？",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それさえできれば、わざわざ船を買いに行かなくてもいいのになあ！",
 			typewriter = {
 				speed = 0.05,

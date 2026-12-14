@@ -35,8 +35,8 @@ return {
 			style = {
 				text = "ステージ選択画面から採取地に行けるわよ",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = -289.7
 			}
 		},
@@ -59,14 +59,14 @@ return {
 			style = {
 				text = "ここをタップで確認して",
 				mode = 1,
-				posY = -36.4,
 				dir = -1,
+				posY = -36.4,
 				posX = 258.8
 			}
 		},
 		{
-			alpha = 0.4,
 			waitScene = "LevelScene",
+			alpha = 0.4,
 			code = {
 				2
 			},
@@ -84,8 +84,8 @@ return {
 			style = {
 				text = "「採取地ステージ」が開放されたわ！",
 				mode = 1,
-				posY = -211.8,
 				dir = -1,
+				posY = -211.8,
 				posX = -651.63
 			}
 		},
@@ -98,8 +98,8 @@ return {
 			style = {
 				text = "採取地ステージはそれぞれ異なる属性の調合素材が手に入るわね",
 				mode = 1,
-				posY = -74.3,
 				dir = -1,
+				posY = -74.3,
 				posX = -417.9,
 				uiset = {
 					{
@@ -139,8 +139,8 @@ return {
 			style = {
 				text = "メイン画面に戻るわ",
 				mode = 1,
-				posY = 368.1,
 				dir = 1,
+				posY = 368.1,
 				posX = 644.59
 			}
 		}

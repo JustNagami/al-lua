@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01309",
 	mode = 10,
+	id = "ISLANDSIDE01309",
 	map = {
 		{
 			100200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "talk",
 			characterId = 0,
 			say = "――繁茂農園の注文に必要なものを持ってきたよ",
-			animation = "talk",
 			face2Face = {
 				{
 					0,
@@ -34,29 +34,29 @@ return {
 			}
 		},
 		{
+			say = "今確認するね……うん、数はピッタリ！",
 			animation = "note",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "今確認するね……うん、数はピッタリ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "あと少しで間に合わないところだったけれど……",
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "あと少しで間に合わないところだったけれど……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "よかったよかった。お疲れさま～",
 			animation = "clap",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "よかったよかった。お疲れさま～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

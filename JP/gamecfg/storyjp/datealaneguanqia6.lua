@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "つまり……",
 			typewriter = {
 				speed = 0.05,
@@ -57,11 +57,11 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_504",
-			actor = 501090,
-			dir = 1,
-			actorName = "伏波と撫順",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 501090,
+			actorName = "伏波と撫順",
 			hidePaintObj = true,
 			say = "今大ピンチってこと！ そして、誰にも邪魔されることはない！",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 501020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -85,10 +85,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……？",
 			typewriter = {
 				speed = 0.05,
@@ -112,10 +112,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここは敵しかいないよ？どうやって大冒険するの？",
 			typewriter = {
 				speed = 0.05,
@@ -149,12 +149,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "ゴゴゴゴ——ドガーン！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,10 +216,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもこの音、砲撃の音ではないような？",
 			typewriter = {
 				speed = 0.05,
@@ -240,12 +240,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大冒険の始まりよ！",
 			typewriter = {
 				speed = 0.05,
@@ -253,8 +253,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.6,
 					dur = 0.5,
 					x = -2500
@@ -265,10 +265,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大冒険の始まりよ！",
 			typewriter = {
 				speed = 0.05,
@@ -276,8 +276,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.6,
 					dur = 0.5,
 					x = -2500
@@ -288,10 +288,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ——ちょっと待ってよ！撫順、飛雲！",
 			typewriter = {
 				speed = 0.05,
@@ -299,8 +299,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.6,
 					dur = 0.5,
 					x = -2500
@@ -310,9 +310,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_504",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_504",
 			actor = 11500010,
 			actorName = "？？？？？",
 			say = "おおおおおおおお――――っ！",
@@ -321,17 +321,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "迫りくるセイレーンに対して、廃墟の上に立つ少女は大剣を振りかざした。",
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "次の瞬間、強烈な衝撃波が周囲を吹き荒れ、無謀にも攻めてくる敵を一掃した。",
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "少女は再び大剣を振りかざしたが、相手の顔をよく確認すると、その手を止めたのであった。",
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "十香は撫順から冊子を受け取ると、注意深く読み始めた。",
@@ -516,9 +516,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_504",
 			actor = 11500010,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "なるほど、ここは違う世界なのか……ならばこの奇妙な装備にも説明がつく",
 			typewriter = {
@@ -526,17 +526,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -560,10 +560,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すごい適応力……",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ううん、敵がたくさんいるから、ここは母港じゃないよ",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "こうして、夜刀神十香はハイテンションな大冒険チームと出会いを果たしたのであった——",

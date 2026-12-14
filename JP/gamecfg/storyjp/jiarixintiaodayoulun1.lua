@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_533",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "皆が待望のクルーズ船がとうとう完成した！",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_533",
 			hidePaintObj = true,
 			say = "ハルビンにハサミを手渡されテープカットをし、そして船首でシャンパンを割ると――クルーズ船は無事進水を果たし、バカンスのために出航した。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_533",
 			hidePaintObj = true,
 			say = "いろんな意味でプレミアムなこのクルーズ船を眺めていると、ふと大事なことを思い出した。",
@@ -67,27 +67,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_533",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_533",
 			say = "時間をかけてクルーズ船の構造と施設を一通り把握した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -134,10 +134,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ネコハウスを残したのは私ですよ。メンタルを癒してくれるネコちゃんも必須かと思いまして…",
 			painting = {
 				alpha = 0.3,
@@ -152,10 +152,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "他の施設についても、反映するに当たって合理的な理由があります",
 			painting = {
 				alpha = 0.3,
@@ -167,12 +167,12 @@ return {
 			}
 		},
 		{
-			actor = 900429,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900429,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、すべて合理性の原則に基づいた計画ですわ。人間さん",
 			painting = {
 				alpha = 0.3,
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_533",
 			hidePaintObj = true,
 			say = "リシュリューが設置された合理性を説いてくれている時に、エムデンも彼女に賛同するように会話に入ってきた。",
@@ -198,10 +198,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_533",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「これからエムデンが人間をクルーズ船の中心部に案内するわ。ついてきなさい」",
 			painting = {
 				alpha = 0.3,
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_533",
 			hidePaintObj = true,
 			say = "リシュリューに軽く別れの挨拶を済ませ、エムデンと一緒にクルーズ船の操舵室に向かった。",
@@ -248,27 +248,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "操舵室の窓から眺めると、陸からどんどん遠のいていくのが見え、次第に広大な海が視界を埋め尽くした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -279,10 +279,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここが操舵室…可愛い人間さんは航路の確認もできますわよ。「人間にとって懐かしい航路なんじゃなくて？ふふ」",
 			painting = {
 				alpha = 0.3,
@@ -309,10 +309,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ。最初の無人島、それから熱帯航路を一周回ってから最後に母港に戻る予定ですわ",
 			painting = {
 				alpha = 0.3,
@@ -324,12 +324,12 @@ return {
 			}
 		},
 		{
-			actor = 900429,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900429,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「人間が肩の力を抜いて、存分にバカンスを楽しめるように組んだそうよ。感謝しなさい♪」",
 			painting = {
 				alpha = 0.3,
@@ -353,12 +353,12 @@ return {
 			}
 		},
 		{
-			actor = 900429,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900429,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですわ。かわいい人間さんは、計画に縛られるのが好きですか？",
 			painting = {
 				alpha = 0.3,
@@ -373,10 +373,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可愛い人間さんがお望みでしたら、エムデンが計画を修正してあげてもいいですよ？「してほしいならエムデンに懇願しなさい。人間♪」",
 			painting = {
 				alpha = 0.3,
@@ -425,10 +425,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ。かわいい人間さんがそうおっしゃるのでしたら…「エムデンも異義はないわ」",
 			painting = {
 				alpha = 0.3,
@@ -479,10 +479,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "心配そうにしていますね、可愛い人間さん。その必要はありませんわ",
 			painting = {
 				alpha = 0.3,
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 900429,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900429,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エムデンだけじゃなく、みんな今回の旅のために万全の準備を重ねてきましたもの　「心置きなく、この素敵な旅を楽しむといいわ」",
 			painting = {
 				alpha = 0.3,
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "確証のない不安を脇に置いて、再び窓の外に広がる果てしない海を眺めた。",

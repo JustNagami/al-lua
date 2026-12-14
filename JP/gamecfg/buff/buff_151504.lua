@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.7,
-				target = "TargetSelf",
 				skill_id = 151500,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -26,12 +26,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151504,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151504,
+	color = "blue",
 	icon = 151500,
 	last_effect = ""
 }

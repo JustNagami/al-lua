@@ -111,9 +111,9 @@ function var_0_0.InitSlotHandPlantByAbility(arg_9_0, arg_9_1)
 
 	arg_9_0.handSlotData[arg_9_1] = IslandHandSlot.New(arg_9_1, {
 		formula_id = 0,
-		start_time = 0,
-		end_time = 0,
 		state = 0,
+		end_time = 0,
+		start_time = 0,
 		id = arg_9_1
 	})
 end

@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "それでも、敵の包囲を突破しつつ撤退する道は厳しかった。",
 			bgm = "story-richang-refreshing",
+			say = "それでも、敵の包囲を突破しつつ撤退する道は厳しかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,8 +133,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100030,
 			dir = 1,
+			actor = 11100030,
 			nameColor = "#A9F548FF",
 			say = "春菜さん！古手川さん！",
 			typewriter = {
@@ -143,8 +143,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "一瞬の出来事だった。春菜と唯は突如現れた無数のコピー体たちに取り囲まれ、そのまま戦場から連れ去られてしまったのだった。",
 			typewriter = {

@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_2",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,9 +72,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_story_task",
 			factiontag = "警察学校教官",
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "story-spycity-fashion",
 			actor = 399040,
 			nameColor = "#A9F548FF",
@@ -85,17 +85,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警察学校教官",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "総監から教え子が戻ってきたって聞きましてね。ふふふ、もしかして先生に会いたくないのかしら？",
@@ -174,11 +174,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警察学校教官",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふふふ、そうですね～",
@@ -247,9 +247,9 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
+			actorName = "ナレーション",
 			bgName = "star_level_bg_310",
 			factiontag = "ナレーション",
-			actorName = "ナレーション",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "会議室に足を踏み入れた瞬間、あなたは6つの視線を浴びました",
@@ -258,17 +258,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -346,11 +346,11 @@ return {
 			}
 		},
 		{
-			actor = 408100,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "交通執行課 巡査部長",
 			dir = 1,
+			actor = 408100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "えぇ？わざわざ人を呼び出したのではこんなことだったの？",
@@ -390,11 +390,11 @@ return {
 			}
 		},
 		{
-			actor = 401130,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "捜査一課 警部補",
 			dir = 1,
+			actor = 401130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ね～、あたしたちの人事データって全部人事一課の監察係が登録してるし、調べるならそっちからじゃない？",
@@ -432,11 +432,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "捜査一課 警部",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうですね……確か隣のビルでしたっけ？",
@@ -523,11 +523,11 @@ return {
 			}
 		},
 		{
-			actor = 408140,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "ゼロ課 警部補",
 			dir = 1,
+			actor = 408140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "燃え広がらないうちに早く行けばまだ何か回収できるかもね……あーあ、なんかめんどくさーい……",
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "捜査一課 警部",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アドバイザー、待ってください！捜査一課のメンバーも呼んで一緒に行きますから！",
@@ -596,11 +596,11 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "bg_spycity_2",
 			factiontag = "監督",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			nameColor = "#A9F548FF",
+			bgName = "bg_spycity_2",
 			hidePaintObj = true,
 			say = "カットぉー！にゃ！",
 			typewriter = {
@@ -608,17 +608,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

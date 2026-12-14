@@ -1,7 +1,7 @@
 return {
-	time = 8.1,
-	name = "2026虎UR活动 EX困难 紫色火焰灼烧",
 	init_effect = "",
+	name = "2026虎UR活动 EX困难 紫色火焰灼烧",
+	time = 8.1,
 	stack = 1,
 	id = 201916,
 	picture = "",
@@ -13,13 +13,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 1.6,
 				attr = "cannonPower",
-				exposeGroup = 1,
 				time = 2,
 				cloakExpose = 36,
-				number = 0,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 1.6
+				number = 0
 			}
 		},
 		{

@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "遥かな空の向こうから、ゆっくりと流れてくる、あの心地よい旋律が……",
 			typewriter = {
 				speed = 0.05,
@@ -42,11 +42,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 202381,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "やっぱり。あなたにも星々の響き合いが聞こえるのね～",
 			typewriter = {
@@ -55,13 +55,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "今は聞こえなくても大丈夫よ",
 			typewriter = {
 				speed = 0.05,
@@ -69,13 +69,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "時が来たら、私があっちへと連れていってあげる。あの心を打つ楽章を、じっくり聴かせてあげるわ",
 			typewriter = {
 				speed = 0.05,

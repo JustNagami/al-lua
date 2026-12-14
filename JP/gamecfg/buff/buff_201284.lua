@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 战车改造域",
 	time = 0,
+	name = "2025拉斐尔活动 战车改造域",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.03
+				number = 0.03,
+				attr = "injureRatio"
 			}
 		}
 	}

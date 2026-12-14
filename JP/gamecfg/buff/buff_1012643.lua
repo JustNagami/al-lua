@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_RGC",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_RGC"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.111
+					number = 0.111,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.122
+					number = 0.122,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.133
+					number = 0.133,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.144
+					number = 0.144,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.155
+					number = 0.155,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.166
+					number = 0.166,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.177
+					number = 0.177,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.188
+					number = 0.188,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -152,8 +152,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_RGC",
-					number = 0.2
+					number = 0.2,
+					attr = "DMG_TAG_EHC_RGC"
 				}
 			}
 		}
@@ -161,12 +161,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 1012643,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1012643,
+	color = "red",
 	icon = 12640,
 	last_effect = ""
 }

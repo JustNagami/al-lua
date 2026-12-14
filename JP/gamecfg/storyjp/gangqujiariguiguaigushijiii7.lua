@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,30 +18,30 @@ return {
 			}
 		},
 		{
-			actor = 9600131,
-			side = 2,
-			bgName = "star_level_bg_130",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_130",
+			bgm = "story-ghostnight-fascinsting",
+			actor = 9600131,
 			nameColor = "#A9F548FF",
 			say = "ふん……また私の信念を揺さぶりに来たのか？何度やっても同じだ。私は決して屈しない！",
-			bgm = "story-ghostnight-fascinsting",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,28 +49,28 @@ return {
 			}
 		},
 		{
-			actor = 9600131,
 			side = 2,
 			bgName = "star_level_bg_130",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600131,
 			nameColor = "#A9F548FF",
 			say = "薄暗い金属の檻の中、横たわるライムは力を振り絞って顔を上げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 9600131,
 			side = 2,
 			bgName = "star_level_bg_130",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600131,
 			nameColor = "#A9F548FF",
 			say = "両手が体の後ろで縛られ、目の輝きから察するに、残った理性も怒りによって乱れている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "减速",
 	time = 0,
+	name = "减速",
+	init_effect = "",
 	picture = "",
 	desc = "降低伤害debuff",
 	stack = 1,
@@ -15,8 +15,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = -0.1
+				number = -0.1,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

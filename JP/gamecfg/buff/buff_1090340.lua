@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "快速起飞·博格",
 	init_effect = "",
+	id = 1090340,
 	time = 1,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090340,
+	color = "blue",
 	icon = 3000,
 	last_effect = ""
 }

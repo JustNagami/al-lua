@@ -16,8 +16,8 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				hpLowerBound = 0.5,
 				hpSigned = 0,
+				hpLowerBound = 0.5,
 				buff_id_list = {
 					10150643
 				}
@@ -37,12 +37,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 10150643,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 10150643,
+	color = "blue",
 	icon = 150640,
 	last_effect = ""
 }

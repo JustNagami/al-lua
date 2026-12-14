@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 400
+				number = 400,
+				attr = "airPower"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 400
+					number = 400,
+					attr = "airPower"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 460
+					number = 460,
+					attr = "airPower"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 520
+					number = 520,
+					attr = "airPower"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 600
+					number = 600,
+					attr = "airPower"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 660
+					number = 660,
+					attr = "airPower"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 720
+					number = 720,
+					attr = "airPower"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 800
+					number = 800,
+					attr = "airPower"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 860
+					number = 860,
+					attr = "airPower"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 920
+					number = 920,
+					attr = "airPower"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1000
+					number = 1000,
+					attr = "airPower"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 1011122,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 1011122,
+	color = "red",
 	icon = 11120,
 	last_effect = ""
 }

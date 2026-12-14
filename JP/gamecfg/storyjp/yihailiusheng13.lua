@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 107020,
-			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "この記念すべき日を盛大に祝いましょ！",
 			bgm = "main-christmas",
+			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "この記念すべき日を盛大に祝いましょ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -29,10 +29,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では、みんなで――乾杯〜！",
 			typewriter = {
 				speed = 0.05,
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "海辺の別荘では、賑やかなパーティーが開かれていた。",
@@ -104,10 +104,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今回の多陣営合同作戦では、多くの問題点が露呈した……",
 			typewriter = {
 				speed = 0.05,
@@ -118,10 +118,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それに今回の勝利は、奇襲作戦が功を奏した部分も大きい。今後セイレーンは他の主機の防衛を強化してくるだろう",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも今日は、久しぶりの休暇を心ゆくまで楽しみましょう。戦場のことは一旦置いといて",
 			typewriter = {
 				speed = 0.05,
@@ -159,10 +159,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その通りよ。反撃に打って出てから、こうしてみんなで集まれる機会はほとんどなかったからね！",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "数年前なら想像もできなかったほどの好状況になったのも、これも全て「ヘレナ」のおかげよ！",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ふふふ、もうみんな褒めすぎ",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "セイレーンが私たちの世界で様々な実験を行ってるから実験場と呼ばれているのかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……厳密にいうと、少し違うかな",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "この事前設計の内容は、実験場に設定された番号と管理座標からある程度推測できる",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "それはまだわからない。今回攻略したのはテスターの主機だから、これらの情報は記録されてないの",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "無数の世界を実験場とするセイレーンの力、まさに想像を絶する……",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はあ……セイレーンとの戦いが終わったら、長期休暇が欲しいわね",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、じゃあその時は私が手配するから、みんなで行きましょう",
 			typewriter = {
 				speed = 0.05,
@@ -476,27 +476,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "時が過ぎ、いつの間にか深夜になっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "満足して眠りについた者もいれば、引き続き別荘でパーティーを楽しむ者もいた。",
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "しかしヘレナはどちらにも加わらず、一人で屋上のテラスのデッキチェアに座り、静かに星空を眺めていた。",
@@ -555,10 +555,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ねえ、SG……私たちがセイレーンに勝つ日は来ると思う？",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -635,10 +635,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ううん……",
 			typewriter = {
 				speed = 0.05,
@@ -649,10 +649,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ふふ、その気持ちはわかるわ",
 			typewriter = {
 				speed = 0.05,

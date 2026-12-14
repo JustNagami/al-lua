@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_490",
+			side = 2,
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "幻夢石をもう1つ受け取った。",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "額に幻夢石をそっと当てた――",
@@ -73,13 +73,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			stopbgm = true,
 			side = 2,
-			bgName = "star_level_bg_589",
 			withoutActorName = true,
+			bgName = "star_level_bg_589",
 			hideRecordIco = true,
 			actor = 900520,
-			stopbgm = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "世界が一瞬で変化した――",
 			typewriter = {
@@ -87,17 +87,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = true,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -108,27 +108,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "（……？！）",
 			bgm = "battle-eagleunion",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（……？！）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = true,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -165,10 +165,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここは……大洋諸島、ですか？",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様……今回幻夢石に触れた時は、どんな空間を思い浮かべたのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……この空間は、どうやら広くなりすぎましたわ",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雲仙さん……感じましたか？",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……巨大さは計り知れません",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは海の一角ではなく、本物の大洋のようです",
 			typewriter = {
 				speed = 0.05,
@@ -301,10 +301,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それって…天域アマハラが誕生してからの体積よりも大きいってこと？",
 			typewriter = {
 				speed = 0.05,
@@ -315,10 +315,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そんなのありえませんわ……たった1つの幻夢石だけで……",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "1つの幻夢石でできる幅を大きく超えています……どうして、ここまで広い空間を創り出せたのでしょう…",
 			typewriter = {
 				speed = 0.05,
@@ -343,10 +343,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原因は分かりません。ですが……この空間は極端に不安定なようです",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "目の届かないところが絶えず変化し続けている…そんな風に感じます",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかも距離が遠いほど、変化の速度も速いようで",
 			typewriter = {
 				speed = 0.05,
@@ -398,10 +398,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何を呆けているのですか？今すぐここから立ち去らないと",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "皆さま、どうかこの場を動かないでください。今からこの空間から脱出しますわ",
 			typewriter = {
 				speed = 0.05,
@@ -423,28 +423,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "story-mirrorheart-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "雲が流れ、周囲の景色が一変した。…が、自分たちは再び広い海の中に立っている。",
-			bgm = "story-mirrorheart-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -455,10 +455,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……そんな…脱出できていませんわ",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "近江、緊急事態発生ですわ、そちらの……",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……雲仙さん、外部との通信が繋がりません！",
 			typewriter = {
 				speed = 0.05,
@@ -529,10 +529,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今から感知してみます。しばしお待ちを",
 			typewriter = {
 				speed = 0.05,
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "雲仙が目を閉じると、体から光の流れが迸り、四方八方へ飛んでいった。",
@@ -593,10 +593,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_539",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（大丈夫、いるわ）",
 			typewriter = {
@@ -621,10 +621,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_539",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（実は――ほんの一瞬だけどさっき通信が途切れたわ）",
 			typewriter = {
@@ -649,10 +649,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_539",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（空間のルールに大きな変化が起きたの）",
 			typewriter = {
@@ -664,10 +664,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_539",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（指揮官の座標域が変化していないおかげで、まだ天域アマハラにはいるのは確かよ）",
 			typewriter = {
@@ -692,10 +692,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_539",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（ほら、時間が流れ出した。夕日が出たわ）",
 			typewriter = {
@@ -704,27 +704,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_597",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_597",
 			say = "「ヘレナ」の言った通り、さっきまで青かった空が段々と金色に変わっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -732,8 +732,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "自分と同じように白鳳たちもこの変化に気がついていた。",
@@ -746,10 +746,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "普通じゃない、こんなの絶対に普通じゃないですわ……",
 			typewriter = {
 				speed = 0.05,
@@ -760,10 +760,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻夢石で作られた空間は不変であり、その中でも一番変化するはずがない要素が時間で……",
 			typewriter = {
 				speed = 0.05,
@@ -774,10 +774,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様はもしや……幻夢石の性質を変えたのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -801,10 +801,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですよね……幻夢石の性質を変えるなんてあり得ませんわ",
 			typewriter = {
 				speed = 0.05,
@@ -815,10 +815,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "性質が変わった幻夢石は、もはや幻夢石ではありません……アマハラ法陣に異物として認識されて、制圧されるはずで……",
 			typewriter = {
 				speed = 0.05,
@@ -829,10 +829,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いったいなぜ……",
 			typewriter = {
 				speed = 0.05,
@@ -856,10 +856,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "通常の方法で脱出できなくなったのも、外部との連絡が断絶したのも、すべて空間自体が不安定になっているせいです",
 			typewriter = {
 				speed = 0.05,
@@ -870,10 +870,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アマハラ大陣と連絡が取れましたので、ここから動かずにいてください",
 			typewriter = {
 				speed = 0.05,
@@ -884,10 +884,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…通路が安定しました。すぐに外へ案内します！",
 			typewriter = {
 				speed = 0.05,

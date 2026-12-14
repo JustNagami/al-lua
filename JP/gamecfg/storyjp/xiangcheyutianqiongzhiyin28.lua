@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-weimu",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_1",
 			say = "「ホーネット」が「姉」の「エンタープライズ」を見ていないように",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "この世界では、プロトコルウォーフェアを越えて理事会のメンバーに会った者はいない。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "どうやら仲裁機構が直接管理する実験場でも、突破できないある種の制限が存在しているようだ。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "幸い、「ギンギツネ」の方は順調に進んでいる。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "玉輪を再起動した後、今回の越境実験の監督官である「エンプレス」と連絡を取ることができた。",
@@ -92,30 +92,30 @@ return {
 			}
 		},
 		{
-			actor = 900191,
-			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "今日は次から次へと予想外の出来事が起きるのね……",
 			bgm = "theme-uc",
+			actor = 900191,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "今日は次から次へと予想外の出来事が起きるのね……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -156,11 +156,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "随分と様変わりしたようね……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,11 +170,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "艦船との連携作戦に遣わされたアンチエックスシステムが、ここまで成長してるなんて……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -184,11 +184,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "理事会はあなたたちを誇りに思っているはずです",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "理事会はあなたたちを誇りに思っているはずです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -211,11 +211,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "それでは、本題に入るとしましょう。私の権限認証に問題はないですね？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "それでは、本題に入るとしましょう。私の権限認証に問題はないですね？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,11 +238,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "では「謎の人」の権限は？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "では「謎の人」の権限は？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -304,11 +304,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "わかりました。では、現在の私の権限ではどこまでの行動が取れますか？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "わかりました。では、現在の私の権限ではどこまでの行動が取れますか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,11 +318,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "理事会はきっと最後に……私の権限に何らかの制限を設けたはずですから",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "理事会はきっと最後に……私の権限に何らかの制限を設けたはずですから",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,11 +358,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ……「審判者」計画への干渉を全て排除する……彼ららしいやり方ですね",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -372,11 +372,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では現状を教えてください。実験はどの程度制御不能な状態に陥っているのです？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,11 +386,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "この実験場θを保全したいのですが、何か実行可能な案はありますか？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "この実験場θを保全したいのですが、何か実行可能な案はありますか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -660,11 +660,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "あら？私の要求に足りうる補給は、このシミュレーション世界の技術レベルを超えているはずですが",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "あら？私の要求に足りうる補給は、このシミュレーション世界の技術レベルを超えているはずですが",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -713,11 +713,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "……ありがとう",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……ありがとう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -737,28 +737,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アンチエックスとの会議を終え、これから繰り広げられる防衛戦に備え始めた。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "その時、予想外の組み合わせが訪ねてきた。",
@@ -777,29 +777,29 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "エンタープライズ(META)",
 			side = 2,
+			bgName = "star_level_bg_306",
+			actor = 900072,
+			actorName = "エンタープライズ(META)",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -833,8 +833,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "訪ねてきたのは、「META」のヨークタウン、エンタープライズ、ホーネットだった。",
@@ -922,8 +922,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "話し終えると、「エンタープライズ」は振り返らずに去っていった。",
@@ -936,10 +936,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……もっと素直になってもいいのに",
 			typewriter = {
 				speed = 0.05,
@@ -989,10 +989,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "でも「コンパイルフィールド」の力で、みんなを再彫刻状態に安定させられるわ",
 			typewriter = {
 				speed = 0.05,
@@ -1003,10 +1003,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……「ロドニー」以外は全員、問題なく戦闘に参加できるはず",
 			typewriter = {
 				speed = 0.05,
@@ -1030,10 +1030,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……それは違うわ。一方的な依存は協力と呼べない",
 			typewriter = {
 				speed = 0.05,
@@ -1057,10 +1057,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "指揮官さまも「夢界における休息の間」で、似た場所を見たことがあるはず",
 			typewriter = {
 				speed = 0.05,
@@ -1084,10 +1084,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "どうしても名前が必要なら、私たちの組織名にしてもいいかもしれない",
 			typewriter = {
 				speed = 0.05,
@@ -1124,10 +1124,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あっ……ええと、これからアンカレッジ近くで大規模な戦闘が起きるでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -1138,10 +1138,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "私たちが理事会の任務艦隊ということは、理事会の指示に従わなければならない……つまり現状では「ギンギツネ」さんの指示に従うべきよね？",
 			typewriter = {
 				speed = 0.05,
@@ -1152,10 +1152,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "でも「ギンギツネ」さんは、全員にあなたの指示に従うようにって……",
 			typewriter = {
 				speed = 0.05,

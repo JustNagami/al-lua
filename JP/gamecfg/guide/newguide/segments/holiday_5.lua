@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "ビーチエリアの再建が完了したわ！ミニゲーム「饅頭サルベージ」が開放されたわよ  ",
 				mode = 2,
-				dir = -1,
 				char = "char",
 				posY = -232.05,
+				dir = -1,
 				posX = -519.82,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left/minerGameBtn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left/minerGameBtn"
 					}
 				}
 			}

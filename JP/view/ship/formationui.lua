@@ -404,8 +404,8 @@ function var_0_0.didEnter(arg_26_0)
 			arg_34_0()
 		else
 			pg.MsgboxMgr.GetInstance():ShowMsgBox({
-				zIndex = -30,
 				hideNo = false,
+				zIndex = -30,
 				content = i18n("ship_formationUI_quest_remove", arg_34_2:getName()),
 				onYes = arg_34_1,
 				onNo = arg_34_0

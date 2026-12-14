@@ -6,8 +6,8 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_606",
 			dir = 1,
+			bgName = "star_level_bg_606",
 			bgm = "story-villaisland-light",
 			actor = 607020,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -91,10 +91,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "東煌の仲間たちが発案したらしいよ。なんか優勝者はヴィラのメインシェフになれるって話だから参加したの！",
 			typewriter = {
 				speed = 0.05,
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "――――！",
@@ -121,10 +121,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわ！？な、なんの音？",
 			typewriter = {
 				speed = 0.05,
@@ -147,28 +147,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_606",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "げほげほ……調味料が……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -192,10 +192,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ちょっと、キッチンを吹っ飛ばす気！？",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "げほげほ…睦月ちゃんは離れてて……油がパチパチ跳ねて危ないですから……",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……いや、まだチャンスがあるかもよ！料理とシェフへの尊重のためにも、完成する前に決めつけないのが礼儀だから！",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "って…え！？圧力鍋が真っ黒…？！一体誰がこんな空焚きを…！？",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では私のシチューは……まだ予備の圧力鍋はありますか？",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "残念だけどこれしかないのよね……別の料理に変えるのはどうかな？例えばスシとか……",
 			typewriter = {
 				speed = 0.05,
@@ -367,10 +367,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ！イワシならいっぱい残ってるよ！寿司ネタにどうぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "イワシ……何とかなるかもしれません",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん、決まってるでしょ。チェシャーが一番得意な料理にして、みんながよく食べるロイヤルの最も有名なグルメ――",
 			typewriter = {
 				speed = 0.05,
@@ -432,27 +432,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_606",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_606",
 			say = "しばらくして料理が出来上がり、審査員たちはまずイワシ寿司から食べてみることにした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -515,10 +515,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次はチェシャーのフィッシュ＆チップスねー",
 			typewriter = {
 				speed = 0.05,
@@ -555,10 +555,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（にゃ！？甘い！？……もしかしてチェシャー、砂糖と塩を間違えちゃった！？）",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ポ、ポテト……辛っ！",
 			typewriter = {
 				speed = 0.05,
@@ -583,10 +583,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（辛い！？あれってトマト缶じゃにゃく、チリソースだったの？）",
 			typewriter = {
 				speed = 0.05,
@@ -597,10 +597,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うむ……ボリューミーで意外とお腹に溜まるね。てっきりおつまみ程度だと思った",
 			typewriter = {
 				speed = 0.05,
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "「台所出禁」の存在が、ひょっこりとみんなの前に現れた。",
@@ -687,10 +687,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ、やっと入れましたぁ…グルメコンテストをやってるんですよね？私にも参加させてください♪",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え！？済安さん……ええと、その、残念ながらコンテストはもう終わっちゃって……",
 			typewriter = {
 				speed = 0.05,
@@ -715,10 +715,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら……大丈夫ですよ～。例えメインシェフになれなくても、皆に私の手料理を食べてもらえれば十分ですから！今作って——",
 			typewriter = {
 				speed = 0.05,
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "済安を止めようと皆が一斉に駆け出した。どうやら「予想外のおいしさ」よりも「予想外の大惨事」の方がはるかに恐ろしいようだ。",

@@ -540,8 +540,8 @@ return {
 			}
 		}
 	},
-	id = 201173,
-	name = "2024大凤meta 召唤物3",
 	cd = 0,
-	painting = "dafeng_alter"
+	name = "2024大凤meta 召唤物3",
+	painting = "dafeng_alter",
+	id = 201173
 }

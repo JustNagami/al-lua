@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "qe-ova-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ナビィは心理カウンセラーの道を進み、優れたセラピストになった。",
-			bgm = "qe-ova-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "しかし……",
@@ -47,27 +47,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg28",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg28",
 			say = "明るく清潔な、カウンセリングルームの一室。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg28",
 			hidePaintObj = true,
 			say = "人間工学チェアに腰かけ、ナビィは足を組んだまま資料を手にしている。",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg28",
 			hidePaintObj = true,
 			say = "片手でペンを顎に当て、品定めするように見下ろしてきた。",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg28",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg28",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg28",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg28",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg28",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

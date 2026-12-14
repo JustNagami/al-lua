@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-marcopolo",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_534",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_534",
 			say = "ハイエロファントの協力の下、法聖召喚の儀式は無事終了した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "マルコ・ポーロはなんとも不思議な原理で、実験場θの時と同じように虚空からアヴィニョンの大聖堂に現れた。",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "誇らしげに登場を果たした彼女は、ローマではなくアヴィニョンにいることに気づくと、微妙な表情を浮かべた。",
@@ -100,27 +100,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_534",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_534",
 			say = "「ケルン」が大聖堂に入ると、マルコ・ポーロに戴冠式の準備のためブランデンブルクへ戻るよう求めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "しかし――",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "マルコ・ポーロが手を振ると、大聖堂の地下から台座がせり上がった。",
@@ -165,11 +165,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "聖印盟約書の原本……よくローマから回収できたわね",
@@ -194,11 +194,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "聖印盟約書でしたら、ブランデンブルクにもありますが……",
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あれは写本でしょ？私が探しているのは原本よ",
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……模様ですか？",
@@ -296,11 +296,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原本の価値はそういうところにあるのよ",
@@ -343,10 +343,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら？この私を数合わせ扱い？",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここまで見くびられたのは久々ね",
 			typewriter = {
 				speed = 0.05,
@@ -368,11 +368,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "見くびる？……儀式の助手をやってもらいたいとはいえ、君は自分が適任だと言い切れるの？",
@@ -385,10 +385,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうね……ティーレなら一生懸命学んでくれると思うわ～",
 			typewriter = {
 				speed = 0.05,
@@ -409,11 +409,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……儀式を準備するのですか？それは一体どんな儀式でしょうか？",
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "でしょう？焦る気持ちはわかるけど、今はまず落ち着きなさいって",
@@ -540,11 +540,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "その通りですが、実際に認めるのは極めて難しいです……",
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "フリードリヒ・デア・グローセ……聖印盟約書の名簿には、そんな名の艦船は記載されていません",
@@ -650,11 +650,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "皇帝の名前でも、「フリードリヒ・デア・グローセ」という名は聞いたことがありません……具体的にはフリードリヒ1世、2世、それとも3世ですか？",
@@ -680,10 +680,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
+			actorName = "プリンツ・オイゲン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "プリンツ・オイゲン",
+			hidePaintObj = true,
 			say = "……ん？",
 			typewriter = {
 				speed = 0.05,
@@ -696,8 +696,8 @@ return {
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "マルコ·ポーロ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ぷっ……",
 			typewriter = {
@@ -721,11 +721,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "ただ、皇帝召喚の儀式は盟書には記載されていません……",
@@ -776,11 +776,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "フリードリヒでよろしいっ！召喚儀式は任せなさい！",
@@ -818,11 +818,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いいえ、さっき聖印盟約書の秘文部分を調査してたら、皇帝召喚の儀式に似た儀式を見つけてね",
@@ -860,11 +860,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そ、そうだけど？",
@@ -915,11 +915,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "シチリア王国……確かにそうかもしれません……",
@@ -942,11 +942,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "気にしなくてもいいわ～。その時が来ればわかるから",
@@ -956,11 +956,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私をここに呼んだのは、私の知識が必要ってことでしょ？なら、私の判断を信じなさいって！",
@@ -1000,11 +1000,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これ、詰んでない？",
@@ -1042,11 +1042,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "実験場ES-131618、つまりサルデーニャ同盟がある実験場ではアペニン半島は無傷で、島の外のエリアのみ欠損している――",
@@ -1087,9 +1087,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――まさか、二つの実験場を繋げるとでも！？",
 			typewriter = {
 				speed = 0.05,
@@ -1145,11 +1145,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふふん。聖印盟約書にはそう記録されているわよ",
@@ -1159,11 +1159,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "君たちには黒き領域に対抗する力が足りないんでしょ？",
@@ -1229,9 +1229,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――…………",
 			typewriter = {
 				speed = 0.05,
@@ -1336,11 +1336,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「法聖」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "安心して、絶対の自信があるわ",

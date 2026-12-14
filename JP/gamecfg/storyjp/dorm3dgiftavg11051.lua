@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DGIFTAVG11051",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTAVG11051",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 10517,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
+			nameColor = "#FFFFFF",
 			say = "ハニー！おもしろそうなゲームを見つけたわよ！",
 			typewriter = {
 				speed = 0.05,
@@ -51,11 +51,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 10517,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "一緒にやってみない？",
 			typewriter = {
 				speed = 0.05,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,
@@ -103,11 +103,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "それに、あたしの戦術を理解するのにも便利なのよ！し・き・かん♡",
 			typewriter = {
 				speed = 0.05,
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 10517,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "うんうん～",
 			typewriter = {
 				speed = 0.05,
@@ -189,11 +189,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "ハニーにとってすごく魅力的かも…？",
 			typewriter = {
 				speed = 0.05,

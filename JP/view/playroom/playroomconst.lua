@@ -9,9 +9,9 @@ var_0_0.PLAY_ROOM_TYPE = {
 }
 var_0_0.PLAY_ROOM_STATE = {
 	ALL = 3,
+	FULL = 2,
 	PLAYING = 1,
-	WAIT = 0,
-	FULL = 2
+	WAIT = 0
 }
 var_0_0.ROOM_SORT_TYPE = {
 	ROOM_VIEWER_CNT = 2,
@@ -19,9 +19,9 @@ var_0_0.ROOM_SORT_TYPE = {
 	ROOM_CREATE_TIME = 3
 }
 var_0_0.ROOM_FILTER_TYPE = {
-	ROOM = 2,
+	STATE = 3,
 	SORT = 1,
-	STATE = 3
+	ROOM = 2
 }
 var_0_0.SORT_TEXT = {
 	[var_0_0.ROOM_SORT_TYPE.ROOM_PLAYER_SUM] = i18n("match_ui_room_filter1"),

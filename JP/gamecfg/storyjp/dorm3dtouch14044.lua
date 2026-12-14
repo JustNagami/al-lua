@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH14044",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH14044",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_ik_gfit4_tone5/drom3d_aegir_ik_gfit4_tone5",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "ふふ、お前も段々慣れてきたようね？",
-			voice = "event:/dorm/drom3d_aegir_ik_gfit4_tone5/drom3d_aegir_ik_gfit4_tone5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

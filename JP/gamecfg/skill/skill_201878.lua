@@ -1,8 +1,8 @@
 return {
-	id = 201878,
-	name = "2026本宁顿活动 剧情战3 海洛芬特支援2",
 	cd = 0,
+	name = "2026本宁顿活动 剧情战3 海洛芬特支援2",
 	painting = "sairenboss20",
+	id = 201878,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

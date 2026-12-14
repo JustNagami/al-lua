@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "反転された空で、青い星々が輝く。",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,27 +96,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_cg_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_cg_3",
 			say = "まるで空と海を縫い合わせようと無数の触手が蠢き、水天の境界線すら遮っていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "「エターナル・スター」によって放たれた砲火で粉砕され、破片が雹のように海に落ちていった。",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			shakeTime = 2,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "奇妙な音が何度も聞こえたが、こちらに向けられた攻撃のエネルギーはすべて鏡面海域の防御に防がれた。",
@@ -176,10 +176,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "ふん！ざまぁっての！好き勝手できるのはここまでよ！",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "これでようやく復讐できる…！",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "分かってるっての！",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "バリアじゃ多分あいつを防げない…",
 			typewriter = {
 				speed = 0.05,

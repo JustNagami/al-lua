@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			bgName = "bg_yumia_2",
 			asideType = 1,
 			bgm = "yumia-az-theme-pv",
@@ -25,28 +25,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "エレベーターで「はじまりのエリア」を離れると、青く輝く湖が一行の目に映った。",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "『湖は豊水期。水はそのまま飲用にでき、美味しい魚も生息している』",
 			typewriter = {
 				speed = 0.05,
@@ -86,10 +86,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900518,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "美味しい魚ね……昇降機の修復作業でバタバタしていたし、そろそろ食事にしない？",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "焚き火の用意やテントの設営、他にもやることがあるでしょう。全員で魚を釣りに行ってどうするの？",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ、あたしが焚き火に使う薪なんかを集めてくるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あいにく釣りは得意じゃなくて……テントの設営は任せて！",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "レイニャも……手伝います！",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいよ！みんなで立てれば、きっと超豪華なテントになりそう！",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（こくり）",
 			typewriter = {
 				speed = 0.05,
@@ -285,12 +285,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よーし！しゅっぱーつ！——最初に魚を釣り上げるのはこの撫順だからね！",
 			typewriter = {
 				speed = 0.05,
@@ -298,8 +298,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -307,12 +307,12 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふーん、トレジャーハンターと釣り勝負しようなんて面白いじゃない",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -332,10 +332,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "釣り勝負……確かに楽しそうです！私もまぜてください！",
 			typewriter = {
 				speed = 0.05,
@@ -343,8 +343,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = -2500
@@ -352,27 +352,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_307",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_307",
 			say = "しばらくして――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -448,10 +448,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちなみに、調査のために作っておいた料理を持ってきました！食べてみてください！",
 			typewriter = {
 				speed = 0.05,
@@ -462,10 +462,10 @@ return {
 			portrait = 501020,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "撫順",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと…ところでユミア、この料理に使っている食材って……本当に湖から釣ったものなの？",
 			typewriter = {
 				speed = 0.05,
@@ -480,17 +480,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -501,10 +501,10 @@ return {
 			portrait = 501020,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
+			actorName = "撫順",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "撫順",
+			hidePaintObj = true,
 			say = "なぜ……栗みたいなものがあるの……？",
 			typewriter = {
 				speed = 0.05,
@@ -523,10 +523,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですよ！この前結構大きいのを釣り上げましたから！",
 			typewriter = {
 				speed = 0.05,
@@ -550,10 +550,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうです！",
 			typewriter = {
 				speed = 0.05,

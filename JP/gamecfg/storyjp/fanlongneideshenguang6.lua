@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "",
@@ -24,27 +24,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "（ユトピア・サヴォイとオースタ博士の「Project：H」⋯⋯）",
 			bgm = "theme-underheaven",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（ユトピア・サヴォイとオースタ博士の「Project：H」⋯⋯）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "「ナラク」から帰還した後、昏睡状態のマルコ・ポーロを「余燼」の仲間に届ける途中、この「扉」空間に飛ばされた。",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "「記録」が再生された後、一面の白い世界が広がっていた。⋯⋯そして誰かに見られている感覚も依然として消えていない。",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "視線を感じる方角にじっと目を凝らすと、果てしない白の中で、かすかに変化があったように思える。",
@@ -111,27 +111,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "シルエットを感じ取れたと同時に、真っ白な空間の中に、一筋の細い小道がかすかに浮かび上がってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "そして、その小道の先には、静かに漂うもう一枚の扉が見える。",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "そんなことを考えながら、ゆっくりとその新しく出現した扉へ向かって歩き始める。",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "扉に触れた瞬間、目の前の世界が一変した――",
@@ -198,25 +198,25 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
+			blackBg = true,
+			bgm = "theme-starsea-core",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしなく続く闇の中に、星のように点々と青い光が瞬いている。",
-			blackBg = true,
-			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			oldPhoto = true,
 			hidePaintObj = true,
 			blackBg = true,
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			oldPhoto = true,
 			hidePaintObj = true,
 			blackBg = true,
@@ -312,13 +312,13 @@ return {
 			}
 		},
 		{
-			actor = 900405,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900405,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "情報交換プロセスを開始する",
 			typewriter = {
 				speed = 0.05,
@@ -326,13 +326,13 @@ return {
 			}
 		},
 		{
-			actor = 900477,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900477,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いつもながら、形式的で無味乾燥な始まり方",
 			typewriter = {
 				speed = 0.05,
@@ -340,13 +340,13 @@ return {
 			}
 		},
 		{
-			actor = 900477,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900477,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしが用意した話題は5つ。まずはあたしから",
 			typewriter = {
 				speed = 0.05,

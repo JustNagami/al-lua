@@ -1,7 +1,7 @@
 return {
 	{
-		type = 3,
-		name = "ISLAND1001005"
+		name = "ISLAND1001005",
+		type = 3
 	},
 	{
 		speed = 2.5,

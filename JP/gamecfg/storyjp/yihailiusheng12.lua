@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 102050,
-			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "エックス……結局は現れてしまった",
 			bgm = "theme-ucnf-image",
+			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "エックス……結局は現れてしまった",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たちは嵐の中を航行する船のようだった。大海原と比べればあまりにも小さく、襲い掛かる激変になんとか耐えていた……",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでも、真っ直ぐ突き進むこと以外に……私たちに選択肢はなかった",
 			typewriter = {
 				speed = 0.05,
@@ -67,14 +67,14 @@ return {
 			}
 		},
 		{
-			actor = 102090,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "聞いた？制御可能なMETA化技術のボランティアが募集されてるらしい！",
 			bgm = "story-dailyfuture-upspeed",
+			actor = 102090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "聞いた？制御可能なMETA化技術のボランティアが募集されてるらしい！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,17 +84,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -118,10 +118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当に成熟してる技術で、リスクを負わずに戦力を向上させる方法なら興味があるわ",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102290,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私、もっと役に立ちたいから……",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正直なところ、私は少し心配だわ",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だからみんながあれこれ考えるより、直接「専門家」に話をしてもらおうと思ってね",
 			typewriter = {
 				speed = 0.05,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "会議室の仕切りが開き、見覚えのある姿が現れた。",
@@ -234,29 +234,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん……正直に言うと、私を含め多くの人がMETA化技術には制御不能なリスクが存在すると考えてるわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,10 +332,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（またあの奇妙な感覚が……）",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（この会議室には、何か秘密が隠されている……？）",
 			typewriter = {
 				speed = 0.05,
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "ぼんやりしていると、アンジュの隣に別の人物が現れた。",
@@ -475,10 +475,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（またあなたが……）",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（なぜ何度も私のそばに現れ、そして姿を消すの……）",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "精神的な疲労が限界に達すると、少女の目に映る会議室は元の姿に戻った。",
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "こう約束したのはアンジュ、ただ一人だけだった。そして、あの見慣れた姿も再び消え去ってしまっていた。",
@@ -548,8 +548,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "一切痕跡を残さず、まるで最初から存在しなかったかのように。",

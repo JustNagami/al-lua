@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "各地で暴れ回る魑魅魍魎の対応に追われていたところ、島風から朗報がもたらされた――",
 			bgm = "sk-az-pv2",
+			say = "各地で暴れ回る魑魅魍魎の対応に追われていたところ、島風から朗報がもたらされた――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "近隣のウサウサ城の城主がこちらの要請に応じ、城外の森で会合を開いてくれた。情勢は一気に好転した。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "待ち合わせ場所に早めに到着すると、空気にほのかな松の香りが漂っていた。",
 			typewriter = {
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "しばらくして、思いもよらぬ形でその盟友と顔を合わせることになった……",
 			typewriter = {
@@ -213,10 +213,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101512,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そしたら、うちの城内で暴れてるやつらのことは？",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101512,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Zzzz……",
 			typewriter = {
 				speed = 0.05,

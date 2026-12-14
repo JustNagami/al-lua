@@ -1,10 +1,10 @@
 return {
 	{
-		characterId = 90107,
-		say = "しきかぁーん……ここは暑いねぇ……"
+		say = "しきかぁーん……ここは暑いねぇ……",
+		characterId = 90107
 	},
 	{
-		characterId = 90107,
-		say = "一緒に海に入って、涼んでいきましょう……"
+		say = "一緒に海に入って、涼んでいきましょう……",
+		characterId = 90107
 	}
 }

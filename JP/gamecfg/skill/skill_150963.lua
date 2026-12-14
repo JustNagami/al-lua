@@ -1,9 +1,9 @@
 return {
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
 			target_choise = {
 				"TargetAllHarm",
 				"TargetShipTag",
@@ -19,9 +19,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
 			target_choise = {
 				"TargetAllHarm",
 				"TargetShipTag",
@@ -37,9 +37,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
 			target_choise = {
 				"TargetAllHarm",
 				"TargetShipTag",
@@ -58,9 +58,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -76,9 +76,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -94,9 +94,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -116,9 +116,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -134,9 +134,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -152,9 +152,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -174,9 +174,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -192,9 +192,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -210,9 +210,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -232,9 +232,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -250,9 +250,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -268,9 +268,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -290,9 +290,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -308,9 +308,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -326,9 +326,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -348,9 +348,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -366,9 +366,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -384,9 +384,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -406,9 +406,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -424,9 +424,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -442,9 +442,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -464,9 +464,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -482,9 +482,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -500,9 +500,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -522,9 +522,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -540,9 +540,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -558,9 +558,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -580,9 +580,9 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -598,9 +598,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -616,9 +616,9 @@ return {
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
 				target_choise = {
 					"TargetAllHarm",
 					"TargetShipTag",
@@ -638,9 +638,9 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "",
 	painting = 1,
 	id = 150963,
-	picture = "0",
-	castCV = "skill",
-	desc = ""
+	castCV = "skill"
 }

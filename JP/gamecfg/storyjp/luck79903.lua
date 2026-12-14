@@ -1,8 +1,8 @@
 return {
-	id = "LUCK79903",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK79903",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 799030,
@@ -23,8 +23,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 799030,
 			dir = 1,
+			actor = 799030,
 			say = "えへへ、つよつよなぼくに、指揮官はどんなご褒美をくれるのかな？",
 			painting = {
 				alpha = 0.3,
@@ -54,8 +54,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 799030,
 			dir = 1,
+			actor = 799030,
 			say = "ぼくがいれば、指揮官はきっと毎日ハッピーでいっぱい間違いなし♪このまま力いっぱい進み続けようー！",
 			painting = {
 				alpha = 0.3,

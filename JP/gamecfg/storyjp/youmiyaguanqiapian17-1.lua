@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_596",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "駆逐艦に乗り込み、湖を進む一行は水面に浮かぶ札を見つけた。",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんなに広い湖の上でも札を残せるの！？すごいなあ……",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔物っていうのは……",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あそこにいる大群のことですかね…？",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "撫順が……変身した……！？",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "す、すごく強そう！",
 			typewriter = {
 				speed = 0.05,
@@ -131,10 +131,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……その技の名前は？",
 			typewriter = {
 				speed = 0.05,

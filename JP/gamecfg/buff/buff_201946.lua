@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2026风帆四期 EX普通 守护状态",
 	init_effect = "",
+	name = "2026风帆四期 EX普通 守护状态",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201946,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddBuff",

@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 150
+				number = 150,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 150
+				number = 150,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 150
+				number = 150,
+				attr = "loadSpeed"
 			}
 		}
 	},
@@ -50,8 +50,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 150
+					number = 150,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -61,8 +61,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 150
+					number = 150,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -72,45 +72,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 150
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "torpedoPower",
-					number = 210
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 210
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 210
+					number = 150,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -124,8 +87,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 270
+					number = 210,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -135,8 +98,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 270
+					number = 210,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -146,8 +109,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 270
+					number = 210,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -161,8 +124,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 330
+					number = 270,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -172,8 +135,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 330
+					number = 270,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -183,8 +146,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 330
+					number = 270,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -198,8 +161,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 390
+					number = 330,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -209,8 +172,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 390
+					number = 330,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -220,8 +183,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 390
+					number = 330,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -235,8 +198,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 450
+					number = 390,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -246,8 +209,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 450
+					number = 390,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -257,8 +220,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 450
+					number = 390,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -272,8 +235,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 510
+					number = 450,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -283,8 +246,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 510
+					number = 450,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -294,8 +257,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 510
+					number = 450,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -309,8 +272,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 570
+					number = 510,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -320,8 +283,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 570
+					number = 510,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -331,8 +294,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 570
+					number = 510,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -346,8 +309,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 640
+					number = 570,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -357,8 +320,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 640
+					number = 570,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -368,8 +331,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 640
+					number = 570,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -383,8 +346,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 700
+					number = 640,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -394,8 +357,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 700
+					number = 640,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -405,15 +368,52 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 700
+					number = 640,
+					attr = "loadSpeed"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 700,
+					attr = "torpedoPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 700,
+					attr = "attackRating"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 700,
+					attr = "loadSpeed"
+				}
+			}
+		}
+	},
 	name = "狼群战术-U522",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "属性提升",
 	stack = 3,

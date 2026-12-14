@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			bgName = "bg_jufengv2_2",
+			side = 2,
 			dir = 1,
 			actorScale = 1.3,
 			bgm = "theme-tempest-up",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,10 +45,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "「主機」がある大広間に入ってきた仲間を出迎えた。",
 			typewriter = {
 				speed = 0.05,
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「隠世」のテンペスタ",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうね。マジしんど……",
@@ -142,11 +142,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「幽霊」のテンペスタ",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あんなものまで繰り出しやがって……ふふ、ふははははは！",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔導書たーみなる",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "ウィダーが小走りでやってきて、タブレットを胸に抱えた。",
@@ -255,11 +255,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………",
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "マルチーニョが言い終えると、みんなの目線が一斉にファンシーに集まった。",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "紹介の仕方に気に入ったのか、ファンシーは少し顔を上げた。",
@@ -408,21 +408,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -467,11 +467,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			bgName = "bg_jufengv2_2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			bgName = "bg_jufengv2_2",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まさか女神も「若返りの泉」と同じく、古の遺産だったとはねー",
@@ -480,17 +480,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "女神教会はとっくに知ってたんでしょう？なんでそれを皆に教えないの？",
@@ -653,11 +653,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "教会に入るなんて…嫌よそんなの",
@@ -696,11 +696,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ううん。指揮官はただ事実を説明しただけね",
@@ -725,11 +725,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もしこの機械が本当に危険で邪悪な存在なら、そもそも投票で処遇を決めるなんて回りくどいことをしないでしょ？",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "そう言いながらロイヤル・フォーチュンはこちらにウィンクを飛ばしてきた。",
@@ -765,11 +765,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "みんなはどっちがいいかな！？",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「隠世」のテンペスタ",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ウィダーはどっちでもいいよ～",
@@ -898,11 +898,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そりゃ直すでしょう……",
@@ -942,11 +942,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ほら、ガンズウェイ！別に女神教会に入らなくても意見は一致したでしょう？",
@@ -986,8 +986,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔導書たーみなる",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔導書たーみなる",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,
@@ -1042,11 +1042,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "「隠世」のテンペスタ",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふぁああ……わたしもう寝る…おやすみ……",
@@ -1071,11 +1071,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ファンシー！ファンシー？",
@@ -1085,11 +1085,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……ん？",
@@ -1114,11 +1114,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "聖殿に食料庫とか……ほら、飲みもんとか食いもんとかないの？",
@@ -1143,11 +1143,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あるわ。それも至る所に…",
@@ -1157,11 +1157,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本当？！やったぁ！早く連れて行ってよ！",
@@ -1171,8 +1171,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1211,11 +1211,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どこだっていいから早く行こう行こう！",
@@ -1225,8 +1225,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

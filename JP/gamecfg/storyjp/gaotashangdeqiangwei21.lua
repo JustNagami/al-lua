@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "暗く、深く、どこまでも果てしない世界。",
-			blackBg = true,
+			nameColor = "#A9F548FF",
 			bgm = "theme-ucnf-image",
+			blackBg = true,
+			say = "暗く、深く、どこまでも果てしない世界。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "浮遊感と共に、自分とミスDはクジラによってこの空間に引きずり込まれた。",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "慌てて辺りを見渡すと、すぐ近くに宙に漂っているミスDとデス・シャドウを見つけた。",
 			typewriter = {
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "クジラに共に虚空を駆け抜けているようだ。",
 			typewriter = {
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "ミスDに声をかけてみたものの、彼女はまるで深い眠りに落ちているかのように全く反応がなかった。",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "…どれほどの時が流れたのか、やがて虚空の中に星の光が点々と灯り始めた。",
 			typewriter = {
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "次々と蕾が咲き、様々な断片が映し出されていく。",
 			typewriter = {
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			say = "映し出された断片の中には、フリッツ・ルメイの姿があった。",
 			typewriter = {
@@ -161,17 +161,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			say = "浄化装置の修復が完了し、星の獣も撃退した後、彼女はレジスタンスの艦隊を率いて失われた故郷を続々と取り戻していった。",
 			typewriter = {
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			say = "また別の断片には、ラファエロの姿が映し出されていた。",
 			typewriter = {
@@ -222,17 +222,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			say = "サルデーニャ同盟が元通りになった後、彼女はフィレンツェで個展を開いた。そこに展示されたキャンバスには、彼女が夢で見た数々の情景が描かれている。",
 			typewriter = {
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			say = "中でも、黒い冠をかぶった少女の肖像画がひときわ目を引いた。",
 			typewriter = {
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "まるで途切れることのない夢のように、次々に断片が映し出された。",
 			typewriter = {
@@ -293,17 +293,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -518,8 +518,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -556,9 +556,9 @@ return {
 			expression = 8,
 			side = 0,
 			nameColor = "#C3ABFF",
-			actor = 900430,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			actorName = "？？？",
 			say = "「こんなの絶対おかしい」",
 			typewriter = {
@@ -569,8 +569,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -582,9 +582,9 @@ return {
 			expression = 8,
 			side = 0,
 			nameColor = "#C3ABFF",
-			actor = 900430,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			actorName = "？？？",
 			say = "「何とかしないと」",
 			typewriter = {
@@ -595,8 +595,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -633,12 +633,12 @@ return {
 		{
 			expression = 8,
 			side = 0,
-			bgName = "bg_port_chongdong",
-			actorName = "？？？",
 			dir = 1,
+			nameColor = "#C3ABFF",
 			bgm = "theme-thedeathxiii",
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
+			bgName = "bg_port_chongdong",
 			say = "ピピピ――",
 			typewriter = {
 				speed = 0.05,
@@ -648,8 +648,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -657,17 +657,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -696,8 +696,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -722,8 +722,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -753,8 +753,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -779,8 +779,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -810,8 +810,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -832,8 +832,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			say = "返答はない。ミスDとデス・シャドウは機械めいた口調で言葉を発し合っている。",
 			typewriter = {
@@ -858,8 +858,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -889,8 +889,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -920,8 +920,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -952,11 +952,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "？？？？",
-			actor = 900478,
 			nameColor = "#A9F548FF",
+			dir = 1,
+			paintingNoise = true,
+			actor = 900478,
+			actorName = "？？？？",
 			say = "……何かあったのですか？そちらに駆けつける必要は？",
 			typewriter = {
 				speed = 0.05,
@@ -967,11 +967,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "？？？？",
-			actor = 900478,
 			nameColor = "#A9F548FF",
+			dir = 1,
+			paintingNoise = true,
+			actor = 900478,
+			actorName = "？？？？",
 			say = "……黙り込んで…もしかして話せる状況じゃないとかですか？",
 			typewriter = {
 				speed = 0.05,
@@ -982,11 +982,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "？？？？",
-			actor = 900478,
 			nameColor = "#A9F548FF",
+			dir = 1,
+			paintingNoise = true,
+			actor = 900478,
+			actorName = "？？？？",
 			say = "……まあいいでしょう。落ち着いて待っててください、すぐそっちに向かうので",
 			typewriter = {
 				speed = 0.05,
@@ -1010,8 +1010,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900428,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -1050,17 +1050,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

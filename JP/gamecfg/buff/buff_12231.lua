@@ -16,8 +16,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 500
+					number = 500,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -31,8 +31,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 720
+					number = 720,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -46,8 +46,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 940
+					number = 940,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1160
+					number = 1160,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -76,8 +76,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1380
+					number = 1380,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -91,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1600
+					number = 1600,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -106,8 +106,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1820
+					number = 1820,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -121,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2040
+					number = 2040,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -136,8 +136,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2260
+					number = 2260,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -151,20 +151,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2500
+					number = 2500,
+					attr = "antiAirPower"
 				}
 			}
 		}
 	},
-	time = 3,
 	name = "天真烂漫的少女",
 	init_effect = "jinengchufablue",
-	color = "yellow",
+	id = 12231,
+	time = 3,
 	picture = "",
 	desc = "自身防空提高",
 	stack = 1,
-	id = 12231,
+	color = "yellow",
 	icon = 12231,
 	last_effect = ""
 }

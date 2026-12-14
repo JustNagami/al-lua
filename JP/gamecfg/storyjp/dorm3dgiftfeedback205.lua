@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK205",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK205",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 30221,
 			nameColor = "#FFFFFF",
+			actorName = 30221,
 			say = "ふふ、これを贈ってくれるなんて、きっとじっくり考えて選んでくれたのね？",
 			typewriter = {
 				speed = 0.05,
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			actorName = 30221,
 			nameColor = "#FFFFFF",
+			actorName = 30221,
 			say = "でも私にばかり気を使ってはダメよ。{dorm3d}こそ、休息と仕事のバランスを取るように気をつけてくださいね？",
 			typewriter = {
 				speed = 0.05,

@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -144,8 +144,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16792104,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -234,8 +234,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16792105,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -325,9 +325,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16792304,
-							reinforceDelay = 3,
-							delay = 0.1,
 							sickness = 0.5,
+							delay = 0.1,
+							reinforceDelay = 3,
 							corrdinate = {
 								-5,
 								0,

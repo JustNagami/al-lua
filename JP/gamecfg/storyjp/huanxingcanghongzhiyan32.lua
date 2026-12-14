@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -23,12 +23,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_6",
 			hidePaintObj = true,
-			say = "仲間たちに脱出時間を連絡し、出発時刻まであとわずかとなった頃――",
 			bgm = "story-newsakura",
+			say = "仲間たちに脱出時間を連絡し、出発時刻まであとわずかとなった頃――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,10 +38,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ようやく帰れますわね。天城姉さま",
 			typewriter = {
 				speed = 0.05,
@@ -52,10 +52,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「ナラク」を閉じ平和が戻ったら、天城姉さまはきっと今の重桜にびっくりしますわ",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして加賀……あなたのタマシイの情報を使えば、今のあなたは消えてしまいますが……",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあまあ大団円ってところかしら",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官が出ると、どんなに不可能な作戦も大成功を収められるわね",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ごめんなさい。あまり力になれてなくて……",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様……",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの……改めて、ありがとうございますわ",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戻ってすべてが終わったら……",
 			typewriter = {
 				speed = 0.05,
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "赤城とまた、二人でお話を……",
 			typewriter = {
 				speed = 0.05,
@@ -291,13 +291,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様とはきっとお話する機会を作りますわ",
 			typewriter = {
 				speed = 0.05,
@@ -333,33 +333,33 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			hidePainting = true,
-			portraitNoise = true,
 			dir = 1,
 			optionFlag = 1,
-			portrait = 900315,
+			hidePainting = true,
 			bgm = "theme-thetowerxvi",
 			actor = 900315,
 			nameColor = "#FFC960",
-			bgName = "bg_canghongzhiyan_6",
+			portraitNoise = true,
 			hidePaintObj = true,
+			portrait = 900315,
+			bgName = "bg_canghongzhiyan_6",
 			say = "（指揮官、問題発生よ）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -408,13 +408,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろんですわ。赤城、覚えております",
 			typewriter = {
 				speed = 0.05,
@@ -437,32 +437,32 @@ return {
 		{
 			portrait = 900315,
 			side = 2,
-			bgName = "bg_canghongzhiyan_6",
-			actor = 900315,
 			dir = 1,
 			optionFlag = 2,
-			hidePainting = true,
-			bgm = "theme-thetowerxvi",
 			portraitNoise = true,
+			bgm = "theme-thetowerxvi",
+			actor = 900315,
 			nameColor = "#FFC960",
+			bgName = "bg_canghongzhiyan_6",
 			hidePaintObj = true,
+			hidePainting = true,
 			say = "（指揮官、問題発生よ）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -588,9 +588,9 @@ return {
 			hidePainting = true,
 			dir = 1,
 			optionFlag = 3,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（その話はまたあとにして。問題が発生したわ）",
@@ -620,9 +620,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（さっき1時間後に帰還するって連絡したけど、残念なことに「大結界」はそんなに持たないみたい）",
@@ -637,9 +637,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（「大結界」が崩壊したら、「ナラク」で実験場βが大変なことになるの）",
@@ -680,9 +680,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（方法ならあるわ）",
@@ -697,9 +697,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（「ナラク」が出現したことで、全ての特異点が活動を再開するリスクが生じたことは覚えてるでしょう？）",
@@ -714,9 +714,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（あれはこの実験場で開いている特異点が全て繋がっているからよ）",
@@ -744,9 +744,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（今の最適ルートはNA海域中心にある特異点を通ることよ）",
@@ -761,9 +761,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（元々予備案としてあったから、ルートを調整するのは難しくないわ）",
@@ -791,9 +791,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（さあね。ただ「親切な子」が何人か来てくれたおかげで、あと数ヶ月は大丈夫でしょう？）",
@@ -886,9 +886,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（そうね。でも最初に開いた「ナラク」が存在しなくなったら、あとは私の方でなんとかできるわ）",
@@ -916,9 +916,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（教えてもいいけど、この状況で半日かけてそれを聞くつもり？）",
@@ -946,9 +946,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（「オーダーを受領しました。ほかになにかあります？」…指揮官？）",
@@ -976,9 +976,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（ふふふ。すぐにおうちまで連れ帰るわ）",
@@ -988,23 +988,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-designfleet-vii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1038,22 +1038,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			soundeffect = "event:/ui/fengling",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

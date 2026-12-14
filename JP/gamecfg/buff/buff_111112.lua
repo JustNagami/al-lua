@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "护甲判别",
 	time = 5,
+	name = "护甲判别",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

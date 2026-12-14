@@ -23,8 +23,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "シュパーブは数本のランセットを投げ放ち、こちらの退路を塞ぐと、今度は彼女自身も凄まじい速さで突進してきた。",
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_583",
 			factiontag = "ナース長",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "時代はもう変わりましたよ",
@@ -239,12 +239,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_583",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "一斉射撃を前に、シュパーブはあっという間に敗れた。",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -308,10 +308,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃははは！これでようやくクリアね！",
 			typewriter = {
 				speed = 0.05,
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "前に進み、ハッチのハンドル握った。全員の視線を浴びながら、ゆっくりとさびついた扉を開けると……",
@@ -347,9 +347,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_583",
 			factiontag = "ナース長",
 			dir = 1,
+			bgName = "star_level_bg_583",
 			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -359,17 +359,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -380,10 +380,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "？？",
 			typewriter = {
 				speed = 0.05,
@@ -394,10 +394,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "？？？",
 			typewriter = {
 				speed = 0.05,
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "扉の向こうは自由への出口どころか、地下通路の続きですらない……ただ、分厚そうな壁がそこにあった。",
@@ -433,9 +433,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "現場監督",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-13",
 			actor = 401130,
 			nameColor = "#A9F548FF",
@@ -446,17 +446,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -468,11 +468,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "セット担当",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "セット班のラファエロだよぉん☆",
@@ -482,11 +482,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "セット担当",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "地下室にあるハッチのこと？あれは飾りだよ～。わざわざダクトのためにトンネルを掘るわけないよ〜",
@@ -496,11 +496,11 @@ return {
 			}
 		},
 		{
-			actor = 203140,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "役者",
 			dir = 1,
+			actor = 203140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もしかして……ここもわざと設置した罠ですか？本物の脱出ルートは、実は別のところにあったり……",
@@ -555,11 +555,11 @@ return {
 			}
 		},
 		{
-			actor = 408080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "役者",
 			dir = 1,
+			actor = 408080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "スキーで逃げるのが正しいよー",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 203140,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "役者",
 			dir = 1,
+			actor = 203140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "サリーは昨夜更新したばかりなのですが……",
@@ -688,13 +688,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信機",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -719,10 +719,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "――えー、聞こえてる？",
 			typewriter = {
 				speed = 0.05,
@@ -751,8 +751,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,20 +32,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_660",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "広告宣伝許可証を手に入れた後、ベニントンは意気揚々とヴィックスバーグたちを連れて広告撮影の計画に取りかかった。",
+			bgName = "star_level_bg_660",
 			bgm = "theme-richard-white",
+			say = "広告宣伝許可証を手に入れた後、ベニントンは意気揚々とヴィックスバーグたちを連れて広告撮影の計画に取りかかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "そういうわけで、今日もリシャールと二人で依頼を受けにメトロポリスエリアまで来ていた。",
@@ -67,11 +67,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
-			actorName = "担当者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "あ、あなたたち……あ、警備チームの認可証を、申請しに……？",
 			hideRecordIco = true,
+			actorName = "担当者YELLOW",
+			hidePaintObj = true,
+			say = "あ、あなたたち……あ、警備チームの認可証を、申請しに……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -94,11 +94,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
-			actorName = "担当者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "け、警備チームが……ぼくに安心感を与えてくれたら……許可証を渡すよ……",
 			hideRecordIco = true,
+			actorName = "担当者YELLOW",
+			hidePaintObj = true,
+			say = "け、警備チームが……ぼくに安心感を与えてくれたら……許可証を渡すよ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,10 +108,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "無事に依頼を受けれたね！この黄色いの話が分かるね～",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "行こう先生、セキュリティ専門家が勧めてくれた業者さんのところで、みんなと合流しよ！",
 			typewriter = {
 				speed = 0.05,
@@ -133,13 +133,13 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-richang-fashion",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -164,19 +164,19 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "多ければ多いほどいい、大きければ大きいほど美しい！ようこそビッグイズビューティ機械研究所へ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -187,10 +187,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この天才メカニックこと、ソオブラジーテリヌイが最高のサービスを提供しよう！",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんにちは、天才メカニックさん。ライブの警備を任せられる警備チームを雇いたくて～",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "武装って……どういう意味？詳しく聞かせてくれる？",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もっとも、スターライトタワーに入るなら、大型メカは無理だがな……",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "装着型のパワードスーツかぁ……先生が着たら絶対カッコいいよね～",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんなが武装すれば、わざわざ警備チームを雇う必要もないんじゃない？",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ。待ってください。みんなはライブの最中にほかにやるべきことがあるはずですよね？",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "パワードスーツを着てステージ脇に立つなんて、さすがに……不便では？",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ、そうだった……コホン、別に忘れてたわけじゃないからね！",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん、ロボット軍団プランで頼むよ",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあこの電子カタログをどうぞ。色々違うタイプが選べるし、組み合わせるとさらにお得になるぞ――",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一番高いやつの一式で～",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さすがCEO、太っ腹ぁ～！",
 			typewriter = {
 				speed = 0.05,
@@ -434,10 +434,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ～、それじゃあ具体的な実行プランは早めにお願いするね？",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "品質を保証した上で、予備のプランも2種類つけて、明日メールで送るから～！",
 			typewriter = {
 				speed = 0.05,

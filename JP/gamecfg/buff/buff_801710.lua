@@ -27,8 +27,8 @@ return {
 			arg_list = {
 				minTargetNumber = 2,
 				quota = 1,
-				skill_id = 801714,
 				hpUpperBound = 0.2,
+				skill_id = 801714,
 				check_target = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet"
@@ -46,14 +46,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801710,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801710,
+	color = "red",
 	icon = 801710,
 	last_effect = ""
 }

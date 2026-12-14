@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
-			say = "再び目の前が真っ白に染まると、次の瞬間――自分は暗闇の夜に身を置かれていた。",
 			bgm = "theme-objectx-spread",
+			say = "再び目の前が真っ白に染まると、次の瞬間――自分は暗闇の夜に身を置かれていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "耳元に主機の轟音が響き。そして空気の中には硝煙と「死」の匂いが漂っていた。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "うああああああ！？どこから出てきたのよ！！？",
 			painting = {
@@ -70,8 +70,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -94,8 +94,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "くいーんずらいと？ちょっとベル！この怪しいやつをつまみ出しなさい！",
 			painting = {
@@ -108,8 +108,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -121,8 +121,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 202120,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#FFC960",
 			say = "かしこまりました。陛下。……くっ…",
 			painting = {
@@ -138,8 +138,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "あー、もういいわ！ベルはそのまま大人しく静養してて！私がなんとかする！",
 			painting = {
@@ -196,12 +196,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#5CE6FF",
-			say = "――――",
 			soundeffect = "event:/ui/noice",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -229,8 +229,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……規模とタイプは？",
 			painting = {
@@ -264,8 +264,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "クラスV程度がこんなに手こずらすなんて…くっ、私の艦隊が万全であれば……",
 			painting = {
@@ -281,8 +281,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……ルートを修正して回避しなさい。無意味な戦いは避けるわよ",
 			painting = {
@@ -298,8 +298,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205040,
 			dir = 1,
+			actor = 205040,
 			nameColor = "#5CE6FF",
 			say = "はい。かしこまりました",
 			painting = {
@@ -333,8 +333,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9707040,
 			dir = 1,
+			actor = 9707040,
 			nameColor = "#FFC960",
 			say = "クラスVの偽相獣程度でしたら私めでもなんとかできます。陛下のさっきの戦闘での被害を鑑みても、やはり私めに任せていただければと",
 			painting = {
@@ -350,8 +350,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……突破できても死傷者が大量に出るでしょう？",
 			painting = {
@@ -367,8 +367,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……こうしたらいいわ。私が殿をするから、みんなはその間に回り道して逃げなさい",
 			painting = {
@@ -402,8 +402,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "違うわ。この大敗の責任は間違いなく私にもあるわよ",
 			painting = {
@@ -419,8 +419,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "だから……せめて償いぐらいはさせなさいよ",
 			painting = {
@@ -472,8 +472,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "………………",
 			painting = {
@@ -489,8 +489,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "フネが200隻以上、艦船が100人以上からなる大艦隊だったのに、もう3割しかいない",
 			painting = {
@@ -506,8 +506,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "他の前線もあまり変わらない状況………",
 			painting = {
@@ -523,8 +523,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "くっ……ここまで辛抱強く溜め込んだ戦力よ……",
 			painting = {
@@ -540,8 +540,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "………もうこれ以上誰も死なせたくないわ……",
 			painting = {
@@ -557,8 +557,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 202120,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#FFC960",
 			say = "陛下、いけません",
 			painting = {
@@ -574,8 +574,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205030,
 			dir = 1,
+			actor = 205030,
 			nameColor = "#5CE6FF",
 			say = "ロイヤルネイビーが女王陛下を見捨てるなどできるはずがありません",
 			painting = {
@@ -591,8 +591,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205030,
 			dir = 1,
+			actor = 205030,
 			nameColor = "#5CE6FF",
 			say = "申し訳ありませんが陛下、さっきのご命令はお受けできません",
 			painting = {
@@ -734,8 +734,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "………………",
 			painting = {
@@ -748,20 +748,20 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#5CE6FF",
-			say = "――――",
 			soundeffect = "event:/ui/noice",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "通信機が鳴り出した――今回は「エリザベス」のではなく、自分の方のだ。",
 			typewriter = {
@@ -773,8 +773,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "しき…こほん。助手ね。よかった、ようやく連絡が着いたわ",
 			painting = {
@@ -806,8 +806,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "アンジュ博士ですって？！",
 			painting = {
@@ -820,8 +820,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -833,8 +833,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "え、エリザベス？どうして助手と一緒にいるの？",
 			painting = {
@@ -850,8 +850,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "ん？いきなりここに現れたこいつはあんたの……助手？",
 			painting = {
@@ -867,8 +867,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "そうよ",
 			painting = {
@@ -884,8 +884,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……今はそういうことにしておくわ。アンジュ、「理事会」の状況はどうなってる？",
 			painting = {
@@ -901,8 +901,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "大丈夫、みんな無事よ。はぐれた艦隊もランデブーポイントに続々到着しているわ",
 			painting = {
@@ -918,8 +918,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "ならよかったわ……",
 			painting = {
@@ -935,8 +935,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "だからエリザベスたちも早く戻ってきて？",
 			painting = {
@@ -952,8 +952,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "こっちは……突破作戦を準備しているところよ",
 			painting = {
@@ -969,8 +969,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "味方の領域から離れすぎているから、多分助からないでしょうね",
 			painting = {
@@ -986,8 +986,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "…エリザベス、諦めないで、希望はすぐそばにあるわ",
 			painting = {
@@ -1003,8 +1003,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "これからの戦闘の指揮を助手に任せてもらえない？",
 			painting = {
@@ -1020,8 +1020,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "こんな突然現れた怪しい奴に？本気なの？",
 			painting = {
@@ -1037,8 +1037,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "大丈夫。助手…指揮官はあなたたちを勝利へと導けると確信しているわ",
 			painting = {
@@ -1054,8 +1054,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……はいはい、信じてやるわ。まあ元々ここではあんたの命令に従うつもりだったけど…",
 			painting = {
@@ -1071,8 +1071,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "というわけで指揮官、あなたのやりたいようにやって。頼れる援軍も駆けつけるわ",
 			painting = {
@@ -1088,8 +1088,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "戻ってくるのを…待っているからね",
 			painting = {
@@ -1116,8 +1116,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "ん？どうかした？",
 			painting = {
@@ -1144,8 +1144,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "私の心配はしなくていいよ。こっちは安全な場所にいるから",
 			painting = {
@@ -1161,8 +1161,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "それと、浮遊戦艦を離れては駄目。「エックス」とのあらゆる接触も禁止よ",
 			painting = {
@@ -1178,8 +1178,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "…それじゃあ切るわ",
 			painting = {
@@ -1228,8 +1228,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "ずいぶんアンジュに見込まれているわね。…まあいいわ。お手並みを見せて頂戴",
 			painting = {
@@ -1340,8 +1340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "直感で命令を発したが、各艦すぐに聞いてくれて動き出した。",
 			typewriter = {
@@ -1349,17 +1349,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1367,8 +1367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "グアムたちの報告でしか読んだことのない浮遊戦艦甲板から、暗い海を眺めてみる。",
 			typewriter = {
@@ -1377,8 +1377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "遠い彼方には、巨大な嵐が形を成しつつある――",
 			typewriter = {
@@ -1387,8 +1387,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "嵐の下では、謎めいた青い光を放つ流体物質が海を覆っている――",
 			typewriter = {
@@ -1397,8 +1397,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1415,9 +1415,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1434,9 +1434,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1453,9 +1453,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1472,8 +1472,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1490,9 +1490,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1509,9 +1509,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1528,9 +1528,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1547,9 +1547,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1566,9 +1566,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1585,9 +1585,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1606,8 +1606,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "その上に無数の「個」がよろめき、うごめき、ざわついているように見える。",
 			typewriter = {
@@ -1616,8 +1616,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1634,9 +1634,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1653,9 +1653,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1672,9 +1672,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1691,8 +1691,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1709,9 +1709,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1728,9 +1728,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1747,9 +1747,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1766,9 +1766,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1785,9 +1785,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1804,9 +1804,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3

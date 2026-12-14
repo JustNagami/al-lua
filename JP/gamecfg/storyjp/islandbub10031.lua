@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100300,
-			animation = "rest",
+			say = "ふぅ…依頼がまた山積み…！",
 			hideType = 2,
-			say = "ふぅ…依頼がまた山積み…！"
+			characterId = 100300,
+			animation = "rest"
 		}
 	}
 }

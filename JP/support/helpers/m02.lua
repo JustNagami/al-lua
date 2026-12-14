@@ -1988,8 +1988,8 @@ function NoPosMsgBox(arg_148_0, arg_148_1, arg_148_2, arg_148_3)
 	end
 
 	pg.MsgboxMgr.GetInstance():ShowMsgBox({
-		hideYes = true,
 		hideNo = true,
+		hideYes = true,
 		content = arg_148_0,
 		custom = var_148_1
 	})
@@ -4838,10 +4838,10 @@ function CheckShipExpOverflow(arg_338_0)
 end
 
 local var_0_29 = {
-	[17] = "item_type17_tip2",
-	tech = "techpackage_item_use_confirm",
-	[16] = "item_type16_tip2",
 	[11] = "equip_skin_detail_tip",
+	[17] = "item_type17_tip2",
+	[16] = "item_type16_tip2",
+	tech = "techpackage_item_use_confirm",
 	[13] = "item_type13_tip2"
 }
 

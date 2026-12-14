@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,20 +32,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_313",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "小さな炎が目覚めるのを待つ間、リシャールはフードコートを歩き回り、二人分の昼食を持ち帰った。",
+			bgName = "star_level_bg_313",
 			bgm = "theme-richard-white",
+			say = "小さな炎が目覚めるのを待つ間、リシャールはフードコートを歩き回り、二人分の昼食を持ち帰った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -56,10 +56,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……ホントしあわせ……",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ライブもなければ、トレーニングもないし、仕事もしなくていい……",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こうして美味しいご飯を食べて、優しい先生のそばで一日のんびり過ごせるなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "リシャールはソファでだらだらと寝そべっていて、人気アイドルとしての姿はどこにもなかった。",
@@ -109,10 +109,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先生にはホントのぼくを見せたかったから……",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それに、こういうギャップも悪くないでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんだかんだ言って、長く愛され続けている属性だし～",
 			typewriter = {
 				speed = 0.05,
@@ -151,10 +151,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぁ……まだ起きないね……なんだかぼくのほうが寝ちゃいそう……zZZ",
 			typewriter = {
 				speed = 0.05,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "一瞬あざとい姿を取り戻したと思えば、すぐにまたぐーたらモードに戻った。",
@@ -189,10 +189,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ～ありがとう、先生～",
 			typewriter = {
 				speed = 0.05,
@@ -202,11 +202,11 @@ return {
 		{
 			portrait = "YELLOW",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
+			bgm = "story-whiterichard-chasing",
 			hideRecordIco = true,
 			actorName = "目撃者YELLOW",
-			bgm = "story-whiterichard-chasing",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "うぅ……ここは？",
 			typewriter = {
@@ -214,17 +214,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -235,10 +235,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ～先生、起きたよ！",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -259,11 +259,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "ひっ――な、なんでまだ二人共いるの！？",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "ひっ――な、なんでまだ二人共いるの！？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -305,19 +305,19 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "ほ、ほんと？",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "ほ、ほんと？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "どうやら内心で激しい葛藤が起きているようで、炎がちらちらと揺れ始めている。",
@@ -330,11 +330,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "……じゃあ、メトロスターライトのルールに沿って",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "……じゃあ、メトロスターライトのルールに沿って",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,11 +344,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "君たちが先に安全を保証してくれるなら……知ってる情報を全部話すよ……",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "君たちが先に安全を保証してくれるなら……知ってる情報を全部話すよ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,10 +371,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先生、それ知ってるよ～",
 			typewriter = {
 				speed = 0.05,
@@ -398,10 +398,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こっちの願いを叶えるためには、まず相手の願いを叶える……そういうことでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -412,11 +412,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "そう！だから新しい身分と、安全なセーフハウスがほしい！",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "そう！だから新しい身分と、安全なセーフハウスがほしい！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -426,11 +426,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "じゃないと、もし君たちがしくじったら、ぼくも終わりだから……うぅぅ……",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "じゃないと、もし君たちがしくじったら、ぼくも終わりだから……うぅぅ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -466,10 +466,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あのお人好しの探偵さんはいかにも闇の中を渡り歩いてきた感じがするよね～",
 			typewriter = {
 				speed = 0.05,
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "（着信音――）",
@@ -530,10 +530,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先生、ちょうど泥棒を捕まえる人手が足りないし、手伝ってもらうのはどうかな！",
 			typewriter = {
 				speed = 0.05,
@@ -557,10 +557,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫大丈夫～。多分ぼくにもっと指導してほしいって頼んでくると思うから、これぐらい手伝ってもらっても大丈夫だよ。メトロスターライトのルールだし",
 			typewriter = {
 				speed = 0.05,
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今は下層エリアにいるみたいだよ。ちょうどぼくたちも下層エリアに行くし、そっちで合流しよう！",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "問題なければこのまま返信するよ～？",
 			typewriter = {
 				speed = 0.05,
@@ -612,10 +612,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ……先生だ～いすき～",
 			typewriter = {
 				speed = 0.05,

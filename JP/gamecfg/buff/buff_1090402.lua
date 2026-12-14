@@ -81,14 +81,14 @@ return {
 	{},
 	{},
 	{},
-	time = 1,
 	name = "火力全开-科隆",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 1090402,
+	time = 1,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090402,
+	color = "red",
 	icon = 1090400,
 	last_effect = ""
 }

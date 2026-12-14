@@ -7,18 +7,18 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 107250,
 			dir = 1,
+			bgm = "battle-boss-ucnf",
+			actor = 107250,
 			nameColor = "#A9F548FF",
 			say = "「デューイ」、エリア偵察が完了しましたよ。今データを同期中です",
-			bgm = "battle-boss-ucnf",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0

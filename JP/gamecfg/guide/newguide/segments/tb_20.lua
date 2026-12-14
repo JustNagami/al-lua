@@ -7,14 +7,14 @@ return {
 			style = {
 				text = "アイコンをタップし、指揮官プロフィール画面に移動しましょう",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 180.8,
+				dir = -1,
 				posX = -668.9,
 				uiset = {
 					{
-						pathIndex = -1,
 						lineMode = 1,
+						pathIndex = -1,
 						dynamicPath = function()
 							if getProxy(SettingsProxy):IsMellowStyle() then
 								return "/OverlayCamera/Overlay/UIMain/NewMainMellowTheme(Clone)/frame/top/icon"
@@ -48,14 +48,14 @@ return {
 			style = {
 				text = "秘書艦変更ボタンをタップしましょう",
 				mode = 2,
-				posY = -281.6,
-				char = 1,
 				dir = -1,
+				char = 1,
+				posY = -281.6,
 				posX = -385.1
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/PlayerVitaeUI(Clone)/adapt/btns/replace_btn",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/PlayerVitaeUI(Clone)/adapt/btns/replace_btn",
 				fingerPos = {
 					posY = -34.8,
 					posX = 116.65
@@ -67,14 +67,14 @@ return {
 			style = {
 				text = "新たに追加された「特殊秘書艦枠」はこちらに表示されます",
 				mode = 2,
-				posY = 0,
-				char = 1,
 				dir = 1,
+				char = 1,
+				posY = 0,
 				posX = 361.72
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/PlayerVitaeUI(Clone)/PlayerVitaeShipsPage(Clone)/educate_char/addCard",
 				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/PlayerVitaeUI(Clone)/PlayerVitaeShipsPage(Clone)/educate_char/addCard",
 				fingerPos = {
 					posY = -64.02,
 					posX = 62.6
@@ -86,9 +86,9 @@ return {
 			style = {
 				text = "開放した特殊秘書艦はここで配置できます",
 				mode = 2,
-				posY = -59.66,
-				char = 1,
 				dir = -1,
+				char = 1,
+				posY = -59.66,
 				posX = 90.1
 			}
 		},
@@ -97,9 +97,9 @@ return {
 			style = {
 				text = "「育成」では様々なモジュール（外見）を開放できます",
 				mode = 2,
-				posY = -59.66,
-				char = 1,
 				dir = 1,
+				char = 1,
+				posY = -59.66,
 				posX = 90.1
 			}
 		}

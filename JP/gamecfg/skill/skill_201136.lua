@@ -1,8 +1,8 @@
 return {
-	id = 201136,
-	name = "2024天城航母活动 剧情战 赤城弹幕",
 	cd = 0,
+	name = "2024天城航母活动 剧情战 赤城弹幕",
 	painting = 1,
+	id = 201136,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

@@ -1748,8 +1748,8 @@ function var_0_0.InitSwitch()
 		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_266_0)
 			local var_266_0 = getProxy(LivingAreaCoverProxy)
 			local var_266_1 = LivingAreaCover.New({
-				unlock = true,
 				isNew = true,
+				unlock = true,
 				id = arg_266_0.id
 			})
 

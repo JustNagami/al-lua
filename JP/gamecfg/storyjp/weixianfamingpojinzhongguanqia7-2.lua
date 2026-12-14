@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-refreshing",
 			side = 2,
 			bgName = "star_level_bg_539",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-refreshing",
 			nameColor = "#A9F548FF",
 			say = "ーーーーーー！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "いくら強いとはいえ、みんなの集中攻撃を受け続けたコピー体は、少しずつ、削られていった…",
 			typewriter = {
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "古手川唯もそんな自分のコピー体により熾烈な攻撃を仕掛けた",
 			typewriter = {
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "モモの警告が聞こえたからか、コピー体から突然眩しい光が放たれる。突然のことに周囲の少女たちを後ずさりさせた。",
 			typewriter = {
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "光が消えると、そこにコピー体の姿はすでになく、代わりに不思議な輝きを放つエナジーストーンがあった。",
 			typewriter = {
@@ -188,8 +188,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "battle-ironblood-defence",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,27 +37,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_3",
 			say = "量産艦の舷窓から、仲間たちが戦っている姿が見える。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "見上げると、ルメイが放った偵察機が遠方へと飛んでいった。ヒッパーの情報がまもなく届くだろう。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "ルメイに「星の獣」の出現を信じてもらうよう説得し、「META」のヒッパーに連絡させた。",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "これからの動きは分岐点になる。",
@@ -140,10 +140,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「エナジーミネラル」で味方の戦闘力を強化したいだと？",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我が知っている限り、そんな事例は存在しない――……いや、待て。",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「エナジーミネラル」で直接戦闘能力、出力を強化した事例は聞いたことがないが…",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かつて人類が栄えていた時代に、「エナジーミネラル」で作られた「携帯式艤装修理剤」というものは存在していた",
 			typewriter = {
 				speed = 0.05,
@@ -209,10 +209,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戦闘中に即時に艤装を修理するだけでなく、体や艦船のリュウコツ損傷すら多少修復できたという",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あくまで間接的だが、戦力の強化に繋がると言えよう",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いや、昔でも偶然手に入れられた程度だ。とっくに使い果たしている",
 			typewriter = {
 				speed = 0.05,
@@ -277,10 +277,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「META」の侵食を浄化できるかどうかまでは分からない",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ダメだ。まだ汚染が残っている。浄化し終わってからならいい",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可能だ。基地のエネルギータワーには修理が完了した浄化装置がある",
 			typewriter = {
 				speed = 0.05,
@@ -410,10 +410,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ、最低でも半月必要だ。貴殿の言う「星の獣」との戦いには間に合いそうにない",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……貴殿は本当に「エナジーミネラル」で艦船の戦力を強化する方法を知っているのか？",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分かった。貴殿の作戦がうまくいくことを願おう",
 			typewriter = {
 				speed = 0.05,

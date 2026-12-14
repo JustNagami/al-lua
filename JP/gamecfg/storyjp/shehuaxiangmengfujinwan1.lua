@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>指揮官閣下、お目覚めの時間ですよ</size>",
@@ -14,21 +14,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
 			blackBg = true,
-			say = "…閣下……指揮官閣下？そろそろお目覚めの時間ですよ?",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "…閣下……指揮官閣下？そろそろお目覚めの時間ですよ?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_fujinwan_cg1",
 			mode = 1,
+			bgName = "bg_fujinwan_cg1",
 			sequence = {
 				{
 					"",
@@ -58,9 +58,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			say = "暗闇の中、囁き声と共に艶やかで湿っぽい感触を耳元に感じた。",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			say = "ゆっくりと目を開けると、間近にゲッツの顔があった。ひんやりした指先がこちらの首筋をなぞっていった。",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			say = "瞳に危険な色を滲ませながら、ゲッツは距離を詰めてきたが、ふと動きを止めた。",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			shakeTime = 3,
@@ -165,20 +165,20 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…閣下……指揮官閣下？そろそろお目覚めの時間ですよ?",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
@@ -199,20 +199,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_fujinwan_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "耳に馴染んだ声に呼び戻され、意識がだんだん鮮明になっていく。",
+			bgName = "bg_fujinwan_cg2",
 			bgm = "theme-goldensea",
+			say = "耳に馴染んだ声に呼び戻され、意識がだんだん鮮明になっていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "重い瞼を開けると、やはり間近にゲッツの顔があった。",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "ぼんやりしてた中で見ていた妖艶な表情ではなく、余裕を感じるような表情だ。",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "首筋にゲッツのひんやりした指先がそっと触れた。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "ふと飛行機の窓から外を見ると、今回の目的地がもう見えていた――",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "果てしなく続く砂漠と蒼い海に囲まれ、ラグジュアリーな輝きを放つきらびやかなビル群。",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -340,27 +340,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_662",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_662",
 			say = "空港に着陸した後、車に乗り換えて宿泊するホテルへと向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_662",
 			hidePaintObj = true,
 			say = "一息ついたところで、明石が街の案内をしてくれることになった。",
@@ -379,29 +379,29 @@ return {
 			}
 		},
 		{
-			actor = 312010,
-			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
+			side = 0,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃ〜、指揮官！ゴールデン・ベイへようこそにゃ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -412,10 +412,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここは数あるリゾート地の中でも、トップクラスにラグジュアリーな場所にゃ！気候も景色も最高、グルメも遊びも盛りだくさんにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すぐそこに見える黄金ビルは、この街のランドマークにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然にゃ！明石厳選のバカンス先にゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -467,10 +467,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "黄金ビルの頂上には、「ゴールデントレジャー」と言われる宝石が嵌め込まれてるにゃ！夜になると眩い光を放って、ゴールデン・ベイの富の象徴とも……",
 			typewriter = {
 				speed = 0.05,
@@ -481,10 +481,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "言われてて……富の象徴……つまり……明石の全財産を供出しても到底賄えないくらいお高いってことにゃ……",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "って、こここれは一体どういうことにゃ？！「ゴールデントレジャー」がなくなってるにゃ？！！",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あんなに大きな宝石が、どうして跡形もなく消えてるにゃ？！！",
 			typewriter = {
 				speed = 0.05,
@@ -531,8 +531,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -541,10 +541,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_1",
 			hidePaintObj = true,
+			side = 2,
 			say = "明石と一緒に見やると、確かにビルの頂上には何の装飾も見当たらなかった。",
 			typewriter = {
 				speed = 0.05,
@@ -561,10 +561,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃああ——！！明石の保証金がああ！！保証金があああ！！",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "バカンス用に貸し切りにしてもらうために、とんでもない額の保証金を払ったにゃ！！！",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "街の貴重品を破損させたり紛失したりした場合、莫大な賠償金を支払うって契約しちゃってるにゃ！！",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うにゃ……もし保証金が返ってこなかったら……指揮官、明石のビジネスパートナーとして、利益を少し分けてほしいにゃ……",
 			typewriter = {
 				speed = 0.05,
@@ -627,10 +627,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――それは構わないが、将来を見据えた長期的な計画を立てないと",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――プレオープン期間中にサービスを整えておけば、正式開業後の儲けに困ることもないからな",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――その場しのぎよりも、もっと長期的な視点で考えよう",
 			typewriter = {
 				speed = 0.05,
@@ -669,10 +669,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――プレオープン期間中にサービスを整えておけば、正式開業後の儲けに困ることもないからな",
 			typewriter = {
 				speed = 0.05,
@@ -696,10 +696,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すっごい説得力で納得した……と言いたいところだけど…！",
 			typewriter = {
 				speed = 0.05,
@@ -710,10 +710,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "宝石も探さなきゃいけないし、サービスの質も上げなきゃにゃ…せっかくのバカンスなのに、結局明石が一番忙しくなったにゃー！！",
 			typewriter = {
 				speed = 0.05,
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -736,8 +736,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

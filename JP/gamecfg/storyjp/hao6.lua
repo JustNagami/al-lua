@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"二人だけのスイートクッキー\n\n<size=45>六 想いはヤケド寸前</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_606",
+			bgm = "story-richang-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "オーブンを開けると、甘い香りが一瞬で部屋に充満した。",
-			bgm = "story-richang-10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,10 +46,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "んーいい匂い！上手く焼けたわ！",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "ミトンを付けて、オーブンのトレーに触れた瞬間――",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "予想以上に温度が高く、反射的に手を引っ込めてしまった。",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "慌ててトレーを置くと、ハウがすぐさまこっちの手からミトンを外し、心配そうに状況を聞いてきた。",
@@ -119,10 +119,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、大丈夫！？",
 			typewriter = {
 				speed = 0.05,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "さっきトレーに触れた位置が少し赤くなっていた。",
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "険しい顔になったハウは自分を流し台に連れていき、蛇口をひねりこっちの手を水に当てた。",
@@ -155,10 +155,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、このまま冷やしてて。すぐ軟膏を取ってくるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "大敵に挑もうとするかのようなその真剣さは可愛らしく思えた。",
@@ -193,10 +193,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当…？",
 			typewriter = {
 				speed = 0.05,
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "小さくため息をつき、ハウは耐熱ミトンを手に取りじっくり観察してみた。",
@@ -244,10 +244,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ごめんなさい、指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -284,10 +284,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうね。ミトンが悪いわ。だって全然クールじゃないもん",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "ハウは頷いてみせた。",
@@ -358,12 +358,12 @@ return {
 			}
 		},
 		{
-			actor = 205090,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？指揮官にはダジャレに聞こえた？",
 			typewriter = {
 				speed = 0.05,
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "凄まじく意味不明だったが、ハウの気持ちはしっかりと感じ取れる。",
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "こっちを心配して、彼女なりのやり方でなんとか笑わせようとしてくれたのだ……",
@@ -472,8 +472,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "手の水をしっかり拭き取って、ハウを安心させるべく頭をぽんぽんしてあげた。",
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "ほっとしたのか、彼女の表情にいつもの明るい笑顔が再び戻った。",
@@ -497,10 +497,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！",
 			typewriter = {
 				speed = 0.05,

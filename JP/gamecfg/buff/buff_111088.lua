@@ -1,12 +1,12 @@
 return {
-	init_effect = "ShellMissBig",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "ShellMissBig",
+	id = 111088,
 	picture = "",
 	desc = "提高属性",
 	stack = 2,
-	id = 111088,
+	color = "red",
 	icon = 111070,
 	last_effect = "Darkness",
 	effect_list = {

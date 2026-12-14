@@ -9,11 +9,11 @@ return {
 		{
 			actor = 900520,
 			side = 2,
+			blackBg = true,
+			bgm = "story-darkplan",
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "アマハラに入ってはならない……",
-			blackBg = true,
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -25,17 +25,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,9 +79,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				700,
@@ -117,17 +117,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -138,10 +138,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……アマハラ大陣から警告ですわ！天域内に侵入者が現れました！",
 			typewriter = {
 				speed = 0.05,
@@ -152,10 +152,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天域内に侵入者……？",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうやってアマハラ大陣をすり抜けて入ってきたのですか",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「穢れ」です",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……なっ！？もう？",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちっ……迎撃しますわ！敵を接近させないで！",
 			typewriter = {
 				speed = 0.05,
@@ -270,9 +270,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				700,
@@ -287,17 +287,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,27 +325,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自分は……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -356,10 +356,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫だ。乗ろう",
 			typewriter = {
 				speed = 0.05,

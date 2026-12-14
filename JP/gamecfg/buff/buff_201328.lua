@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2025医院活动 无限循环回廊",
 	init_effect = "",
+	name = "2025医院活动 无限循环回廊",
+	time = 3,
 	stack = 1,
 	id = 201328,
 	picture = "",

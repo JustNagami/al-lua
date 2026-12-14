@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "母港・執務室",
+			bgName = "bg_story_task_3",
 			bgm = "story-richang-quiet",
+			say = "母港・執務室",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ブドウ畑より戻りし後……シャンパーニュが綴り始めし日記なり",
 			typewriter = {
 				speed = 0.05,
@@ -86,10 +86,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官には……その最初の読み手となりたまわん",
 			typewriter = {
 				speed = 0.05,
@@ -115,10 +115,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……取るに足らぬ私語を綴っただけに過ぎぬやも",
 			typewriter = {
 				speed = 0.05,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "ノートを開くと1ページ目には、優美な筆跡で「指揮官とともに葡萄畑へ赴きし日より始まる。」と書いてあった。",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "綴られた文章は彼女自身を表わすかのように静かで、繊細で、優しさを滲ませていた。",
@@ -203,10 +203,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かような些末な日常、銘記するに値する…？",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "シャンパーニュの……「歴史」？",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かような……ごく平凡な断片であろうと？",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我らが、共なる証",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "シャンパーニュの日記を読み進んでいき、空白のページにたどり着いた。",
@@ -364,10 +364,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここは指揮官と……共に綴ろうと",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……然り。指揮官が見て、感じたままにこの日記に添えてほしい。シャンパーニュ独りの独白で終わらせぬために",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――何を書けばいい？ちょっと考えさせて…",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――こういう文章はあまり得意じゃないな……それでもいい？",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……斯様なことが…",
 			typewriter = {
 				speed = 0.05,
@@ -523,14 +523,14 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ペンを返すと、彼女は睫毛を伏せ、真剣な面持ちで下に書き継いでいった――",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ペンを返すと、彼女は睫毛を伏せ、真剣な面持ちで下に書き継いでいった――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -540,10 +540,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "『シャンパーニュは指揮官に日記を共に綴ることを請い、指揮官は受け入れたり。されば此の刻、シャンパーニュはついに知り得た――』",
 			typewriter = {
 				speed = 0.05,
@@ -554,10 +554,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "『元は虚白なりしこのページも、存在の形を得たり』",
 			typewriter = {
 				speed = 0.05,
@@ -565,22 +565,22 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "書き終えると、シャンパーニュは日記を大切そうに見つめ、体をわずかにこちらへ傾けた。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "書き終えると、シャンパーニュは日記を大切そうに見つめ、体をわずかにこちらへ傾けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "窓の外から差す月光が紙面を照らす中、ペン先が紙を滑るかすかな音がこのひとときの唯一の旋律だった。",

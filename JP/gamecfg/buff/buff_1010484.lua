@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = -0.1
+				number = -0.1,
+				attr = "dodgeRateExtra"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.05
+				number = 0.05,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -36,8 +36,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -46,32 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.061
+					number = 0.05,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -84,8 +60,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -94,8 +70,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.072
+					number = 0.061,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -108,8 +84,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -118,8 +94,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.083
+					number = 0.072,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -132,8 +108,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -142,8 +118,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.094
+					number = 0.083,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -156,8 +132,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -166,8 +142,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.105
+					number = 0.094,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -180,8 +156,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -190,8 +166,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.116
+					number = 0.105,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -204,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -214,8 +190,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.127
+					number = 0.116,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -228,8 +204,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -238,8 +214,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.138
+					number = 0.127,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
@@ -252,8 +228,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = -0.1
+					number = -0.1,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -262,15 +238,39 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.15
+					number = 0.138,
+					attr = "damageRatioBullet"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = -0.1,
+					attr = "dodgeRateExtra"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.15,
+					attr = "damageRatioBullet"
+				}
+			}
+		}
+	},
 	name = "属性变更",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

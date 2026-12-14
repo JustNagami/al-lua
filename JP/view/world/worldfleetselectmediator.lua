@@ -25,9 +25,9 @@ function var_0_0.register(arg_1_0)
 		local var_2_2, var_2_3, var_2_4 = arg_1_0:GetDockCallbackFuncs(arg_2_2, arg_2_3, var_2_1)
 
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			leastLimitMsg = i18n("ship_formationMediator_leastLimit"),
 			quitTeam = var_2_0,
 			teamFilter = arg_2_1,

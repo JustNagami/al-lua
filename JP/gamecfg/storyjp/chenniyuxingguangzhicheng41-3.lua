@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-commander-ally",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
+			bgm = "theme-commander-ally",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "――――",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "常識を遥かに超えた激しい戦闘が、この空間の至る所で続いていた。",
 			typewriter = {
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "雷が花に変わり、闇靄が巨人に変わり、物質が無から生まれ、また無へと帰る。まるで物理法則が己の意思を持っているかのようだった。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "しかし、闇靄は常に空間の半分ほどを埋めている。ハイエロファントが来たときも、「エリザベス」と「ヨークタウン」が加わった後もそれは変わらない。",
 			typewriter = {
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "巨大なクジラが準備を整えてくれた。",
 			typewriter = {
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "三人はそれ以上何も言わず、再び闇靄を攻撃し始めた。",
 			typewriter = {
@@ -304,8 +304,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "奪い返そう！！",
 			typewriter = {
@@ -314,8 +314,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -1,10 +1,10 @@
 return {
 	effect_list = {
 		{
-			type = "BattleSkillHeal",
-			casterAniEffect = "",
-			target_choise = "TargetHelpLeastHPRatio",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillHeal",
+			target_choise = "TargetHelpLeastHPRatio",
 			arg_list = {
 				number = 15
 			}
@@ -13,10 +13,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					number = 15
 				}
@@ -26,9 +26,9 @@ return {
 	uiEffect = "",
 	name = "维修Lv3",
 	cd = 0,
-	painting = 0,
-	id = 12,
 	picture = "0",
 	aniEffect = "",
-	desc = "维修Lv3"
+	desc = "维修Lv3",
+	painting = 0,
+	id = 12
 }

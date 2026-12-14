@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00607",
 	mode = 10,
+	id = "ISLANDSIDE00607",
 	map = {
 		{
 			100400,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――ホメリック、ちょっといいか",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,101 +33,101 @@ return {
 			}
 		},
 		{
+			say = "あっ、指揮官。どうしました？",
 			animation = "doubt",
 			characterId = 100400,
 			subName = "畑管理人",
-			say = "あっ、指揮官。どうしました？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――アメリゴの羊たちがほとんどいなくなっちゃったんだ。この辺りで羊の群れを見かけたり、何か音を聞いたりしなかったか？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "えっ？いなくなった羊ですか？それはあの子たちの……",
 			animation = "amaze",
 			characterId = 100400,
 			subName = "畑管理人",
-			say = "えっ？いなくなった羊ですか？それはあの子たちの……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――ホメリック、些細なことでもいいから教えてほしい",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "あっ、ごめんなさい……でも、確かに少し心当たりが……",
 			animation = "think",
 			characterId = 100400,
 			subName = "畑管理人",
-			say = "あっ、ごめんなさい……でも、確かに少し心当たりが……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "畑管理人",
-			characterId = 100400,
 			say = "たしか……2時間ちょっと前だったかも？東側の畑の土壌湿度を記録してた時……",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "畑管理人",
 			characterId = 100400,
-			say = "遠くからメェ～って鳴き声が聞こえた気がするんです。かなりにぎやかでした……声の方向は……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "遠くからメェ～って鳴き声が聞こえた気がするんです。かなりにぎやかでした……声の方向は……",
+			subName = "畑管理人",
+			characterId = 100400,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "うーん……正確な場所はわかりませんが……農場の裏手にある林の方だと思います",
 			animation = "shakehead",
 			characterId = 100400,
 			subName = "畑管理人",
-			say = "うーん……正確な場所はわかりませんが……農場の裏手にある林の方だと思います",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――そっちへ行ったのか……大体の場所さえわかれば何とかなる。今すぐ行ってみるよ！",
 			animation = "nod",
 			characterId = 0,
-			say = "――そっちへ行ったのか……大体の場所さえわかれば何とかなる。今すぐ行ってみるよ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――ありがとう、ホメリック",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "はい、お気をつけて",
 			animation = "bye",
 			characterId = 100400,
 			subName = "畑管理人",
-			say = "はい、お気をつけて",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

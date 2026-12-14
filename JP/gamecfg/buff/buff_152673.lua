@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.01
+				number = 0.01,
+				attr = "cri"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 100
+				number = 100,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.01
+					number = 0.01,
+					attr = "cri"
 				}
 			},
 			{
@@ -43,34 +43,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 100
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "cri",
-					number = 0.014
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 140
+					number = 100,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -84,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.018
+					number = 0.014,
+					attr = "cri"
 				}
 			},
 			{
@@ -95,8 +69,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 180
+					number = 140,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -110,8 +84,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.022
+					number = 0.018,
+					attr = "cri"
 				}
 			},
 			{
@@ -121,8 +95,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 220
+					number = 180,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -136,8 +110,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.026
+					number = 0.022,
+					attr = "cri"
 				}
 			},
 			{
@@ -147,8 +121,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 260
+					number = 220,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -162,8 +136,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.03
+					number = 0.026,
+					attr = "cri"
 				}
 			},
 			{
@@ -173,8 +147,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 300
+					number = 260,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -188,8 +162,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.035
+					number = 0.03,
+					attr = "cri"
 				}
 			},
 			{
@@ -199,8 +173,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 350
+					number = 300,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -214,8 +188,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.04
+					number = 0.035,
+					attr = "cri"
 				}
 			},
 			{
@@ -225,8 +199,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 400
+					number = 350,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -240,8 +214,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.045
+					number = 0.04,
+					attr = "cri"
 				}
 			},
 			{
@@ -251,8 +225,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 450
+					number = 400,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -266,8 +240,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.05
+					number = 0.045,
+					attr = "cri"
 				}
 			},
 			{
@@ -277,20 +251,46 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 500
+					number = 450,
+					attr = "attackRating"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 0.05,
+					attr = "cri"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 500,
+					attr = "attackRating"
+				}
+			}
+		}
+	},
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152673,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 152673,
+	color = "red",
 	icon = 152670,
 	last_effect = ""
 }

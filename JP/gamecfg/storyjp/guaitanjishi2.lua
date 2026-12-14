@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,21 +20,21 @@ return {
 		{
 			portrait = 202371,
 			side = 2,
-			bgName = "star_level_bg_308",
 			factiontag = "院長",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			bgm = "story-hospital-light",
+			bgName = "star_level_bg_308",
 			actorName = "シュパーブ",
+			bgm = "story-hospital-light",
+			nameColor = "#A9F548FF",
 			say = "では入院手続きをしてきますから、プリマス看護師長、指揮官さんをしっかり見張っていてくださいね♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,25 +42,25 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "シュパーブの足音が遠ざかり、部屋には自分とプリマスだけになった。",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "シュパーブの足音が遠ざかり、部屋には自分とプリマスだけになった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "ナース長",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "それでは、プリマスが指揮官さまに付き添わせてもらいますね",
@@ -73,10 +73,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（今のうちに何とかして逃げないと……シュパーブが戻ってきたら、もっと状況が悪くなる）",
 			typewriter = {
@@ -85,14 +85,14 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "テープで四肢を固定されたままだったが、首を何とか動かして病室の中を見回し、使えるものを探した。",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "テープで四肢を固定されたままだったが、首を何とか動かして病室の中を見回し、使えるものを探した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -118,10 +118,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――……ちょっと喉が渇いてな。水をもらえるか？",
 			typewriter = {
@@ -239,10 +239,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――んっ……げほ、げほ……",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――応急処置？",
 			typewriter = {
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "ナース長",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "指揮官さま、まだご気分の悪いところはありますか？",
@@ -450,10 +450,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――このテープで……縛られるのが辛くて",
 			typewriter = {
@@ -481,10 +481,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――じゃあ、少し緩めてもらえる？",
 			typewriter = {
@@ -508,14 +508,14 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "思ったよりも話がうまく進んだ。プリマスは素直に身を屈め、テープを全て外してくれた。",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "思ったよりも話がうまく進んだ。プリマスは素直に身を屈め、テープを全て外してくれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -525,10 +525,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ずいぶん楽になった。ありがとうプリマス",
 			typewriter = {
@@ -556,10 +556,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――それなら、一緒に動こう",
 			typewriter = {

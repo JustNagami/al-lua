@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underwater",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "海中に差し込む太陽の光が自分と龍武に降り注ぎ、体にまだら模様を残した。",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "浮力で体が軽やかに感じ、周りのすべてが鮮明に見える。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "すぐそこにはカラフルな魚たちが戯れていて、目の前には色とりどりの美しいサンゴ礁の花園が広がっている。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "龍武の手を握って更に深く潜ると、眩しかった光がだんだん柔らかくなり、青々とした海の色もまた濃くなっていく。",
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "持っていた麦わら帽子が流されているが、美しい景色に夢中で龍武は全く気づいていないようだ。",
@@ -115,8 +115,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "楽しんでいる龍武に気を使いつつ、水流を追って麦わら帽子を拾ってきた。",
@@ -265,6 +265,7 @@ return {
 			}
 		},
 		{
+			recallOption = true,
 			side = 2,
 			bgName = "bg_underwater",
 			factiontag = "水中通信モード",
@@ -272,7 +273,6 @@ return {
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			recallOption = true,
 			say = "――そうだね。ところで…",
 			typewriter = {
 				speed = 0.05,
@@ -338,8 +338,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -408,8 +408,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -518,8 +518,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -773,8 +773,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "龍武ははにかんだように会釈すると、サンゴたちに手を振った。",
@@ -803,8 +803,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "キレイな海の中で、サンゴは今日も海流に揺られている――",

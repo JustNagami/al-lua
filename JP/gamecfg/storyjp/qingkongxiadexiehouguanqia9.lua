@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "danmachi-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "お腹いっぱい食べた後、ヘスティアとリューは可能な限り補給して再び出発した――",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,11 +42,11 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "床の模様が変わった！もしかして新しいエリアに入ったのかな？",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -70,12 +70,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "―――――",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "sairenhangmu_6",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -106,11 +106,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "エルフ君！？",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -124,10 +124,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あまり強くはないように見えますが、油断はできません……",
 			typewriter = {
 				speed = 0.05,
@@ -161,28 +161,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光の玉はリューの周りに集まり、そして疾風と共に迅雷の如くモンスターに降り注いだ。",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "街を覆った激しい爆発が収まった頃、モンスターは残骸しか残らなかった。",
@@ -260,17 +260,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -104,15 +104,15 @@ var_0_0.char_change_hp = {
 }
 var_0_0.game_char = {
 	{
-		id = 1,
 		hp = 300,
+		id = 1,
 		tpl = "players/char_1",
 		speed = Vector2(1000, 0),
 		start_pos = Vector2(0, -400)
 	},
 	{
-		id = 2,
 		hp = 300,
+		id = 2,
 		tpl = "players/char_2",
 		speed = Vector2(1000, 0),
 		start_pos = Vector2(0, -400)
@@ -149,9 +149,9 @@ var_0_0.game_item = {
 	},
 	[302] = {
 		score = 500,
-		buff = true,
-		item = true,
 		speed_down = 10,
+		item = true,
+		buff = true,
 		id = 302,
 		tpl = "items/buffSpeedDown"
 	},
@@ -165,9 +165,9 @@ var_0_0.game_item = {
 	},
 	[304] = {
 		score = 100,
+		buff = true,
 		id = 304,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-100,
 			-100
@@ -176,9 +176,9 @@ var_0_0.game_item = {
 	},
 	[305] = {
 		score = 100,
+		buff = true,
 		id = 305,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-200,
 			-200
@@ -195,9 +195,9 @@ var_0_0.game_item = {
 	},
 	[307] = {
 		score = 200,
+		buff = true,
 		id = 307,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			300,
 			300
@@ -206,9 +206,9 @@ var_0_0.game_item = {
 	},
 	[308] = {
 		score = 200,
+		buff = true,
 		id = 308,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			400,
 			400
@@ -225,9 +225,9 @@ var_0_0.game_item = {
 	},
 	[311] = {
 		score = 100,
+		buff = true,
 		id = 311,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-10,
 			-10
@@ -236,9 +236,9 @@ var_0_0.game_item = {
 	},
 	[312] = {
 		score = 100,
+		buff = true,
 		id = 312,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-20,
 			-20
@@ -247,9 +247,9 @@ var_0_0.game_item = {
 	},
 	[313] = {
 		score = 100,
+		buff = true,
 		id = 313,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-30,
 			-30
@@ -258,9 +258,9 @@ var_0_0.game_item = {
 	},
 	[314] = {
 		score = 100,
+		buff = true,
 		id = 314,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-40,
 			-40
@@ -269,9 +269,9 @@ var_0_0.game_item = {
 	},
 	[315] = {
 		score = 100,
+		buff = true,
 		id = 315,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-50,
 			-50
@@ -280,9 +280,9 @@ var_0_0.game_item = {
 	},
 	[316] = {
 		score = 100,
+		buff = true,
 		id = 316,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-60,
 			-60
@@ -291,9 +291,9 @@ var_0_0.game_item = {
 	},
 	[317] = {
 		score = 100,
+		buff = true,
 		id = 317,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-70,
 			-70
@@ -302,9 +302,9 @@ var_0_0.game_item = {
 	},
 	[318] = {
 		score = 100,
+		buff = true,
 		id = 318,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-80,
 			-80
@@ -313,9 +313,9 @@ var_0_0.game_item = {
 	},
 	[319] = {
 		score = 100,
+		buff = true,
 		id = 319,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-90,
 			-90
@@ -324,9 +324,9 @@ var_0_0.game_item = {
 	},
 	[320] = {
 		score = 100,
+		buff = true,
 		id = 320,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-100,
 			-100
@@ -335,9 +335,9 @@ var_0_0.game_item = {
 	},
 	[321] = {
 		score = 100,
+		buff = true,
 		id = 321,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-100,
 			-100
@@ -346,9 +346,9 @@ var_0_0.game_item = {
 	},
 	[322] = {
 		score = 100,
+		buff = true,
 		id = 322,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-150,
 			-150
@@ -357,9 +357,9 @@ var_0_0.game_item = {
 	},
 	[323] = {
 		score = 100,
+		buff = true,
 		id = 323,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-200,
 			-200
@@ -368,9 +368,9 @@ var_0_0.game_item = {
 	},
 	[324] = {
 		score = 100,
+		buff = true,
 		id = 324,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-250,
 			-250
@@ -379,9 +379,9 @@ var_0_0.game_item = {
 	},
 	[325] = {
 		score = 100,
+		buff = true,
 		id = 325,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-300,
 			-300
@@ -390,9 +390,9 @@ var_0_0.game_item = {
 	},
 	[326] = {
 		score = 100,
+		buff = true,
 		id = 326,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-350,
 			-350
@@ -401,9 +401,9 @@ var_0_0.game_item = {
 	},
 	[327] = {
 		score = 100,
+		buff = true,
 		id = 327,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-400,
 			-400
@@ -412,9 +412,9 @@ var_0_0.game_item = {
 	},
 	[328] = {
 		score = 100,
+		buff = true,
 		id = 328,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-450,
 			-450
@@ -423,9 +423,9 @@ var_0_0.game_item = {
 	},
 	[329] = {
 		score = 100,
+		buff = true,
 		id = 329,
 		tpl = "items/buffRed",
-		buff = true,
 		hp = {
 			-500,
 			-500
@@ -506,9 +506,9 @@ var_0_0.game_item = {
 	},
 	[341] = {
 		score = 200,
+		buff = true,
 		id = 341,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			20,
 			20
@@ -517,9 +517,9 @@ var_0_0.game_item = {
 	},
 	[342] = {
 		score = 200,
+		buff = true,
 		id = 342,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			40,
 			40
@@ -528,9 +528,9 @@ var_0_0.game_item = {
 	},
 	[343] = {
 		score = 200,
+		buff = true,
 		id = 343,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			60,
 			60
@@ -539,9 +539,9 @@ var_0_0.game_item = {
 	},
 	[344] = {
 		score = 200,
+		buff = true,
 		id = 344,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			80,
 			80
@@ -550,9 +550,9 @@ var_0_0.game_item = {
 	},
 	[345] = {
 		score = 200,
+		buff = true,
 		id = 345,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			100,
 			100
@@ -561,9 +561,9 @@ var_0_0.game_item = {
 	},
 	[346] = {
 		score = 200,
+		buff = true,
 		id = 346,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			120,
 			120
@@ -572,9 +572,9 @@ var_0_0.game_item = {
 	},
 	[347] = {
 		score = 200,
+		buff = true,
 		id = 347,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			140,
 			140
@@ -583,9 +583,9 @@ var_0_0.game_item = {
 	},
 	[348] = {
 		score = 200,
+		buff = true,
 		id = 348,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			160,
 			160
@@ -594,9 +594,9 @@ var_0_0.game_item = {
 	},
 	[349] = {
 		score = 200,
+		buff = true,
 		id = 349,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			180,
 			180
@@ -605,9 +605,9 @@ var_0_0.game_item = {
 	},
 	[350] = {
 		score = 200,
+		buff = true,
 		id = 350,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			200,
 			200
@@ -616,9 +616,9 @@ var_0_0.game_item = {
 	},
 	[351] = {
 		score = 200,
+		buff = true,
 		id = 351,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			200,
 			200
@@ -627,9 +627,9 @@ var_0_0.game_item = {
 	},
 	[352] = {
 		score = 200,
+		buff = true,
 		id = 352,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			300,
 			300
@@ -638,9 +638,9 @@ var_0_0.game_item = {
 	},
 	[353] = {
 		score = 200,
+		buff = true,
 		id = 353,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			400,
 			400
@@ -649,9 +649,9 @@ var_0_0.game_item = {
 	},
 	[354] = {
 		score = 200,
+		buff = true,
 		id = 354,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			500,
 			500
@@ -660,9 +660,9 @@ var_0_0.game_item = {
 	},
 	[355] = {
 		score = 200,
+		buff = true,
 		id = 355,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			600,
 			600
@@ -671,9 +671,9 @@ var_0_0.game_item = {
 	},
 	[356] = {
 		score = 200,
+		buff = true,
 		id = 356,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			700,
 			700
@@ -682,9 +682,9 @@ var_0_0.game_item = {
 	},
 	[357] = {
 		score = 200,
+		buff = true,
 		id = 357,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			800,
 			800
@@ -693,9 +693,9 @@ var_0_0.game_item = {
 	},
 	[358] = {
 		score = 200,
+		buff = true,
 		id = 358,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			900,
 			900
@@ -704,9 +704,9 @@ var_0_0.game_item = {
 	},
 	[359] = {
 		score = 200,
+		buff = true,
 		id = 359,
 		tpl = "items/buffGreen",
-		buff = true,
 		hp = {
 			1000,
 			1000
@@ -789,9 +789,9 @@ var_0_0.game_item = {
 var_0_0.game_enemy = {
 	[101] = {
 		score = 200,
+		tpl = "Enemys/youling",
 		id = 101,
 		desc = "幽灵啾",
-		tpl = "Enemys/youling",
 		hp = {
 			20,
 			50
@@ -799,9 +799,9 @@ var_0_0.game_enemy = {
 	},
 	[102] = {
 		score = 200,
+		tpl = "Enemys/shouxia",
 		id = 102,
 		desc = "手下啾",
-		tpl = "Enemys/shouxia",
 		hp = {
 			20,
 			50
@@ -809,9 +809,9 @@ var_0_0.game_enemy = {
 	},
 	[103] = {
 		score = 200,
+		tpl = "Enemys/haiyao",
 		id = 103,
 		desc = "海妖啾",
-		tpl = "Enemys/haiyao",
 		hp = {
 			20,
 			50
@@ -819,9 +819,9 @@ var_0_0.game_enemy = {
 	},
 	[104] = {
 		score = 200,
+		tpl = "Enemys/haidao",
 		id = 104,
 		desc = "海盗啾",
-		tpl = "Enemys/haidao",
 		hp = {
 			20,
 			50
@@ -829,9 +829,9 @@ var_0_0.game_enemy = {
 	},
 	[105] = {
 		score = 200,
+		tpl = "Enemys/chushou",
 		id = 105,
 		desc = "触手啾",
-		tpl = "Enemys/chushou",
 		hp = {
 			20,
 			50
@@ -839,11 +839,11 @@ var_0_0.game_enemy = {
 	},
 	[106] = {
 		speed = 600,
+		move = true,
 		tpl = "Enemys/youling",
+		id = 106,
 		score = 300,
 		desc = "幽灵啾",
-		id = 106,
-		move = true,
 		hp = {
 			50,
 			100
@@ -851,11 +851,11 @@ var_0_0.game_enemy = {
 	},
 	[107] = {
 		speed = 600,
+		move = true,
 		tpl = "Enemys/shouxia",
+		id = 107,
 		score = 300,
 		desc = "手下啾",
-		id = 107,
-		move = true,
 		hp = {
 			50,
 			100
@@ -863,11 +863,11 @@ var_0_0.game_enemy = {
 	},
 	[108] = {
 		speed = 600,
+		move = true,
 		tpl = "Enemys/haiyao",
+		id = 108,
 		score = 300,
 		desc = "海妖啾",
-		id = 108,
-		move = true,
 		hp = {
 			50,
 			100
@@ -875,11 +875,11 @@ var_0_0.game_enemy = {
 	},
 	[109] = {
 		speed = 600,
+		move = true,
 		tpl = "Enemys/haidao",
+		id = 109,
 		score = 300,
 		desc = "海盗啾",
-		id = 109,
-		move = true,
 		hp = {
 			50,
 			100
@@ -887,11 +887,11 @@ var_0_0.game_enemy = {
 	},
 	[110] = {
 		speed = 600,
+		move = true,
 		tpl = "Enemys/chushou",
+		id = 110,
 		score = 300,
 		desc = "触手啾",
-		id = 110,
-		move = true,
 		hp = {
 			50,
 			100
@@ -899,9 +899,9 @@ var_0_0.game_enemy = {
 	},
 	[111] = {
 		score = 200,
+		tpl = "Enemys/youling",
 		id = 111,
 		desc = "幽灵啾",
-		tpl = "Enemys/youling",
 		hp = {
 			50,
 			100
@@ -909,9 +909,9 @@ var_0_0.game_enemy = {
 	},
 	[112] = {
 		score = 200,
+		tpl = "Enemys/shouxia",
 		id = 112,
 		desc = "手下啾",
-		tpl = "Enemys/shouxia",
 		hp = {
 			50,
 			100
@@ -919,9 +919,9 @@ var_0_0.game_enemy = {
 	},
 	[113] = {
 		score = 200,
+		tpl = "Enemys/haiyao",
 		id = 113,
 		desc = "海妖啾",
-		tpl = "Enemys/haiyao",
 		hp = {
 			50,
 			100
@@ -929,9 +929,9 @@ var_0_0.game_enemy = {
 	},
 	[114] = {
 		score = 200,
+		tpl = "Enemys/haidao",
 		id = 114,
 		desc = "海盗啾",
-		tpl = "Enemys/haidao",
 		hp = {
 			50,
 			100
@@ -939,9 +939,9 @@ var_0_0.game_enemy = {
 	},
 	[115] = {
 		score = 200,
+		tpl = "Enemys/chushou",
 		id = 115,
 		desc = "触手啾",
-		tpl = "Enemys/chushou",
 		hp = {
 			50,
 			100
@@ -949,11 +949,11 @@ var_0_0.game_enemy = {
 	},
 	[116] = {
 		speed = 800,
+		move = true,
 		tpl = "Enemys/youling",
+		id = 116,
 		score = 300,
 		desc = "幽灵啾",
-		id = 116,
-		move = true,
 		hp = {
 			100,
 			200
@@ -961,11 +961,11 @@ var_0_0.game_enemy = {
 	},
 	[117] = {
 		speed = 800,
+		move = true,
 		tpl = "Enemys/shouxia",
+		id = 117,
 		score = 300,
 		desc = "手下啾",
-		id = 117,
-		move = true,
 		hp = {
 			100,
 			200
@@ -973,11 +973,11 @@ var_0_0.game_enemy = {
 	},
 	[118] = {
 		speed = 800,
+		move = true,
 		tpl = "Enemys/haiyao",
+		id = 118,
 		score = 300,
 		desc = "海妖啾",
-		id = 118,
-		move = true,
 		hp = {
 			100,
 			200
@@ -985,11 +985,11 @@ var_0_0.game_enemy = {
 	},
 	[119] = {
 		speed = 800,
+		move = true,
 		tpl = "Enemys/haidao",
+		id = 119,
 		score = 300,
 		desc = "海盗啾",
-		id = 119,
-		move = true,
 		hp = {
 			100,
 			200
@@ -997,11 +997,11 @@ var_0_0.game_enemy = {
 	},
 	[120] = {
 		speed = 800,
+		move = true,
 		tpl = "Enemys/chushou",
+		id = 120,
 		score = 300,
 		desc = "触手啾",
-		id = 120,
-		move = true,
 		hp = {
 			100,
 			200
@@ -1009,9 +1009,9 @@ var_0_0.game_enemy = {
 	},
 	[121] = {
 		score = 200,
+		tpl = "Enemys/youling",
 		id = 121,
 		desc = "幽灵啾",
-		tpl = "Enemys/youling",
 		hp = {
 			100,
 			200
@@ -1019,9 +1019,9 @@ var_0_0.game_enemy = {
 	},
 	[122] = {
 		score = 200,
+		tpl = "Enemys/shouxia",
 		id = 122,
 		desc = "手下啾",
-		tpl = "Enemys/shouxia",
 		hp = {
 			100,
 			200
@@ -1029,9 +1029,9 @@ var_0_0.game_enemy = {
 	},
 	[123] = {
 		score = 200,
+		tpl = "Enemys/haiyao",
 		id = 123,
 		desc = "海妖啾",
-		tpl = "Enemys/haiyao",
 		hp = {
 			100,
 			200
@@ -1039,9 +1039,9 @@ var_0_0.game_enemy = {
 	},
 	[124] = {
 		score = 200,
+		tpl = "Enemys/haidao",
 		id = 124,
 		desc = "海盗啾",
-		tpl = "Enemys/haidao",
 		hp = {
 			100,
 			200
@@ -1049,9 +1049,9 @@ var_0_0.game_enemy = {
 	},
 	[125] = {
 		score = 200,
+		tpl = "Enemys/chushou",
 		id = 125,
 		desc = "触手啾",
-		tpl = "Enemys/chushou",
 		hp = {
 			100,
 			200
@@ -1059,11 +1059,11 @@ var_0_0.game_enemy = {
 	},
 	[126] = {
 		speed = 1000,
+		move = true,
 		tpl = "Enemys/youling",
+		id = 126,
 		score = 300,
 		desc = "幽灵啾",
-		id = 126,
-		move = true,
 		hp = {
 			200,
 			500
@@ -1071,11 +1071,11 @@ var_0_0.game_enemy = {
 	},
 	[127] = {
 		speed = 1000,
+		move = true,
 		tpl = "Enemys/shouxia",
+		id = 127,
 		score = 300,
 		desc = "手下啾",
-		id = 127,
-		move = true,
 		hp = {
 			200,
 			500
@@ -1083,11 +1083,11 @@ var_0_0.game_enemy = {
 	},
 	[128] = {
 		speed = 1000,
+		move = true,
 		tpl = "Enemys/haiyao",
+		id = 128,
 		score = 300,
 		desc = "海妖啾",
-		id = 128,
-		move = true,
 		hp = {
 			200,
 			500
@@ -1095,11 +1095,11 @@ var_0_0.game_enemy = {
 	},
 	[129] = {
 		speed = 1000,
+		move = true,
 		tpl = "Enemys/haidao",
+		id = 129,
 		score = 300,
 		desc = "海盗啾",
-		id = 129,
-		move = true,
 		hp = {
 			200,
 			500
@@ -1107,11 +1107,11 @@ var_0_0.game_enemy = {
 	},
 	[130] = {
 		speed = 1000,
+		move = true,
 		tpl = "Enemys/chushou",
+		id = 130,
 		score = 300,
 		desc = "触手啾",
-		id = 130,
-		move = true,
 		hp = {
 			200,
 			500
@@ -1119,9 +1119,9 @@ var_0_0.game_enemy = {
 	},
 	[131] = {
 		score = 200,
+		tpl = "Enemys/youling",
 		id = 131,
 		desc = "幽灵啾",
-		tpl = "Enemys/youling",
 		hp = {
 			200,
 			500
@@ -1129,9 +1129,9 @@ var_0_0.game_enemy = {
 	},
 	[132] = {
 		score = 200,
+		tpl = "Enemys/shouxia",
 		id = 132,
 		desc = "手下啾",
-		tpl = "Enemys/shouxia",
 		hp = {
 			200,
 			500
@@ -1139,9 +1139,9 @@ var_0_0.game_enemy = {
 	},
 	[133] = {
 		score = 200,
+		tpl = "Enemys/haiyao",
 		id = 133,
 		desc = "海妖啾",
-		tpl = "Enemys/haiyao",
 		hp = {
 			200,
 			500
@@ -1149,9 +1149,9 @@ var_0_0.game_enemy = {
 	},
 	[134] = {
 		score = 200,
+		tpl = "Enemys/haidao",
 		id = 134,
 		desc = "海盗啾",
-		tpl = "Enemys/haidao",
 		hp = {
 			200,
 			500
@@ -1159,9 +1159,9 @@ var_0_0.game_enemy = {
 	},
 	[135] = {
 		score = 200,
+		tpl = "Enemys/chushou",
 		id = 135,
 		desc = "触手啾",
-		tpl = "Enemys/chushou",
 		hp = {
 			200,
 			500
@@ -1169,563 +1169,563 @@ var_0_0.game_enemy = {
 	},
 	[901] = {
 		score = 500,
-		desc = "冈伊沙瓦号",
+		tpl = "Enemys/boss_1",
 		hp = 500,
 		boss = true,
 		id = 901,
-		tpl = "Enemys/boss_1"
+		desc = "冈伊沙瓦号"
 	},
 	[902] = {
 		score = 500,
-		desc = "海豚号",
+		tpl = "Enemys/boss_2",
 		hp = 500,
 		boss = true,
 		id = 902,
-		tpl = "Enemys/boss_2"
+		desc = "海豚号"
 	},
 	[903] = {
 		score = 500,
-		desc = "皇家财富号",
+		tpl = "Enemys/boss_3",
 		hp = 500,
 		boss = true,
 		id = 903,
-		tpl = "Enemys/boss_3"
+		desc = "皇家财富号"
 	},
 	[904] = {
 		score = 500,
-		desc = "幻想号",
+		tpl = "Enemys/boss_4",
 		hp = 500,
 		boss = true,
 		id = 904,
-		tpl = "Enemys/boss_4"
+		desc = "幻想号"
 	},
 	[905] = {
 		score = 500,
-		desc = "朴茨冒险号",
+		tpl = "Enemys/boss_5",
 		hp = 500,
 		boss = true,
 		id = 905,
-		tpl = "Enemys/boss_5"
+		desc = "朴茨冒险号"
 	},
 	[906] = {
 		score = 500,
-		desc = "圣马丁号",
+		tpl = "Enemys/boss_6",
 		hp = 500,
 		boss = true,
 		id = 906,
-		tpl = "Enemys/boss_6"
+		desc = "圣马丁号"
 	},
 	[907] = {
 		score = 500,
-		desc = "维达号",
+		tpl = "Enemys/boss_7",
 		hp = 500,
 		boss = true,
 		id = 907,
-		tpl = "Enemys/boss_7"
+		desc = "维达号"
 	},
 	[908] = {
 		score = 500,
-		desc = "和睦号",
+		tpl = "Enemys/boss_8",
 		hp = 500,
 		boss = true,
 		id = 908,
-		tpl = "Enemys/boss_8"
+		desc = "和睦号"
 	},
 	[909] = {
 		score = 500,
-		desc = "莱姆号",
+		tpl = "Enemys/boss_9",
 		hp = 500,
 		boss = true,
 		id = 909,
-		tpl = "Enemys/boss_9"
+		desc = "莱姆号"
 	},
 	[910] = {
 		score = 500,
-		desc = "珍珠号",
+		tpl = "Enemys/boss_10",
 		hp = 500,
 		boss = true,
 		id = 910,
-		tpl = "Enemys/boss_10"
+		desc = "珍珠号"
 	},
 	[911] = {
 		score = 500,
-		desc = "冈伊沙瓦号",
+		tpl = "Enemys/boss_1",
 		hp = 800,
 		boss = true,
 		id = 911,
-		tpl = "Enemys/boss_1"
+		desc = "冈伊沙瓦号"
 	},
 	[912] = {
 		score = 500,
-		desc = "海豚号",
+		tpl = "Enemys/boss_2",
 		hp = 800,
 		boss = true,
 		id = 912,
-		tpl = "Enemys/boss_2"
+		desc = "海豚号"
 	},
 	[913] = {
 		score = 500,
-		desc = "皇家财富号",
+		tpl = "Enemys/boss_3",
 		hp = 800,
 		boss = true,
 		id = 913,
-		tpl = "Enemys/boss_3"
+		desc = "皇家财富号"
 	},
 	[914] = {
 		score = 500,
-		desc = "幻想号",
+		tpl = "Enemys/boss_4",
 		hp = 800,
 		boss = true,
 		id = 914,
-		tpl = "Enemys/boss_4"
+		desc = "幻想号"
 	},
 	[915] = {
 		score = 500,
-		desc = "朴茨冒险号",
+		tpl = "Enemys/boss_5",
 		hp = 800,
 		boss = true,
 		id = 915,
-		tpl = "Enemys/boss_5"
+		desc = "朴茨冒险号"
 	},
 	[916] = {
 		score = 500,
-		desc = "圣马丁号",
+		tpl = "Enemys/boss_6",
 		hp = 800,
 		boss = true,
 		id = 916,
-		tpl = "Enemys/boss_6"
+		desc = "圣马丁号"
 	},
 	[917] = {
 		score = 500,
-		desc = "维达号",
+		tpl = "Enemys/boss_7",
 		hp = 800,
 		boss = true,
 		id = 917,
-		tpl = "Enemys/boss_7"
+		desc = "维达号"
 	},
 	[918] = {
 		score = 500,
-		desc = "和睦号",
+		tpl = "Enemys/boss_8",
 		hp = 800,
 		boss = true,
 		id = 918,
-		tpl = "Enemys/boss_8"
+		desc = "和睦号"
 	},
 	[919] = {
 		score = 500,
-		desc = "莱姆号",
+		tpl = "Enemys/boss_9",
 		hp = 800,
 		boss = true,
 		id = 919,
-		tpl = "Enemys/boss_9"
+		desc = "莱姆号"
 	},
 	[920] = {
 		score = 500,
-		desc = "珍珠号",
+		tpl = "Enemys/boss_10",
 		hp = 800,
 		boss = true,
 		id = 920,
-		tpl = "Enemys/boss_10"
+		desc = "珍珠号"
 	},
 	[921] = {
 		score = 500,
-		desc = "冈伊沙瓦号",
+		tpl = "Enemys/boss_1",
 		hp = 1000,
 		boss = true,
 		id = 921,
-		tpl = "Enemys/boss_1"
+		desc = "冈伊沙瓦号"
 	},
 	[922] = {
 		score = 500,
-		desc = "海豚号",
+		tpl = "Enemys/boss_2",
 		hp = 1000,
 		boss = true,
 		id = 922,
-		tpl = "Enemys/boss_2"
+		desc = "海豚号"
 	},
 	[923] = {
 		score = 500,
-		desc = "皇家财富号",
+		tpl = "Enemys/boss_3",
 		hp = 1000,
 		boss = true,
 		id = 923,
-		tpl = "Enemys/boss_3"
+		desc = "皇家财富号"
 	},
 	[924] = {
 		score = 500,
-		desc = "幻想号",
+		tpl = "Enemys/boss_4",
 		hp = 1000,
 		boss = true,
 		id = 924,
-		tpl = "Enemys/boss_4"
+		desc = "幻想号"
 	},
 	[925] = {
 		score = 500,
-		desc = "朴茨冒险号",
+		tpl = "Enemys/boss_5",
 		hp = 1000,
 		boss = true,
 		id = 925,
-		tpl = "Enemys/boss_5"
+		desc = "朴茨冒险号"
 	},
 	[926] = {
 		score = 500,
-		desc = "圣马丁号",
+		tpl = "Enemys/boss_6",
 		hp = 1000,
 		boss = true,
 		id = 926,
-		tpl = "Enemys/boss_6"
+		desc = "圣马丁号"
 	},
 	[927] = {
 		score = 500,
-		desc = "维达号",
+		tpl = "Enemys/boss_7",
 		hp = 1000,
 		boss = true,
 		id = 927,
-		tpl = "Enemys/boss_7"
+		desc = "维达号"
 	},
 	[928] = {
 		score = 500,
-		desc = "和睦号",
+		tpl = "Enemys/boss_8",
 		hp = 1000,
 		boss = true,
 		id = 928,
-		tpl = "Enemys/boss_8"
+		desc = "和睦号"
 	},
 	[929] = {
 		score = 500,
-		desc = "莱姆号",
+		tpl = "Enemys/boss_9",
 		hp = 1000,
 		boss = true,
 		id = 929,
-		tpl = "Enemys/boss_9"
+		desc = "莱姆号"
 	},
 	[930] = {
 		score = 500,
-		desc = "珍珠号",
+		tpl = "Enemys/boss_10",
 		hp = 1000,
 		boss = true,
 		id = 930,
-		tpl = "Enemys/boss_10"
+		desc = "珍珠号"
 	},
 	[931] = {
 		score = 500,
-		desc = "冈伊沙瓦号",
+		tpl = "Enemys/boss_1",
 		hp = 2000,
 		boss = true,
 		id = 931,
-		tpl = "Enemys/boss_1"
+		desc = "冈伊沙瓦号"
 	},
 	[932] = {
 		score = 500,
-		desc = "海豚号",
+		tpl = "Enemys/boss_2",
 		hp = 2000,
 		boss = true,
 		id = 932,
-		tpl = "Enemys/boss_2"
+		desc = "海豚号"
 	},
 	[933] = {
 		score = 500,
-		desc = "皇家财富号",
+		tpl = "Enemys/boss_3",
 		hp = 2000,
 		boss = true,
 		id = 933,
-		tpl = "Enemys/boss_3"
+		desc = "皇家财富号"
 	},
 	[934] = {
 		score = 500,
-		desc = "幻想号",
+		tpl = "Enemys/boss_4",
 		hp = 2000,
 		boss = true,
 		id = 934,
-		tpl = "Enemys/boss_4"
+		desc = "幻想号"
 	},
 	[935] = {
 		score = 500,
-		desc = "朴茨冒险号",
+		tpl = "Enemys/boss_5",
 		hp = 2000,
 		boss = true,
 		id = 935,
-		tpl = "Enemys/boss_5"
+		desc = "朴茨冒险号"
 	},
 	[936] = {
 		score = 500,
-		desc = "圣马丁号",
+		tpl = "Enemys/boss_6",
 		hp = 2000,
 		boss = true,
 		id = 936,
-		tpl = "Enemys/boss_6"
+		desc = "圣马丁号"
 	},
 	[937] = {
 		score = 500,
-		desc = "维达号",
+		tpl = "Enemys/boss_7",
 		hp = 2000,
 		boss = true,
 		id = 937,
-		tpl = "Enemys/boss_7"
+		desc = "维达号"
 	},
 	[938] = {
 		score = 500,
-		desc = "和睦号",
+		tpl = "Enemys/boss_8",
 		hp = 2000,
 		boss = true,
 		id = 938,
-		tpl = "Enemys/boss_8"
+		desc = "和睦号"
 	},
 	[939] = {
 		score = 500,
-		desc = "莱姆号",
+		tpl = "Enemys/boss_9",
 		hp = 2000,
 		boss = true,
 		id = 939,
-		tpl = "Enemys/boss_9"
+		desc = "莱姆号"
 	},
 	[940] = {
 		score = 500,
-		desc = "珍珠号",
+		tpl = "Enemys/boss_10",
 		hp = 2000,
 		boss = true,
 		id = 940,
-		tpl = "Enemys/boss_10"
+		desc = "珍珠号"
 	},
 	[941] = {
 		score = 500,
-		desc = "冈伊沙瓦号",
+		tpl = "Enemys/boss_1",
 		hp = 3000,
 		boss = true,
 		id = 941,
-		tpl = "Enemys/boss_1"
+		desc = "冈伊沙瓦号"
 	},
 	[942] = {
 		score = 500,
-		desc = "海豚号",
+		tpl = "Enemys/boss_2",
 		hp = 3000,
 		boss = true,
 		id = 942,
-		tpl = "Enemys/boss_2"
+		desc = "海豚号"
 	},
 	[943] = {
 		score = 500,
-		desc = "皇家财富号",
+		tpl = "Enemys/boss_3",
 		hp = 3000,
 		boss = true,
 		id = 943,
-		tpl = "Enemys/boss_3"
+		desc = "皇家财富号"
 	},
 	[944] = {
 		score = 500,
-		desc = "幻想号",
+		tpl = "Enemys/boss_4",
 		hp = 3000,
 		boss = true,
 		id = 944,
-		tpl = "Enemys/boss_4"
+		desc = "幻想号"
 	},
 	[945] = {
 		score = 500,
-		desc = "朴茨冒险号",
+		tpl = "Enemys/boss_5",
 		hp = 3000,
 		boss = true,
 		id = 945,
-		tpl = "Enemys/boss_5"
+		desc = "朴茨冒险号"
 	},
 	[946] = {
 		score = 500,
-		desc = "圣马丁号",
+		tpl = "Enemys/boss_6",
 		hp = 3000,
 		boss = true,
 		id = 946,
-		tpl = "Enemys/boss_6"
+		desc = "圣马丁号"
 	},
 	[947] = {
 		score = 500,
-		desc = "维达号",
+		tpl = "Enemys/boss_7",
 		hp = 3000,
 		boss = true,
 		id = 947,
-		tpl = "Enemys/boss_7"
+		desc = "维达号"
 	},
 	[948] = {
 		score = 500,
-		desc = "和睦号",
+		tpl = "Enemys/boss_8",
 		hp = 3000,
 		boss = true,
 		id = 948,
-		tpl = "Enemys/boss_8"
+		desc = "和睦号"
 	},
 	[949] = {
 		score = 500,
-		desc = "莱姆号",
+		tpl = "Enemys/boss_9",
 		hp = 3000,
 		boss = true,
 		id = 949,
-		tpl = "Enemys/boss_9"
+		desc = "莱姆号"
 	},
 	[950] = {
 		score = 500,
-		desc = "珍珠号",
+		tpl = "Enemys/boss_10",
 		hp = 3000,
 		boss = true,
 		id = 950,
-		tpl = "Enemys/boss_10"
+		desc = "珍珠号"
 	},
 	[951] = {
 		score = 500,
-		desc = "冈伊沙瓦号",
+		tpl = "Enemys/boss_1",
 		hp = 4000,
 		boss = true,
 		id = 951,
-		tpl = "Enemys/boss_1"
+		desc = "冈伊沙瓦号"
 	},
 	[952] = {
 		score = 500,
-		desc = "海豚号",
+		tpl = "Enemys/boss_2",
 		hp = 4000,
 		boss = true,
 		id = 952,
-		tpl = "Enemys/boss_2"
+		desc = "海豚号"
 	},
 	[953] = {
 		score = 500,
-		desc = "皇家财富号",
+		tpl = "Enemys/boss_3",
 		hp = 4000,
 		boss = true,
 		id = 953,
-		tpl = "Enemys/boss_3"
+		desc = "皇家财富号"
 	},
 	[954] = {
 		score = 500,
-		desc = "幻想号",
+		tpl = "Enemys/boss_4",
 		hp = 4000,
 		boss = true,
 		id = 954,
-		tpl = "Enemys/boss_4"
+		desc = "幻想号"
 	},
 	[955] = {
 		score = 500,
-		desc = "朴茨冒险号",
+		tpl = "Enemys/boss_5",
 		hp = 4000,
 		boss = true,
 		id = 955,
-		tpl = "Enemys/boss_5"
+		desc = "朴茨冒险号"
 	},
 	[956] = {
 		score = 500,
-		desc = "圣马丁号",
+		tpl = "Enemys/boss_6",
 		hp = 4000,
 		boss = true,
 		id = 956,
-		tpl = "Enemys/boss_6"
+		desc = "圣马丁号"
 	},
 	[957] = {
 		score = 500,
-		desc = "维达号",
+		tpl = "Enemys/boss_7",
 		hp = 4000,
 		boss = true,
 		id = 957,
-		tpl = "Enemys/boss_7"
+		desc = "维达号"
 	},
 	[958] = {
 		score = 500,
-		desc = "和睦号",
+		tpl = "Enemys/boss_8",
 		hp = 4000,
 		boss = true,
 		id = 958,
-		tpl = "Enemys/boss_8"
+		desc = "和睦号"
 	},
 	[959] = {
 		score = 500,
-		desc = "莱姆号",
+		tpl = "Enemys/boss_9",
 		hp = 4000,
 		boss = true,
 		id = 959,
-		tpl = "Enemys/boss_9"
+		desc = "莱姆号"
 	},
 	[960] = {
 		score = 500,
-		desc = "珍珠号",
+		tpl = "Enemys/boss_10",
 		hp = 4000,
 		boss = true,
 		id = 960,
-		tpl = "Enemys/boss_10"
+		desc = "珍珠号"
 	},
 	[961] = {
 		score = 500,
-		desc = "冈伊沙瓦号",
+		tpl = "Enemys/boss_1",
 		hp = 5000,
 		boss = true,
 		id = 961,
-		tpl = "Enemys/boss_1"
+		desc = "冈伊沙瓦号"
 	},
 	[962] = {
 		score = 500,
-		desc = "海豚号",
+		tpl = "Enemys/boss_2",
 		hp = 5000,
 		boss = true,
 		id = 962,
-		tpl = "Enemys/boss_2"
+		desc = "海豚号"
 	},
 	[963] = {
 		score = 500,
-		desc = "皇家财富号",
+		tpl = "Enemys/boss_3",
 		hp = 5000,
 		boss = true,
 		id = 963,
-		tpl = "Enemys/boss_3"
+		desc = "皇家财富号"
 	},
 	[964] = {
 		score = 500,
-		desc = "幻想号",
+		tpl = "Enemys/boss_4",
 		hp = 5000,
 		boss = true,
 		id = 964,
-		tpl = "Enemys/boss_4"
+		desc = "幻想号"
 	},
 	[965] = {
 		score = 500,
-		desc = "朴茨冒险号",
+		tpl = "Enemys/boss_5",
 		hp = 5000,
 		boss = true,
 		id = 965,
-		tpl = "Enemys/boss_5"
+		desc = "朴茨冒险号"
 	},
 	[966] = {
 		score = 500,
-		desc = "圣马丁号",
+		tpl = "Enemys/boss_6",
 		hp = 5000,
 		boss = true,
 		id = 966,
-		tpl = "Enemys/boss_6"
+		desc = "圣马丁号"
 	},
 	[967] = {
 		score = 500,
-		desc = "维达号",
+		tpl = "Enemys/boss_7",
 		hp = 5000,
 		boss = true,
 		id = 967,
-		tpl = "Enemys/boss_7"
+		desc = "维达号"
 	},
 	[968] = {
 		score = 500,
-		desc = "和睦号",
+		tpl = "Enemys/boss_8",
 		hp = 5000,
 		boss = true,
 		id = 968,
-		tpl = "Enemys/boss_8"
+		desc = "和睦号"
 	},
 	[969] = {
 		score = 500,
-		desc = "莱姆号",
+		tpl = "Enemys/boss_9",
 		hp = 5000,
 		boss = true,
 		id = 969,
-		tpl = "Enemys/boss_9"
+		desc = "莱姆号"
 	},
 	[970] = {
 		score = 500,
-		desc = "珍珠号",
+		tpl = "Enemys/boss_10",
 		hp = 5000,
 		boss = true,
 		id = 970,
-		tpl = "Enemys/boss_10"
+		desc = "珍珠号"
 	}
 }
 var_0_0.rule_data = {
@@ -1912,9 +1912,9 @@ var_0_0.rule_data = {
 		type = var_0_0.type_enemy
 	},
 	[3001] = {
-		id = 3001,
-		create_rate = 100,
 		once = true,
+		create_rate = 100,
+		id = 3001,
 		ids = {
 			301,
 			302,
@@ -1929,9 +1929,9 @@ var_0_0.rule_data = {
 		type = var_0_0.type_buff
 	},
 	[3002] = {
-		id = 3002,
-		create_rate = 100,
 		once = true,
+		create_rate = 100,
+		id = 3002,
 		ids = {
 			301,
 			302,
@@ -1960,9 +1960,9 @@ var_0_0.rule_data = {
 		type = var_0_0.type_buff
 	},
 	[3003] = {
-		id = 3003,
-		create_rate = 100,
 		once = true,
+		create_rate = 100,
+		id = 3003,
 		ids = {
 			301,
 			302,
@@ -1992,9 +1992,9 @@ var_0_0.rule_data = {
 var_0_0.create_rule = {
 	{
 		{
-			desc = "boss击杀后不刷新小怪，游戏结束",
-			count = 1,
 			times = 10,
+			count = 1,
+			desc = "boss击杀后不刷新小怪，游戏结束",
 			data = {
 				{
 					0,
@@ -2006,9 +2006,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -2020,9 +2020,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -2034,9 +2034,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2048,9 +2048,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2062,9 +2062,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2076,9 +2076,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动）",
 			data = {
 				{
 					0,
@@ -2090,9 +2090,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2104,9 +2104,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2118,9 +2118,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2132,9 +2132,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）",
 			data = {
 				{
 					1001,
@@ -2146,9 +2146,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2160,9 +2160,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -2174,9 +2174,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2188,9 +2188,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -2202,9 +2202,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 1,
+			count = 1,
 			desc = "第一关卡的起点在这里",
-			count = 1,
-			times = 1,
 			data = {
 				{
 					0,
@@ -2218,9 +2218,9 @@ var_0_0.create_rule = {
 	},
 	{
 		{
-			desc = "boss击杀后不刷新小怪，游戏结束",
-			count = 1,
 			times = 10,
+			count = 1,
+			desc = "boss击杀后不刷新小怪，游戏结束",
 			data = {
 				{
 					0,
@@ -2232,9 +2232,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -2246,9 +2246,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -2260,9 +2260,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2274,9 +2274,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2288,9 +2288,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2302,9 +2302,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动）",
 			data = {
 				{
 					0,
@@ -2316,9 +2316,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2330,9 +2330,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2344,9 +2344,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2358,9 +2358,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）",
 			data = {
 				{
 					1001,
@@ -2372,9 +2372,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2386,9 +2386,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -2400,9 +2400,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2414,9 +2414,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -2430,9 +2430,9 @@ var_0_0.create_rule = {
 	},
 	{
 		{
-			desc = "boss击杀后不刷新小怪，游戏结束",
-			count = 1,
 			times = 10,
+			count = 1,
+			desc = "boss击杀后不刷新小怪，游戏结束",
 			data = {
 				{
 					0,
@@ -2444,9 +2444,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -2458,9 +2458,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -2472,9 +2472,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2486,9 +2486,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2500,9 +2500,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2514,9 +2514,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动）",
 			data = {
 				{
 					0,
@@ -2528,9 +2528,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2542,9 +2542,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2556,9 +2556,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2570,9 +2570,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）",
 			data = {
 				{
 					1001,
@@ -2584,9 +2584,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2598,9 +2598,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -2612,9 +2612,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2626,9 +2626,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -2642,9 +2642,9 @@ var_0_0.create_rule = {
 	},
 	{
 		{
-			desc = "boss击杀后不刷新小怪，游戏结束",
-			count = 1,
 			times = 10,
+			count = 1,
+			desc = "boss击杀后不刷新小怪，游戏结束",
 			data = {
 				{
 					0,
@@ -2656,9 +2656,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -2670,9 +2670,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -2684,9 +2684,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2698,9 +2698,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2712,9 +2712,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2726,9 +2726,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动）",
 			data = {
 				{
 					0,
@@ -2740,9 +2740,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2754,9 +2754,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2768,9 +2768,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2782,9 +2782,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）",
 			data = {
 				{
 					1001,
@@ -2796,9 +2796,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2810,9 +2810,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -2824,9 +2824,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2838,9 +2838,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -2854,9 +2854,9 @@ var_0_0.create_rule = {
 	},
 	{
 		{
-			desc = "boss击杀后不刷新小怪，游戏结束",
-			count = 1,
 			times = 10,
+			count = 1,
+			desc = "boss击杀后不刷新小怪，游戏结束",
 			data = {
 				{
 					0,
@@ -2868,9 +2868,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -2882,9 +2882,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -2896,9 +2896,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2910,9 +2910,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2924,9 +2924,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2938,9 +2938,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动）",
 			data = {
 				{
 					0,
@@ -2952,9 +2952,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2966,9 +2966,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -2980,9 +2980,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -2994,9 +2994,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）",
 			data = {
 				{
 					1001,
@@ -3008,9 +3008,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3022,9 +3022,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -3036,9 +3036,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3050,9 +3050,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -3066,9 +3066,9 @@ var_0_0.create_rule = {
 	},
 	{
 		{
-			desc = "boss击杀后不刷新小怪，游戏结束",
-			count = 1,
 			times = 10,
+			count = 1,
+			desc = "boss击杀后不刷新小怪，游戏结束",
 			data = {
 				{
 					0,
@@ -3080,9 +3080,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -3094,9 +3094,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -3108,9 +3108,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3122,9 +3122,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -3136,9 +3136,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3150,9 +3150,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动）",
 			data = {
 				{
 					0,
@@ -3164,9 +3164,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3178,9 +3178,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -3192,9 +3192,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3206,9 +3206,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）",
 			data = {
 				{
 					1001,
@@ -3220,9 +3220,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3234,9 +3234,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -3248,9 +3248,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3262,9 +3262,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -3278,9 +3278,9 @@ var_0_0.create_rule = {
 	},
 	{
 		{
-			desc = "boss击杀后不刷新小怪，游戏结束",
-			count = 1,
 			times = 10,
+			count = 1,
+			desc = "boss击杀后不刷新小怪，游戏结束",
 			data = {
 				{
 					0,
@@ -3292,9 +3292,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -3306,9 +3306,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -3320,9 +3320,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3334,9 +3334,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -3348,9 +3348,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3362,9 +3362,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动）",
 			data = {
 				{
 					0,
@@ -3376,9 +3376,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3390,9 +3390,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -3404,9 +3404,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3418,9 +3418,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）",
 			data = {
 				{
 					1001,
@@ -3432,9 +3432,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3446,9 +3446,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -3460,9 +3460,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3001,
@@ -3474,9 +3474,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -3490,9 +3490,9 @@ var_0_0.create_rule = {
 	},
 	{
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -3504,9 +3504,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -3518,9 +3518,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3532,9 +3532,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -3546,9 +3546,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3560,9 +3560,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -3574,9 +3574,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3588,9 +3588,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 5,
+			count = 4,
 			desc = "刷新小怪（静止",
-			count = 4,
-			times = 5,
 			data = {
 				{
 					1006,
@@ -3602,9 +3602,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3616,9 +3616,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -3630,9 +3630,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3644,9 +3644,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动---从这里开始boss5000血",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动---从这里开始boss5000血",
 			data = {
 				{
 					0,
@@ -3658,9 +3658,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -3672,9 +3672,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -3686,9 +3686,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3700,9 +3700,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -3714,9 +3714,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3728,9 +3728,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -3742,9 +3742,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3756,9 +3756,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1006,
@@ -3770,9 +3770,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3784,9 +3784,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -3798,9 +3798,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3812,9 +3812,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 4,
+			count = 4,
 			desc = "刷新小怪(运动---从这里开始boss5000血",
-			count = 4,
-			times = 4,
 			data = {
 				{
 					0,
@@ -3826,9 +3826,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -3840,9 +3840,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -3854,9 +3854,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3868,9 +3868,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -3882,9 +3882,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3896,9 +3896,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -3910,9 +3910,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3924,9 +3924,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 5,
+			count = 4,
 			desc = "刷新小怪（静止",
-			count = 4,
-			times = 5,
 			data = {
 				{
 					1006,
@@ -3938,9 +3938,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3952,9 +3952,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -3966,9 +3966,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -3980,9 +3980,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动---从这里开始boss4000血",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动---从这里开始boss4000血",
 			data = {
 				{
 					0,
@@ -3994,9 +3994,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -4008,9 +4008,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -4022,9 +4022,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4036,9 +4036,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4050,9 +4050,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4064,9 +4064,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4078,9 +4078,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4092,9 +4092,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 5,
+			count = 4,
 			desc = "刷新小怪（静止",
-			count = 4,
-			times = 5,
 			data = {
 				{
 					1006,
@@ -4106,9 +4106,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4120,9 +4120,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4134,9 +4134,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4148,9 +4148,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动---从这里开始boss4000血",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动---从这里开始boss4000血",
 			data = {
 				{
 					0,
@@ -4162,9 +4162,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -4176,9 +4176,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -4190,9 +4190,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4204,9 +4204,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4218,9 +4218,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4232,9 +4232,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4246,9 +4246,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4260,9 +4260,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 5,
+			count = 4,
 			desc = "刷新小怪（静止",
-			count = 4,
-			times = 5,
 			data = {
 				{
 					1006,
@@ -4274,9 +4274,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4288,9 +4288,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4302,9 +4302,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4316,9 +4316,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动---从这里开始boss3000血",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动---从这里开始boss3000血",
 			data = {
 				{
 					0,
@@ -4330,9 +4330,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -4344,9 +4344,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -4358,9 +4358,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4372,9 +4372,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4386,9 +4386,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4400,9 +4400,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4414,9 +4414,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4428,9 +4428,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 5,
+			count = 4,
 			desc = "刷新小怪（静止",
-			count = 4,
-			times = 5,
 			data = {
 				{
 					1006,
@@ -4442,9 +4442,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4456,9 +4456,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4470,9 +4470,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4484,9 +4484,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动---从这里开始boss2000血",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动---从这里开始boss2000血",
 			data = {
 				{
 					0,
@@ -4498,9 +4498,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -4512,9 +4512,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -4526,9 +4526,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4540,9 +4540,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4554,9 +4554,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4568,9 +4568,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4582,9 +4582,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4596,9 +4596,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 5,
+			count = 4,
 			desc = "刷新小怪（静止",
-			count = 4,
-			times = 5,
 			data = {
 				{
 					1005,
@@ -4610,9 +4610,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4624,9 +4624,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1006,
@@ -4638,9 +4638,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4652,9 +4652,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4666,9 +4666,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止）----------从这里开始是3档",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止）----------从这里开始是3档",
 			data = {
 				{
 					1006,
@@ -4680,9 +4680,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -4694,9 +4694,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
 			times = 3,
+			count = 1,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -4708,9 +4708,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4722,9 +4722,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 2,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1004,
@@ -4736,9 +4736,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4750,9 +4750,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					0,
@@ -4764,9 +4764,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4778,9 +4778,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4792,9 +4792,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4806,9 +4806,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1004,
@@ -4820,9 +4820,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4834,9 +4834,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1004,
@@ -4848,9 +4848,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4862,9 +4862,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					0,
@@ -4876,9 +4876,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4890,9 +4890,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 4,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4904,9 +4904,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3003,
@@ -4918,9 +4918,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1003,
@@ -4932,9 +4932,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -4946,9 +4946,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
+			times = 3,
+			count = 1,
 			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
-			count = 1,
-			times = 3,
 			data = {
 				{
 					0,
@@ -4960,9 +4960,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -4974,9 +4974,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -4988,9 +4988,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5002,9 +5002,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -5016,9 +5016,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5030,9 +5030,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 5,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -5044,9 +5044,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5058,9 +5058,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -5072,9 +5072,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5086,9 +5086,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 2,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -5100,9 +5100,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5114,9 +5114,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -5128,9 +5128,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "该列会刷新一个boss",
-			count = 1,
 			times = 1,
+			count = 1,
+			desc = "该列会刷新一个boss",
 			data = {
 				{
 					0,
@@ -5142,9 +5142,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
+			times = 3,
 			count = 1,
-			times = 3,
+			desc = "空白，会留空一块距离，用来给boss预留一些出现空间",
 			data = {
 				{
 					0,
@@ -5156,9 +5156,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5170,9 +5170,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 2,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -5184,9 +5184,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5198,9 +5198,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,
@@ -5212,9 +5212,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5226,9 +5226,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					1001,
@@ -5240,9 +5240,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5254,9 +5254,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -5268,9 +5268,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5282,9 +5282,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪(运动",
-			count = 4,
 			times = 2,
+			count = 4,
+			desc = "刷新小怪(运动",
 			data = {
 				{
 					0,
@@ -5296,9 +5296,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新3个buff",
-			count = 3,
 			times = 1,
+			count = 3,
+			desc = "刷新3个buff",
 			data = {
 				{
 					3002,
@@ -5310,9 +5310,9 @@ var_0_0.create_rule = {
 			}
 		},
 		{
-			desc = "刷新小怪（静止",
-			count = 4,
 			times = 3,
+			count = 4,
+			desc = "刷新小怪（静止",
 			data = {
 				{
 					1001,

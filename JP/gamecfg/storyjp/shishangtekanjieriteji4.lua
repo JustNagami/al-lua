@@ -9,9 +9,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "bar-soft",
 			actor = 207054,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 1,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "扉を閉めて、フォーミダブルに歩み寄ることにした。",
 			typewriter = {
@@ -148,11 +148,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――あははは…手伝うから、ハサミを貸してもらえないかな…？",
 			typewriter = {
 				speed = 0.05,
@@ -194,11 +194,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（確かにこんな姿を人に見られたくないだろうな…ここは言われた通り一人にさせてあげようか…）",
 			typewriter = {
 				speed = 0.05,
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "言われた通り部屋から出て、扉を閉めようとすると…",
 			typewriter = {
@@ -220,12 +220,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "……し、指揮官？！なんで外に出るのですか？",
 			typewriter = {
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "扉を閉めて、フォーミダブルに歩み寄ることにした。",
 			typewriter = {
@@ -263,12 +263,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "フォーミダブルを放置しようとするなんて…もう指揮官、早く助けてくださいまし！",
 			typewriter = {
@@ -307,10 +307,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――とりあえず力を抜いて？巻き付いたリボンを切るときに間違って怪我でもさせてしまったら…",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――構わないよ",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――リボンを切るから動かないでね",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ん？",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――あはは…それよりなんでこんなことに…？",
 			typewriter = {
 				speed = 0.05,
@@ -570,11 +570,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――安心して、誰にも言わないから",
 			typewriter = {
 				speed = 0.05,
@@ -601,11 +601,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――他言無用は約束できるけど、忘れるのは中々難しいな…",
 			typewriter = {
 				speed = 0.05,
@@ -643,12 +643,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "試しにからかってみると、彼女の顔が一瞬にして真っ赤になった。",
 			typewriter = {

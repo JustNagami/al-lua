@@ -8,24 +8,24 @@ return {
 	id = "NG0037_1",
 	events = {
 		{
-			alpha = 0.4,
 			waitScene = "AwardInfoLayer",
+			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = -341,
 				posX = 431,
 				text = var_0_0[1]
 			},
 			spriteui = {
 				defaultName = "white_dot",
-				path = "/OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)/items/items_scroll/content",
+				pathIndex = "#",
 				childPath = "bg/icon_bg/icon",
-				pathIndex = "#"
+				path = "/OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)/items/items_scroll/content"
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/AwardInfoUI(Clone)",
 				triggerType = {
 					1
 				},
@@ -38,8 +38,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = -341,
 				posX = 431,
 				text = var_0_0[2]
@@ -55,16 +55,16 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = -1,
 				mode = 2,
-				posX = 431,
-				posY = -341,
 				lineMode = true,
+				posY = -341,
+				dir = -1,
+				posX = 431,
 				text = var_0_0[3],
 				uiset = {
 					{
-						path = "/UICamera/Canvas/UIMain/NewServerCarnivalUI(Clone)/main/shop_container",
-						lineMode = 1
+						lineMode = 1,
+						path = "/UICamera/Canvas/UIMain/NewServerCarnivalUI(Clone)/main/shop_container"
 					}
 				}
 			}

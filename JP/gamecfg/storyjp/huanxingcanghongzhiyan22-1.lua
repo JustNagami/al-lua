@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			bgm = "theme-nagato-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "長門の先導で、艦船たちは「ナラク」の中を進む。",
-			bgm = "theme-nagato-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "道中襲ってきた敵もいるが、「META」の仲間たちが出るまでもなく、長門の力でいとも容易く祓われた。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "長門にとっては、むしろ「ナラク」から時折伝わってくる執念の意志が悩ましく思った――",
@@ -55,26 +55,26 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "混じりもの",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			nameColor = "#FF9B93",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "姉さまを蘇らせなければならないわ",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -86,13 +86,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "だって姉さまこそ重桜を導くのに一番相応しい存在よ",
 			typewriter = {
 				speed = 0.05,
@@ -100,13 +100,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "誰であろうと、私を止めさせたりはしませんわ。たとえ天城姉さま…あなたでもよ",
 			typewriter = {
 				speed = 0.05,
@@ -129,30 +129,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "ありとあらゆるものに「因」があり「果」がある。逆も然り",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -160,13 +160,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "ニセモノが「果」、本物が「因」。すなわち道理なり",
 			typewriter = {
 				speed = 0.05,
@@ -204,30 +204,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "はい。同じ顔、同じ記憶、同じ性格、同じ考え方、同じ立ち振る舞い――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -235,13 +235,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "私は「天城」以外の何者でもありません",
 			typewriter = {
 				speed = 0.05,
@@ -249,13 +249,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "「過去」の天城ならこのようなことはしません。ですが「未来」の天城はいかがでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -263,13 +263,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "そう……私は「天城」",
 			typewriter = {
 				speed = 0.05,
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "赤城の姉、重桜を率いるのに一番相応しい存在",
 			typewriter = {
 				speed = 0.05,
@@ -306,30 +306,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "重桜には真の指導者が必要。だから私は天城姉さまが蘇る前座となりましょう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,13 +337,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "混じりもの",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "混じりもの",
+			hidePaintObj = true,
 			say = "「ナラク」よ、全てを飲み尽くしなさい――",
 			typewriter = {
 				speed = 0.05,
@@ -351,13 +351,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "――――！！！",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "――――！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -420,28 +420,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_canghongzhiyan_1",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（赤城は自らの意志で「ナラク」を呼び出したのではなく、「混じり物」によって操られたに過ぎん）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -452,10 +452,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（数々の謀略を巡らせていくうちに、いつしか己の執念が作り出した化物に惑わされ、歪められた）",
 			typewriter = {
 				speed = 0.05,
@@ -466,10 +466,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（そして余たちもまた、各々の心象を利用されてしまい…）",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（なんて嘆かわしいこと……）",
 			typewriter = {
 				speed = 0.05,
@@ -491,12 +491,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "だからもう逃げられないことを知って、ここにきて足掻きはじめた",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "……彼奴はすぐ姿を見せよう",
 			typewriter = {
 				speed = 0.05,

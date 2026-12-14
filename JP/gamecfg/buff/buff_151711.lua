@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151711,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151711,
+	color = "blue",
 	icon = 151710,
 	last_effect = "",
 	effect_list = {
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 5,
-				skill_id = 151711
+				skill_id = 151711,
+				time = 5
 			}
 		}
 	}

@@ -58,9 +58,9 @@ return {
 	uiEffect = "",
 	name = "2025狮UR活动 第二类拟态物 自爆释放弹幕",
 	cd = 0,
-	painting = 0,
-	id = 201375,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = 0,
+	id = 201375
 }

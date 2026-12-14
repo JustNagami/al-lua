@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2024匹兹堡活动D 冻雨打击支援",
 	cd = 0,
-	painting = "dh_gongjijian",
-	id = 200989,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = "dh_gongjijian",
+	id = 200989,
 	effect_list = {
 		{
 			target_choise = "TargetSelf",
@@ -22,8 +22,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3187005,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

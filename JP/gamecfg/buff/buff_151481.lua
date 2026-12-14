@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "航空阵列",
 	init_effect = "",
+	id = 151481,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 6,
-	id = 151481,
+	color = "yellow",
 	icon = 11650,
 	last_effect = ""
 }

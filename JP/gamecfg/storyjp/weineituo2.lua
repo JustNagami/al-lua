@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"威光ガイドツアー\n\n<size=45>二 庭園でのゴージャスタイム</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "母港・庭園",
+			bgName = "star_level_bg_702",
 			bgm = "story-richang-11",
+			say = "母港・庭園",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "ヴェネトはグラデーションのある花畑に案内してくれた。",
@@ -114,10 +114,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "理性と感性の均衡にこそ真の威光が宿りますから",
 			typewriter = {
 				speed = 0.05,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "そう言いながら、彼女は庭園の中央にある白いマーブルのガゼボへと案内してくれた。",
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "中にはお菓子が置いてあり、景色の彩りを映して美味しそうに見える。",
@@ -202,10 +202,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次は味覚を楽しみましょう。指揮官さま、まずは第一印象を教えてもらえますか？",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ま、待ってください指揮官さま！いけません、それは――！",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "直後、強烈なわさびの香りが鼻を突き抜けた…！",
@@ -306,10 +306,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さま！申し訳ありません…！",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "慌てて差し出された水を受け取りヴェネトに目をやると、彼女の頬が気まずそうに染まっていた。",
@@ -331,10 +331,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "確認を怠りました……本当にお恥ずかしい限りです",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お見苦しいところを……では、こちらのカンノーロとザバイオーネでお口直しをどうぞ。先ほどの刺激を和らげてくれます",
 			typewriter = {
 				speed = 0.05,

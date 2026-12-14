@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001019_1",
 	mode = 10,
+	id = "ISLAND1001019_1",
 	map = {
 		{
 			3120100,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――明石……これがその離島権限か？",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,25 +33,25 @@ return {
 			}
 		},
 		{
+			say = "そうそう。まさにそれにゃ",
 			animation = "nod",
 			characterId = 3120100,
-			say = "そうそう。まさにそれにゃ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 3120100,
 			say = "これがあれば、母港のみんながどんどん離島の開発に参加できるようになるにゃ～",
+			characterId = 3120100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 3120100,
 			say = "指揮官、こっちに来るにゃ。これを離島の権限認証装置に入れれば認証完了にゃ",
+			characterId = 3120100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

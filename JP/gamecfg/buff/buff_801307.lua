@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801307,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801307,
+	color = "red",
 	icon = 801300,
 	last_effect = "",
 	effect_list = {
@@ -56,10 +56,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
+				skill_id = 801303,
+				hpsigned = 0,
 				hpUpperBound = 1,
 				target = "TargetSelf",
-				hpsigned = 0,
-				skill_id = 801303,
 				hpLowerBound = 0.5
 			}
 		},
@@ -70,10 +70,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
+				skill_id = 801304,
+				hpsigned = 0,
 				hpUpperBound = 0.5,
 				target = "TargetSelf",
-				hpsigned = 0,
-				skill_id = 801304,
 				hpLowerBound = 0
 			}
 		}

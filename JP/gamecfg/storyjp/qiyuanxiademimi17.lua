@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
+			bgm = "theme-highseasfleet-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第二階層・暗夜の魔宮、しばらくして――",
-			bgm = "theme-highseasfleet-reborn",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -91,11 +91,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "【人物】ドイッチュラント。淵層第二階層の魔物たちのリーダー。「魔姫」という二つ名を持つ暗夜の魔宮の主。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -105,11 +105,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "そして、ウロボロス魔法学園の第1期優秀卒業生の一人でもある。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -119,11 +119,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "エルダーエルフの末裔として生まれた、高貴な少女。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,11 +133,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "重要な責務のためにこの地を訪れ、あなたと共に楽しい冒険の日々を過ごしたこともある。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "重要な責務のためにこの地を訪れ、あなたと共に楽しい冒険の日々を過ごしたこともある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -264,10 +264,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから第1期の探索隊にいたとしても、なんら不思議な事ではないと思うわ……",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はっきりわからないなら、もう少し先へ進もうよ！",
 			typewriter = {
 				speed = 0.05,

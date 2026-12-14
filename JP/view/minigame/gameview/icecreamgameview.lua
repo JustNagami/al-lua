@@ -385,8 +385,8 @@ function var_0_0.resetGame(arg_34_0)
 	}
 	arg_34_0.effectTrigger = {
 		bullet_time = {
-			waitTime = 0,
-			doingTime = 0
+			doingTime = 0,
+			waitTime = 0
 		},
 		wait_time_boost = {
 			count = 0

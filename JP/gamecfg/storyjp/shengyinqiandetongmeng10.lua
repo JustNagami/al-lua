@@ -7,13 +7,13 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -35,20 +35,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_558",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "こちらの介入でアイリス艦隊を救えただけでなく、周辺の広大な区域も安全になった。",
+			bgName = "star_level_bg_558",
 			bgm = "story-hrr",
+			say = "こちらの介入でアイリス艦隊を救えただけでなく、周辺の広大な区域も安全になった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "黒き領域が駆逐された後、一部の大地だけ元の姿に戻ったものの、残りの部分は成分のわからない灰白色の結晶へと変わっていた。",
@@ -128,10 +128,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここは私たちに任せて。そっちは一度下がるの？それとも……？",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あいにくだけど、今はこの「外からの来訪者」傭兵団に入っている身よ。機会があれば一緒に戦いましょう",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ところで、この「黒き太陽」の威力を目にしたでしょうけど…",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この戦いを一刻も早く終わらせるために、あなたたちの「神聖浄化儀式」と……その他すべての儀式に関する資料がほしいわ",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうなのね……わかったわ",
 			typewriter = {
 				speed = 0.05,
@@ -270,10 +270,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今は確かに無理をすべきじゃないわね。こっちも地道に進みましょう",
 			typewriter = {
 				speed = 0.05,
@@ -281,27 +281,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_558",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_558",
 			say = "短い休息の後、アイリス教国艦隊はこちらに礼を述べると、次の戦場へと向かっていった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "それを見届けた後、今後の戦闘配置について考え始めたところ――",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "その時、予想外の人物がやってきた。",

@@ -24,13 +24,13 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "ginbuli_skill",
-	time = 0,
-	color = "red",
-	picture = "",
-	skin_adapt = true,
-	desc = "",
-	stack = 1,
 	id = 9035,
+	last_effect = "",
+	picture = "",
+	desc = "",
+	time = 0,
+	stack = 1,
+	color = "red",
 	icon = 9031,
-	last_effect = ""
+	skin_adapt = true
 }

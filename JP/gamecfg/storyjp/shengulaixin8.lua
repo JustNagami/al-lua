@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
-			say = "ミラーが幽閉されている部屋に到着し、辺りを見回していると――",
 			bgm = "theme-room-rosy",
+			say = "ミラーが幽閉されている部屋に到着し、辺りを見回していると――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			actor = 101531,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_130",
 			hidePainting = true,
 			dir = 1,
-			side = 2,
+			actor = 101531,
 			actorName = "？？？",
 			say = "相棒——！！！",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "弾むような可愛らしい声が頭上から響いた。見上げると――",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "足首に鎖を繋がれたまま、ミラーはちょうど逆さまの状態で目の前に舞い降りた。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "得意げな語りも虚しく、次の瞬間宙ぶらりんになったミラーの体はぐるぐると周り始めた。",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "ミラーは肉球をぷにっとこっちの肩に置き、なんとか体勢を安定させた。",
 			typewriter = {
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "辺りを見回し、鍵か鎖を切断できる道具がないか探してみた。",
 			typewriter = {
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "その間、ミラーの視線がじっとこっちの顔に向けられているのを感じた。",
 			typewriter = {
@@ -183,19 +183,19 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_130",
-			actor = 101531,
 			dir = 1,
+			fontsize = 24,
+			actor = 101531,
 			nameColor = "#A9F548FF",
 			say = "ううん。なんでもない……",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "ミラーは小さく呟きながら、鋭い爪が当たらないよう注意しつつ、そっと両腕を回して肩に抱きつき――優しいハグをくれた。",
 			typewriter = {
@@ -209,16 +209,16 @@ return {
 			bgName = "star_level_bg_130",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "ただぎゅーてしたくなっただけ……",
 			fontsize = 24,
+			say = "ただぎゅーてしたくなっただけ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "二人を隔てる距離は、甘い温度のうちに静かに溶けて消え去った。",
 			typewriter = {
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "すると、「カチッ」という音がして彼女の足首に繋がれていた鎖が外れた。",
 			typewriter = {
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "落ちてくるミラーを素早く受け止め、小さな彼女をしっかりと胸に抱きしめた。",
 			typewriter = {
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "ミラーは頬にスリスリしてきた。温かくて柔らかい、ふわふわの髪がくすぐったく感じた。",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "そして、羽のように軽やかなキスがそっと顔に落とされた。",
 			typewriter = {

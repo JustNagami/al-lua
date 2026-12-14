@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "風光明媚な午後、ライオンと共に静かな海辺へと足を運んだ。",
 			bgm = "story-villaisland-night",
+			say = "風光明媚な午後、ライオンと共に静かな海辺へと足を運んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -66,10 +66,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――いきなり横になるなんて…なんだかライオンらしくないな",
 			typewriter = {
@@ -176,10 +176,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――喜んで",
 			typewriter = {
@@ -188,14 +188,14 @@ return {
 			}
 		},
 		{
-			actor = 205161,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ライオンはバッグから日焼け止めを取り出してこちらに手渡し、水着のショールを脱いだ。",
 			hideRecordIco = true,
+			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "ライオンはバッグから日焼け止めを取り出してこちらに手渡し、水着のショールを脱いだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――オイルの塗り方は来る前に予習しておいた。ライオンはそのままで大丈夫だ",
 			typewriter = {
@@ -273,10 +273,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = "headtouch",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "ふふふ……そうか。ならこのまま楽しませてもらうとしよう",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "このライオンを満足させてくれた暁にはサプライズが待ってるかもしれないぞ？",
 			typewriter = {
 				speed = 0.05,
@@ -302,11 +302,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――もしトラブルでも起きたら大変なことになるな……",
 			typewriter = {
@@ -318,10 +318,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "トラブルか……例えば？",
 			typewriter = {
 				speed = 0.05,
@@ -333,11 +333,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_106",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 205161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――敵襲…とか？流石にその格好では戦えないというか…",
 			typewriter = {
@@ -349,10 +349,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = "headtouch",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "む、こんな状況でも隙を見せないとは…さすが我らが指揮官だ",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 205161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ますます気に入ったぞ",
 			typewriter = {
 				speed = 0.05,

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光が消えたあと、荒廃した世界が目の前に広がった。",
-			bgm = "story-antix-past",
 			location = {
 				"？？？·？？？",
 				3
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "青黒く、巨大だった「クジラ」が黄黒い色に変わっており、大きさも2ｍほどまで縮み、遊園地の子供用の遊具みたいになっている。",
@@ -51,10 +51,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おーい！助手、ほら！こいつ乗れるぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -65,10 +65,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかも乗って飛べもする！",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くっつき虫も消えたし、いい遠足だー！",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっほー！クジラに乗りながら楽しんじゃおー！",
 			typewriter = {
 				speed = 0.05,
@@ -104,8 +104,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "ミスDはウキウキとクジラに乗って遊び始めた。危機的な状況を本当に「遠足」として認識しているようだ。",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "一方、コンパイラーは……",
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "会話しながらも、コンパイラーは手元の作業を止めなかった。",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "無数のマイクロドローンが艤装から出現し、空に浮かび上がったり地下に潜ったりしていく。",
@@ -405,12 +405,12 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "量産型護衛艦隊を建造して、守りを固める",
 			typewriter = {
 				speed = 0.05,
@@ -428,13 +428,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "普通",
 			typewriter = {
 				speed = 0.05,
@@ -442,13 +442,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然。そのために生まれた",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "クジラだ！！！",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしのクジラに乗れ！乗れ！",
 			typewriter = {
 				speed = 0.05,
@@ -510,8 +510,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "ミスDの主張も虚しく、コンパイラーは艤装の構造を変え、ホバークラフトの装甲車のようなものを作り出した。",
@@ -537,10 +537,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしの「クジラ」ほどじゃないけど、あんたのもかっこいいな！",
 			typewriter = {
 				speed = 0.05,
@@ -558,13 +558,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いい判断。では発進する",
 			typewriter = {
 				speed = 0.05,

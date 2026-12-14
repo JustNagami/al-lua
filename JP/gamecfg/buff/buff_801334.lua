@@ -1,12 +1,12 @@
 return {
-	time = 8,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 801334,
+	time = 8,
 	picture = "",
 	desc = "完全闪避",
 	stack = 1,
-	id = 801334,
+	color = "blue",
 	icon = 801330,
 	last_effect = "",
 	blink = {
@@ -25,8 +25,8 @@ return {
 			},
 			arg_list = {
 				group = 801330,
-				attr = "perfectDodge",
-				number = 1
+				number = 1,
+				attr = "perfectDodge"
 			}
 		},
 		{
@@ -44,9 +44,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				time = 1,
+				skill_id = 801334,
 				initialCD = true,
-				skill_id = 801334
+				time = 1
 			}
 		}
 	}

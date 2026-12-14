@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tolove_1",
+			bgm = "story-richang-refreshing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "未知の海域",
-			bgm = "story-richang-refreshing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "戦いの痕跡を消し去るかのように、風が海面を撫でていく。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "海風が硝煙を吹き散らし、蒼い海原が再びその美しい姿を現した。",
@@ -94,14 +94,14 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "そもそも似たようなことは何度も起きてるし……",
 			fontsize = 24,
+			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "そもそも似たようなことは何度も起きてるし……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "エリザベスたちの表情が、一瞬で真剣になった。",
@@ -544,8 +544,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

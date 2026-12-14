@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 202110,
 			side = 2,
-			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "わあああっ！！指揮官、危ないっ！！",
+			bgName = "star_level_bg_570",
 			bgm = "story-villaisland-light",
+			actor = 202110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "わあああっ！！指揮官、危ないっ！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "回廊を通りかかったとき、角を曲がってきたエディンバラと出会い頭にぶつかってしまった。",
@@ -56,12 +56,12 @@ return {
 			}
 		},
 		{
-			actor = 202110,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ううう……頭が…なんだかくらくらする……",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -180,27 +180,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_572",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_572",
 			say = "エディンバラと一緒にワゴンを押して東屋に着くと、参加者たちはすでに揃っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -237,10 +237,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ指揮官さんとエディンバラさんはあちらにおかけになってください",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫ですよ。別にこの参加人数に制限などありませんし、「袖を連ねる」というほど混雑はしてませんから",
 			typewriter = {
 				speed = 0.05,
@@ -278,10 +278,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ロイヤルメイドのエディンバラさんなら、詩の教養もおありでしょうし、ぜひご参加ください",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では、私が半分の詩を作り、後の半分を他の方に詠んでいただくのはいかがでしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "名案です！私が一番心配していたことも解決できました",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょうど、しおりを何枚か持っていますから……この赤いしおりを引いた方に、続きをお願いしますね",
 			typewriter = {
 				speed = 0.05,
@@ -448,29 +448,29 @@ return {
 			}
 		},
 		{
-			actor = 899030,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 899030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私が引いたのは……この金色のしおりです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -543,22 +543,22 @@ return {
 			}
 		},
 		{
-			actor = 202110,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "し、指揮官っ！わわわ私です！！赤いしおり、引いちゃいました〜っ！！",
 			fontsize = 24,
+			actor = 202110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "し、指揮官っ！わわわ私です！！赤いしおり、引いちゃいました〜っ！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -580,10 +580,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、エディンバラさんが引かれたのですね。それでは準備をお願いしますね",
 			typewriter = {
 				speed = 0.05,
@@ -685,10 +685,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エディンバラさん、私の詩はできましたので、あとはお願いいたしますね……",
 			typewriter = {
 				speed = 0.05,
@@ -696,29 +696,29 @@ return {
 			}
 		},
 		{
-			actor = 401460,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 401460,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -742,10 +742,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ソネットをしっかりと埋めたその努力、私は評価しますよ。エディンバラさん、すごいですね",
 			typewriter = {
 				speed = 0.05,
@@ -756,10 +756,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ロイヤルの詩とは噂通り、個性が溢れてますね……！",
 			typewriter = {
 				speed = 0.05,
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_572",
 			hidePaintObj = true,
 			say = "詩会の後、深く反省したエディンバラは、ベルファストの指導のもと、ソネットの真髄を学び始めたのだった――",

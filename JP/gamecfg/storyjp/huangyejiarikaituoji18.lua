@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "狭く湿度の高いトンネルの中を全力疾走しているが、後ろにいる明石の追手を振り切れない。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,9 +41,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "はぁ…はぁ…つまり……！",
 			typewriter = {
@@ -57,9 +57,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "砂塵嵐も、呪いも、ましてや私たちの「記憶喪失」も…全部明石の仕業……ってコト？！",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "…お金が尽きて、町から離れられなくなれば、もうここに残って生活するしかない…！",
 			typewriter = {
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "出口の光が見えてきた頃、一行はようやく明石の追手から逃げ切れた。",
@@ -166,28 +166,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "無事酒場に戻ると、みんなと一緒に鉱山で見聞きした全てをピッツバーグたちに教えた――",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "いつの間にか緑の猫が酒場に現れた――しかも鉱山でこちらを追ってきていた手下たちも連れて。",
@@ -309,12 +309,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
-			stopbgm = true,
 			bgName = "bg_westdaily_cg3",
+			stopbgm = true,
+			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "インディアナの言葉とともに、酒場に銃声が鳴り響いた。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "電光石火の動きで拳銃を抜いたピッツバーグとインディアナ。そして――",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "二人",
+			side = 1,
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "バン！バン！",
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "二発の銃声の後、明石の「追手」二匹が床に倒れた。",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "酒場は瞬く間に混乱状態になり、テーブルや椅子がごちゃごちゃになった。",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ベル",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "酒場のウェイトレス",
 			dir = 1,
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ファーゴ",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "友好的牧場主",
 			dir = 1,
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ホーネット",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "へリング",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "辺境ガンナー",
 			dir = 1,
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ホーネット",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
@@ -488,8 +488,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "リットリオ",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "ピザの正統のために戦う客A",
 			dir = 1,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヴィットリオ·ヴェネト",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "ピザの正統のために戦う客B",
 			hidePaintObj = true,
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "銃撃戦で闘志に火をつけられたかのか、酒場にいる「強者」たちも次々と乱戦に加わった。",
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "弾丸が飛び交い、酒瓶の割れる音、テーブルや椅子が倒れる音が絶え間なく響いた。",
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "夜明けを迎える頃に最後の銃声が鳴り響くと、酒場に再び静寂が訪れた――",
@@ -550,9 +550,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_178",
 			factiontag = "がめつい商人",
 			dir = 1,
+			bgName = "star_level_bg_178",
 			bgm = "story-richang-5",
 			actor = 312010,
 			nameColor = "#FF9B93",
@@ -563,17 +563,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -671,11 +671,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "がめつい商人",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "まだまだビジネスチャンスが明石を待ってるにゃー！",
@@ -700,8 +700,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "明石につながれた縄を強く引き締めた。",
@@ -716,9 +716,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "指揮官はこれからどうするの？",
 			typewriter = {
@@ -747,9 +747,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "指揮官が町長か……ここはきっと伝説の町になるわね！",
 			typewriter = {
@@ -776,9 +776,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "指揮官？",
 			typewriter = {
@@ -800,8 +800,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "町の向こうを眺めると、寂れた町は太陽の光に照らされ、活気を取り戻したように見えた。",
@@ -869,8 +869,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "インディアナから手綱を受け取り、慣れた身のこなしで愛馬に飛び乗った。",
@@ -880,8 +880,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "軽く脚で馬の腹を押し歩き出させる。",
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "……後ろにある町の姿は徐々に遠ざかっていき、目の前には未知の旅路がどこまで続いていく。",
@@ -902,8 +902,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "ああ。それでも――構わないさ。",
@@ -922,9 +922,9 @@ return {
 			}
 		},
 		{
-			spacing = 35,
 			mode = 6,
 			time = 15,
+			spacing = 35,
 			bgName = "star_level_bg_178",
 			layout = {
 				{
@@ -1155,17 +1155,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

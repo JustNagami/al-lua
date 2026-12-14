@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			actorName = "テスター",
 			side = 2,
-			say = "東煌艦隊、あなたたちはやりすぎよ",
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
+			actor = 900011,
+			actorName = "テスター",
+			hidePaintObj = true,
+			say = "東煌艦隊、あなたたちはやりすぎよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,12 +73,12 @@ return {
 			}
 		},
 		{
-			actor = 501030,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "白昼堂々よくもそんな妄想を語れるねー",
 			typewriter = {
 				speed = 0.05,
@@ -86,8 +86,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -109,12 +109,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだそうだ！",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -159,13 +159,13 @@ return {
 			}
 		},
 		{
-			actor = 501010,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戦うならかかってきなさい！大人しく捕虜になってくれたら命だけは助けてあげます！",
 			typewriter = {
 				speed = 0.05,
@@ -186,13 +186,13 @@ return {
 			}
 		},
 		{
-			actor = 502090,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 502090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、ここで沈んでもらうわよ！",
 			typewriter = {
 				speed = 0.05,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "NA海域・中央エリア周辺海域",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "暗雲が立ち込め、波が荒れ狂い、砲火の轟音の中、空と海の距離が縮まったかのように感じた。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "時間の経過とともに、特異点の力が徐々に高まり、NA海域中央艦隊が敵から受けている圧力も強まっていた。",
@@ -58,10 +58,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵の大群が出てくるようになったわね。アビータも手数が足りなくなったのかしら",
 			typewriter = {
 				speed = 0.05,
@@ -72,10 +72,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもアビータたちが敵と戦っているおかげで、こっちが対処する敵の数も減りましたし…",
 			typewriter = {
 				speed = 0.05,
@@ -122,29 +122,29 @@ return {
 			}
 		},
 		{
-			actor = 105170,
-			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 105170,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "警戒レベルを上げるわ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -168,10 +168,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 205050,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "心配するな。陛下の名にかけて、一匹たりとも通さない！",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "東と南も大丈夫さ！",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鉄血は本作戦に全力で協力しているわ",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "サディア帝国はほぼ全戦力を出してきたとは……",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふん。まずは指揮の手腕を拝見させてもらおうか",
 			typewriter = {
 				speed = 0.05,
@@ -278,10 +278,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "聞こえはいいが、万が一指揮のミスで戦局が悪化した時は、アイリスは勝手に動くからな",
 			typewriter = {
 				speed = 0.05,
@@ -292,10 +292,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鉄血もだ。作戦目標の達成は最優先よ。そのためなら損害も厭わない",
 			typewriter = {
 				speed = 0.05,
@@ -348,8 +348,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -361,10 +361,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫大丈夫！忘れたりはしないって！",
 			typewriter = {
 				speed = 0.05,
@@ -374,28 +374,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "star_level_bg_504",
 			actor = 9707010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "…………はっ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -406,10 +406,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "飛龍、どうかした？さっきの配置になにか問題でもあった？",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "識別シグナルに反応あり……「余燼」の仲間だ！",
 			typewriter = {
 				speed = 0.05,

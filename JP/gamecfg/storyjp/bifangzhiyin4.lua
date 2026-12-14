@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「広大にして果てしない」――この空間に対しての唯一の印象である。",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "空も、陸もなく、海すらない純粋な空間。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "現実とも夢ともつかぬ世界。",
@@ -71,10 +71,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……寂しく、騒がしく",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "そうかもしれませんし、そうではないかもしれません",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "「私」は虚無より生まれ、虚無をもたらし、そして「虚無」に還るもの",
 			typewriter = {
 				speed = 0.05,
@@ -139,10 +139,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "彼方からの旅人たちよ、どうか見届けてください",
 			typewriter = {
 				speed = 0.05,
@@ -163,28 +163,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-arbitrator-type1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "？？？·？？？",
-			bgm = "battle-arbitrator-type1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,28 +325,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuiluo_2",
+			bgm = "battle-ashes-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "？？？・「余燼」の臨時拠点",
-			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -414,10 +414,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9706020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "シャルンホルストと「フリードリヒ・デア・グローセ」が新しい拠点の建設をし終えるまで撒けないと思ってましたわ",
 			painting = {
 				alpha = 0.3,

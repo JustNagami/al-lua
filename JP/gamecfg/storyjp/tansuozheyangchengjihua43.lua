@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "静かな本屋には、忙しく働いている姿があった。",
 			bgm = "qe-ova-3",
+			say = "静かな本屋には、忙しく働いている姿があった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "ローラーにとって本屋は静かで温かく、馴染み深い本に囲まれた日常があるため、本屋の店員になることを選んだ。",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg12",
 			mode = 1,
+			bgName = "bg_project_explorer_cg12",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			say = "ローラーはつま先立ちになり、必死に本を一番上の棚の空きスペースに押し込もうとしている。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			say = "そう言ってローラーは突然近づき、ぎゅっと自分を抱きしめてきた。",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

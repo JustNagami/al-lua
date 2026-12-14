@@ -6,15 +6,15 @@ local var_0_1 = {
 }
 
 var_0_0.TabIndex = {
-	Duty = 3,
+	Adjustment = 4,
 	Commander = 2,
 	Formation = 1,
-	Adjustment = 4
+	Duty = 3
 }
 
 local var_0_2 = {
-	SELECT = 1,
-	EDIT = 2
+	EDIT = 2,
+	SELECT = 1
 }
 local var_0_3 = {
 	NORMAL = 1,

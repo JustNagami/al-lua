@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 重巡护盾",
 	time = 0,
-	color = "yellow",
+	name = "2024鲁梅活动 重巡护盾",
+	init_effect = "",
+	id = 201189,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201189,
+	color = "yellow",
 	icon = 201189,
 	last_effect = "",
 	effect_list = {
@@ -18,9 +18,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield05",
 				count = 2,
+				do_when_hit = "intercept",
 				bulletType = 3,
 				cld_list = {
 					{
@@ -52,9 +52,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield05",
 				count = 2,
+				do_when_hit = "intercept",
 				bulletType = 3,
 				cld_list = {
 					{

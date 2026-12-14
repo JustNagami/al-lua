@@ -139,8 +139,8 @@ function SendCmdCommand.execute(arg_4_0, arg_4_1)
 			ys.Battle.BattleState.GenerateVertifyData()
 
 			local var_6_0 = {
-				mainFleetId = 1,
 				token = 99,
+				mainFleetId = 1,
 				prefabFleet = {},
 				stageId = tonumber(var_4_5),
 				system = SYSTEM_TEST,

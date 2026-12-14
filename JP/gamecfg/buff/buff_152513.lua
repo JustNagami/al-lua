@@ -17,9 +17,9 @@ return {
 			},
 			arg_list = {
 				buff_id = 152514,
-				hpLowerBound = 0.3,
+				hpSigned = 1,
 				target = "TargetSelf",
-				hpSigned = 1
+				hpLowerBound = 0.3
 			}
 		}
 	},
@@ -36,12 +36,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152513,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152513,
+	color = "red",
 	icon = 152510,
 	last_effect = ""
 }

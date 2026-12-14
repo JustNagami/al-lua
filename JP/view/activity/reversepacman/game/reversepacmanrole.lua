@@ -9,8 +9,8 @@ var_0_0.MOVE_TYPE = {
 }
 var_0_0.SPEED_STATE = {
 	SLOW_DOWN = "slowDown",
-	STATIC = "static",
 	NORMAL = "normal",
+	STATIC = "static",
 	SPEED_UP = "speedUp"
 }
 

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "コンパイラーが立てた計画は予想以上にシンプルだった。",
-			bgm = "story-antix-past",
 			location = {
 				"ロイヤル・ブリストル湾",
 				3
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "2時間で全力で準備した後、最短ルートで敵を突破してLD港へ向かう――",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "そして、予想外と言うべきか案の定と言うべきか、外なる獣の大軍と膠着状態に陥った。",
@@ -62,10 +62,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おい建築屋！いっぱい戦ったのになんで全然前に進めてないんだ！",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうなってんだー！？",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だからって、なんでこの場で砲台なんて建て始めてんだよ！",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああもう……遅すぎ！遅すぎる！",
 			typewriter = {
 				speed = 0.05,
@@ -167,8 +167,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -180,10 +180,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この速度じゃ、一体いつになったら着けるんだ！",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……それじゃ前と一緒じゃないか！！！",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……！！！！！！！",
 			typewriter = {
 				speed = 0.05,

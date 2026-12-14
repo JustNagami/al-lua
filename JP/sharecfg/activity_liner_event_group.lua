@@ -13,8 +13,8 @@ pg.base.activity_liner_event_group = {}
 
 ;(function()
 	pg.base.activity_liner_event_group[1] = {
-		id = 1,
 		title = "謎の紙切れ",
+		id = 1,
 		ids = {
 			1,
 			2,
@@ -32,8 +32,8 @@ pg.base.activity_liner_event_group = {}
 		}
 	}
 	pg.base.activity_liner_event_group[2] = {
-		id = 2,
 		title = "食べ物神隠し事件",
+		id = 2,
 		ids = {
 			4,
 			5,
@@ -51,8 +51,8 @@ pg.base.activity_liner_event_group = {}
 		}
 	}
 	pg.base.activity_liner_event_group[3] = {
-		id = 3,
 		title = "客室エリアの幽霊",
+		id = 3,
 		ids = {
 			7,
 			8,
@@ -70,8 +70,8 @@ pg.base.activity_liner_event_group = {}
 		}
 	}
 	pg.base.activity_liner_event_group[4] = {
-		id = 4,
 		title = "クルーズナイト",
+		id = 4,
 		ids = {
 			10,
 			11,

@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
-			say = "午前1時頃。ソーン・シティ外縁の海沿いにザイドリッツと落ち合うべくやって来た。",
 			bgm = "story-nonightcity",
+			say = "午前1時頃。ソーン・シティ外縁の海沿いにザイドリッツと落ち合うべくやって来た。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			say = "ザイドリッツはワンダラーのリスト内の最後の一人、アンタイ・インフォメーション・チームのエージェントだ。",
 			typewriter = {
@@ -61,29 +61,29 @@ return {
 			}
 		},
 		{
-			actor = 404034,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "影から一歩踏み出し、待ち合わせ地点に停められた大型バイクと、その傍らにいるザイドリッツに姿を晒してみせた。",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 404034,
+			nameColor = "#A9F548FF",
+			say = "影から一歩踏み出し、待ち合わせ地点に停められた大型バイクと、その傍らにいるザイドリッツに姿を晒してみせた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			bgName = "star_level_bg_137",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "彼女はバイクに背を預け、右手で拳銃を気だるげに弄んでいた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -120,11 +120,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ひとえに上官殿の鋭き刃となるため",
 			typewriter = {
 				speed = 0.05,
@@ -147,11 +147,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "一瞬表情を緩めたものの、すぐに鋭い警戒の色が戻ったザイドリッツ。銃口は向けられていないものの、威圧感は十分だった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -174,11 +174,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――随分と厳しいんだな",
 			typewriter = {
 				speed = 0.05,
@@ -215,11 +215,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――それで、ザイドリッツも自分を捕まえに来たのか？",
 			typewriter = {
 				speed = 0.05,
@@ -230,11 +230,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "彼女は対峙をやめ、拳銃を太もものホルスターに収めると、再びバイクに身を預けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――いや、バグというよりシステムが何者かに乗っ取られ、信頼できないものとなった",
 			typewriter = {
 				speed = 0.05,
@@ -300,18 +300,18 @@ return {
 					flag = 1,
 					content = "ザイドリッツを仲間に誘う",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 4,
 						flagValue = 1,
-						flagIndex = 4
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "仲間に誘わない",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 4,
 						flagValue = 0,
-						flagIndex = 4
+						flagID = 1
 					}
 				}
 			}
@@ -320,12 +320,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――聞いてくれ、ザイドリッツの力が必要だ。システムが設定した部下としてではなく、信頼できる「仲間」としてだ",
 			typewriter = {
 				speed = 0.05,
@@ -364,9 +364,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "ですが、先に計画を聞いてもよろしいでしょうか？例えば……",
 			typewriter = {
@@ -393,9 +393,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "上官殿！早くバイクに乗って！ここから離れましょう！",
 			typewriter = {
@@ -407,12 +407,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――今すぐ答えを出す必要はない。沈黙を貫き身を守ること。それが今、ザイドリッツにとってのベストだ",
 			typewriter = {
 				speed = 0.05,

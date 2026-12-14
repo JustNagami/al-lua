@@ -27,8 +27,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				countType = 152582,
+				target = "TargetSelf",
 				skill_id_list = {
 					152580,
 					152583
@@ -75,8 +75,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -124,8 +124,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -173,8 +173,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -222,8 +222,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -271,8 +271,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -320,8 +320,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -369,8 +369,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -418,8 +418,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -467,8 +467,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -516,8 +516,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					countType = 152582,
+					target = "TargetSelf",
 					skill_id_list = {
 						152580,
 						152583
@@ -536,14 +536,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 152584,
 	picture = "",
 	desc = "提高10%*2",
 	stack = 1,
-	id = 152584,
+	color = "blue",
 	icon = 152580,
 	last_effect = ""
 }

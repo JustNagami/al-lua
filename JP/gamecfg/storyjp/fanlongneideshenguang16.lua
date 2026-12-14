@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "撒丁教国·大教堂",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「トレント」と「ボルツァーノ」の奇襲を退けたあと、一行は無事ローマに到着した。",
-			bgm = "battle-shenguang-freely",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "大聖堂へ戻るやいなや、マルコ・ポーロたちは山のように積み上げられ、今なお分刻みで増え続けている報告書を受け取った。",
@@ -284,11 +284,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふむ⋯⋯目的は明らかね。「神光の織網」よ",
@@ -352,11 +352,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（侵蝕⋯⋯転化⋯⋯META化の力って破壊だけじゃないの？）",
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（ん？変ね。「アンドレア」たちは確か「神の籠檻からの開放」云々と言っていた⋯⋯つまり狙いはセイレーンの支配からの脱却のはず）",
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "カルドゥッチ、結節点がここまで破壊されたら、「神光の織網」はもう使いものにならないんじゃない？",
@@ -596,11 +596,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あ。⋯⋯わかった！「枷を破壊しよう」としてるのに「神光の織網」を破壊せず手中に収めようとしている理由が！",
@@ -682,11 +682,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "各地の「神光の基底」を掌握・転化してるのは、なにも「神光の織網」を永続的に支配するためじゃない",
@@ -711,11 +711,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "多く転化できれば、それだけこの計画の成功率は上がるわ",
@@ -768,11 +768,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私たちに長期戦になると勘違いさせて、ローマに閉じ込めて一網打尽にしようとしているのよ！",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯「最終審判の儀式」って？",
@@ -853,24 +853,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "battle-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "資料を簡単に見て、必要な準備を終えたマルコ・ポーロとラファエロは、大聖堂の地下にある隠し通路を辿り、儀式を行う場所へ向かった。",
-			bgm = "battle-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -886,8 +886,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "「最終審判の儀式」――先日マルコ・ポーロが開いた「神の武器庫9号」で発見された儀式の手法であり、手順の発見と同時にそれを行うための空間も開放されたという。",
@@ -897,8 +897,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "この儀式は法聖が一人で行う儀式とされており、マルコ・ポーロ単独で赴くことが定められていた。",
@@ -908,8 +908,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "ところがマルコ・ポーロに何らかの意図があったのか、混乱に乗じてラファエロも連れてきた。",
@@ -919,8 +919,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "しばらく通路を進んでいると、「神の武器庫」と同じような雰囲気の大広間に辿り着いた。",
@@ -945,11 +945,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ええ。君はここで待ってなさい。ちょっと様子を見てくるわ",
@@ -959,27 +959,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "マルコ・ポーロは大広間の中央まで歩み寄り、聖なる光を放っている巨大な彫像を見上げた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -987,11 +987,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "見た目はなかなか仰々しいけど⋯⋯まぁ⋯⋯",
@@ -1001,8 +1001,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "視線を戻すと、そこには明らかにセイレーンの様式を思わせる、黒い金属板に青い紋様が浮かび上がっている制御装置が目に入った。",
@@ -1027,8 +1027,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "「最終審判の儀式」では、まず選ばれし艦船の法聖が神の残した最終審判装置と直接コミュニケーションを取り、その試練を乗り越える。",
@@ -1038,8 +1038,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "試練を乗り越えることができれば、「最終審判装置」が各地に眠っている神の軍団を目覚めさせ、教国のすべての敵を一掃し、神の威光を永遠のものとする――",
@@ -1049,11 +1049,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はいはい。一体何をさせるつもりなのか⋯⋯確かめてやろうじゃない",
@@ -1063,8 +1063,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "マルコ・ポーロが「最終審判装置」の制御装置に両手を置いた瞬間、視界が一変した――",
@@ -1074,23 +1074,23 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_shenguang_2",
-			asideType = 4,
 			bgm = "story-shenguang-holy",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1134,28 +1134,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "battle-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しばらくした後、マルコ・ポーロは意識を取り戻した。",
-			bgm = "battle-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1163,11 +1163,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯「7日目、神の輝きの元にて永久とならん」か",
@@ -1192,11 +1192,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "支配から逃れる必勝の作戦をあえて提示して聖座を危機に陥れ、そして追い詰められた法聖の手を借りて自分たちの目的を達成する――",
@@ -1221,11 +1221,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふふん、儀式によって集まった力を無駄にするのは惜しい⋯⋯",
@@ -1250,28 +1250,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "作戦を決め、マルコ・ポーロはラファエロの元へと引き返した。",
-			bgm = "theme-marcopolo",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1294,11 +1294,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もちろんよ。しかし私にもっといい案があるわ",
@@ -1353,11 +1353,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "じゃあ、もし仮に「アンドレア」が君にお金で絵の依頼をしたとして、君は描く？描かない？",
@@ -1427,27 +1427,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "マルコ・ポーロがありったけの説明力を振り絞り、説明図まで描いてやっと、ラファエロは描くべきもののイメージをつかめた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1530,11 +1530,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "法聖のほうが儀式と「神」のことに詳しくて当然よね？",
@@ -1544,11 +1544,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そりゃそうでしょ？だって法聖だもん",

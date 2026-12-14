@@ -6,9 +6,9 @@ return {
 				"onChargeWeaponReady"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				minTargetNumber = 1,
 				skill_id = 106431,
-				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -24,9 +24,9 @@ return {
 				"onAirAssistReady"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				minTargetNumber = 1,
 				skill_id = 106431,
-				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -47,14 +47,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 106431,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106431,
+	color = "red",
 	icon = 106430,
 	last_effect = ""
 }

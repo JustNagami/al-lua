@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"タカオ・スタディー\n\n<size=45>五 予想外</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
-			say = "日曜日、約束通り高雄の部屋を訪れた。",
 			bgm = "story-richang-5",
+			say = "日曜日、約束通り高雄の部屋を訪れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "ドアを開けた途端に、料理の香ばしい匂いが伝わってきた――",
@@ -40,10 +40,10 @@ return {
 			portrait = 303110,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			actorName = "高雄",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "高雄",
+			hidePaintObj = true,
 			say = "指揮官殿、楽にしていてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -60,10 +60,10 @@ return {
 			portrait = 303110,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			actorName = "高雄",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "高雄",
+			hidePaintObj = true,
 			say = "うむ。「調和と均衡の美を見極める」ことについて、また体得できた気がする",
 			typewriter = {
 				speed = 0.05,
@@ -73,28 +73,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_109",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官殿、お茶を",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,10 +105,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今回の修行は拙者にとってかなり勉強になった",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "食材選びから諸々の準備、調理法の研究まで…",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こ、こほん……",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "例えば……塩と砂糖は全く性質の異なる調味料だ",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "甘味を仕上げる際に適量の塩を加えれば、甘みをより際立たせることもある",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "料理にはこうした「調和と均衡」の道理が含まれるのではなかろうか",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして刀とて同じ、斬るも受け流すも、攻めも守りも、一つ一つの型、そして呼吸――",
 			typewriter = {
 				speed = 0.05,
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "いつの間にか、話題は料理から高雄が得意とする剣術へと移っていた。",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "もくもくと立ち込める煙の中、高雄が語る心得は一段と禅の風情が感じられ――",
@@ -321,10 +321,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ……し、しまった！",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官殿、しばしお待ちを！今すぐ厨房に―！",
 			typewriter = {
 				speed = 0.05,
@@ -358,28 +358,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_606",
+			bgm = "story-richang-9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しばらくして――",
-			bgm = "story-richang-9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -403,10 +403,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "とんでもない失敗をやらかした……",
 			typewriter = {
 				speed = 0.05,
@@ -429,10 +429,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くっ…やはり拙者の腕では、無理があったか…",
 			typewriter = {
 				speed = 0.05,
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "高雄は気恥ずかしそうに小声でつぶやいた。",
@@ -469,10 +469,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すまない。己を弁えず、高望みしたせいで失敗してしまった……",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのようなことはさせぬ！",
 			typewriter = {
 				speed = 0.05,
@@ -576,10 +576,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感謝する、指揮官殿。それではよろしく頼む！",
 			typewriter = {
 				speed = 0.05,

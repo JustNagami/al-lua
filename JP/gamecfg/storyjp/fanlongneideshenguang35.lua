@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
-			say = "果てしない星の海で、長きにわたる追撃戦がようやく終わりを告げようとした。",
 			bgm = "story-startravel",
+			say = "果てしない星の海で、長きにわたる追撃戦がようやく終わりを告げようとした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,11 +32,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -130,11 +130,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -228,11 +228,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "アビータ「デビル」のスペアボディが砲火の中でばらばらになり、戦いはようやく終わった。",
 			typewriter = {
@@ -287,17 +287,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -597,28 +597,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_589",
-			actor = 9702030,
 			dir = 1,
+			bgName = "star_level_bg_589",
+			bgm = "theme-themagiciani",
+			actor = 9702030,
 			nameColor = "#FFC960",
 			say = "⋯⋯陛下、それより、どうも周りの様子がおかしいです",
-			bgm = "theme-themagiciani",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

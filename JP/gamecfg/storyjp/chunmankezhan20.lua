@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "story-kezhan-china",
-			side = 2,
 			bgName = "star_level_bg_520",
-			dir = 1,
+			side = 2,
 			fontsize = 60,
+			dir = 1,
+			bgm = "story-kezhan-china",
 			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,12 +36,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "完全に分かった！長風と鞍山姉さんが最後に姿を現したのはきっとここだよ！",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？何もないところで突然消えるのは……さすがに無理があるのでは……？",
 			typewriter = {
 				speed = 0.05,
@@ -81,12 +81,12 @@ return {
 			}
 		},
 		{
-			actor = 501090,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幽霊のしわざだったりして！二人がここに来たとき、音もたてずに背後から近づいて……わぁぁ——！！",
 			typewriter = {
 				speed = 0.05,
@@ -94,8 +94,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -107,10 +107,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわぁぁ！ゆゆゆ幽霊とか無理です…！助けてえええ……",
 			typewriter = {
 				speed = 0.05,
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "事の発端は数時間前に遡る。",
@@ -134,29 +134,29 @@ return {
 			}
 		},
 		{
-			actor = 501080,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 501080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんな、この石組みを覚えてくださいね。今回はこの辺りでスケッチをしますから、6時にはここに集合してください",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -181,12 +181,12 @@ return {
 			}
 		},
 		{
-			actor = 501019,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "撫——順——！",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう、遊ぶことばっかり…ここに来たのは写生の宿題をやるためですからね？夜にはしっかりチェックしますから！",
 			typewriter = {
 				speed = 0.05,
@@ -239,27 +239,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "午後5:50",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -283,10 +283,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え！？あたしだって危ないのに——こんなわけのわからない落書きを提出したら、きっと長風姉さんにひどく説教されちゃう……",
 			typewriter = {
 				speed = 0.05,
@@ -320,12 +320,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え！？その絵って……だるまさんがころんだを遊んでた時の私と伏波？！",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -346,10 +346,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "待って……そんなのを鞍山と長風姉さんに知られたら……",
 			typewriter = {
 				speed = 0.05,
@@ -360,11 +360,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_520",
-			actor = 501090,
-			dir = 1,
-			actorName = "伏波＆撫順",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 501090,
+			actorName = "伏波＆撫順",
 			hidePaintObj = true,
 			say = "絶対に説教されるよ！？",
 			typewriter = {
@@ -375,8 +375,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 501020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -390,8 +390,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			dir = 1,
@@ -406,11 +406,11 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_520",
-			actor = 501090,
-			dir = 1,
-			actorName = "伏波＆撫順",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 501090,
+			actorName = "伏波＆撫順",
 			hidePaintObj = true,
 			say = "うわぁぁ——！？ごめんなさい——",
 			typewriter = {
@@ -421,8 +421,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 501020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -488,29 +488,29 @@ return {
 			}
 		},
 		{
-			actor = 501041,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 501041,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "な、何か見つかりました？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -521,10 +521,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここの地面だけきれいだから、きっと二人が座ってたところだと思う……",
 			typewriter = {
 				speed = 0.05,
@@ -548,10 +548,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "二人はバケモノにさらわれたの！？は、早く戻って支配人の助けを呼ぼうよ！",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ……い、いくらなんでも、バケモノなんて出るわけ……",
 			typewriter = {
 				speed = 0.05,
@@ -576,10 +576,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだよー。戦った痕跡もないし、足跡も乱れてないし、バケモノに連れ去られたようには見えないね～",
 			typewriter = {
 				speed = 0.05,
@@ -587,8 +587,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "議論が白熱していく中で、長春がふと異変に気づいた。",
@@ -601,10 +601,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんな、あの舞ってる葉っぱを見て……時々、一瞬固まったりしてません？",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "というか……葉っぱがどれも同じ場所に向かって飛んでない……？",
 			typewriter = {
 				speed = 0.05,
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "空中に舞う木の葉が一瞬にして不自然に静止するや否や、葉と葉の間から強烈な白い閃光が放たれた。",
@@ -650,11 +650,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			actorName = "みんな",
+			hidePaintObj = true,
 			say = "うわぁぁぁ——幽霊が出た——！！",
 			typewriter = {
 				speed = 0.05,
@@ -673,12 +673,12 @@ return {
 			}
 		},
 		{
-			actor = 501019,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "撫——順——！",
 			typewriter = {
 				speed = 0.05,
@@ -697,12 +697,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わぁ！？幽霊が鞍山姉さんの姿に化けた！？",
 			typewriter = {
 				speed = 0.05,
@@ -710,8 +710,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -733,27 +733,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "長風と鞍山はサーバーの不安定が原因で、一時的に接続が切れたためにその場から消えたのだという。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -761,8 +761,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "その説明を受け、みんなはここがゲームの世界だということを思い出した。それに伴う形で伏波と撫順はアイデアが浮かび、すぐに宿題を完成させた。",
@@ -772,8 +772,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "めでたし、めでたし。",

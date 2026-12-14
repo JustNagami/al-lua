@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "朝の日差しがカーテン越しに差す中、ローラーは朝食を摂っていた。",
+			bgName = "bg_project_explorer_room3",
 			bgm = "qe-ova-2",
+			say = "朝の日差しがカーテン越しに差す中、ローラーは朝食を摂っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "そんな中、ふと気づいたことがあった。ローラーのシャツの袖が短く、スカートの裾も膝上でぴっちりとしているように見えた。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "ローラーはなんだか楽しそうな表情でうなずいた。",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg30",
 			mode = 1,
+			bgName = "bg_project_explorer_cg30",
 			sequence = {
 				{
 					"",
@@ -86,17 +86,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "洋服店の店内には様々な服が整然と並んでいた。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "そう言いながら彼女は服を抱えて試着室に入り、出てきた時にはオフショルダーのTシャツとショートパンツに着替えていた。",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "ローラーはウエストラインを強調するような、ショート丈のクルーネックのTシャツを手に取った。",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			say = "ローラーは目をパチパチさせると、突然笑い出した。",
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg30",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -321,27 +321,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "最終的にはお互いが一歩ずつ譲り、折衷案を見つけることができた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -349,14 +349,14 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
-			actorName = "ローラー",
 			side = 2,
-			say = "これなら……確かにオシャレで「安全」ですね〜",
+			bgName = "star_level_bg_171",
 			tbActor = true,
+			actor = 3200,
+			actorName = "ローラー",
+			hidePaintObj = true,
+			say = "これなら……確かにオシャレで「安全」ですね〜",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "骏河2",
 	init_effect = "",
+	id = 12810,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 12810,
+	color = "red",
 	icon = 12810,
 	last_effect = ""
 }

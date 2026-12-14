@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-commander-ally",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
+			bgm = "theme-commander-ally",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "――――",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "ハイエロファントたちが攻撃する中、ついに待ちに待った好機が訪れた。",
 			typewriter = {
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "へぇ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "ボノム・リシャールの笑顔が目の前に迫った。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "ミスDの助けを借りて、リシャールの手からデータディスクを奪い、すぐさま列車に戻った。",
 			typewriter = {
@@ -260,12 +260,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			nameColor = "#BDBDBD",
 			dir = 1,
 			actorScale = 0.6,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "油断したねぇ～！",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -296,8 +296,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.4,
 					dur = 0.1,
 					number = 3
@@ -313,8 +313,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.8,
 					dur = 0.1,
 					number = 3
@@ -322,9 +322,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
+			side = 2,
 			say = "黒い竜巻が突然その形を変え、まるで圧縮された槍のように列車へと向かって来た。",
 			typewriter = {
 				speed = 0.05,
@@ -341,8 +341,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			actor = 900352,
 			dir = 1,
+			actor = 900352,
 			nameColor = "#FFC960",
 			say = "発進準備——撤収よ！",
 			typewriter = {
@@ -370,8 +370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "金色の光に覆われる中で、クイーンズライト号はリシャールとその悪意に満ちた罠を後にした。",
 			typewriter = {
@@ -379,17 +379,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "車窓の外の空間が瞬く間に無限の虚無へと変わり、乗員全員に安全が訪れた。",
 			typewriter = {

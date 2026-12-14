@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_308",
 			factiontag = "監督＆脚本＆プロデューサー",
 			dir = 1,
+			bgName = "star_level_bg_308",
 			bgm = "story-hospital-light",
 			actor = 403170,
 			nameColor = "#A9F548FF",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -119,10 +119,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うんうん！一番印象に残ってるのはサメが突然飛び出してきたとこ！あれはめちゃくちゃ驚いた！",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ、そうよねっ…後半のゾンビや宇宙人との追いかけっこも、完全に想定外で……",
 			typewriter = {
 				speed = 0.05,
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "監督＆脚本＆プロデューサー",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ひらめいた……！今のは全部続編の『白夜クルーズ』に入れてやる！キーヒヒヒ♪",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "テクニカル監督",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官が主役の『怪談実録：白夜ヴィラから脱出せよ！』は予約開始の時点で大好評。おかげさまで収益が上々よ",
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "監督＆脚本＆プロデューサー",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本当は脚本だって、もう書き上げてあるんだから",
@@ -349,12 +349,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

@@ -8,12 +8,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_149",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "bar-soft",
+			hideRecordIco = true,
 			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "夕方、散歩しようと海岸沿いにやってくると、見覚えのある銀灰色のスポーツカーがちょうど目に入った。",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,14 +61,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "風に乱された髪を手で整えたルメイ。シルク生地の衣装が彼女の体のラインに際立たせ、夕暮れの光にゴージャスな艶を纏わせている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -107,10 +107,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――よく似合ってるよ",
 			typewriter = {
 				speed = 0.05,
@@ -131,14 +131,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "誘いに応じ、反対側に回ってドアを開けてルメイの車に乗り込んだ。車内には冷ややかな香水と、潮風が入り混じった匂いが漂っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,14 +171,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "ルメイは身を傾けハンドルに腕を載せた。その眼差しは静かに澄んでいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,10 +189,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――つまり、そのコントリビューターを引き受けてくれるってことか？",
 			typewriter = {
 				speed = 0.05,
@@ -213,14 +213,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "彼女は一拍置くと、不意に身を寄せ、こちらの顔をじっと覗き込んできた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -245,10 +245,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そう見えるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -269,14 +269,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "ルメイは一度身を引き、後部座席からファイルを取り出した。だが、すぐこちらに渡してくることなく、席の脇に置いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -300,10 +300,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――気を緩める？",
 			typewriter = {
 				speed = 0.05,
@@ -324,14 +324,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "そう言いながらルメイは手を伸ばし、指先で眉間を軽くなぞった。手つきは優しく、まるで見えない皺を撫でて消そうとしているかのようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "引っ込めようとした彼女の手を握りしめると、その指先が一瞬、わずかに震えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -379,14 +379,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "そんなルメイの問いにあえて答えず、むしろ彼女に近づき、指を彼女の頬に添えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,10 +411,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――気を緩めてくれるんじゃなかったの？",
 			typewriter = {
 				speed = 0.05,
@@ -485,10 +485,10 @@ return {
 			bgName = "star_level_bg_149",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――嫌だった？",
 			typewriter = {
 				speed = 0.05,

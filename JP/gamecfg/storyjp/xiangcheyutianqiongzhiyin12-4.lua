@@ -8,8 +8,8 @@ return {
 			bgName = "star_level_bg_596",
 			soundeffect = "event:/battle/boom2",
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -66,19 +66,19 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			bgm = "story-commander-up",
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……えっ！？",
-			bgm = "story-commander-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "「エセックス」は空間の安定性を損なう攻撃方法で、侵食天象の存在条件構造を強引に瓦解させた。",
 			typewriter = {
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "目の前の脅威は瞬く間に消え去ったが、一行は更なる危機に巻き込まれた。",
 			typewriter = {
@@ -160,9 +160,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
+			side = 2,
 			say = "「エンタープライズ」の艤装は、内部に格納されている無数の装置と何らかの方法で接続されているようだった。",
 			typewriter = {
 				speed = 0.05,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "彼女が何かの装置を起動すると、エリア全体の空間異常が次第に収束し始めた。",
 			typewriter = {

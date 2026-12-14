@@ -1,12 +1,12 @@
 return {
-	time = 20,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 151514,
+	time = 20,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151514,
+	color = "blue",
 	icon = 151510,
 	last_effect = "",
 	blink = {
@@ -24,8 +24,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "igniteReduce",
-				number = 10000
+				number = 10000,
+				attr = "igniteReduce"
 			}
 		}
 	}

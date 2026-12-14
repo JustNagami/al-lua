@@ -15,8 +15,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 500
+					number = 500,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -25,8 +25,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 500
+					number = 500,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.045
+					number = -0.045,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -46,9 +46,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 610
+					number = 610,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -71,8 +71,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 610
+					number = 610,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -82,8 +82,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.52
+					number = -0.52,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -92,9 +92,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -107,8 +107,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 720
+					number = 720,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -117,8 +117,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 720
+					number = 720,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -128,8 +128,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -138,9 +138,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -153,8 +153,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 830
+					number = 830,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -163,8 +163,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 830
+					number = 830,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -174,8 +174,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.07
+					number = -0.07,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -184,9 +184,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -199,8 +199,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 940
+					number = 940,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -209,8 +209,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 940
+					number = 940,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -220,8 +220,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.077
+					number = -0.077,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -230,9 +230,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -245,8 +245,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1050
+					number = 1050,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -255,8 +255,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1050
+					number = 1050,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -266,8 +266,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.085
+					number = -0.085,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -276,9 +276,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -291,8 +291,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1160
+					number = 1160,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -301,8 +301,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1160
+					number = 1160,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -312,8 +312,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.095
+					number = -0.095,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -322,9 +322,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -337,8 +337,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1270
+					number = 1270,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -347,8 +347,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1270
+					number = 1270,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -358,8 +358,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.102
+					number = -0.102,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -368,9 +368,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -383,8 +383,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1380
+					number = 1380,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -393,8 +393,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1380
+					number = 1380,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -404,8 +404,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.11
+					number = -0.11,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -414,9 +414,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
@@ -429,8 +429,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1500
+					number = 1500,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -439,8 +439,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1500
+					number = 1500,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -450,8 +450,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.12
+					number = -0.12,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -460,16 +460,16 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					target = "TargetSelf",
 					time = 15,
-					skill_id = 19804,
-					target = "TargetSelf"
+					skill_id = 19804
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "自身命中上升",
 	stack = 1,

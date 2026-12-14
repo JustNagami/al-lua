@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "鸢尾教国·首都",
@@ -25,28 +25,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_541",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あれから数日が過ぎ、自分の生活もすっかり日常へと戻っていた。",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "「ヘレナ」に「ハイエロファント」の状況を知らせると、いくつかテストをしたいと言ってくれたが、その後まだ連絡がない。",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "世界各地に残るセイレーン施設に対する作戦も、着々と準備が進んでいる。",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "進捗が一番いいのはNA海域の掃討計画で、コンパイラーの「主機」を破壊した区域だからか、作戦が一番立てやすいようだ。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "ロイヤル、アイリス、鉄血、北方連合が共同で行う作戦が決まった――",
@@ -98,12 +98,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
-			say = "（コンコン）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "（コンコン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -113,10 +113,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、ビスマルクから招待状が届いたわ。明日のレセプションに参加してほしいそうで",
 			typewriter = {
 				speed = 0.05,
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "招待状を受け取ると、風車とチューリップを組み合わせた紋章が目を引いた。",
@@ -255,10 +255,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっ！？わかったわ！",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "⋯⋯そうなりそうね",
 			typewriter = {
 				speed = 0.05,

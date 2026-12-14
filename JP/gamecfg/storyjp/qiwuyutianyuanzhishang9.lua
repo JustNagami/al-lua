@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_490",
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "美しい風景が混ざりあった世界を出たあと、空っぽな雲海へやってきた。",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "次は自分が体験する番だ。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "幻夢石を受け取り、額にそっと当てた。",
@@ -58,28 +58,28 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			stopbgm = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "世界が一瞬で変化した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = true,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -87,28 +87,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "story-island-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "温かい日差しの中、自分は船に乗り、凪の海の上をのらりくらりとしている。",
-			bgm = "story-island-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = true,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -145,10 +145,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻夢石が一度に創り出せる空間には限りがありますから、海というより、海の一角を切り出した景色といったところでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様にとって、日常は印象深い場所なのですね",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻夢石に触れる前はどんな想像をしていましたか？ただの海ではないのでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "平和……",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "平和、ですか……",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻夢石は不思議なものですわ。抽象的な概念でも、きちんときれいな景色を創り出せますから",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻夢石はこれ以上の驚きを見せてくれますよ",
 			typewriter = {
 				speed = 0.05,
@@ -361,10 +361,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう一度試してみます？",
 			typewriter = {
 				speed = 0.05,

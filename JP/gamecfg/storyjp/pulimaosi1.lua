@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "母港・執務室",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-sooth",
+			say = "母港・執務室",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "午後の陽射しが大きな窓から静かに差し込み、書類の積まれたデスクを柔らかく照らしている。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "最後の書類を片付け、ペンを置いて小さく息をついたものの、無意識のうちにこわばった眉間を指で押さえていた。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "少し休もうとしたその時、視線を感じた。いつの間にかプリマスがデスクの前に立ち、じっとこちらを見つめていた。",
@@ -80,10 +80,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "失礼ながら……指揮官さまは最近ずっと眉をひそめているように見えるのですが、お仕事で何かありましたか？",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうでしたか……",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも……やはり気になります。指揮官さまは皆が楽しく過ごせるようにと、こうして身を粉にしてくださっているのですから",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですから、プリマスは……指揮官さまにも、いつもお喜びになっていてほしいのです",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だめですよ～。もう気づいてしまったのですから、このまま見て見ぬふりなんてできません",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さまのお気持ちの変化にすら寄り添えないようでは……お支えする存在として、あまりにも不甲斐ないではありませんか",
 			typewriter = {
 				speed = 0.05,
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "プリマスはそっと目を伏せ、何かを真剣に考えている様子だった。",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "しばらくして顔を上げると、その穏やかな瞳の奥に確かな決意が灯っていた。",
@@ -317,10 +317,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でしたら、明日一日プリマスにお時間をください～",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さまのために……特別な休養プランをご用意したいのです",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "朝から晩まで、プリマスが責任をもって指揮官さまがおくつろぎできるようにいたします",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいえ。指揮官さまのためにこうしたプランを練ることは私にとってもむしろ喜ばしいことですので",
 			typewriter = {
 				speed = 0.05,
@@ -487,8 +487,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "スカートの裾をそっとつまみ、優雅にお辞儀をしたプリマス。いつも穏やかなその表情に、珍しく隠しきれない期待を伺わせた。",
@@ -498,8 +498,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "そうして真剣さと余裕をまとったまま、彼女は執務室を後にした。",

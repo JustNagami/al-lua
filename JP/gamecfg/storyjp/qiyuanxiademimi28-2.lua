@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "login-2022401us",
 			side = 2,
 			bgName = "star_level_bg_542",
+			soundeffect = "event:/battle/boom2",
+			bgm = "login-2022401us",
 			nameColor = "#A9F548FF",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "吹き飛ばされたクレマンソーはまだ前に出ようとしたが、その瞬間、転送ゲートは再び輝きだし、大雪が吹き荒れ始めた。",
 			typewriter = {
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "夜闇の中、厄災の子は空高く飛び上がり、まるでこれからの戦いを楽しみにしているようだ。",
 			typewriter = {
@@ -155,17 +155,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「ふふ……やっと来たわね、可愛い人間」",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「この私を直視して……狂った者もいれば、命を落とした者もいる。すべてを諦めたものもいれば、服従した者もいる」",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「でも可愛い人間よ……なぜあなただけは怯まずこの私を直視できる？」",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「その答えが知りたいわ」",
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「自信に満ちた人間の顔……それも面白いわ」",
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「うふふ、礼を言わなくちゃならないわね。ここまでこの私を楽しませてくれて……」",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「ただ、人間として、何か重要なことを忘れてない？」",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「敵を服従させたいときに、最も良い方法は……」",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "「敵を服従させたいときに、最も良い方法は……」",
 			typewriter = {
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「それは――砲弾よ！」",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「そうね、確かに面白いわ。それでは――思う存分ぶつかり合いましょ！」",

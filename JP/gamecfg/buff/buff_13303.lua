@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				group = 13303,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{
@@ -40,9 +40,9 @@ return {
 	{},
 	{},
 	{},
-	time = 2,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 2,
 	picture = "",
 	desc = "无敌",
 	stack = 1,

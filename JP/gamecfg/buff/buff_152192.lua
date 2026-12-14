@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 15,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = -500
+				number = -500,
+				attr = "antiAirPower"
 			}
 		}
 	}

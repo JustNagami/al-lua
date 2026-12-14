@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "紆余曲折を経て、一同はようやく管理棟の異変を解決した。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、これで学園内の主な施設は全て調べ終ったよ。次は――",
 			painting = {
 				alpha = 0.3,
@@ -73,10 +73,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「学園オトモシステム」のシステム端末が、学園の制御室にあることを確認できた",
 			painting = {
 				alpha = 0.3,
@@ -135,10 +135,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "了解～",
 			painting = {
 				alpha = 0.3,
@@ -150,28 +150,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "votefes-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "リトル学園・制御室",
-			bgm = "votefes-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "制御室の中に巨大モニターが設置されていて、カラーノイズを点滅させながらゲートの横断幕と同じ内容を表示させていた。",
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "――「童心、無邪気、わんぱくリトルパラダイス」。",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "制御装置の操作パネルの前で、巨大な石膏オフニャが危険そうな青い光を目から輝かせていた。",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "そして、オフニャに立ち向かっている人物も――",
@@ -226,10 +226,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夕張だ！指揮官、夕張を見つけたよ！",
 			painting = {
 				alpha = 0.3,
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よかった…みんな、よく来てくれた！",
 			painting = {
 				alpha = 0.3,
@@ -274,10 +274,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まだ膠着状態だけど…でも指揮官とみんなの助けがあれば、この危機は必ず打開できるぞ",
 			painting = {
 				alpha = 0.3,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "巨大石膏オフニャに警戒しつつ、夕張は手短に状況を説明してくれた。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "今日は「学園オトモシステム」の定期メンテナンス日。いつも通り設備を点検しようとシャットダウンした時、異常事態が発生した。",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "シャットダウンされたはずのシステムが異常稼働し、併設の生産ラインから石膏オフニャが次から次へと作り出された。",
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "夕張が生産ラインの問題に集中せざるを得なくなり、その隙を狙われ工具箱を奪われてしまい――",
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "その後、学園全体を覆う特殊な空間が現れ、異変が母港の皆に知られることとなった。",
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん。気づいた時、すべて遅すぎた…",
 			painting = {
 				alpha = 0.3,
@@ -377,10 +377,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも、オトモシステムにはまだ最後の安全装置がある――",
 			painting = {
 				alpha = 0.3,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "夕張は片手にしっかりと握られているレバーを指さした。",
@@ -403,12 +403,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このレバーを下ろして、5秒以内に制御パネルで正確なボタンを押されさえしなければ、オトモシステムの電源を強制的に切ることができる。",
 			painting = {
 				alpha = 0.3,
@@ -423,10 +423,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "逆に、オトモシステムをオーバーロードさせて特殊空間を広げられると、こっちもレバーを下ろしてオーバーロードを無効化しないといけない…",
 			painting = {
 				alpha = 0.3,
@@ -441,10 +441,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから…みんなが見ての通り、先に手を出したほうが負ける膠着状態に…",
 			painting = {
 				alpha = 0.3,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "純真無垢・石膏オフニャ",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -479,10 +479,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふっふん、なるほど～",
 			painting = {
 				alpha = 0.3,
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 408131,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 408131,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "んで、わたしたちが来て状況が変わったってことでいいよね？",
 			painting = {
 				alpha = 0.3,
@@ -511,12 +511,12 @@ return {
 			}
 		},
 		{
-			actor = 405060,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "作戦目標「おかしくなった石膏オフニャを倒す」、ね",
 			painting = {
 				alpha = 0.3,
@@ -531,10 +531,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あいつを倒せば、みんな帰れるんだぞ！",
 			painting = {
 				alpha = 0.3,
@@ -549,10 +549,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戻れば…柔らかくも心地よき寝床と、指揮官も…",
 			painting = {
 				alpha = 0.3,
@@ -567,10 +567,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんな、行くよー☆",
 			painting = {
 				alpha = 0.3,
@@ -582,8 +582,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

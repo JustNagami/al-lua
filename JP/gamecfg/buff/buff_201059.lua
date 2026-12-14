@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "黑长门 樱花结界大 月盈触发",
 	time = 0,
+	name = "黑长门 樱花结界大 月盈触发",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201061,
-				target = "TargetSelf",
-				time = 30
+				time = 30,
+				target = "TargetSelf"
 			}
 		}
 	}

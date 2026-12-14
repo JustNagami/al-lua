@@ -18,21 +18,21 @@ function var_0_0.Ctor(arg_1_0)
 	arg_1_0.pluralIndex = 0
 	arg_1_0.singleIndex = 0
 	arg_1_0.preloadDic = {
-		["ui/share/msgbox_atlas"] = 1,
+		["ui/share/world_common_atlas"] = 1,
 		["shipyardicon/unknown"] = 1,
 		["ui/commonui_atlas"] = 1,
-		shipframeb = 1,
+		channel = 1,
 		skillframe = 1,
-		energy = 1,
 		["painting/mat"] = 1,
-		shipstatus = 1,
+		["ui/share/msgbox_atlas"] = 1,
+		shipframeb = 1,
 		["ui/story_atlas"] = 1,
 		["ui/guide_atlas"] = 1,
-		["ui/share/world_common_atlas"] = 1,
+		energy = 1,
 		weaponframes = 1,
 		attricon = 1,
 		skinicon = 1,
-		channel = 1,
+		shipstatus = 1,
 		custom_builtin = 1,
 		shiptype = 1,
 		shipframe = 1
@@ -151,8 +151,8 @@ function var_0_0.IsSpineSkelCached(arg_12_0, arg_12_1)
 end
 
 local var_0_6 = {
-	ResPanel = 3,
-	WorldResPanel = 3
+	WorldResPanel = 3,
+	ResPanel = 3
 }
 local var_0_7 = {
 	"ResPanel",
@@ -419,8 +419,8 @@ function var_0_0.ReturnLive2D(arg_35_0, arg_35_1, arg_35_2)
 end
 
 local var_0_8 = {
-	["live2d/"] = true,
-	["spinePainting/"] = true
+	["spinePainting/"] = true,
+	["live2d/"] = true
 }
 local var_0_9 = ApartmentProxy.CheckDeviceRAMEnough() and 6 or 2
 local var_0_10 = 0

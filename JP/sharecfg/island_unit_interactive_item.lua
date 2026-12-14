@@ -16,8 +16,8 @@ pg.base.island_unit_interactive_item = {}
 		navAgentParam = "",
 		name = "互动椅子",
 		model = "island/item/collider/1002/prefab/chair_collider",
-		slot_cnt = 1,
 		id = 100203,
+		slot_cnt = 1,
 		timeline = {
 			14
 		},
@@ -29,8 +29,8 @@ pg.base.island_unit_interactive_item = {}
 		navAgentParam = "",
 		name = "门",
 		model = "island/item/collider/1002/prefab/chair_collider",
-		slot_cnt = 1,
 		id = 100204,
+		slot_cnt = 1,
 		timeline = {
 			1111,
 			1112
@@ -50,8 +50,8 @@ pg.base.island_unit_interactive_item = {}
 		navAgentParam = "",
 		name = "床",
 		model = "island/item/collider/1002/prefab/chair_collider",
-		slot_cnt = 1,
 		id = 100205,
+		slot_cnt = 1,
 		timeline = {
 			15
 		},
@@ -63,8 +63,8 @@ pg.base.island_unit_interactive_item = {}
 		navAgentParam = "",
 		name = "躺椅",
 		model = "island/item/collider/1002/prefab/chair_collider",
-		slot_cnt = 1,
 		id = 100206,
+		slot_cnt = 1,
 		timeline = {
 			16
 		},

@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025约战联动 角色支援 八舞",
 	init_effect = "",
+	name = "2025约战联动 角色支援 八舞",
+	time = 0,
 	stack = 1,
 	id = 201619,
 	picture = "",
@@ -23,9 +23,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201620,
 				time = 20,
-				target = "TargetSelf",
-				skill_id = 201620
+				target = "TargetSelf"
 			}
 		}
 	}

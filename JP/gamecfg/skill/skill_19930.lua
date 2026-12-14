@@ -7,28 +7,28 @@ return {
 	desc = "前两次空袭追加效果",
 	effect_list = {
 		{
-			type = "BattleSkillHeal",
+			targetAniEffect = "",
 			casterAniEffect = "",
+			type = "BattleSkillHeal",
 			target_choise = "TargetHelpLeastHPRatio",
-			targetAniEffect = "",
 			arg_list = {
 				maxHPRatio = 0.03
 			}
 		},
 		{
+			targetAniEffect = "",
+			casterAniEffect = "",
 			type = "BattleSkillHeal",
-			casterAniEffect = "",
 			target_choise = "TargetSelf",
-			targetAniEffect = "",
 			arg_list = {
 				maxHPRatio = 0.03
 			}
 		},
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
-			target_choise = "TargetAllHelp",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
+			target_choise = "TargetAllHelp",
 			arg_list = {
 				buff_id = 19933
 			}

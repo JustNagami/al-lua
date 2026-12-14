@@ -9,18 +9,18 @@ return {
 		{
 			actor = 602041,
 			side = 2,
-			bgName = "star_level_bg_193",
 			nameColor = "#A9F548FF",
-			say = "おーっほっほっほ♪親愛なる指揮官様、やっといらっしゃいましたわね！",
+			bgName = "star_level_bg_193",
 			bgm = "theme-richang-fashion",
+			say = "おーっほっほっほ♪親愛なる指揮官様、やっといらっしゃいましたわね！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			bgName = "star_level_bg_193",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "まるで優雅に飛び舞う蝶のように、アルベルトは彼女の世界へと案内してくれた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,11 +103,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "彼女が指差したその先には、様々な衣装がハンガーにずらりと掛けられていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -117,11 +117,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "繊細なレースが上品なシルエットを描き、透け感のある薄い織物が多い。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -178,10 +178,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_193",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "――じゃあもし負けたら？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -203,10 +203,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_193",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "――結局同じじゃ……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,11 +227,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "彼女はくるりと一回転して、二着の衣装を胸元に合わせながら、いたずらっぽく見上げてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,11 +289,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "彼女は笑みと共にこちらを見つめた。その笑顔は本人すら気づいていない眩しさと愛らしさに満ちていて……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,11 +303,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "思わずカメラを構え、その瞬間の彼女をファインダーの中へ閉じ込めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -317,9 +317,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			hideRecordIco = true,
-			withoutActorName = true,
 			soundeffect = "event:/ui/kuaimen",
+			withoutActorName = true,
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "カシャッ",
@@ -360,12 +360,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_193",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 602041,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――アルベルトの衣装はどれも素敵で甲乙つけられないよ",
 			typewriter = {
 				speed = 0.05,
@@ -376,12 +376,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_193",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 602041,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "衣装も素敵だけど、アルベルトの笑顔の方がずっと好きだ",
 			typewriter = {
 				speed = 0.05,
@@ -473,8 +473,8 @@ return {
 			bgName = "star_level_bg_193",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "アルベルトがこちらに近づき、甘く魅惑的な声で囁いた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

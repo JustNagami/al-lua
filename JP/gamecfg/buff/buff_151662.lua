@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -54,8 +54,8 @@ return {
 			},
 			arg_list = {
 				rant = 1000,
-				target = "TargetSelf",
-				skill_id = 151667
+				skill_id = 151667,
+				target = "TargetSelf"
 			}
 		}
 	}

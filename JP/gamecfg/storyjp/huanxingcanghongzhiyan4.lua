@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,14 +24,14 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "ふああああ……ヒマだ……",
 			bgm = "story-6",
+			actor = 900233,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ふああああ……ヒマだ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "んああああー！",
 			typewriter = {
 				speed = 0.05,
@@ -116,8 +116,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "ふかふかのカーペットでゴロゴロしていたピュリファイアーだが、ふと何かを思いついたのか急に体を起こした。",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "慌てて「主機」のデータベースにアクセスすると、データが急速に減っていっていることがすぐに分かった。",
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "コマンドを次々と飛ばすピュリファイアーだが、その努力は虚しくデータは刻一刻と移動され続けている。",
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "そしてすべてのデータがほかのところに移転されると――自爆プログラムが起動した。",
@@ -274,12 +274,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え！？ちょっ、おま――",
 			typewriter = {
 				speed = 0.05,
@@ -287,8 +287,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -297,29 +297,29 @@ return {
 			}
 		},
 		{
-			bgm = "battle-eagleunion",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "巨大な爆発とともに、ピュリファイアーの「主機」がキレイな花火となった。",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "巨大な爆発とともに、ピュリファイアーの「主機」がキレイな花火となった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "南大洋を集中に収めていたセイレーンの上位個体。その本体とも言える「主機」は実験場βから永遠に消えてなくなった――",

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-temepest-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アドベンチャーを無理やり引っ張って海に出ると、そこでは復讐の女王船団と光り輝く艦隊が対峙していた。",
-			bgm = "story-temepest-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
-			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "壁雲の守り手",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_598",
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			say = "前方の船団、聞け！私は壁雲の守り手第三艦隊のライムだ",
 			typewriter = {
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -209,12 +209,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "怒りの頂点に達したライムは威嚇射撃を行った。",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "砲弾は命中せずとも、現場は一触即発のところまで来ていた。",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "多くの船団が自由群島から姿を現し、復讐の女王船団に加わった。",
@@ -295,9 +295,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			bgName = "star_level_bg_598",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -307,17 +307,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -370,11 +370,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
-			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "壁雲の守り手",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_598",
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			say = "まずいな……感情的になって行動するなとあれほど……",
 			typewriter = {
@@ -382,17 +382,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -444,9 +444,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			bgName = "star_level_bg_598",
 			actor = 9600120,
 			nameColor = "#A9F548FF",
 			say = "面白い……どっちの大砲が凄いか、勝負したいのね？",
@@ -455,17 +455,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -487,12 +487,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -538,8 +538,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "本島の遺跡にある大砲が一斉に射撃し、海面に巨大な波を巻き起こした。",
@@ -660,9 +660,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			bgName = "star_level_bg_598",
 			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -672,17 +672,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -705,11 +705,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あ。……ふっふっふー、ここはやっぱりテンペスタ船団がなんとかしなきゃ！",
@@ -719,11 +719,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一肌脱いであげましょう！本当に戦闘が始まっちゃったら、大変なことになるし！",

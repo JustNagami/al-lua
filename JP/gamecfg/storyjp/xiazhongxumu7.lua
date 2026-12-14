@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-richard",
 			sequence = {
 				{
@@ -31,19 +31,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_deepecho_9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_deepecho_9",
 			say = "コンパイルフィールドの研究室。「マスターデータディスク」が励起すると、「ヨークタウン」は混沌とした空間へと引き込まれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -54,10 +54,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "これは…「ファーストショック」事件の現場……",
 			typewriter = {
 				speed = 0.05,
@@ -68,10 +68,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "駆け引きをやめて、いきなり本題に入るのね……リシャール？",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "リシャールのような何か",
+			side = 2,
 			bgName = "bg_deepecho_9",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "リシャールのような何か",
+			side = 2,
 			bgName = "bg_deepecho_9",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -108,10 +108,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……潜在意識のカケラが形を取っただけで、これほどの知性を持った危険な存在になるなんて…",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "芝居はやめなさい。ほかの子は騙せても私は騙されないわ……",
 			typewriter = {
 				speed = 0.05,
@@ -188,10 +188,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ええ、わかってるわ…でも諦めない……",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "あなたは指揮官さまがやっとの思いで見つけた突破口よ。秘密はすべて明かしてもらうわ",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900479,
 			actorName = "リシャールのような何か",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "じゃあ、せいぜい頑張ってね～、「ヨークタウン」",
 			typewriter = {
 				speed = 0.05,
@@ -243,10 +243,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "キューブネットワークの奥底に埋もれた秘密――ほかの誰も知らなくても、あなたが知らないはずはないでしょう、リシャール",
 			typewriter = {
 				speed = 0.05,
@@ -270,10 +270,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "――「集成」",
 			typewriter = {
 				speed = 0.05,
@@ -284,10 +284,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9707080,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "――「昇華」",
 			typewriter = {
 				speed = 0.05,
@@ -304,8 +304,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			bgm = "beverly_short_inst",
 			actor = 107100,
 			nameColor = "#A9F548FF",
@@ -349,12 +349,12 @@ return {
 			}
 		},
 		{
-			actor = 9707080,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9707080,
 			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "なんだか焦ってるようね…",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ここは私が食い止めるわ。あとはお願い",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "心配しないで。持ちこたえてみせるから",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……わかったわ",
 			typewriter = {
 				speed = 0.05,
@@ -425,28 +425,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_593",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一点から広がる無秩序な乱流の中で、白いヨークタウンはかろうじて体勢を保った。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,9 +486,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_538",
 			paintingNoise = true,
-			dir = 1,
 			actor = 107100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -498,17 +498,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -579,8 +579,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			actor = 107100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -597,30 +597,30 @@ return {
 			}
 		},
 		{
-			actor = 9707080,
-			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#C3ABFF",
-			say = "おかえり……「代行者」",
 			bgm = "theme-starsea-core",
+			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
+			say = "おかえり……「代行者」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -678,10 +678,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "満月の蕾が指し示した実験場のうち、指揮官さまと関わりがあるのは……実験場βを除いて3つある",
 			typewriter = {
 				speed = 0.05,
@@ -692,10 +692,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "そのうち2つは私たちがフォローしているわ。まだ座標が分からないのは……鉄血レジスタンスのいる実験場だけ",
 			typewriter = {
 				speed = 0.05,
@@ -716,8 +716,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "いつの間にか、研究室の窓の外にはとある飛行機の機内の様子が映し出されていた。",
@@ -730,10 +730,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "指揮官さまが目を覚ましたらすぐに送るわ……一緒に調べましょう",
 			typewriter = {
 				speed = 0.05,
@@ -744,10 +744,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わかったわ……",
 			typewriter = {
 				speed = 0.05,
@@ -758,10 +758,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "安心して。データディスクがあれば、リシャールの動きに先回りして備えられるはずよ",
 			typewriter = {
 				speed = 0.05,
@@ -772,10 +772,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "きっとうまくいくわ",
 			typewriter = {
 				speed = 0.05,
@@ -783,24 +783,24 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			mode = 1,
 			spacing = 30,
 			bgName = "star_level_bg_593",
-			asideType = 4,
 			bgm = "story-whiterichard-chasing",
+			actor = 900322,
+			mode = 1,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -877,14 +877,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

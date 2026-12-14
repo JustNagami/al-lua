@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "LI防衛線を突破してきた敵が増えるにつれて、NY港近海も燃え盛る戦場となった。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "砲弾、ミサイル、レーザー、電磁波…それから自分にも分からない数々の攻撃が繰り出されている。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "都市防衛システムがありとあらゆる方法で海上の敵を攻撃している。「エックス」のはずだが……今や黒い靄としか認識できない存在を。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "ヘレナに出撃させなかったことを、アンジュは見て見ぬフリをした。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "きっと、ヘレナには司令部を守って欲しいのだろう。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "しかし、実験場βのヘレナの戦闘力は、アンジュが知るそれとはかなり差がある――単独ではこのレベルの戦場についていけないほどだ。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "アンジュがヘレナの戦闘力を見誤り、間違った配置で戦局を悪化させるような事態にはなって欲しくなかった。",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "こうして数時間が経過した。防御システムは全力を尽くしたものの、偽相体Xは変わらず海岸へ迫ってきた。",
@@ -116,17 +116,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "都市の中に吹く風がより猛烈になってきた。",
@@ -148,10 +148,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "またお邪魔しますわよ",
 			typewriter = {
 				speed = 0.05,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "戦局がより一層激しさを増してきたとき、赤黒い姿が再び現れた。",
@@ -173,10 +173,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			actorName = "赤城(META)",
+			nameColor = "#C3ABFF",
 			bgm = "story-amahara-stage3",
 			actor = 900451,
-			nameColor = "#C3ABFF",
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "見知らぬ旧知、あなたは最近、なにか特別な感覚を覚えたことはありませんか？",
 			typewriter = {
@@ -184,17 +184,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -218,10 +218,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "……すぐ近くにいるはずです。あなたを追ってきた彼女たちが",
 			typewriter = {
@@ -233,10 +233,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ただ、ずっと何かしらの排斥力が働いていて、彼女たちの突入に適した周波数を特定できずにいます",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "天域管理機で試しに直そうとしましたが、失敗に終わりました。",
 			typewriter = {
@@ -262,10 +262,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "この問題は夢境の中でできることの範囲を超えてしまったみたいです",
 			typewriter = {
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "「赤城」はなぜか、ずっとアンジュの方向を向いて話していた。",
@@ -314,10 +314,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "精神の牢獄、です",
 			typewriter = {
 				speed = 0.05,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "アンジュはなぜか肩の荷が降りたかのように息を吐いた。",
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "そこで初めて気づいたが、アンジュはいつの間にか、腰の拳銃を抜いていた。",
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "――――！",
@@ -490,8 +490,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "銃声と共に、アンジュは血の海に倒れた",
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 1,
 			blackBg = true,
 			bgm = "story-worldα-brokenlight",
+			stopbgm = true,
+			asideType = 1,
 			sequence = {
 				{
 					"――何が起きたの？",
@@ -527,17 +527,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -564,8 +564,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -579,9 +579,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
 			mode = 1,
 			spacing = 30,
+			asideType = 4,
 			rectOffset = {
 				800,
 				800,
@@ -595,17 +595,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -615,11 +615,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actorName = "赤城(META)",
+			nameColor = "#FFC960",
 			blackBg = true,
 			soundeffect = "event:/ui/fengling",
 			actor = 900448,
-			nameColor = "#FFC960",
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "{playername}様！",
 			typewriter = {
@@ -643,12 +643,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			actor = 0,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
-			say = "――ハァ……ハァ……",
 			bgm = "battle-eagleunion",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――ハァ……ハァ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -660,17 +660,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -691,8 +691,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "執務室の中。ヘレナが焦った様子でこちらに近づいてくる。",
@@ -715,8 +715,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "何かがおかしい。",
@@ -842,13 +842,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -858,10 +858,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_306",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（見つけた）",
 			typewriter = {
@@ -886,11 +886,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			portrait = 900315,
-			dir = 1,
-			actorName = "ヘレナ(META)",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "ヘレナ(META)",
 			hidePaintObj = true,
 			say = "（ごめんね、ちょっと時間かけすぎちゃった）",
 			typewriter = {
@@ -902,11 +902,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			portrait = 900315,
-			dir = 1,
-			actorName = "ヘレナ(META)",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "ヘレナ(META)",
 			hidePaintObj = true,
 			say = "（そこから動かないで、もうすぐ着くから）",
 			typewriter = {

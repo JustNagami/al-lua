@@ -2,89 +2,89 @@ pg = pg or {}
 pg.island_unlock_limited = {
 	[100000] = {
 		param = 0,
+		category = 1,
 		unlock_display = 0,
 		type = 10001,
-		category = 1,
 		id = 100000,
 		island_level = 0
 	},
 	[100001] = {
 		param = 1,
+		category = 1,
 		unlock_display = 1,
 		type = 10002,
-		category = 1,
 		id = 100001,
 		island_level = 1
 	},
 	[100002] = {
 		param = 2,
+		category = 1,
 		unlock_display = 1,
 		type = 10002,
-		category = 1,
 		id = 100002,
 		island_level = 1
 	},
 	[100003] = {
 		param = 3,
+		category = 1,
 		unlock_display = 1,
 		type = 10002,
-		category = 1,
 		id = 100003,
 		island_level = 1
 	},
 	[100004] = {
 		param = 4,
+		category = 1,
 		unlock_display = 1,
 		type = 10002,
-		category = 1,
 		id = 100004,
 		island_level = 5
 	},
 	[100005] = {
 		param = 5,
+		category = 1,
 		unlock_display = 1,
 		type = 10002,
-		category = 1,
 		id = 100005,
 		island_level = 10
 	},
 	[100006] = {
 		param = 6,
+		category = 1,
 		unlock_display = 1,
 		type = 10002,
-		category = 1,
 		id = 100006,
 		island_level = 15
 	},
 	[100007] = {
 		param = 7,
+		category = 1,
 		unlock_display = 1,
 		type = 10002,
-		category = 1,
 		id = 100007,
 		island_level = 20
 	},
 	[101101] = {
 		param = 0,
+		category = 1,
 		unlock_display = 1,
 		type = 101101,
-		category = 1,
 		id = 101101,
 		island_level = 1
 	},
 	[101102] = {
 		param = 0,
+		category = 1,
 		unlock_display = 1,
 		type = 101102,
-		category = 1,
 		id = 101102,
 		island_level = 5
 	},
 	[101103] = {
 		param = 0,
+		category = 1,
 		unlock_display = 1,
 		type = 101103,
-		category = 1,
 		id = 101103,
 		island_level = 5
 	},

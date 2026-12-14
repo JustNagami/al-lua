@@ -1,8 +1,8 @@
 return {
-	id = 201651,
-	name = "2025列克星敦II活动 代行者支援 SP图",
 	cd = 0,
+	name = "2025列克星敦II活动 代行者支援 SP图",
 	painting = 0,
+	id = 201651,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

@@ -37,10 +37,10 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetNationalityFriendly",
+				skill_id = 151923,
 				nationality = 1,
 				exceptCaster = true,
-				skill_id = 151923
+				target = "TargetNationalityFriendly"
 			}
 		}
 	},
@@ -57,12 +57,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151920,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151920,
+	color = "red",
 	icon = 151920,
 	last_effect = ""
 }

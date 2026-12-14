@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.08
+				number = 0.08,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -19,8 +19,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.08
+					number = 0.08,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -33,8 +33,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.092
+					number = 0.092,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -47,8 +47,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.104
+					number = 0.104,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.12
+					number = 0.12,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -75,8 +75,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.132
+					number = 0.132,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -89,8 +89,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.144
+					number = 0.144,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.16
+					number = 0.16,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -117,8 +117,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.172
+					number = 0.172,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -131,8 +131,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.184
+					number = 0.184,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -145,20 +145,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.2
+					number = 0.2,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "命运的阴暗面",
 	time = 0,
-	color = "yellow",
+	name = "命运的阴暗面",
+	init_effect = "",
+	id = 10852,
 	picture = "",
 	desc = "增伤",
 	stack = 1,
-	id = 10852,
+	color = "yellow",
 	icon = 10852,
 	last_effect = "Darkness"
 }

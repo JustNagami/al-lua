@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001028_2",
 	mode = 10,
+	id = "ISLAND1001028_2",
 	map = {
 		{
 			100500,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "hi",
 			characterId = 0,
 			say = "――餌を持ってきたよ！これぐらいで足りる？",
-			animation = "hi",
 			face2Face = {
 				{
 					0,
@@ -34,45 +34,45 @@ return {
 			}
 		},
 		{
+			say = "わあ、指揮官！こんなにあれば十分だよ！",
 			animation = "amaze",
 			characterId = 100500,
 			subName = "牧場管理人",
-			say = "わあ、指揮官！こんなにあれば十分だよ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――次は餌が尽きる前に、ホメリックへ連絡しておいて",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "わかったわかった～。指揮官、せっかくだから餌やりもしてみる？",
 			animation = "nod",
 			characterId = 100500,
 			subName = "牧場管理人",
-			say = "わかったわかった～。指揮官、せっかくだから餌やりもしてみる？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "お腹いっぱいになったら、卵を産んでくれるかも",
 			subName = "牧場管理人",
 			characterId = 100500,
-			say = "お腹いっぱいになったら、卵を産んでくれるかも",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――卵か……やってみよう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

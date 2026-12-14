@@ -21,12 +21,12 @@ return {
 	{},
 	{},
 	{},
-	time = 1,
-	name = "春菜减伤效果1",
 	init_effect = "",
+	name = "春菜减伤效果1",
+	time = 1,
+	picture = "",
+	desc = "减伤",
 	stack = 1,
 	id = 111131,
-	picture = "",
-	last_effect = "",
-	desc = "减伤"
+	last_effect = ""
 }

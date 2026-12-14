@@ -1,11 +1,11 @@
 return {
-	color = "yellow",
+	id = 151255,
 	name = "",
 	time = 3,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151255,
+	color = "yellow",
 	icon = 151250,
 	last_effect = "Darkness",
 	effect_list = {
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = -200
+				number = -200,
+				attr = "antiAirPower"
 			}
 		},
 		{

@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
 				number = 0.05,
+				attr = "criDamage",
 				index = {
 					1
 				}
@@ -29,8 +29,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.05,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -46,8 +46,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.059,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -63,8 +63,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.068,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -80,8 +80,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.08,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -97,8 +97,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.089,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -114,8 +114,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.098,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -131,8 +131,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.11,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -148,8 +148,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.122,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -165,8 +165,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.134,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -182,8 +182,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.15,
+					attr = "criDamage",
 					index = {
 						1
 					}
@@ -191,9 +191,9 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "最后的炮火",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "属性提升",
 	stack = 1,

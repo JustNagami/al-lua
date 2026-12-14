@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "theme-tempest-up",
 			side = 2,
 			bgName = "bg_jufengv2_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "―――――！！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-tempest-up",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "―――――！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "「偉大なるロイヤル・フォーチュン号」だけでなく、テンペスタの艦船たちも少なからぬ損傷を受けた。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "…が、力を合わせてなんとか勝利を手に入れた。",
@@ -98,11 +98,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふぅ……偉大な勝利！",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "微笑むガンズウェイだが、その目には初見時のような自信はなく、むしろ憂いに満ちていた。",
@@ -213,11 +213,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もしや女神の安否を心配しているのか？あんな大群に遭遇して…",
@@ -258,11 +258,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ここに来た目的を教えてくれるか？",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "しばらく躊躇ったが、ガンズウェイは気持ちを楽にするかのように大きく息を吐いた。",
@@ -458,9 +458,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_jufengv2_1",
 			factiontag = "宝船",
 			dir = 1,
+			bgName = "bg_jufengv2_1",
 			bgm = "theme-ganjisawai",
 			actor = 9600070,
 			nameColor = "#A9F548FF",
@@ -472,17 +472,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "慌てて言い直したロイヤル・フォーチュンにガンズウェイがふふっと笑顔を見せた。",
@@ -593,11 +593,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「隠世」のテンペスタ",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……こんなワケのわからない場所が女神教会の聖地？",
@@ -919,8 +919,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

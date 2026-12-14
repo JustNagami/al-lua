@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_1",
+			bgm = "story-ironblood-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ルメイの演説終了後、デュイスブルクとZ52に一番状態のいい「エターナル・スター」に連れて行ってもらうことになった。",
-			bgm = "story-ironblood-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "量産艦でしばらく移動すると、無事構造物の真下に到着した。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "「エターナル・スター」は水上10メートル近くの空に静かに浮かんでいる。",
@@ -87,10 +87,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最も保存状態のいい「エターナル・スター」の1号機よ",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここを接収してから色々調べたけど、ほとんど何も分からないままでね…",
 			typewriter = {
 				speed = 0.05,
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "デュイスブルクが微笑んで見せると、甲板に置かれているコンテナの扉を開いた。",
@@ -139,10 +139,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ指揮官、入って入って",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「エターナル・スター」は浮いているでしょう？流石に私たちに空は飛べないわよ",
 			typewriter = {
 				speed = 0.05,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "パチッと指を鳴らしたデュイスブルク。すると翼竜に似た外見のドローンが何体がやってきて、コンテナの四隅にフックをかけた。",
@@ -188,8 +188,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2,
 					name = "duyisibao_wurenji",
+					time = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -206,9 +206,9 @@ return {
 					}
 				},
 				{
-					delay = 0.5,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 0.5,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -225,9 +225,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -244,9 +244,9 @@ return {
 					}
 				},
 				{
-					delay = 1.8,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 1.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「IB-50『プテラ』無人オーニソプター」という、艤装技術を応用した無人機よ",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "気軽に「プテラ」って呼んで頂戴",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "早く行こうよ！指揮官！",
 			typewriter = {
 				speed = 0.05,
@@ -333,9 +333,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しばらくして――",
 			typewriter = {
@@ -343,17 +343,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "構造体に入ると、目の前には横3メートル、高さ5メートルの通路が奥へと続いていた。",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "通路の突き当りに進むと、今度は中央区域へと昇るエレベーターに乗り換えた。",
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "分岐も階段も扉もない。",
@@ -427,10 +427,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それがセイレーン施設よ。クローズドにしてコンパクト、そして半端なくオートマチックのね",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たちと協力することを考えなかったら、そもそもこのホールも存在しないはずよ",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっちにある7つの台座は操作パネルよ。使えるのは1つ目だけ",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "できることは入口と通路の開閉、出入りする人員の権限管理、警戒範囲の修正、あとは展望モードのオンオフぐらい",
 			typewriter = {
 				speed = 0.05,
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "デュイスブルクは細い指でコントロールパネルを操作し始めた。",
@@ -517,27 +517,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_1",
 			say = "壁と床が一瞬にして透明になった。太陽光が四方から空間に差し込み、足元には海が金色に輝いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -548,10 +548,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、これが展望モードよ。すごいでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "まるで大空に浮かんでいるような感触。見晴らしは最高で世界の果てすら見渡せそうだ。",
@@ -586,10 +586,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "んー。そうかもね",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも「エターナル・スター」を戦闘のために操作できる子なんていないし、結局ただの展望台に過ぎないわよ",
 			typewriter = {
 				speed = 0.05,
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "心の中でため息をつき、1つ目の台座のパネルに適当に手を置いてみた。",
@@ -635,8 +635,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "操縦台1番",
+			side = 2,
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -647,8 +647,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "ホール全体にゴンと音が響く。まるで目覚めたかのように2つ目の台座の操作パネルも光りだした。",
@@ -674,10 +674,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは……さすが指揮官、すごいわ！",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、なにか新しい機能がないか早く確認して！",
 			typewriter = {
 				speed = 0.05,
@@ -712,27 +712,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_1",
 			say = "Z52に背中を押されパネルのところまで行くと、すぐ機能と操作方法を思い出した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -769,10 +769,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それって…どこを狙うか操作できるってこと！？",
 			typewriter = {
 				speed = 0.05,
@@ -783,10 +783,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぶっ飛んじゃうぐらいすごいよ！",
 			typewriter = {
 				speed = 0.05,
@@ -808,9 +808,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――通路が開けば、周りの「エターナル・スター」の修復もできるな",
 			typewriter = {
 				speed = 0.05,
@@ -853,10 +853,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官のことを拝み倒したくなっちゃうよ！",
 			typewriter = {
 				speed = 0.05,
@@ -979,10 +979,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それは…残念だ",
 			typewriter = {
 				speed = 0.05,
@@ -1064,10 +1064,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -1075,8 +1075,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "まるで自分の感情を抑えようと一瞬言葉を呑んだルメイ。",

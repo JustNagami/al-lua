@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhedie_2",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光が消えると、目に映ったのは死んだように静まり返った街並みだった。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "返事がない。通信チャンネルも沈黙しており、この無人都市と同じく静寂に包まれている。",
@@ -151,9 +151,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -168,17 +168,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -189,26 +189,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……牢獄",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -242,9 +242,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -259,17 +259,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -280,26 +280,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……牢獄に気づいたことで、自分もまたその牢獄に囚われたというのか",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -307,9 +307,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -324,17 +324,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -345,26 +345,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――過去の出来事を知りすぎたからか……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "この問いに答えは存在しない。",
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "今この瞬間、答えてくれる者は誰一人いない。",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "なぜなら、ここは「自分だけが存在する」都市だから。",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "いつの間にか、黒い壁が視界に入った。",
@@ -428,17 +428,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "その壁を見つめる。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "そして壁もまた、こちらを見つめ返しているように思えた。",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "沈黙に包まれた空気の中で、喧騒のような何かを感じた。",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "目の前に迫るこの壁の奥では、今まさに狂気が殻を破ろうとしているのかもしれない――",
@@ -503,9 +503,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -520,17 +520,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -541,26 +541,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――自分は……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -568,8 +568,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "今回、誰も後ろ盾にはなってくれない。誰かが仕組んだ実験などではないからだ。",
@@ -579,8 +579,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "今回、援軍は来ない。なぜなら援軍は、去っていったばかりだから。",
@@ -590,9 +590,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -607,17 +607,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -625,9 +625,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -642,17 +642,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -660,9 +660,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -677,17 +677,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -698,26 +698,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――自分は……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -725,12 +725,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「審判者計画」は成功した……そして「微光」も残ってる",
 			typewriter = {
 				speed = 0.05,
@@ -743,17 +743,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -826,8 +826,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "――――！",
@@ -845,9 +845,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……いや……このまま終わらせるわけにはいかない",
 			typewriter = {
 				speed = 0.05,
@@ -860,17 +860,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -956,8 +956,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "無人の街をひた走った。",
@@ -966,17 +966,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -984,8 +984,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "転んでは立ち上がり、また転び――",
@@ -995,8 +995,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "黒い壁は悠然と、沿岸の堤防を飲み込みながらすぐ目の前まで迫ってきた。",
@@ -1006,8 +1006,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "そして――",
@@ -1017,11 +1017,11 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
 			blackBg = true,
 			bgm = "theme-helena",
+			mode = 1,
+			asideType = 4,
 			rectOffset = {
 				800,
 				800,
@@ -1035,17 +1035,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1053,8 +1053,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg9",
 			hidePaintObj = true,
 			say = "「META」のヘレナの声が、まるで耳元で囁くように響く。",
@@ -1063,17 +1063,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1081,8 +1081,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg9",
 			hidePaintObj = true,
 			say = "その声は、そよ風のようにやさしく――",
@@ -1092,8 +1092,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg9",
 			hidePaintObj = true,
 			say = "風が吹いた方向へと顔を向けると――",
@@ -1103,8 +1103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg9",
 			hidePaintObj = true,
 			say = "彼女はそこに立っていた。",
@@ -1127,8 +1127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg9",
 			hidePaintObj = true,
 			say = "百戦錬磨を自負する自分でも、目の前の光景は到底想像できなかった。",
@@ -1138,8 +1138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg9",
 			hidePaintObj = true,
 			say = "その姿はあまりにも巨大で、まるで世界そのものが彼女の掌にあるかのようだ。",
@@ -1149,8 +1149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg9",
 			hidePaintObj = true,
 			say = "遥か彼方の投影のように思えるのに、確かに天の穹に立っていた。",
@@ -1160,9 +1160,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				800,
@@ -1177,17 +1177,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1195,8 +1195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg10",
 			hidePaintObj = true,
 			say = "三つの円環が順に降下し、都市の上空で回り始める。",
@@ -1205,17 +1205,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1223,8 +1223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg10",
 			hidePaintObj = true,
 			say = "それに伴って、青い光が収束していく。",
@@ -1234,8 +1234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg10",
 			hidePaintObj = true,
 			say = "黒い壁から、焦燥と動揺の気配が溢れ出した。",
@@ -1245,8 +1245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg10",
 			hidePaintObj = true,
 			say = "歪んだ魘魔が虚空より無数に生まれ、四方八方から集まり始めた。",
@@ -1256,8 +1256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg10",
 			hidePaintObj = true,
 			say = "奴らは何かに気づいたのだ。",
@@ -1267,8 +1267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg10",
 			hidePaintObj = true,
 			say = "そして、先んじてこちらへ迫ってくる――",
@@ -1278,9 +1278,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				900,
@@ -1295,17 +1295,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1313,8 +1313,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg11",
 			hidePaintObj = true,
 			say = "円環がそっと震え、都市全体が青い奔流に包まれた。",
@@ -1323,17 +1323,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1341,8 +1341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg11",
 			hidePaintObj = true,
 			say = "本来は無音であるはずの魘魔たちだが、確かにその怒りと悔しさの悲鳴を聞いた気がした。",
@@ -1352,8 +1352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg11",
 			hidePaintObj = true,
 			say = "黒き壁は崩壊を始めた。黒い風へ、黒い雲へ、黒い波へと姿を変えていく……",
@@ -1363,8 +1363,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg11",
 			hidePaintObj = true,
 			say = "だが、それがどれほど近づこうとも、あるいはどれほど離れようとも――",
@@ -1374,8 +1374,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg11",
 			hidePaintObj = true,
 			say = "それらは決して都市へは入らず、常に円環の外に、常に円環の下にとどまっていた。",
@@ -1385,9 +1385,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				900,
@@ -1402,17 +1402,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1420,8 +1420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg12",
 			hidePaintObj = true,
 			say = "言葉と同時に、まるで泡が弾けるような軽やかな音がした。",
@@ -1430,17 +1430,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1448,8 +1448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg12",
 			hidePaintObj = true,
 			say = "世界のあらゆる「黒」が消え去った。",
@@ -1459,8 +1459,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg12",
 			hidePaintObj = true,
 			say = "青い巨人が、ふっと微笑んだように見えた。",
@@ -1470,8 +1470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg12",
 			hidePaintObj = true,
 			say = "そして、世界は崩れ始めた。",
@@ -1481,10 +1481,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
+			side = 2,
 			say = "海のように澄んだ青の光に身を浸しながら――",
 			typewriter = {
 				speed = 0.05,

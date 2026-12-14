@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
+			bgm = "story-richang-light",
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "……心が凪いで、静まっていく",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,14 +53,14 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "ソファの前で待っていたフランチェスコ・カラッチョロがゆっくりとこちらに振り向いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -121,10 +121,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そんな身構える必要はないさ。まずは試しに何枚か撮ってみようか",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――まずはポーズを変えてみて……床に座ってソファにもたれてみて……そう、その感じ",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――顔をもう少し左に……あ、ちょっと行き過ぎ……少し戻して",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ、すごくいい角度だ",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――気を楽にして。今は普通の静かな午後で、いつものようにおしゃべりしてるだけ――そう思えばいい",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――体の力を抜いて、自然体で一番楽なポーズを探してみて",
 			typewriter = {
 				speed = 0.05,
@@ -266,14 +266,14 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "彼女の瞳は迷いに揺れていたが、やがて脚をゆっくり伸ばし、つま先で探るように触れてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,28 +316,28 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "フランチェスコが小さくうなずき、それに合わせる形でこちらもカメラを構え、リラックスした彼女の姿を捉えようとしたが…",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "次の展開は、予想の斜め上を行った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -433,8 +433,8 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
 			soundeffect = "event:/ui/kuaimen",
+			hideRecordIco = true,
 			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "思考より先に、本能のままシャッターを切っていた。",

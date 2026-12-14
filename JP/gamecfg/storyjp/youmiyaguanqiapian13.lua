@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_518",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "豊穣の森を通り抜けると、目の前には広大な草原が広がっていた。",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "フラミィとプロセラを操縦して、この一帯を見てきましょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "全員で乗れて、そして速く移動できるものがあればいいのよね？",
 			typewriter = {
 				speed = 0.05,
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "そう言うとギャラントは艤装の船倉から大きなそりを取り出した。",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "瞬く間に、撫順の姿が鎧の中に消えた。",
@@ -151,10 +151,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたたち……変わったものをいつも持ち歩いているのね……",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "地上での移動は想定外だし…私とポーツマウス・アドベンチャーはなにも持っていないわ……",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900517,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実はあたしたちも……",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "レ、レイニャは走ってついていきます……！",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ダメダメ！そんなの大変すぎるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このそりなら、あと二人は乗れるから！",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょっと待って……あった！この前の地形調査の時に持ってきたSUV！",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ようやく普通の乗り物が出てきた…こいつなら三人乗せてもぜんーぜん余裕かな！",
 			typewriter = {
 				speed = 0.05,
@@ -273,14 +273,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "（ピッピー）――じゃあ、みんなで速さ勝負でもしない？",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（ピッピー）――じゃあ、みんなで速さ勝負でもしない？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,10 +303,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では、出発しましょう！",
 			typewriter = {
 				speed = 0.05,

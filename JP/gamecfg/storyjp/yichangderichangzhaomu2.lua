@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
-			say = "私と一曲踊ってみない？指揮官",
+			bgName = "star_level_bg_496",
 			bgm = "story-ghostnight-fascinsting",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
+			say = "私と一曲踊ってみない？指揮官",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,12 +37,12 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "そんなもの、ステップを踏み出す前から反応に書いてあるわ",
 			typewriter = {
 				speed = 0.05,
@@ -69,12 +69,12 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "見抜かれたところで…一瞬でも迷ってくれるならそれで十分",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ひとまず状況は把握できた",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ヨルク、歓迎するよ",
 			typewriter = {
 				speed = 0.05,

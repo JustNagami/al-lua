@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "qe-ova-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "動物好きが高じて、ナビィは獣医になった。",
-			bgm = "qe-ova-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "いつも通り昼食を取った後、ナビィは公園に立ち寄り野良猫たちの定期健診を行い始めた。",
@@ -44,27 +44,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg32",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg32",
 			say = "公園のベンチに座り、ナビィは優しい動きながらもテキパキと検査を続けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "まんまるとした茶トラ猫を抱きかかえ、その胸元に聴診器をそっと当てた。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "茶トラ猫は安心しきったようにナビィに身を任せ、じっと彼女の診療を受けていた。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "もう一匹の茶トラ猫もナビィのそばで気持ちよさそうに眠っていて、ハチワレ猫は興味津々でナビィをじっと見つめていた。",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "ベンチの向かい側でもじっとナビィを観察している二匹の子猫がいた。",
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg32",
 			hidePaintObj = true,
 			say = "そう言い終えると、彼女は優しく微笑んだ。",

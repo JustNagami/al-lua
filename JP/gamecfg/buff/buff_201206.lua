@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 怪群 刷新随机位置 靠左",
 	time = 3,
+	name = "2024鲁梅活动 怪群 刷新随机位置 靠左",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

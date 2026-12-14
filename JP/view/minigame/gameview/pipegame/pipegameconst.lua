@@ -14,8 +14,8 @@ this.game_result_level = {
 }
 this.game_round = {
 	{
-		id = 1,
 		input_index = 4,
+		id = 1,
 		random_id = 1,
 		item_spacing = {
 			120,
@@ -27,8 +27,8 @@ this.game_round = {
 		}
 	},
 	{
-		id = 2,
 		input_index = 4,
+		id = 2,
 		random_id = 2,
 		item_spacing = {
 			120,
@@ -40,8 +40,8 @@ this.game_round = {
 		}
 	},
 	{
-		id = 3,
 		input_index = 4,
+		id = 3,
 		random_id = 3,
 		item_spacing = {
 			120,
@@ -53,8 +53,8 @@ this.game_round = {
 		}
 	},
 	{
-		id = 4,
 		input_index = 4,
+		id = 4,
 		random_id = 4,
 		item_spacing = {
 			120,
@@ -66,8 +66,8 @@ this.game_round = {
 		}
 	},
 	{
-		id = 5,
 		input_index = 4,
+		id = 5,
 		random_id = 5,
 		item_spacing = {
 			120,
@@ -79,8 +79,8 @@ this.game_round = {
 		}
 	},
 	{
-		id = 6,
 		input_index = 4,
+		id = 6,
 		random_id = 6,
 		item_spacing = {
 			120,
@@ -92,8 +92,8 @@ this.game_round = {
 		}
 	},
 	{
-		id = 7,
 		input_index = 4,
+		id = 7,
 		random_id = 7,
 		item_spacing = {
 			120,
@@ -105,8 +105,8 @@ this.game_round = {
 		}
 	},
 	{
-		id = 8,
 		input_index = 4,
+		id = 8,
 		random_id = 8,
 		item_spacing = {
 			120,
@@ -121,8 +121,8 @@ this.game_round = {
 this.map_item_data = {
 	{
 		id = 1,
-		img = "Object_A_01",
 		img_full = "Object_B_01",
+		img = "Object_A_01",
 		direct = {
 			0,
 			0
@@ -130,8 +130,8 @@ this.map_item_data = {
 	},
 	{
 		id = 2,
-		img = "Object_A_02",
 		img_full = "Object_B_02",
+		img = "Object_A_02",
 		direct = {
 			-1,
 			0
@@ -139,8 +139,8 @@ this.map_item_data = {
 	},
 	{
 		id = 3,
-		img = "Object_A_03",
 		img_full = "Object_B_03",
+		img = "Object_A_03",
 		direct = {
 			0,
 			-1
@@ -148,8 +148,8 @@ this.map_item_data = {
 	},
 	{
 		id = 4,
-		img = "Object_A_04",
 		img_full = "Object_B_04",
+		img = "Object_A_04",
 		direct = {
 			0,
 			2
@@ -157,8 +157,8 @@ this.map_item_data = {
 	},
 	{
 		id = 5,
-		img = "Object_A_05",
 		img_full = "Object_B_05",
+		img = "Object_A_05",
 		direct = {
 			1,
 			0
@@ -166,8 +166,8 @@ this.map_item_data = {
 	},
 	{
 		id = 6,
-		img = "Object_A_06",
 		img_full = "Object_B_06",
+		img = "Object_A_06",
 		direct = {
 			0,
 			1
@@ -175,8 +175,8 @@ this.map_item_data = {
 	},
 	{
 		id = 7,
-		img = "Object_A_07",
 		img_full = "Object_B_07",
+		img = "Object_A_07",
 		direct = {
 			2,
 			0
@@ -184,8 +184,8 @@ this.map_item_data = {
 	},
 	{
 		id = 8,
-		img = "Object_A_08",
 		img_full = "Object_B_08",
+		img = "Object_A_08",
 		direct = {
 			1,
 			2
@@ -193,8 +193,8 @@ this.map_item_data = {
 	},
 	{
 		id = 9,
-		img = "Object_A_09",
 		img_full = "Object_B_09",
+		img = "Object_A_09",
 		direct = {
 			1,
 			1
@@ -202,8 +202,8 @@ this.map_item_data = {
 	},
 	{
 		id = 10,
-		img = "Object_A_10",
 		img_full = "Object_B_10",
+		img = "Object_A_10",
 		direct = {
 			2,
 			1
@@ -211,8 +211,8 @@ this.map_item_data = {
 	},
 	{
 		id = 11,
-		img = "Object_A_11",
 		img_full = "Object_B_11",
+		img = "Object_A_11",
 		direct = {
 			2,
 			2

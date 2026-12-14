@@ -47,14 +47,14 @@ var_0_0.AllShipType = {
 	24
 }
 var_0_0.SpecificTypeTable = {
+	torpedo = "TORP",
 	auxiliary = "AUX",
-	gunner = "GNR",
-	torpedo = "TORP"
+	gunner = "GNR"
 }
 var_0_0.SpecificTableTips = {
-	GNR = "breakout_tip_ultimatebonus_gunner",
+	AUX = "breakout_tip_ultimatebonus_aux",
 	TORP = "breakout_tip_ultimatebonus_torpedo",
-	AUX = "breakout_tip_ultimatebonus_aux"
+	GNR = "breakout_tip_ultimatebonus_gunner"
 }
 
 function var_0_0.Type2Name(arg_1_0)

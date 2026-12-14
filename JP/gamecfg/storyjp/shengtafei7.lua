@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_542",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "サンタフェを追いかけて、灯台の展望デッキに出た",
+			bgName = "star_level_bg_542",
 			bgm = "story-richang-softlight",
+			say = "サンタフェを追いかけて、灯台の展望デッキに出た",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,10 +47,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ、はぁ……逃げ切った……",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ひゃああああ！",
 			typewriter = {
 				speed = 0.05,
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "真っ赤な顔になったサンタフェはびくっと身を震わせ、ピンクのノートを胸に抱きしめた。",
@@ -99,10 +99,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、あ、あのね！",
 			typewriter = {
 				speed = 0.05,
@@ -113,10 +113,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さっき見たものは……全部忘れて！お願い！",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だって……だって……",
 			typewriter = {
 				speed = 0.05,
@@ -154,10 +154,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……まあいっか！あたしの秘密はもう全部指揮官に見られちゃったし！",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃはは……まさかこんなことでトップニュースになりそうだったなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どこが役に立ったの！？",
 			typewriter = {
 				speed = 0.05,
@@ -209,10 +209,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官とふたりきりの夜を台無しにしただけじゃなく、黒歴史まで見られて……",
 			typewriter = {
 				speed = 0.05,
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "サンタフェのそばへ歩み寄り、展望デッキのフェンスにもたれかかった。",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "潮風がそっと吹き抜け、月明かりが穏やかな海面を照らしている。遠くには母港の灯りがかすかに揺れていた。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "月に照らされたサンタフェの赤らんだ頬は、いつもより愛らしく見えた。",
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官はその……",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしと一緒にウワサを追いかけたり、迷子になったり、穴に落ちたり、黒歴史を掘り起こしたりすることが……",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当に面白い……ロ、ロマンチックなものだと思ったの…？",
 			typewriter = {
 				speed = 0.05,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "一瞬きょとんとしたサンタフェだが、すぐいつもの元気いっぱいな彼女に戻った。",
@@ -361,10 +361,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃ、にゃははは～！だよねー！あたしの作戦だからうまくいくに決まってるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょーっと遠回りしたけど、結果的には大・成・功！",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官がデートだって認めてくれたわけだし……これからは、もぉーと指揮官を独り占めしなきゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃないと……今夜の「指揮官が騙されて灯台デートに付き合わされた」一部始終をウワサに流してやる！",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ、あたしの手のひらの上だって言いたいの！にゃははは～！",
 			typewriter = {
 				speed = 0.05,
@@ -441,28 +441,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-12",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "翌日の昼下がり。昨夜の探検で滞った書類を片付けていると――",
-			bgm = "story-richang-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -473,10 +473,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官ー！",
 			typewriter = {
 				speed = 0.05,
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "サンタフェがスマホを片手に、勢いよく執務室に飛び込んできた。",
@@ -498,10 +498,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やばいやばい！ビッグニュースが！",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "母港の七不思議が――今朝から八不思議になったの！",
 			typewriter = {
 				speed = 0.05,
@@ -539,10 +539,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見て――『マル秘スクープ！廃灯台にカップルの影が？！』",
 			typewriter = {
 				speed = 0.05,
@@ -553,10 +553,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかもコメント欄には「シルエットが指揮官っぽい！？」とか書かれてる……",
 			typewriter = {
 				speed = 0.05,
@@ -564,8 +564,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "画面にあったのはやはり、昨夜灯台のテラスに立った時の自分とサンタフェに間違いなかった。",
@@ -591,10 +591,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわぁ……もう完全にバズっちゃってる……",
 			typewriter = {
 				speed = 0.05,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "サンタフェはそばに寄ってきて、ニコニコしながら腕を絡めてきた。",
@@ -629,10 +629,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもこれであたしは指揮官と晴れてウワサのカップルになったね……",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実生活だけじゃなくて……母港のウワサの中でも、ずーっと一緒だよ！",
 			typewriter = {
 				speed = 0.05,
@@ -654,8 +654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "魚をくすねた猫のように、サンタフェは機嫌良さそうに頬をそっとすり寄せてきた。",
@@ -668,10 +668,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ねえ指揮官、これからも母港の一番アツいウワサを追いかけて、最前線まで連れてってあげるからね！",
 			typewriter = {
 				speed = 0.05,
@@ -679,8 +679,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "その弾けるような笑顔を見て、自分は苦笑しながら彼女の髪をくしゃくしゃするほかなかった。",
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "どうやら、これからの毎日は退屈しなさそうだ。",

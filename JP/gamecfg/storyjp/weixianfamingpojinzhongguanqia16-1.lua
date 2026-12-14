@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "金色の闇の活躍と皆の援護により、唯と春菜は無事、救出された。",
 			bgm = "story-richang-6",
+			say = "金色の闇の活躍と皆の援護により、唯と春菜は無事、救出された。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "この戦闘で何らかの収穫があったのか、ゲーム機をいじり終えたララは満足げに微笑んだ。",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "轟く砲火とともに、敵は次々と撃破され消えていく。ララはその隙にドロップしたエナジーストーンをどんどん回収していった。",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "ナナたちがさらに追撃しようとしたその時、急にクイーン・エリザベスが一行を制止する。",
 			typewriter = {
@@ -236,8 +236,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "モモが指さすその先に目をやると、強大な威圧感を放つ人影がとてつもない速さでこちらに向かって迫ってきていた。",
 			typewriter = {
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "それはーーララとそっくりな見た目をしていながらも、極めて危険なオーラを纏う…コピー体。",
 			typewriter = {
@@ -356,8 +356,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tolove_2",
-			actor = 11100010,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "まさかこれが、ゲームメーカーグレートの用意した…最終チャレンジなの！？",
 			typewriter = {
@@ -366,8 +366,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

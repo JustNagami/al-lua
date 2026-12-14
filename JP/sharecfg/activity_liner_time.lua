@@ -64,8 +64,8 @@ pg.base.activity_liner_time = {}
 
 ;(function()
 	pg.base.activity_liner_time[1] = {
-		type = 4,
 		desc_before = "クルーズ船に登ろう",
+		type = 4,
 		id = 1,
 		desc_after = "いよいよ出航だ",
 		bg_name = "night",
@@ -79,8 +79,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[2] = {
-		type = 1,
 		desc_before = "出航の宴会に参加しよう",
+		type = 1,
 		id = 2,
 		desc_after = "宴会をいっぱい楽しんだ",
 		bg_name = "day",
@@ -94,8 +94,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[3] = {
-		type = 1,
 		desc_before = "ジムに行って運動する",
+		type = 1,
 		id = 3,
 		desc_after = "盛り上がる試合を見させてもらった",
 		bg_name = "day",
@@ -109,8 +109,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[4] = {
-		type = 1,
 		desc_before = "水族館に行ってみよう",
+		type = 1,
 		id = 4,
 		desc_after = "水族館とのんびりとした時間を過ごした",
 		bg_name = "day",
@@ -124,8 +124,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[5] = {
-		type = 1,
 		desc_before = "テラスバーに一杯やってみよう",
+		type = 1,
 		id = 5,
 		desc_after = "チェシャーのマジックショー、最高だ",
 		bg_name = "dusk",
@@ -140,8 +140,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[6] = {
 		param = "4",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 6,
 		desc_after = "$1を調べた",
 		bg_name = "night",
@@ -151,8 +151,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[7] = {
-		type = 3,
 		desc_before = "謎の間に行ってみよう",
+		type = 3,
 		id = 7,
 		desc_after = "調査員に転職！したのかな？",
 		bg_name = "night",
@@ -170,8 +170,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[8] = {
-		type = 4,
 		desc_before = "休憩時間",
+		type = 4,
 		id = 8,
 		desc_after = "休憩時間",
 		bg_name = "night",
@@ -185,8 +185,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[9] = {
-		type = 1,
 		desc_before = "甲板プールに行ってみよう",
+		type = 1,
 		id = 9,
 		desc_after = "オーバーヒートしてしまったアルザスを保健室に運んだ",
 		bg_name = "day",
@@ -200,8 +200,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[10] = {
-		type = 1,
 		desc_before = "客室エリアを散歩しよう",
+		type = 1,
 		id = 10,
 		desc_after = "何も起きなかった…か",
 		bg_name = "day",
@@ -215,8 +215,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[11] = {
-		type = 1,
 		desc_before = "レジャートーナメントに参加しよう",
+		type = 1,
 		id = 11,
 		desc_after = "激しい戦いだったが、試合は大成功だ",
 		bg_name = "day",
@@ -230,8 +230,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[12] = {
-		type = 1,
 		desc_before = "教室の様子が気になる",
+		type = 1,
 		id = 12,
 		desc_after = "みんなよく勉強しているな……",
 		bg_name = "dusk",
@@ -246,8 +246,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[13] = {
 		param = "4",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 13,
 		desc_after = "$1を調べた",
 		bg_name = "night",
@@ -257,8 +257,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[14] = {
-		type = 3,
 		desc_before = "不思議事件の調査",
+		type = 3,
 		id = 14,
 		desc_after = "不思議事件調査完了",
 		bg_name = "night",
@@ -294,8 +294,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[15] = {
-		type = 4,
 		desc_before = "休憩時間",
+		type = 4,
 		id = 15,
 		desc_after = "休憩時間",
 		bg_name = "night",
@@ -309,8 +309,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[16] = {
-		type = 1,
 		desc_before = "甲板ガーデンで気分転換",
+		type = 1,
 		id = 16,
 		desc_after = "コンステレーションからの「お礼」を貰った",
 		bg_name = "day",
@@ -324,9 +324,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[17] = {
+		type = 1,
 		id = 17,
 		bg_name = "day",
-		type = 1,
 		time = {
 			12,
 			18
@@ -363,8 +363,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[18] = {
-		type = 1,
 		desc_before = "大浴場でモガドールのニオイが…？",
+		type = 1,
 		id = 18,
 		desc_after = "更衣室のエアコンもついでに直した",
 		bg_name = "dusk",
@@ -379,8 +379,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[19] = {
 		param = "4",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 19,
 		desc_after = "$1を調べた",
 		bg_name = "night",
@@ -390,8 +390,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[20] = {
-		type = 3,
 		desc_before = "不思議事件の調査",
+		type = 3,
 		id = 20,
 		desc_after = "調査隊と中間会議を行った",
 		bg_name = "night",
@@ -433,8 +433,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[21] = {
-		type = 4,
 		desc_before = "休憩時間",
+		type = 4,
 		id = 21,
 		desc_after = "休憩時間",
 		bg_name = "night",
@@ -448,8 +448,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[22] = {
-		type = 1,
 		desc_before = "セキュリティ演習に参加しよう",
+		type = 1,
 		id = 22,
 		desc_after = "無事護衛されながら演習をこなした",
 		bg_name = "day",
@@ -463,8 +463,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[23] = {
-		type = 1,
 		desc_before = "荷卸通路で騒ぎが…？",
+		type = 1,
 		id = 23,
 		desc_after = "相変わらず騒がしいな…",
 		bg_name = "day",
@@ -478,8 +478,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[24] = {
-		type = 1,
 		desc_before = "甲板プールでセントルイスと…",
+		type = 1,
 		id = 24,
 		desc_after = "日焼け止めクリームも飲み物も結構効いたな…",
 		bg_name = "day",
@@ -493,8 +493,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[25] = {
-		type = 1,
 		desc_before = "中央キッチンを見学しよう",
+		type = 1,
 		id = 25,
 		desc_after = "きっちん…うま……",
 		bg_name = "dusk",
@@ -509,8 +509,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[26] = {
 		param = "4",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 26,
 		desc_after = "$1を調べた",
 		bg_name = "night",
@@ -520,8 +520,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[27] = {
-		type = 3,
 		desc_before = "休憩時間",
+		type = 3,
 		id = 27,
 		desc_after = "不思議事件調査完了",
 		bg_name = "night",
@@ -557,9 +557,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[28] = {
+		type = 4,
 		id = 28,
 		bg_name = "night",
-		type = 4,
 		time = {
 			3,
 			3
@@ -616,8 +616,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[29] = {
-		type = 4,
 		desc_before = "休憩時間",
+		type = 4,
 		id = 29,
 		desc_after = "休憩時間",
 		bg_name = "night",
@@ -631,8 +631,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[30] = {
-		type = 1,
 		desc_before = "日向ぼっこ日和だ",
+		type = 1,
 		id = 30,
 		desc_after = "ハルビンと新しい約束をした",
 		bg_name = "day",
@@ -646,8 +646,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[31] = {
-		type = 1,
 		desc_before = "テンペスタの拠点で観光",
+		type = 1,
 		id = 31,
 		desc_after = "海の下で「お宝」を手に入れた",
 		bg_name = "day",
@@ -661,8 +661,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[32] = {
-		type = 1,
 		desc_before = "土佐は客室エリアに…？",
+		type = 1,
 		id = 32,
 		desc_after = "パーティー前にいい景色を眺めた",
 		bg_name = "day",
@@ -676,8 +676,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[33] = {
-		type = 1,
 		desc_before = "仮装パーティーに参加しよう",
+		type = 1,
 		id = 33,
 		desc_after = "パーティーは無事終了した",
 		bg_name = "dusk",
@@ -692,8 +692,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[34] = {
 		param = "4",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 34,
 		desc_after = "$1を調べた",
 		bg_name = "night",
@@ -703,8 +703,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[35] = {
-		type = 3,
 		desc_before = "貯蔵庫に行ってみよう",
+		type = 3,
 		id = 35,
 		desc_after = "不思議事件、ようやく真相にたどり着いた",
 		bg_name = "night",
@@ -722,8 +722,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[36] = {
-		type = 4,
 		desc_before = "休憩時間",
+		type = 4,
 		id = 36,
 		desc_after = "休憩時間",
 		bg_name = "night",
@@ -737,8 +737,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[37] = {
-		type = 1,
 		desc_before = "操舵室で浮き氷の状況を確認",
+		type = 1,
 		id = 37,
 		desc_after = "氷山が氷像になった。まあいいんじゃない？",
 		bg_name = "day",
@@ -752,8 +752,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[38] = {
-		type = 1,
 		desc_before = "メイド・コンクールとは…？",
+		type = 1,
 		id = 38,
 		desc_after = "対局が終わった？かも",
 		bg_name = "day",
@@ -767,8 +767,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[39] = {
-		type = 1,
 		desc_before = "ネコハウスで癒やされに行こう",
+		type = 1,
 		id = 39,
 		desc_after = "猫をネコハウスに返した",
 		bg_name = "day",
@@ -782,8 +782,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[40] = {
-		type = 1,
 		desc_before = "アーダルベルトの部屋にて…",
+		type = 1,
 		id = 40,
 		desc_after = "こっちも滑らないように注意しないと",
 		bg_name = "dusk",
@@ -798,8 +798,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[41] = {
 		param = "4",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 41,
 		desc_after = "$1を調べた",
 		bg_name = "night",
@@ -809,8 +809,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[42] = {
-		type = 3,
 		desc_before = "謎の間に集合しよう",
+		type = 3,
 		id = 42,
 		desc_after = "またもや不思議事件が出た。引き続き調査しよう",
 		bg_name = "night",
@@ -828,8 +828,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[43] = {
-		type = 4,
 		desc_before = "休憩時間",
+		type = 4,
 		id = 43,
 		desc_after = "休憩時間",
 		bg_name = "night",
@@ -843,8 +843,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[44] = {
-		type = 1,
 		desc_before = "テナントエリアでお買い物",
+		type = 1,
 		id = 44,
 		desc_after = "商品に隠された真実を見つけた",
 		bg_name = "day",
@@ -858,8 +858,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[45] = {
-		type = 1,
 		desc_before = "客室エリアで散歩しよう",
+		type = 1,
 		id = 45,
 		desc_after = "危うく寝てしまったところだった……",
 		bg_name = "day",
@@ -873,8 +873,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[46] = {
-		type = 1,
 		desc_before = "ゲームコーナーで肩慣らし",
+		type = 1,
 		id = 46,
 		desc_after = "タシュケントから「おしおき」を受けた",
 		bg_name = "day",
@@ -888,8 +888,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[47] = {
-		type = 1,
 		desc_before = "「ゲーム☆ナイト」の時間だ",
+		type = 1,
 		id = 47,
 		desc_after = "いいゲームだった。GG",
 		bg_name = "dusk",
@@ -904,8 +904,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[48] = {
 		param = "4",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 48,
 		desc_after = "$1を調べた",
 		bg_name = "night",
@@ -915,8 +915,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[49] = {
-		type = 3,
 		desc_before = "不思議事件の調査",
+		type = 3,
 		id = 49,
 		desc_after = "不思議事件調査完了",
 		bg_name = "night",
@@ -952,8 +952,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[50] = {
-		type = 4,
 		desc_before = "休憩時間",
+		type = 4,
 		id = 50,
 		desc_after = "休憩時間",
 		bg_name = "aurora",
@@ -967,8 +967,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[51] = {
-		type = 1,
 		desc_before = "バルコニーで気分転換",
+		type = 1,
 		id = 51,
 		desc_after = "エムデンから「ヒント」をもらった",
 		bg_name = "aurora",
@@ -982,8 +982,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[52] = {
-		type = 1,
 		desc_before = "露天バーベキュー大会に参加しよう",
+		type = 1,
 		id = 52,
 		desc_after = "オーロラBBQ大会が大成功した",
 		bg_name = "aurora",
@@ -997,9 +997,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[53] = {
+		type = 1,
 		id = 53,
 		bg_name = "aurora",
-		type = 1,
 		time = {
 			14,
 			20
@@ -1037,8 +1037,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[54] = {
 		param = "3",
-		type = 2,
 		desc_before = "自由時間",
+		type = 2,
 		id = 54,
 		desc_after = "$1を調べた",
 		bg_name = "aurora",
@@ -1048,8 +1048,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[55] = {
-		type = 3,
 		desc_before = "不思議事件の調査",
+		type = 3,
 		id = 55,
 		desc_after = "真実を知ることができた",
 		bg_name = "aurora",

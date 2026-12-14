@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"被選者の道\n\n<size=45>永夜の序章</size>",
@@ -14,8 +14,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "撒丁教国·首都",
@@ -31,28 +31,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "午後、柔らかな日差しの中、静かな庭園で会合が開かれていた。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "こっちの情報によりますと、枢機卿団は今日最終結果を公表するそうですよ",
@@ -131,11 +131,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "世俗と宗教、王権と神権、ヒトと艦船…あまりにも損得勘定が多いですから",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "信仰だけならまだ平気ですけど…あの「神」は信仰の虚像だけではないですからね",
@@ -244,11 +244,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……それを知ってから、一晩たりともぐっすり眠れたことがありません……",
@@ -329,11 +329,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "私はあくまでサルデーニャ同盟の騎士。忠誠を誓ったのは我らが同盟のみ",

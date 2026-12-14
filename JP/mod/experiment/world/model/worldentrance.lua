@@ -31,15 +31,15 @@ function var_0_0.Setup(arg_2_0, arg_2_1, arg_2_2)
 
 	arg_2_0.marks = {
 		task_main = 0,
-		task = 0,
-		treasure_sairen = 0,
-		step = 0,
-		task_collecktion = 0,
+		task_following_main = 0,
+		task_following_boss = 0,
 		task_following = 0,
+		task_collecktion = 0,
+		task = 0,
 		treasure = 0,
 		sairen = 0,
-		task_following_main = 0,
-		task_following_boss = 0
+		treasure_sairen = 0,
+		step = 0
 	}
 end
 

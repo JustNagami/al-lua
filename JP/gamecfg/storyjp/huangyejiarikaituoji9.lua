@@ -6,9 +6,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_178",
 			bgm = "story-richang-westdaily",
 			actor = 102331,
 			nameColor = "#A9F548FF",
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "こぼした牛乳を掃除しているファーゴの姿が見えた。",
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 102331,
 			side = 2,
 			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			actor = 102331,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官……？",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 102331,
 			side = 2,
 			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			actor = 102331,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "よければ、こぼした牛乳の掃除を手伝ってほしい",
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "雑巾を手にし、ファーゴと一緒にしゃがみ込んで、床の牛乳を拭き取る。",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "そう言うやいなやファーゴは微笑んで――太陽の輝きのごとく、暖かくて優しい笑顔を見せた。",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "しかし、そんな素敵な笑顔はあっという間に消えた。",
@@ -415,27 +415,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "タオルを変えて、改めてファーゴの体についている牛乳を拭き始めた",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "二人だけの空間。いつもと違いファーゴの頬は赤く染まっていた。",

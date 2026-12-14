@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "顽皮标记",
 	time = 6.1,
-	color = "",
+	name = "顽皮标记",
+	init_effect = "",
+	id = 152069,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152069,
+	color = "",
 	icon = 152060,
 	last_effect = "Darkness",
 	effect_list = {
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				quota = 2,
-				time = 3,
 				target = "TargetSelf",
+				time = 3,
 				skill_id = 152069
 			}
 		}

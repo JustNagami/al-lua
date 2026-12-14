@@ -2,18 +2,18 @@ local var_0_0 = class("WSPortLeft", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	map = "table",
-	rtVanguard = "userdata",
 	rtFleet = "userdata",
+	rtVanguard = "userdata",
 	gid = "number",
 	rtShip = "userdata",
 	transform = "userdata",
-	rtBG = "userdata",
+	fleet = "table",
 	rtMain = "userdata",
-	fleet = "table"
+	rtBG = "userdata"
 }
 var_0_0.Listeners = {
-	onUpdateSelectedFleet = "OnUpdateSelectedFleet",
-	onUpdateShip = "OnUpdateShip"
+	onUpdateShip = "OnUpdateShip",
+	onUpdateSelectedFleet = "OnUpdateSelectedFleet"
 }
 
 function var_0_0.Setup(arg_1_0)

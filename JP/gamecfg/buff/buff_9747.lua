@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "迷雾强化I",
 	init_effect = "",
+	name = "迷雾强化I",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 9747,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddAttrRatio",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 1500
+				number = 1500,
+				attr = "dodgeRate"
 			}
 		}
 	}

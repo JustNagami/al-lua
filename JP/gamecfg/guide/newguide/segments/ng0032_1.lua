@@ -26,8 +26,8 @@ return {
 			style = {
 				text = "調合機能が開放されたわ",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = -277.2
 			}
 		},
@@ -40,15 +40,15 @@ return {
 			style = {
 				text = "ここをタップで確認して",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/RyzaCoreActivityUI(Clone)/adapt/tabs/5",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/RyzaCoreActivityUI(Clone)/adapt/tabs/5",
 				fingerPos = {
 					posY = -52.9,
 					posX = 73.91
@@ -68,15 +68,15 @@ return {
 			style = {
 				text = "調合機能を確認するわよ。まずはレシピね",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/RyzaCoreActivityUI(Clone)/page_list/RyzaAtelierCompositeRePage(Clone)/adapt/atelierBtn",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/RyzaCoreActivityUI(Clone)/page_list/RyzaAtelierCompositeRePage(Clone)/adapt/atelierBtn",
 				triggerType = {
 					1
 				}
@@ -90,14 +90,14 @@ return {
 			style = {
 				text = "レシピをタップすると必要な素材を確認できる",
 				mode = 1,
-				posY = 0,
 				dir = -1,
+				posY = 0,
 				posX = -122,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/Top/FormulaList/Frame/ScrollView",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/Top/FormulaList/Frame/ScrollView"
 					}
 				}
 			}
@@ -110,14 +110,14 @@ return {
 			style = {
 				text = "素材は採取地から入手できるわ",
 				mode = 1,
-				posY = 0,
 				dir = -1,
+				posY = 0,
 				posX = -122,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/Top/FormulaList/Frame/ScrollView",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/Top/FormulaList/Frame/ScrollView"
 					}
 				}
 			}
@@ -130,14 +130,14 @@ return {
 			style = {
 				text = "一部の素材は母港依頼から入手できるわよ",
 				mode = 1,
-				posY = 0,
 				dir = -1,
+				posY = 0,
 				posX = -122,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/Top/FormulaList/Frame/ScrollView",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/Top/FormulaList/Frame/ScrollView"
 					}
 				}
 			}

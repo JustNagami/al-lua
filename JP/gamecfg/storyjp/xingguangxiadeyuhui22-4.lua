@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "theme-starbeast",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――！！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この音…エネルギータワーが爆発した！？",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちっ……バリアが突破される前にエネルギータワーがオーバーヒートしたか…！",
 			typewriter = {
 				speed = 0.05,
@@ -159,27 +159,27 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_4",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "アドミラル・ヒッパー級……最大の戦果にしてやる！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_4",
 			hidePaintObj = true,
 			say = "広大な星空に向かい、ヒッパーは宣戦布告を高らかに響かせた。",
@@ -336,10 +336,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_4",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "ふふ……",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_4",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "ほざきやがれっての！",
 			typewriter = {
 				speed = 0.05,

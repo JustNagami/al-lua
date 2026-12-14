@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "ここをタップすると、ノーマルとハードを切り替えられるわ",
 				mode = 1,
-				dir = -1,
 				char = "char",
 				posY = -98.3,
+				dir = -1,
 				posX = -435.3,
 				uiset = {}
 			},

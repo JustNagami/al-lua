@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			bgName = "bg_jufengv3_1",
 			bgm = "battle-nightmare-theme",
 			actor = 9600150,
 			nameColor = "#A9F548FF",
@@ -33,17 +33,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 9600150,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あっ……！みんな、あれを見てください！本当に島が現れましたよ！？",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "うるさいわね……私の財宝なんてとっくに数え切れないほどあるの。覚えてるほうが無理があるわ",
@@ -169,11 +169,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "重要なのは、この群島は一般に流通してる海図になく、島に原住民の姿すら見当たらないこと",
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それかお宝群島とか……？宝の地図によると、大量の宝物が眠ってるみたいだし……",
@@ -347,11 +347,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "復讐の女王船団の団長として、私たちが発見したこの無人島は――",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -385,17 +385,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

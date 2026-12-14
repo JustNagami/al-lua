@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			fontsize = 60,
 			side = 2,
 			bgName = "star_level_bg_306",
 			dir = 1,
 			bgm = "story-worldα-brokenlight",
+			fontsize = 60,
 			actor = 900332,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,10 +50,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
+			side = 2,
 			say = "司令部執務室の中、アンジュは目の前の資料を眺めながら顔をしかめた。",
 			typewriter = {
 				speed = 0.05,
@@ -252,10 +252,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "外部から支援を調達できるかもしれませんわ",
 			typewriter = {
 				speed = 0.05,
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "目の前に見覚えのある赤黒い姿が宙に浮かんでいた。",
@@ -284,10 +284,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_306",
 			paintingNoise = true,
-			actorName = "赤城(META)",
+			nameColor = "#C3ABFF",
 			bgm = "story-amahara-stage3",
 			actor = 900451,
-			nameColor = "#C3ABFF",
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "ごきげんよう。見知らぬ旧知よ",
 			typewriter = {
@@ -295,17 +295,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -355,10 +355,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "天域の管理端末がここの異常を察知したので、様子を見に来ましたわ",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "面白いですけど、異常でもありますわ",
 			typewriter = {
@@ -423,10 +423,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "状況は把握してます。解決法も思いつきました",
 			typewriter = {
@@ -438,10 +438,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "見知らぬ旧知よ、この夢境はあなたによって生まれたのですから、今この場に誰が現れるのが合理的だと思います？",
 			typewriter = {
@@ -505,10 +505,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "分かりました。今から「アマハラ」艦に戻って、管理端末と一緒に策を練ってみます",
 			typewriter = {
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "戻る前に一つ、1つ質問をさせてください",
 			typewriter = {
@@ -535,10 +535,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "もし、全員が夢から目を覚ましたのに、その夢が終わってなかったら、その夢は――まだ夢だと言えますか？",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "ふふっ、ゆっくりお考えくださいまし",
 			typewriter = {
@@ -577,10 +577,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "赤城(META)",
-			actor = 900448,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900448,
+			actorName = "赤城(META)",
 			hidePaintObj = true,
 			say = "後日またお会いできましたら、その時に答えを聞かせてください",
 			typewriter = {
@@ -589,28 +589,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_306",
+			side = 2,
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「赤城」が消え、その場に残されたアンジュとヘレナと顔を見合わせた。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -644,12 +644,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_306",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

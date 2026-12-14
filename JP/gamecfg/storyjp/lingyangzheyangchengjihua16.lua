@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room2",
+			bgm = "qe-ova-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "最近、ナビィは運動に夢中になっている。",
-			bgm = "qe-ova-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "いや、「運動」というより、バランス感覚や体の制御を必要とするトレーニングに熱を上げている、と言った方が正しいかもしれない。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "筋トレや有酸素運動にはほとんど興味を示さない彼女だが、体幹やバランス周りの項目には意外とノリノリのようだ。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "そして今日の午後も、ナビィに誘われて近くのジムへとやってきた。",
@@ -70,27 +70,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg10",
 			say = "バランスボールの上にしっかり座り込みながら、両足を浮かせ体幹だけでバランスを取っているナビィ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg10",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg10",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg10",
 			hidePaintObj = true,
 			say = "ナビィは自信満々の様子で、軽く体を揺らしてみせた。",
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg10",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg10",
 			hidePaintObj = true,
 			say = "小さな悲鳴とともに、ナビィは床に転がり落ちてしまった。",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg10",
 			hidePaintObj = true,
 			say = "支えようと手を伸ばしたが、間に合わなかった。",
@@ -208,11 +208,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			actorName = "ナビィ",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "うぅ……痛ったた……",
 			typewriter = {
@@ -220,17 +220,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "起こそうとナビィに手を差し出したが、軽く押し返された。",
@@ -270,10 +270,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "大丈夫！むしろ{tb}、あんたのせいで注意力が散ったから落ちたんだもん！",
 			typewriter = {
@@ -285,10 +285,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "ふん！今のはノーカンよ！もう一回やるわ！今度こそ新記録を出してみせるんだから！",
 			typewriter = {
@@ -297,27 +297,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "かれこれ1時間ほどやり続けて、ようやくジムから出ることにした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "うちに帰る途中も「次こそ今日の記録を更新する」と何度も話すナビィだった――",

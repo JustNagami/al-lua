@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026DOA三期活动 EX 距离增减伤机制",
 	init_effect = "",
+	name = "2026DOA三期活动 EX 距离增减伤机制",
+	time = 0,
 	stack = 1,
 	id = 201744,
 	picture = "",
@@ -16,8 +16,8 @@ return {
 				attr = "damageRatioBullet",
 				displacement_convert = {
 					rate = -0.02,
-					base = 20,
-					max = 1
+					max = 1,
+					base = 20
 				}
 			}
 		},
@@ -30,8 +30,8 @@ return {
 				attr = "damageRatioBullet",
 				displacement_convert = {
 					rate = -0.02,
-					base = 20,
-					max = 1
+					max = 1,
+					base = 20
 				}
 			}
 		},
@@ -44,8 +44,8 @@ return {
 				attr = "damageRatioBullet",
 				displacement_convert = {
 					rate = -0.02,
-					base = 20,
-					max = 1
+					max = 1,
+					base = 20
 				}
 			}
 		}

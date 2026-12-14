@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -82,8 +82,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16690002,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								0,
 								0,
@@ -96,8 +96,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16690003,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								-5,
 								0,
@@ -110,8 +110,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16690002,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								0,
 								0,
@@ -136,9 +136,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16690003,
-							reinforceDelay = 6,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								0,
 								0,
@@ -151,9 +151,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16690003,
-							reinforceDelay = 6,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								0,
 								0,
@@ -168,8 +168,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16690002,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								-5,
 								0,
@@ -182,8 +182,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16690001,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								-10,
 								0,
@@ -196,8 +196,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16690001,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								-10,
 								0,
@@ -210,8 +210,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16690002,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								-5,
 								0,
@@ -249,9 +249,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16690313,
-							reinforceDelay = 6,
-							delay = 0.1,
 							sickness = 0.1,
+							delay = 0.1,
+							reinforceDelay = 6,
 							corrdinate = {
 								-10,
 								0,
@@ -267,8 +267,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16690003,
-							delay = 1,
 							sickness = 0.1,
+							delay = 1,
 							corrdinate = {
 								5,
 								0,
@@ -281,8 +281,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16690003,
-							delay = 1,
 							sickness = 0.1,
+							delay = 1,
 							corrdinate = {
 								5,
 								0,

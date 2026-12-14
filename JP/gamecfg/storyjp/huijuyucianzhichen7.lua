@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"風塵積もる此岸\n\n<size=45>七 企図</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_177",
+			bgm = "theme-dailyfuture",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "？？？·？？？",
-			bgm = "theme-dailyfuture",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "なにもない空間の中で、ぼつりと精巧な「庭園」が佇んでいる。",
@@ -57,10 +57,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -71,10 +71,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9705030,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "もう26回もため息をついてるわよ。メンフィス",
 			typewriter = {
 				speed = 0.05,
@@ -85,10 +85,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "はあ……",
 			typewriter = {
 				speed = 0.05,
@@ -99,10 +99,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9705030,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "27回目……",
 			typewriter = {
 				speed = 0.05,
@@ -113,10 +113,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ヘレナが任務を残してからずっとこっちの連絡に出ないわ",
 			typewriter = {
 				speed = 0.05,
@@ -127,10 +127,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……一体どういうこと？",
 			typewriter = {
 				speed = 0.05,
@@ -141,10 +141,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "指揮官があんなに危ない目に遭っているのに……なぜ行かせてくれないの？",
 			typewriter = {
 				speed = 0.05,
@@ -155,10 +155,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9712010,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ヘレナにはヘレナの考えがありますからね。それにヨークタウンも同意したじゃないですか？",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ヴェスタルは気にならないの？今回の任務はあなたも適性があるのに、ヘレナはあなたじゃなく霞を選んだ！",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "あの子…私たちを指揮官に近づけさせないつもりじゃないでしょうね…",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9712010,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……ふぅ……",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "あ。霞、もう出発するの？",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "気をつけて。指揮官のことを頼んだわよ",
 			typewriter = {
 				speed = 0.05,
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "青い光とともに「META」の霞が庭園から消えた。",
@@ -277,10 +277,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……やっぱり心配ね……",
 			typewriter = {
 				speed = 0.05,
@@ -291,10 +291,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702020,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "神通がまだつながっているわね……もう少し注意してくるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -302,13 +302,13 @@ return {
 			}
 		},
 		{
-			actor = 9705030,
+			nameColor = "#C3ABFF",
 			side = 0,
 			bgName = "star_level_bg_177",
-			actorName = "二人",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#C3ABFF",
+			dir = 1,
+			actor = 9705030,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_177",
 			dir = 1,
+			bgName = "star_level_bg_177",
 			bgm = "beverly_short_inst",
 			actor = 900316,
 			nameColor = "#C3ABFF",
@@ -341,17 +341,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -362,10 +362,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "どんなことが起きても、全力で守るから……",
 			typewriter = {
 				speed = 0.05,
@@ -386,28 +386,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuguang_6",
+			bgm = "theme-richard",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "実験場β　アビータの防衛ライン・中階層",
-			bgm = "theme-richard",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "「ラバーズ」と「エンプレス」――二人のアビータがエックスの侵攻を阻止するために用意した防衛体系。",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "「ボノム・リシャール」が侵攻してきて以来、ラバーズによる防衛戦力は一気に数倍にまで膨らんでいた。",
@@ -437,8 +437,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "そのせいか、「ボノム・リシャール」はすでに一週間近く戦線を上げられていない。",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "そして今日――",
@@ -459,30 +459,30 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_zhuguang_6",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#BDBDBD",
-			say = "あれれー？さっきから抵抗が弱くなっているよ？",
 			bgm = "theme-themagiciani",
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
+			say = "あれれー？さっきから抵抗が弱くなっているよ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -568,8 +568,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "いつもなら聞き慣れた声が響くだろうが、今はなにもない。",
@@ -592,8 +592,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_6",
 			hidePaintObj = true,
 			say = "死の静寂が続く。",
@@ -616,12 +616,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_zhuguang_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "さあ、「実験場β」へ！！！！",
 			typewriter = {
 				speed = 0.05,
@@ -629,8 +629,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -646,8 +646,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.5,
 					dur = 0.1,
 					number = 3
@@ -663,8 +663,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 3,
 					dur = 0.1,
 					number = 3

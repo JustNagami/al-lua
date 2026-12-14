@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "スカパ・フロー地下",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "指揮官の作戦通りヴァンガードたちを派遣し、「キャメロット」を用いて「ナラク」に突入させてから、エリザベスはずっと地下通路にいた。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "時間が刻一刻と過ぎていき、エリザベスの思考は「キャメロット」の方に移った。",
@@ -133,29 +133,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "ディンディンディン――ドンドンドン――",
 			bgm = "theme-thedeathxiii",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ディンディンディン――ドンドンドン――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -211,10 +211,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ミスDの通信機…？",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「ナラク」での救出任務は無事に済み、長門と比叡にも「META」侵食の浄化を行いました！",
 			typewriter = {
 				speed = 0.05,
@@ -271,10 +271,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ……陛下、申し訳ないですが…「扉」から出ることが不可能のようです…",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "承知しました！",
 			typewriter = {
 				speed = 0.05,

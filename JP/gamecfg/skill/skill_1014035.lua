@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "航速与弹幕",
 	cd = 0,
+	picture = "0",
+	desc = "buff",
 	painting = 0,
 	id = 1014035,
-	picture = "0",
 	castCV = "skill",
-	desc = "buff",
 	aniEffect = {
 		effect = "jineng",
 		offset = {

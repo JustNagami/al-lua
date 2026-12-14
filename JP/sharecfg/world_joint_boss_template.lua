@@ -34,13 +34,13 @@ pg.base.world_joint_boss_template = {}
 
 ;(function()
 	pg.base.world_joint_boss_template[1] = {
-		state = "always",
 		name = "飛龍(META)",
-		painting = "feilong",
 		boss_level_id = 1,
-		id = 1,
-		meta_id = 970701,
+		state = "always",
 		item_id = 100000,
+		painting = "feilong",
+		meta_id = 970701,
+		id = 1,
 		description = {
 			{
 				"赤青五光雨",
@@ -63,13 +63,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[2] = {
-		state = "always",
 		name = "アーク・ロイヤル(META)",
-		painting = "huangjiafangzhou",
 		boss_level_id = 16,
-		id = 2,
-		meta_id = 970702,
+		state = "always",
 		item_id = 100000,
+		painting = "huangjiafangzhou",
+		meta_id = 970702,
+		id = 2,
 		description = {
 			{
 				"フリーシューター",
@@ -92,13 +92,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[3] = {
-		state = "always",
 		name = "ヘレナ(META)",
-		painting = "hailunna",
 		boss_level_id = 31,
-		id = 3,
-		meta_id = 970201,
+		state = "always",
 		item_id = 100000,
+		painting = "hailunna",
+		meta_id = 970201,
+		id = 3,
 		description = {
 			{
 				"スキャナー・ハッキング",
@@ -125,13 +125,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[4] = {
-		state = "always",
 		name = "蒼龍(META)",
-		painting = "canglong",
 		boss_level_id = 46,
-		id = 4,
-		meta_id = 970703,
+		state = "always",
 		item_id = 100000,
+		painting = "canglong",
+		meta_id = 970703,
+		id = 4,
 		description = {
 			{
 				"赤短朱焔",
@@ -158,13 +158,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[5] = {
-		state = "always",
 		name = "グナイゼナウ(META)",
-		painting = "genaisennao",
 		boss_level_id = 61,
-		id = 5,
-		meta_id = 970401,
+		state = "always",
 		item_id = 100000,
+		painting = "genaisennao",
+		meta_id = 970401,
+		id = 5,
 		description = {
 			{
 				"シュトェールング・チェーン",
@@ -187,13 +187,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[6] = {
-		state = "always",
 		name = "シャルンホルスト(META)",
-		painting = "shaenhuosite",
 		boss_level_id = 76,
-		id = 6,
-		meta_id = 970402,
+		state = "always",
 		item_id = 100000,
+		painting = "shaenhuosite",
+		meta_id = 970402,
+		id = 6,
 		description = {
 			{
 				"アイゼン・ルーテ",
@@ -216,13 +216,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[7] = {
-		state = "always",
 		name = "レパルス(META)",
-		painting = "fanji",
 		boss_level_id = 91,
-		id = 7,
-		meta_id = 970403,
+		state = "always",
 		item_id = 100000,
+		painting = "fanji",
+		meta_id = 970403,
+		id = 7,
 		description = {
 			{
 				"ファイアワーク・レパルス",
@@ -254,13 +254,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[8] = {
-		state = "always",
 		name = "レナウン(META)",
-		painting = "shengwang",
 		boss_level_id = 106,
-		id = 8,
-		meta_id = 970404,
+		state = "always",
 		item_id = 100000,
+		painting = "shengwang",
+		meta_id = 970404,
+		id = 8,
 		description = {
 			{
 				"メテオレイン",
@@ -297,13 +297,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[9] = {
-		state = "always",
 		name = "アリゾナ(META)",
-		painting = "yalisangna",
 		boss_level_id = 121,
-		id = 9,
-		meta_id = 970503,
+		state = "always",
 		item_id = 100000,
+		painting = "yalisangna",
+		meta_id = 970503,
+		id = 9,
 		description = {
 			{
 				"広がる悲しみ",
@@ -330,13 +330,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[10] = {
-		state = "always",
 		name = "クイーン・エリザベス(META)",
-		painting = "yilishabainvwang",
 		boss_level_id = 136,
-		id = 10,
-		meta_id = 970504,
+		state = "always",
 		item_id = 100000,
+		painting = "yilishabainvwang",
+		meta_id = 970504,
+		id = 10,
 		description = {
 			{
 				"「クイーン・エリザベス」象限展開",
@@ -363,13 +363,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[11] = {
-		state = "always",
 		name = "アルジェリー(META)",
-		painting = "aerjiliya",
 		boss_level_id = 151,
-		id = 11,
-		meta_id = 970302,
+		state = "always",
 		item_id = 100000,
+		painting = "aerjiliya",
+		meta_id = 970302,
+		id = 11,
 		description = {
 			{
 				"ピラー・オブ・シン",
@@ -396,13 +396,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[12] = {
-		state = "always",
 		name = "神通(META)",
-		painting = "shentong",
 		boss_level_id = 166,
-		id = 12,
-		meta_id = 970205,
+		state = "always",
 		item_id = 100000,
+		painting = "shentong",
+		meta_id = 970205,
+		id = 12,
 		description = {
 			{
 				"策謀の鉄壁",
@@ -434,13 +434,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[13] = {
-		state = "always",
 		name = "キーロフ(META)",
-		painting = "jiluofu",
 		boss_level_id = 181,
-		id = 13,
-		meta_id = 970206,
+		state = "always",
 		item_id = 100000,
+		painting = "jiluofu",
+		meta_id = 970206,
+		id = 13,
 		description = {
 			{
 				"マシナリー・サポート",
@@ -467,13 +467,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[14] = {
-		state = "always",
 		name = "ロドニー(META)",
-		painting = "luodeni",
 		boss_level_id = 196,
-		id = 14,
-		meta_id = 970505,
+		state = "always",
 		item_id = 100000,
+		painting = "luodeni",
+		meta_id = 970505,
+		id = 14,
 		description = {
 			{
 				"次元超越",
@@ -505,13 +505,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[15] = {
-		state = "always",
 		name = "ウィチタ(META)",
-		painting = "weiqita",
 		boss_level_id = 211,
-		id = 15,
-		meta_id = 970304,
+		state = "always",
 		item_id = 100000,
+		painting = "weiqita",
+		meta_id = 970304,
+		id = 15,
 		description = {
 			{
 				"善戦敢闘",
@@ -543,13 +543,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[16] = {
-		state = "always",
 		name = "長門(META)",
-		painting = "changmen",
 		boss_level_id = 226,
-		id = 16,
-		meta_id = 970506,
+		state = "always",
 		item_id = 100000,
+		painting = "changmen",
+		meta_id = 970506,
+		id = 16,
 		description = {
 			{
 				"月は満ち欠け",
@@ -576,13 +576,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[17] = {
-		state = "always",
 		name = "大鳳(META)",
-		painting = "dafeng",
 		boss_level_id = 241,
-		id = 17,
-		meta_id = 970705,
+		state = "always",
 		item_id = 100000,
+		painting = "dafeng",
+		meta_id = 970705,
+		id = 17,
 		description = {
 			{
 				"彼岸の境界",
@@ -609,13 +609,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[18] = {
-		state = "always",
 		name = "ホーネット(META)",
-		painting = "dahuangfeng",
 		boss_level_id = 256,
-		id = 18,
-		meta_id = 970706,
+		state = "always",
 		item_id = 100000,
+		painting = "dahuangfeng",
+		meta_id = 970706,
+		id = 18,
 		description = {
 			{
 				"低軌道強襲",
@@ -642,13 +642,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[19] = {
-		state = "always",
 		name = "江風(META)",
-		painting = "jiangfeng",
 		boss_level_id = 271,
-		id = 19,
-		meta_id = 970108,
+		state = "always",
 		item_id = 100000,
+		painting = "jiangfeng",
+		meta_id = 970108,
+		id = 19,
 		description = {
 			{
 				"二刀流・夕照",
@@ -675,13 +675,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[20] = {
-		state = "stop",
 		name = "夕立(META)",
-		painting = "xili",
 		boss_level_id = 286,
-		id = 20,
-		meta_id = 970109,
+		state = "stop",
 		item_id = 100000,
+		painting = "xili",
+		meta_id = 970109,
+		id = 20,
 		description = {
 			{
 				"引っ掻いてやるぜ",
@@ -708,13 +708,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[21] = {
-		state = "stop",
 		name = "ヨークタウン(META)",
-		painting = "yuekecheng",
 		boss_level_id = 301,
-		id = 21,
-		meta_id = 970708,
+		state = "stop",
 		item_id = 100000,
+		painting = "yuekecheng",
+		meta_id = 970708,
+		id = 21,
 		description = {
 			{
 				"被観測者の哲学",
@@ -746,13 +746,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[22] = {
-		state = "stop",
 		name = "レーゲンスブルク(META)",
-		painting = "leigensibao",
 		boss_level_id = 316,
-		id = 22,
-		meta_id = 970211,
+		state = "stop",
 		item_id = 100000,
+		painting = "leigensibao",
+		meta_id = 970211,
+		id = 22,
 		description = {
 			{
 				"強者殺猟",
@@ -779,13 +779,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[23] = {
-		state = "stop",
 		name = "ブリストル(META)",
-		painting = "bulisituoer",
 		boss_level_id = 331,
-		id = 23,
-		meta_id = 970112,
+		state = "stop",
 		item_id = 100000,
+		painting = "bulisituoer",
+		meta_id = 970112,
+		id = 23,
 		description = {
 			{
 				"ランプ使用_目星極振り",
@@ -817,13 +817,13 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[24] = {
-		state = "stop",
 		name = "サラトガ(META)",
-		painting = "salatuojia",
 		boss_level_id = 346,
-		id = 24,
-		meta_id = 970710,
+		state = "stop",
 		item_id = 100000,
+		painting = "salatuojia",
+		meta_id = 970710,
+		id = 24,
 		description = {
 			{
 				"パニッシュ★フロムスカイ",
@@ -850,12 +850,12 @@ pg.base.world_joint_boss_template = {}
 		}
 	}
 	pg.base.world_joint_boss_template[25] = {
-		item_id = 100000,
 		name = "ル・テリブル(META)",
-		painting = "kebu",
 		boss_level_id = 361,
-		id = 25,
+		item_id = 100000,
+		painting = "kebu",
 		meta_id = 970115,
+		id = 25,
 		description = {
 			{
 				"書物庫の管理者",

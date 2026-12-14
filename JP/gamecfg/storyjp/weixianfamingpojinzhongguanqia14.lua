@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "ゲームメーカーグレートは春菜と唯が連れ去られたことでバランスが調整されたと考えたのか、ララたちの艤装は再び稼働を始めた。",
 			bgm = "story-richang-refreshing",
+			say = "ゲームメーカーグレートは春菜と唯が連れ去られたことでバランスが調整されたと考えたのか、ララたちの艤装は再び稼働を始めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "まだ敵の数は多かったが、ララたちの復帰もあり、一行は力を合わせることで無事撃退することができた。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "しかし、勝利に喜ぶ余裕などあるはずもない。特にララは焦りで気が気でなかったが、現状どうすることもできずにいた。",
 			typewriter = {
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "「ゲームメーカーグレート」のモニターには、春菜と唯の居場所と、二人が無事であることを示すバイタルサインが表示されていた。",
 			typewriter = {
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信機",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "ーー！",

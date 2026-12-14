@@ -111,8 +111,8 @@ function var_0_0.CalcWeanponCD(arg_11_0, arg_11_1)
 end
 
 local var_0_2 = {
-	attribute_cd = "cd_normal",
-	equip_info_34 = "equip_info_33"
+	equip_info_34 = "equip_info_33",
+	attribute_cd = "cd_normal"
 }
 local var_0_3
 

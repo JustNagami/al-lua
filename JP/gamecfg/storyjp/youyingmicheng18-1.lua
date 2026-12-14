@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "ある普通の後方要員",
+			nameColor = "#A9F548FF",
 			bgm = "theme-magicalnight-mystic",
 			actor = 317030,
-			NextIcon = 1,
+			actorName = "ある普通の後方要員",
 			hidePaintObj = true,
 			say = "「今日、新紀元シティNO.3に到着した……」",
 			typewriter = {
@@ -18,8 +18,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -34,10 +34,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "ある普通の後方要員",
-			NextIcon = 1,
-			actor = 317030,
 			nameColor = "#A9F548FF",
+			actorName = "ある普通の後方要員",
+			actor = 317030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "「ここでは…人は束の間、痛みを忘れて楽しさに浸れる……閉園の時までは」",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -70,14 +70,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
+			actorName = "？？",
 			side = 2,
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			actor = 299035,
-			actorName = "？？",
+			NextIcon = 1,
 			say = "やーっと来てくれた～",
 			typewriter = {
 				speed = 0.05,
@@ -90,9 +90,9 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 299035,
 			nameColor = "#FF9B93",
+			actor = 299035,
+			NextIcon = 1,
 			say = "チェシャーはてっきり……もっと雰囲気をアツくしにゃいと、ここを気に入ってくれないと思ってたにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -105,11 +105,11 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			say = "はぁ？もう大事故の現場になりかけてるじゃない！",
+			actor = 900557,
+			NextIcon = 1,
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -125,9 +125,9 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 299035,
 			nameColor = "#FF9B93",
+			actor = 299035,
+			NextIcon = 1,
 			say = "遊園地にゃんだから、賑やかなのが当たり前じゃにゃい",
 			typewriter = {
 				speed = 0.05,
@@ -135,12 +135,12 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			side = 2,
+			actor = 299035,
 			NextIcon = 1,
 			say = "笑って叫んで、あちこちみんなが動き回ってて、すっごく楽しいじゃにゃ～い",
 			typewriter = {
@@ -154,9 +154,9 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "要するにこの子は、ここが前まで退屈すぎたのが不満だったのよ",
 			typewriter = {
@@ -165,12 +165,12 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			side = 2,
+			actor = 299035,
 			NextIcon = 1,
 			say = "そうそう♪",
 			typewriter = {
@@ -184,9 +184,9 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 299035,
 			nameColor = "#FF9B93",
+			actor = 299035,
+			NextIcon = 1,
 			say = "お店は律儀に塩が2倍のメニューを作って、お客は律儀に値段が2倍の飲み物を買って～。みーんな、律儀すぎるにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_108",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――だからここをひっかき回したわけか……本当の遊園地はちょっと「手に負えない」方がいいと思ってるのか",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_108",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――面白い考え方ではあるけど…",
 			typewriter = {
 				speed = 0.05,
@@ -227,9 +227,9 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 299035,
 			nameColor = "#FF9B93",
+			actor = 299035,
+			NextIcon = 1,
 			say = "あれれ、チェシャーにお説教しに来たんじゃにゃいの？",
 			typewriter = {
 				speed = 0.05,
@@ -242,9 +242,9 @@ return {
 			bgName = "star_level_bg_108",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 299035,
 			nameColor = "#FF9B93",
+			actor = 299035,
+			NextIcon = 1,
 			say = "えへへ、なんだかチェシャー、ちょっと嬉しくなってきたにゃ～",
 			typewriter = {
 				speed = 0.05,
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

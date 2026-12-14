@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "battle-starcity-rhythm",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_301",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_301",
 			say = "辺りが濃い霧によって覆われ、気づくと自分たちは廃工場の前に立っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Unbelievable～！広告カードを拾ったら、ほんとに廃工場に飛ばされちゃった！",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっぱり……どこか引っかかりますね……",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「広告カードを拾った者は廃工場の中に閉じ込められ、同じカードを3枚集めなければ脱出できない」……",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですが、私たちは工場ゲートの外にいます……つまり工場の中に入らなければ、そもそも閉じ込められることはありませんが……",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ入りますか……？",
 			typewriter = {
 				speed = 0.05,
@@ -122,13 +122,13 @@ return {
 			}
 		},
 		{
-			actor = 101580,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_301",
-			actorName = "二人",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 101580,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "もちろん入らないよ！ もちろん入るよ～",
 			typewriter = {
@@ -153,10 +153,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えええ！！？なんで入るの！",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だって面白そうじゃない。それに、ぼくたちが受けた依頼はこの異常現象を解決することだよ",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "案内標識？ちょっと見てくる～",
 			typewriter = {
 				speed = 0.05,
@@ -207,29 +207,29 @@ return {
 			}
 		},
 		{
-			actor = 107200,
-			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 107200,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あったよ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -253,10 +253,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「休業日、現在閉鎖中、お引き取りください」って……はぁ？",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……？",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えぇ……？",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この前のバイトは無休だったのに！許せない！",
 			typewriter = {
 				speed = 0.05,
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "リシャールは閉ざされた工場ゲートの前まで歩み寄り、力強く叩いた。",
@@ -343,27 +343,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_301",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_301",
 			say = "3回ノックすると、廃工場のゲートが轟音とともに崩れ落ちた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "続いては外壁、そして連鎖反応が起きたように工場内のすべての物が次々と崩壊していった。",
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "わずか30秒ほどで、廃工場は瓦礫と化し、そのまま消え去ってしまった。",
@@ -396,10 +396,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれ……？",
 			typewriter = {
 				speed = 0.05,
@@ -410,10 +410,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いったい何が起きたんです？",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……カメラを回しっぱなしにしといてよかったぁ！今のは最高の素材になるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -438,10 +438,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの崩壊の仕方、強い外力による衝撃を受けて完全に瓦解したように見えますけど……",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さすがはスーパースターのボノム・リシャール……パワーまでも最強だった……",
 			typewriter = {
 				speed = 0.05,
@@ -479,10 +479,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっと……扉を軽くノックしただけなんだけど～",
 			typewriter = {
 				speed = 0.05,
@@ -493,10 +493,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ま、まぁ何が起きたかはさっぱりだけど、問題は解決できたみたいだしいっか～",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さぁ、依頼を報告して広告宣伝許可証を手に入れよう！",
 			typewriter = {
 				speed = 0.05,

@@ -108,9 +108,9 @@ function var_0_0.bindEvent(arg_2_0)
 		end
 
 		arg_2_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			energyDisplay = true,
 			leastLimitMsg = i18n("battle_preCombatMediator_leastLimit"),
 			quitTeam = arg_10_1 ~= nil,

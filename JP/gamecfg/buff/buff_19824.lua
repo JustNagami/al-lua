@@ -8,8 +8,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.2
+					number = 0.2,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -18,8 +18,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.2
+					number = 0.2,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -32,8 +32,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.222
+					number = 0.222,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -42,8 +42,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.222
+					number = 0.222,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -56,8 +56,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.244
+					number = 0.244,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -66,8 +66,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.244
+					number = 0.244,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -80,8 +80,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.266
+					number = 0.266,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -90,8 +90,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.266
+					number = 0.266,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -104,8 +104,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.288
+					number = 0.288,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -114,8 +114,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.288
+					number = 0.288,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -128,8 +128,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.31
+					number = 0.31,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -138,8 +138,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.31
+					number = 0.31,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -152,8 +152,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.332
+					number = 0.332,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -162,8 +162,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.332
+					number = 0.332,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -176,8 +176,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.354
+					number = 0.354,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -186,8 +186,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.354
+					number = 0.354,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -200,8 +200,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.376
+					number = 0.376,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -210,8 +210,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.376
+					number = 0.376,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
@@ -224,8 +224,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.4
+					number = 0.4,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			},
 			{
@@ -234,15 +234,15 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu",
-					number = 0.4
+					number = 0.4,
+					attr = "CRIDMG_TAG_EHC_naximofubeilianjiansu"
 				}
 			}
 		}
 	},
-	init_effect = "jinengchufared",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "jinengchufared",
 	picture = "",
 	desc = "",
 	stack = 1,

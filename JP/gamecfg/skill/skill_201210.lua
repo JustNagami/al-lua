@@ -1,8 +1,8 @@
 return {
-	id = 201210,
-	name = "2024鲁梅活动 BOSS星之兽召唤小怪 B3",
 	cd = 0,
+	name = "2024鲁梅活动 BOSS星之兽召唤小怪 B3",
 	painting = 0,
+	id = 201210,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -25,49 +25,49 @@ return {
 					},
 					phase = {
 						{
-							switchType = 1,
+							switchParam = 1.5,
 							dive = "STATE_RAID",
 							switchTo = 1,
 							index = 0,
-							switchParam = 1.5,
+							switchType = 1,
 							setAI = 20005
 						},
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							dive = "STATE_FLOAT",
 							switchTo = 2,
+							switchParam = 0.5,
 							index = 1,
-							switchType = 1,
 							setAI = 20006,
 							addBuff = {
 								201213
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 3,
+							index = 2,
 							switchParam = 5,
 							addWeapon = {
 								3233207
 							}
 						},
 						{
-							index = 3,
 							switchType = 1,
 							switchTo = 4,
+							index = 3,
 							switchParam = 8.5,
 							addWeapon = {
 								3233208
 							}
 						},
 						{
-							switchParam = 300,
-							dive = "STATE_RAID",
-							switchTo = 1,
-							index = 4,
 							switchType = 1,
+							dive = "STATE_RAID",
+							index = 4,
+							switchParam = 300,
 							setAI = 20005,
+							switchTo = 1,
 							removeBuff = {
 								201213,
 								8007
@@ -105,49 +105,49 @@ return {
 					},
 					phase = {
 						{
-							switchType = 1,
+							switchParam = 1.5,
 							dive = "STATE_RAID",
 							switchTo = 1,
 							index = 0,
-							switchParam = 1.5,
+							switchType = 1,
 							setAI = 20005
 						},
 						{
-							switchParam = 1,
+							switchType = 1,
 							dive = "STATE_FLOAT",
 							switchTo = 2,
+							switchParam = 1,
 							index = 1,
-							switchType = 1,
 							setAI = 20006,
 							addBuff = {
 								201213
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 3,
+							index = 2,
 							switchParam = 5,
 							addWeapon = {
 								3233207
 							}
 						},
 						{
-							index = 3,
 							switchType = 1,
 							switchTo = 4,
+							index = 3,
 							switchParam = 8.5,
 							addWeapon = {
 								3233208
 							}
 						},
 						{
-							switchParam = 300,
-							dive = "STATE_RAID",
-							switchTo = 1,
-							index = 4,
 							switchType = 1,
+							dive = "STATE_RAID",
+							index = 4,
+							switchParam = 300,
 							setAI = 20005,
+							switchTo = 1,
 							removeBuff = {
 								201213,
 								8007
@@ -185,49 +185,49 @@ return {
 					},
 					phase = {
 						{
-							switchType = 1,
+							switchParam = 1.5,
 							dive = "STATE_RAID",
 							switchTo = 1,
 							index = 0,
-							switchParam = 1.5,
+							switchType = 1,
 							setAI = 20005
 						},
 						{
-							switchParam = 1,
+							switchType = 1,
 							dive = "STATE_FLOAT",
 							switchTo = 2,
+							switchParam = 1,
 							index = 1,
-							switchType = 1,
 							setAI = 20006,
 							addBuff = {
 								201213
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 3,
+							index = 2,
 							switchParam = 5,
 							addWeapon = {
 								3233207
 							}
 						},
 						{
-							index = 3,
 							switchType = 1,
 							switchTo = 4,
+							index = 3,
 							switchParam = 8.5,
 							addWeapon = {
 								3233208
 							}
 						},
 						{
-							switchParam = 300,
-							dive = "STATE_RAID",
-							switchTo = 1,
-							index = 4,
 							switchType = 1,
+							dive = "STATE_RAID",
+							index = 4,
+							switchParam = 300,
 							setAI = 20005,
+							switchTo = 1,
 							removeBuff = {
 								201213,
 								8007
@@ -265,49 +265,49 @@ return {
 					},
 					phase = {
 						{
-							switchType = 1,
+							switchParam = 1.5,
 							dive = "STATE_RAID",
 							switchTo = 1,
 							index = 0,
-							switchParam = 1.5,
+							switchType = 1,
 							setAI = 20005
 						},
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							dive = "STATE_FLOAT",
 							switchTo = 2,
+							switchParam = 0.5,
 							index = 1,
-							switchType = 1,
 							setAI = 20006,
 							addBuff = {
 								201213
 							}
 						},
 						{
-							index = 2,
 							switchType = 1,
 							switchTo = 3,
+							index = 2,
 							switchParam = 5,
 							addWeapon = {
 								3233207
 							}
 						},
 						{
-							index = 3,
 							switchType = 1,
 							switchTo = 4,
+							index = 3,
 							switchParam = 8.5,
 							addWeapon = {
 								3233208
 							}
 						},
 						{
-							switchParam = 300,
-							dive = "STATE_RAID",
-							switchTo = 1,
-							index = 4,
 							switchType = 1,
+							dive = "STATE_RAID",
+							index = 4,
+							switchParam = 300,
 							setAI = 20005,
+							switchTo = 1,
 							removeBuff = {
 								201213,
 								8007

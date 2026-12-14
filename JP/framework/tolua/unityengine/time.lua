@@ -6,12 +6,12 @@ local var_0_3 = {
 	frameCount = 1,
 	time = 0,
 	fixedDeltaTime = 0,
+	timeScale = 1,
 	unscaledTime = 0,
-	deltaTime = 0,
 	timeSinceLevelLoad = 0,
 	realtimeSinceStartup = 0,
 	unscaledDeltaTime = 0,
-	timeScale = 1,
+	deltaTime = 0,
 	fixedTime = 0
 }
 local var_0_4 = {

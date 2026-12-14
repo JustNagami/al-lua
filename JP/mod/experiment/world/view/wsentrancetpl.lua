@@ -2,12 +2,12 @@ local var_0_0 = class("WSEntranceTpl", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	markSigns = "table",
-	portCamp = "number",
+	markTFs = "table",
 	world = "table",
 	transform = "userdata",
-	tfMap = "userdata",
+	portCamp = "number",
 	entrance = "table",
-	markTFs = "table",
+	tfMap = "userdata",
 	tfArea = "userdata"
 }
 var_0_0.Listeners = {
@@ -27,41 +27,41 @@ var_0_0.DisplayOrder = {
 }
 var_0_0.prefabName = {
 	task_main = "DSJ_BX05_3D",
-	buff_a = "buff_a",
-	port_gray_2 = "mark_port_gray_2",
-	buff_h = "buff_h",
-	port_mark_new = "mark_port_tip_new",
-	port_2 = "mark_port_2",
-	buff_d = "buff_d",
-	task_following_main = "DSJ_BX05_3D",
-	step = "DSJ_BX05_3D",
 	task = "DSJ_BX03_3D",
-	treasure_sairen = "DSJ_BX06_3D",
+	port_gray_2 = "mark_port_gray_2",
+	port_mark = "mark_port_tip",
 	task_following_boss = "DSJ_BX07_3D",
+	buff_a = "buff_a",
+	buff_h = "buff_h",
+	buff_a2 = "buff_a2",
+	buff_h2 = "buff_h2",
+	port_mark_new = "mark_port_tip_new",
+	treasure_sairen = "DSJ_BX06_3D",
+	port_2 = "mark_port_2",
 	buff_d2 = "buff_d2",
 	currency = "currency",
 	port_gray_1 = "mark_port_gray_1",
 	port_1 = "mark_port_1",
 	mate = "mate",
-	buff_a2 = "buff_a2",
+	buff_d = "buff_d",
 	task_collecktion = "DSJ_BX08_3D",
 	task_following = "DSJ_BX03_3D",
 	treasure = "DSJ_BX01_3D",
 	sairen = "guangzhu",
 	core = "core",
-	buff_h2 = "buff_h2",
-	port_mark = "mark_port_tip"
+	task_following_main = "DSJ_BX05_3D",
+	step = "DSJ_BX05_3D"
 }
 var_0_0.offsetField = {
 	task_main = "offset_pos",
-	task = "offset_pos",
-	treasure_sairen = "offset_pos",
-	step = "offset_pos",
-	task_collecktion = "offset_pos",
-	task_following = "offset_pos",
-	treasure = "offset_pos",
 	task_following_main = "offset_pos",
-	task_following_boss = "offset_pos"
+	task_following_boss = "offset_pos",
+	task_following = "offset_pos",
+	task_collecktion = "offset_pos",
+	task = "offset_pos",
+	treasure = "offset_pos",
+	treasure_sairen = "offset_pos",
+	step = "offset_pos"
 }
 
 function var_0_0.Build(arg_1_0)

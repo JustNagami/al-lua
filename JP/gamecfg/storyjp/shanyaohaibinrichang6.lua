@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "ジャングルの奥に入って取材していたその時、背後の茂みから唐突にガサガサッと激しい物音が響いた。",
 			bgm = "doa-az-story-1",
+			say = "ジャングルの奥に入って取材していたその時、背後の茂みから唐突にガサガサッと激しい物音が響いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_520",
 			nameColor = "#A9F548FF",
 			say = "つーかまえたっ。 ジャングルに迷い込んだ人間くん♪",
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "振り返る間もなく後ろから襲われ、景色がぐるりと反転する。気づけば仰向けに地面へと倒れ込んでいた。",
 			typewriter = {
@@ -48,25 +48,25 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "カメラがどこかへ転がっていく中、目の前は獣耳のついた人影にすっかり覆い尽くされた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600151,
-			side = 2,
-			bgName = "star_level_bg_520",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_520",
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "にひひっ♪ 指揮官、捕獲完了♪",
 			typewriter = {
@@ -74,17 +74,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -92,14 +92,14 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "彼女は頭の両側に手をつき、体をまたぐようにして床に膝を下ろすと、こちらを自分の内に閉じ込めた。完全に逃げ場を塞がれ、起き上がることすら叶わない。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -123,10 +123,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ゆきの？これは一体……",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "わざと身を低くして距離を詰めてきた彼女は、いたずら大成功という風に瞳を輝かせている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -194,10 +194,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――で、その狩りの獲物が……",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――…ひとまず降りてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -321,14 +321,14 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "身を起こすどころか、彼女はさらに顔をぐいっと近づけ、悪戯っぽく笑う。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -352,10 +352,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……よく考えてるなー",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――了承した覚えはないんだが…",
 			typewriter = {
 				speed = 0.05,
@@ -435,28 +435,28 @@ return {
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "彼女はくるりと一回転すると、木漏れ日が差し込む空間へと駆け出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600151,
 			side = 2,
 			bgName = "star_level_bg_520",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600151,
 			nameColor = "#A9F548FF",
 			say = "振り返ったゆきのの髪先と獣耳が、光に照らされキラめく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -13,9 +13,9 @@ return {
 			style = {
 				text = "まずは生活エリアに行きましょう",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
@@ -36,9 +36,9 @@ return {
 			style = {
 				text = "離島経営が開放されています。生活エリアの該当ボタンで移動できます",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 200,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

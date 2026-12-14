@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 11100020,
-			side = 2,
 			bgName = "bg_tolove_1",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "うわっ！姉上、危ない！",
 			bgm = "story-richang-refreshing",
+			actor = 11100020,
+			nameColor = "#A9F548FF",
+			say = "うわっ！姉上、危ない！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "ゲームメーカーグレートの整備に集中しているララだが、ナナとモモが咄嗟に彼女を攻撃から押しのけた。",
 			typewriter = {
@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
-			say = "――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "ララの艤装すれすれをかすめた突然の一撃が、激しい水しぶきを天高く巻き上げる。",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "どうやって倒すか皆で相談している最中、ララが何かを閃いたかのように声を上げた。",
 			typewriter = {
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "武装システム起動してから動かなくなったゲームメーカーグレートが、ララの手で再び「蘇る」――",
 			typewriter = {
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "目標分析中――",
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "脅威レベル・高。正面から突っ込んでは負けます。慎重に戦いましょう",

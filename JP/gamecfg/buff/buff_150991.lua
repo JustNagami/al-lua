@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.015
+				number = 0.015,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.8,
-				skill_id = 150991,
 				target = "TargetSelf",
+				skill_id = 150991,
 				quota = 1
 			}
 		}
@@ -41,8 +41,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.015
+					number = 0.015,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -53,8 +53,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -69,8 +69,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.018
+					number = 0.018,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -97,8 +97,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.021
+					number = 0.021,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -109,8 +109,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -125,8 +125,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.025
+					number = 0.025,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -137,8 +137,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -153,8 +153,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.028
+					number = 0.028,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -165,8 +165,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -181,8 +181,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.031
+					number = 0.031,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -193,8 +193,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -209,8 +209,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.035
+					number = 0.035,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -221,8 +221,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -237,8 +237,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.039
+					number = 0.039,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -249,8 +249,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -265,8 +265,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.043
+					number = 0.043,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -277,8 +277,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
@@ -293,8 +293,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
+					number = 0.05,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -305,21 +305,21 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.8,
-					skill_id = 150991,
 					target = "TargetSelf",
+					skill_id = 150991,
 					quota = 1
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 150991,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150991,
+	color = "red",
 	icon = 150990,
 	last_effect = ""
 }

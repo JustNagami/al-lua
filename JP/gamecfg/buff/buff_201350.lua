@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "取消敌人移动范围限制",
 	init_effect = "",
+	name = "取消敌人移动范围限制",
+	time = 0,
 	stack = 1,
 	id = 201350,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				group = 1,
-				attr = "immuneAreaLimit",
-				number = 1
+				number = 1,
+				attr = "immuneAreaLimit"
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "immuneMaxAreaLimit",
-				number = 1
+				number = 1,
+				attr = "immuneMaxAreaLimit"
 			}
 		}
 	}

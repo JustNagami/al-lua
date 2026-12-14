@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "埠頭の倉庫にある予備のセーフハウス。名寄が影の中から音もなく姿を現した。",
+			bgName = "star_level_bg_148",
 			bgm = "story-wanderingcity-pv",
+			say = "埠頭の倉庫にある予備のセーフハウス。名寄が影の中から音もなく姿を現した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今のソーン・シティではいつ状況が変わるかわからないですけどね……",
 			typewriter = {
 				speed = 0.05,
@@ -58,10 +58,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、あまり時間は残されてませんけど……ワンダラーたちの勧誘に進展はありましたか？",
 			typewriter = {
 				speed = 0.05,
@@ -85,10 +85,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら？リストに載った者だけ……ですか？",
 			typewriter = {
 				speed = 0.05,
@@ -99,10 +99,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあそのリストに載っていない者は？指揮官は声かけるつもりはないのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -113,10 +113,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "例えば、ずっと離れず君に付き合っている……私とか？",
 			typewriter = {
 				speed = 0.05,
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			important = true,
@@ -139,18 +139,18 @@ return {
 					flag = 1,
 					content = "名寄を仲間に誘う",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 6,
 						flagValue = 100,
-						flagIndex = 6
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "仲間に誘わない",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 6,
 						flagValue = 0,
-						flagIndex = 6
+						flagID = 1
 					}
 				}
 			}
@@ -159,10 +159,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――名寄は最初から部外者なんかじゃないさ",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ワンダラー小隊へようこそ",
 			typewriter = {
 				speed = 0.05,
@@ -199,13 +199,13 @@ return {
 			}
 		},
 		{
-			actor = 900539,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900539,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ゲームの中でも人気なのが納得です♪",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――雲龍、情報を全部同期してくれ。そろそろ決断を下す頃だ",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――入隊の話はまた後にしよう。今すぐ名寄に頼みたいことがあるんだ",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ああ。市政管理ビルのセキュリティスタッフの直近のシフトを調べてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -273,10 +273,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――それが手に入れば、後顧の憂いなく行動できる",
 			typewriter = {
 				speed = 0.05,
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -329,10 +329,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――慎重を期しただけだ。雲龍、情報を全て同期してくれ",
 			typewriter = {
 				speed = 0.05,
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "雲龍が戦術指揮テーブルのホログラムシステムを起動させると、ソーン・シティの立体構造図が倉庫内に浮かび上がった。",
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "臨海研究所はここからそれほど遠くありませんわ。道中のプレイヤーを引きつけるだけなら少人数で事足りますけど、中の状況が不明な以上……何に出くわすかまでは……",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "君が決めてちょうだい。どんな選択でも……お姉さまは共にありますからね",
 			typewriter = {
 				speed = 0.05,
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "情報、盟友、切り札……そして、来たる選択の時。机上に並べられた布石のすべてが、最後の一手を待っている。",
@@ -442,13 +442,13 @@ return {
 			}
 		},
 		{
-			important = true,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			say = "市政管理システム：この選択で、物語の結末が決められる。",
 			sayColor = "#ff5c5c",
 			bgm = "story-wanderingcity-pv",
+			important = true,
+			hidePaintObj = true,
+			say = "市政管理システム：この選択で、物語の結末が決められる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,32 +457,32 @@ return {
 				{
 					content = "零号協議を起動する",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 7,
 						flagValue = 1000,
-						flagIndex = 7
+						flagID = 1
 					}
 				},
 				{
 					content = "管理ビルへ突入する",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 7,
 						flagValue = 2000,
-						flagIndex = 7
+						flagID = 1
 					}
 				},
 				{
 					content = "様子見する",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 7,
 						flagValue = 3000,
-						flagIndex = 7
+						flagID = 1
 					}
 				}
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA12",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -496,8 +496,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA13",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -524,8 +524,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA14",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -552,8 +552,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA15",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -580,8 +580,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA16",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -608,8 +608,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -621,8 +621,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA17",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -648,8 +648,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

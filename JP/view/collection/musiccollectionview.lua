@@ -326,8 +326,8 @@ function var_0_0.tryShowTipMsgBox(arg_33_0)
 		end
 
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
-			hideClose = true,
 			hideNo = true,
+			hideClose = true,
 			content = i18n("res_music_new_tip", MusicCollectionConst.NewCount),
 			onYes = var_33_0,
 			onCancel = var_33_0,

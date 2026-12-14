@@ -25,9 +25,9 @@ local var_0_15 = {
 			_ = {
 				[0] = "vstrFdl",
 				{
+					[13] = "vpushFdr",
 					_ = "vstmdbFNdr",
 					shift = 16,
-					[13] = "vpushFdr",
 					mask = 15
 				},
 				shift = 21,
@@ -37,9 +37,9 @@ local var_0_15 = {
 		{
 			[0] = "vmovFDNm",
 			{
+				[13] = "vpopFdr",
 				_ = "vldmFNdr",
 				shift = 16,
-				[13] = "vpopFdr",
 				mask = 15
 			},
 			shift = 23,
@@ -63,9 +63,9 @@ local var_0_15 = {
 			_ = {
 				[0] = "vstrGdl",
 				{
+					[13] = "vpushGdr",
 					_ = "vstmdbGNdr",
 					shift = 16,
-					[13] = "vpushGdr",
 					mask = 15
 				},
 				shift = 21,
@@ -75,9 +75,9 @@ local var_0_15 = {
 		{
 			[0] = "vmovGDNm",
 			{
+				[13] = "vpopGdr",
 				_ = "vldmGNdr",
 				shift = 16,
-				[13] = "vpopGdr",
 				mask = 15
 			},
 			shift = 23,
@@ -102,35 +102,35 @@ local var_0_16 = {
 	"vmlsF.dnm",
 	[147456] = "vfnmsF.dnm",
 	[163840] = "vfmaF.dnm",
-	[16385] = "vnmlaF.dnm",
+	[131072] = "vdivF.dnm",
 	mask = 180225,
 	[32769] = "vnmulF.dnm",
-	[163841] = "vfmsF.dnm",
+	[16384] = "vnmlsF.dnm",
 	[32768] = "vmulF.dnm",
+	[16385] = "vnmlaF.dnm",
+	[163841] = "vfmsF.dnm",
 	[180224] = "vmovF.dY",
 	[49153] = "vsubF.dnm",
-	shift = 6,
-	[16384] = "vnmlsF.dnm",
 	[49152] = "vaddF.dnm",
-	[131072] = "vdivF.dnm",
+	shift = 6,
 	[147457] = "vfnmaF.dnm",
 	[180225] = {
 		[0] = "vmovF.dm",
 		"vabsF.dm",
-		[513] = "vsqrtF.dm",
-		[2049] = "vcmpeF.dm",
+		[512] = "vnegF.dm",
+		[2048] = "vcmpF.dm",
 		[4096] = "vcvt.f32.u32Fdm",
 		mask = 7681,
-		[4097] = "vcvt.f32.s32Fdm",
-		[2561] = "vcmpzeF.d",
-		[2048] = "vcmpF.dm",
-		[6145] = "vcvt.u32F.dm",
-		[6144] = "vcvtr.u32F.dm",
+		[513] = "vsqrtF.dm",
 		[2560] = "vcmpzF.d",
+		[2049] = "vcmpeF.dm",
+		[4097] = "vcvt.f32.s32Fdm",
+		[6144] = "vcvtr.u32F.dm",
+		[2561] = "vcmpzeF.d",
 		[6656] = "vcvtr.s32F.dm",
+		[6145] = "vcvt.u32F.dm",
 		[6657] = "vcvt.s32F.dm",
 		shift = 7,
-		[512] = "vnegF.dm",
 		[3585] = "vcvtG.dF.m"
 	}
 }
@@ -139,35 +139,35 @@ local var_0_17 = {
 	"vmlsG.dnm",
 	[147456] = "vfnmsG.dnm",
 	[163840] = "vfmaG.dnm",
-	[16385] = "vnmlaG.dnm",
+	[131072] = "vdivG.dnm",
 	mask = 180225,
 	[32769] = "vnmulG.dnm",
-	[163841] = "vfmsG.dnm",
+	[16384] = "vnmlsG.dnm",
 	[32768] = "vmulG.dnm",
+	[16385] = "vnmlaG.dnm",
+	[163841] = "vfmsG.dnm",
 	[180224] = "vmovG.dY",
 	[49153] = "vsubG.dnm",
-	shift = 6,
-	[16384] = "vnmlsG.dnm",
 	[49152] = "vaddG.dnm",
-	[131072] = "vdivG.dnm",
+	shift = 6,
 	[147457] = "vfnmaG.dnm",
 	[180225] = {
 		[0] = "vmovG.dm",
 		"vabsG.dm",
-		[513] = "vsqrtG.dm",
-		[2049] = "vcmpeG.dm",
+		[512] = "vnegG.dm",
+		[2048] = "vcmpG.dm",
 		[4096] = "vcvt.f64.u32GdFm",
 		mask = 7681,
-		[4097] = "vcvt.f64.s32GdFm",
-		[2561] = "vcmpzeG.d",
-		[2048] = "vcmpG.dm",
-		[6145] = "vcvt.u32FdG.m",
-		[6144] = "vcvtr.u32FdG.m",
+		[513] = "vsqrtG.dm",
 		[2560] = "vcmpzG.d",
+		[2049] = "vcmpeG.dm",
+		[4097] = "vcvt.f64.s32GdFm",
+		[6144] = "vcvtr.u32FdG.m",
+		[2561] = "vcmpzeG.d",
 		[6656] = "vcvtr.s32FdG.m",
+		[6145] = "vcvt.u32FdG.m",
 		[6657] = "vcvt.s32FdG.m",
 		shift = 7,
-		[512] = "vnegG.dm",
 		[3585] = "vcvtF.dG.m"
 	}
 }
@@ -188,13 +188,13 @@ local var_0_18 = {
 			[10] = {
 				[0] = "vmovFnD",
 				"vmovFDn",
-				mask = 15,
-				shift = 20,
 				[14] = "vmsrD",
+				shift = 20,
+				mask = 15,
 				[15] = {
-					shift = 12,
-					[15] = "vmrs",
 					_ = "vmrsD",
+					[15] = "vmrs",
+					shift = 12,
 					mask = 15
 				}
 			}
@@ -303,9 +303,9 @@ local var_0_24 = {
 		false,
 		"pkhtbDNMU",
 		{
-			shift = 16,
-			[15] = "sxtb16DMU",
 			_ = "sxtab16DNMU",
+			[15] = "sxtb16DMU",
+			shift = 16,
 			mask = 15
 		},
 		"pkhbtDNMU",
@@ -320,9 +320,9 @@ local var_0_24 = {
 		"ssat16DxM",
 		"ssatDxMu",
 		{
-			shift = 16,
-			[15] = "sxtbDMU",
 			_ = "sxtabDNMU",
+			[15] = "sxtbDMU",
+			shift = 16,
 			mask = 15
 		},
 		"ssatDxMu",
@@ -336,9 +336,9 @@ local var_0_24 = {
 		"revDM",
 		"ssatDxMu",
 		{
-			shift = 16,
-			[15] = "sxthDMU",
 			_ = "sxtahDNMU",
+			[15] = "sxthDMU",
+			shift = 16,
 			mask = 15
 		},
 		"ssatDxMu",
@@ -351,9 +351,9 @@ local var_0_24 = {
 		shift = 5,
 		mask = 7,
 		[3] = {
-			shift = 16,
-			[15] = "uxtb16DMU",
 			_ = "uxtab16DNMU",
+			[15] = "uxtb16DMU",
+			shift = 16,
 			mask = 15
 		}
 	},
@@ -363,9 +363,9 @@ local var_0_24 = {
 		"usat16DwM",
 		"usatDwMu",
 		{
-			shift = 16,
-			[15] = "uxtbDMU",
 			_ = "uxtabDNMU",
+			[15] = "uxtbDMU",
+			shift = 16,
 			mask = 15
 		},
 		"usatDwMu",
@@ -379,9 +379,9 @@ local var_0_24 = {
 		"rbitDM",
 		"usatDwMu",
 		{
-			shift = 16,
-			[15] = "uxthDMU",
 			_ = "uxtahDNMU",
+			[15] = "uxthDMU",
+			shift = 16,
 			mask = 15
 		},
 		"usatDwMu",
@@ -423,15 +423,15 @@ local var_0_24 = {
 	},
 	{
 		[0] = {
-			shift = 12,
-			[15] = "smmulNMS",
 			_ = "smmlaNMSD",
+			[15] = "smmulNMS",
+			shift = 12,
 			mask = 15
 		},
 		{
-			shift = 12,
-			[15] = "smmulrNMS",
 			_ = "smmlarNMSD",
+			[15] = "smmulrNMS",
+			shift = 12,
 			mask = 15
 		},
 		false,
@@ -449,9 +449,9 @@ local var_0_24 = {
 		shift = 5,
 		mask = 7,
 		[0] = {
-			shift = 12,
-			[15] = "usad8NMS",
 			_ = "usada8NMSD",
+			[15] = "usad8NMS",
+			shift = 12,
 			mask = 15
 		}
 	},
@@ -472,9 +472,9 @@ local var_0_24 = {
 		shift = 5,
 		mask = 3,
 		[0] = {
-			shift = 0,
-			[15] = "bfcDvX",
 			_ = "bfiDMvX",
+			[15] = "bfcDvX",
+			shift = 0,
 			mask = 15
 		}
 	},
@@ -482,9 +482,9 @@ local var_0_24 = {
 		shift = 5,
 		mask = 3,
 		[0] = {
-			shift = 0,
-			[15] = "bfcDvX",
 			_ = "bfiDMvX",
+			[15] = "bfcDvX",
+			shift = 0,
 			mask = 15
 		}
 	},
@@ -538,10 +538,10 @@ local var_0_27 = {
 		[0] = "stmdaNR",
 		"stmNR",
 		{
-			shift = 16,
-			mask = 63,
+			[45] = "pushR",
 			_ = "stmdbNR",
-			[45] = "pushR"
+			shift = 16,
+			mask = 63
 		},
 		"stmibNR",
 		shift = 23,
@@ -550,9 +550,9 @@ local var_0_27 = {
 	{
 		[0] = "ldmdaNR",
 		{
-			shift = 16,
-			[61] = "popR",
 			_ = "ldmNR",
+			[61] = "popR",
+			shift = 16,
 			mask = 63
 		},
 		"ldmdbNR",
@@ -749,8 +749,8 @@ local var_0_34 = {
 	[22] = "msrNW",
 	[18] = {
 		[0] = "nopv6",
-		shift = 0,
 		_ = "msrNW",
+		shift = 0,
 		mask = 983295
 	},
 	_ = var_0_28

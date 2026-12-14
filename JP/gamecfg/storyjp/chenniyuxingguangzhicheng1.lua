@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_154",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "低い軒先、そして狭い路地裏。",
+			bgName = "star_level_bg_154",
 			bgm = "story-thinking-philosophy",
+			say = "低い軒先、そして狭い路地裏。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "薄暗い街灯と近くにある煌びやかな鋼鉄の森。",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "どうやら今は、都市の影に潜む路地の中にいるようだ。",
@@ -56,14 +56,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -86,18 +86,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――思い出した…ここはメトロスターライトだ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -111,14 +111,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -141,18 +141,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――道に迷った旅人……なんだかしっくりこない気もするな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -166,14 +166,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -196,18 +196,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……旅人なら…自分は誰かと再会するためにやってきたのか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -215,14 +215,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -245,18 +245,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……それとも……美しい夢のため？いや、違うな……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -266,9 +266,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_154",
 			paintingNoise = true,
-			dir = 1,
 			actor = 900479,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -278,17 +278,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "思考がまだ霧の中を彷徨っていると、耳元に少女の気遣いの声が聞こえてきた。",
@@ -335,8 +335,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "頭の中の靄が少し晴れたかのように、彼女がどんな名前で、そしてどんな人物かを思い出した。",
@@ -388,9 +388,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（彼女なら、メトロスターライトに来た目的も知っているはず……）",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先生はそこで待ってて、今迎えに行くから！",
 			typewriter = {
 				speed = 0.05,
@@ -448,28 +448,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_154",
+			bgm = "story-whiterichard-chasing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "数分後、銀色の長い髪を揺らしながら、ひとりの少女が小走りで視界に飛び込んできた。",
-			bgm = "story-whiterichard-chasing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -480,10 +480,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……離れたとき、ものすごく遠回りさせられた気がするけど、意外とすんなりと戻ってこれた",
 			typewriter = {
 				speed = 0.05,
@@ -494,10 +494,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっぱりこの路地、何か変だよ……！",
 			typewriter = {
 				speed = 0.05,
@@ -508,10 +508,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怪しい情報を信じて、調査しに来なければよかった……",
 			typewriter = {
 				speed = 0.05,
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "いつの間にか肩書きが長くなっていた。",
@@ -559,10 +559,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今回、ぼくの新曲のマスターテープの盗難事件を調査しに来たでしょ？探偵っぽい衣装を着てるし、名探偵先生と呼ぶのはすごくピッタリだと思うけど？",
 			typewriter = {
 				speed = 0.05,
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "確かに彼女の言う通りだった。ロイヤル風のロングコートを羽織り、鹿撃ち帽まで被っている。",
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "頭の中の靄が、また少し晴れたような気がする。",
@@ -621,10 +621,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも、調査の途中で嘘の手がかりに騙され、こんな変な路地に迷い込んじゃって……",
 			typewriter = {
 				speed = 0.05,
@@ -648,10 +648,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう行こうよ先生！ぼくもなんだか気分が悪くなってきたし……ひとまずここから離れよ！",
 			typewriter = {
 				speed = 0.05,
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "リシャールはごく自然にこちらの袖を引っ張りながら、路地の出口らしき方向へと歩き出した。",
@@ -683,13 +683,13 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "story-wanderingcity-future",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -727,20 +727,20 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

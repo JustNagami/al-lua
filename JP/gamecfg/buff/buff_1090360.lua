@@ -33,12 +33,12 @@ return {
 	desc_get = "",
 	name = "制空支援·凤翔",
 	init_effect = "",
+	id = 1090360,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090360,
+	color = "yellow",
 	icon = 3040,
 	last_effect = ""
 }

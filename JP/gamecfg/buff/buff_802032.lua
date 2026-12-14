@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 100
+				number = 100,
+				attr = "antiAirPower"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 100
+					number = 100,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 130
+					number = 130,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 160
+					number = 160,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 200
+					number = 200,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 230
+					number = 230,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 260
+					number = 260,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 300
+					number = 300,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 330
+					number = 330,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 360
+					number = 360,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 400
+					number = 400,
+					attr = "antiAirPower"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 802032,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 802032,
+	color = "blue",
 	icon = 802030,
 	last_effect = ""
 }

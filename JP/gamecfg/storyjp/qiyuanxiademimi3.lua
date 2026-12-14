@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_545",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "クレマンソーに案内されたまま、デュケーヌたちと共に荘厳な扉の前へと辿り着いた。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,11 +39,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【場所】淵層転送ゲート。アズィル城内に設置された、淵層と常に繋がっている転送ゲート。最も安全に第一階層へ向かう手段であり、他に並ぶものはない。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【場所】淵層転送ゲート。アズィル城内に設置された、淵層と常に繋がっている転送ゲート。最も安全に第一階層へ向かう手段であり、他に並ぶものはない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,11 +53,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】ル・マラン：ウロボロス魔法学園淵層境界転送ゲートのドアキーパー",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】ル・マラン：ウロボロス魔法学園淵層境界転送ゲートのドアキーパー",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,10 +106,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ……もう始まってたんですか？",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……まあ、今は説明してる場合じゃないわね",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ル・マラン、転送ゲートを起動して、第91探索隊を淵層へ送ってちょうだい",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんな、これより自分の旅路を歩み出すのよ",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私は学園で朗報を待っているわ",
 			typewriter = {
 				speed = 0.05,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "その瞬間、光も音もすべてが抜き取られたように、暗闇の中へと落ちていった。",
@@ -196,17 +196,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -217,11 +217,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			blackBg = true,
-			say = "【クエスト】淵層第一階層の安全地帯に到達後、学園の淵層ウォッチタワーへ報告に向かう",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【クエスト】淵層第一階層の安全地帯に到達後、学園の淵層ウォッチタワーへ報告に向かう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			blackBg = true,
-			say = "【淵層サバイバルガイド】第一階層は魔力を帯びた雪に覆われている。防寒対策とともに、魔力対策も忘れずに。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【淵層サバイバルガイド】第一階層は魔力を帯びた雪に覆われている。防寒対策とともに、魔力対策も忘れずに。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -284,11 +284,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			blackBg = true,
-			say = "【推奨クエスト】1.ル・アルディと共にキャンプを作る 2.デュケーヌと一緒に料理を作る 3.デュゲイ・トルーアンとともにキャンプ地を浄化する",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【推奨クエスト】1.ル・アルディと共にキャンプを作る 2.デュケーヌと一緒に料理を作る 3.デュゲイ・トルーアンとともにキャンプ地を浄化する",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -310,10 +310,10 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			actor = 0,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――じゃあ……",
 			typewriter = {
 				speed = 0.05,
@@ -338,11 +338,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			blackBg = true,
-			say = "…………",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

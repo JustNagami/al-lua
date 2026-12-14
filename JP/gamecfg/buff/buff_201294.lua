@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动EX 困难 召唤小怪",
 	time = 3,
-	color = "yellow",
+	name = "2025拉斐尔活动EX 困难 召唤小怪",
+	init_effect = "",
+	id = 201294,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201294,
+	color = "yellow",
 	icon = 201294,
 	last_effect = "",
 	effect_list = {

@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_509",
+			bgm = "qe-ova-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ナビィと一緒に近づいてきたのを見て、海天は慌てて紙とペンを片付けた。",
-			bgm = "qe-ova-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -53,10 +53,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こほん…ちょっとここの景色に触発されて、新作の書き出しが浮かんできたんです",
 			typewriter = {
 				speed = 0.05,
@@ -67,10 +67,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「落花に佇むは独り、霧雨を燕二羽、双びて翔ぶ」。このような光景に筆を走らせずにはいられません",
 			typewriter = {
 				speed = 0.05,
@@ -81,10 +81,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ナビィ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "美しい景色ね……あたしにも見せてもらえるかな？",
 			typewriter = {
 				speed = 0.05,
@@ -95,10 +95,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まだ形にもなっていませんっ…ええと、今のは思ったことを素直に書き起こしただけで…",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お見せするには、ちゃんと整ってからでも遅くありません",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私にとって、文章とは矜持を持って向き合うものですので",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――そうだな。一字一字を推敲するし、確かに時間をかけて仕上げるべきだ",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "文章を書くのってこんなに大変なのね…一文一句に拘るのも頷けるよ",
 			typewriter = {
@@ -206,10 +206,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――間違いない。万巻の書を読み、万里の路を行くからこそ文をしたためるものだよ",
 			typewriter = {
 				speed = 0.05,
@@ -265,10 +265,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "なるほど、つまり日々の出来事が物語になりうるってことね",
 			typewriter = {
@@ -292,13 +292,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			actorName = "ナビィ",
-			optionFlag = 2,
 			side = 2,
+			bgName = "star_level_bg_509",
+			optionFlag = 2,
+			actor = -2,
+			actorName = "ナビィ",
+			hidePaintObj = true,
 			say = "ん……確かに{tb}と一緒に見た出来事は書き留めたくなるかも",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういえば、近くに素敵なカフェがありますよね",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「香り漂う昼下がり、すすり飲むは清茶一点」…コーヒーを楽しみつつ、おしゃべりを続けるのはいかがでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "その後、3人でカフェでのひと時を楽しんだ。",

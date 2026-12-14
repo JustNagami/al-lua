@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「カラビニエーレ」が身振り手振りを交えて何かを話した後、紹介はどうやら無事に終わったようだ。",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "「レーゲンスブルク」は検問所の通過を許可したあと、「カラビニエーレ」と共に「審判号」に乗車した。",
@@ -73,11 +73,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "プリンツ・オイゲン、マインツ、そして団長の{playername}か。私は「レーゲンスブルク」よ",
@@ -117,27 +117,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "大司教護衛隊の護送がついたことで、この旅の見栄えは一気に良くなった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "町に入り、この神聖総連帝国の重要都市を細かく観察した。",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "伝統的な姿のままで都市機能を果たしていながら、軍隊同様に所々に最先端技術が入り混じっていた。",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "「悪意の影」の戦闘力は侵食具現体に比べれば取るに足らないものだが、それはあくまで艦船にとっての話だ。",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "中世レベルの剣を持った騎士で挑んでどうにかなるのだろうか…？",
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "全員に行き渡るほどではないが、主力部隊を守るには十分だ",
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "こちらの懸念を察して、「レーゲンスブルク」はそう教えてくれた。",
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "「レーゲンスブルク」は突然、意味深な眼差しでじっと見つめてきた。",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "どうやらこの世界の人々にとって常識的な質問をしすぎてしまったようだ……",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "「カラビニエーレ」はマインツやプリンツ・オイゲンに敬意を払っていたが、レーゲンスブルクは自分に対して敬意を払ってくれているようだ。",
@@ -331,11 +331,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "一介の自由傭兵は騙せても、大司教はそう簡単に欺けないわよ",
@@ -386,11 +386,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "私が「登臨者」という古の儀式に参加したかどうかを聞いているのなら、答えは「そう」よ",
@@ -415,11 +415,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……儀式が終わってから今日まで半月余り、帝国には何の変化も見られなかった",
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……実のところ、「登臨者」の儀式がどんな結果を生むのか、よくわかっていない",
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "ただ、この儀式は法聖が空位で、戴冠式を行うための前提になるということは分かっている",
@@ -674,11 +674,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "神がまだいた太古の時代に残された数々の奇跡の内の一つよ。水路は河川網という形で、帝国境内の主要都市を繋いでいる",
@@ -746,11 +746,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "市内の各界の名士など、貴様らが情報を聞き出すにはちょうどいい人材が多く集まるだろう",

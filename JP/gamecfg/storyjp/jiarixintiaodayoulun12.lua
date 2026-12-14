@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_131",
+			bgm = "login_us_0401",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "深夜、ブリストルから連絡を受け、船尾にある「謎の間」へとやってきた。",
-			bgm = "login_us_0401",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,11 +35,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_131",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "バカンスの楽園――母港クルーズ船",
 			painting = {
 				alpha = 0.3,
@@ -50,17 +50,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,12 +68,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぜいたく、快適、のんびり。みんなの旅を彩る存在",
 			painting = {
 				alpha = 0.3,
@@ -88,10 +88,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかし闇は、いつだって光の下に潜んでいるものだ！",
 			painting = {
 				alpha = 0.3,
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ドンドン！パチパチ！カタカタカターー！（よくわからないSE）",
 			painting = {
 				alpha = 0.3,
@@ -123,10 +123,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夢から啓示を受けた。星々が定位置に戻る時――",
 			painting = {
 				alpha = 0.3,
@@ -141,10 +141,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "クルーズ船に七不思議現る！",
 			painting = {
 				alpha = 0.3,
@@ -159,10 +159,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "全ての人がそれに巻き込まれる！そこにいる君もだ！",
 			painting = {
 				alpha = 0.3,
@@ -174,12 +174,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "巻き込まれるのだ！この旅路の中で一番正しい選択をしない限り！",
 			painting = {
 				alpha = 0.3,
@@ -194,10 +194,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真実を追い求める知恵と勇気があることを、みんなに証明せよ！",
 			painting = {
 				alpha = 0.3,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ、調査隊に入ろう！",
 			painting = {
 				alpha = 0.3,
@@ -230,10 +230,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ、調査員になろう！",
 			painting = {
 				alpha = 0.3,
@@ -271,13 +271,13 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さすが指揮官だ！",
 			painting = {
 				alpha = 0.3,
@@ -308,8 +308,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -356,8 +356,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -404,8 +404,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -417,10 +417,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "隊長そして調査員1号はこのブリストルが担当するよ！コードネーム「ランプ・スカラー」！",
 			painting = {
 				alpha = 0.3,
@@ -432,12 +432,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして調査員2号を務めるのは、この私、撫順！コードネーム「アドベンチャー・キング」！",
 			painting = {
 				alpha = 0.3,
@@ -449,8 +449,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -462,9 +462,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ビッグニュース湧くところに我あり！調査員3号のアルフレード・オリアーニ、「スピーディー・レポーター」見参！",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,10 +536,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぐへへ、これでスピーディー・レポーターのアシスタントを確保できたね！…コードネームは――",
 			painting = {
 				alpha = 0.3,
@@ -567,10 +567,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ記録係で。次、アルザスの番だね！",
 			painting = {
 				alpha = 0.3,
@@ -585,10 +585,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一つなるアイリスの聖蹟、叶わざるヒトの夢、聖座の守り手にして指揮官を守りし尊き刃、断固たる殺戮機械・戦艦アルザス、これより入隊する！",
 			painting = {
 				alpha = 0.3,
@@ -603,10 +603,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、共にこのクルーズ船のミステリーを追い、真相を突き止めよう！",
 			painting = {
 				alpha = 0.3,
@@ -631,10 +631,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん、今回アルザスが戦闘を担当するから、ブリストルがこのコードネームを付けてくれた。かっこよくてアルザス、異存なし！",
 			painting = {
 				alpha = 0.3,
@@ -661,10 +661,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官も来るって言っただけだよ。別に嘘はついてないもんー",
 			painting = {
 				alpha = 0.3,
@@ -676,12 +676,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "で、指揮官は調査員4号だ！コードネームは「ミステリー・ヘルパー」！",
 			painting = {
 				alpha = 0.3,
@@ -696,10 +696,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうだ～ワクワクするだろ？ゾクゾクするだろ？",
 			painting = {
 				alpha = 0.3,
@@ -711,8 +711,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -760,10 +760,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "起きる起きる、絶対起きるよ！",
 			painting = {
 				alpha = 0.3,
@@ -775,12 +775,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから指揮官も一緒に調べようよ！きっと楽しいから！",
 			painting = {
 				alpha = 0.3,
@@ -792,8 +792,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -852,12 +852,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しーっ。彼女たちなら覆面調査中だよ！",
 			painting = {
 				alpha = 0.3,
@@ -884,10 +884,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "人込みにしれっと溶け込んで、会話から疑わしい手がかりを手に入れ、洗い出した情報をまとめて調査本部に提出するってことだよ",
 			painting = {
 				alpha = 0.3,
@@ -911,12 +911,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでは、第一回クルーズ船不思議事件についての特別捜査会議はこれにて終了っと！",
 			painting = {
 				alpha = 0.3,
@@ -931,10 +931,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、明日からクルーズ船で起こる異常現象には気をつけてね～",
 			painting = {
 				alpha = 0.3,
@@ -946,12 +946,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何かあったら知らせるから、キープ・イン・タッチ！",
 			painting = {
 				alpha = 0.3,
@@ -963,8 +963,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
 			hidePaintObj = true,
 			say = "こうして、クルーズ船の七不思議についての調査が本格的に始まった。",
@@ -974,8 +974,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
 			hidePaintObj = true,
 			say = "しかし――七不思議はおろか…事件なんて本当に起きるのか…？",

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			hidePaintEquip = true,
 			side = 2,
 			bgName = "star_level_bg_106",
+			bgm = "story-richang-refreshing",
+			hidePaintEquip = true,
 			nameColor = "#A9F548FF",
 			say = "名も知れぬ島のどこか。",
-			bgm = "story-richang-refreshing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,44 +33,44 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
+			hidePaintEquip = true,
 			say = "柔らかな砂浜に、金色の陽光が降り注ぎ、波が穏やかに打ち寄せ、そして爽やかな潮風が吹き抜けていく。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
+			hidePaintEquip = true,
 			say = "その砂浜に倒れた、少女たちの姿があった。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
+			hidePaintEquip = true,
 			say = "やがて潮が満ち、冷たい波が少女の指先をなでると、一人の少女が目を覚ます。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "その少女は、自分が見知らぬ場所にいることに気づくと、慌ててその身を起こした。",
 			hidePaintEquip = true,
+			say = "その少女は、自分が見知らぬ場所にいることに気づくと、慌ててその身を起こした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,21 +80,21 @@ return {
 			actor = 11100050,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "…海？どうしてこんなところに……モモちゃん、早く起きて！",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "…海？どうしてこんなところに……モモちゃん、早く起きて！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "彼女は急いで、一番近くにいたもう一人の少女を揺り起こした。",
 			hidePaintEquip = true,
+			say = "彼女は急いで、一番近くにいたもう一人の少女を揺り起こした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -104,10 +104,10 @@ return {
 			actor = 11100030,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "ふあ～春菜さん？…どうしたんですか？",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "ふあ～春菜さん？…どうしたんですか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -117,22 +117,22 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100030,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100030,
 			nameColor = "#A9F548FF",
 			say = "あれ？ ここは…どこでしょうか……？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "モモと呼ばれた少女がぼんやりと目を開く。すると陽の光のまぶしさ、そして聞き慣れない波音が彼女に降り注いだ。",
 			hidePaintEquip = true,
+			say = "モモと呼ばれた少女がぼんやりと目を開く。すると陽の光のまぶしさ、そして聞き慣れない波音が彼女に降り注いだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -142,11 +142,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100050,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100050,
 			nameColor = "#A9F548FF",
 			say = "えっと…教室で授業を受けてたはずなんだけど…どうして海にいるんだろう",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -156,21 +156,21 @@ return {
 			actor = 11100030,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "…とりあえず、お姉様とみんなを起こしましょう",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "…とりあえず、お姉様とみんなを起こしましょう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "二人で残りの仲間たちを起こして回るが、皆困惑しながら顔を見合わせている。やはり状況を呑み込めずにいるのだろう。",
 			hidePaintEquip = true,
+			say = "二人で残りの仲間たちを起こして回るが、皆困惑しながら顔を見合わせている。やはり状況を呑み込めずにいるのだろう。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -180,32 +180,32 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100020,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100020,
 			nameColor = "#A9F548FF",
 			say = "どうなってんだよ…さっきまで学校にいたはずだろ？なのに気がついたらこんなところにいるなんて",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 11100020,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "もしかして、誘拐されたりしたのか？",
 			hidePaintEquip = true,
+			actor = 11100020,
+			nameColor = "#A9F548FF",
+			say = "もしかして、誘拐されたりしたのか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -217,11 +217,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100060,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100060,
 			nameColor = "#A9F548FF",
 			say = "落ち着いて、ナナちゃん。誘拐だとしても、さすがに砂浜に放置していくわけないでしょ…",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -231,11 +231,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100060,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100060,
 			nameColor = "#A9F548FF",
 			say = "縛られて放置されてたわけでもないし…",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -245,11 +245,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "あれ～そういえば、この辺りの砂、学校の近くにある山の砂に似てない？何か関係があるのかなぁ",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,34 +259,34 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100040,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "…いたずらでしょうか。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
+			hidePaintEquip = true,
 			soundeffect = "event:/ui/didi",
 			say = "ピッ――ピッ――",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "みんなが口々に話し合っている時、砂に埋もれていた奇妙なマシンが突然音を立て始めた。",
 			hidePaintEquip = true,
+			say = "みんなが口々に話し合っている時、砂に埋もれていた奇妙なマシンが突然音を立て始めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -296,19 +296,19 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100030,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100030,
 			nameColor = "#A9F548FF",
 			say = "あれ？あそこから何か音がしませんか…？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -320,21 +320,21 @@ return {
 			actor = 11100010,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "あー！あれは！",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "あー！あれは！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "ララは急いで砂をかき分け、奇妙な形のマシンを拾い上げて眺めた。",
 			hidePaintEquip = true,
+			say = "ララは急いで砂をかき分け、奇妙な形のマシンを拾い上げて眺めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,11 +344,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "これ「ゲームメーカーグレート」だ！どうしてここにあるの？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,10 +358,10 @@ return {
 			actor = 11100030,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "お姉様、もしかしてこのマシンが原因でしょうか。",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "お姉様、もしかしてこのマシンが原因でしょうか。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,22 +371,22 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "うーん、皆に遊んでもらおうと思って、最近ずっと徹夜で開発してたんだけど……もしかしたら未完成のまま発動しちゃったのかも。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "ララの奇妙な発明品が未完成ということが分かり、皆に不安がよぎる。",
 			hidePaintEquip = true,
+			say = "ララの奇妙な発明品が未完成ということが分かり、皆に不安がよぎる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -396,10 +396,10 @@ return {
 			actor = 11100050,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "原因は分かったけど、未完成のマシンで帰れるのかな……",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "原因は分かったけど、未完成のマシンで帰れるのかな……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -409,32 +409,32 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "テストモードでは動いたからこうすれば……あれ？ちょっとまって。コマンドを入力したのに受け付けないみたい…",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 11100020,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "よーし、あたしに任せろ～！こんな時にはこれでもくらえ！！",
 			hidePaintEquip = true,
+			actor = 11100020,
+			nameColor = "#A9F548FF",
+			say = "よーし、あたしに任せろ～！こんな時にはこれでもくらえ！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -443,22 +443,22 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "ナナはマシンに駆け寄り、思い切り二度叩いた。",
 			hidePaintEquip = true,
+			say = "ナナはマシンに駆け寄り、思い切り二度叩いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "「攻撃」を受けたマシンは音を止め、画面が光り、奇妙な形の文字が一行表示された。",
 			hidePaintEquip = true,
+			say = "「攻撃」を受けたマシンは音を止め、画面が光り、奇妙な形の文字が一行表示された。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,10 +468,10 @@ return {
 			actor = 11100060,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "なにか書いてあるみたい",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "なにか書いてあるみたい",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -481,11 +481,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "ちょっと読んでみるね～",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -495,11 +495,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "「ターゲット：ララ、モモ、ナナ、ヤミ、ハルナ、ユイ。トータル：6メイ」",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -509,11 +509,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "「ゲンザイノ セカイニ セツゾク カンリョウ」",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -523,11 +523,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 11100040,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "現在の世界に接続……？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -537,19 +537,19 @@ return {
 			actor = 11100010,
 			side = 2,
 			bgName = "star_level_bg_106",
-			nameColor = "#A9F548FF",
-			dir = 1,
-			say = "やっぱりゲームメーカーグレートの誤作動で私たちを異世界に連れてきちゃったみたい…",
 			hidePaintEquip = true,
+			dir = 1,
+			nameColor = "#A9F548FF",
+			say = "やっぱりゲームメーカーグレートの誤作動で私たちを異世界に連れてきちゃったみたい…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			asideType = 4,
 			mode = 1,
 			spacing = 30,
+			asideType = 4,
 			bgName = "star_level_bg_589",
 			rectOffset = {
 				100,
@@ -558,17 +558,17 @@ return {
 				400
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -586,21 +586,21 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_589",
 			mode = 1,
 			asideType = 1,
+			bgName = "star_level_bg_589",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -618,8 +618,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

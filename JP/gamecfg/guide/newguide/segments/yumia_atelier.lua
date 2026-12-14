@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "調合機能が開放されたわ",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
@@ -30,25 +30,25 @@ return {
 			style = {
 				text = "ここをタップで確認して",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/adapt/tabs/2",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/adapt/tabs/2",
 				triggerType = {
 					2,
 					true
 				},
 				fingerPos = {
-					posX = 70,
+					rotateY = 0,
 					posY = -60,
 					rotateX = 0,
 					rotateZ = 0,
-					rotateY = 0
+					posX = 70
 				}
 			}
 		},
@@ -58,15 +58,15 @@ return {
 			style = {
 				text = "調合機能を確認するわよ。まずはレシピね",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/page_list/ALYAtelierCompositePage(Clone)/bg/goBtn",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/page_list/ALYAtelierCompositePage(Clone)/bg/goBtn"
 			}
 		},
 		{
@@ -75,9 +75,9 @@ return {
 			style = {
 				text = "レシピをタップすると必要な素材を確認できる",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -88,9 +88,9 @@ return {
 			style = {
 				text = "素材は採取地から入手できるわ",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -101,9 +101,9 @@ return {
 			style = {
 				text = "一部の素材はイベント任務と拠点建設で入手できるわ",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

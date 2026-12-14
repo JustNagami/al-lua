@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 1500
+				number = 1500,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 1500
+				number = 1500,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -43,8 +43,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiSubPower",
-				number = 1500
+				number = 1500,
+				attr = "antiSubPower"
 			}
 		}
 	},
@@ -56,8 +56,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.01
+					number = -0.01,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -66,8 +66,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1500
+					number = 1500,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -76,8 +76,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1500
+					number = 1500,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -86,52 +86,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1500
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.02
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 1660
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "antiAirPower",
-					number = 1660
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "antiSubPower",
-					number = 1660
+					number = 1500,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -144,8 +100,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.03
+					number = -0.02,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -154,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1820
+					number = 1660,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -164,8 +120,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1820
+					number = 1660,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -174,8 +130,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1820
+					number = 1660,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -188,8 +144,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
+					number = -0.03,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -198,8 +154,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1980
+					number = 1820,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -208,8 +164,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1980
+					number = 1820,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -218,8 +174,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1980
+					number = 1820,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -232,8 +188,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -242,8 +198,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2140
+					number = 1980,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -252,8 +208,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2140
+					number = 1980,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -262,8 +218,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 2140
+					number = 1980,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -276,8 +232,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -286,8 +242,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2300
+					number = 2140,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -296,8 +252,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2300
+					number = 2140,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -306,8 +262,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 2300
+					number = 2140,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -320,8 +276,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.07
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -330,8 +286,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2460
+					number = 2300,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -340,8 +296,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2460
+					number = 2300,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -350,8 +306,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 2460
+					number = 2300,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -364,8 +320,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.08
+					number = -0.07,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -374,8 +330,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2640
+					number = 2460,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -384,8 +340,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2640
+					number = 2460,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -394,8 +350,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 2640
+					number = 2460,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -408,8 +364,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.09
+					number = -0.08,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -418,8 +374,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2820
+					number = 2640,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -428,8 +384,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2820
+					number = 2640,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -438,8 +394,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 2820
+					number = 2640,
+					attr = "antiSubPower"
 				}
 			}
 		}
@@ -452,8 +408,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.1
+					number = -0.09,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -462,8 +418,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 3000
+					number = 2820,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -472,8 +428,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 3000
+					number = 2820,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -482,15 +438,59 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 3000
+					number = 2820,
+					attr = "antiSubPower"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = -0.1,
+					attr = "injureRatio"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "dodgeRate"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "antiAirPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "antiSubPower"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "自身减伤，提高自身防空、反潜、机动属性",
 	stack = 1,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_105",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "ゴールデン・ベイ行きのフライト搭乗ゲートは、歓喜と期待の熱気に包まれていた。",
+			bgName = "star_level_bg_105",
 			bgm = "story-richang-11",
+			say = "ゴールデン・ベイ行きのフライト搭乗ゲートは、歓喜と期待の熱気に包まれていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "みんなが思い思いに、バカンスへの憧れを語り合っている。",
@@ -144,10 +144,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "レジャースポット……さすが指揮官、まさに商売の天才にゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -158,10 +158,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実はもうテナントビル1棟を超お得価格で買い取ってあるにゃ！ちょうどどう開発するか悩んでいたところだったにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃ？えへへ……じゃあ指揮官、明石のビジネスパートナーになってにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官はアイデア出しと運営管理、明石は場所を貸すにゃ。利益配分は指揮官と明石で3：7にゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -226,10 +226,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃ！？譲歩しても4：6！それが限界にゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、中々手強いにゃ……まあ、一緒にガッポリ稼げるなら悪くないにゃ〜……指揮官がいるなら稼げるに違いないないにゃ♪",
 			typewriter = {
 				speed = 0.05,
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "ちょうどその時、エマが慌てた様子で戻ってきた。",
@@ -291,10 +291,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、母港に高速で接近中の何かがあって、今こちらへ真っ直ぐ――",
 			typewriter = {
 				speed = 0.05,
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "全員が何か音がする方を向くと、水平線の彼方から航跡を描きながら、凄まじい速さで迫ってくる人影があった。",
@@ -313,29 +313,29 @@ return {
 			}
 		},
 		{
-			actor = 401522,
-			side = 2,
 			bgName = "star_level_bg_105",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "Z52は一気に駆け抜け、ゲートの手前で豪快に身を翻すと、目の前でぴたり止まった。",
 			hideRecordIco = true,
+			actor = 401522,
+			nameColor = "#A9F548FF",
+			say = "Z52は一気に駆け抜け、ゲートの手前で豪快に身を翻すと、目の前でぴたり止まった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -360,8 +360,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "潮風で髪が乱れながらも、彼女は達成感たっぷりの眩しい笑顔を浮かべていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -424,10 +424,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 401522,
 			nameColor = "#A9F548FF",
 			say = "――何を？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -464,10 +464,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 401522,
 			nameColor = "#A9F548FF",
 			say = "――まさか……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			hidePaintObj = true,
 			say = "皆の期待を乗せ、ゴールデン・ベイへと一行は旅立った。",
@@ -511,14 +511,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

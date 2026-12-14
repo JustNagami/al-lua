@@ -11,8 +11,8 @@ return {
 			asideType = 3,
 			bgm = "theme-fogsea",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -30,19 +30,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_528",
 			say = "オーメン・ランゲは退き、骸骨獣の群れも散り散りになった。天文台へ続く道を阻むものはもういない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "一行は島に上陸し、天文台へ足を踏み入れた。",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "先ほどの激戦も塔の本体までは届かなかったらしく、施設は変わらず稼働を続けているようだ。",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "星空を映す大きな水鏡が、塔の一階をほとんど埋め尽くしていた。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "雨雲に空が覆われていてもなお、水鏡が映し出している星空は輝きを放っている。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "水鏡の上ではメルクーリィが固く目を閉じたまま浮かんでいる。",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "星明かりを紡いだかのように思われる無数の細い光の糸が、彼女の体と塔のいたるところを繋ぎとめていた。",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "空間には、歯車の噛み合うカチカチ音に満ちている。",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "ガンズウェイは水鏡の縁へ歩き、ついて来るように促した。",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "ガンズウェイは携えている香炉を軽く揺らすと、緑の煙が落ち、やがて水面を伝って水鏡いっぱいに広がった。",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "周りが緑の煙に包まれた瞬間、景色が一変した。",
@@ -234,28 +234,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_593",
+			bgm = "theme-amahara-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星空と海が無秩序に交錯する空間で、メルクーリィは変わらず目を閉じたままだった。",
-			bgm = "theme-amahara-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_593",
 			hidePaintObj = true,
 			say = "ガンズウェイの呼びかけに応えるように、メルクーリィはうっすらと目を開けた。",
@@ -319,11 +319,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_593",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ガンズウェイ……",
@@ -348,11 +348,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_593",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……皆に……警告しなければなりません……",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_593",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……答えを……求めては、いけません……",
@@ -411,8 +411,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_593",
 			hidePaintObj = true,
 			say = "感情を昂ぶらせたまま、ガンズウェイはメルクーリィへ歩み寄り、その肩に手を伸ばした。",
@@ -422,27 +422,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_593",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_593",
 			say = "ガラスが砕けるような音とともに、無秩序な空間が完全に崩れ去った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -450,28 +450,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "theme-tempest",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "水鏡の上で、メルクーリィは目を開けた。",
-			bgm = "theme-tempest",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -479,11 +479,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……わたくし、目を覚ました……のでしょうか",
@@ -493,11 +493,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……あなたたち…どちらさまですか？どうして天文台に……？",
@@ -507,11 +507,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……どうやって、ここへ入ったのですか？",
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "水鏡の星空も星明かりの糸も同時に消え、メルクーリィは水面に降り立つと、警戒しながら周囲を見回した。",
@@ -577,28 +577,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ガンズウェイが女神教会の視点から事件の顛末を語り、自分たちも順に説明を補っていった。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -621,11 +621,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……ごめんなさい、わたくし、まったく覚えていません",
@@ -695,11 +695,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あの……どうすれば、この危機を終わらせられるのでしょう？",
@@ -784,11 +784,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "核となる装置を持ち出されてしまうと……",
@@ -963,8 +963,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "クイーン・アンズ・リベンジが踵を返して場を去った後、ガンズウェイの目と合った。どうやらこっちの態度が気になるらしい。",
@@ -1018,11 +1018,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_jufengv2_cg7",
 			factiontag = "女神教会",
 			dir = 1,
-			actorName = "ガンズウェイ",
 			nameColor = "#A9F548FF",
+			bgName = "bg_jufengv2_cg7",
+			actorName = "ガンズウェイ",
 			hidePaintObj = true,
 			say = "とにかく、私は指揮官の敵じゃないわ",
 			typewriter = {
@@ -1030,17 +1030,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1056,11 +1056,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_jufengv2_cg7",
 			factiontag = "女神教会",
 			dir = 1,
-			actorName = "ガンズウェイ",
 			nameColor = "#A9F548FF",
+			bgName = "bg_jufengv2_cg7",
+			actorName = "ガンズウェイ",
 			hidePaintObj = true,
 			say = "安心して。仲間たちは大丈夫よ。…ガンズウェイの名にかけて約束するわ",
 			typewriter = {
@@ -1068,17 +1068,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1086,11 +1086,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ガンズウェイ",
-			bgName = "bg_jufengv2_cg7",
+			side = 2,
 			factiontag = "女神教会",
 			dir = 1,
+			bgName = "bg_jufengv2_cg7",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "別れの言葉は要らないわ",
@@ -1099,17 +1099,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1122,8 +1122,8 @@ return {
 			bgName = "bg_jufengv2_cg7",
 			factiontag = "女神教会",
 			dir = 1,
-			actorName = "ガンズウェイ",
 			nameColor = "#A9F548FF",
+			actorName = "ガンズウェイ",
 			hidePaintObj = true,
 			say = "きっとまた会えるから――",
 			typewriter = {
@@ -1134,8 +1134,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_528",
 			factiontag = "指揮官",
+			bgName = "star_level_bg_528",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -1145,17 +1145,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1169,12 +1169,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "指揮官、あなたは……",
 			typewriter = {
@@ -1183,8 +1183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "そんなガンズウェイに少し会釈をし、この場で異議を唱えるつもりはないという意を示した。",
@@ -1194,8 +1194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "ガンズウェイは、キラキラとした笑みを返した。",
@@ -1205,12 +1205,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "それじゃあ指揮官、封印の儀式の段取りを一緒に詰めましょう～",
 			typewriter = {
@@ -1219,14 +1219,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1246,20 +1246,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_539",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "女神教会は儀式を滞りなく終え、天文台の古の遺産を持ち去った。",
+			bgName = "star_level_bg_539",
 			bgm = "story-tempest-daily-light",
+			say = "女神教会は儀式を滞りなく終え、天文台の古の遺産を持ち去った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -1267,8 +1267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "雨雲と乱れた星空は消え去り、空には太陽の輝きが戻った。",
@@ -1278,8 +1278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "時間はまさに正午を迎えていた。",
@@ -1334,11 +1334,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "フリーダムポリス",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "同じ船に乗った誼よ。ひとつ道を教えてあげるわ",
@@ -1348,11 +1348,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "フリーダムポリス",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "フリーダムポリスの門は、いつでも自由を望む者すべてに開いてる。次に逃げ出すときは行き先をよく考えることね",
@@ -1467,11 +1467,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "じゃああたしも、ステラポリスにメルクーリィを連れて帰る。いいよね？女神教会の司祭さん？",
@@ -1496,12 +1496,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "私とパールは教会へ報告に戻らないといけないから、ここでお別れね！",
 			typewriter = {
@@ -1523,11 +1523,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			bgName = "star_level_bg_539",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふぅ～乗客がみんな下船して帰っちゃうね。指揮官はこのあとどうするの？",
@@ -1536,17 +1536,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1597,11 +1597,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふーん？なら私のベッドで横になって！おっきくてふっかふかで、ちょうどいいから！",
@@ -1632,8 +1632,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "皆が見ている中、ロイヤル・フォーチュンは自分を抱き上げ、足早に船室へ駆け込んでいった。",
@@ -1648,8 +1648,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "スローンポリス",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "リヤラ・ベイ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "わぁ……",
 			typewriter = {
@@ -1658,19 +1658,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ふらりと体が揺さぶられている中、意識が抗いようもなく沈んでいく――",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "theme-seaandsun-soft",
+			blackBg = true,
+			say = "ふらりと体が揺さぶられている中、意識が抗いようもなく沈んでいく――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1678,8 +1678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "テンペスタ世界の輪郭が、少しずつぼやけていく――",
@@ -1689,12 +1689,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "テンペスタ船団",
 			dir = 1,
 			blackBg = true,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官、今回もお疲れさま……",
 			typewriter = {
@@ -1703,12 +1703,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "テンペスタ船団",
 			dir = 1,
 			blackBg = true,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "またこうして、私が必要なときにそばに来てくれたね……",
 			typewriter = {
@@ -1762,12 +1762,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "テンペスタ船団",
 			dir = 1,
 			blackBg = true,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どんな危険が来たって、一緒に立ち向かう。そうでしょ……？",
 			typewriter = {
@@ -1806,8 +1806,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "意識が底まで沈み、耳もとの囁きも消えていった。",
@@ -1817,8 +1817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "意識が途切れる、最後の一瞬に――",
@@ -1828,8 +1828,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "――ほのかに甘い後味を感じたようなが気がした。",
@@ -1839,14 +1839,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

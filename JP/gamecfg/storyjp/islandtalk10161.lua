@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10161",
 	mode = 9,
+	id = "ISLANDTALK10161",
 	map = {
 		{
 			101600,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "シーズン担当",
 			animation = "curious",
 			characterId = 101600,
 			say = "何か手伝えることはありますか？",
-			subName = "シーズン担当",
 			face2Face = {
 				{
 					0,

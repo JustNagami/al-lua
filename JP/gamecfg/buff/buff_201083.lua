@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 B3 赤城meta 灵体召唤",
 	time = 0.1,
+	name = "2024天城航母活动 B3 赤城meta 灵体召唤",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

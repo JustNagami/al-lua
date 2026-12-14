@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
 			side = 2,
+			blackBg = true,
+			bgm = "story-startravel",
+			actor = 0,
 			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "――ここは…鏡面海域に飛ぶ時に来た空間か",
-			blackBg = true,
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			blackBg = true,
 			say = "黒い竜巻に侵食される前に迎えた「死」のあと、この空間に運ばれたようだ。",
 			typewriter = {
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			blackBg = true,
 			say = "泡に包まれた意識がまだ鮮明に「自我」を保有している。",
 			typewriter = {
@@ -74,9 +74,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "……また来ましたね",
 			painting = {
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 1,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "無意味な質問です",
 			painting = {
@@ -133,12 +133,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 2,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "虚無です",
 			painting = {
@@ -151,12 +151,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 3,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "はい",
 			painting = {
@@ -172,9 +172,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "次は、「私」が質問する番",
 			painting = {
@@ -190,9 +190,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "見てきた景色が虚像に過ぎないことを知っていますか？",
 			painting = {
@@ -208,9 +208,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "すべてが定まって、すべてが幻、すべてはいつか消えていく",
 			painting = {
@@ -237,9 +237,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "なぜ足掻き、なぜ抗い、なぜ苦しみながら死を迎えるのですか？",
 			painting = {
@@ -252,12 +252,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
+			actorName = "？？？",
 			say = "その行動に、なんの意義があるのですか？",
 			painting = {
 				alpha = 0.3,
@@ -324,12 +324,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
+			actorName = "？？？",
 			say = "………あなたの答えは分かりました",
 			painting = {
 				alpha = 0.3,
@@ -344,9 +344,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "………定まった現実を変えようとまだ幻想を抱いているのですね",
 			painting = {
@@ -395,9 +395,9 @@ return {
 			expression = 3,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "……「徒労をしてもきっと報われる」と？",
 			painting = {
@@ -498,27 +498,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_103",
-			say = "光が消えると、木々の落とす影が目に入った。",
 			bgm = "story-2",
+			nameColor = "#5CE6FF",
+			say = "光が消えると、木々の落とす影が目に入った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_103",
 			hidePaintObj = true,
 			say = "隙間から差し込んだ暖かい日差し、花の香りに小鳥たちの囀り――どこまでも平和で穏やかな風景が広がっていく。",
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_103",
 			hidePaintObj = true,
 			say = "ベンチに座っている自分の隣には少女がいて、そして二人の間にはお菓子の入った小箱が置かれている。",
@@ -557,10 +557,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "ロドニー",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "ロドニー",
 			hidePaintObj = true,
 			say = "んん……本当にいい場所ですね",
 			painting = {
@@ -588,10 +588,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "ロドニー",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "ロドニー",
 			hidePaintObj = true,
 			say = "「私」に聞くのですか…？",
 			painting = {
@@ -604,13 +604,13 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_103",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "ロドニー",
 			side = 2,
+			bgName = "star_level_bg_103",
+			dir = 1,
+			actor = 9705050,
+			actorName = "ロドニー",
+			hidePaintObj = true,
 			say = "ここはあなたが構成し、あなたが解釈し、あなたが望む光景……",
 			painting = {
 				alpha = 0.3,
@@ -625,10 +625,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "ロドニー",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "ロドニー",
 			hidePaintObj = true,
 			say = "あなたにとっての「果て」ですよ",
 			painting = {
@@ -665,13 +665,13 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_103",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "ロドニー",
 			side = 2,
+			bgName = "star_level_bg_103",
+			dir = 1,
+			actor = 9705050,
+			actorName = "ロドニー",
+			hidePaintObj = true,
 			say = "……「私」には分かっています",
 			painting = {
 				alpha = 0.3,
@@ -686,10 +686,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "ロドニー",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "ロドニー",
 			hidePaintObj = true,
 			say = "行ってください",
 			painting = {
@@ -705,10 +705,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "ロドニー",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "ロドニー",
 			hidePaintObj = true,
 			say = "あなたの戦場に戻って、「徒労」の足掻きをしてください",
 			painting = {
@@ -723,9 +723,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_white",
-			nameColor = "#BDBDBD",
 			dir = 1,
+			nameColor = "#BDBDBD",
+			bgName = "bg_white",
 			actor = 9705050,
 			actorName = "ロドニー",
 			say = "あなたを見続けます。「指揮官」",
@@ -738,17 +738,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

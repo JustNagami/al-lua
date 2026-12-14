@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_3",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "艦隊は安全を確保しつつ航行を続け、レジスタンス基地周辺へと帰還した。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "デュイスブルクたちは何度もヒッパー・METAに何度も呼びかけたものの、最後まで彼女は姿を現さなかった。",
@@ -89,11 +89,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
-			actorName = "通信",
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			actorName = "通信",
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,10 +103,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Z11、基地周辺海域に到着した。敵の配置を報告してくれ",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "味方の主力艦隊からの攻撃で、通信状況が悪いせいで基地との連絡が取れなかったのかと思って……",
 			typewriter = {
 				speed = 0.05,
@@ -184,27 +184,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_3",
 			say = "ルメイの偵察機がすぐに結果を持ち帰った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "外なる獣の群れを単独で迎え撃っていたのは、誰もがよく知る「平坦」な少女だった。",
@@ -223,28 +223,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_3",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -317,12 +317,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -370,28 +370,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_yuhui_3",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ヒッパー？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -402,10 +402,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "道理でいくら呼びかけても反応がないわけだ……先に基地に駆けつけてくれてたのね！",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ。やっぱりあの子は私たちを放っておかないわ",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……久しぶりに会ったが、前よりも戦闘力がさらに上がってるな",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戦い方は相変わらずのようだが……",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "彼女と合流する？",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官の意見は？",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わからないな。現在の戦況から考えると合わせてくれるのは望み薄だろう",
 			typewriter = {
 				speed = 0.05,
@@ -554,10 +554,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よし、まずはここから東に60°方向の敵を片付け、その後ヒッパーと合流して95°方向の敵を一緒に叩く。それから順次掃討していくのはどうだ？",
 			typewriter = {
 				speed = 0.05,

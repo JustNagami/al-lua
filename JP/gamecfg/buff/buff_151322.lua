@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				target = "TargetSelf",
 				skill_id = 151320,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm"
 				}
@@ -21,8 +21,8 @@ return {
 			},
 			arg_list = {
 				maxTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 151321,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm"
 				}
@@ -39,9 +39,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 3,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

@@ -25,8 +25,8 @@ return {
 			style = {
 				text = "ほかの採取道具の必要素材でもチェックしようかしら",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = 0
 			}
 		}

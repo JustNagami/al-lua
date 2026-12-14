@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 2,
+				target = "TargetSelf",
 				skill_id_list = {
 					151572,
 					151573
@@ -35,8 +35,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -64,8 +64,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -93,8 +93,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -122,8 +122,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -151,8 +151,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -180,8 +180,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -209,8 +209,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -238,8 +238,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -267,8 +267,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -296,8 +296,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 2,
+					target = "TargetSelf",
 					skill_id_list = {
 						151572,
 						151573
@@ -316,14 +316,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 2.2,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151573,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151573,
+	color = "red",
 	icon = 151570,
 	last_effect = ""
 }

@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 450
+				number = 450,
+				attr = "airPower"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 450
+					number = 450,
+					attr = "airPower"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 520
+					number = 520,
+					attr = "airPower"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 600
+					number = 600,
+					attr = "airPower"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 700
+					number = 700,
+					attr = "airPower"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 770
+					number = 770,
+					attr = "airPower"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 850
+					number = 850,
+					attr = "airPower"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 950
+					number = 950,
+					attr = "airPower"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1020
+					number = 1020,
+					attr = "airPower"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1100
+					number = 1100,
+					attr = "airPower"
 				}
 			}
 		}
@@ -152,20 +152,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1200
+					number = 1200,
+					attr = "airPower"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 800321,
+	time = 0,
 	picture = "",
 	desc = "本场航空上升4.5-12%",
 	stack = 1,
-	id = 800321,
+	color = "red",
 	icon = 800320,
 	last_effect = ""
 }

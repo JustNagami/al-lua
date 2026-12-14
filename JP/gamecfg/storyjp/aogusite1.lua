@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"魔女の運命の夜\n\n<size=45>一 魔女の招待状</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港・執務室",
-			bgm = "story-richang-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,12 +43,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
-			say = "溜まっていた仕事が一段落し、ひと息つこうとした瞬間、扉の向こうからノックの音が響いた。",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "溜まっていた仕事が一段落し、ひと息つこうとした瞬間、扉の向こうからノックの音が響いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,27 +68,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_2",
 			say = "扉がゆっくり開き、アウグストが入ってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "黒地に金の装飾をあしらった封筒を手に、優雅な足取りでこちらへ歩み寄る。その眼差しはいつもより幾分か含みを帯びていた。",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "封筒を差し出された。上質な紙から不思議な香りが漂っている。",
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "渡された招待状に綴られた文字を頑張って読み解く。",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "向かいの椅子にアウグストが優雅に腰を降ろし、その長い髪をゆるやかに梳いた。",
@@ -510,10 +510,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――お互い遅刻しないようにしよう",
 			typewriter = {
 				speed = 0.05,
@@ -524,10 +524,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エスコートする者が不在にするわけないでしょう？私のペースに合わせればいいわ",
 			typewriter = {
 				speed = 0.05,
@@ -538,10 +538,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――エスコートってことは、全部アウグストがリードしてくれるの？なんだかちょっと危なっかしいような……？",
 			typewriter = {
 				speed = 0.05,
@@ -552,10 +552,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "リスクこそが運命のスパイスよ？",
 			typewriter = {
 				speed = 0.05,
@@ -566,10 +566,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――また明日。「魔女さん」",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ずいぶんと馴れ馴れしいわね。「指揮官」",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうやら自分の役割に馴染んできたようね",
 			typewriter = {
 				speed = 0.05,
@@ -608,10 +608,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――そっちのペースに合わせてるだけさ",
 			typewriter = {
 				speed = 0.05,
@@ -622,10 +622,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ。だからこそ、貴方は面白いわ",
 			typewriter = {
 				speed = 0.05,
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "アウグストは立ち上がり、淡い笑みを見せながら執務室を後にした。",
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "いつまでも漂う残り香が、これから始まる神秘的な旅路への期待を胸に抱かせた。",

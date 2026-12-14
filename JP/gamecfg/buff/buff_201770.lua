@@ -1,7 +1,7 @@
 return {
-	time = 20,
-	name = "2026伯利欣根活动 神光之网 子弹命中效果",
 	init_effect = "",
+	name = "2026伯利欣根活动 神光之网 子弹命中效果",
+	time = 20,
 	stack = 1,
 	id = 201770,
 	picture = "",
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -1000
+				number = -1000,
+				attr = "dodgeRate"
 			}
 		}
 	}

@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO207",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO207",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "いない間に、部屋を少し片付けました。いかがですか？ずっとスッキリして整頓された感じになりました？ふふ……そう。ただあなたに褒めてほしかっただけよ",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello7",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "いない間に、部屋を少し片付けました。いかがですか？ずっとスッキリして整頓された感じになりました？ふふ……そう。ただあなたに褒めてほしかっただけよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

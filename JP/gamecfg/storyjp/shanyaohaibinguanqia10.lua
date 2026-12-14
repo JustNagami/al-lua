@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -26,8 +26,8 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_701",
 			dir = 1,
+			bgName = "star_level_bg_701",
 			bgm = "doa-az-story-1",
 			actor = 10600100,
 			nameColor = "#A9F548FF",
@@ -38,9 +38,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -68,10 +68,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも、こんなに早く出来ちゃった……嬉しい……コン♪",
 			typewriter = {
 				speed = 0.05,
@@ -95,10 +95,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですね。母港の建築水準は信頼していますが、このように大切な施設は、やはり自分の目で確かめなくては",
 			typewriter = {
 				speed = 0.05,
@@ -119,29 +119,29 @@ return {
 			}
 		},
 		{
-			actor = 506020,
-			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 506020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "申し訳ありませんが、温泉施設の正式オープンはまだ……あら、ヴィーナス諸島の方々じゃないですか",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -152,10 +152,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はじめまして。華甲さん…でよろしいですか？",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぁ、大会の下見ってことですね？承知しました。少々お待ちください",
 			typewriter = {
 				speed = 0.05,
@@ -203,27 +203,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_701",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_701",
 			say = "華甲たちに案内され、エリーゼたちは温泉施設の建物を見学して回った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -234,10 +234,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正直……驚きました",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "上質な温泉施設は大会に欠かせないとはいえ、ここまで本格的に作り込むとは想像もしていませんでした",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですよ。といっても、今回だけが特別なのかな…",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "温泉施設の運営ももちろん明石のお手の物だから、本来なら彼女の総取りになったはずなんだが…",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ところが今回は案が固まる前に、鎮海、寰昌、海籌が交渉の場を設けて、上手く明石を丸め込んだ",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いわば「軍師が弄する連環の計、図らずも協議の席へ乗せられし緑猫」ですね",
 			typewriter = {
 				speed = 0.05,
@@ -382,10 +382,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "知ってはいけない内緒の話……聞いちゃった感じ……",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あはははー心配ないさ。競争が導入されたことで、明石も珍しくやる気満々で準備に取り掛かってくれてるし",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おっしゃる通りです。おかげでこの通りの浴場がこうして千紫万紅（せんしばんこう）の如く、それぞれに異なる魅力を放っているのですよ",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正式オープンの日がとても楽しみです",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、またその時にお会いしましょう！",
 			typewriter = {
 				speed = 0.05,

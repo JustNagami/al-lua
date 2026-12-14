@@ -1,11 +1,11 @@
 local var_0_0 = class("WorldMapShip", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	fleetId = "number",
+	hpRant = "number",
 	buffs = "table",
+	fleetId = "number",
 	triggers = "table",
-	id = "number",
-	hpRant = "number"
+	id = "number"
 }
 var_0_0.EventHpRantChange = "WorldMapShip.EventHpRantChange"
 var_0_0.EventUpdateBuff = "WorldMapShip.EventUpdateBuff"

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_endingsong_3",
+			bgm = "theme-camelot-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "スカパ・フロー観光エリア",
-			bgm = "theme-camelot-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_endingsong_3",
 			hidePaintObj = true,
 			say = "人で溢れ町が盛ん――今日もいつも通り、賑やかで平和だ。",
@@ -109,28 +109,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_firedust_5",
+			bgm = "theme-vichy-church",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "黒い太陽が静かに燃えている。",
-			bgm = "theme-vichy-church",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -164,12 +164,12 @@ return {
 			}
 		},
 		{
-			actor = 203040,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 203040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はわわ…陛下、なんで空にいるのですかー？！",
 			effects = {
 				{
@@ -203,10 +203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ……頭が痛いです……",
 			typewriter = {
 				speed = 0.05,

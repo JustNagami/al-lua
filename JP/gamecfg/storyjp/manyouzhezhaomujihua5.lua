@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
-			say = "ランドンターブルからもらったリストを手がかりに、海沿いの工業地帯の倉庫へと向かった。",
 			bgm = "story-nonightcity",
+			say = "ランドンターブルからもらったリストを手がかりに、海沿いの工業地帯の倉庫へと向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "中を調べてみようとしたその時、物陰から微かな物音が聞こえてきた。",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_310",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -61,30 +61,30 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
-			nameColor = "#A9F548FF",
 			spine = true,
 			withoutActorName = true,
 			blackBg = true,
-			say = "音のする方へ目を向けると、工場の片隅で、縄に縛られた誰かが横たわっていた。",
 			hideRecordIco = true,
+			actor = 603062,
+			nameColor = "#A9F548FF",
+			say = "音のする方へ目を向けると、工場の片隅で、縄に縛られた誰かが横たわっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -100,10 +100,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ゴリツィアか？",
 			typewriter = {
 				speed = 0.05,
@@ -111,14 +111,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "こちらの声に反応して、ゴリツィアは辛うじて顔を上げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,10 +144,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――これは一体…？",
 			typewriter = {
 				speed = 0.05,
@@ -168,14 +168,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "必死にか弱く振り舞おうとしているゴリツィアだが、わざとらしさが下手な芝居のようだった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ん？何でも応えると言われても… 縄の結び方を見るに、自分で自分を縛ったように見えるが……",
 			typewriter = {
 				speed = 0.05,
@@ -268,14 +268,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "身じろぎしてみたものの、結び目に手が届くどころか、縄はますますきつく絡まっていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,10 +286,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……えっと、これはなんでこうなったわけ？",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――つまり、本当に身動きが取れないというわけか。なら解くことと引き換えに、何を差し出してくれる？",
 			typewriter = {
 				speed = 0.05,
@@ -452,28 +452,28 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "彼女に歩み寄り、露わになったチップの端を指先でつまんだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "ゴリツィアの体が一瞬で強張り、呼吸も小刻みに震え出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "手に入れたチップを端末に差し込んでみたところ、工業区データのあれこれがいくつか確認できたが、役に立ちそうなものはなかった。",
 			typewriter = {
@@ -517,17 +517,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "画面を閉じようとした時、突如激しく明滅するともに、ディレクトリの最後に「零号協議のキー」という暗号化ファイルがひっそりと現れた。",
 			typewriter = {
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "明石が言い終える前に、あまりにも強すぎたジャミングにより映像は途絶えてしまった。",
 			typewriter = {
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "縄が解けたゴリツィアは手首をさすりながら立ち上がった。だが立ち去ろうとはせず、期待に満ちた目でこちらを見つめてきた。",
 			typewriter = {
@@ -619,10 +619,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_310",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 603062,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "任務に失敗しただけでなく……配役も戻っていなくて……",
 			typewriter = {
 				speed = 0.05,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			important = true,
 			bgName = "star_level_bg_310",
 			say = "助力を得るために彼女を連れて行くか。それとも味方を増やさず、ひとりで潜伏を貫くか。",
@@ -644,18 +644,18 @@ return {
 					flag = 1,
 					content = "ゴリツィアを仲間に誘う",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 1,
-						flagIndex = 1
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "仲間に誘わない",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 0,
-						flagIndex = 1
+						flagID = 1
 					}
 				}
 			}
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 1,
 			say = "ゴリツィアの言葉を遮るように工場の外から耳障りな音が響くと、慌ただしく近づいてくる足音が聞こえてきた。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 1,
 			say = "ゴリツィアがこちらの手を引くと、意外にも素早く倉庫の奥へと走り出した。",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 2,
 			say = "その場に留まることなく、予定通りのルートで脱出し、闇夜に紛れ込んだ。",
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 2,
 			say = "ゴリツィアは静まり返った倉庫に残り、指揮官の足音が完全に消えるのを確かめてから、踵を返して隠し通路に姿を消した。",

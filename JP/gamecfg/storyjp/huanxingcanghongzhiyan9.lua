@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-designfleet-vii",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官たちが特異点に侵入したと同時に、エンタープライズたちもまた各々の戦いを始めた。",
-			bgm = "theme-designfleet-vii",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "伊吹、重桜艦隊の戦力はどこまで回復している？",
 			typewriter = {
 				speed = 0.05,
@@ -50,10 +50,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "量産艦は再建の目処が立っていません。艦船戦力なら……辛うじて戦える力を持っている者を数えても全体の5割程度ですね",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官の言ってた通り厳しい状況だな…後方にはすでに浮きドックが何個か展開しているからそれを使ってくれ。",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "負傷者は治療と修理を。補給物資も自由に使ってくれて構わない",
 			typewriter = {
 				speed = 0.05,
@@ -118,10 +118,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再編成は土佐さんと鳳翔さんがやっていますからどうか心配なさらず",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それと一つ相談ですが…「ひび」から儀式の法陣への進路打開は重桜艦隊に任せていただけないでしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "重桜本島の状況だけでなく、あそこにいる敵のことも…伊吹たちが一番知っていますから",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいのか？危機から脱出したばかりだというのに…",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいえ、重桜に危機が迫っていますから当然のことです",
 			typewriter = {
 				speed = 0.05,
@@ -188,10 +188,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分かった。では先導は重桜の仲間に任せよう。だが念のためコンディションのいい艦隊も同行させる",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ホーネット、重桜艦隊の同行を頼めるか？",
 			typewriter = {
 				speed = 0.05,
@@ -242,10 +242,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "了解！指揮官からもらった「Ⅱ」型艤装はこういう危ない戦場でこそ性能を調べるのに最適ってね！",
 			typewriter = {
 				speed = 0.05,
@@ -253,8 +253,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -266,10 +266,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "調子に乗りすぎないようにな。ホーネットと重桜の皆が今回の作戦の要だ",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫大丈夫～。エンプラ姉も気をつけて！",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "私も行く。こと特異点に関しては絶対に油断できないぞ",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ソユーズは北、ハルビンは西、バンカー・ヒルは東、ピッツバーグは南、それぞれ予定通りの配置についてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -361,10 +361,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "特異点は時間経過で活発化する可能性があり、「大結界」の「ひび」もまた他の場所に出てくる可能性がある。各艦隊は持久戦になることを念頭に置きつつ戦うように",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "厳しい状況だが、援軍もまた続々と集まってきている",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ユニオンからはサンディエゴ基地、NY基地などの各駐留艦隊、そして北方連合を始めとした各陣営からも援軍がやってきている",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官たちが作戦目標を達成するまで、どうにかここを守り抜こう！",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どんなに長く厳しい戦いでも、最後に勝つのは私たちだ！",
 			typewriter = {
 				speed = 0.05,
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "みんな",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -445,28 +445,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_port_chuanwu1",
+			bgm = "story-newsakura",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「ナラク」周辺海域　浮きドック3番",
-			bgm = "story-newsakura",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -529,10 +529,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "弾薬なら、ここに名前を書いてあっちの通路を進めば受け取れるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -543,10 +543,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301910,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よかった…ありがとう瑞鳳ちゃん…",
 			typewriter = {
 				speed = 0.05,
@@ -572,10 +572,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チュン♪人が少なくなったからやりやすいだけだよ～",
 			typewriter = {
 				speed = 0.05,
@@ -635,12 +635,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヴェスタルさん、皆を絶対に助けて！",
 			typewriter = {
 				speed = 0.05,
@@ -648,8 +648,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -658,12 +658,12 @@ return {
 			}
 		},
 		{
-			actor = 112010,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 112010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "瑞鳳ちゃん心配しないで。ヴェスタルお姉さんがなんとかしますから♪",
 			typewriter = {
 				speed = 0.05,
@@ -671,8 +671,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -681,13 +681,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_port_chuanwu1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_port_chuanwu1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -735,10 +735,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヴェスタルさん、何かあったの？",
 			typewriter = {
 				speed = 0.05,
@@ -817,27 +817,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_chuanwu1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_chuanwu1",
 			say = "3番ドックから飛び出し、綾瀬たちのいる方向に走る瑞鳳だったが、ふと旗風の目に白い光が一瞬閃いたのを見た。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -848,10 +848,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "旗風さん、今のは…？",
 			typewriter = {
 				speed = 0.05,
@@ -862,10 +862,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301790,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はて？今のはって言われても…？",
 			typewriter = {
 				speed = 0.05,
@@ -876,10 +876,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…ううん！なんでもない！多分瑞鳳の勘違いだよ！",
 			typewriter = {
 				speed = 0.05,

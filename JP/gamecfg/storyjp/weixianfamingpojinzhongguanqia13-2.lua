@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-refreshing",
 			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-refreshing",
 			nameColor = "#A9F548FF",
 			say = "ーーーーーー！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "砲火飛び交う戦場で、ララは敵の攻撃を巧みにかわしながら、敵陣の中心目掛けて一直線に駆けて行く。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "しかし、その並外れた身体能力と高性能な艤装を以てしても、ララは徐々に劣勢へと追い込まれいった。",
 			typewriter = {
@@ -95,8 +95,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100040,
 			dir = 1,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "プリンセス…！！",
 			typewriter = {
@@ -105,8 +105,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "ララの後に続いた金色の闇たちが必死に支援していたが、それでも敵の数による火力には敵わず、ララはとうとう立ち止まってしまった。",
 			typewriter = {
@@ -175,11 +175,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "その時、砲火の轟音がまた別の方向から響いた――またも敵の援軍が現れたのか……",
 			typewriter = {
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "スチールプロテクター・ハルナ",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "……",
@@ -271,8 +271,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing04",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ウィングヴァンガード・ユイ",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "……",
@@ -302,8 +302,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing02",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "そこには、春菜と唯の姿をしたコピー体がいた。",
 			typewriter = {
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "それだけでなく、コピー体とその艤装から放たれたエネルギーの波動は凄まじく、一行は思わず息を呑んだ。",
 			typewriter = {
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "その言葉に何か気がついたのか、ララは慌ててゲームメーカーグレートの設定を確認した。",
 			typewriter = {
@@ -465,8 +465,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "その言葉が終わるや否や、ララたちの艤装の出力が急に大幅に低下した。",
 			typewriter = {
@@ -490,8 +490,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100020,
 			dir = 1,
+			actor = 11100020,
 			nameColor = "#A9F548FF",
 			say = "ゲームメーカーグレートのやつ、無茶ぶりにもほどがあるって！",
 			typewriter = {
@@ -500,8 +500,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,11 +536,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -625,8 +625,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100040,
 			dir = 1,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "プリンセス、一刻も早く安全な場所へ…！",
 			typewriter = {
@@ -635,8 +635,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 2500
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "金色の闇もなぜかエリザベスたちのいる前線に躍り出た。",
 			typewriter = {
@@ -654,11 +654,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -707,8 +707,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100010,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "ヤミちゃん…！",
 			typewriter = {
@@ -717,8 +717,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -739,13 +739,13 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_504",
 			side = 2,
+			bgName = "star_level_bg_504",
 			dir = 1,
-			say = "ロイヤルネイビー、迎撃せよ！",
 			soundeffect = "event:/battle/boom2",
+			actor = 205010,
+			say = "ロイヤルネイビー、迎撃せよ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

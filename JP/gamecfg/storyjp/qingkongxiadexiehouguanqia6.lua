@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "danmachi-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "リューは一人で探索をしていた――",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "オラリオの地下の秘密空間？それとも未知のダンジョンの入口？",
 			typewriter = {
 				speed = 0.05,
@@ -66,12 +66,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "――",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "sairenzhongxun_6",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -102,10 +102,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――？！",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少し試してみよう",
 			typewriter = {
 				speed = 0.05,
@@ -158,28 +158,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -229,10 +229,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やはりそれほど強くない。深層に迷い込んだ…というわけではなさそうだ",
 			typewriter = {
 				speed = 0.05,
@@ -243,10 +243,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "数はそこそこいるので、一度付きまとわれたら面倒……",
 			typewriter = {
 				speed = 0.05,
@@ -267,30 +267,30 @@ return {
 			}
 		},
 		{
-			actor = 501020,
-			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "ふたりとも幻像の塔をダンジョンだと思い込んだんだね～",
 			bgm = "danmachi-az-story",
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ふたりとも幻像の塔をダンジョンだと思い込んだんだね～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -346,10 +346,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "オラリオの地下にあり、下に降りれば降りるほど面積が広くなる上、出現するモンスターの種類や強さも大きく変わります",
 			typewriter = {
 				speed = 0.05,
@@ -385,10 +385,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「あの」がどの冒険者なのかはよくわかりませんが……",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冒険者は職業の一つで、私も冒険者です。",
 			typewriter = {
 				speed = 0.05,

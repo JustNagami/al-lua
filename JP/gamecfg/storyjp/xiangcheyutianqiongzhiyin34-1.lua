@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "うーん……",
 			bgm = "theme-frederick",
+			actor = 699010,
+			nameColor = "#A9F548FF",
+			say = "うーん……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -132,8 +132,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 699010,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "……コホンッ！聞いたからなによ！",
 			typewriter = {
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "空間の揺れと共に、巨大な銀白の虚影と獰猛な見た目の艦載機がマルコ・ポーロの背後からゆっくりと現れた。",
 			typewriter = {
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "マルコ・ポーロはフリードリヒ・デア・グローセの冷静な姿から恐ろしい圧迫感を感じ取った。",
 			typewriter = {
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "まるで少しでも油断すれば、永遠の地獄に堕ちるかのような。",
 			typewriter = {
@@ -256,8 +256,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 699010,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "おーっほっほっほ～！",
 			typewriter = {

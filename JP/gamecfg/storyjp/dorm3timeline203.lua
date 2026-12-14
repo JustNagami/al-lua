@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3TIMELINE203",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3TIMELINE203",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			bgm = "story-room-sirius",
 			stopbgm = true,
+			bgm = "story-room-sirius",
 			dispatcher = {
 				nextOne = true,
 				name = STORY_EVENT.TEST,
@@ -23,8 +23,8 @@ return {
 							name = "Qihe_xintiaochumo",
 							time = 0,
 							type = "timeline",
-							skip = false,
 							scene = "map_noshirohostel_01",
+							skip = false,
 							options = {
 								{
 									{

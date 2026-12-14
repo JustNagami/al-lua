@@ -47,9 +47,9 @@ return {
 	uiEffect = "",
 	name = "2024阿尔萨斯活动 潜艇功能",
 	cd = 0,
-	painting = 0,
-	id = 200918,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = 0,
+	id = 200918
 }

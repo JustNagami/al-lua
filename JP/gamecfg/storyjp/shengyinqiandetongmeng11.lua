@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_558",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「黒き太陽」の助けで、ランス市の防衛はそう困難ではなくなった。",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "これで、黒き領域の性質を至近距離で調査する絶好の機会を得た。",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "クレマンソーが前もって「審判号」に研究室モジュールを設置してくれたおかげで、サンプルを収集することができた。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "分析作業については……同行している研究員がいないものの――",
@@ -67,9 +67,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_558",
 			factiontag = "コンパイルフィールド",
 			dir = 1,
+			bgName = "star_level_bg_558",
 			paintingNoise = true,
 			actor = 9702020,
 			nameColor = "#C3ABFF",
@@ -80,17 +80,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -307,28 +307,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_557",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "二日後、「エルベ」が援軍を連れて現れたため、浄化が完了した防衛線を彼女に引き継いだ。",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "その後、自分たちはブランデンブルクを目指した。",
@@ -347,9 +347,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "storymap_lianhediguo",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ランス市――",
 			typewriter = {
@@ -357,17 +357,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -381,10 +381,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ケルン市――",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "ケルン市――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "マインツ市――",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "マインツ市――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -416,10 +416,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "マクデブルク市――",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "マクデブルク市――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,10 +435,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ブランデンブルク――",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "ブランデンブルク――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -455,28 +455,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "マインツ市に到着すると、豪華な出迎えがあった。",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -484,11 +484,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "あなたたちの名前を耳にしていましたが、ようやくお会いできましたね。ようこそ帝国へ",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "同じ「ケルン」といっても、豪華な出迎えの礼装をまとっている彼女は記憶の中の姿とは似て非なる雰囲気に感じた。",
@@ -606,11 +606,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "そうですね。立ち話もなんですし、一度大聖堂に戻りましょうか",
@@ -620,11 +620,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "それと、落ち着いていたとおっしゃいましたが、私にも意外に感じたことくらいありますよ",
@@ -634,11 +634,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "あなたたちの名前を知った時、マインツこそが私の召喚した「登臨者」だと思っていました",
@@ -704,11 +704,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "その他の方々は艦船ですから、戦えて当然です",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "大聖堂ではすでに儀式の準備を整えてあります",
@@ -762,11 +762,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "聖印盟約書によれば、選挙侯の位は順位継承以外に、「選挙侯認証儀式」というもう一つの方法があるそうです",
@@ -776,11 +776,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "儀式の認証を経れば、艦船でも選挙侯になることができ、そして七人以上据えてもいいようです",
@@ -790,11 +790,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "もちろん、この儀式を行う前提条件は法聖降臨の儀式と同じで、必ず「登臨者」の協力が必要なのです",

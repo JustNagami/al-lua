@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "story-amahara-stage1",
 			sequence = {
@@ -27,27 +27,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_111",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_111",
 			say = "天域アマハラから天の扉へ戻った後、雲仙に案内されて、大和のいる所へと向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "だが、意外なことにそこに待っていたのは雷と電だけで、大和本人の姿はどこにもなかった。",
@@ -118,13 +118,13 @@ return {
 			}
 		},
 		{
-			actor = 301112,
+			say = "「汝が道中で見たもの、すべてが妾よ」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301112,
 			nameColor = "#A9F548FF",
-			say = "「汝が道中で見たもの、すべてが妾よ」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -200,13 +200,13 @@ return {
 			}
 		},
 		{
-			actor = 301122,
+			say = "「反魂の儀式でもすでに目にしたはず。妾たちにとって、形あるカラダもまた必須ではない」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301122,
 			nameColor = "#A9F548FF",
-			say = "「反魂の儀式でもすでに目にしたはず。妾たちにとって、形あるカラダもまた必須ではない」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -256,13 +256,13 @@ return {
 			}
 		},
 		{
-			actor = 301112,
+			say = "「今回ばかりは、浅慮であった」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301112,
 			nameColor = "#A9F548FF",
-			say = "「今回ばかりは、浅慮であった」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -364,13 +364,13 @@ return {
 			}
 		},
 		{
-			actor = 301122,
+			say = "「それこそ、妾の願いよ」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301122,
 			nameColor = "#A9F548FF",
-			say = "「それこそ、妾の願いよ」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1

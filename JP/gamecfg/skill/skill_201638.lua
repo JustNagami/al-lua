@@ -1,8 +1,8 @@
 return {
-	id = 201638,
-	name = "2026国际服周年 前哨剧情战 召唤物",
 	cd = 0,
+	name = "2026国际服周年 前哨剧情战 召唤物",
 	painting = 0,
+	id = 201638,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -25,9 +25,9 @@ return {
 							switchParam = 1.5
 						},
 						{
-							index = 1,
 							switchParam = 3.5,
 							switchTo = 2,
+							index = 1,
 							switchType = 1,
 							addWeapon = {
 								2975009
@@ -37,9 +37,9 @@ return {
 							}
 						},
 						{
-							index = 2,
 							switchParam = 4,
 							switchTo = 1,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								2975014
@@ -73,9 +73,9 @@ return {
 							switchParam = 1.5
 						},
 						{
-							index = 1,
 							switchParam = 3.5,
 							switchTo = 2,
+							index = 1,
 							switchType = 1,
 							addWeapon = {
 								2975009
@@ -85,9 +85,9 @@ return {
 							}
 						},
 						{
-							index = 2,
 							switchParam = 4,
 							switchTo = 1,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								2975014

@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
-			say = "柔らかく清潔なベッドで床に就いていると、押し寄せる疲労感のせいでまぶたがどんどん重くなってきた。",
 			bgm = "theme-room-rosy",
+			say = "柔らかく清潔なベッドで床に就いていると、押し寄せる疲労感のせいでまぶたがどんどん重くなってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			actor = 102341,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_309",
 			hidePainting = true,
 			dir = 1,
-			side = 2,
+			actor = 102341,
 			actorName = "？？？",
 			say = "よいっしょ",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "つぶやく声と共に、ベッドが小さく揺れた。",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "目を開けて声がした方向に振り向いた。",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "サンタフェは忍び足でベッドに這い上った姿勢のまま固まり、現行犯で捕まったような気まずい表情を浮かべていた。",
 			typewriter = {
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "許可を得たサンタフェの顔からは緊張の色がすっかり消え、代わりに屈託のない笑顔が浮かんだ。",
 			typewriter = {
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "枕をぎゅっと抱きしめたまま隣に座り、目をぱちぱちしながら見つめてきた。",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "ベッドに両手をついて、サンタフェは勿体ぶった様子でこそこそと話し始めた。",
 			typewriter = {
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "――――！",
 			typewriter = {
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "突然、病室の外から鈍い音が響いた。",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "きゃあ——！探偵さん助けて！！",
 			typewriter = {
@@ -339,8 +339,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "サンタフェは勢いよく跳ね上がると、こっちの胸に飛び込んで、ぎゅっと襟を握りしがみついた。",
 			typewriter = {
@@ -373,8 +373,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "ま、待って！映画だとこういう時に一人で行動すると絶対ろくな目に遭わないって！",
 			typewriter = {
@@ -392,9 +392,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "……なんか妙に説得力あるね……",
 			typewriter = {
@@ -406,9 +406,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "ん？探偵さんが主役ってことは…置いていかれるあたしの方が危なくない！？",
 			typewriter = {
@@ -420,9 +420,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "あ、あたしも一緒に行く……！",
 			typewriter = {
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			optionFlag = 1,
 			say = "サンタフェは慌てて立ち上がり、腕にぎゅっとしがみついてきた。",
@@ -445,9 +445,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "よーし、行こう！",
 			typewriter = {
@@ -458,9 +458,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_309",
 			actor = 102341,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "ふぅ…なんだ、黒板が壁から落ちただけかぁ～！",
 			typewriter = {
@@ -468,17 +468,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "廊下に何も起きていないことを確認して、サンタフェと病室に戻った。",
 			typewriter = {
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "口調こそ軽やかなものの、腕にしがみついたままだ。",
 			typewriter = {
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "ベッドに上がると、彼女はまた胸に飛び込んできた。その体はまだ小刻みに震えていた。",
 			typewriter = {
@@ -516,8 +516,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "しばらくして、サンタフェはやっと落ち着きを取り戻し、肩の力を抜いた。",
 			typewriter = {
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "それはつまり、彼女が再び調子に乗り始めたということを意味した――",
 			typewriter = {
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "ぎゅっと力を入れて、サンタフェは胸に顔を埋め、クスクスと笑った。",
 			typewriter = {

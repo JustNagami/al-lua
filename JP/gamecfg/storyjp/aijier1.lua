@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"激動する荒海の主\n\n<size=45>一 書類の山、崩壊</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "エーギルと一緒に執務室で仕事に必要なファイルを整理している時……",
-			bgm = "story-richang-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,12 +43,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "整理済みのファイルはここに置いたわ",
 			painting = {
 				alpha = 0.3,
@@ -63,10 +63,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ねぇ、今日の仕事量、ちょっと多すぎじゃない？",
 			painting = {
 				alpha = 0.3,
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "そう愚痴り、エーギルは眉をひそめながら机の上のファイルを睨みつけた。",
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "演習のレポートに会議資料、倉庫の確認リスト……などのファイルが机の上に人の背丈ほどの高さまで積み上がっている。",
@@ -127,10 +127,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "全く惨めね……しょうがない。このエーギルが手伝ってやろう",
 			painting = {
 				alpha = 0.3,
@@ -142,12 +142,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感謝しながら崇め敬いなさい。フフフ♪",
 			painting = {
 				alpha = 0.3,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "長い髪を耳の後ろに留めると、エーギルは優雅に机に戻り仕事を再開した。",
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "秘書艦の仕事――最初はトラブルが何度かあったものの、エーギルはすぐ秘書艦の仕事をうまく処理してくれるようになった。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "ハードカバーのフォルダが積み上がった小山にもう一度振り向く。",
@@ -216,28 +216,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-richang-8",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "気がつくと、外はもう夜になっていた。それでも、机の上はまだ処理が必要なファイルでいっぱいだ。",
-			bgm = "story-richang-8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "エーギルはこちらから投げかけられた視線に気づかず、軽く伸びをしながらあくびをしていた。",
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "さすがに丸一日かかる仕事は疲れただろう。",
@@ -306,10 +306,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、まさか冗談でも言ってるつもりかしら？",
 			painting = {
 				alpha = 0.3,
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "目の前にいる彼女は眉を上げ、深海を司るものを感じさせるような威圧感のある視線でこちらを睨んできた。",
@@ -335,10 +335,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんな状態で安心して帰れると思う？ふん。コーヒーを淹れてくるから、引き続き頑張りなさい",
 			painting = {
 				alpha = 0.3,
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "仕方なく頷き、エーギルの「残業申請」を承認した。",
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "しかし、エーギルがコーヒーを淹れに行こうとしたその時、トラブルが訪れた。",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "エーギルが椅子から立ち上がろうとした時、彼女の角がファイルに当たってしまった……",
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "そしてたちまち、ファイルの山が崩れ始めた…！",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "考えるよりも体が先に動き出し、エーギルの腕を引っ張って胸の中に抱き寄せた。",
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ファイルの山が崩れ落ち、地面に書類が散らばってしまった。また一から整理し直さないといけなくなったが……",
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "幸いなことにエーギルは被害を受けずに済んだ",
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "無事に守ることはできたと思うが、安否確認のためつい聞いてしまった。",
@@ -477,10 +477,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え……？",
 			painting = {
 				alpha = 0.3,
@@ -492,8 +492,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "胸の中のエーギルは困惑した表情を覗かせた。何が起きたのかまったく理解できていないようだ。",
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "何を隠そう、エーギルは引き寄せた時の慣性でこちらの胸に寄り添う形になっていたのだ。",
@@ -514,8 +514,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "荒くなる呼吸で胸が揺れ、そして肌が瞬く間に赤く染まっていく。",
@@ -528,10 +528,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官……お、お前……！",
 			painting = {
 				alpha = 0.3,
@@ -548,8 +548,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "呆然としていたのも一瞬で、エーギルは素早く抜け出し、ソファの方に行ってしまった。",
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "エーギルにこれ以上気取られないよう、俯いてファイルを拾い上げた。",
@@ -585,10 +585,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……………",
 			painting = {
 				alpha = 0.3,
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "しばらくして、エーギルは恥ずかしさが落ち着いてきたのか、黙々とファイルを拾うこちらの姿を見つめてきた。",
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "残念なことに、散らばった書類が元々どのファイルにあったのか分からなくなっている……",
@@ -637,10 +637,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私がやるわ。この程度、私一人で十分よ",
 			painting = {
 				alpha = 0.3,
@@ -652,12 +652,12 @@ return {
 			}
 		},
 		{
-			actor = 499050,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "むしろお前の方がもうヘトヘトなんじゃない？分かるわ、仕事が多すぎるもの。仕方ないわね",
 			painting = {
 				alpha = 0.3,
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "必死に余裕ぶってこちらを「からかう」エーギル。",
@@ -683,10 +683,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから、お前は休んでなさい。これはそもそも私の責任よ",
 			painting = {
 				alpha = 0.3,
@@ -698,8 +698,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "きっぱりと言い切った彼女は有無を言わさずこちらをソファに追いやって――",
@@ -709,8 +709,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "今度は床に散らばっている書類を片付け始めた。",

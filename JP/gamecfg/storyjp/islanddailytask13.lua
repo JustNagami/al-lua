@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK13",
 	mode = 10,
+	id = "ISLANDDAILYTASK13",
 	map = {
 		{
 			101400,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "ありがとう指揮官……ミツバチたちもきっと喜んでるよ",
 			animation = "talk",
 			characterId = 101400,
 			subName = "農園管理人",
-			say = "ありがとう指揮官……ミツバチたちもきっと喜んでるよ",
 			face2Face = {
 				{
 					0,
@@ -35,19 +35,19 @@ return {
 			}
 		},
 		{
+			say = "……それから……",
 			subName = "農園管理人",
 			characterId = 101400,
-			say = "……それから……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "ラコニアも嬉しいよ……",
 			animation = "shy",
 			characterId = 101400,
 			subName = "農園管理人",
-			say = "ラコニアも嬉しいよ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

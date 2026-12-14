@@ -1,7 +1,7 @@
 return {
-	time = 20.1,
-	name = "2025信标BOSS 夕立meta 锁定爪击点燃",
 	init_effect = "",
+	name = "2025信标BOSS 夕立meta 锁定爪击点燃",
+	time = 20.1,
 	stack = 1,
 	id = 201507,
 	picture = "",
@@ -13,13 +13,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 1,
 				attr = "torpedoPower",
-				exposeGroup = 1,
 				time = 2,
 				cloakExpose = 36,
-				number = 100,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 1
+				number = 100
 			}
 		},
 		{

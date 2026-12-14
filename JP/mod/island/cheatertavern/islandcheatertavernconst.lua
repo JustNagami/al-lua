@@ -15,9 +15,9 @@ var_0_0.PlayerOperateType = {
 	PutCard = 1
 }
 var_0_0.PlayerCurrentOperateType = {
-	Query = 3,
-	PutCardOrQuery = 2,
 	ShootByOwn = 5,
+	PutCardOrQuery = 2,
+	Query = 3,
 	PutCard = 1,
 	ShootByOther = 4
 }

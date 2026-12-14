@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"アルザス、オーバーヒート！\n\n<size=45>一 守りし剣は完璧なり</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "執務室へと続く廊下で、とある少女はルンルンと歩いている。",
+			side = 2,
 			bgm = "story-richang-6",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "執務室へと続く廊下で、とある少女はルンルンと歩いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,12 +44,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "両目が仮面に覆われているものの、その上がった口角と歌声から、彼女の心弾む気持ちが感じ取れる――",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -86,14 +86,14 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指揮官と共に～恐れなき戦いを～",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指揮官と共に～恐れなき戦いを～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,26 +145,26 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "肯定！アルザス、指揮官の命により本日より秘書艦を担当す！フルーレだって活躍すれば抜擢される可能性があるゆえ、アルザスを羨ましがらずとも大丈夫！",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "肯定！アルザス、指揮官の命により本日より秘書艦を担当す！フルーレだって活躍すれば抜擢される可能性があるゆえ、アルザスを羨ましがらずとも大丈夫！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "アルザスは目の前にいる二人の小さな騎士に真剣に説明した。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -246,14 +246,14 @@ return {
 			}
 		},
 		{
-			actor = 901060,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "う、うん！",
 			fontsize = 39,
+			actor = 901060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "う、うん！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,38 +290,38 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 39,
+			actor = 805030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では、アルザスはこれで",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "少し頷いて会釈すると、アルザスは歌を口ずさみながら二人から離れてランランと前へと進んでいった。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "その場に残ったフルーレは、やや心配そうな目で去ってゆくアルザスの後ろ姿を見つめていた……",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,14 +343,14 @@ return {
 			}
 		},
 		{
-			actor = 901060,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "た、たぶん大丈夫だと思う……！",
 			fontsize = 39,
+			actor = 901060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "た、たぶん大丈夫だと思う……！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -402,28 +402,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_task_2",
+			side = 2,
+			fontsize = 39,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港・執務室",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -431,26 +431,26 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "トントンと扉をノックする音とともに、アルザスがすっと執務室の中に入ってきた。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "一つなるアイリスの聖蹟、叶わざるヒトの夢、聖座の守り手にして指揮官を守る尊き刃なり――",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "一つなるアイリスの聖蹟、叶わざるヒトの夢、聖座の守り手にして指揮官を守る尊き刃なり――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

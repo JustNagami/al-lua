@@ -22,10 +22,10 @@ return {
 			}
 		}
 	},
-	focus_duration = 1,
-	name = "2025风帆三期EX 莱姆号 空袭监听 反击弹幕",
 	cd = 0,
-	id = 201536,
+	name = "2025风帆三期EX 莱姆号 空袭监听 反击弹幕",
+	focus_duration = 1,
 	cutin_cover = "laimuhao",
+	id = 201536,
 	painting = 0
 }

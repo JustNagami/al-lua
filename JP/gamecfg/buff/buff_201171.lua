@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 13,
+				target = "TargetSelf",
 				skill_id = 201171
 			}
 		},
@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 13,
+				target = "TargetSelf",
 				skill_id = 201170
 			}
 		},
@@ -41,8 +41,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 31,
+				target = "TargetSelf",
 				skill_id = 201172
 			}
 		},
@@ -53,8 +53,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 31,
+				target = "TargetSelf",
 				skill_id = 201170
 			}
 		},
@@ -65,8 +65,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 50,
+				target = "TargetSelf",
 				skill_id = 201173
 			}
 		},
@@ -77,8 +77,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 50,
+				target = "TargetSelf",
 				skill_id = 201170
 			}
 		}
@@ -98,12 +98,12 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "2024大凤meta 召唤物",
 	init_effect = "",
+	name = "2024大凤meta 召唤物",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201171,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	last_effect = ""
 }

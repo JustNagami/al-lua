@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "1匹……2匹……3匹……えーっと……何匹まで数えたっけ？",
-			characterId = 101400,
-			hideType = 2
+			characterId = 101400
 		}
 	}
 }

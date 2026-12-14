@@ -3,10 +3,10 @@ local var_0_0 = class("NewEducateNodePanel", import("view.base.BaseSubView"))
 var_0_0.NODE_TYPE = {
 	MAIN_OPTION = 104,
 	EVENT_TEXT = 100,
-	DROP = 102,
-	STORY_BRANCH = 2,
-	EVENT_OPTION = 101,
 	MAIN_TEXT = 103,
+	STORY_BRANCH = 2,
+	DROP = 102,
+	EVENT_OPTION = 101,
 	PERFORMANCE = 1
 }
 var_0_0.NEXT_TYPE = {
@@ -16,8 +16,8 @@ var_0_0.NEXT_TYPE = {
 	PROBABILITY = 3
 }
 var_0_0.DROP_TYPE = {
-	WORD_PERFORMANCE = 1,
 	POLAROID = 4,
+	WORD_PERFORMANCE = 1,
 	EVENT = 3,
 	MAIN_TIP = 2,
 	DROP_LAYER = 5

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -20,27 +20,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "第二チェックポイントで、モモと春菜、そしてシリアス、ダイドー、シラのメイドたちで構成された探索隊も、敵の襲来に見舞われていた。",
 			bgm = "story-richang-refreshing",
+			say = "第二チェックポイントで、モモと春菜、そしてシリアス、ダイドー、シラのメイドたちで構成された探索隊も、敵の襲来に見舞われていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "波間の向こうに陣取っている敵を見つつ、モモは眉を顰めていた。",
 			typewriter = {
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "モモは艤装を操作しながら、敵のいる方向にゆっくりと舵を切る…",
 			typewriter = {
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "彼女の予想通り、敵は交戦に入って間もなく徐々に撤退し始めた。",
 			typewriter = {
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "それも常にモモたちと一定の距離を保ち続けて、まるでわざと彼女たちをどこかへ誘導しているかのように…",
 			typewriter = {
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "第二探索隊は敵を倒そうと距離を詰めるが、どれだけ頑張っても、敵との距離は一向に縮まらなかった。",
 			typewriter = {
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信機",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "………………",
@@ -390,8 +390,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信機",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "………………",

@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900326,
 			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#FFC960",
 			dir = 1,
-			say = "皆さん、お久しぶりです",
 			bgm = "theme-weimu",
+			actor = 900326,
+			nameColor = "#FFC960",
+			say = "皆さん、お久しぶりです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -195,8 +195,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9701090,
 			dir = 1,
+			actor = 9701090,
 			nameColor = "#FFC960",
 			say = "つまり……敵を倒した後の報酬もいつもより多いってことだ！",
 			typewriter = {

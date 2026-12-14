@@ -37,9 +37,9 @@ function var_0_0.execute(arg_1_0, arg_1_1)
 
 			if var_4_0:isPersonalRoom() then
 				var_1_3:updateApartment(Apartment.New({
-					cur_skin = 0,
 					daily_favor = 0,
 					favor_lv = 1,
+					cur_skin = 0,
 					favor_exp = 0,
 					ship_group = var_4_0:getPersonalGroupId()
 				}))

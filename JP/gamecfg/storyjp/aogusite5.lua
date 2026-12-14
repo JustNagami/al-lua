@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"魔女の運命の夜\n\n<size=45>五 魔女の領域</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_557",
+			bgm = "story-richang-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "夕日が西に沈んでいく中、キャンプ全体が金色の光に包まれた。",
-			bgm = "story-richang-10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "キャンプ地を見渡した。",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "テントに生活用品が整然と並ぶ中、草花はキャンプ地の周りを覆い柔らかな彩りを添えている。",
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "紋様、そして灯火、石と蔦が織り成す空間となっていた。しかし、どこか物足りない。",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "今にも動き出しそうな絵みたいなのに、その動きを察知させるような音が何一つ聞こえない。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "アウグストはベルベット袋を取り出し、慎重に紐を解いて、中から銀の鈴を何個か取り出した。",
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "銀の鈴はどれも小ぶりで、 表面には精緻な紋様が刻まれていて、冷たい光を反射している。",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "アウグストはキャンプ地の四隅に銀鈴を一つずつ吊した。",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "最後の鈴を掛け終わった瞬間、風がそっと吹き抜け――澄んだ鈴の音が次々と鳴り始めた。",
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "一つ、また一つと音が互いに呼応してリズムを作り出し、まるで空からなにかを受信したかのように響いた。",
@@ -385,10 +385,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――儀式が始まった…ってところかな？",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――色々準備してるんだな",
 			typewriter = {
 				speed = 0.05,
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "鈴の音が絶え間なく響いていた。アウグストはキャンプの中心に立ち、瞳にミステリアスな笑みを浮かべていた。",
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "まるで本当に自らの領域を築き上げたかのように、金色の光を浴びるその姿は、不思議な雰囲気に包まれていた",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "問いに答えることなく、ただ彼女へと歩み寄った。",

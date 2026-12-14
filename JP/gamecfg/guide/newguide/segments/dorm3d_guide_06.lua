@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "ここをタップするとキャラを配置できるわ",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -300,
+				dir = 1,
 				posX = 70,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/invite_panel/window/container",
-				pathIndex = 0
+				pathIndex = 0,
+				path = "OverlayCamera/Overlay/UIMain/invite_panel/window/container"
 			}
 		},
 		{
@@ -24,21 +24,21 @@ return {
 			style = {
 				text = "キャラ配置はまだ開放されていないわね。まずはアイコンをタップよ",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -40,
+				dir = 1,
 				posX = 296,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "OverlayCamera/Overlay/UIMain/select_panel/window/character/container/20220/base/mask",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/select_panel/window/character/container/20220/base/mask"
 					}
 				}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/select_panel/window/character/container/20220/base/mask",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/select_panel/window/character/container/20220/base/mask"
 			}
 		},
 		{
@@ -47,15 +47,15 @@ return {
 			style = {
 				text = "ここをタップすると、キャラを砂浜に配置できるようになるわ！",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -435,
+				dir = 1,
 				posX = -80,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/Dorm3dRoomUnlockWindow(Clone)/Window/Confirm",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/Dorm3dRoomUnlockWindow(Clone)/Window/Confirm"
 			}
 		},
 		{
@@ -64,15 +64,15 @@ return {
 			style = {
 				text = "シリアスをタップして、一緒に砂浜に行きましょう！",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -100,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "OverlayCamera/Overlay/UIMain/select_panel/window/character/container/20220",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/select_panel/window/character/container/20220"
 					}
 				}
 			}

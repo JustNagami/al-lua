@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"被選者の道\n\n<size=45>計画のうち</size>",
@@ -14,8 +14,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "NA海域·中心奇异点边缘",
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮デッキのガラス越しに、特異点の入口の形がはっきりと見えている。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "マルコ・ポーロの一件は公にできない機密であるため、今回の作戦は審判廷が単独で担当することになった。",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "クレマンソーは作戦編成を完了させた後、引き続きエウロパに残り、外部の注目を引くことに専念。そして護衛はル・テリブルたち審判廷メンバーに任された。",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "出発前、信濃は備えとして審判廷の秘密拠点に設置したのと同じ警報法陣を船内に設置してくれたが…",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "幸い、ここまでの道中で何も起きていない。",
@@ -110,28 +110,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_595",
 			actor = 801070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官殿、約束の時間まであと30分近くありますが…直接入るか、はたまた時間まで待機するか、ご指示を伺えないか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -168,10 +168,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "承知しました。ではもう一度点検を行わせていただきます",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ガリソニエール、「レディハッター」の様子はどうですか？",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "変わらないわよ。信濃が残してくれた警告法陣も変化なし、と",
 			typewriter = {
 				speed = 0.05,
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "作戦の機密保全のために、マルコ・ポーロの呼称はあらゆる連絡と記録でコードネームを使うことになった。",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "それが「レディハッター」だ。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "クレマンソーがなぜこのコードネームにしたのか、好奇心から一応本人にも聞いてみたが…",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "「どうせマルコ・ポーロは文句を言わないでしょう？」と誤魔化された。",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "他の仲間たちから異論が出なかった以上、ひとまずこのコードネームを使って作戦を遂行することにした。",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "…そうして審判廷謹製の量産艦と一緒に、仲間たちと再びNA海域中心の特異点に侵入した。",
@@ -299,27 +299,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_595",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_595",
 			say = "何度か味わったことのある眩暈感の後、特異点の外とは全く異なる「もう一つの海」が目の前に現れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "窓の外から赤い雲を眺めながら、ふと感慨にふけった。",
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "真っ赤な光景は一見、危険と悪意が潜んでいるように見えるが、見た目で判断できないのが特異点の厄介なところだ。",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "仮に景色自体が落ち着いた感じに見えても油断できない。",
@@ -389,11 +389,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			actorName = "通信",
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi,",
+			actorName = "通信",
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -489,10 +489,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9712010,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "うん。指揮官、心配しないで。「レディハッター」の面倒はちゃんと見るから",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、テリブル、信濃の法陣が光りだしたよ！",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "今外で阻止しているから、法陣が元に戻るまでちょっと待ってて",
 			typewriter = {
 				speed = 0.05,
@@ -598,10 +598,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あー。指揮官、警報法陣が元に戻ったよ",
 			typewriter = {
 				speed = 0.05,
@@ -680,28 +680,28 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			stopbgm = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "量産艦の下部エリアに行き、扉を開くと――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -709,8 +709,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "真っ白な世界が視界に飛び込んできた。",

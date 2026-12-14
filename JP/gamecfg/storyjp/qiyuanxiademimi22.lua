@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_304",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "通路の終点に辿り着くと、強烈な眠気が一行を襲った。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ～疲れたなぁ……直感が今すぐ寝なさいと言っている……",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アルディも……なぜか急に眠くなっちゃったの……",
 			typewriter = {
 				speed = 0.05,
@@ -64,12 +64,12 @@ return {
 			}
 		},
 		{
-			actor = 403041,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403041,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふん、ならあんたたちと……一緒に……少しだけ眠るわ……",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_304",
-			actorName = "魔法聖典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "【特殊注記】：起きたまま様子を待つべき",
 			typewriter = {
@@ -130,27 +130,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_304",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_304",
 			say = "そのまま10分が経過した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -158,27 +158,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_304",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_304",
 			say = "20分が経過した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -189,10 +189,10 @@ return {
 			portrait = 301123,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "電",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "電",
+			hidePaintObj = true,
 			say = "雷、指揮官が寝ちゃいそうですよ……",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			portrait = 301113,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "雷",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "雷",
+			hidePaintObj = true,
 			say = "なるほどね！指揮官が雷たちに会いたい気持ちは十分伝わったし、隠しイベントを解放しようっと……",
 			typewriter = {
 				speed = 0.05,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_304",
 			hidePaintObj = true,
 			say = "ウトウトしていると、空から微かな囁き声が聞えてきた。すると、荒涼とした大地に突如として神殿が現れた。",
@@ -228,10 +228,10 @@ return {
 			portrait = 301123,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "電",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "電",
+			hidePaintObj = true,
 			say = "隠しイベントおめでとうございます……電たちは、神殿の中で指揮官を待っていますよ",
 			typewriter = {
 				speed = 0.05,
@@ -239,28 +239,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_303",
+			bgm = "story-mmorpg",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第三階層？？・神殿",
-			bgm = "story-mmorpg",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -310,11 +310,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "【人物】雷。前触れもなく突然現れた？？？の美少女、賢くて強い。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -324,11 +324,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "【人物】電。前触れもなく突然現れた？？？の美少女、強くて賢い。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,11 +338,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【特殊注記】：この聖典の存在を知っている。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【特殊注記】：この聖典の存在を知っている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,10 +365,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうする？電？メタメタ～な指揮官の発言についてよくわかんないフリでもする？",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（無視）",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "突然現れた厄災の子に対抗するため、古の王国のほとんどのエルフは、命が尽きるまでアズィル城や各地の要塞を死守していました",
 			typewriter = {
 				speed = 0.05,
@@ -524,10 +524,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっと……一つ前のバージョンなら、指揮官はアルビオンを倒すだけで良かったんだけど……",
 			typewriter = {
 				speed = 0.05,
@@ -551,10 +551,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "隠しクエストというのは――今はまだ謎に包まれています",
 			typewriter = {
 				speed = 0.05,
@@ -578,11 +578,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【現在の任務】現在の任務目標はまだ謎に包まれています。調査して手掛かりを見つけてください",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【現在の任務】現在の任務目標はまだ謎に包まれています。調査して手掛かりを見つけてください",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -618,10 +618,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "とても重要な宝物ですので、どう使うかはしっかり見極めてくださいね",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでは指揮官、今回の旅で皆さんが幸せな結末を迎えられることを祈っています――",
 			typewriter = {
 				speed = 0.05,

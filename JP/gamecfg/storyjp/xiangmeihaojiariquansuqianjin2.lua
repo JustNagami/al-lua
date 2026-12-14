@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "翌朝。一通りの朝の定例報告を確認してから、ゴールデン・ベイについてのアンケートのことを思い出した。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-3",
+			say = "翌朝。一通りの朝の定例報告を確認してから、ゴールデン・ベイについてのアンケートのことを思い出した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "あの後、趣旨が逸れないよう「指揮官個人への要望は厳禁」というルールも付け足した。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "届いていたアンケートを見ると、最初の一件はニュージャージーからだった。",
@@ -87,18 +87,18 @@ return {
 			portrait = 105170,
 			side = 2,
 			actorName = "ニュージャージー",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ハニーへ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -109,10 +109,10 @@ return {
 			portrait = 105170,
 			side = 2,
 			actorName = "ニュージャージー",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「バカンスならアイスは絶対欠かせないわ！あとは、かわいいお洋服が買えたら最高よね♪」",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			portrait = 105170,
 			side = 2,
 			actorName = "ニュージャージー",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「PS：本当にハニーと一緒にしたいことは書いちゃダメなの？厳しすぎるわよ」",
 			typewriter = {
 				speed = 0.05,
@@ -137,18 +137,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ニュージャージーらしい。とりあえずアイスとショッピングの二点をメモしておこう……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -184,9 +184,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 601090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -196,17 +196,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "――――！",
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "執務室の扉が勢いよく開かれ、潮風の匂いとともにZ52が砲弾のような勢いで飛び込んできた。",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "呆気にとられている暇もなく、Z52はこっちに跳びつき、情熱的なハグをしてきた。",
@@ -339,10 +339,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただいまっ！",
 			typewriter = {
 				speed = 0.05,
@@ -366,10 +366,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あはは…バレた！そう、飛び出してすぐに迷子になってから、あることに気づいて…",
 			typewriter = {
 				speed = 0.05,
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Z52は書類棚のところへ駆け寄ると、裏から防水バッグを引っ張り出して、得意げにぶんぶん振ってみせた。",
@@ -391,10 +391,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…航海図とナビゲーション設備を忘れてた！",
 			typewriter = {
 				speed = 0.05,

@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
-			say = "未明。目覚めたが体にはまだ昨晩の仕事の疲れが残っていた。",
 			bgm = "theme-yixian-soft-loop",
+			say = "未明。目覚めたが体にはまだ昨晩の仕事の疲れが残っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "周りを見渡すと、部屋の中はすっかり片付けられていて、夕べ枕元に適当に置いた書類もきちんと整理されていた。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "冷蔵庫には便箋が貼られていて、偉業を成し遂げた少女が嬉しい招待を書き残していた。",
 			typewriter = {
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "「指揮官、新しい茶室にぜひ一度お越しください。一緒にお茶を味わい、静かなひとときを過ごしましょう〜」",
 			typewriter = {
@@ -65,29 +65,29 @@ return {
 			}
 		},
 		{
-			actor = 501082,
-			side = 2,
 			bgName = "star_level_bg_175",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "導かれるまま、新しい茶室を訪ねた。",
 			hideRecordIco = true,
+			actor = 501082,
+			nameColor = "#A9F548FF",
+			say = "導かれるまま、新しい茶室を訪ねた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -100,8 +100,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "ふわりと立ちのぼる茶の香りで眠気が一気に飛んだところで、机の前で新茶を楽しんでいた長風が柔らかな笑顔で出迎えてくれた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -176,8 +176,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "長風はそう言って隣の席をぽんぽんと叩いた。促されるまま隣に腰を下ろし、趣ある内装を眺めた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -188,10 +188,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "――よく似合ってるよ。それにしてもここの設えもすごいな",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -202,10 +202,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "――部屋も今日のために特別に用意したのか？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -241,11 +241,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "そう言いながら、長風は茶器を手に持ち、こちらの前にそっと差し出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -292,8 +292,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			recallOption = true,
 			say = "指揮官、どうですか？",
@@ -316,9 +316,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "「良い酒は売店の立地を気にしない」とも言いますから、良いものは自然と人を惹きつけますよね",
 			typewriter = {
@@ -330,9 +330,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "この子の美しさも、その背後に秘められた物語もとても気に入ってますから",
 			typewriter = {
@@ -357,9 +357,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "昔の人はこれを「雨去りて天青、雲破れし所の色が作られよう」と表現したとか……ロマンチックだと思いませんか？",
 			typewriter = {
@@ -371,9 +371,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "玉に似て非なるもので玉よりも勝る……君子はよく玉に例えられますけど、この汝窯の触りもまた玉君子の如し……",
 			typewriter = {
@@ -385,9 +385,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "あら、わたしとしたことがうっかり指揮官の手を握っちゃいました",
 			typewriter = {
@@ -399,9 +399,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "えへへ…とにかく、このような質感を得るには調合、釉薬の施し方、焼成……全てにおいてこだわらなければなりません",
 			typewriter = {
@@ -413,9 +413,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "見てください。釉面には繊細な貫入文様があって、このそれぞれの線は自然に形成されたものなんですよ",
 			typewriter = {
@@ -427,9 +427,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "魚鱗文、蟹爪文、魚子文……話していたら、お腹が空いてきちゃいましたね♪",
 			typewriter = {
@@ -456,8 +456,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "長風は軽やかな手つきで汝窯の茶器に湯を注ぎ、お茶を淹れてくれた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -469,8 +469,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "待つ間、近くにあった花束で飾られた磁器の花瓶に目をやった。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -482,8 +482,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "ちょうどその時、暖かな陽の光が部屋に差し込み、天青の釉面に朝焼けのような輝きを宿らせた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -545,10 +545,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "――……確かに以前よりも口当たりが柔らかく、まろやかに感じる…",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -611,8 +611,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "竹筒を軽く叩く水流は澄んだ音を奏で、茶室に潤いと清らかな空気を運んでくれた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -662,8 +662,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "手の中の磁器は温かく、立ち昇る茶の香りが心に沁みわたる。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -675,8 +675,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "悠然と穏やかな雰囲気に浸かっていると、溜まっていた疲れも消え去り、ただ静かな安らぎだけが残った。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -687,10 +687,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "――うん。もらおうかな",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

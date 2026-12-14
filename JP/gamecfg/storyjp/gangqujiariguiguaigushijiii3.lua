@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			say = "夜が更け、辺鄙な荒野にある古城が視界に現れた。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "夜が更け、辺鄙な荒野にある古城が視界に現れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "扉を開けると、ギィィィと軋む音が鳴り響いた。そのまま息を殺しながら、慎重にこの謎の建物の中を探索し始めた。",
 			typewriter = {
@@ -56,30 +56,30 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
-			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_177",
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "――――！！",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "雷鳴が轟き、稲妻が暗いホールを照らし、ワインの泉の前には一人の少女の姿が目に入った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,9 +106,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "安全な城、誰にも知られていない宴……セーフハウスとしてはまずまずってところね",
 			typewriter = {
 				speed = 0.05,
@@ -121,9 +121,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "え……ええ！？きゃあ！あ、あなた、どうやって侵入してきたの！？",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――深夜にすまない……自分は……",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "道に迷った冒険者で、安全に夜を過ごすためにここへやってきたと少女に説明した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -166,9 +166,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "……こ、この嘘つき！城の外にたくさんトラップを仕掛けたのに……それらを全て完璧に避けたというの？",
 			typewriter = {
 				speed = 0.05,
@@ -181,9 +181,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "ただの冒険者にそんな腕前あるはずがないわ！",
 			typewriter = {
 				speed = 0.05,
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "？？？",
 			say = "まさか、たまたまこのセーフキャッスルにやってきて、たまたま全てのトラップを回避して……",
 			typewriter = {
@@ -225,9 +225,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "偶然にもこのあたしがいる秘密ホールまで辿り着いた……",
 			typewriter = {
 				speed = 0.05,
@@ -235,12 +235,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "？？？",
 			say = "コソコソしている侵入者の言葉に、このあたしが信じると思う？",
 			typewriter = {
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "？？？",
 			say = "ふふ、分かったわ……これほどの腕前を持っているということは……あなた、殺し屋でしょ！",
 			typewriter = {
@@ -465,10 +465,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――それじゃあ……",
 			typewriter = {
 				speed = 0.05,

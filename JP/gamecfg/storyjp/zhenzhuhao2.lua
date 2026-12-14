@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"大海の音\n\n<size=45>二 キャンプホーム</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_597",
+			bgm = "theme-SeaAndSun-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "夕日が空を美しいオレンジ色に染めていた。",
-			bgm = "theme-SeaAndSun-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "最後の露店の商品をしばらく観察していると、パールは少し残念そうに首を振った。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "パールが突然固まり、いつも微笑みを浮かべている顔に驚愕の色が走った。",
@@ -198,26 +198,26 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 9600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぁ……出発してしまいました……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "パールは最後の客船が遠ざかっていき、徐々に水平線上のぼんやりとした小さな点となっていくのを眺めることしかできなかった。",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "パールは突如こっちに振り返り、何かを示唆するかのように両腕を広げて抱擁のポーズを取り始めた。",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "その後、彼女は少し恥ずかしそうな表情を見せた。",
@@ -401,8 +401,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "薄暮の中、市場に次々と灯りが点り、まるで地上に落ちた星の河のようだった。",

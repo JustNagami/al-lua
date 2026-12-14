@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_551",
-			say = "夜の帳が降り、演奏会はまもなく終幕に差しかかっていた。",
 			bgm = "sk-az-pv2",
+			say = "夜の帳が降り、演奏会はまもなく終幕に差しかかっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_551",
 			say = "島風の話によると、新たな仲間がすでに城内に到着しており、舞台上の奏者こそ、その人だという。",
 			typewriter = {
@@ -73,11 +73,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "孤月の清き光の下、薄紫の服をまとったブレンヌスは、腰まで流れている髪に精緻な金の簪を挿していた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -87,11 +87,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "こちらに気づいたのか、彼女は琴を収める手を止め、まっすぐこちらを見据え、目で招いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,11 +101,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "そして演目の終わった舞台に、自分と彼女だけが残った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -128,11 +128,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――最高だったよ",
 			typewriter = {
 				speed = 0.05,
@@ -143,11 +143,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――でもなんだか……まだ技を出し切っていないように感じた",
 			typewriter = {
 				speed = 0.05,
@@ -184,11 +184,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "細長い指が琴の弦をそっと撫でると、ロマンティックな調べがゆるやかに流れ出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -198,11 +198,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "ブレンヌスに紡がれた朧なる幻想に誘われていくように、琴の調べに惹かれてゆく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -212,11 +212,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "舞台上の光も影も遠くなり、気づけば彼女と果てしない湖のただ中にいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -265,11 +265,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "彼女が身を寄せると、なじみ深い微かな香りが感じられた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,11 +279,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "耳許の調べはなおも捉えがたい想いを語り続け、月下に落ちたふたつの影は重なり、やがて完全にひとつとなった……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,11 +357,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "最後の音が止むと、銀の月も湖も、余韻とともにゆるやかに消えていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,11 +371,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "彼女との間の空気だけが、互いの鼓動を掬い取れそうなほど濃密になった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -385,11 +385,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――今の幻は……？",
 			typewriter = {
 				speed = 0.05,

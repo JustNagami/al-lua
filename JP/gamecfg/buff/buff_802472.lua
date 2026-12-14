@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 802472,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802472,
+	color = "red",
 	icon = 802470,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 802472,
-				countTarget = 8,
 				gunnerBonus = true,
+				countTarget = 8,
+				countType = 802472,
 				index = {
 					1
 				}
@@ -30,8 +30,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 802472,
+				target = "TargetSelf",
 				countType = 802472
 			}
 		}

@@ -36,10 +36,10 @@ pg.base.story_template = {}
 
 ;(function()
 	pg.base.story_template[4342] = {
-		icon = "story-doujichang",
+		drop_client = "",
 		name = "E0-1",
 		id = 4342,
-		drop_client = "",
+		icon = "story-doujichang",
 		story = "YUZHEDETIANPING2",
 		pos = {
 			0.5,
@@ -47,10 +47,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4343] = {
-		icon = "story-doujichang",
+		drop_client = "",
 		name = "E0-2",
 		id = 4343,
-		drop_client = "",
+		icon = "story-doujichang",
 		story = "YUZHEDETIANPING3",
 		pos = {
 			0.5,
@@ -58,10 +58,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4344] = {
-		icon = "story-doujichang",
+		drop_client = "",
 		name = "E0-3",
 		id = 4344,
-		drop_client = "",
+		icon = "story-doujichang",
 		story = "YUZHEDETIANPING4",
 		pos = {
 			0.5,
@@ -69,10 +69,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4350] = {
-		icon = "story-diluoyi",
+		drop_client = "",
 		name = "E1-1",
 		id = 4350,
-		drop_client = "",
+		icon = "story-diluoyi",
 		story = "YUZHEDETIANPING10",
 		pos = {
 			0.105,
@@ -80,10 +80,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4351] = {
-		icon = "story-diluoyi",
+		drop_client = "",
 		name = "E1-2",
 		id = 4351,
-		drop_client = "",
+		icon = "story-diluoyi",
 		story = "YUZHEDETIANPING11",
 		pos = {
 			0.5,
@@ -91,10 +91,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4352] = {
-		icon = "story-diluoyi",
+		drop_client = "",
 		name = "E1-3",
 		id = 4352,
-		drop_client = "",
+		icon = "story-diluoyi",
 		story = "YUZHEDETIANPING12",
 		pos = {
 			0.411,
@@ -102,10 +102,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4353] = {
-		icon = "story-diluoyi",
+		drop_client = "",
 		name = "E1-4",
 		id = 4353,
-		drop_client = "",
+		icon = "story-diluoyi",
 		story = "YUZHEDETIANPING13",
 		pos = {
 			0.578,
@@ -113,10 +113,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4354] = {
-		icon = "story-diluoyi",
+		drop_client = "",
 		name = "E1-5",
 		id = 4354,
-		drop_client = "",
+		icon = "story-diluoyi",
 		story = "YUZHEDETIANPING14",
 		pos = {
 			0.41,
@@ -124,10 +124,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4355] = {
-		icon = "story-diluoyi",
+		drop_client = "",
 		name = "E1-6",
 		id = 4355,
-		drop_client = "",
+		icon = "story-diluoyi",
 		story = "YUZHEDETIANPING15",
 		pos = {
 			0.517,
@@ -135,10 +135,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4356] = {
-		icon = "story-diluoyi",
+		drop_client = "",
 		name = "E1-7",
 		id = 4356,
-		drop_client = "",
+		icon = "story-diluoyi",
 		story = "YUZHEDETIANPING16",
 		pos = {
 			0.28,
@@ -146,10 +146,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4368] = {
-		icon = "story-xinhaota",
+		drop_client = "",
 		name = "E2-1",
 		id = 4368,
-		drop_client = "",
+		icon = "story-xinhaota",
 		story = "YUZHEDETIANPING28",
 		pos = {
 			0.91,
@@ -157,10 +157,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4369] = {
-		icon = "story-xinhaota",
+		drop_client = "",
 		name = "E2-2",
 		id = 4369,
-		drop_client = "",
+		icon = "story-xinhaota",
 		story = "YUZHEDETIANPING29",
 		pos = {
 			0.71,
@@ -168,10 +168,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4370] = {
-		icon = "story-xinhaota",
+		drop_client = "",
 		name = "E2-3",
 		id = 4370,
-		drop_client = "",
+		icon = "story-xinhaota",
 		story = "YUZHEDETIANPING30",
 		pos = {
 			0.9,
@@ -179,10 +179,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4371] = {
-		icon = "story-xinhaota",
+		drop_client = "",
 		name = "E2-4",
 		id = 4371,
-		drop_client = "",
+		icon = "story-xinhaota",
 		story = "YUZHEDETIANPING31",
 		pos = {
 			0.443,
@@ -190,10 +190,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4372] = {
-		icon = "story-xinhaota",
+		drop_client = "",
 		name = "E2-5",
 		id = 4372,
-		drop_client = "",
+		icon = "story-xinhaota",
 		story = "YUZHEDETIANPING32",
 		pos = {
 			0.188,
@@ -201,10 +201,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4373] = {
-		icon = "story-xinhaota",
+		drop_client = "",
 		name = "E2-6",
 		id = 4373,
-		drop_client = "",
+		icon = "story-xinhaota",
 		story = "YUZHEDETIANPING33",
 		pos = {
 			0.33,
@@ -212,10 +212,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[4374] = {
-		icon = "story-xinhaota",
+		drop_client = "",
 		name = "E2-7",
 		id = 4374,
-		drop_client = "",
+		icon = "story-xinhaota",
 		story = "YUZHEDETIANPING34",
 		pos = {
 			0.192,
@@ -223,10 +223,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6180] = {
-		icon = "story-wurenji",
+		drop_client = "",
 		name = "E1-1",
 		id = 6180,
-		drop_client = "",
+		icon = "story-wurenji",
 		story = "TIEYIQINGFENG10",
 		pos = {
 			0.148,
@@ -234,10 +234,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6181] = {
-		icon = "story-wurenji",
+		drop_client = "",
 		name = "E1-2",
 		id = 6181,
-		drop_client = "",
+		icon = "story-wurenji",
 		story = "TIEYIQINGFENG11",
 		pos = {
 			0.05,
@@ -245,10 +245,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6182] = {
-		icon = "story-wurenji",
+		drop_client = "",
 		name = "E1-3",
 		id = 6182,
-		drop_client = "",
+		icon = "story-wurenji",
 		story = "TIEYIQINGFENG12",
 		pos = {
 			0.225,
@@ -256,10 +256,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6183] = {
-		icon = "story-xinghaizhuangzhi",
+		drop_client = "",
 		name = "E1-4",
 		id = 6183,
-		drop_client = "",
+		icon = "story-xinghaizhuangzhi",
 		story = "TIEYIQINGFENG13",
 		pos = {
 			0.348,
@@ -267,10 +267,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6184] = {
-		icon = "story-zhihuimao",
+		drop_client = "",
 		name = "E1-5",
 		id = 6184,
-		drop_client = "",
+		icon = "story-zhihuimao",
 		story = "TIEYIQINGFENG14",
 		pos = {
 			-0.3,
@@ -278,10 +278,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6959] = {
-		icon = "story-doujichang",
+		drop_client = "",
 		name = "SP",
 		id = 6959,
-		drop_client = "",
+		icon = "story-doujichang",
 		story = "YOUMIYAGUANQIAPIAN9",
 		pos = {
 			0.5,
@@ -289,10 +289,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6969] = {
-		icon = "story-doujichang",
+		drop_client = "",
 		name = "SP",
 		id = 6969,
-		drop_client = "",
+		icon = "story-doujichang",
 		story = "YOUMIYAGUANQIAPIAN18",
 		pos = {
 			0.5,
@@ -300,10 +300,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6976] = {
-		icon = "story-doujichang",
+		drop_client = "",
 		name = "SP",
 		id = 6976,
-		drop_client = "",
+		icon = "story-doujichang",
 		story = "YOUMIYAGUANQIAPIAN24",
 		pos = {
 			0.5,
@@ -311,10 +311,10 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[6979] = {
-		icon = "story-doujichang",
+		drop_client = "",
 		name = "SP",
 		id = 6979,
-		drop_client = "",
+		icon = "story-doujichang",
 		story = "YOUMIYAGUANQIAPIAN27",
 		pos = {
 			0.5,
@@ -322,8 +322,8 @@ pg.base.story_template = {}
 		}
 	}
 	pg.base.story_template[7922] = {
-		id = 7922,
 		name = "SP",
+		id = 7922,
 		icon = "story-doujichasng",
 		story = "BINHAIJISU22",
 		pos = {

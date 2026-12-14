@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_doav3_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "本日、バカンス島放送局で試験放送が始まり、長らく沈黙していたパティのラジオが再び陽気に響いた。",
+			bgName = "bg_doav3_2",
 			bgm = "doa_guanqia",
+			say = "本日、バカンス島放送局で試験放送が始まり、長らく沈黙していたパティのラジオが再び陽気に響いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,9 +47,9 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
 			bgName = "bg_doav3_2",
 			hidePainting = true,
-			dir = 1,
 			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -59,17 +59,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -122,29 +122,29 @@ return {
 			}
 		},
 		{
-			actor = 10600140,
-			side = 2,
 			bgName = "bg_doav3_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 10600140,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ラジオ……やっと音が出るようになった！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -155,10 +155,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_doav3_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "放送局がもう稼働してるみたいですね。状況を確認しに行こうと思いますが、パティさんも一緒にどうですか？",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_doav3_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！パティも行く！",
 			typewriter = {
 				speed = 0.05,
@@ -180,9 +180,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "放送センターに足を踏み入れると、眼前には天井から降り注ぐかのような満天の星空が広がっていた。",
 			typewriter = {
@@ -190,17 +190,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エリーゼさん、パティさん、ビーチバレー大会の放送センターへようこそ",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、気に入ってもらえてよかった",
 			typewriter = {
 				speed = 0.05,
@@ -373,10 +373,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいですね。私は大丈夫です",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やったぁー！コンステレーションさん、行こ行こ♪",
 			typewriter = {
 				speed = 0.05,
@@ -398,28 +398,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "story-richang",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "スタジオの中から、ちょうどゆったりとしたメロディが聞こえている……",
-			bgm = "story-richang",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -430,10 +430,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この曲、海と波の音が聞こえる……船が帆を上げて出航する感じ～♪",
 			typewriter = {
 				speed = 0.05,
@@ -457,10 +457,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ようこそスタジオへ。パティさん",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大会期間中の音楽放送は、全部私たちが担当するわ",
 			typewriter = {
 				speed = 0.05,
@@ -511,10 +511,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はろはろー♪バカンス島に素敵な音楽を届けてくれて、本当にありがと～！",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、当然なことをしたまでよ。パティさんは音楽放送を聴くのが好きなの？",
 			typewriter = {
 				speed = 0.05,
@@ -539,10 +539,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん、大好き！パティ、ラジオを聴くのも、放送で流れてくる楽しい曲も全部大好きなんだ！",
 			typewriter = {
 				speed = 0.05,
@@ -566,10 +566,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいと思うわ。パティさんもどうかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？いいの！？パティ、もう待ちきれないよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでは……次にパティさんへお届けする曲は『バケーションレーン・きらめく砂浜』。気に入ってもらえると嬉しいわ――",
 			typewriter = {
 				speed = 0.05,
@@ -605,13 +605,13 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "doa-az-pv-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

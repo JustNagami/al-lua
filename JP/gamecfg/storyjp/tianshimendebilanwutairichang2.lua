@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,12 +27,12 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/ui/knockdoor1",
-			side = 2,
 			bgName = "bg_guild_red_n",
+			side = 2,
+			bgm = "story-richang-lightsweet",
 			dir = 1,
 			actor_rotation = 350,
-			bgm = "story-richang-lightsweet",
+			soundeffect = "event:/ui/knockdoor1",
 			actor = 11800021,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -42,9 +42,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "プリンツ・オイゲン",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "美花莉ね？どうぞ",
 			typewriter = {
 				speed = 0.05,
@@ -68,8 +68,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_guild_red_n",
 			dir = 1,
+			bgName = "bg_guild_red_n",
 			actor_rotation = 350,
 			actor = 11800021,
 			nameColor = "#A9F548FF",
@@ -80,17 +80,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -163,13 +163,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 360,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「到着した」って……まさか、その「どうにかなる」って私のこと？",
 			typewriter = {
 				speed = 0.05,
@@ -216,13 +216,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ……頑張るけど、この書類……私に処理できるかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "Z2に教わりながら、書類仕事に取り組み始めた美花莉だったが、すぐコツを掴んだのか手際よくこなし始めた。",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "「プリンツ・オイゲン」が真面目に働いているという奇妙な光景に、まるで吸い寄せられるかのように鉄血の面々が集まってきた。",
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "美花莉とZ2の尽力により未処理の書類はみるみる減っていき、あっという間に全て提出できる状態になった。",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "さっきから周りで見守っていた鉄血の面々は各々うなずいた――が、すぐまた首を横に振った。",
@@ -410,13 +410,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どこがいけなかったのかしら……？書類の処理に問題があったとか？",
 			typewriter = {
 				speed = 0.05,
@@ -440,10 +440,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "オイゲンのやつは、書類仕事なんていつもまともに手を付けないっての",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "片手でだるそうにペンを走らせ、もう片方は……頬杖をついたり、指をくわえたり？",
 			typewriter = {
 				speed = 0.05,
@@ -465,13 +465,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……えっ？そうだったの……",
 			typewriter = {
 				speed = 0.05,
@@ -561,13 +561,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……こんな感じの「こき使う」で合ってる？",
 			typewriter = {
 				speed = 0.05,
@@ -668,8 +668,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "美花莉の周りに、仲間たちが次第に集まってきた。",
@@ -679,8 +679,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "すると美花莉はふいに……息が詰まりそうなほどのプレッシャーを覚え始めた。",
@@ -721,10 +721,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……美花莉は何も言ってないけど、なんとなく気持ちはわかるわ……",
 			typewriter = {
 				speed = 0.05,
@@ -748,12 +748,12 @@ return {
 			expression = 8,
 			side = 0,
 			bgName = "bg_guild_red_n",
-			actor = 11800021,
-			dir = 1,
-			actorName = "ミリエラ 天使空挺隊/美花莉&アドミラル・ヒッパー",
-			actor_rotation = 350,
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor_rotation = 350,
+			actor = 11800021,
+			actorName = "ミリエラ 天使空挺隊/美花莉&アドミラル・ヒッパー",
 			hidePaintObj = true,
 			say = "……あんたには理解できるわけないっての！",
 			typewriter = {
@@ -764,8 +764,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 403010,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

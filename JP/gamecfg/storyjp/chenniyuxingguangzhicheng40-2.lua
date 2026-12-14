@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-thehierophantv",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
+			bgm = "battle-thehierophantv",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "――――！！！！",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "ハイエロファントとボノム・リシャールの軍団が激突した。",
 			typewriter = {
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "凄まじい衝突は海から空まで及び、空間そのものが歪むほどだった。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "ミスDとベニントン一行は陸地に近い一角に身を寄せ、戦いの行く末を静かに待っている。",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			actor = 107200,
 			dir = 1,
+			actor = 107200,
 			nameColor = "#A9F548FF",
 			say = "アンチエックス……知らないかも！",
 			typewriter = {

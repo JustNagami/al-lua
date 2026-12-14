@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"花咲く家電\n\n<size=45>四 恋人に美味しいコーヒーを</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_150",
+			bgm = "story-richang-8",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "風邪をひかないように、ホットコーヒーを2つもらってきた。",
-			bgm = "story-richang-8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "熱々のコーヒーが喉を通ると、湿った空気も吹き飛ぶ感じだった。",
@@ -70,10 +70,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんだか、指揮官さんがよく飲んでいたコーヒーと味が似ているような…？",
 			typewriter = {
 				speed = 0.05,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "一杯飲み終えたあと、ゼーヴェンはまだ物足りなさそうな顔をしていた。",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "ゼーヴェンはすぐにコーヒーを持って戻ってきた。",
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "戻ってきた時、彼女の表情がいくらか明るくなっていた。",
@@ -156,10 +156,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さ〜ん、戻ってきましたよ〜",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "使い方の案内もあって、ボタンをポチポチ押すだけで、香り高いコーヒーが自動で淹れられるって！",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「たとえ相手が夜遅くまで働いていても、すぐに温かいコーヒーを届けられます～」",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「このコーヒーマシンを使いこなせば、恋人の心も掴めるはず！」",
 			typewriter = {
 				speed = 0.05,
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "広告のフレーズを口ずさんだゼーヴェン。どうやら完全に妄想に浸っているようだ。",
@@ -262,10 +262,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "コーヒーマシンを使えるようになればきっと……",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さん、私……",
 			typewriter = {
 				speed = 0.05,
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "さっきのトラブルもあり、ゼーヴェンの目には恥じらいと戸惑いがあった。",
@@ -314,10 +314,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この前だって、指揮官さんのコーヒーマシンを壊しましたし……",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今回もまた失敗したら……",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さんに迷惑をかけてしまいますから……",
 			typewriter = {
 				speed = 0.05,
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "ゼーヴェンは不安そうにこちらの返事を待っていた。",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "言い終わらないうちに、ゼーヴェンがいきなりそっと抱きついてきた。",
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "かすかな花の香りが鼻をくすぐる。",
@@ -441,10 +441,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっぱり指揮官さんはお優しいですね……",
 			typewriter = {
 				speed = 0.05,
@@ -465,8 +465,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "ゼーヴェンはこちらの手を引いて、嬉しそうにコーヒーマシンの方へ歩き出した。",

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "酒場に入ると、情熱的な挨拶が聞こえた――",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ボロボロの手書きメニューをこちらに押し付けると、ベルはトレイを持ってバタバタとした足取りで離れていった。",
@@ -79,9 +79,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "ああ指揮官！遅かったわね。へリングとここでずっと待ってたのよ？",
 			typewriter = {
@@ -95,9 +95,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "さぁ、こっちこっち！",
 			typewriter = {
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ホーネットがこっちが手を振っているのに気づき、そちらへ向かおうとしたその時――",
@@ -136,8 +136,8 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官？フフ…どうやら懸賞がとんでもない人を引き寄せちゃったわね♪",
 			typewriter = {
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "賞金稼ぎ",
-			side = 2,
+			actor = 105151,
 			actorName = "？？？？",
 			hidePaintObj = true,
 			say = "どうも。ボクは賞金稼ぎのインディアナだ",
@@ -160,11 +160,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "賞金稼ぎ",
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "金鉱の呪いを解くためにやってきたんだが…指揮官、ボクと手を組まないか？",
@@ -194,9 +194,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
-			actorName = "？？？",
-			actor = 103281,
 			nameColor = "#A9F548FF",
+			actor = 103281,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "引き込もうとするのが早いわね…私のことを無視する気ぃ～？",
 			typewriter = {
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ピッツバーグはテーブルに腰掛けたまま、さりげなくリボルバーをいじっていた。",
@@ -266,9 +266,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "先に指揮官と約束したのは私とへリングよ！そうでしょ、指揮官！",
 			typewriter = {
@@ -339,9 +339,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "そうよ。あそこで紅茶を楽しんでるシスターもいいんじゃない？",
 			typewriter = {
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ホーネットが言いながら、酒場の一隅を適当に指さした。",
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "振り返ってみると、この酒場は繁盛しているだけでなく、その客自体も猛者揃いだと気付いた。",
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "フフ♪ここまできたら、指揮官ちゃんはどっちを選ぶかどうでも良くなったけど…インディアナはどうなの～？",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "爽やかな笑い声を上げ、インディアナは歩いてきて、こちらの肩を軽く叩いた。",
@@ -483,11 +483,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "フフ～もう、早く指揮官ちゃんをあの二人に返してあげて？",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ピッツバーグはぱっとテーブルから飛び降り、こっちの腕をつかんでホーネットのいる方へと押した。",
@@ -538,11 +538,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "フフ、安心なさい。呪いを解くことには興味がないわ。二人が指揮官ちゃんとどう動くか、ちょっと見守りたいだけよ",
@@ -557,9 +557,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "そう言われても、まだどこから調べたものかわかんないし……",
 			typewriter = {
@@ -573,9 +573,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "砂塵嵐がこうも頻繁に吹いていたら、町の外に出て調査するのも難しいし",
 			typewriter = {
@@ -589,9 +589,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "ここのピザだけが気を休めてくれて…うーん♪ピザはやっぱりパインが乗ったものに限るわね！",
 			typewriter = {
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ホーネットがピザを大きく一口食べると、すぐに酒場中からいくつかの怒りの視線が注がれた。",
@@ -629,9 +629,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "え？なんで？…でも指揮官がそう言うなら、もぐっ…次から気をつけるよ！",
 			typewriter = {
@@ -645,9 +645,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "それより、このままじゃ財布がすっからかんになっちゃいそうだけど…",
 			typewriter = {
@@ -699,11 +699,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "後でカウンターで会計をお願いね",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "絶妙なタイミングで会話に割って入ってきたベルのおかげで疑問が解けた。",
@@ -772,9 +772,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "それは知らないけど、少なくとも私がこの町に来た時からずっとこんな感じなの",
 			typewriter = {
@@ -798,8 +798,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ジュースをごくっと飲み干したピッツバーグは、酔った様子で自分のそばにやってきた。",
@@ -837,11 +837,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まあ、からかうのはこれぐらいにするわ。この町もねぇ～、昔は物価が外と大して変わらなかったの",
@@ -920,8 +920,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "……酒場のウェイトレスが、いつの間にか席の隣に立っていた。",
@@ -957,11 +957,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "酒場のウェイトレス",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "うん！ブリストルは鉱山で行方不明になったの。勇気を出して探しに行った子は、近くでウサギを1匹しか見つけられなかったらしいよー",
@@ -1001,11 +1001,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "酒場のウェイトレス",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "って、これは全部U-556から聞いた話だよ！実はわたしもこの町に引っ越してきたばかりで…",
@@ -1015,11 +1015,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "酒場のウェイトレス",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もし気になるなら…あ、もうすぐU-556が荷物を届けに来るはずだよ。その時直接聞いてみるといいかも！",

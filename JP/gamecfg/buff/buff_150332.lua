@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				time = 1,
+				skill_id = 150333,
 				initialCD = true,
-				skill_id = 150333
+				time = 1
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 6,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 150332,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150332,
+	color = "blue",
 	icon = 150330,
 	last_effect = ""
 }

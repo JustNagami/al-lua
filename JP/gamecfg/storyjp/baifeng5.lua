@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_191",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "ほどなくして、深く艶やかな色合いを帯びた練香が錦の上に収まっていた。",
+			bgName = "star_level_bg_191",
 			bgm = "story-richang-quiet",
+			say = "ほどなくして、深く艶やかな色合いを帯びた練香が錦の上に収まっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "白鳳が愛おしそうに目を細めて、満足げに微笑んだ。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "白鳳が香を丁寧につまみ上げ、あらかじめ準備していた香炉に入れると、しばらくして一筋の香煙が揺らめき立ち上った。",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "その香りは先ほどの庭のものによく似ているが、それよりもまろやかで、どこか絡みつくような余韻を帯びていた。",
@@ -132,10 +132,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「のようだ」だけでは、まだまだ程遠いですわ",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "せっかくですし、白鳳とちょっとした「聞香」の遊びに興じてみませんか、指揮官様？",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "巡る「景色」が3つ、そして、白鳳たちを乗せる「舟」が1つ……",
 			typewriter = {
 				speed = 0.05,
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "彼女はわずかに身を屈め、指先でこっちの胸元と首筋をそっと掠めると、そこにまとわる香りをふわりと立ち上らせた。",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "それにはすでに、白鳳の幽かな香りが染み込んでいた。",
@@ -222,10 +222,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お気づきになりましたか？この薫りの中には指揮官様ご自身の温もりだけでなく、白鳳のも混ざり合っています",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "二人の息が溶け合ったものが、指揮官様の意識を運ぶ「舟」になりますわ",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "景色の中で迷子になってしまわないよう、まずは「舟」の香りを覚えてくださいませ",
 			typewriter = {
 				speed = 0.05,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "白鳳は袖を翻して、香炉から立ち上る煙をこちらに浴びせるように手繰り寄せた。",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "目を閉じ、香りをゆっくりと吸い込む。",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "庭の奥に響くししおどしの音と、空を舞う落ち葉の姿が脳裏に鮮明に浮かび上がり、まるでもう一度あの場にいるかのようだった。",
@@ -320,10 +320,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――本当だ。時間が戻ったみたいだ",
 			typewriter = {
 				speed = 0.05,
@@ -331,13 +331,13 @@ return {
 			}
 		},
 		{
-			actor = 307160,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのように感じられるのなら、指揮官様の「舟」が穏やかに景の中へ漕ぎ出していることでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――いい香りだけど……なんだかふわふわして、まるで幻の中にいるような気分だ",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですが、これはまだ序の口……どうか白鳳と共に、もっと奥まった雅へと参りましょう",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ご安心くださいませ。指揮官様が迷わないよう、ずっと見守っております",
 			typewriter = {
 				speed = 0.05,
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "白鳳の声はますます穏やかになり、まるで潮が耳元を洗うように流れていく。",
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "つられるように思考が鈍っていき、ただ嗅覚だけが研ぎ澄まされていった。",

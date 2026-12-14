@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 2,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,10 +15,10 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 151493,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				label = {
 					"FFNF"
 				}
@@ -30,10 +30,10 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				skill_id = 151492,
-				target = "TargetSelf",
 				maxWeaponNumber = 0,
+				skill_id = 151492,
 				check_weapon = true,
+				target = "TargetSelf",
 				label = {
 					"FFNF"
 				}

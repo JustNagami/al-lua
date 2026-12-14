@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "storymap_lianhediguo",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "翌日、「カラビニエーレ」、ゲッツ一行と共に「審判号」でレーゲンスブルク市の「神の水路」の入口へとやってきた。",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,10 +31,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「神の水路」と呼ばれているが、その実態はアンチエックスが残した人工運河網だ。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -48,10 +48,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "物理的に神聖総連帝国の各主要都市を繋いでいるだけでなく、各所には大量の「神の通信施設」が設置されており、情報連絡を支えているらしい。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大型の高速輸送船も配置されており、「審判号」すら簡単に収容でき、これで移動する予定だ。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -82,10 +82,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…水路は神聖総連帝国の皇帝に所有権があるという。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,10 +99,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかし、実際の管理は複数の担当者に任されている。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -116,10 +116,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "とにかく、マップを見るに、レーゲンスブルク市からブランデンブルクへ向かうには、３つの都市――",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "とにかく、マップを見るに、レーゲンスブルク市からブランデンブルクへ向かうには、３つの都市――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,10 +133,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ストラスブール市、マインツ市、マクデブルク市を経由する必要がある。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "ストラスブール市、マインツ市、マクデブルク市を経由する必要がある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -151,10 +151,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "このまま行けば、夕方頃にストラスブール市に到着する予定だ。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "このまま行けば、夕方頃にストラスブール市に到着する予定だ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,10 +170,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ゲッツと別行動しているU-2501とZ15ともそこで合流することになっている。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "ゲッツと別行動しているU-2501とZ15ともそこで合流することになっている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -192,28 +192,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_518",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、通行可能の連絡が来たから、輸送船を起動できるわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -234,22 +234,22 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -271,20 +271,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_557",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "夕焼けの中、輸送船はストラスブール市に到着した。",
+			bgName = "star_level_bg_557",
 			bgm = "story-hrr",
+			say = "夕焼けの中、輸送船はストラスブール市に到着した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "この区域を担当する「エルベ」が水路の出口まで出迎えに来てくれ、ゲッツたちと別行動だったU-2501とZ15も姿を現した。",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "程なくして、悪い知らせがもたらされた。",
@@ -314,11 +314,11 @@ return {
 			}
 		},
 		{
-			actor = 401150,
 			side = 2,
 			bgName = "star_level_bg_557",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 401150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "というわけでみんな、調査を終えて戻ってきたよ～",
@@ -373,11 +373,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_557",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "くっ……情勢がさらに悪化するなんて……",

@@ -1,20 +1,20 @@
 local var_0_0 = class("WorldMapCell", import("...BaseEntity"))
 
 var_0_0.Fields = {
+	inLight = "number",
+	row = "number",
+	fogLight = "boolean",
+	terrain = "number",
+	dir = "number",
+	column = "number",
+	walkable = "boolean",
 	terrainDir = "number",
 	discovered = "boolean",
 	attachments = "table",
 	fogSairen = "boolean",
-	dir = "number",
-	column = "number",
-	walkable = "boolean",
 	fog = "boolean",
-	row = "number",
-	infov = "number",
-	terrain = "number",
-	inLight = "number",
 	terrainStrong = "number",
-	fogLight = "boolean"
+	infov = "number"
 }
 var_0_0.EventAddAttachment = "WorldMapCell.EventAddAttachment"
 var_0_0.EventRemoveAttachment = "WorldMapCell.EventRemoveAttachment"

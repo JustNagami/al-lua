@@ -17,11 +17,11 @@ function var_0_0.GetLinkConfig(arg_2_0)
 	return {
 		param = "0",
 		name = "event_actremaster",
-		type = 3,
 		text_pic = "text_event_all",
+		type = 3,
+		pic = "event_actremaster",
 		id = 1,
 		group_id = 1,
-		pic = "event_actremaster",
 		order = 1,
 		time = {
 			"default",

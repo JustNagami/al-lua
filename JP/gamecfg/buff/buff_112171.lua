@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 112171,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112171,
+	color = "yellow",
 	icon = 112171,
 	last_effect = "Darkness",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatio"
 			}
 		}
 	}

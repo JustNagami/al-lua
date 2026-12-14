@@ -8,13 +8,13 @@ return {
 	},
 	scripts = {
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "ナビィ",
-			bgm = "qe-ova-4",
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			bgm = "qe-ova-4",
+			actor = -2,
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "天気予報で明日は晴れるって言ってたから、今夜の星空はすごく綺麗に見えるはずだよ～",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "ナビィ",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "ねえ、{tb}、屋上で星を一緒に見ようよ～？",
@@ -71,11 +71,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "わぁ、びびり！全然冒険心がないんだ……",
 			typewriter = {
@@ -87,10 +87,10 @@ return {
 			actor = 0,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			dynamicBgType = -2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ベランダからでもたくさん星は見えるよ？",
 			typewriter = {
 				speed = 0.05,
@@ -101,11 +101,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふん！ほんっとにつまらないポンコツなんだから！",
 			typewriter = {
@@ -117,11 +117,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "おお～？意外とポンコツ{tb}にも冒険心があるのね～",
 			typewriter = {
@@ -133,11 +133,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それじゃあ、任せたよ～♪",
 			typewriter = {

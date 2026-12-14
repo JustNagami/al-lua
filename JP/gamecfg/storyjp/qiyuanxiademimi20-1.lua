@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 206040,
-			side = 2,
 			bgName = "star_level_bg_187",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "――弓兵、射撃準備を！",
 			bgm = "battle-tulipa",
+			actor = 206040,
+			nameColor = "#A9F548FF",
+			say = "――弓兵、射撃準備を！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,13 +37,13 @@ return {
 			}
 		},
 		{
-			actor = 206040,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_187",
 			side = 2,
+			bgName = "star_level_bg_187",
 			dir = 1,
-			say = "――今です！",
 			soundeffect = "event:/battle/boom2",
+			actor = 206040,
+			say = "――今です！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "城壁から矢の雨が降り注ぐ。しかし、敵の進軍を止めることはできなかった。",
 			typewriter = {
@@ -154,8 +154,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_187",
-			actor = 206040,
 			dir = 1,
+			actor = 206040,
 			nameColor = "#A9F548FF",
 			say = "しまった……！",
 			typewriter = {
@@ -170,27 +170,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_187",
-			say = "一斉に放たれた砲弾が夜空を切り裂き、城内に入り込もうとする敵を一瞬にして殲滅した。",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "一斉に放たれた砲弾が夜空を切り裂き、城内に入り込もうとする敵を一瞬にして殲滅した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デーモンスライム",
+			side = 2,
 			bgName = "star_level_bg_187",
 			nameColor = "#FF9B93",
 			say = "デーピョ～デーピョ～",
@@ -299,8 +299,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_emo",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -317,8 +317,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_emo",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -335,8 +335,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_emo",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -353,8 +353,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_emo",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1

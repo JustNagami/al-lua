@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026本宁顿活动 剧情战4 海洛芬特支援",
 	init_effect = "",
+	name = "2026本宁顿活动 剧情战4 海洛芬特支援",
+	time = 0,
 	stack = 1,
 	id = 201884,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201885,
-				target = "TargetSelf",
-				time = 1
+				time = 1,
+				target = "TargetSelf"
 			}
 		}
 	}

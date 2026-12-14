@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-refreshing",
 			side = 2,
 			bgName = "bg_tolove_1",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-refreshing",
 			nameColor = "#A9F548FF",
 			say = "――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "最後の一撃が命中し、敵の巨体がゆっくりと海中へと沈んでいった。",
 			typewriter = {
@@ -85,8 +85,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100020,
 			dir = 1,
+			actor = 11100020,
 			nameColor = "#A9F548FF",
 			say = "やった！やっつけたぜ！",
 			typewriter = {
@@ -95,8 +95,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "しかし、ほっと一息つく間もなく、異変が――",
 			typewriter = {
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "敵の残骸が不吉な赤い光を放ち、周囲の海が急に渦を巻き始める…",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100040,
 			dir = 1,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "…！危険です！みなさん、下がって。",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "警告。艤装のエネルギーが不足しています",
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "警告！敵に高エネルギー反応！",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "至急戦場から離脱してください！",
@@ -200,8 +200,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "一行は突然重くなった艤装を必死に操作しつつ、爆発から逃れようと必死に舵を切る。",
 			typewriter = {
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "しかし時すでに遅し。爆発の炎はすぐ側まで迫り来る――",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "しかし、まさにその瞬間、遠くから少女の声が響き渡った――",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "強大な力が空中で炸裂し、迫り来る衝撃波と炎を一瞬で消し去った。",
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "しばらくの後、煙が晴れ、声の主がその姿を現す――",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "彼女たちと同じく艤装を身にまとった少女たちはこちらに向かっていた。",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "その先頭に立つのは、まさに先ほど命令を飛ばした金色の髪を輝かせる少女――",

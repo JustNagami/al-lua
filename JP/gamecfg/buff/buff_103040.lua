@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 103041,
-				target = "TargetSelf",
-				time = 10
+				time = 10,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -156,8 +156,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 103041,
-					target = "TargetSelf",
-					time = 10
+					time = 10,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -165,12 +165,12 @@ return {
 	desc_get = "",
 	name = "夕星",
 	init_effect = "",
+	id = 103040,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 103040,
+	color = "red",
 	icon = 103040,
 	last_effect = ""
 }

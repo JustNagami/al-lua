@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00105",
 	mode = 10,
+	id = "ISLANDSIDE00105",
 	map = {
 		{
 			100700,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "――オブライン、頼まれた木材は全部ここに置いたよ",
 			characterId = 0,
 			animation = "hi",
-			say = "――オブライン、頼まれた木材は全部ここに置いたよ",
 			face2Face = {
 				{
 					0,
@@ -34,36 +34,36 @@ return {
 			}
 		},
 		{
+			say = "ありがとうございます！まさか本当に指揮官さんと一緒に……できるなんて……",
 			animation = "nod",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "ありがとうございます！まさか本当に指揮官さんと一緒に……できるなんて……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "もっと丁寧にやった方がよかったでしょうか……さっきみたいに掛け声をあげるのは、ちょっと騒がしかったですよね……",
 			subName = "森の管理人",
 			characterId = 100700,
-			say = "もっと丁寧にやった方がよかったでしょうか……さっきみたいに掛け声をあげるのは、ちょっと騒がしかったですよね……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――自分らしくでいいさ",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――気合が入れば、仕事にもっとやり甲斐を感じられるし、効率も上がる。オブラインはよくやってるよ",
 			animation = "talk",
 			characterId = 0,
-			say = "――気合が入れば、仕事にもっとやり甲斐を感じられるし、効率も上がる。オブラインはよくやってるよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,64 +77,64 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "――今聞こえた音は……",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "えっ！今のは何の音？指揮官さんも聞こえましたよね？",
 			animation = "amaze",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "えっ！今のは何の音？指揮官さんも聞こえましたよね？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "遠くで……「ガラーン！ドン！！」って……",
 			subName = "森の管理人",
 			characterId = 100700,
-			say = "遠くで……「ガラーン！ドン！！」って……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "何かが……割れた？それとも……勢いよく落ちた？",
 			animation = "think",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "何かが……割れた？それとも……勢いよく落ちた？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――音の方向……積岩鉱山の方からだな……",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "指揮官さん、鉱山で何かあったのかもしれません！先に様子を見に行ってくれませんか？私はこの木材を片付けたら向かいます",
 			animation = "talk",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "指揮官さん、鉱山で何かあったのかもしれません！先に様子を見に行ってくれませんか？私はこの木材を片付けたら向かいます",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――わかった、行ってみよう",
 			animation = "nod",
 			characterId = 0,
-			say = "――わかった、行ってみよう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

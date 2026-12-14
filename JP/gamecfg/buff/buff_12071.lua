@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 12,
-				skill_id = 12070
+				skill_id = 12070,
+				time = 12
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "小赤城1",
 	time = 0,
-	color = "red",
+	name = "小赤城1",
+	init_effect = "",
+	id = 12071,
 	picture = "",
 	desc = "小赤城1",
 	stack = 1,
-	id = 12071,
+	color = "red",
 	icon = 12070,
 	last_effect = ""
 }

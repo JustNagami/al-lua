@@ -9,13 +9,13 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_306",
+			say = "モデルロード中……",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-2",
 			actor = 702100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "モデルロード中……",
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -25,9 +25,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,11 +38,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 702100,
 			say = "マップデータ読み取り中……",
+			dir = 1,
+			actor = 702100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 702100,
+			say = "最終フェーズへ突入——",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702100,
 			nameColor = "#A9F548FF",
-			say = "最終フェーズへ突入——",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -70,9 +70,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_306",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_306",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -108,10 +108,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官？ちょうどいいところに来てくれた",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これが前に言った、みんなに直接ジャガイモ農家の体験をさせない代わりの「宿経営シミュレーション」よ",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "東煌の仲間の助力があったおかげで立案から完成まで持っていけたわ",
 			typewriter = {
 				speed = 0.05,
@@ -163,11 +163,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 702100,
 			say = "プレイヤー接続完了――",
+			dir = 1,
+			actor = 702100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -178,9 +178,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_306",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_306",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -203,27 +203,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――みんなの衣装が……これはすごい技術だな",
 			bgm = "story-kezhan-china",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――みんなの衣装が……これはすごい技術だな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -234,10 +234,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官はこのテストに一緒に参加してくれるわよね？",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我々の宿はもう新たな支配人を受け入れる準備が整ってるわ",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの……ちょっとすみません……",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "龍武のお宝レシピもゲームの中に取り込んでくれませんか？どれも実戦で得た心得なんです……",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ダメなものをいちいち試さなくていいから",
 			typewriter = {
 				speed = 0.05,
@@ -330,10 +330,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "スキャン実行……レシピデータ、取り込みマシタ",
 			typewriter = {
 				speed = 0.05,
@@ -341,9 +341,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_0",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_kezhan_cg_0",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_1",
 			mode = 1,
+			bgName = "bg_kezhan_cg_1",
 			sequence = {
 				{
 					"",
@@ -372,17 +372,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -390,8 +390,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "モスクワ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "モスクワ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "モスクワ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "モスクワ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -445,10 +445,10 @@ return {
 			portrait = 506011,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "鎮海",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "鎮海",
+			hidePaintObj = true,
 			say = "テストの内容は宿の経営における最も大事な2つの要素、「食事」と「宿泊」を中心にしています",
 			typewriter = {
 				speed = 0.05,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			say = "モスクワと鎮海の解説は、突如鳴り出したボガトィーリの警告音によって遮られた。",
@@ -467,8 +467,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -483,10 +483,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "撫順",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "撫順",
+			hidePaintObj = true,
 			say = "えへへ！ゲームと言えば、この撫順さまのオリジナルアイデアは欠かせないよ！",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "撫順",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "撫順",
+			hidePaintObj = true,
 			say = "これをつけると、店員は料理を運ぶときに確率でポイっと異世界へ飛ばされて、料理が冷める前に魔王を倒さなければならない！",
 			typewriter = {
 				speed = 0.05,
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -524,10 +524,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "撫順",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "撫順",
+			hidePaintObj = true,
 			say = "ええ——！？なんで？！先にテストしたはずなのに！",
 			typewriter = {
 				speed = 0.05,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -548,9 +548,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_kezhan_cg_1",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "モスクワ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_2",
 			mode = 1,
+			bgName = "bg_kezhan_cg_2",
 			sequence = {
 				{
 					"",
@@ -631,17 +631,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボガトィーリ",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -675,8 +675,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "モスクワ",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -697,17 +697,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 奈落之渊 非META不良效果",
 	time = 0,
+	name = "2024天城航母活动 奈落之渊 非META不良效果",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 				"onTakeHealing"
 			},
 			arg_list = {
-				corruptRate = 0.08,
-				damageRate = 0
+				damageRate = 0,
+				corruptRate = 0.08
 			}
 		}
 	}

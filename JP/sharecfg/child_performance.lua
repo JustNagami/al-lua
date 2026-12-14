@@ -757,1301 +757,1301 @@ pg.base.child_performance = {}
 	pg.base.child_performance[101] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 101,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[102] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA2",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 102,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[103] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA3",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 103,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[104] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA4",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 104,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[105] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA5",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 105,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[106] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA6",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 106,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[107] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA7",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 107,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[108] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA8",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 108,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[109] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA9",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 109,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[110] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA10",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[111] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA11",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[112] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA12",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[113] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA13",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 113,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[114] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA14",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 114,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[115] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA15",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 115,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[116] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA16",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 116,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[117] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA17",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 117,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[118] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA18",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 118,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[119] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA19",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 119,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[120] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA20",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[121] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA21",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[122] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA22",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[123] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA23",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 123,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[124] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA24",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 124,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[125] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA25",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 125,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[126] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA26",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 126,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[127] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA27",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 127,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[128] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA28",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 128,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[129] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA29",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 129,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[130] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA30",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[131] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA31",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 131,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[132] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA32",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 132,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[133] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA33",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 133,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[134] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA34",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 134,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[135] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA35",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 135,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[136] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA36",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 136,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[137] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA37",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 137,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[138] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA38",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 138,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[139] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA39",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 139,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[140] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA40",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 140,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[141] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA41",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 141,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[142] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA42",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 142,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[143] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA43",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 143,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[144] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA44",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 144,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[145] = {
 		param = "LINGHANGYUANHAOGANDU1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 145,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[146] = {
 		param = "LINGHANGYUANHAOGANDU2",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 146,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[147] = {
 		param = "LINGHANGYUANHAOGANDU3",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 147,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[148] = {
 		param = "LINGHANGYUANHAOGANDU4",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 148,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[149] = {
 		param = "LINGHANGYUANHAOGANDU5",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 149,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[150] = {
 		param = "LINGHANGYUANHAOGANDU6",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 150,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[151] = {
 		param = "LINGHANGYUANHAOGANDU7",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 151,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[152] = {
 		param = "LINGHANGYUANHAOGANDU8",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 152,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[153] = {
 		param = "LINGHANGYUANTANXIN1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 153,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[154] = {
 		param = "LINGHANGYUANTANXIN2",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 154,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[155] = {
 		param = "LINGHANGYUANTANXIN3",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 155,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[156] = {
 		param = "LINGHANGYUANTANXIN4",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 156,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[157] = {
 		param = "LINGHANGYUANTANXIN5",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 157,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[158] = {
 		param = "LINGHANGYUANTANXIN6",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 158,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[159] = {
 		param = "LINGHANGYUANTANXIN7",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 159,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[160] = {
 		param = "LINGHANGYUANTANXIN8",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 160,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[161] = {
 		param = "LINGHANGYUANTANXIN9",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 161,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[162] = {
 		param = "LINGHANGYUANTANXIN10",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 162,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[163] = {
 		param = "LINGHANGYUANTANXIN11",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 163,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[164] = {
 		param = "LINGHANGYUANTANXIN12",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 164,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[165] = {
 		param = "LINGHANGYUANTANXIN13",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 165,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[166] = {
 		param = "LINGHANGYUANTANXIN14",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 166,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[167] = {
 		param = "LINGHANGYUANTANXIN15",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 167,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[168] = {
 		param = "LINGHANGYUANTANXIN16",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 168,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[169] = {
 		param = "LINGHANGYUANTANXIN17",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 169,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[170] = {
 		param = "LINGHANGYUANTANXIN18",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 170,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[171] = {
 		param = "LINGHANGYUANTANXIN19",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 171,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[172] = {
 		param = "LINGHANGYUANTANXIN20",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 172,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[173] = {
 		param = "LINGHANGYUANTANXIN21",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 173,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[174] = {
 		param = "LINGHANGYUANTANXIN22",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 174,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[175] = {
 		param = "LINGHANGYUANTANXIN23",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 175,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[176] = {
 		param = "LINGHANGYUANTANXIN24",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 176,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[177] = {
 		param = "LINGHANGYUANTANXIN25",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 177,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[178] = {
 		param = "LINGHANGYUANTANXIN26",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 178,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[179] = {
 		param = "LINGHANGYUANTANXIN27",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 179,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[180] = {
 		param = "LINGHANGYUANTANXIN28",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 180,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[181] = {
 		param = "LINGHANGYUANTANXIN29",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 181,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[182] = {
 		param = "LINGHANGYUANTANXIN30",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 182,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[183] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA4_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 183,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[184] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA7_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 184,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[185] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA8_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 185,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[186] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA8_2",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 186,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[187] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA9_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 187,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[188] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA10_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 188,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[189] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA11_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 189,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[190] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA12_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 190,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[191] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA14_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 191,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[192] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA15_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 192,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[193] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA16_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 193,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[194] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA17_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 194,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[195] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA18_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 195,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[196] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA20_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 196,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[197] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA21_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 197,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[198] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA22_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 198,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[199] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA23_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 199,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[200] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA24_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 200,
-		show_event = 0,
 		performance_next = {}
 	}
 end)()
@@ -2059,104 +2059,104 @@ end)()
 	pg.base.child_performance[201] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA25_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 201,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[202] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA26_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 202,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[203] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA27_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 203,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[204] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA28_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 204,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[205] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA29_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 205,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[206] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA30_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 206,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[207] = {
 		param = "LINGHANGYUANYANGCHENGJIHUA31_1",
 		dialogue_status = 0,
-		story_status = 1,
 		type = 5,
+		story_status = 1,
 		cpk_status = 0,
 		picture_status = 0,
 		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 207,
-		show_event = 0,
 		performance_next = {}
 	}
 	pg.base.child_performance[110101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110101,
-		show_event = 0,
 		param = {
 			{
 				"tb_chidongxi_1",
@@ -2173,60 +2173,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110102,
-		show_event = 0,
 		param = {
 			110102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110103,
-		show_event = 1,
 		param = {
 			110103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110104] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110104,
-		show_event = 1,
 		param = {
 			110104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110201] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110201,
-		show_event = 0,
 		param = {
 			{
 				"tb_xishu_1",
@@ -2243,60 +2243,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110202] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110202,
-		show_event = 0,
 		param = {
 			110202
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110203] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110203,
-		show_event = 1,
 		param = {
 			110203
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110204] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110204,
-		show_event = 1,
 		param = {
 			110204
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110301] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110301,
-		show_event = 0,
 		param = {
 			{
 				"tb_dugushi_1",
@@ -2313,60 +2313,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110302] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110302,
-		show_event = 0,
 		param = {
 			110302
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110303] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110303,
-		show_event = 1,
 		param = {
 			110303
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110304] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110304,
-		show_event = 1,
 		param = {
 			110304
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110401] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110401,
-		show_event = 0,
 		param = {
 			{
 				"tb_wanjimu_1",
@@ -2383,60 +2383,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110402] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110402,
-		show_event = 0,
 		param = {
 			110402
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110403] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110403,
-		show_event = 1,
 		param = {
 			110403
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110404] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110404,
-		show_event = 1,
 		param = {
 			110404
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110501] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110501,
-		show_event = 0,
 		param = {
 			{
 				"tb_duanlian_1",
@@ -2453,60 +2453,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110502] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110502,
-		show_event = 0,
 		param = {
 			110502
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110503] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110503,
-		show_event = 1,
 		param = {
 			110503
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110504] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110504,
-		show_event = 1,
 		param = {
 			110504
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110601] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110601,
-		show_event = 0,
 		param = {
 			{
 				"tb_yugangxizao_1",
@@ -2523,60 +2523,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110602] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110602,
-		show_event = 0,
 		param = {
 			110602
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110603] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110603,
-		show_event = 1,
 		param = {
 			110603
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110604] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110604,
-		show_event = 1,
 		param = {
 			110604
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110701] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110701,
-		show_event = 0,
 		param = {
 			{
 				"tb_tingke_1",
@@ -2593,45 +2593,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110702] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110702,
-		show_event = 0,
 		param = {
 			110702
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110703] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110703,
-		show_event = 1,
 		param = {
 			110703
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110801] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110801,
-		show_event = 0,
 		param = {
 			{
 				"tb_tingke_1",
@@ -2648,45 +2648,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110802] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110802,
-		show_event = 0,
 		param = {
 			110802
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110803] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110803,
-		show_event = 1,
 		param = {
 			110803
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110901] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 110901,
-		show_event = 0,
 		param = {
 			{
 				"tb_tingke_1",
@@ -2703,45 +2703,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[110902] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 110902,
-		show_event = 0,
 		param = {
 			110902
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[110903] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 110903,
-		show_event = 1,
 		param = {
 			110903
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111001,
-		show_event = 0,
 		param = {
 			{
 				"tb_paobu_1",
@@ -2758,45 +2758,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111002,
-		show_event = 0,
 		param = {
 			111002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111003,
-		show_event = 1,
 		param = {
 			111003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111101,
-		show_event = 0,
 		param = {
 			{
 				"tb_paobu_1",
@@ -2813,45 +2813,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111102,
-		show_event = 0,
 		param = {
 			111102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111103,
-		show_event = 1,
 		param = {
 			111003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111201] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111201,
-		show_event = 0,
 		param = {
 			{
 				"tb_paobu_1",
@@ -2868,45 +2868,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111202] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111202,
-		show_event = 0,
 		param = {
 			111202
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111203] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111203,
-		show_event = 1,
 		param = {
 			111003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111301] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111301,
-		show_event = 0,
 		param = {
 			{
 				"tb_jianzhi_1",
@@ -2923,45 +2923,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111302] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111302,
-		show_event = 0,
 		param = {
 			111302
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111303] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111303,
-		show_event = 1,
 		param = {
 			111303
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111401] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111401,
-		show_event = 0,
 		param = {
 			{
 				"tb_jianzhi_1",
@@ -2978,45 +2978,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111402] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111402,
-		show_event = 0,
 		param = {
 			111402
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111403] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111403,
-		show_event = 1,
 		param = {
 			111403
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111501] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111501,
-		show_event = 0,
 		param = {
 			{
 				"tb_jianzhi_1",
@@ -3033,45 +3033,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111502] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111502,
-		show_event = 0,
 		param = {
 			111502
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111503] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111503,
-		show_event = 1,
 		param = {
 			111503
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111601] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111601,
-		show_event = 0,
 		param = {
 			{
 				"tb_guangchangchangge_1",
@@ -3088,45 +3088,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111602] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111602,
-		show_event = 0,
 		param = {
 			111602
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111603] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111603,
-		show_event = 1,
 		param = {
 			111603
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111701] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111701,
-		show_event = 0,
 		param = {
 			{
 				"tb_guangchangchangge_1",
@@ -3143,45 +3143,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111702] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111702,
-		show_event = 0,
 		param = {
 			111702
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111703] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111703,
-		show_event = 1,
 		param = {
 			111703
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111801] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111801,
-		show_event = 0,
 		param = {
 			{
 				"tb_guangchangchangge_1",
@@ -3198,45 +3198,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111802] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111802,
-		show_event = 0,
 		param = {
 			111802
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111803] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111803,
-		show_event = 1,
 		param = {
 			111803
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111901] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 111901,
-		show_event = 0,
 		param = {
 			{
 				"tb_huahua_1",
@@ -3253,45 +3253,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[111902] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 111902,
-		show_event = 0,
 		param = {
 			111902
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[111903] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 111903,
-		show_event = 1,
 		param = {
 			111903
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112001,
-		show_event = 0,
 		param = {
 			{
 				"tb_huahua_1",
@@ -3308,45 +3308,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112002,
-		show_event = 0,
 		param = {
 			112002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112003,
-		show_event = 1,
 		param = {
 			112003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112101,
-		show_event = 0,
 		param = {
 			{
 				"tb_huahua_1",
@@ -3363,45 +3363,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112102,
-		show_event = 0,
 		param = {
 			112102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112103,
-		show_event = 1,
 		param = {
 			112103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112201] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112201,
-		show_event = 0,
 		param = {
 			{
 				"tb_tiaowu_1",
@@ -3418,45 +3418,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112202] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112202,
-		show_event = 0,
 		param = {
 			112202
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112203] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112203,
-		show_event = 1,
 		param = {
 			112203
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112301] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112301,
-		show_event = 0,
 		param = {
 			{
 				"tb_tiaowu_1",
@@ -3473,45 +3473,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112302] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112302,
-		show_event = 0,
 		param = {
 			112302
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112303] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112303,
-		show_event = 1,
 		param = {
 			112303
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112401] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112401,
-		show_event = 0,
 		param = {
 			{
 				"tb_tiaowu_1",
@@ -3528,45 +3528,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112402] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112402,
-		show_event = 0,
 		param = {
 			112402
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112403] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112403,
-		show_event = 1,
 		param = {
 			112403
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112501] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112501,
-		show_event = 0,
 		param = {
 			{
 				"tb_kaixin_1",
@@ -3583,45 +3583,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112502] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112502,
-		show_event = 0,
 		param = {
 			112502
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112503] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112503,
-		show_event = 1,
 		param = {
 			112503
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112601] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112601,
-		show_event = 0,
 		param = {
 			{
 				"tb_kaixin_1",
@@ -3638,45 +3638,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112602] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112602,
-		show_event = 0,
 		param = {
 			112602
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112603] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112603,
-		show_event = 1,
 		param = {
 			112603
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112701] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112701,
-		show_event = 0,
 		param = {
 			{
 				"tb_kaixin_1",
@@ -3693,45 +3693,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112702] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112702,
-		show_event = 0,
 		param = {
 			112702
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112703] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112703,
-		show_event = 1,
 		param = {
 			112703
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112801] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112801,
-		show_event = 0,
 		param = {
 			{
 				"tb_shufake_1",
@@ -3748,45 +3748,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112802] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112802,
-		show_event = 0,
 		param = {
 			112802
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112803] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112803,
-		show_event = 1,
 		param = {
 			112803
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112901] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 112901,
-		show_event = 0,
 		param = {
 			{
 				"tb_shufake_1",
@@ -3803,30 +3803,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[112902] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 112902,
-		show_event = 0,
 		param = {
 			112902
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[112903] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 112903,
-		show_event = 1,
 		param = {
 			112903
 		},
@@ -3835,15 +3835,15 @@ end)()
 end)()
 ;(function()
 	pg.base.child_performance[113001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 113001,
-		show_event = 0,
 		param = {
 			{
 				"tb_shufake_1",
@@ -3860,45 +3860,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[113002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 113002,
-		show_event = 0,
 		param = {
 			113002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[113003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 113003,
-		show_event = 1,
 		param = {
 			113003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120101,
-		show_event = 0,
 		param = {
 			{
 				"tb_zuodangao_2",
@@ -3915,45 +3915,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120102,
-		show_event = 0,
 		param = {
 			120102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120103,
-		show_event = 1,
 		param = {
 			120103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120201] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120201,
-		show_event = 0,
 		param = {
 			{
 				"tb_zuodangao_2",
@@ -3970,45 +3970,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120202] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120202,
-		show_event = 0,
 		param = {
 			120202
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120203] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120203,
-		show_event = 1,
 		param = {
 			120203
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120301] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120301,
-		show_event = 0,
 		param = {
 			{
 				"tb_zuodangao_2",
@@ -4025,45 +4025,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120302] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120302,
-		show_event = 0,
 		param = {
 			120302
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120303] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120303,
-		show_event = 1,
 		param = {
 			120303
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120401] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120401,
-		show_event = 0,
 		param = {
 			{
 				"tb_jiaoshui_2",
@@ -4080,45 +4080,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120402] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120402,
-		show_event = 0,
 		param = {
 			120402
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120403] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120403,
-		show_event = 1,
 		param = {
 			120403
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120501] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120501,
-		show_event = 0,
 		param = {
 			{
 				"tb_jiaoshui_2",
@@ -4135,45 +4135,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120502] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120502,
-		show_event = 0,
 		param = {
 			120502
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120503] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120503,
-		show_event = 1,
 		param = {
 			120503
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120601] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120601,
-		show_event = 0,
 		param = {
 			{
 				"tb_jiaoshui_2",
@@ -4190,45 +4190,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120602] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120602,
-		show_event = 0,
 		param = {
 			120602
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120603] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120603,
-		show_event = 1,
 		param = {
 			120603
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120701] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120701,
-		show_event = 0,
 		param = {
 			{
 				"tb_dalanqiu_1",
@@ -4245,45 +4245,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120702] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120702,
-		show_event = 0,
 		param = {
 			120702
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120703] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120703,
-		show_event = 1,
 		param = {
 			120703
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120801] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120801,
-		show_event = 0,
 		param = {
 			{
 				"tb_dalanqiu_1",
@@ -4300,45 +4300,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120802] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120802,
-		show_event = 0,
 		param = {
 			120802
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120803] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120803,
-		show_event = 1,
 		param = {
 			120803
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120901] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 120901,
-		show_event = 0,
 		param = {
 			{
 				"tb_dalanqiu_1",
@@ -4355,45 +4355,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[120902] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 120902,
-		show_event = 0,
 		param = {
 			120902
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[120903] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 120903,
-		show_event = 1,
 		param = {
 			111203
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121001,
-		show_event = 0,
 		param = {
 			{
 				"tb_huahua_1",
@@ -4410,45 +4410,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121002,
-		show_event = 0,
 		param = {
 			121002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121003,
-		show_event = 1,
 		param = {
 			121003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121101,
-		show_event = 0,
 		param = {
 			{
 				"tb_huahua_1",
@@ -4465,45 +4465,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121102,
-		show_event = 0,
 		param = {
 			121102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121103,
-		show_event = 1,
 		param = {
 			121103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121201] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121201,
-		show_event = 0,
 		param = {
 			{
 				"tb_huahua_1",
@@ -4520,45 +4520,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121202] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121202,
-		show_event = 0,
 		param = {
 			121202
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121203] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121203,
-		show_event = 1,
 		param = {
 			121203
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121301] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121301,
-		show_event = 0,
 		param = {
 			{
 				"tb_hecha_1",
@@ -4575,45 +4575,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121302] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121302,
-		show_event = 0,
 		param = {
 			121302
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121303] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121303,
-		show_event = 1,
 		param = {
 			121303
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121401] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121401,
-		show_event = 0,
 		param = {
 			{
 				"tb_hecha_1",
@@ -4630,45 +4630,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121402] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121402,
-		show_event = 0,
 		param = {
 			121402
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121403] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121403,
-		show_event = 1,
 		param = {
 			121403
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121501] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121501,
-		show_event = 0,
 		param = {
 			{
 				"tb_hecha_1",
@@ -4685,45 +4685,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121502] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121502,
-		show_event = 0,
 		param = {
 			121502
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121503] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121503,
-		show_event = 1,
 		param = {
 			121503
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121601] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121601,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangxijubiaoyan_2",
@@ -4740,45 +4740,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121602] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121602,
-		show_event = 0,
 		param = {
 			121602
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121603] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121603,
-		show_event = 1,
 		param = {
 			121603
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121701] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121701,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangxijubiaoyan_2",
@@ -4795,45 +4795,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121702] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121702,
-		show_event = 0,
 		param = {
 			121702
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121703] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121703,
-		show_event = 1,
 		param = {
 			121703
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121801] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121801,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangxijubiaoyan_2",
@@ -4850,45 +4850,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121802] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121802,
-		show_event = 0,
 		param = {
 			121802
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121803] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121803,
-		show_event = 1,
 		param = {
 			121803
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121901] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 121901,
-		show_event = 0,
 		param = {
 			{
 				"tb_tangangqin_2",
@@ -4905,45 +4905,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[121902] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 121902,
-		show_event = 0,
 		param = {
 			121902
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[121903] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 121903,
-		show_event = 1,
 		param = {
 			121903
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122001,
-		show_event = 0,
 		param = {
 			{
 				"tb_tangangqin_2",
@@ -4960,45 +4960,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122002,
-		show_event = 0,
 		param = {
 			122002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122003,
-		show_event = 1,
 		param = {
 			122003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122101,
-		show_event = 0,
 		param = {
 			{
 				"tb_tangangqin_2",
@@ -5015,45 +5015,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122102,
-		show_event = 0,
 		param = {
 			122102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122103,
-		show_event = 1,
 		param = {
 			122103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122201] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122201,
-		show_event = 0,
 		param = {
 			{
 				"tb_dazi_2",
@@ -5070,45 +5070,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122202] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122202,
-		show_event = 0,
 		param = {
 			122202
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122203] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122203,
-		show_event = 1,
 		param = {
 			122203
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122301] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122301,
-		show_event = 0,
 		param = {
 			{
 				"tb_dazi_2",
@@ -5125,45 +5125,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122302] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122302,
-		show_event = 0,
 		param = {
 			122302
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122303] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122303,
-		show_event = 1,
 		param = {
 			122303
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122401] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122401,
-		show_event = 0,
 		param = {
 			{
 				"tb_dazi_2",
@@ -5180,45 +5180,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122402] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122402,
-		show_event = 0,
 		param = {
 			122402
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122403] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122403,
-		show_event = 1,
 		param = {
 			122403
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122501] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122501,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangbiaoyan_2",
@@ -5235,45 +5235,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122502] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122502,
-		show_event = 0,
 		param = {
 			122502
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122503] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122503,
-		show_event = 1,
 		param = {
 			122503
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122601] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122601,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangbiaoyan_2",
@@ -5290,45 +5290,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122602] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122602,
-		show_event = 0,
 		param = {
 			122602
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122603] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122603,
-		show_event = 1,
 		param = {
 			122603
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122701] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 122701,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangbiaoyan_2",
@@ -5345,45 +5345,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[122702] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 122702,
-		show_event = 0,
 		param = {
 			122702
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[122703] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 122703,
-		show_event = 1,
 		param = {
 			122703
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130101,
-		show_event = 0,
 		param = {
 			{
 				"child_huahua",
@@ -5400,75 +5400,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130102,
-		show_event = 0,
 		param = {
 			130102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130103,
-		show_event = 1,
 		param = {
 			130103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130104] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130104,
-		show_event = 1,
 		param = {
 			130104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130105] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130105,
-		show_event = 1,
 		param = {
 			130105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130201] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130201,
-		show_event = 0,
 		param = {
 			{
 				"tb_zhenglishuji_2",
@@ -5485,75 +5485,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130202] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130202,
-		show_event = 0,
 		param = {
 			130202
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130203] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130203,
-		show_event = 1,
 		param = {
 			130203
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130204] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130204,
-		show_event = 1,
 		param = {
 			130204
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130205] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130205,
-		show_event = 1,
 		param = {
 			130205
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130301] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130301,
-		show_event = 0,
 		param = {
 			{
 				"tb_shoucai_2",
@@ -5570,75 +5570,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130302] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130302,
-		show_event = 0,
 		param = {
 			130302
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130303] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130303,
-		show_event = 1,
 		param = {
 			130303
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130304] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130304,
-		show_event = 1,
 		param = {
 			130304
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130305] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130305,
-		show_event = 1,
 		param = {
 			130305
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130401] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130401,
-		show_event = 0,
 		param = {
 			{
 				"tb_yundongzhidao_2",
@@ -5657,75 +5657,75 @@ end)()
 end)()
 ;(function()
 	pg.base.child_performance[130402] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130402,
-		show_event = 0,
 		param = {
 			130402
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130403] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130403,
-		show_event = 1,
 		param = {
 			130403
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130404] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130404,
-		show_event = 1,
 		param = {
 			130404
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130405] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130405,
-		show_event = 1,
 		param = {
 			130405
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130501] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130501,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangbiaoyan_2",
@@ -5742,75 +5742,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130502] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130502,
-		show_event = 0,
 		param = {
 			130502
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130503] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130503,
-		show_event = 1,
 		param = {
 			130503
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130504] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130504,
-		show_event = 1,
 		param = {
 			130504
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130505] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130505,
-		show_event = 1,
 		param = {
 			130505
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130601] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130601,
-		show_event = 0,
 		param = {
 			{
 				"tb_juchangchangge_2",
@@ -5827,75 +5827,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130602] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130602,
-		show_event = 0,
 		param = {
 			130602
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130603] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130603,
-		show_event = 1,
 		param = {
 			130603
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130604] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130604,
-		show_event = 1,
 		param = {
 			130604
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130605] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130605,
-		show_event = 1,
 		param = {
 			130605
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130701] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130701,
-		show_event = 0,
 		param = {
 			{
 				"tb_bianshen_2",
@@ -5912,75 +5912,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130702] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130702,
-		show_event = 0,
 		param = {
 			130702
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130703] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130703,
-		show_event = 1,
 		param = {
 			130703
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130704] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130704,
-		show_event = 1,
 		param = {
 			130704
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130705] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130705,
-		show_event = 1,
 		param = {
 			130705
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130801] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130801,
-		show_event = 0,
 		param = {
 			{
 				"tb_tuixiao_1",
@@ -5997,75 +5997,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130802] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130802,
-		show_event = 0,
 		param = {
 			130802
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130803] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130803,
-		show_event = 1,
 		param = {
 			130803
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130804] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130804,
-		show_event = 1,
 		param = {
 			130804
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130805] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130805,
-		show_event = 1,
 		param = {
 			130805
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130901] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 130901,
-		show_event = 0,
 		param = {
 			{
 				"tb_saodi_1",
@@ -6082,75 +6082,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[130902] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 130902,
-		show_event = 0,
 		param = {
 			130902
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130903] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130903,
-		show_event = 1,
 		param = {
 			130903
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130904] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130904,
-		show_event = 1,
 		param = {
 			130904
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[130905] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 130905,
-		show_event = 1,
 		param = {
 			130905
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 131001,
-		show_event = 0,
 		param = {
 			{
 				"tb_bianlidianzhenglihuojia_2",
@@ -6167,75 +6167,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[131002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 131002,
-		show_event = 0,
 		param = {
 			131002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 131003,
-		show_event = 1,
 		param = {
 			131003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 131004,
-		show_event = 1,
 		param = {
 			131004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 131005,
-		show_event = 1,
 		param = {
 			131005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 131101,
-		show_event = 0,
 		param = {
 			{
 				"tb_kafeidiandianyuan_2",
@@ -6252,75 +6252,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[131102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 131102,
-		show_event = 0,
 		param = {
 			131102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 131103,
-		show_event = 1,
 		param = {
 			131103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131104] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 131104,
-		show_event = 1,
 		param = {
 			131104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[131105] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 131105,
-		show_event = 1,
 		param = {
 			131105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 140101,
-		show_event = 0,
 		param = {
 			{
 				"tb_shuiqian_1",
@@ -6337,855 +6337,855 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[140102] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 140102,
-		show_event = 0,
 		param = {
 			140102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140103] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140103,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140104] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140104,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140105] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140105,
-		show_event = 1,
 		param = {
 			140104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140106] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140106,
-		show_event = 1,
 		param = {
 			140106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140107] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140107,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140108] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140108,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140109] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140109,
-		show_event = 1,
 		param = {
 			140105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140110] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140110,
-		show_event = 1,
 		param = {
 			140104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140111] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140111,
-		show_event = 1,
 		param = {
 			140106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140112] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140112,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140113] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140113,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140114] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140114,
-		show_event = 1,
 		param = {
 			140106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140115] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140115,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140116] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140116,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140118] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140118,
-		show_event = 1,
 		param = {
 			140106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140119] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140119,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140120] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140120,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140121] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140121,
-		show_event = 1,
 		param = {
 			140105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140122] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140122,
-		show_event = 1,
 		param = {
 			140104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140123] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140123,
-		show_event = 1,
 		param = {
 			140106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140124] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140124,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140125] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140125,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140126] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140126,
-		show_event = 1,
 		param = {
 			140106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140127] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140127,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140128] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140128,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140130] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140130,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140131] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140131,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140132] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140132,
-		show_event = 1,
 		param = {
 			140105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140134] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140134,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[140135] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 140135,
-		show_event = 1,
 		param = {
 			140103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150001] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150001,
-		show_event = 1,
 		param = {
 			150001
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150002,
-		show_event = 1,
 		param = {
 			150002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150003,
-		show_event = 1,
 		param = {
 			150003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150004,
-		show_event = 1,
 		param = {
 			150004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150005,
-		show_event = 1,
 		param = {
 			150005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150006,
-		show_event = 1,
 		param = {
 			150006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150007,
-		show_event = 1,
 		param = {
 			150007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150008,
-		show_event = 1,
 		param = {
 			150008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150009,
-		show_event = 1,
 		param = {
 			150009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150010] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150010,
-		show_event = 1,
 		param = {
 			150010
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150011] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150011,
-		show_event = 1,
 		param = {
 			150011
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150012] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150012,
-		show_event = 1,
 		param = {
 			150012
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150013] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150013,
-		show_event = 1,
 		param = {
 			150013
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150014] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150014,
-		show_event = 1,
 		param = {
 			150014
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150015] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150015,
-		show_event = 1,
 		param = {
 			150015
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150016] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150016,
-		show_event = 1,
 		param = {
 			150016
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150017] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150017,
-		show_event = 1,
 		param = {
 			150017
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150018] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150018,
-		show_event = 1,
 		param = {
 			150018
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[150019] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 150019,
-		show_event = 1,
 		param = {
 			150019
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1101001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1101001,
-		show_event = 0,
 		param = {
 			1101001
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1101002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1101002,
-		show_event = 0,
 		param = {
 			1101002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1102001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1102001,
-		show_event = 0,
 		param = {
 			1102001
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1102002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1102002,
-		show_event = 0,
 		param = {
 			1102002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1102003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1102003,
-		show_event = 0,
 		param = {
 			1102003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1102004] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1102004,
-		show_event = 0,
 		param = {
 			1102004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1103001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1103001,
-		show_event = 0,
 		param = {
 			"picture_1",
 			1
@@ -7193,45 +7193,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1103002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1103002,
-		show_event = 0,
 		param = {
 			1103002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1103003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1103003,
-		show_event = 1,
 		param = {
 			1103003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1103004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1103004,
-		show_event = 1,
 		param = {
 			1103004
 		},
@@ -7240,75 +7240,75 @@ end)()
 end)()
 ;(function()
 	pg.base.child_performance[1103005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1103005,
-		show_event = 1,
 		param = {
 			1103005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1103006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1103006,
-		show_event = 1,
 		param = {
 			1103006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1103007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1103007,
-		show_event = 1,
 		param = {
 			1103007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1103008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1103008,
-		show_event = 1,
 		param = {
 			1103008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1104001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1104001,
-		show_event = 0,
 		param = {
 			"picture_1",
 			1
@@ -7316,45 +7316,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1104002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1104002,
-		show_event = 0,
 		param = {
 			1104002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1104003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1104003,
-		show_event = 0,
 		param = {
 			1104003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1105001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1105001,
-		show_event = 0,
 		param = {
 			{
 				"tb_chaocai_2",
@@ -7371,105 +7371,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1105002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1105002,
-		show_event = 0,
 		param = {
 			1105002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1105003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1105003,
-		show_event = 0,
 		param = {
 			1105003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1105004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1105004,
-		show_event = 0,
 		param = {
 			1105004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1105005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1105005,
-		show_event = 0,
 		param = {
 			1105005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1105006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1105006,
-		show_event = 0,
 		param = {
 			1105006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1105007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1105007,
-		show_event = 0,
 		param = {
 			1105007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1106001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1106001,
-		show_event = 0,
 		param = {
 			{
 				"tb_chaocai_2",
@@ -7486,105 +7486,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1106002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1106002,
-		show_event = 0,
 		param = {
 			1106002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1106003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1106003,
-		show_event = 0,
 		param = {
 			1106003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1106004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1106004,
-		show_event = 0,
 		param = {
 			1106004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1106005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1106005,
-		show_event = 0,
 		param = {
 			1106005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1106006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1106006,
-		show_event = 0,
 		param = {
 			1106006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1106007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1106007,
-		show_event = 0,
 		param = {
 			1106007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1107001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1107001,
-		show_event = 0,
 		param = {
 			{
 				"tb_chaocai_2",
@@ -7601,105 +7601,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1107002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1107002,
-		show_event = 0,
 		param = {
 			1107002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1107003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1107003,
-		show_event = 0,
 		param = {
 			1107003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1107004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1107004,
-		show_event = 0,
 		param = {
 			1107004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1107005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1107005,
-		show_event = 0,
 		param = {
 			1107005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1107006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1107006,
-		show_event = 0,
 		param = {
 			1107006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1107007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1107007,
-		show_event = 0,
 		param = {
 			1107007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1112001,
-		show_event = 0,
 		param = {
 			{
 				"tb_chaocai_2",
@@ -7716,240 +7716,240 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1112002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1112002,
-		show_event = 0,
 		param = {
 			1112002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112003,
-		show_event = 1,
 		param = {
 			1112003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112004,
-		show_event = 1,
 		param = {
 			1112004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112005,
-		show_event = 1,
 		param = {
 			1112005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112006,
-		show_event = 1,
 		param = {
 			1112006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112007,
-		show_event = 1,
 		param = {
 			1112007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112008,
-		show_event = 1,
 		param = {
 			1112008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112009,
-		show_event = 1,
 		param = {
 			1112009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112010] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112010,
-		show_event = 1,
 		param = {
 			1112010
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112011] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112011,
-		show_event = 1,
 		param = {
 			1112011
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112012] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112012,
-		show_event = 1,
 		param = {
 			1112012
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112013] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112013,
-		show_event = 1,
 		param = {
 			1112013
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112014] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112014,
-		show_event = 1,
 		param = {
 			1112014
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1112015] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1112015,
-		show_event = 1,
 		param = {
 			1112015
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1201001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1201001,
-		show_event = 0,
 		param = {
 			1201001
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1202001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 1,
+		story_status = 0,
 		cpk_status = 1,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1202001,
-		show_event = 0,
 		param = {
 			{
 				"tb_diaoyu_1",
@@ -7966,120 +7966,120 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1202002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1202002,
-		show_event = 0,
 		param = {
 			1202002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1202003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1202003,
-		show_event = 0,
 		param = {
 			1202003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1202004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1202004,
-		show_event = 0,
 		param = {
 			1202004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1202005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1202005,
-		show_event = 0,
 		param = {
 			1202005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1202006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1202006,
-		show_event = 0,
 		param = {
 			1202006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1202007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1202007,
-		show_event = 0,
 		param = {
 			1202007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1202008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 2,
 		picture_status = 0,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1202008,
-		show_event = 0,
 		param = {
 			1202008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1204001,
-		show_event = 0,
 		param = {
 			"picture_2",
 			1
@@ -8087,165 +8087,165 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1204002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1204002,
-		show_event = 0,
 		param = {
 			1204002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204003,
-		show_event = 1,
 		param = {
 			1204003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204004,
-		show_event = 1,
 		param = {
 			1204004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204005,
-		show_event = 1,
 		param = {
 			1204005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204006,
-		show_event = 1,
 		param = {
 			1204006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204007,
-		show_event = 1,
 		param = {
 			1204007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204008,
-		show_event = 1,
 		param = {
 			1204008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204009,
-		show_event = 1,
 		param = {
 			1204009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204010] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204010,
-		show_event = 1,
 		param = {
 			1204010
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1204011] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1204011,
-		show_event = 1,
 		param = {
 			1204011
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1205001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1205001,
-		show_event = 0,
 		param = {
 			"picture_2",
 			1
@@ -8253,105 +8253,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1205002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1205002,
-		show_event = 0,
 		param = {
 			1205002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1205003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1205003,
-		show_event = 0,
 		param = {
 			1205003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1205004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1205004,
-		show_event = 0,
 		param = {
 			1205004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1205005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1205005,
-		show_event = 0,
 		param = {
 			1205005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1205006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1205006,
-		show_event = 0,
 		param = {
 			1205006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1205007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1205007,
-		show_event = 0,
 		param = {
 			1205007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1206001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1206001,
-		show_event = 0,
 		param = {
 			"picture_2",
 			1
@@ -8359,105 +8359,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1206002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1206002,
-		show_event = 0,
 		param = {
 			1206002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1206003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1206003,
-		show_event = 0,
 		param = {
 			1206003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1206004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1206004,
-		show_event = 0,
 		param = {
 			1206004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1206005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1206005,
-		show_event = 0,
 		param = {
 			1206005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1206006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1206006,
-		show_event = 0,
 		param = {
 			1206006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1206007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1206007,
-		show_event = 0,
 		param = {
 			1206007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1207001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1207001,
-		show_event = 0,
 		param = {
 			"picture_2",
 			1
@@ -8465,105 +8465,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1207002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1207002,
-		show_event = 0,
 		param = {
 			1207002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1207003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1207003,
-		show_event = 0,
 		param = {
 			1207003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1207004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1207004,
-		show_event = 0,
 		param = {
 			1207004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1207005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1207005,
-		show_event = 0,
 		param = {
 			1207005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1207006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1207006,
-		show_event = 0,
 		param = {
 			1207006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1207007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1207007,
-		show_event = 0,
 		param = {
 			1207007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1211001,
-		show_event = 0,
 		param = {
 			"picture_8",
 			1
@@ -8571,150 +8571,150 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1211002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1211002,
-		show_event = 0,
 		param = {
 			1211002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1211003,
-		show_event = 0,
 		param = {
 			1211003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1211004,
-		show_event = 0,
 		param = {
 			1211004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1211005,
-		show_event = 1,
 		param = {
 			1211005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1211006,
-		show_event = 1,
 		param = {
 			1211006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1211007,
-		show_event = 1,
 		param = {
 			1211007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1211008,
-		show_event = 1,
 		param = {
 			1211008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1211009,
-		show_event = 1,
 		param = {
 			1211009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1211010] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1211010,
-		show_event = 1,
 		param = {
 			1211010
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1212001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1212001,
-		show_event = 0,
 		param = {
 			"picture_8",
 			1
@@ -8722,75 +8722,75 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1212002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1212002,
-		show_event = 0,
 		param = {
 			1212002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1212003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1212003,
-		show_event = 1,
 		param = {
 			1212003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1212004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1212004,
-		show_event = 1,
 		param = {
 			1212004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1212005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1212005,
-		show_event = 1,
 		param = {
 			1212005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1212006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1212006,
-		show_event = 1,
 		param = {
 			1212006
 		},
@@ -8799,45 +8799,45 @@ end)()
 end)()
 ;(function()
 	pg.base.child_performance[1212007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1212007,
-		show_event = 1,
 		param = {
 			1212007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1212008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1212008,
-		show_event = 1,
 		param = {
 			1212008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1213001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1213001,
-		show_event = 0,
 		param = {
 			"site_2",
 			1
@@ -8845,120 +8845,120 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1213002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1213002,
-		show_event = 1,
 		param = {
 			1213002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1213003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1213003,
-		show_event = 0,
 		param = {
 			1213003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1213004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1213004,
-		show_event = 0,
 		param = {
 			1213004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1213005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1213005,
-		show_event = 0,
 		param = {
 			1213005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1301001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1301001,
-		show_event = 0,
 		param = {
 			1301001
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1301002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1301002,
-		show_event = 0,
 		param = {
 			1301002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1302001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1302001,
-		show_event = 0,
 		param = {
 			1302001
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1304001,
-		show_event = 0,
 		param = {
 			"picture_3",
 			1
@@ -8966,165 +8966,165 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1304002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1304002,
-		show_event = 0,
 		param = {
 			1304002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304003,
-		show_event = 1,
 		param = {
 			1304003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304004,
-		show_event = 1,
 		param = {
 			1304004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304005,
-		show_event = 1,
 		param = {
 			1304005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304006,
-		show_event = 1,
 		param = {
 			1304006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304007,
-		show_event = 1,
 		param = {
 			1304007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304008,
-		show_event = 1,
 		param = {
 			1304008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304009,
-		show_event = 1,
 		param = {
 			1304009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304010] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304010,
-		show_event = 1,
 		param = {
 			1304010
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1304011] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1304011,
-		show_event = 1,
 		param = {
 			1304011
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1311001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1311001,
-		show_event = 0,
 		param = {
 			"picture_9",
 			1
@@ -9132,60 +9132,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1311002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1311002,
-		show_event = 0,
 		param = {
 			1311002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1311003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1311003,
-		show_event = 0,
 		param = {
 			1311003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1311004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1311004,
-		show_event = 1,
 		param = {
 			1311004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1312001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1312001,
-		show_event = 0,
 		param = {
 			"picture_10",
 			1
@@ -9193,60 +9193,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1312002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1312002,
-		show_event = 0,
 		param = {
 			1312002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1312003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1312003,
-		show_event = 0,
 		param = {
 			1312003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1312004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1312004,
-		show_event = 1,
 		param = {
 			1312004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1313001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1313001,
-		show_event = 0,
 		param = {
 			"picture_3",
 			1
@@ -9254,60 +9254,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1313002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1313002,
-		show_event = 0,
 		param = {
 			1313002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1313003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1313003,
-		show_event = 0,
 		param = {
 			1313003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1313004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1313004,
-		show_event = 1,
 		param = {
 			1313004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1314001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1314001,
-		show_event = 0,
 		param = {
 			"picture_11",
 			1
@@ -9315,60 +9315,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1314002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1314002,
-		show_event = 0,
 		param = {
 			1314002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1314003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1314003,
-		show_event = 0,
 		param = {
 			1314003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1314004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1314004,
-		show_event = 1,
 		param = {
 			1314004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1315001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1315001,
-		show_event = 0,
 		param = {
 			"picture_12",
 			1
@@ -9376,60 +9376,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1315002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1315002,
-		show_event = 0,
 		param = {
 			1315002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1315003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1315003,
-		show_event = 0,
 		param = {
 			1315003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1315004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1315004,
-		show_event = 1,
 		param = {
 			1315004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1316001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1316001,
-		show_event = 0,
 		param = {
 			"picture_13",
 			1
@@ -9437,60 +9437,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1316002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1316002,
-		show_event = 0,
 		param = {
 			1316002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1316003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1316003,
-		show_event = 0,
 		param = {
 			1316003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1316004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1316004,
-		show_event = 1,
 		param = {
 			1316004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1317001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1317001,
-		show_event = 0,
 		param = {
 			"picture_14",
 			1
@@ -9498,45 +9498,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1317002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1317002,
-		show_event = 0,
 		param = {
 			1317002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1317003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1317003,
-		show_event = 0,
 		param = {
 			1317003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1318001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1318001,
-		show_event = 0,
 		param = {
 			"picture_15",
 			1
@@ -9544,45 +9544,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1318002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1318002,
-		show_event = 0,
 		param = {
 			1318002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1318003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1318003,
-		show_event = 0,
 		param = {
 			1318003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1319001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1319001,
-		show_event = 0,
 		param = {
 			"picture_16",
 			1
@@ -9590,45 +9590,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1319002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1319002,
-		show_event = 0,
 		param = {
 			1319002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1319003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1319003,
-		show_event = 0,
 		param = {
 			1319003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1320001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1320001,
-		show_event = 0,
 		param = {
 			"picture_1",
 			1
@@ -9636,45 +9636,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1320002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1320002,
-		show_event = 0,
 		param = {
 			1320002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1320003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1320003,
-		show_event = 0,
 		param = {
 			1320003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1305001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1305001,
-		show_event = 0,
 		param = {
 			"picture_3",
 			1
@@ -9682,105 +9682,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1305002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1305002,
-		show_event = 0,
 		param = {
 			1305002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1305003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1305003,
-		show_event = 0,
 		param = {
 			1305003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1305004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1305004,
-		show_event = 0,
 		param = {
 			1305004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1305005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1305005,
-		show_event = 0,
 		param = {
 			1305005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1305006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1305006,
-		show_event = 0,
 		param = {
 			1305006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1305007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1305007,
-		show_event = 0,
 		param = {
 			1305007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1306001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1306001,
-		show_event = 0,
 		param = {
 			"picture_3",
 			1
@@ -9788,60 +9788,60 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1306002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1306002,
-		show_event = 0,
 		param = {
 			1306002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1306003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1306003,
-		show_event = 0,
 		param = {
 			1306003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1401001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1401001,
-		show_event = 0,
 		param = {
 			1401001
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1403001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1403001,
-		show_event = 0,
 		param = {
 			"picture_4",
 			1
@@ -9849,120 +9849,120 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1403002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1403002,
-		show_event = 0,
 		param = {
 			1403002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1403003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1403003,
-		show_event = 1,
 		param = {
 			1403003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1403004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1403004,
-		show_event = 1,
 		param = {
 			1403004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1403005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1403005,
-		show_event = 1,
 		param = {
 			1403005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1403006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1403006,
-		show_event = 1,
 		param = {
 			1403006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1403007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1403007,
-		show_event = 1,
 		param = {
 			1403007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1403008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1403008,
-		show_event = 0,
 		param = {
 			1403008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1404001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1404001,
-		show_event = 0,
 		param = {
 			"picture_17",
 			1
@@ -9970,105 +9970,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1404002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1404002,
-		show_event = 0,
 		param = {
 			1404002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1404003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1404003,
-		show_event = 0,
 		param = {
 			1404003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1404004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1404004,
-		show_event = 0,
 		param = {
 			1404004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1404005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1404005,
-		show_event = 0,
 		param = {
 			1404005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1404006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1404006,
-		show_event = 0,
 		param = {
 			1404006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1404007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1404007,
-		show_event = 0,
 		param = {
 			1404007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1405001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1405001,
-		show_event = 0,
 		param = {
 			"picture_17",
 			1
@@ -10076,105 +10076,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1405002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1405002,
-		show_event = 0,
 		param = {
 			1405002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1405003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1405003,
-		show_event = 0,
 		param = {
 			1405003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1405004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1405004,
-		show_event = 0,
 		param = {
 			1405004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1405005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1405005,
-		show_event = 0,
 		param = {
 			1405005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1405006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1405006,
-		show_event = 0,
 		param = {
 			1405006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1405007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1405007,
-		show_event = 0,
 		param = {
 			1405007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1406001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1406001,
-		show_event = 0,
 		param = {
 			"picture_17",
 			1
@@ -10182,105 +10182,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1406002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1406002,
-		show_event = 0,
 		param = {
 			1406002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1406003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1406003,
-		show_event = 0,
 		param = {
 			1406003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1406004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1406004,
-		show_event = 0,
 		param = {
 			1406004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1406005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1406005,
-		show_event = 0,
 		param = {
 			1406005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1406006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1406006,
-		show_event = 0,
 		param = {
 			1406006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1406007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1406007,
-		show_event = 0,
 		param = {
 			1406007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1411001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1411001,
-		show_event = 0,
 		param = {
 			"picture_17",
 			1
@@ -10288,30 +10288,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1411002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1411002,
-		show_event = 0,
 		param = {
 			1411002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1412001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1412001,
-		show_event = 0,
 		param = {
 			"picture_17",
 			1
@@ -10321,30 +10321,30 @@ end)()
 end)()
 ;(function()
 	pg.base.child_performance[1412002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1412002,
-		show_event = 0,
 		param = {
 			1412002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1413001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1413001,
-		show_event = 0,
 		param = {
 			"picture_17",
 			1
@@ -10352,30 +10352,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1413002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1413002,
-		show_event = 0,
 		param = {
 			1413002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1414001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1414001,
-		show_event = 0,
 		param = {
 			"picture_18",
 			1
@@ -10383,30 +10383,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1414002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1414002,
-		show_event = 0,
 		param = {
 			1414002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1415001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1415001,
-		show_event = 0,
 		param = {
 			"picture_19",
 			1
@@ -10414,30 +10414,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1415002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1415002,
-		show_event = 0,
 		param = {
 			1415002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1416001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1416001,
-		show_event = 0,
 		param = {
 			"picture_14",
 			1
@@ -10445,30 +10445,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1416002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1416002,
-		show_event = 0,
 		param = {
 			1416002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1417001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1417001,
-		show_event = 0,
 		param = {
 			"picture_16",
 			1
@@ -10476,30 +10476,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1417002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1417002,
-		show_event = 0,
 		param = {
 			1417002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1418001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1418001,
-		show_event = 0,
 		param = {
 			"picture_20",
 			1
@@ -10507,30 +10507,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1418002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1418002,
-		show_event = 0,
 		param = {
 			1418002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1419001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1419001,
-		show_event = 0,
 		param = {
 			"picture_21",
 			1
@@ -10538,30 +10538,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1419002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1419002,
-		show_event = 0,
 		param = {
 			1419002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1420001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1420001,
-		show_event = 0,
 		param = {
 			"picture_22",
 			1
@@ -10569,30 +10569,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1420002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1420002,
-		show_event = 0,
 		param = {
 			1420002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1501001,
-		show_event = 0,
 		param = {
 			"picture_23",
 			1
@@ -10600,150 +10600,150 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1501002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1501002,
-		show_event = 0,
 		param = {
 			1501002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501003,
-		show_event = 0,
 		param = {
 			1501003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501004,
-		show_event = 0,
 		param = {
 			1501004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501005,
-		show_event = 0,
 		param = {
 			1501005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501006,
-		show_event = 0,
 		param = {
 			1501006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501007,
-		show_event = 0,
 		param = {
 			1501007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501008,
-		show_event = 0,
 		param = {
 			1501008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501009,
-		show_event = 0,
 		param = {
 			1501009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1501010] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1501010,
-		show_event = 0,
 		param = {
 			1501010
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1502001,
-		show_event = 0,
 		param = {
 			"picture_24",
 			1
@@ -10751,135 +10751,135 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1502002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1502002,
-		show_event = 0,
 		param = {
 			1502002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1502003,
-		show_event = 0,
 		param = {
 			1502003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1502004,
-		show_event = 0,
 		param = {
 			1502004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1502005,
-		show_event = 0,
 		param = {
 			1502005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1502006,
-		show_event = 0,
 		param = {
 			1502006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1502007,
-		show_event = 0,
 		param = {
 			1502007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1502008,
-		show_event = 0,
 		param = {
 			1502008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1502009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1502009,
-		show_event = 0,
 		param = {
 			1502009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1503001,
-		show_event = 0,
 		param = {
 			"picture_24",
 			1
@@ -10887,135 +10887,135 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1503002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1503002,
-		show_event = 0,
 		param = {
 			1503002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1503003,
-		show_event = 0,
 		param = {
 			1503003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1503004,
-		show_event = 0,
 		param = {
 			1503004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1503005,
-		show_event = 0,
 		param = {
 			1503005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1503006,
-		show_event = 0,
 		param = {
 			1503006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1503007,
-		show_event = 0,
 		param = {
 			1503007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1503008,
-		show_event = 0,
 		param = {
 			1503008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1503009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1503009,
-		show_event = 0,
 		param = {
 			1503009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1601001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1601001,
-		show_event = 0,
 		param = {
 			"picture_6",
 			1
@@ -11023,30 +11023,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1601002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1601002,
-		show_event = 0,
 		param = {
 			1601002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1601004] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1601004,
-		show_event = 0,
 		param = {
 			"picture_6",
 			1
@@ -11054,30 +11054,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1601005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1601005,
-		show_event = 0,
 		param = {
 			1601005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1601007] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1601007,
-		show_event = 0,
 		param = {
 			"picture_6",
 			1
@@ -11085,30 +11085,30 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1601008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1601008,
-		show_event = 0,
 		param = {
 			1601008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1602001,
-		show_event = 0,
 		param = {
 			"picture_6",
 			1
@@ -11116,135 +11116,135 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1602002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1602002,
-		show_event = 0,
 		param = {
 			1602002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1602003,
-		show_event = 1,
 		param = {
 			1602003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1602004,
-		show_event = 1,
 		param = {
 			1602004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1602005,
-		show_event = 1,
 		param = {
 			1602005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1602006,
-		show_event = 1,
 		param = {
 			1602006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1602007,
-		show_event = 1,
 		param = {
 			1602007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1602008,
-		show_event = 1,
 		param = {
 			1602008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1602009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1602009,
-		show_event = 1,
 		param = {
 			1602009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1603001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1603001,
-		show_event = 0,
 		param = {
 			"picture_26",
 			1
@@ -11252,105 +11252,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1603002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1603002,
-		show_event = 0,
 		param = {
 			1603002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1603003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1603003,
-		show_event = 0,
 		param = {
 			1603003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1603004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1603004,
-		show_event = 0,
 		param = {
 			1603004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1603005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1603005,
-		show_event = 0,
 		param = {
 			1603005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1603006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1603006,
-		show_event = 0,
 		param = {
 			1603006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1603007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1603007,
-		show_event = 0,
 		param = {
 			1603007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1604001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1604001,
-		show_event = 0,
 		param = {
 			"picture_26",
 			1
@@ -11358,105 +11358,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1604002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1604002,
-		show_event = 0,
 		param = {
 			1604002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1604003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1604003,
-		show_event = 0,
 		param = {
 			1604003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1604004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1604004,
-		show_event = 0,
 		param = {
 			1604004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1604005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1604005,
-		show_event = 0,
 		param = {
 			1604005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1604006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1604006,
-		show_event = 0,
 		param = {
 			1604006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1604007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1604007,
-		show_event = 0,
 		param = {
 			1604007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1605001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1605001,
-		show_event = 0,
 		param = {
 			"picture_26",
 			1
@@ -11464,105 +11464,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1605002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1605002,
-		show_event = 0,
 		param = {
 			1605002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1605003] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1605003,
-		show_event = 0,
 		param = {
 			1605003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1605004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1605004,
-		show_event = 0,
 		param = {
 			1605004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1605005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1605005,
-		show_event = 0,
 		param = {
 			1605005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1605006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1605006,
-		show_event = 0,
 		param = {
 			1605006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1605007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1605007,
-		show_event = 0,
 		param = {
 			1605007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1606001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1606001,
-		show_event = 0,
 		param = {
 			"picture_6",
 			1
@@ -11570,120 +11570,120 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1606002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1606002,
-		show_event = 0,
 		param = {
 			1606002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1606003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1606003,
-		show_event = 0,
 		param = {
 			1606003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1606004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1606004,
-		show_event = 0,
 		param = {
 			1606004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1606005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1606005,
-		show_event = 0,
 		param = {
 			1606005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1606006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1606006,
-		show_event = 0,
 		param = {
 			1606006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1606007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1606007,
-		show_event = 0,
 		param = {
 			1606007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1606008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1606008,
-		show_event = 0,
 		param = {
 			1606008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1701001,
-		show_event = 0,
 		param = {
 			"picture_11",
 			1
@@ -11691,135 +11691,135 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1701002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1701002,
-		show_event = 0,
 		param = {
 			1701002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1701003,
-		show_event = 1,
 		param = {
 			1701003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1701004,
-		show_event = 1,
 		param = {
 			1701004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1701005,
-		show_event = 1,
 		param = {
 			1701005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1701006,
-		show_event = 1,
 		param = {
 			1701006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1701007,
-		show_event = 1,
 		param = {
 			1701007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1701008,
-		show_event = 1,
 		param = {
 			1701008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1701009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1701009,
-		show_event = 1,
 		param = {
 			1701009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1702001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1702001,
-		show_event = 0,
 		param = {
 			"picture_7",
 			1
@@ -11827,15 +11827,15 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1702002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1702002,
-		show_event = 0,
 		param = {
 			1702002
 		},
@@ -11844,120 +11844,120 @@ end)()
 end)()
 ;(function()
 	pg.base.child_performance[1702003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1702003,
-		show_event = 1,
 		param = {
 			1702003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1702004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1702004,
-		show_event = 1,
 		param = {
 			1702004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1702005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1702005,
-		show_event = 1,
 		param = {
 			1702005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1702006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1702006,
-		show_event = 1,
 		param = {
 			1702006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1702007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1702007,
-		show_event = 1,
 		param = {
 			1702007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1702008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1702008,
-		show_event = 1,
 		param = {
 			1702008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1702009] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1702009,
-		show_event = 1,
 		param = {
 			1702009
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1703001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1703001,
-		show_event = 0,
 		param = {
 			"picture_7",
 			1
@@ -11965,120 +11965,120 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1703002] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1703002,
-		show_event = 0,
 		param = {
 			1703002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1703003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1703003,
-		show_event = 1,
 		param = {
 			1703003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1703004] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1703004,
-		show_event = 1,
 		param = {
 			1703004
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1703005] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1703005,
-		show_event = 1,
 		param = {
 			1703005
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1703006] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1703006,
-		show_event = 1,
 		param = {
 			1703006
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1703007] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 1,
 		show_next = 0,
 		id = 1703007,
-		show_event = 1,
 		param = {
 			1703007
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1703008] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1703008,
-		show_event = 1,
 		param = {
 			1703008
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1706101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1706101,
-		show_event = 0,
 		param = {
 			"picture_11",
 			1
@@ -12086,105 +12086,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1706102] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1706102,
-		show_event = 0,
 		param = {
 			1706102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1706103] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1706103,
-		show_event = 0,
 		param = {
 			1706103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1706104] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1706104,
-		show_event = 0,
 		param = {
 			1706104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1706105] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1706105,
-		show_event = 0,
 		param = {
 			1706105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1706106] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1706106,
-		show_event = 0,
 		param = {
 			1706106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1706107] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1706107,
-		show_event = 0,
 		param = {
 			1706107
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1707101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1707101,
-		show_event = 0,
 		param = {
 			"picture_7",
 			1
@@ -12192,105 +12192,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1707102] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1707102,
-		show_event = 0,
 		param = {
 			1707102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1707103] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1707103,
-		show_event = 0,
 		param = {
 			1707103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1707104] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1707104,
-		show_event = 0,
 		param = {
 			1707104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1707105] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1707105,
-		show_event = 0,
 		param = {
 			1707105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1707106] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1707106,
-		show_event = 0,
 		param = {
 			1707106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1707107] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1707107,
-		show_event = 0,
 		param = {
 			1707107
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1708101] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1708101,
-		show_event = 0,
 		param = {
 			"picture_25",
 			1
@@ -12298,105 +12298,105 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1708102] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1708102,
-		show_event = 0,
 		param = {
 			1708102
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1708103] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1708103,
-		show_event = 0,
 		param = {
 			1708103
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1708104] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 1,
 		id = 1708104,
-		show_event = 0,
 		param = {
 			1708104
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1708105] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1708105,
-		show_event = 0,
 		param = {
 			1708105
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1708106] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1708106,
-		show_event = 0,
 		param = {
 			1708106
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1708107] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1708107,
-		show_event = 0,
 		param = {
 			1708107
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1709001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1709001,
-		show_event = 0,
 		param = {
 			"picture_7",
 			1
@@ -12404,45 +12404,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1709002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1709002,
-		show_event = 0,
 		param = {
 			1709002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1709003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1709003,
-		show_event = 0,
 		param = {
 			1709003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1710001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1710001,
-		show_event = 0,
 		param = {
 			"picture_7",
 			1
@@ -12450,45 +12450,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1710002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1710002,
-		show_event = 0,
 		param = {
 			1710002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1710003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1710003,
-		show_event = 0,
 		param = {
 			1710003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1711001] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 7,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 1,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1711001,
-		show_event = 0,
 		param = {
 			"picture_7",
 			1
@@ -12496,45 +12496,45 @@ end)()
 		performance_next = {}
 	}
 	pg.base.child_performance[1711002] = {
-		story_status = 0,
 		dialogue_status = 0,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 0,
+		show_drops = 0,
+		show_event = 0,
 		show_next = 0,
 		id = 1711002,
-		show_event = 0,
 		param = {
 			1711002
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1711003] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 1,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 1,
+		show_event = 0,
 		show_next = 0,
 		id = 1711003,
-		show_event = 0,
 		param = {
 			1711003
 		},
 		performance_next = {}
 	}
 	pg.base.child_performance[1800000] = {
-		story_status = 0,
 		dialogue_status = 1,
-		show_drops = 0,
 		type = 4,
+		story_status = 0,
 		cpk_status = 0,
 		picture_status = 2,
+		show_drops = 0,
+		show_event = 1,
 		show_next = 0,
 		id = 1800000,
-		show_event = 1,
 		param = {
 			1800000
 		},

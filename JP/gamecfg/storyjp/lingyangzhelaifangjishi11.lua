@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 701120,
-			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "ふん！グラフィティマスターの制作現場を見られちまったか",
 			bgm = "qe-ova-1",
+			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ふん！グラフィティマスターの制作現場を見られちまったか",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この退屈な街を生まれ変わらせる芸術だ！",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうだ？これぞアート・オブ・リベリオンって感じだろ？",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ナビィ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なかなか…風変わりな落書きね…",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんだよその歯切れの悪さ…まさかバカにしてる？！",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――こら、あちこち落書きしちゃダメだ",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_704",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "ほら{tb}、とても調和の取れた色使いよ",
 			typewriter = {
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -222,10 +222,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――上出来だスヴィレピイ！構図も独特で面白い！",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_704",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "{tb}はどう思う？あたしは面白いと思うなぁ。スヴィレピイも楽しみにしているようだし",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "苦笑いしながら、二人の頭を優しくポンポンした。",
@@ -320,10 +320,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やったー！",
 			typewriter = {
 				speed = 0.05,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "その後、スヴィレピイと共に気が済むまで表現を楽しんだ。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "帰り際、ナビィは新たなインスピレーションを得たようだ。",

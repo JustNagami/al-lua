@@ -46,8 +46,8 @@ pg.base.island_chara_skill = {}
 
 ;(function()
 	pg.base.island_chara_skill[1000] = {
-		id = 1000,
 		name = "制作スキル",
+		id = 1000,
 		icon = "chara_all_skill_14",
 		desc = "基地工場の手工作業台に配置されていると、作業時間が$1%短縮",
 		desc_add = {
@@ -174,8 +174,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1001] = {
-		id = 1001,
 		name = "料理販売",
+		id = 1001,
 		icon = "chara_all_skill_13",
 		desc = "烏魚焼肉、饅頭軽食のスタッフとして配置時、料理営業売上が$1%増加する",
 		desc_add = {
@@ -302,8 +302,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1002] = {
-		id = 1002,
 		name = "ドリンク販売",
+		id = 1002,
 		icon = "chara_all_skill_4",
 		desc = "饅頭カフェ、白クマ茶房のスタッフとして配置時、料理営業売上が$1%増加し、メニューは一枠の容量+1",
 		desc_add = {
@@ -440,8 +440,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1003] = {
-		id = 1003,
 		name = "育果スキル",
+		id = 1003,
 		icon = "chara_all_skill_10",
 		desc = "薫る果樹園で作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -568,8 +568,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1004] = {
-		id = 1004,
 		name = "伐木スキル",
+		id = 1004,
 		icon = "chara_all_skill_2",
 		desc = "翠緑の森で作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -696,8 +696,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1005] = {
-		id = 1005,
 		name = "畜牧スキル",
+		id = 1005,
 		icon = "chara_all_skill_6",
 		desc = "悠々牧場で作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -824,8 +824,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1006] = {
-		id = 1006,
 		name = "料理スキル",
+		id = 1006,
 		icon = "chara_all_skill_7",
 		desc = "有魚飯店で作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -952,8 +952,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1007] = {
-		id = 1007,
 		name = "研究スキル",
+		id = 1007,
 		icon = "chara_all_skill_3",
 		desc = "離島技術を研究時、作業時間が$1%短縮",
 		desc_add = {
@@ -1080,8 +1080,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1008] = {
-		id = 1008,
 		name = "採掘スキル",
+		id = 1008,
 		icon = "chara_all_skill_1",
 		desc = "積岩鉱山で作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -1208,8 +1208,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1009] = {
-		id = 1009,
 		name = "耕作スキル",
+		id = 1009,
 		icon = "chara_all_skill_5",
 		desc = "豊穣の畑で作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -1336,8 +1336,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1010] = {
-		id = 1010,
 		name = "高効率回復",
+		id = 1010,
 		icon = "chara_all_skill_8",
 		desc = "体力回復速度が$1%アップ",
 		desc_add = {
@@ -1464,8 +1464,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1011] = {
-		id = 1011,
 		name = "栽培スキル",
+		id = 1011,
 		icon = "chara_all_skill_9",
 		desc = "青々苗場で作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -1592,8 +1592,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1012] = {
-		id = 1012,
 		name = "飯店専売",
+		id = 1012,
 		icon = "chara_all_skill_7",
 		desc = "有魚飯店のスタッフとして配置時、料理営業売上が$1%増加し、メニューは一枠の容量+1",
 		desc_add = {
@@ -1730,8 +1730,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1013] = {
-		id = 1013,
 		name = "剪定スキル",
+		id = 1013,
 		icon = "chara_all_skill_10",
 		desc = "薫る果樹園で作業時、配置する毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -1858,8 +1858,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1014] = {
-		id = 1014,
 		name = "高効率研究",
+		id = 1014,
 		icon = "chara_all_skill_3",
 		desc = "離島技術を研究時、体力消耗が$1%軽減する",
 		desc_add = {
@@ -1986,8 +1986,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1015] = {
-		id = 1015,
 		name = "生産スキル",
+		id = 1015,
 		icon = "chara_all_skill_15",
 		desc = "基地工場の工業生産設備に配置されている場合、一度の作業毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -2114,8 +2114,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1016] = {
-		id = 1016,
 		name = "収穫スキル",
+		id = 1016,
 		icon = "chara_all_skill_5",
 		desc = "豊穣の畑で作業時、配置する毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -2242,8 +2242,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1017] = {
-		id = 1017,
 		name = "放牧スキル",
+		id = 1017,
 		icon = "chara_all_skill_6",
 		desc = "悠々牧場で作業時、体力消耗が$1%軽減する",
 		desc_add = {
@@ -2370,8 +2370,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1018] = {
-		id = 1018,
 		name = "カフェ専売",
+		id = 1018,
 		icon = "chara_all_skill_12",
 		desc = "饅頭軽食のスタッフとして配置時、メニューの一枠の容量+1、料理営業売上が$1%増加する",
 		desc_add = {
@@ -2508,8 +2508,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1019] = {
-		id = 1019,
 		name = "調製スキル",
+		id = 1019,
 		icon = "chara_all_skill_4",
 		desc = "饅頭カフェで作業時、配置する毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -2636,8 +2636,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1020] = {
-		id = 1020,
 		name = "収集スキル",
+		id = 1020,
 		icon = "chara_all_skill_2",
 		desc = "翠緑の森・積岩鉱山で作業時、作業スピードが$1%アップ",
 		desc_add = {
@@ -2764,8 +2764,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1021] = {
-		id = 1021,
 		name = "体力回復",
+		id = 1021,
 		icon = "chara_all_skill_8",
 		desc = "体力回復が$1%アップ",
 		desc_add = {
@@ -2892,8 +2892,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1022] = {
-		id = 1022,
 		name = "農作スキル",
+		id = 1022,
 		icon = "chara_all_skill_5",
 		desc = "豊穣の畑・薫る果樹園・青々苗場で作業時、作業スピードが$1%アップ",
 		desc_add = {
@@ -3020,8 +3020,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1023] = {
-		id = 1023,
 		name = "全力集中",
+		id = 1023,
 		icon = "chara_all_skill_8",
 		desc = "体力回復が$1%遅くなるが、作業速度が$2%アップ",
 		desc_add = {
@@ -3190,8 +3190,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1024] = {
-		id = 1024,
 		name = "採集スキル",
+		id = 1024,
 		icon = "chara_all_skill_9",
 		desc = "青々苗場で作業時、配置する毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -3318,8 +3318,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1025] = {
-		id = 1025,
 		name = "爆破スキル",
+		id = 1025,
 		icon = "chara_all_skill_1",
 		desc = "積岩鉱山で作業時、配置する毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -3446,8 +3446,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1026] = {
-		id = 1026,
 		name = "焼き物上手",
+		id = 1026,
 		icon = "chara_all_skill_13",
 		desc = "烏魚焼肉のスタッフとして配置時、メニューの一枠の容量+1、料理営業売上が$1%増加する",
 		desc_add = {
@@ -3584,8 +3584,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1027] = {
-		id = 1027,
 		name = "木工スキル",
+		id = 1027,
 		icon = "chara_all_skill_16",
 		desc = "基地工場の木材加工設備に配置されている場合、作業速度が$1%アップ",
 		desc_add = {
@@ -3712,8 +3712,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1028] = {
-		id = 1028,
 		name = "手工スキル",
+		id = 1028,
 		icon = "chara_all_skill_14",
 		desc = "基地工場の手工作業台に配置されている場合、配置する毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -3840,8 +3840,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1029] = {
-		id = 1029,
 		name = "元気モリモリ",
+		id = 1029,
 		icon = "chara_all_skill_8",
 		desc = "翠緑の森で作業時、木材産出時間が$1%短縮。体力が70以下の時に挨拶すると、体力が$2回復する（一日1回まで）",
 		desc_add = {
@@ -4010,8 +4010,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1030] = {
-		id = 1030,
 		name = "店舗管理上手",
+		id = 1030,
 		icon = "chara_all_skill_12",
 		desc = "任意の店舗のスタッフとして配置されている場合、体力消費を$1%軽減。配置店舗のメニュー枠の出品可能数+1",
 		desc_add = {
@@ -4148,8 +4148,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1031] = {
-		id = 1031,
 		name = "幸運挨拶",
+		id = 1031,
 		icon = "chara_all_skill_18",
 		desc = "ロイヤル・フォーチュンに挨拶をすると、ランダムな報酬を入手できる（$1）。（一日1回まで）",
 		desc_add = {
@@ -4276,8 +4276,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1032] = {
-		id = 1032,
 		name = "ドリンク調製",
+		id = 1032,
 		icon = "chara_all_skill_4",
 		desc = "饅頭カフェで作業時、配置する毎に$1%の確率で追加産出を獲得。メニューの営業利益が$2%アップ",
 		desc_add = {
@@ -4446,8 +4446,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1033] = {
-		id = 1033,
 		name = "幸運挨拶",
+		id = 1033,
 		icon = "chara_all_skill_18",
 		desc = "オグネヴォイに挨拶をすると、ランダムな報酬を入手できる（$1）。（一日1回まで）",
 		desc_add = {
@@ -4574,8 +4574,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1034] = {
-		id = 1034,
 		name = "漁獲スキル",
+		id = 1034,
 		icon = "chara_all_skill_19",
 		desc = "饅頭いけすで作業時、作業時間が$1%短縮",
 		desc_add = {
@@ -4702,8 +4702,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1035] = {
-		id = 1035,
 		name = "木工スキル",
+		id = 1035,
 		icon = "chara_all_skill_16",
 		desc = "基地工場の木材加工設備に配置されている場合、配置する毎に$1%の確率で追加産出を獲得",
 		desc_add = {
@@ -4830,8 +4830,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[99999] = {
-		id = 99999,
 		name = "無限体力",
+		id = 99999,
 		icon = "chara_all_skill_8",
 		desc = "作業饅頭は体力が存在せず、また複数の配置枠に同時配置可能",
 		desc_add = {},

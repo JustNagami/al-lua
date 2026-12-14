@@ -194,12 +194,12 @@ return {
 	desc_get = "",
 	name = "主炮连射",
 	init_effect = "",
+	id = 1090357,
 	time = 5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090357,
+	color = "red",
 	icon = 2010,
 	last_effect = ""
 }

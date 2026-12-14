@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
-			say = "一同が繰り出した怒涛の攻撃によって、巨大なセイレーンの艦隊はついに瓦解した。",
 			bgm = "battle-dos-onstage",
+			say = "一同が繰り出した怒涛の攻撃によって、巨大なセイレーンの艦隊はついに瓦解した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "硝煙を抜けた先で、ようやく最後の異世界の来訪者と対面できた。",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "パチン——",
 			typewriter = {
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "狂三が指を鳴らすと、周囲の光景が一変した。",
 			typewriter = {
@@ -152,27 +152,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
-			say = "我々は今、二つの軍勢が激しくぶつかり合う戦場の中心地に立っている。",
 			bgm = "theme-dos",
+			say = "我々は今、二つの軍勢が激しくぶつかり合う戦場の中心地に立っている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "一方の軍勢は数え切れないほどの狂三たち、もう一方は無尽蔵に湧くセイレーンの機械群。",
 			typewriter = {
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "切り裂かれた四肢と砕け散った残骸が火の海と化し、遠くの空に朧げに巨大な影が浮かんでいた。",
 			typewriter = {
@@ -203,9 +203,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
+			actorScale = 1.2,
 			actor = 900531,
 			nameColor = "#FF9B93",
-			actorScale = 1.2,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,

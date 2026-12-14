@@ -7,24 +7,24 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yujin_3",
+			bgm = "battle-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "艦隊は全速力で航行し、あっという間に砲火で明るく照らされた王国海岸線が視界に入った。",
-			bgm = "battle-tulipa",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_3",
 			hidePaintObj = true,
 			say = "堰堤防御システムの各所では戦闘が行われているが、予想していたような惨状は見られなかった。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_3",
 			hidePaintObj = true,
 			say = "防衛線は持ちこたえており、戦況は想定よりもはるかに良好だった。",
@@ -62,24 +62,24 @@ return {
 			}
 		},
 		{
-			actor = 405020,
-			side = 2,
 			bgName = "bg_yujin_3",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 405020,
+			nameColor = "#A9F548FF",
 			say = "ライプツィヒ、ニュルンベルク、チュリッパ王国の沿岸防衛施設と連携して、敵の先鋒部隊を殲滅して",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -95,10 +95,10 @@ return {
 			}
 		},
 		{
-			actor = 402040,
 			nameColor = "#A9F548FF",
-			bgName = "bg_yujin_3",
 			side = 0,
+			bgName = "bg_yujin_3",
+			actor = 402040,
 			dir = 1,
 			hideOther = true,
 			actorName = "二人",
@@ -143,24 +143,24 @@ return {
 			}
 		},
 		{
-			actor = 702010,
-			side = 2,
 			bgName = "bg_yujin_3",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 702010,
+			nameColor = "#A9F548FF",
 			say = "あら。鉄血の艦隊も、私たちと同じことを考えているようですね",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -188,10 +188,10 @@ return {
 			}
 		},
 		{
-			actor = 702060,
 			nameColor = "#A9F548FF",
-			bgName = "bg_yujin_3",
 			side = 0,
+			bgName = "bg_yujin_3",
+			actor = 702060,
 			dir = 1,
 			hideOther = true,
 			actorName = "二人",
@@ -214,9 +214,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yujin_3",
 			actor = 1102010,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "海岸線に味方の援軍が……？！",
 			typewriter = {
@@ -224,17 +224,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -335,9 +335,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yujin_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――情報によると、あれは超・弩級根絶武装「スフィルニダエ」……",
 			typewriter = {
 				speed = 0.05,
@@ -345,8 +345,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknown3_jianzhuang",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -368,9 +368,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yujin_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――あれらを倒さなければ、今回の作戦は真の意味で完遂されない",
 			typewriter = {
 				speed = 0.05,
@@ -378,8 +378,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknown3_jianzhuang",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1

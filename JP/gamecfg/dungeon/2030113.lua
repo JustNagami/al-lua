@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -220,9 +220,9 @@ return {
 									switchParam = 3
 								},
 								{
-									index = 1,
 									switchParam = 7,
 									switchTo = 2,
+									index = 1,
 									switchType = 1,
 									addWeapon = {
 										3390104
@@ -232,9 +232,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchParam = 7,
 									switchTo = 1,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3390105

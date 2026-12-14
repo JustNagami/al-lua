@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DTOUCH1602",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH1602",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "ふふふ、もう待ちきれないのですか？まだだめ、ですよ",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone/touch13",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "ふふふ、もう待ちきれないのですか？まだだめ、ですよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

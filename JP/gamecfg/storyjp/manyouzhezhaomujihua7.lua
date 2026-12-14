@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "墨色の暗い夜、ビルの最上階にある豪華な屋敷に忍び込んだ。目的は――人探しだ。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "story-nonightcity",
+			blackBg = true,
+			say = "墨色の暗い夜、ビルの最上階にある豪華な屋敷に忍び込んだ。目的は――人探しだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "ランドンターブルのリストによれば、配役が怪盗となっている鳥海が、今夜盗み出すと予告した獲物がここにあるらしい。",
@@ -39,27 +39,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "ダクトの格子を押し開け、音もなく屋敷に侵入した。中は静まり返り、自分の呼吸音だけが響いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "その時、ギャラリーの奥から、ぶつぶつと悔しさと疲れの混じった愚痴が聞こえてきた。",
@@ -107,10 +107,10 @@ return {
 			portrait = 303142,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			actorName = "鳥海",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "鳥海",
+			hidePaintObj = true,
 			say = "うぅ……こ、腰が痛いです……一体いつまでこのポーズのままなの……",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 303142,
 			spine = true,
 			dir = 1,
 			blackBg = true,
+			actor = 303142,
 			nameColor = "#A9F548FF",
 			say = "ひゃぅ！？赤外線センサーはだいぶ壊したはずなのに……どうしてまだこんなに……",
 			typewriter = {
@@ -143,17 +143,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -210,10 +210,10 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 303142,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……邪魔したようだな？",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 303142,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――入る前に、警報システムを落としておいたからな",
 			typewriter = {
 				speed = 0.05,
@@ -294,27 +294,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "張り詰めていた糸が一気に切れたのか、彼女は力が抜けたようにこちらの胸元へ崩れ落ちた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,10 +325,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、ありがとうございます……指揮官が来てくれてなかったら、今回こそ詰んでいました……",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……今回の赤外線は密度が高すぎて……前のを避けられたかと思ったら、後ろから迫ってきて…気づけばもう身動きが取れなくなって……",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "――ただでさえ警戒されるのに、どうして予告状なんか出して、難しくしてるんだ？",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それが任務の強制条件なのでそうするしかなくて…",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "って、そういえば……指揮官って指名手配されてますよね！？",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官を捕まえろという任務条件ですけど……！で、でも……今捕まっちゃってるのは鳥海のほうです……",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "――任務条件……？つまり、鳥海はシステムから配役を剥奪されて、ワンダラーになったわけではない…？",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ワンダラー？",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "――もしかして鳥海の配役が消えたのは……怪盗としての任務を一つも達成できてないせいか",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ……し、指揮官に見抜かれちゃいました……情けないです……",
 			typewriter = {
 				speed = 0.05,
@@ -499,8 +499,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			important = true,
@@ -514,18 +514,18 @@ return {
 					flag = 1,
 					content = "鳥海を仲間に誘う",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 3,
 						flagValue = 1,
-						flagIndex = 3
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "仲間に誘わない",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 3,
 						flagValue = 0,
-						flagIndex = 3
+						flagID = 1
 					}
 				}
 			}
@@ -534,10 +534,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――身分を変えてみないか？失敗続きの怪盗なんかやめて、一緒にワンダラーになるとか",
 			typewriter = {
 				speed = 0.05,
@@ -575,13 +575,13 @@ return {
 			}
 		},
 		{
-			actor = 303142,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 303142,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ……な、なら指揮官についていきます！一生懸命任務を遂行してみせますからっ！",
 			typewriter = {
 				speed = 0.05,
@@ -589,8 +589,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -604,10 +604,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――観客が思ったより早く来たようだ",
 			typewriter = {
 				speed = 0.05,
@@ -663,10 +663,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（これ以上、無関係な者を巻き込むわけにはいかない）",
 			typewriter = {
 				speed = 0.05,
@@ -677,10 +677,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――鳥海の配役に異常がなくてよかった。警備が来ていない今のうちにここを立ち去ろう",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			optionFlag = 2,

@@ -269,10 +269,10 @@ local var_0_1 = {
 		local var_42_2 = 0.1
 		local var_42_3 = 5
 		local var_42_4 = {
-			ice = 1,
+			rush = 20,
 			flash = 30,
 			item = 0,
-			rush = 20
+			ice = 1
 		}
 
 		function var_42_0.CheckSkill(arg_44_0, arg_44_1)
@@ -292,10 +292,10 @@ local var_0_1 = {
 
 			arg_46_0.level = arg_46_1.level
 			arg_46_0.skillCDs = {
-				ice = 0,
+				rush = 0,
 				flash = 0,
 				item = 0,
-				rush = 0
+				ice = 0
 			}
 			arg_46_0.itemType = arg_46_1.itemType
 			arg_46_0.speed = 4.5

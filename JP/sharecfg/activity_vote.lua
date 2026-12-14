@@ -19,20 +19,20 @@ pg.base.activity_vote = {}
 
 ;(function()
 	pg.base.activity_vote[40] = {
-		same_rank_by_id = 0,
 		name = "予選",
 		ticket_period = 480,
 		type = 1,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "予選では240までの順位の艦船が【グループ戦】に進出します",
-		help_text = "",
 		sub_type = 0,
 		ticket_id_period = 65756,
-		next_round_number = 240,
-		id = 40,
+		same_rank_by_id = 0,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 240,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 40,
 		time_vote = {
 			{
 				{
@@ -1134,20 +1134,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[41] = {
-		same_rank_by_id = 20,
 		name = "グループA",
 		ticket_period = 200,
 		type = 3,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "1～5位は【決勝戦】に進出、6～15位は【決勝復活戦】に進出",
-		help_text = "",
 		sub_type = 0,
 		ticket_id_period = 65756,
-		next_round_number = 5,
-		id = 41,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 5,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 41,
 		time_vote = {
 			{
 				{
@@ -1383,20 +1383,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[42] = {
-		same_rank_by_id = 20,
 		name = "グループB",
 		ticket_period = 200,
 		type = 3,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "1～5位は【決勝戦】に進出、6～15位は【決勝復活戦】に進出",
-		help_text = "",
 		sub_type = 0,
 		ticket_id_period = 65756,
-		next_round_number = 5,
-		id = 42,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 5,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 42,
 		time_vote = {
 			{
 				{
@@ -1632,20 +1632,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[43] = {
-		same_rank_by_id = 20,
 		name = "グループC",
 		ticket_period = 200,
 		type = 3,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "1～5位は【決勝戦】に進出、6～15位は【決勝復活戦】に進出",
-		help_text = "",
 		sub_type = 0,
 		ticket_id_period = 65756,
-		next_round_number = 5,
-		id = 43,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 5,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 43,
 		time_vote = {
 			{
 				{
@@ -1881,20 +1881,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[44] = {
-		same_rank_by_id = 20,
 		name = "グループD",
 		ticket_period = 200,
 		type = 3,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "1～5位は【決勝戦】に進出、6～15位は【決勝復活戦】に進出",
-		help_text = "",
 		sub_type = 0,
 		ticket_id_period = 65756,
-		next_round_number = 5,
-		id = 44,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 5,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 44,
 		time_vote = {
 			{
 				{
@@ -2130,20 +2130,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[45] = {
-		same_rank_by_id = 20,
 		name = "決勝復活戦",
 		ticket_period = 160,
 		type = 4,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "1～15位は【決勝戦】に進出",
-		help_text = "",
 		sub_type = 0,
 		ticket_id_period = 65756,
-		next_round_number = 15,
-		id = 45,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 15,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 45,
 		time_vote = {
 			{
 				{
@@ -2374,20 +2374,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[46] = {
-		same_rank_by_id = 20,
 		name = "決勝戦",
 		ticket_period = 280,
 		type = 5,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "【グループ戦】から20名、【決勝復活戦】から15名が参加！",
-		help_text = "",
 		sub_type = 0,
 		ticket_id_period = 65756,
-		next_round_number = 0,
-		id = 46,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 0,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 46,
 		time_vote = {
 			{
 				{
@@ -2637,20 +2637,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[47] = {
-		same_rank_by_id = 20,
 		name = "特別投票Ⅰ",
 		ticket_period = 0,
 		type = 7,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "",
-		help_text = "",
 		sub_type = 1,
 		ticket_id_period = 65756,
-		next_round_number = 0,
-		id = 47,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 0,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 47,
 		time_vote = {
 			{
 				{
@@ -2748,20 +2748,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[48] = {
-		same_rank_by_id = 20,
 		name = "特別投票Ⅱ",
 		ticket_period = 0,
 		type = 7,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "",
-		help_text = "",
 		sub_type = 2,
 		ticket_id_period = 65756,
-		next_round_number = 0,
-		id = 48,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 0,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 48,
 		time_vote = {
 			{
 				{
@@ -2897,20 +2897,20 @@ pg.base.activity_vote = {}
 		}
 	}
 	pg.base.activity_vote[49] = {
-		same_rank_by_id = 20,
 		name = "特別投票Ⅲ",
 		ticket_period = 0,
 		type = 7,
-		is_in_game = 1,
-		banner = 0,
-		activity_bg = 0,
 		desc = "",
-		help_text = "",
 		sub_type = 3,
 		ticket_id_period = 65756,
-		next_round_number = 0,
-		id = 49,
+		same_rank_by_id = 20,
+		is_in_game = 1,
 		is_on_web = 0,
+		next_round_number = 0,
+		activity_bg = 0,
+		help_text = "",
+		banner = 0,
+		id = 49,
 		time_vote = {
 			{
 				{

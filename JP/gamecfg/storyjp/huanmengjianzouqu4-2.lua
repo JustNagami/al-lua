@@ -6,8 +6,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
 			dir = 1,
+			bgName = "bg_story_shengmixieer_1",
 			bgm = "battle-maid",
 			actor = 202270,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら、ごきげんよう、ロイヤルメイド隊。モンサンミッシェル海域へようこそ",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "モンサンミッシェルの聖堂施設のことはこちらでも度々伺っております。こうして直接見ると、噂通り本当に壮麗ですね…！",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ、そうですね！ごめんなさい、ダイドーちゃん",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ではアイリス艦隊の皆さま、演習を始めましょう",
 			typewriter = {
 				speed = 0.05,

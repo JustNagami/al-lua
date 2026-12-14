@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "午後の執務室は、コーヒーとインクの香りで仕事の気配が色濃く充満していた。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-10",
+			say = "午後の執務室は、コーヒーとインクの香りで仕事の気配が色濃く充満していた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "急ぎの仕事を片付けてから、アンケートを確認していると、ザラからの回答が目に入った。",
@@ -50,18 +50,18 @@ return {
 			portrait = 603020,
 			side = 2,
 			actorName = "ザラ",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "眩しい日差し、白い砂浜、心地よい潮風……心が洗われるバカンス地として申し分ないけど……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -72,10 +72,10 @@ return {
 			portrait = 603020,
 			side = 2,
 			actorName = "ザラ",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "完璧な休日に仕上げるにはまだ「肝心なもの」が足りないと思わない？",
 			typewriter = {
 				speed = 0.05,
@@ -85,11 +85,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 603020,
-			actorName = "ザラ",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "ザラ",
 			hidePaintObj = true,
 			say = "つまり美酒よ。芳醇なワインは、バカンスに欠かせないソウルメイトみたいなものだわ",
 			typewriter = {
@@ -100,11 +100,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 603020,
-			actorName = "ザラ",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "ザラ",
 			hidePaintObj = true,
 			say = "夕焼けに染まる海を眺めながら、貴方と二人でグラスを傾け、心地よいほろ酔いに身を任せることができたら……きっとこれ以上なくロマンチックなひとときになるわ",
 			typewriter = {
@@ -116,10 +116,10 @@ return {
 			portrait = 603020,
 			side = 2,
 			actorName = "ザラ",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは個人への要望ではなく、あくまでバカンスの雰囲気を彩るための提案よ？",
 			typewriter = {
 				speed = 0.05,
@@ -130,18 +130,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ザラは相変わらずムードを大切にするな……酒についてもメモしておこう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -177,9 +177,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 601090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -189,17 +189,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -307,14 +307,14 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指揮官！ただい――！",
 			fontsize = 60,
+			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指揮官！ただい――！",
 			dialogShake = {
 				speed = 0.08,
 				x = 15,
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "言い終わるより早く、Z52は机の上にあったコーヒーを手に取ると、一気に飲み干して一息ついた。",
@@ -336,10 +336,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁー生き返った！……でもこれじゃ全然お腹の足しにならないよ！",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官！お腹すいた！すっごく腹ペコだよ！ごはんを食べに行こ？今すぐ行こ？",
 			typewriter = {
 				speed = 0.05,
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Z52は問答無用でぐいとこっちの手首を掴むと、何やらぶつぶつと唱え始めた。",

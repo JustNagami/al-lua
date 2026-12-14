@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_wuaihuilang_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_wuaihuilang_cg2",
 			say = "星空と海面が逆さになった夢の世界にたどり着いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "青い髪の少女がまっすぐこっちを見つめていた。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "少女の目がまた虚ろになっていく。顔を上げようとしているのを懸命に抑え込んでいるように見えた。",
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -443,8 +443,8 @@ return {
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
-			actorName = "メルクーリィ",
 			nameColor = "#FEF15E",
+			actorName = "メルクーリィ",
 			hidePaintObj = true,
 			say = "星空の倒影の中に……往きし日の答えを、求めてはなりません……",
 			typewriter = {
@@ -453,8 +453,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "それきり少女は口を閉ざし、ただ黙って天高く懸かる海を見上げていた。",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "少女は何も答えなかった。そして足元の星空の奥から震動がふたたび響いてきた。",
@@ -532,22 +532,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_594",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -582,27 +582,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_594",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_594",
 			say = "世界はまた震えながら崩れていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "虚無をさまよう細長い大蛇が、前と同じようにメルクーリィを呑み込み、そのままこっちへ真っ直ぐ襲いかかってきた。",
@@ -659,13 +659,13 @@ return {
 			}
 		},
 		{
-			actor = 900563,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 900563,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "……指揮官……おいしい？",
 			typewriter = {
 				speed = 0.05,
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "巨大な口が閉じ、世界は完全に虚無へと帰した――",

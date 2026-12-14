@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026莫斯科活动 EX 困难 空袭清除标记",
 	init_effect = "",
+	name = "2026莫斯科活动 EX 困难 空袭清除标记",
+	time = 0,
 	stack = 1,
 	id = 201714,
 	picture = "",

@@ -1,8 +1,8 @@
 local var_0_0 = class("IslandSettingsConst")
 
 var_0_0.ISLAND_JOY_STICK_DEFAULT_PREFERENCE = {
-	x = 248,
 	scale = 1,
+	x = 248,
 	y = 213
 }
 var_0_0.op_btn = 1
@@ -15,23 +15,23 @@ var_0_0.settingRectSize = {
 }
 var_0_0.OPERATION_DEFAULT_PREFERENCE = {}
 var_0_0.OPERATION_DEFAULT_PREFERENCE[var_0_0.op_btn] = {
-	x = -300,
 	scale = 1,
+	x = -300,
 	y = 250
 }
 var_0_0.OPERATION_DEFAULT_PREFERENCE[var_0_0.jump] = {
-	x = -120,
 	scale = 1,
+	x = -120,
 	y = 120
 }
 var_0_0.OPERATION_DEFAULT_PREFERENCE[var_0_0.scope] = {
-	x = -120,
 	scale = 1,
+	x = -120,
 	y = 335
 }
 var_0_0.OPERATION_DEFAULT_PREFERENCE[var_0_0.seed] = {
-	x = -465,
 	scale = 1,
+	x = -465,
 	y = 110
 }
 var_0_0.ISLAND_KEY_JOYSTICK_ANCHORX = "island_joystick_anchorX"

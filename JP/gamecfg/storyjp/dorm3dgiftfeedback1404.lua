@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1404",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1404",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 49905,
-			say = "あら、私の好みをよくわかってるじゃない",
 			voice = "event:/dorm/drom3d_aegir_gift1_voice1/drom3d_aegir_gift1_voice1",
+			actorName = 49905,
+			nameColor = "#FFFFFF",
+			say = "あら、私の好みをよくわかってるじゃない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 49905,
-			say = "これほど凝ったものをもらったからには、今日はこれで思う存分飲み交わしましょ♪",
 			voice = "event:/dorm/drom3d_aegir_gift1_voice2/drom3d_aegir_gift1_voice2",
+			actorName = 49905,
+			nameColor = "#FFFFFF",
+			say = "これほど凝ったものをもらったからには、今日はこれで思う存分飲み交わしましょ♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

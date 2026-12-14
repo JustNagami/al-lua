@@ -160,8 +160,8 @@ return {
 			}
 		}
 	},
-	id = 201167,
-	name = "2024tolove联动 剧情战2 我方单位召唤",
 	cd = 0,
-	painting = 0
+	name = "2024tolove联动 剧情战2 我方单位召唤",
+	painting = 0,
+	id = 201167
 }

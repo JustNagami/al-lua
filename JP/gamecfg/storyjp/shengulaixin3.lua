@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_308",
 			bgm = "theme-room-rosy",
+			hideRecordIco = true,
 			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "清潔な病室の中、看護師のフランクリンがベッドの前に立ち、その視線を手元のカルテからこちらに移した。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -53,70 +53,70 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "すぐには答えず、彼女をじっくり観察した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "普段通り余裕の笑みだが、よく見れば肌にうっすらと汗が浮かんでいる。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "（カチャ）",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "その時、病室のドアが勝手に閉まり、鍵までかかってしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "今までの経験だと、しばらくこの扉は開けられない。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -207,14 +207,14 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "微笑みがじわりと熱を帯びるようになっていき、瞳に抑えきれない渇望の色が滲んでいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,14 +248,14 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "包み隠すことなく情熱的な視線を浴びせてくるフランクリンだが、頬の赤みがますます目立つようになっていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -276,28 +276,28 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "フランクリンは襟元をぱたぱたと扇ぎ、汗を拭う仕草を見せた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "焦っちゃダメ♡…まだ焦っちゃだめよ♡",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,56 +318,56 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "フランクリンは医療箱を持って目の前にしゃがみ込むと、膝に体を預けてきた。布越しに彼女のほのかな体温が伝わってくる。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "彼女はこちらの手を取り、手際よく怪我の手当てを始めた。テキパキした動きだが、痛みを覚えるほど力が入っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "痛みに耐えきれず、思わず指先がこわばってしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "そのわずかな反応をフランクリンは見逃すはずもなく、すっと力加減を緩めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -401,14 +401,14 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "上目遣いで見上げてきた彼女の目には、得体の知れない輝きが宿っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -431,9 +431,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_308",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_308",
 			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "はい、これで…よし！",
@@ -442,17 +442,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -464,10 +464,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ありがとう",
 			typewriter = {
 				speed = 0.05,
@@ -503,28 +503,28 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "フランクリンは両手でこちらの手を握って立ち上がらせると、ぐっと一歩踏み込んで抱きしめてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "火照った肌が密着してきて、彼女の香りがふんわりとする髪が頬をさすった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -545,28 +545,28 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "視界が一瞬で反転し、気づいたときにはフランクリンにベッドに押し倒されていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "汗の湿っぽさがさっきよりも増して――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 307161,
-			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = "main3",
-			nameColor = "#A9F548FF",
-			say = "主様……お茶が冷めてしまいましたわ。淹れ直させてくださいませ",
+			side = 2,
 			bgm = "sk-az-pv2",
+			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
+			say = "主様……お茶が冷めてしまいましたわ。淹れ直させてくださいませ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "設定では、自分が宝物を安全に保管するために、天守閣の中に密室付きの茶室を作ったことになっている。",
 			typewriter = {
@@ -86,17 +86,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "ところが、茶室の修復が完了した当日、宝物を確認しに行ったところ、そこで待ち伏せしていた白鳳に襲われた。",
 			typewriter = {
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "そして無事に白鳳を捕らえたはずが、今の状況に……",
 			typewriter = {
@@ -127,26 +127,26 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = "expedition",
-			nameColor = "#A9F548FF",
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "主様、お分かりでしょうか……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_190",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――……記憶が間違っていなければ、既に白鳳を解放する文書に署名したはずだが",
 			typewriter = {
@@ -462,10 +462,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "頭もフラフラしてきました……もう座っていられません……",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "白鳳が再び傷つくのを見たくないのですね",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "そういうことでしたら、どうか白鳳の拠り所になってくださいませ♪",
 			typewriter = {
 				speed = 0.05,

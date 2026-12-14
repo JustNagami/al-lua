@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_494",
+			bgm = "story-worldα-grief",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ヘレナとともにアンジュについて行き、指揮センターを後にした。",
-			bgm = "story-worldα-grief",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "道中、靄は全く現れず、視界に入るものはすべてはっきりとしていた。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "そのせいで、各所をスムーズに通過できる力も失われてしまったようだ。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "幸い、アンジュがいるおかげで、問題なく進むことができた。",
@@ -73,27 +73,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "いくつものゲートを通過し、カプセル型エレベーターでさらに地下深くへ潜った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "エレベーターの扉が開いた瞬間、広大な地下運河が目に入った。そこにはアンチエックスの輸送船があった。",
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "船に乗り込むと、装甲扉がゆっくりと閉まった。",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "エンジンと波の音に包まれながら、ようやく一息つけた。",
@@ -134,9 +134,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_170",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アンジュは輸送船を自動操縦モードにし、コーヒーを片手に地下水路の地図に見入っている。",
 			typewriter = {
@@ -148,17 +148,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -169,9 +169,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（これは情報を得る絶好のチャンスだ。聞いてみよう……）",
 			typewriter = {
 				speed = 0.05,
@@ -185,29 +185,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正確には、終末バンカーは全部で6つある",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -345,12 +345,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういえば……スティーブンJrの艦隊は箱舟に向かう途中で妨害を受けて、進路を変えたみたい。詳しい状況は分からないけどね",
 			typewriter = {
 				speed = 0.05,
@@ -364,29 +364,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「審判者計画」はオースタの発案だけど、今や彼だけの計画とは言えないの",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -433,12 +433,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうしないと、人類文明はここで止まり、二度と新しい未来は訪れない。",
 			typewriter = {
 				speed = 0.05,
@@ -452,29 +452,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「極光都市」か。懐かしい名前ね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -560,12 +560,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "各地の艦船やアンチエックス巡回部隊も続々とそこへ集結している",
 			typewriter = {
 				speed = 0.05,
@@ -579,29 +579,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最終撤退作戦……それが「寂滅審判」よ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -843,12 +843,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だって、あんたは本当に脱出できたんだから！",
 			typewriter = {
 				speed = 0.05,
@@ -1121,8 +1121,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "アナウンス",
+			side = 2,
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

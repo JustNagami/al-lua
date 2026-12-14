@@ -10,19 +10,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――……また、いつもと同じ一日だ",
 			bgm = "story-magicalnight-pv",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――……また、いつもと同じ一日だ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -85,26 +85,26 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 699010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょっと、{playername}！何ぼーっとしてるの！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "聞き慣れた声が背後から飛んできた。",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "振り返ると、マルコ・ポーロが手を振りながらこちらへ歩いてくるのが見えた。その後ろに他の仲間もいる。",
@@ -150,10 +150,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やったぁ！やっとおなかいっぱい食べられるね！",
 			typewriter = {
 				speed = 0.05,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "一行は通りを歩き、馴染みのレストランの前にたどり着いた。",
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "レストランのドアを開けると、エプロン姿でカウンターに立っているラントレピードが嬉しそうに手を振った。",
@@ -199,10 +199,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わぁ、いらっしゃいませ指揮官！来てくれたんですねー！さあさあ、中へどうぞー♪",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お席はちゃんと取ってありますよー！今日は私のおごりだから、食べたいものがあったら遠慮なく言ってください♪",
 			typewriter = {
 				speed = 0.05,
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "そうしているうちに、入口の外からまた足音が響いてきた。",
@@ -238,10 +238,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あらぁ～、ちょうどいいタイミングみたいだね！",
 			typewriter = {
 				speed = 0.05,
@@ -252,10 +252,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ、下でラファエロにばったり会ったから一緒に来ちゃった♪",
 			typewriter = {
 				speed = 0.05,
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "みんなでテーブルを囲み、料理をたくさん注文した。",
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "仕事での面白い話に花を咲かせる者もいれば、のんびりぼんやりしている者や、テーブルの下でこっそりと手を握ってくる者もいた。",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "店内の温かくて明るい灯りをよそに、窓の外の街の夜景を見た。",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "日々は続いていく。今度はみんながその中にいる。",
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "――幸せは、永遠に続いていく。",
@@ -320,28 +320,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_665",
 			actor = 818010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでは、今回の物語の作者――フランドルに拍手を♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -391,10 +391,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900401,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お話を書こうと思い立った時……多くの方にこの物語を読んでいただきたい……と思いまして……",
 			typewriter = {
 				speed = 0.05,
@@ -405,10 +405,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900401,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですが、フランドルの想像力は少し物足りない・作風は合っていないと言われてしまうのではないかと、少し不安でした……",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900401,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "公演が無事に幕を閉じられたのは、皆様のおかげです…！改めまして、本当にありがとうございました",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 818010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "区別がつかない？それだけ没頭してくれたってことよね♪私もとっても楽しかったわ、ふふふふ♪",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私もすっごく楽しかったですよー♪最後にアルディちゃんを呼び出して騎士の像をなんとかするなんて、すごい発想力でしたねー",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ♪アルディがたーっぷりお願いして追加してもらった見せ場なのよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -524,12 +524,12 @@ return {
 			}
 		},
 		{
-			actor = 900401,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900401,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これで……フランドル、ようやく自信を持って艦チャットに投稿できます……！",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしたちもいい知らせを待ってるからね♪",
 			typewriter = {
 				speed = 0.05,
@@ -587,12 +587,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 801713,
 				target = "TargetSelf",
-				time = 10,
-				skill_id = 801713
+				time = 10
 			}
 		}
 	},
@@ -25,12 +25,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801714,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801714,
+	color = "blue",
 	icon = 801710,
 	last_effect = ""
 }

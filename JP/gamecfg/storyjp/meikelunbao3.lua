@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "古城・大広間",
+			bgName = "star_level_bg_177",
 			bgm = "story-ghostnight-fascinsting",
+			say = "古城・大広間",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "最後の森を抜けると、古城の輪郭が夜霧の中から浮かび上がった。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "中は広々としていた。メークレンブルクは慣れた足取りで、高い丸天井のホールに案内してくれた。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "崩れかけた丸天井の中央に大きな裂け目があり、天窓のような隙間から星の光がホールに降り注いでいる。",
@@ -98,10 +98,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ見るだけじゃないわ",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "メークレンブルクはこちらの手を引いて大広間の中央まで連れて行くと、背中合わせの姿勢をとった。",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "彼女は手を掲げ、夜空を指さした。",
@@ -173,10 +173,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして隣を見るがいいわ――深い青を帯びた星……あれは「永夜の魔王星」。魔王の運命の星よ",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ、私の運命の魔王よ。今こそ私と一緒に二つの星の軌跡を繋ごう！",
 			typewriter = {
 				speed = 0.05,
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "メークレンブルクは何かの言葉を口ずさんだ。やがて夜空の二つの星が、ゆっくりと近づいているかのように見えた。",
@@ -225,10 +225,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ――赤星と魔王星の軌跡が、この瞬間、この場所で一つとなった！",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この世でたった一つの「契約星軌」よ！",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "メークレンブルクはこちらに振り向いて、両手を握ってきた。",
@@ -264,10 +264,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この瞬間から、私たちの運命はあの星たちのように――寄り添い合い、果てなき夜空で同じ航路を共にするの！",
 			typewriter = {
 				speed = 0.05,
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "じっとこちらを見つめて離さないオッドアイの瞳に、熱い期待が満ちている。",
@@ -289,10 +289,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔王、どう？",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さっき……星々の共鳴が奏でる運命の旋律を感じた？",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ええと…赤と深い青で……メークレンブルクの瞳の色みたいに思ったよ",
 			typewriter = {
 				speed = 0.05,
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -383,10 +383,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――なんだか……目に見えない絆で結ばれたような感じだ。不思議だ",
 			typewriter = {
 				speed = 0.05,
@@ -409,8 +409,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -452,10 +452,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "心に刻まれた、か……",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔女の力がそう導いてるからね！",
 			typewriter = {
 				speed = 0.05,
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "火星と金星のことは口にせず、あえてノリに合わせた。",
@@ -582,10 +582,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔王よ――運命の魔女にしっかりついてきて！",
 			typewriter = {
 				speed = 0.05,

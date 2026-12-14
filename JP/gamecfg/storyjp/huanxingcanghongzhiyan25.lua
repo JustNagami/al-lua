@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -20,20 +20,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
-			say = "テスターの「主機」によって再現され、天城たちのいた時空と接続されたもう一つの世界サンプル。",
 			bgm = "story-amagi-up",
+			say = "テスターの「主機」によって再現され、天城たちのいた時空と接続されたもう一つの世界サンプル。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "途切れた川、乱雑な道、不釣り合いな岩山――まるで無秩序に組み合わされたような、荒れ果てた風景。",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "草木が生い茂り、建物が整然と並ぶ島もあるが、わずか数個に過ぎない。",
@@ -82,10 +82,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（この世界サンプルは不完全で、ほとんどのエリアは「ナラク」とそう変わりないから、電探なんて役に立たないわ）",
@@ -111,10 +111,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（あなたに言わせてあげてるんだから、むしろ感謝しなさい）",
@@ -140,11 +140,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
+			portraitNoise = true,
 			dir = 1,
+			hidePainting = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（早くしなさい。オブザーバー）",
@@ -157,10 +157,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（はいはい。あら、テスターの「主機」のリソースで短時間でここまでやるなんて大したものね）",
@@ -173,10 +173,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（まあ、このオブザーバーにとっては造作もないことだけど…）",
@@ -189,10 +189,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "周りから様々な想いを感じ申す……",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天城、調子は如何……？",
 			typewriter = {
 				speed = 0.05,
@@ -253,25 +253,25 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			bgName = "bg_endingsong_5",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あくまで推測だけど、この子たちの艤装は「彼女たちが持つべき艤装ではない」…そうよね？",
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -331,10 +331,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_endingsong_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それに楽章はまだ終わっていないわ。赤城",
 			typewriter = {
 				speed = 0.05,
@@ -355,29 +355,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "思い出した…！大丈夫！天城さん！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -430,12 +430,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それなら私も持ってるよ！天城さん、見てみる？",
 			typewriter = {
 				speed = 0.05,
@@ -461,12 +461,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへへ…天城さん、慣れていないうちは偵察と戦闘は私たちに任せて！",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ご安心ください！必ず指揮官を守り、赤城先輩を救い出してみせます！",
 			typewriter = {
 				speed = 0.05,

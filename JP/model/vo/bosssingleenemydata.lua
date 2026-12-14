@@ -4,11 +4,11 @@ var_0_0.ACTIVIRY_TYPE = {
 	OTHERWORLD = 1
 }
 var_0_0.TYPE = {
-	HARD = 3,
+	EX = 5,
 	SP = 4,
 	EAST = 1,
 	NORMAL = 2,
-	EX = 5
+	HARD = 3
 }
 
 function var_0_0.bindConfigTable(arg_1_0)

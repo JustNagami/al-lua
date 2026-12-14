@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"徒花咲かす彼岸\n\n<size=45>一 御狐の出航</size>",
@@ -14,8 +14,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			bgm = "story-richang-light",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_0",
 			hidePaintObj = true,
 			say = "時は「虚像幻境」が出現する前――長門たちがソロモン基地に向かう前まで遡る。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_0",
 			hidePaintObj = true,
 			say = "三笠の屋敷の前では、御狐の出航に伴う荷物の輸送がせっせと行われている。",
@@ -86,10 +86,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_unnamearea_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！武蔵さまが遣わしたフネはもう到着していて、埠頭に停泊中です！",
 			typewriter = {
 				speed = 0.05,
@@ -190,27 +190,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_190",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_190",
 			say = "三笠の屋敷・長門の部屋",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -218,12 +218,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
-			say = "（トントン）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "（トントン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "瑞鶴か？入れ",
 			typewriter = {
 				speed = 0.05,
@@ -261,28 +261,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_190",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "出航の直前にそんなに急いで会いに来るとは、もしや準備で何かトラブルでもあったのか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -358,10 +358,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "余も変だと思っておる。されど三笠大先輩に聞いても、「急ぎソロモン基地の異常現象を調べてほしい」としか言われぬのだ",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やはり…重桜本島で余も知らぬ大事（おおごと）が起きる、と考えるほか……",
 			typewriter = {
 				speed = 0.05,
@@ -448,12 +448,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！ですから長門さま、私に留守を任せていただけないでしょうか！",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……むぅ",
 			typewriter = {
 				speed = 0.05,
@@ -535,10 +535,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……そうか。ならばお主に一つお使いを頼もう",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陸奥が最近体調を崩しておる。出航の前に、余に代わって見舞いに行ってくれ",
 			typewriter = {
 				speed = 0.05,
@@ -615,10 +615,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう良い。すぐ出立せよ",
 			typewriter = {
 				speed = 0.05,
@@ -626,12 +626,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ははっ！必ずやご期待にお応えします！",
 			typewriter = {
 				speed = 0.05,
@@ -644,29 +644,29 @@ return {
 			}
 		},
 		{
-			actor = 305050,
-			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「木静かならんと欲すれど、風止まず」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -677,10 +677,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三笠大先輩。余はもう出航する",
 			typewriter = {
 				speed = 0.05,
@@ -691,10 +691,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くれぐれも……あの様なことをせぬように……",
 			typewriter = {
 				speed = 0.05,
@@ -702,23 +702,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -740,9 +740,9 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			mode = 1,
 			stopbgm = true,
+			blackbg = true,
 			effects = {
 				{
 					active = true,

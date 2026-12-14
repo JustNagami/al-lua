@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "theme-amagi-cv",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港・執務室",
-			bgm = "theme-amagi-cv",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "優しい朝日の中で目覚めると、大きく伸びをしてからまだぼんやりとしている目を軽くこすった。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "夢の遊園地での出来事がまだ鮮明で、細部の一つ一つまでもはっきりと覚えている。",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "早速、明石との通信を繋げた――",
@@ -132,10 +132,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃ？新しいアイデア？",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "むふふ～。指揮官がそう言ってくれるなら十分にゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "通信を切り、机の上の白紙と筆記道具を手に取る。そして夢で見た遊園地を再現しようと思ったその時――",
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "執務室の外からそっとコンコン、と軽いノックの音が聞こえた。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "ドアが開き、優しい挨拶とともに見慣れた仲間の姿が執務室の中に入ってきた。",
@@ -244,10 +244,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様、おはようございます",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ…もう決まったようですね",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様が天城に相談してくださるなんて光栄ですね",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですが、この件に関しては助っ人を呼んでおきました",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ。施設、遊具を設計するにあたり、詳しい資料も必要かと思います",
 			typewriter = {
 				speed = 0.05,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "しばらくして、厚い書類の束を手に赤城と加賀も執務室にやってきた。",
@@ -422,8 +422,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "しばらくの間、執務室にはページをめくる音だけが響いていた。",
@@ -436,10 +436,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ずっと資料を見つめ続けては目に良くありませんね。指揮官様、少し休んではいかがでしょう。皆のお茶とお菓子を用意してきます",
 			typewriter = {
 				speed = 0.05,
@@ -549,8 +549,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "三人で夢について話していると、天城がどこかのんびりとした足取りでお菓子と急須の乗ったトレイを持ってきた。",
@@ -560,8 +560,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "お菓子をテーブルに置くと、どこからともなく茶碗を取り出し、急須で皆の分を丁寧に注いだ。",
@@ -574,10 +574,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何を話していましたの？",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私ですか？そうですね…私も、とても素敵な夢を見ましたよ",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ。ただ、どんな内容かはもうさっぱり忘れたみたい…",
 			typewriter = {
 				speed = 0.05,
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "天城はにっこりと微笑んで、熱いお茶の入った茶碗をこちらの手元に差し出すと、耳元でそっと囁いた――",
@@ -691,10 +691,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "皆、素敵な「思い出」ができたようですね",
 			typewriter = {
 				speed = 0.05,
@@ -714,8 +714,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "目が合い、お互い微笑み合った。",
@@ -738,8 +738,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "加賀の少し呆れた声が響いた。",
@@ -764,10 +764,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、指揮官様の仰る通りです",
 			typewriter = {
 				speed = 0.05,
@@ -778,10 +778,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "知ってはいけない「秘密」ですもの――",
 			typewriter = {
 				speed = 0.05,

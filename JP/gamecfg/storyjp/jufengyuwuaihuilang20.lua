@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-ganjisawai",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "bg_wuaihuilang_1",
+			side = 2,
 			factiontag = "女神教会",
 			dir = 1,
 			actor = 9600070,
@@ -41,9 +41,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "ガンズウェイは得意げに言った後、横にいる悲憤なロイヤル・フォーチュンに気づいた。",
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "ガンズウェイが水面へ目をやると、船材骸骨獣の残骸がわずかに漂っているだけだった。",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "ガンズウェイは表情の作りまで一切隙がなく、とても嘘を付いているようには見えなかった。",
@@ -504,27 +504,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_wuaihuilang_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_wuaihuilang_1",
 			say = "しばらくして、さらに多くの女神教会の軍勢と共にパールが星沈む淵に到着した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -562,11 +562,11 @@ return {
 			}
 		},
 		{
-			actor = 9600140,
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "よろしければ、私たち女神教会と協力して、一日も早くこの危機を終わらせませんか？",
@@ -636,29 +636,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
-			hidePaintObj = true,
-			shakeTime = 2,
-			say = "――――",
 			soundeffect = "event:/ui/noice",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "耳をつんざく音が突如鳴り響き、一行の会話を打ち切った。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "三度目の警告――その意味は言うまでもなかった。",
@@ -718,8 +718,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -743,8 +743,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "ガンズウェイは水平線の彼方にかすかに見える小島へ目を向けた。",
@@ -769,12 +769,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "待って、おかしいわ……まさか！",
 			typewriter = {
@@ -783,10 +783,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
+			side = 2,
 			say = "ガンズウェイのフネから金色の衝撃波が迸ると、遠方の空間が鏡のように砕け散った。",
 			typewriter = {
 				speed = 0.05,
@@ -800,28 +800,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "天文台のある霧海の絶島がその奇怪な全貌をあらわにした。",
-			bgm = "theme-fogsea",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

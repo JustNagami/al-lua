@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 2000
+				number = 2000,
+				attr = "airPower"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 2000
+				number = 2000,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "aircraftBooster",
-				number = 5
+				number = 5,
+				attr = "aircraftBooster"
 			}
 		}
 	},
@@ -46,8 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2000
+					number = 2000,
+					attr = "airPower"
 				}
 			},
 			{
@@ -56,8 +56,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2000
+					number = 2000,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -66,42 +66,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "airPower",
-					number = 2110
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "antiAirPower",
-					number = 2110
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -114,8 +80,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2220
+					number = 2110,
+					attr = "airPower"
 				}
 			},
 			{
@@ -124,8 +90,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2220
+					number = 2110,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -134,8 +100,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -148,8 +114,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2330
+					number = 2220,
+					attr = "airPower"
 				}
 			},
 			{
@@ -158,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2330
+					number = 2220,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -168,8 +134,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -182,8 +148,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2440
+					number = 2330,
+					attr = "airPower"
 				}
 			},
 			{
@@ -192,8 +158,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2440
+					number = 2330,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -202,8 +168,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -216,8 +182,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2550
+					number = 2440,
+					attr = "airPower"
 				}
 			},
 			{
@@ -226,8 +192,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2550
+					number = 2440,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -236,8 +202,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -250,8 +216,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2660
+					number = 2550,
+					attr = "airPower"
 				}
 			},
 			{
@@ -260,8 +226,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2660
+					number = 2550,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -270,8 +236,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -284,8 +250,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2770
+					number = 2660,
+					attr = "airPower"
 				}
 			},
 			{
@@ -294,8 +260,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2770
+					number = 2660,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -304,8 +270,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -318,8 +284,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2880
+					number = 2770,
+					attr = "airPower"
 				}
 			},
 			{
@@ -328,8 +294,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2880
+					number = 2770,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -338,8 +304,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
@@ -352,8 +318,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 3000
+					number = 2880,
+					attr = "airPower"
 				}
 			},
 			{
@@ -362,8 +328,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 3000
+					number = 2880,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -372,15 +338,49 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "aircraftBooster",
-					number = 5
+					number = 5,
+					attr = "aircraftBooster"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "airPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "antiAirPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 5,
+					attr = "aircraftBooster"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

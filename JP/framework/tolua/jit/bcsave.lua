@@ -41,27 +41,27 @@ local function var_0_6(arg_4_0, arg_4_1)
 end
 
 local var_0_7 = {
-	obj = "obj",
+	raw = "raw",
 	c = "c",
 	h = "h",
-	o = "obj",
-	raw = "raw"
+	obj = "obj",
+	o = "obj"
 }
 local var_0_8 = {
-	arm64 = true,
+	x86 = true,
 	arm = true,
 	mips = true,
 	arm64be = true,
 	x64 = true,
-	x86 = true,
+	arm64 = true,
 	ppc = true,
 	mipsel = true
 }
 local var_0_9 = {
-	dragonfly = true,
-	osx = true,
-	openbsd = true,
 	netbsd = true,
+	dragonfly = true,
+	openbsd = true,
+	osx = true,
 	freebsd = true,
 	solaris = true,
 	windows = true,
@@ -211,8 +211,8 @@ local function var_0_17(arg_12_0, arg_12_1, arg_12_2, arg_12_3)
 		var_12_8.emagic = "\x7FELF"
 		var_12_8.eosabi = ({
 			freebsd = 9,
-			openbsd = 12,
 			solaris = 6,
+			openbsd = 12,
 			netbsd = 2
 		})[arg_12_0.os] or 0
 	end
@@ -222,12 +222,12 @@ local function var_0_17(arg_12_0, arg_12_1, arg_12_2, arg_12_3)
 	var_12_8.eversion = 1
 	var_12_8.type = var_12_4(1)
 	var_12_8.machine = var_12_4(({
-		arm64 = 183,
+		x86 = 3,
 		arm = 40,
 		mips = 8,
 		arm64be = 183,
 		x64 = 62,
-		x86 = 3,
+		arm64 = 183,
 		ppc = 20,
 		mipsel = 8
 	})[arg_12_0.arch])
@@ -330,8 +330,8 @@ local function var_0_18(arg_16_0, arg_16_1, arg_16_2, arg_16_3)
 	local var_16_7 = var_16_6.hdr
 
 	var_16_7.arch = var_16_5(({
-		ppc = 498,
 		arm = 448,
+		ppc = 498,
 		mips = 870,
 		mipsel = 870,
 		x64 = 34404,
@@ -554,9 +554,9 @@ local function var_0_23(...)
 	local var_24_1 = 1
 	local var_24_2 = false
 	local var_24_3 = {
-		type = false,
-		strip = true,
 		modname = false,
+		strip = true,
+		type = false,
 		arch = var_0_0.arch,
 		os = string.lower(var_0_0.os)
 	}

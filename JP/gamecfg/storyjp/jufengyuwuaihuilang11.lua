@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
+			bgm = "story-fogsea-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "その後、自分は一旦船室に戻り、先ほど目にした出来事を振り返った。",
-			bgm = "story-fogsea-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "いつの間にかセリミエが自分を追って部屋に入ってきていた。",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "セリミエはまっすぐこちらに歩み寄り腰かけると、いかにも占い師らしい水晶玉を取り出した。",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "瞳が長い前髪で隠されていても、その弾んだ声から、彼女はこちらが星空の倒影から何かを見たと確信し、それが気になって仕方ないらしい。",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "職業柄なのか…いかにもそれらしい振る舞いをしてきた。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "座るときに机の角に足をぶつけたせいで、時折口元が引きつってさえいなければ、もっと完璧だったが。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "じっくり考えた末、何とも言えない情報は伏せ、あの謎めいた影の警告だけを伝えることにした。",
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "セリミエは真剣な面持ちで水晶玉を見つめ始めた。",
@@ -306,27 +306,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv2_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv2_cg2",
 			say = "しばらくして――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -447,30 +447,30 @@ return {
 			}
 		},
 		{
-			bgm = "theme-fogsea",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			shakeTime = 2,
-			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/noice",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -478,8 +478,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "突然響き渡った耳をつんざくような音にめまいを感じた。セリミエも立ち上がろうとしたところだったが、尻餅をついた。",

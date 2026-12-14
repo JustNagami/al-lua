@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-darkplan",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "夢の中、星空と海がふたたび逆さになっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "意識だけが星空の上に留まっている――",
@@ -68,17 +68,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "記録の世界で見かけた少女が今、自分と一緒に星空の中に立ち、頭上の海を見上げていた。",
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "メルクーリィは話題を逸らした。顔はずっと上を向いたままで、こちらに視線を向けることはなかった。",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "見上げれば、海でできた空に、金属を敷き詰めたような光がいくつも瞬いている。",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "メルクーリィ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "足元の星空が震え出す。まるで、今にも開かれようとする帷のように。",
@@ -442,11 +442,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
-			bgName = "star_level_bg_589",
 			factiontag = "ステラポリス",
 			dir = 1,
+			bgName = "star_level_bg_589",
+			actor = 9600170,
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "――「帷」",
@@ -455,17 +455,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -503,11 +503,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "――「逆潮」",
@@ -517,27 +517,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "世界が震えながら崩れていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "メルクーリィが消えた。影を引きずる巨大な蛇が彼女を呑み込むのが見えた。",
@@ -556,13 +556,13 @@ return {
 			}
 		},
 		{
-			actor = 900563,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_589",
+			dir = 1,
+			actor = 900563,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "……星空……おいしい……",
 			typewriter = {
 				speed = 0.05,
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "巨大な口がふたたび閉じ、世界は完全な虚無へと帰した――",
@@ -595,14 +595,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -622,20 +622,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "theme-tempest-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "目を開けると、目の前でロイヤル・フォーチュンがこちらを見つめていた。",
-			bgm = "theme-tempest-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -690,11 +690,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "9時間ちょっと？指揮官がそこまで長く寝るのは珍しいよね",
@@ -704,11 +704,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まだ一人寝てるけど、睡眠時間的にはそれくらいには長いよ",
@@ -732,11 +732,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もちろん、リヤラ・ベイお嬢さんだよ～",
@@ -766,11 +766,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今ならまだ面白い光景が見られるかもよ！",

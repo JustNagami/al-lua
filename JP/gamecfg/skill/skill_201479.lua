@@ -15,29 +15,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -64,29 +64,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -110,10 +110,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 20006,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 20006,
 								setAI = 70278
 							}
 						}
@@ -134,10 +134,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70278
 							}
 						}
@@ -146,8 +146,8 @@ return {
 			}
 		}
 	},
-	id = 201479,
-	name = "2025优米雅联动 剧情战 我方单位召唤",
 	cd = 0,
-	painting = 0
+	name = "2025优米雅联动 剧情战 我方单位召唤",
+	painting = 0,
+	id = 201479
 }

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "theme-tempest-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「偉大なるロイヤル・フォーチュン号」・船長室",
-			bgm = "theme-tempest-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "テンペスタの仲間たちが続々と集まり、船長室が仲間たちの声で騒がしくなった。",
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "アドヴェンチャー・ギャレー、サン・マルチーニョ、ゴールデン・ハインド――以前共に冒険した仲間たちにこれまでの経緯をもう一度説明した。",
@@ -189,11 +189,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ああ。今は「壁雲の守り手」として官軍側に残っている",
@@ -233,11 +233,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "だから監督として私がいるのはおかしいことじゃない",
@@ -247,11 +247,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はいはいはい、官軍のサン・マルチーニョ様にご監督いただき感謝申し上げ――って今から食べる気？！",
@@ -291,11 +291,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…嵐がまだ止んでないし、仲間も揃ってない。だったら……うん！先にご飯にしよう！",
@@ -320,11 +320,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「鹿角」のテンペスタ",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうね～。じゃあこの串をもらっちゃうわぁ～",
@@ -349,11 +349,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今朝捕まえたばかりの……ええと、何なのかはわかんないけどまあまあ美味しいかな？",
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -507,12 +507,12 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "？？？",
 			typewriter = {
 				speed = 0.05,
@@ -522,8 +522,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 9600060,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -642,8 +642,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -652,11 +652,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いや、あまりにも緊張感がないから、ちょっと注意しようと思って…",
@@ -681,11 +681,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「無敵」のテンペスタ",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "その行動も神出鬼没となれば、油断すると痛い目に遭う",
@@ -713,10 +713,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……んぐ。食欲なくなった…",
 			typewriter = {
 				speed = 0.05,
@@ -812,11 +812,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まあ、出発は皆揃ってからだけどね",
@@ -840,11 +840,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ウィダーちゃんは行かないって言ってたから、あとはメアリーだけね",
@@ -975,10 +975,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すぐにでも結果が出るから、だからもうわたしを――",
 			typewriter = {
 				speed = 0.05,
@@ -986,29 +986,29 @@ return {
 			}
 		},
 		{
-			bgm = "story-temepest-1",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "―――――！！！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-temepest-1",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "―――――！！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = true,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -1055,8 +1055,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンの言葉が爆発の音に遮られた。",
@@ -1066,8 +1066,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "船長室の窓から外を見ると、遠くの空で赤い花火が上がっている。",

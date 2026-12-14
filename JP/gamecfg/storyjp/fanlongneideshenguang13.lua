@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "神の遺跡に破壊工作を仕掛けた敵を追うべく、マルコ・ポーロ一行は手がかりを追い、そして街のとある広場へとたどり着いた。",
-			bgm = "battle-shenguang-freely",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -141,11 +141,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ちょっと気になることがあるんだけど⋯匂いはこの広場に入ったところで途絶えたわけなのよね？何か特定の建物の前で消えたわけじゃなくて？",
@@ -170,8 +170,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -210,8 +210,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "マルコ・ポーロは匂いが消えた地点に歩き、そしてそのまま来た道を逆戻りして広場の外へ出た。",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ダ・ヴィンチ、もう一度確認しなさい。「ここの」匂いはまだ残ってる？",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "周りをよく見なさい。何か不自然な部分を感じない？",
@@ -438,11 +438,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ん？詳しく聞かせて",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "ラファエロは話しながら、指先でいくつかの方向を指し示した。",
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "当然ながら、ラファエロ以外はみんな首を傾げるばかりだった。",
@@ -519,11 +519,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "コホン⋯⋯変なところを見つけられるなら話は早いわ",
@@ -533,8 +533,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "一瞬の沈黙の後、マルコ・ポーロは急に自信満々な様子になった。",
@@ -579,11 +579,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ラファエロ、違和感を感じた所を全てを洗い出せる？",
@@ -608,11 +608,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指で指すだけじゃダメよ。漏らさず全部マークしなさい",
@@ -698,27 +698,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_4",
 			say = "太陽の下、カルドゥッチは空に腕を伸ばし、光とそよ風が彼女の手のひらに集まっていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_4",
 			hidePaintObj = true,
 			say = "その傍ら、作業モードに入ったラファエロは、街の素描をスピード感よく描いていく。",
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_4",
 			hidePaintObj = true,
 			say = "そして、一枚一枚のスケッチが風に乗ってカルドゥッチの前へと届き、光の中で次第に詳細な街区の図が組み上がっていった。",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
+			factiontag = "フィレンツェ共和国",
 			side = 2,
 			bgName = "bg_shenguang_cg_5",
-			factiontag = "フィレンツェ共和国",
 			hidePainting = true,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふう⋯⋯照合作業は順調に進んでる",
@@ -761,17 +761,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -779,11 +779,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もしラファエロの記憶力が優れていなかったら、ここまで多くの違いには気づかなかっただろうね",
@@ -809,11 +809,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "猊下、これは私の信仰の力がもたらした奇跡の一端よ",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯普段は文書仕事の不正確な言い回しを訂正するときに使ってるんだけどね",
@@ -869,11 +869,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯はいはい、心象の力。そういうことにしましょう",
@@ -883,11 +883,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "さあ、早く描いて。幻境を破りたくないの？",
@@ -914,11 +914,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今なんか言った？",
@@ -944,27 +944,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_6",
 			say = "しばらくしてラファエロの作業が終わり、最後の一枚が風に乗ってカルドゥッチの前に舞い落ちた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -972,8 +972,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_6",
 			hidePaintObj = true,
 			say = "光がきらめき、精密に再現された街の全体図が完成した。",
@@ -999,11 +999,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_6",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "照合作業も完了よ。違いを図面にマークしておいたわ",
@@ -1013,11 +1013,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "フィレンツェ共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_6",
+			factiontag = "フィレンツェ共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "猊下、ここから先はどうする？",
@@ -1059,9 +1059,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "マルコ・ポーロは両手を合わせ、心の中で「其れ」の名をそっと唱えた。",
 			typewriter = {
@@ -1069,17 +1069,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1093,10 +1093,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "すると、虚偽の帳が砕け散り、一行は現実へと戻ってきた。",
 			effects = {
 				{
@@ -1110,8 +1110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "そして少し離れた場所には、意外な人物が待ち構えていた。",
@@ -1246,10 +1246,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "宣戦布告の口上と文書を残すと、バルトロメオ・コレオーニの姿は突然立ち込めた煙の中に消えていった。",
 			effects = {
 				{
@@ -1364,11 +1364,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大勢を引き込んで私に宣戦布告してきたの？何のために⋯⋯？",
@@ -1587,11 +1587,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうね。しかもさっきの宣戦布告からして、どうやらミラノ公国も頼りにならないわね",
@@ -1732,11 +1732,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私が一番偉いなら話は簡単でしょ！",
@@ -1761,11 +1761,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "作戦の内容は移動しながら考えるとして⋯⋯さあ、急いで出発よ――！",

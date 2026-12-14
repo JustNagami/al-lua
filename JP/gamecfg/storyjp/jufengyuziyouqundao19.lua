@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_1",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "数日前の調査で、ドルフィンは「超すごいお宝」の在り処を3つのエリアのいずれかというところまで狭ることができた。本島の遺跡殿堂、2号島の金属の岩窟、3号島の大灯台である。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンはガンズウェイを連れて、遺跡の保存状態が一番良い本島に向かうことにした。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "道中、壁雲の守り手の臨時駐屯地を通った時――",
@@ -57,9 +57,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_162",
 			factiontag = "壁雲の守り手",
 			dir = 1,
+			bgName = "star_level_bg_162",
 			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -69,17 +69,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "壁雲の守り手",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "補給が尽き、士気が下がってしまう前に突破の準備をしたほうがいい",
@@ -222,11 +222,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "うん！ちょうどガンズウェイと一緒に魔物を退治する方法を探そうとしてたところ",
@@ -236,11 +236,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もし失敗したら、その時は復讐の女王船団に突破するよう言っとくから",
@@ -250,11 +250,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "壁雲の守り手",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私たち壁雲の守り手が前衛を担おう",
@@ -309,27 +309,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "壁雲の守り手に別れを告げ、一行はクイーン・アンズ・リベンジのところへ向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "女神教会の考えを知ると、クイーン・アンズ・リベンジは宝の地図を持って宝探しに参加した。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "遺跡殿堂の隅々まで調べ、ドルフィンとガンズウェイのおかげで密室も何個か見つけたが……",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "女神級の古の遺産はどこにもなかった。",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "諦めるのはまだ早いよ！次は金属の岩窟に行こ！",
@@ -446,11 +446,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうしましょ……ここの防衛はそう簡単に突破されないから",
@@ -475,11 +475,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ここに来る前に補給品をたっぷり用意したから！スローンポリスのカレーがたくさんあるんだ！",

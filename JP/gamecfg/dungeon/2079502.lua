@@ -84,8 +84,8 @@ return {
 							interval = 10,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 3456084,
+							delay = 0,
 							totalNumber = 5,
 							weaponID = {
 								3456089,
@@ -100,8 +100,8 @@ return {
 					}
 				},
 				{
-					triggerType = 0,
 					key = true,
+					triggerType = 0,
 					waveIndex = 102,
 					conditionType = 1,
 					preWaves = {
@@ -183,8 +183,8 @@ return {
 							interval = 10,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 3456084,
+							delay = 0,
 							totalNumber = 10,
 							weaponID = {
 								3456089,

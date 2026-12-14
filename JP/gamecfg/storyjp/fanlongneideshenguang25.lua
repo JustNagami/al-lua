@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "サディア教国·首都",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "battle-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官と同じ一連の幻像を見せられたあと、マルコ・ポーロは思案に耽った。",
-			bgm = "battle-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,11 +50,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（今の幻像⋯サディア島は「神光の裁き」に破壊されたのではなく、鏡面海域に隠されていたみたいね⋯⋯）",
@@ -79,11 +79,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（そしてこの「枝」の防御システムの要は、「メカアービトレイター・チャリオット」と呼ばれる巨大機動兵器で⋯⋯）",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "手がかりを頭の中で一通り整理し、マルコ・ポーロ法聖は「結論」を出した。",
@@ -119,11 +119,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（啓示は明確ね。ならば作戦通りに動いたほうがよさそうだわ）",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（殲滅自体はそこまで問題じゃないわね。どれほど強くとも、「神の御国」の概念さえ完全に具現化できれば、あとは大量のドロイドを突っ込ませるだけ⋯⋯多分大丈夫！）",
@@ -192,11 +192,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（「神の御国」の儀式を囮にする案もあるけど、儀式の準備時間が必要だし、目立ったら待ち伏せどころじゃなくなる⋯⋯）",
@@ -223,28 +223,28 @@ return {
 		{
 			portrait = "tongxunqi",
 			side = 2,
-			bgName = "bg_story_task",
-			hidePaintObj = true,
-			actorName = "通信",
 			nameColor = "#A9F548FF",
-			say = "ピッ――",
+			bgName = "bg_story_task",
 			soundeffect = "event:/ui/didi",
+			actorName = "通信",
+			hidePaintObj = true,
+			say = "ピッ――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "すぐに「アンドレア」に連絡⋯⋯いや、引き続き「審判型武装機構」の具現化に集中しなさいっ。私自ら「アンドレア」に交渉しに行く",

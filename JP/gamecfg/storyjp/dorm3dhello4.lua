@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO4",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO4",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "ご機嫌麗しゅうございます、誇らしき{dorm3d}。シリアスはここでずっとお待ちしておりました。いいえ……{dorm3d}にお仕えできれば、シリアスはどれだけ待とうと構いません",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone1/drom3d_sirus_hello4",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "ご機嫌麗しゅうございます、誇らしき{dorm3d}。シリアスはここでずっとお待ちしておりました。いいえ……{dorm3d}にお仕えできれば、シリアスはどれだけ待とうと構いません",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"天衣結縁\n\n<size=45>四 織物のぬくもり</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_191",
+			bgm = "newyear2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "桜の庭・仕立て部屋",
-			bgm = "newyear2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "濃紺の衣装が作業台に平らに広げられ、襟元と袖口を走る金の蔦模様が陽の光を受けてきらめいていた。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "襟の裏地には、銀鼠色の糸でびっしりと繊細な模様が縫い込まれている。",
@@ -81,10 +81,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "衣装は役者にとって第二の肌――身に纏った瞬間、舞台の息づかいが感じ取れるでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "服が呼吸と共に胸元で上下する様を眺めながら、その重さが感じられた。",
@@ -119,10 +119,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですね……刀を振る時のゆとりのために指半分くらいは開いていたほうがいいですね。……ご安心ください。すぐ直せます",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少しでも猫背になりましたら、影がぐっと短くなってしまいますよ",
 			typewriter = {
 				speed = 0.05,
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "渡良瀬が赤銅のピンで襟元を留めると…冷たい感触が首に当たった。",
@@ -210,10 +210,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ひょっとして、服が重いですか？それとも……それとも、渡良瀬と一緒に舞台に立つことを想像して……？",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ああ。着心地は上々だけど、ちょっと重くて……",
 			typewriter = {
 				speed = 0.05,
@@ -245,13 +245,13 @@ return {
 			}
 		},
 		{
-			actor = 302250,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 302250,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうでしたか。前にひんやりするとおっしゃってたので、裏地に一枚多く重ねてみたのです。後で抜いておきますね",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ああ、舞台に上がると思うとちょっと緊張しちゃって……",
 			typewriter = {
 				speed = 0.05,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "渡良瀬は革のベルトを取り出し、しゃがみ込んでこちらの腰に巻きつけてくれた。",
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "留め金がカチリと締まると、反射的に体を強張らせた。",
@@ -326,10 +326,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、そんなに力まなくても大丈夫ですよ。これは体を支えるためにあるもので、痛めつけるものじゃありませんから",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "肩の力を抜いてみると不思議なことに、締め付けているように感じたベルトが、腰をしっかり支えてくれるようだった。",
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですね……もう少し腰回りを詰めて、最も力が出る位置で締めませんと",
 			typewriter = {
 				speed = 0.05,
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "渡良瀬はそう言いながら、木刀を差し出した。",
@@ -428,10 +428,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少し変に聞こえるかもしれませんが、要は一種の気持ちの切り替えです",
 			typewriter = {
 				speed = 0.05,
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "木刀を受け取り、力を込めて振り下ろすと、裾が勢いよく舞い広がった。",
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "それと同時に、上腕部の外側からわずかに服に引っ張られた感じがした。",
@@ -490,10 +490,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なるほど、袖巾をもう少し緩くしたほうがよさそうですね。服に引っ張られるような感じがあってはなりません",
 			typewriter = {
 				speed = 0.05,
@@ -517,10 +517,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "刃が光に輝き、服が翻る……きっと生き生きとした演技ができることでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "陽の光がふたりの影を布の壁に映し、彼女の手のひらの温もりが絹を通して肌に沁み込んだ。",

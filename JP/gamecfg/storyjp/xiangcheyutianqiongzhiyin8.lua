@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "クイーンズライト号と共に姿を見せる、という「エリザベス」の決断はまさに大正解だった。",
+			bgName = "star_level_bg_598",
 			bgm = "theme-weimu",
+			say = "クイーンズライト号と共に姿を見せる、という「エリザベス」の決断はまさに大正解だった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "この世界において、理事会艦隊のメンバーたちは最先端技術のほとんどを目にしてきているが……",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "「レトロ」な列車が、最先端の艦載機を超える速度で空中を疾走する姿を目の当たりにすれば、呆然とした表情を浮かべるほかなかった。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "そして、「エリザベス」が「謎の来訪者」である事も火を見るよりも明らかだった。",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "こうして他の「謎の来訪者たちと合流する」という理由で理事会艦隊に加わった「エリザベス」は、目的地であるアンカレッジへ向かった。",
@@ -68,9 +68,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "冬が近づいてきたアラスカでは、早い時間帯に太陽が沈む。",
 			typewriter = {
@@ -82,17 +82,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "アンカレッジに到着した時、夕暮れ時だったため、空はすっかり暗くなっていた。",
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "そんな「エリザベス」の眼前に広がっていたのは、色とりどりのネオンに包まれた巨大な都市であった。",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "イメージしてた小さな町とは全く異なり、その繁栄ぶりは彼女がこれまで訪れたどの実験場でも見たことのないものだった。",
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "（林立する摩天楼、密集した工業地帯、延々と続く堰堤防御システム、駐留する浮遊艦隊……？）",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "（どうなってるの？……ここは……本当にアラスカのアンカレッジ？）",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ふぅ。「エリザベス」、目的地に到着したぞ",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "手続きが終わったら、他の謎の来訪者たちのところへ案内するよ！",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そんな必要はないみたい。ほら、すぐそこまでもう来ているわ",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702090,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……え？もう来たって？何も見えないけど……",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "（……あんたたちは理事会に所属してるっていうのに、理事会の技術が味方のはずの余燼を検知できなくていいわけ？）",
 			typewriter = {
 				speed = 0.05,
@@ -273,10 +273,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "迎えに来る……？それは本来のプロセスに反しているのではありませんか？",
 			typewriter = {
 				speed = 0.05,
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "（「エンタープライズ」なら力を半分出すだけで、あんたたちの全艦隊を丸ごと潰せるだろうに……）",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "（……はあ。私も力を隠してるけど、余燼はそれ以上に力を見せていないなんて）",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "（しかし、あの「エンタープライズ」がここに留まっているとなると……この実験場には大きな秘密が隠されてるに違いないわ）",
 			typewriter = {
 				speed = 0.05,
@@ -365,14 +365,14 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_1",
 			spacing = 30,
 			bgm = "battle-ash-strong",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -404,20 +404,20 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
-			actorName = "エンタープライズ(META)",
 			side = 2,
+			bgName = "bg_tianqiong_1",
+			actor = 900072,
+			actorName = "エンタープライズ(META)",
+			hidePaintObj = true,
 			say = "「彼女」ではない……あなたはいったい何者だ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -428,10 +428,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "随分と変わった挨拶をするじゃない。余燼の「エンタープライズ」",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "確かに私は「彼女」ではないし、「再彫刻」の段階に足を踏み入れたこともないわ。だからこうして苦労して各所から情報を集めてるわけだし",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "「ヘレナ」の計画に巻き込まれてしまっただけ、と言ったら？",
 			typewriter = {
 				speed = 0.05,
@@ -496,10 +496,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そもそも、あんたたちはここで何をしてるのよ？",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "この場所の不気味さに気づいてるはず。それにどうやってここに来たの？",
 			typewriter = {
 				speed = 0.05,
@@ -550,10 +550,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……何を把握したの？",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ちょっと……現に私はここにいるじゃない。無関係なはずないでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -604,10 +604,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "まあいいわ……言いたくないなら、自分でそれを確かめるまでよ",
 			typewriter = {
 				speed = 0.05,
@@ -618,10 +618,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "――「検視」開始",
 			typewriter = {
 				speed = 0.05,
@@ -631,28 +631,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_tianqiong_1",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……？なにもない……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -663,10 +663,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あんたには「検視」が効かない……？",
 			typewriter = {
 				speed = 0.05,
@@ -690,10 +690,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "なら……",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "――PUZPNOA/*洞視*/",
 			typewriter = {
 				speed = 0.05,
@@ -717,28 +717,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_tianqiong_1",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……これもダメ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -749,10 +749,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……「洞視」も効かないなんて",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……どうしてあんたは…そんな特殊な存在なの…？",
 			typewriter = {
 				speed = 0.05,
@@ -841,11 +841,11 @@ return {
 		{
 			portrait = 9707060,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			nameColor = "#FFC960",
 			dir = 1,
-			bgm = "theme-weimu",
+			bgName = "bg_tianqiong_1",
 			actorName = "ホーネット(META)",
+			bgm = "theme-weimu",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……長～くて、そして超速～いアンティーク列車があったって？",
 			typewriter = {
@@ -853,17 +853,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -887,10 +887,10 @@ return {
 			portrait = 107250,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "カウペンス",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "カウペンス",
+			hidePaintObj = true,
 			say = "はい……私の偵察機よりも速いなんて、本当に不思議でした",
 			typewriter = {
 				speed = 0.05,
@@ -901,10 +901,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "クラレンス・K・ブロンソン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "クラレンス・K・ブロンソン",
+			hidePaintObj = true,
 			say = "実際に車内を調べてみたいね……",
 			typewriter = {
 				speed = 0.05,
@@ -915,10 +915,10 @@ return {
 			portrait = 9701100,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "デューイ(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "デューイ(META)",
+			hidePaintObj = true,
 			say = "わ……私もすごく気になりますっ。あとで「エリザベス」に聞いてみませんか？",
 			typewriter = {
 				speed = 0.05,
@@ -929,10 +929,10 @@ return {
 			portrait = 101100,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "ウィリアム・D・ポーター",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ウィリアム・D・ポーター",
+			hidePaintObj = true,
 			say = "早く終わってほしいねー。というか早く終わってよー",
 			typewriter = {
 				speed = 0.05,
@@ -943,10 +943,10 @@ return {
 			portrait = 101100,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
+			actorName = "ウィリアム・D・ポーター",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ウィリアム・D・ポーター",
+			hidePaintObj = true,
 			say = "あ、終わったみたい。なんかこっちを見てる！",
 			typewriter = {
 				speed = 0.05,
@@ -956,28 +956,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_tianqiong_1",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "（そうね……まずは現地の艦船たちと交流を深め、有用な情報を集めようかしら）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

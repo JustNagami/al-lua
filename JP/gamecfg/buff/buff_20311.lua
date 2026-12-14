@@ -8,20 +8,20 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 20311
+				skill_id = 20311,
+				target = "TargetSelf"
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 20311,
 	picture = "",
 	desc = "进入战斗后，触发全弹发射-猫鲨级I",
 	stack = 1,
-	id = 20311,
+	color = "red",
 	icon = 20300,
 	last_effect = ""
 }

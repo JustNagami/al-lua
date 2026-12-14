@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 801891,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllFoe",
 					"TargetShipTag"
@@ -29,14 +29,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 1,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801893,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801893,
+	color = "red",
 	icon = 801890,
 	last_effect = ""
 }

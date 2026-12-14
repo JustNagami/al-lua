@@ -1,10 +1,10 @@
 return {
-	init_effect = "",
-	name = "2026信标BOSS 雷根斯堡meta 印记施加给角色",
 	time = 0,
+	name = "2026信标BOSS 雷根斯堡meta 印记施加给角色",
+	init_effect = "",
+	picture = "",
 	stack = 99,
 	id = 201731,
-	picture = "",
 	last_effect = "leigensibao_alter_sign",
 	last_effect_stack_text = {
 		node = "scale/stack/text"
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.1
+				number = 0.1,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -55,8 +55,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 200789,
-				minTargetNumber = 1,
 				target = "TargetSelf",
+				minTargetNumber = 1,
 				check_target = {
 					"TargetSelf",
 					"TargetPlayerMainFleet"

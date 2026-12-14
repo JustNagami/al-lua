@@ -6,8 +6,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 150660,
 				minWeaponNumber = 1,
+				skill_id = 150660,
 				check_weapon = true,
 				label = {
 					"DD",
@@ -36,14 +36,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150660,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150660,
+	color = "red",
 	icon = 150660,
 	last_effect = ""
 }

@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-vanguard",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-vanguard",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "「No.5 アイアン★クロ―」の際限なく蘇る巨竜メカ・「鉄のおてて」を前に……",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "「No.1 ゴールデン★ブリ」は、無限投入可能な試作型スーパー★ドリルMKII量産型で応戦した。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "――この終わりの見えない戦いの中、「No.2 マジック★ブリ」と「No.4 リトル★ナイト」が一瞬の隙を捉えた。",
@@ -98,11 +98,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "末っ子、今だプリン！",
@@ -117,11 +117,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "レナウンたちが本体を引きつけてるうちに、アイアンクローの悪魔に必殺技を叩き込んでください！",
@@ -131,11 +131,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "プリン〜プリン〜キラメク★スター★一発★プリン★！",
@@ -156,28 +156,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_596",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "生死不明…つまり死んだと認識していいでしょう",

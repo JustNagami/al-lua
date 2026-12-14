@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "以前、図書館でカブトムシ図鑑を見て以来、ローラーはカブトムシに興味を持ったようだった。",
+			bgName = "star_level_bg_520",
 			bgm = "qe-ova-13",
+			say = "以前、図書館でカブトムシ図鑑を見て以来、ローラーはカブトムシに興味を持ったようだった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "そこで、天気が良かったので、今日は二人で静かな森へとやってきた。",
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "カブトムシ……この前図鑑で見た……あの空飛ぶ鎧みたいな虫……？",
 			typewriter = {
@@ -84,10 +84,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "うん……なりたい…です！",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3101,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "あ……！あれって……カブトムシ？",
 			typewriter = {
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "彼女は木を指差した。声を抑えていたものの、抑えきれない興奮がにじんでいた。",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "そこには、ツヤのある一匹のカブトムシが静かに樹皮にしがみついていた。",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg6",
 			mode = 1,
+			bgName = "bg_project_explorer_cg6",
 			sequence = {
 				{
 					"",
@@ -142,17 +142,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			say = "ローラーがカブトムシを慎重に観察箱に移したのも束の間、彼女はすぐさま二匹目を見つけた。",
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			say = "彼女は息を殺し、カブトムシがゆっくりと動く様子を観察していた。",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			say = "気まずそうに顔を赤くしながらも、それでも手の中のカブトムシはしっかりと抱えたままだった。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -278,27 +278,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "やがてローラーは二匹目のカブトムシも丁寧に観察箱に収めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "帰り道、観察箱をそっと胸に抱えた彼女は軽い足取りになっていた。",

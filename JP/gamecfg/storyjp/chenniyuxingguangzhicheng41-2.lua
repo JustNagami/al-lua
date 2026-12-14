@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "beverly_short_inst",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "star_level_bg_491",
+			bgm = "beverly_short_inst",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "――――",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -25,9 +25,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
+			side = 2,
 			say = "空高く、視線の中心に当たる場所に青い嵐が現れ、そこから精巧な庭園がかすかに見え隠れしている。",
 			typewriter = {
 				speed = 0.05,
@@ -44,8 +44,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_491",
-			actor = 9707080,
 			dir = 1,
+			actor = 9707080,
 			nameColor = "#C3ABFF",
 			say = "指揮官さまに……手を出さないでっ！",
 			typewriter = {
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "雷を纏った青い影が、宙に浮かんでいるリシャールの姿を打ち砕いた。",
 			typewriter = {
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "しかしすぐさま、同じ姿が闇靄の中から再び現れた。",
 			typewriter = {
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "「ヨークタウン」は灰となったものの、次の瞬間には雷と共に再び現れた。",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "まるでリシャールの行動に応えているかのように、雷が再びその姿を打ち砕いた。",
 			typewriter = {

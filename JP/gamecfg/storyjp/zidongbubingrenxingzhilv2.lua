@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			bgName = "star_level_bg_650",
 			asideType = 4,
 			spacing = 30,
@@ -24,9 +24,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -54,9 +54,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -72,9 +72,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -106,9 +106,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -124,9 +124,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -158,9 +158,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -176,9 +176,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -210,9 +210,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -228,9 +228,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -258,9 +258,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -276,9 +276,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -306,9 +306,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -324,9 +324,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_650",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_650",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -358,13 +358,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -378,9 +378,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "blueocean-image",
 			sequence = {
 				{
@@ -401,19 +401,19 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、支援誘導を完了しました。塔内の人物はまもなく幻像の塔を離脱します。カウントダウン：3——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -424,10 +424,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "2——",
 			typewriter = {
 				speed = 0.05,
@@ -438,10 +438,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "1——",
 			typewriter = {
 				speed = 0.05,
@@ -451,28 +451,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_539",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、来訪者が幻像の塔から脱出したわ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

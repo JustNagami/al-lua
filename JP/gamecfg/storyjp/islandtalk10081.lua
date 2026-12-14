@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10081",
 	mode = 9,
+	id = "ISLANDTALK10081",
 	map = {
 		{
 			100800,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "商店街管理人",
 			animation = "hi",
 			characterId = 100800,
 			say = "こんにちは、商店街飲食エリア責任者のアムマーマーです。",
-			subName = "商店街管理人",
 			face2Face = {
 				{
 					0,

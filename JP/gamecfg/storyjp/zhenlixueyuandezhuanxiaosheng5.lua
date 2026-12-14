@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
-			side = 2,
-			bgName = "star_level_bg_381",
-			NextIcon = 1,
-			dir = 1,
-			actor = 101271,
 			nameColor = "#A9F548FF",
+			side = 2,
+			dir = 1,
+			stopbgm = true,
+			bgName = "star_level_bg_381",
+			actor = 101271,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "明日は月曜日……学校に行きたくないよー！",
 			typewriter = {
@@ -18,9 +18,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,13 +32,13 @@ return {
 			}
 		},
 		{
-			actor = 201361,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 201361,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "ぼくも嫌ー！毎日週末だったらいいのに〜",
 			typewriter = {
 				speed = 0.05,
@@ -46,13 +46,13 @@ return {
 			}
 		},
 		{
-			actor = 101161,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 101161,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "そんなの無理だよ！願い事が叶う魔法のアイテムでも見つけないと…",
 			typewriter = {
 				speed = 0.05,
@@ -60,13 +60,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_381",
 			dir = 1,
 			bgm = "story-darkplan",
 			actor = 101271,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "願いが叶うアイテムといえば……ねえねえ、最近よく聞く噂を知ってる？",
 			typewriter = {
@@ -75,13 +75,13 @@ return {
 			}
 		},
 		{
-			actor = 101271,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 101271,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "どんな願いでも叶えてくれる、「ロマンチック聖杯」の伝説――",
 			typewriter = {
 				speed = 0.05,
@@ -89,13 +89,13 @@ return {
 			}
 		},
 		{
-			actor = 201361,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_381",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_381",
+			dir = 1,
+			actor = 201361,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "えー、まさか本気で信じてるの？そういう伝説ってぜーんぶ――",
 			typewriter = {
 				speed = 0.05,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_381",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -123,14 +123,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -152,11 +152,11 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
 			bgm = "story-dailyfuture-soft",
 			actor = 0,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "――「ロマンチック聖杯」？",
 			typewriter = {
@@ -164,9 +164,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -177,10 +177,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "みんなが話してるのを、たまたま耳に挟んだだけなんだけどね",
 			typewriter = {
@@ -192,10 +192,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "「強い望みを抱く者の前に、どんな願いも叶えてくれる聖杯が現れる」って――",
 			typewriter = {
@@ -207,10 +207,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "でも、大事なのはその続き",
 			typewriter = {
@@ -222,10 +222,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "願う度に恐ろしい怪物が生まれるらしいの……しかも何人もその怪物を目撃してる",
 			typewriter = {
@@ -237,10 +237,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――噂が本当なら、皇女の安全が脅かされる恐れがある",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "それだけじゃないよ。聖杯とマリーヤを結びつける噂もいくつか耳にしてて――",
 			typewriter = {
@@ -263,14 +263,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			NextIcon = 1,
 			actorName = "通信",
-			say = "――",
 			soundeffect = "event:/ui/didi",
+			NextIcon = 1,
+			hidePaintObj = true,
+			say = "――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -280,11 +280,11 @@ return {
 			portrait = 705110,
 			side = 2,
 			bgName = "star_level_bg_130",
-			nameColor = "#A9F548FF",
+			actorName = "インペラトリッツァ・マリーヤ",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			paintingNoise = true,
 			NextIcon = 1,
-			actorName = "インペラトリッツァ・マリーヤ",
 			hidePaintObj = true,
 			say = "今日の放課後、校舎の裏まで来てくれない？……君の助けが必要なの",
 			typewriter = {
@@ -295,11 +295,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_highschool_future",
-			NextIcon = 1,
 			dir = 1,
-			actor = 705110,
 			nameColor = "#A9F548FF",
+			bgName = "bg_highschool_future",
+			actor = 705110,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "転校生くん……よかった、来てくれたのね！",
 			typewriter = {
@@ -307,17 +307,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -344,10 +344,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――マリーヤ？",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ごめんなさい、取り乱してしまって……最近いろいろありすぎて、君のほかに誰を信じればいいのかわからなくなって……",
 			typewriter = {
@@ -373,10 +373,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――よかったら話を聞こうか",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……聖杯のことよ",
 			typewriter = {
@@ -402,10 +402,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "私が学園に来てから、聖杯にまつわる奇妙な出来事が増えてるそうなの……",
 			typewriter = {
@@ -417,10 +417,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "みんな、私のことを聖杯を呼び出した邪法使いで、いつも持ち歩いているこの宝石が呪われてるって言って……私を見かけるとみんな逃げるように……",
 			typewriter = {
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_highschool_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -444,10 +444,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "これは私の宮廷教師が遺してくれた形見なの",
 			typewriter = {
@@ -459,10 +459,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "聖杯なんて知らないし、誰かを傷つけようだなんて考えたこともないわ……",
 			typewriter = {
@@ -474,10 +474,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……私を信じてくれる？",
 			typewriter = {
@@ -489,10 +489,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――もちろん信じるよ",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――でも言葉だけじゃ噂は打ち消せない。何か行動しないと",
 			typewriter = {
 				speed = 0.05,
@@ -514,29 +514,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "長らく使われていない学園の旧校舎にやってきた。薄暗い廊下に自分とマリーヤの足音が響いている。",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "長らく使われていない学園の旧校舎にやってきた。薄暗い廊下に自分とマリーヤの足音が響いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -551,10 +551,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ここが聖杯が現れたと噂の場所だな",
 			typewriter = {
 				speed = 0.05,
@@ -565,10 +565,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "なんだか不気味ね……",
 			typewriter = {
@@ -577,13 +577,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_311",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "そこの二人、こんなところで何をしているの？",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "この建物は今閉鎖中だから、一般の生徒は立ち入り禁止よ",
 			typewriter = {
@@ -609,11 +609,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			fontsize = 24,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "というわけで先生を連れてきてあげた……礼はいらないよ～",
 			typewriter = {
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -637,10 +637,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "なるほど……事情はわかったわ",
 			typewriter = {
@@ -652,10 +652,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "転校生くんはマリーヤが聖杯と無関係だと証明するために、ここを調べに来たのね？",
 			typewriter = {
@@ -664,13 +664,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_311",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "（小声）距離を縮めるのが早すぎないかしら……",
 			typewriter = {
 				speed = 0.05,
@@ -681,10 +681,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "私たちも同じよ。根も葉もない噂で自分の生徒を疑いはしないわ",
 			typewriter = {
@@ -696,10 +696,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "だからここに真相を確かめに来たの",
 			typewriter = {
@@ -708,13 +708,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_311",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "信じてくれてありがとう、先生……",
 			typewriter = {
 				speed = 0.05,
@@ -722,13 +722,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_311",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "……はぁ。どうせ帰りなさいと言っても聞かないでしょうしね",
 			typewriter = {
 				speed = 0.05,
@@ -739,10 +739,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "なら一緒に行動しましょう。少なくともあなたたちを守れるわ",
 			typewriter = {
@@ -754,10 +754,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ありがとう…！",
 			typewriter = {

@@ -1,8 +1,8 @@
 local var_0_0 = class("IslandDevicePage", import("...base.IslandBasePage"))
 
 var_0_0.SPECIAL_BTN = {
-	order = "IslandDeviceOrderBtn",
-	ship_order = "IslandDeviceShipOrderBtn"
+	ship_order = "IslandDeviceShipOrderBtn",
+	order = "IslandDeviceOrderBtn"
 }
 
 function var_0_0.getUIName(arg_1_0)

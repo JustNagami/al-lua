@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "かくして、エレガントな淑女は独り闇の中を行く。",
 			bgm = "theme-vichy-slaughter",
+			say = "かくして、エレガントな淑女は独り闇の中を行く。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "彼方の高塔の下では、悪意で構成された軍勢が集結し、今にも溢れ出ようとしていた。",
 			typewriter = {
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "クレマンソーは高塔を見上げて、そしてその下で蠢く闇を見据えた。",
 			typewriter = {
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg5",
 			mode = 1,
+			bgName = "bg_hrr_cg5",
 			sequence = {
 				{
 					"",
@@ -143,17 +143,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "金色の軍馬が跳ね上がり、その主人を乗せて突撃を開始した。",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "弓を手にした白馬の騎士が現れ、突撃の列に加わった。",
 			typewriter = {
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "刀を手にした赤馬の騎士が現れ、突撃の列に加わった。",
 			typewriter = {
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "天秤を手にした黒馬の騎士が現れ、突撃の列に加わった。",
 			typewriter = {
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "大鎌を手にした緑の馬の騎士が現れ、突撃の列に加わった。",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "空気中に、反響し増幅する斉唱の声が響き渡る。",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "黒き太陽が空に君臨し、漆黒の深淵に火を灯した。",
 			typewriter = {
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg6",
 			mode = 1,
+			bgName = "bg_hrr_cg6",
 			sequence = {
 				{
 					"",
@@ -336,17 +336,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg6",
 			say = "悪意の軍勢は攻撃を仕掛けようとしたが、冷たい光によって圧倒され、騎士たちによって次々と薙ぎ払われていく。",
 			typewriter = {
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg6",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_hrr_cg6",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg7",
 			mode = 1,
+			bgName = "bg_hrr_cg7",
 			sequence = {
 				{
 					"",
@@ -397,17 +397,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "黒き太陽はその黒色を脱ぎ捨て、万丈の光を放った。",
 			typewriter = {
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "光は天を突き刺し、帝国の一番離れた辺境からでさえ鮮明に見ることができた。",
 			typewriter = {
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "そして光は無数の光の槍となって降り注ぎ、黒い塔の隅々までを光で塗り潰した。",
 			typewriter = {
@@ -456,17 +456,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

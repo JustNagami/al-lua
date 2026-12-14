@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026本宁顿活动 EX普通 龙卷风",
 	init_effect = "",
+	name = "2026本宁顿活动 EX普通 龙卷风",
+	time = 0,
 	stack = 1,
 	id = 201834,
 	picture = "",

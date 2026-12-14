@@ -333,8 +333,8 @@ function var_0_0.PlayDamage(arg_40_0)
 end
 
 var_0_0.loopDic = {
-	Trot = true,
 	Neglect = true,
+	Trot = true,
 	Idle = true,
 	Run = true
 }

@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2025信标BOSS 约克城meta 瞬移回初始点",
 	init_effect = "",
+	name = "2025信标BOSS 约克城meta 瞬移回初始点",
+	time = 3,
 	stack = 1,
 	id = 201636,
 	picture = "",

@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
-			say = "プロペラの轟音と共に、眩いサーチライトの光が遠くから光の檻のように、屋上を取り囲んできた。",
 			bgm = "story-wanderingcity-pv",
+			say = "プロペラの轟音と共に、眩いサーチライトの光が遠くから光の檻のように、屋上を取り囲んできた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			say = "水流の導きに従いフェンスをこじ開けて脱出し、ビルの裏側にある点検用通路を通って、薄暗い裏路地に飛び出した。",
 			typewriter = {
@@ -39,8 +39,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_154",
 			withoutActorName = true,
+			bgName = "star_level_bg_154",
 			hideRecordIco = true,
 			actor = 302291,
 			nameColor = "#A9F548FF",
@@ -51,17 +51,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指揮官、かくれんぼはここまでですよ～",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "あらら、ずいぶん酷い格好ですね。まあ、生きて私に会えただけ、上出来と言えましょう～",
 			typewriter = {
 				speed = 0.05,
@@ -127,9 +127,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			blackBg = true,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -139,8 +139,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -174,10 +174,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――名寄が……局長？これは一体……",
 			typewriter = {
@@ -185,8 +185,8 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -197,10 +197,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "しっ――ひとつ訂正させて、「元」局長ですよ。「元」アンタイ・インフォメーション・チームの……指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "3分前、システムから「任務対象への違法協力の疑い」をかけられ、配役を剥奪されてワンダラーの一員になってしまいました",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "でも、すぐに手を回したんですよ～。配役が失効する前に、このエリアの警備をすべて反対側へ誘導しておきました",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ということで、君はここに残りますか……それとも、私についてきますか？",
 			typewriter = {
 				speed = 0.05,
@@ -286,9 +286,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			blackBg = true,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -298,8 +298,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -336,18 +336,18 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "シートベルトをしっかり締めてください。指揮官",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -358,10 +358,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "この先……覚悟しておいてください～",
 			typewriter = {
 				speed = 0.05,
@@ -388,10 +388,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――メッセージの「所有権」って…どういう意味なんだ？",
 			typewriter = {
@@ -403,10 +403,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "文字通りの意味ですよ～。ゲームの中の話ですけどね……",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "本来システムが用意したシナリオでは、配役を失った君は私が引き取り、君は私の所有物になるはずでした",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "それが今や、その権利はシステムから根こそぎ抜き取られ、任務報酬として誰でも手に入れられる、という状況ですよ",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ええと、そもそも本来のシナリオではどうなってたんだ…？",
 			typewriter = {
@@ -461,10 +461,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "expedition",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "君は私にハメられ、配役を失って路頭に迷ったところを私に拾われる、という展開ですよ～",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――今のとさして変わらないのでは…？",
 			typewriter = {
@@ -491,10 +491,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "touch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "touch",
 			say = "違いますよ～。元々私の権利だったものが、勝手に任務報酬にされてますから",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指揮官、こんな所業をなんと呼べばいいんでしょう？窃盗？それとも挑発？",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――まとめると…今回のテストで不測の事態が起き、誰かが何らかの方法でシステムをジャックしたってことか？",
 			typewriter = {
@@ -535,10 +535,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "main2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "さすが、飲み込みが早いですわね。とりあえず今は――",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指揮官、これからどこへ向かいます？",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "私が用意したセーフハウスか、それとも……直接、市政管理ビルへ出向いて自首しますか？",
 			typewriter = {
 				speed = 0.05,
@@ -577,10 +577,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指揮官、よーく考えて決めてください。この「ゲーム」の流れを左右するかもしれませんから",
 			typewriter = {
 				speed = 0.05,
@@ -618,11 +618,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――そんなにこちらの身柄が欲しいなら、出向いてやろうじゃないか",
 			typewriter = {
@@ -650,11 +650,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ああ。だが勝敗を決する一手は、必ずしも盤上から放たれるとは限らないからな",
 			typewriter = {
@@ -678,15 +678,15 @@ return {
 			}
 		},
 		{
-			jumpto = "MANYOUZHEZHAOMUJIHUA11",
 			side = 2,
-			optionFlag = 1,
-			dir = 1,
+			jumpto = "MANYOUZHEZHAOMUJIHUA11",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 1,
 			say = "",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -702,11 +702,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ひとまずセーフハウスで準備を整えよう。市政管理システムに異常があるなら、それに従う必要はないとみんなに知らせればいい",
 			typewriter = {
@@ -764,11 +764,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――それなら……ワンダラーに関する情報を集めないとな",
 			typewriter = {
@@ -781,11 +781,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――単独では難しいなら、同じ境遇の者を探して手を組むまでだ",
 			typewriter = {

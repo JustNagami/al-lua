@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "格伦维尔meta开火计数",
 	init_effect = "",
+	name = "格伦维尔meta开火计数",
+	time = 0,
 	stack = 12,
 	id = 801722,
 	picture = "",

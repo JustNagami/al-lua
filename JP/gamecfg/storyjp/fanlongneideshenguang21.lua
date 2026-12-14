@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "法聖マルコ・ポーロが行った「最終審判」ならぬ「心象変化」の儀式の効果は即座に現れた。",
-			bgm = "battle-shenguang-freely",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "ローマからこれまでとは全く異質な信仰の力が湧き出て、「神光の織網」を伝って広がっていく。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "馴染み深くもどこか見知らぬ気配がサルデーニャ群島の上空に凝縮し、新たな存在の誕生を世界に知らしめているかのようだった。",
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "なにより、この流れる「心象」の力は偽れない",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あたしたちに歯向かうすべての敵を滅ぼすことのできる、真なる「神」へと向かってるんだって",
@@ -237,11 +237,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あ。マルコ・ポーロからメッセージが来た⋯アンドレアと話し合いたいって！",
@@ -266,27 +266,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_1",
 			say = "こうして、マルコ・ポーロと「アンドレア」は通信機越しの会談を行った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "これまでの経緯もあり、会談は極めて順調に進んだ。",
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "各々の勢力を代表して休戦協定を結び終えると、すぐさま今後の共同作戦方針の策定に取り掛かった。",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "しかしその時、異変が起きた――",
@@ -330,11 +330,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "bg_shenguang_1",
-			hidePaintObj = true,
-			actorName = "通信",
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			actorName = "通信",
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -388,11 +388,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "⋯どういうこと？",
@@ -479,11 +479,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "襲ってきたのはおそらく各地に眠ってた「神の軍団」⋯私たちですらその存在を把握できていないほどの",
@@ -556,11 +556,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "セイレーン⋯？じゃあマルコ・ポーロの「神」は？",

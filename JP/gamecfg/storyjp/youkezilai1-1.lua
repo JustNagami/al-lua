@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,8 +15,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "battle-deepecho",
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "ビーコンによる誘導が途切れ、肉眼でも確認できる歪みが消えると、「キーロフ」は目的地へと降り立った。",
 			typewriter = {
@@ -41,9 +41,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "視界は極めて悪く、黒い粒子によって構成された靄が天と地の間を無秩序に漂っていた。",
 			typewriter = {
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "各設備を確認し終えると、「キーロフ」は周囲の光景を注意深く観察し始めた。",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "今は分厚い氷に閉ざされ、水没した平原の上にいるようだった。",
 			typewriter = {
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "氷層は黒の粒子が混入しているせいで混濁しており、まるで不気味な紋様を浮かび上がらせているようだ。",
 			typewriter = {
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "そしてその紋様の向こうに、無数の金属や石造物の残骸がうっすらと透けて見える。",
 			typewriter = {
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "さらに深くは、底の見えない漆黒が広がっていた。",
 			typewriter = {
@@ -205,11 +205,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "いきなり撃ち込まれた砲撃は、「キーロフ」の防御バリアを貫くことはなかったが、周囲の黒靄を激しく揺らした。",
 			typewriter = {
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "砲撃の来た方向だけでなく、歪んだ黒い影が四方八方から猛烈な速さで形をなし始めた。",
 			typewriter = {

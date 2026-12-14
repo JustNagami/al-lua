@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO6",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO6",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "誇らしき{dorm3d}、今ちょうど紅茶を淹れたところです。お召し上がりになりますか？ご一服されたあと、またシリアスにご奉仕させてくださいませ",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone1/drom3d_sirus_hello6",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "誇らしき{dorm3d}、今ちょうど紅茶を淹れたところです。お召し上がりになりますか？ご一服されたあと、またシリアスにご奉仕させてくださいませ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

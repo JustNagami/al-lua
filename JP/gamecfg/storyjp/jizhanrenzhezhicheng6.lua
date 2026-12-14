@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
-			say = "城の長屋の修復が終わってしばらくした頃、鬼が出るとのウワサが流れた。",
 			bgm = "sk-az-pv2",
+			say = "城の長屋の修復が終わってしばらくした頃、鬼が出るとのウワサが流れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "黒糸の衣を羽織り、浅間は低い机の傍らに寄りかかっていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,8 +88,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "細長い爪先で傍らの灯心を軽やかに弄りつつ、その表情は移ろう光影のあわいに隠れていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -125,8 +125,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "声を潜め、手で笑みを隠しながらわずかに身を寄せてきたが、どこか捉えどころのない蠱惑的な気配が宿っていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -209,8 +209,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "茶の湯はいい香りで、どこか奇妙な甘みを帯びていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -222,8 +222,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "浅間のもてなしを受けて茶の湯を飲み干すと、ほどなくして眠気が押し寄せてた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,8 +270,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "まるで霧に覆われた真実を明かすかのごとく、浅間は黒糸の衣を外し、素肌を晒した。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -283,8 +283,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "灯火に揺れる影が伸び、歪み、そして妖しい鬼の角が生え初め――",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,11 +294,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			actor = 303201,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 303201,
 			nameColor = "#A9F548FF",
 			say = "――しかし、次の瞬間に霧散した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -345,8 +345,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "体をゆっくり伏せ、彼女はこちらの手の甲にその冷ややかな頬でそっと擦り寄った。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,8 +429,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "囁きのように軽く、堪え難い飢えを覆い隠そうとしているかのような声。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

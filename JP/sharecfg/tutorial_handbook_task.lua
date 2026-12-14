@@ -52,12 +52,12 @@ pg.base.tutorial_handbook_task = {}
 
 ;(function()
 	pg.base.tutorial_handbook_task[100101] = {
-		pt = 68800,
 		name = "段階１",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100101,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 100101,
+		pt = 68800,
 		unlock = {},
 		task_list = {
 			{
@@ -88,12 +88,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100201] = {
-		pt = 68801,
 		name = "段階２",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100201,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100201,
+		pt = 68801,
 		unlock = {
 			23510
 		},
@@ -126,12 +126,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100301] = {
-		pt = 68802,
 		name = "段階３",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100301,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100301,
+		pt = 68802,
 		unlock = {
 			23511
 		},
@@ -164,12 +164,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100401] = {
-		pt = 68803,
 		name = "段階４",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100401,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100401,
+		pt = 68803,
 		unlock = {
 			23512
 		},
@@ -202,12 +202,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100501] = {
-		pt = 68804,
 		name = "段階５",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100501,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100501,
+		pt = 68804,
 		unlock = {
 			23513
 		},
@@ -240,12 +240,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100601] = {
-		pt = 68805,
 		name = "段階６",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100601,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100601,
+		pt = 68805,
 		unlock = {
 			23514
 		},
@@ -278,12 +278,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100701] = {
-		pt = 68806,
 		name = "段階７",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100701,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100701,
+		pt = 68806,
 		unlock = {
 			23515
 		},
@@ -316,12 +316,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100801] = {
-		pt = 68807,
 		name = "段階８",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100801,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100801,
+		pt = 68807,
 		unlock = {
 			23516
 		},
@@ -354,12 +354,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[100901] = {
-		pt = 68808,
 		name = "段階９",
-		eng_name = "HANDBOOK",
 		type = 1,
-		id = 100901,
 		lock_name = "未開放",
+		eng_name = "HANDBOOK",
+		id = 100901,
+		pt = 68808,
 		unlock = {
 			23517
 		},
@@ -393,12 +393,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200101] = {
-		pt = 68809,
 		name = "レベル",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200101,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200101,
+		pt = 68809,
 		unlock = {},
 		task_list = {
 			{
@@ -423,12 +423,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200201] = {
-		pt = 68900,
 		name = "建造",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200201,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200201,
+		pt = 68900,
 		unlock = {},
 		task_list = {
 			{
@@ -456,12 +456,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200301] = {
-		pt = 68901,
 		name = "編成",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200301,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200301,
+		pt = 68901,
 		unlock = {},
 		task_list = {
 			{
@@ -492,12 +492,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200401] = {
-		pt = 68902,
 		name = "出撃",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200401,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200401,
+		pt = 68902,
 		unlock = {},
 		task_list = {
 			{
@@ -530,12 +530,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200501] = {
-		pt = 68903,
 		name = "イベント",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200501,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200501,
+		pt = 68903,
 		unlock = {},
 		task_list = {
 			{
@@ -560,12 +560,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200601] = {
-		pt = 68904,
 		name = "育成",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200601,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200601,
+		pt = 68904,
 		unlock = {},
 		task_list = {
 			{
@@ -597,12 +597,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200701] = {
-		pt = 68905,
 		name = "ウィークリー",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200701,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200701,
+		pt = 68905,
 		unlock = {},
 		task_list = {
 			{
@@ -626,12 +626,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200801] = {
-		pt = 68906,
 		name = "ショップ",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200801,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200801,
+		pt = 68906,
 		unlock = {},
 		task_list = {
 			{
@@ -656,12 +656,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[200901] = {
-		pt = 68907,
 		name = "購買部",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 200901,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 200901,
+		pt = 68907,
 		unlock = {},
 		task_list = {
 			{
@@ -685,12 +685,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201001] = {
-		pt = 68908,
 		name = "戦術教室",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201001,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 201001,
+		pt = 68908,
 		unlock = {},
 		task_list = {
 			{
@@ -715,12 +715,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201101] = {
-		pt = 68909,
 		name = "海軍食堂",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201101,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 201101,
+		pt = 68909,
 		unlock = {},
 		task_list = {
 			{
@@ -744,12 +744,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201201] = {
-		pt = 68910,
 		name = "勲章",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201201,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 201201,
+		pt = 68910,
 		unlock = {},
 		task_list = {
 			{
@@ -774,12 +774,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201301] = {
-		pt = 68911,
 		name = "シーズン任務",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201301,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 201301,
+		pt = 68911,
 		unlock = {},
 		task_list = {
 			{
@@ -804,12 +804,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201401] = {
-		pt = 68912,
 		name = "メール",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201401,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 201401,
+		pt = 68912,
 		unlock = {},
 		task_list = {
 			{
@@ -833,12 +833,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201501] = {
-		pt = 68913,
 		name = "装備",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201501,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 201501,
+		pt = 68913,
 		unlock = {},
 		task_list = {
 			{
@@ -868,12 +868,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201601] = {
-		pt = 68914,
 		name = "艦船技術",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201601,
 		lock_name = "",
+		eng_name = "HANDBOOK",
+		id = 201601,
+		pt = 68914,
 		unlock = {},
 		task_list = {
 			{
@@ -897,12 +897,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201701] = {
-		pt = 68915,
 		name = "寮舎",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201701,
 		lock_name = "Lv.8",
+		eng_name = "HANDBOOK",
+		id = 201701,
+		pt = 68915,
 		unlock = {
 			23501
 		},
@@ -930,12 +930,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201801] = {
-		pt = 68916,
 		name = "デイリー",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201801,
 		lock_name = "Lv.10",
+		eng_name = "HANDBOOK",
+		id = 201801,
+		pt = 68916,
 		unlock = {
 			23502
 		},
@@ -966,12 +966,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[201901] = {
-		pt = 68917,
 		name = "コアショップ",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 201901,
 		lock_name = "Lv.10",
+		eng_name = "HANDBOOK",
+		id = 201901,
+		pt = 68917,
 		unlock = {
 			23502
 		},
@@ -997,12 +997,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202001] = {
-		pt = 68918,
 		name = "委託",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202001,
 		lock_name = "Lv.11",
+		eng_name = "HANDBOOK",
+		id = 202001,
+		pt = 68918,
 		unlock = {
 			23503
 		},
@@ -1029,12 +1029,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202101] = {
-		pt = 68919,
 		name = "大艦隊",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202101,
 		lock_name = "Lv.11",
+		eng_name = "HANDBOOK",
+		id = 202101,
+		pt = 68919,
 		unlock = {
 			23503
 		},
@@ -1064,12 +1064,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202201] = {
-		pt = 68920,
 		name = "演習",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202201,
 		lock_name = "Lv.15",
+		eng_name = "HANDBOOK",
+		id = 202201,
+		pt = 68920,
 		unlock = {
 			23504
 		},
@@ -1098,12 +1098,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202301] = {
-		pt = 68921,
 		name = "プロトショップ",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202301,
 		lock_name = "Lv.30",
+		eng_name = "HANDBOOK",
+		id = 202301,
+		pt = 68921,
 		unlock = {
 			23505
 		},
@@ -1130,12 +1130,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202401] = {
-		pt = 68922,
 		name = "ゲームセンター",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202401,
 		lock_name = "Lv.30",
+		eng_name = "HANDBOOK",
+		id = 202401,
+		pt = 68922,
 		unlock = {
 			23505
 		},
@@ -1161,12 +1161,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202501] = {
-		pt = 68923,
 		name = "科学研究",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202501,
 		lock_name = "Lv.30",
+		eng_name = "HANDBOOK",
+		id = 202501,
+		pt = 68923,
 		unlock = {
 			23505
 		},
@@ -1195,12 +1195,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202601] = {
-		pt = 68924,
 		name = "開発ドック",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202601,
 		lock_name = "Lv.30",
+		eng_name = "HANDBOOK",
+		id = 202601,
+		pt = 68924,
 		unlock = {
 			23505
 		},
@@ -1229,12 +1229,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202701] = {
-		pt = 68925,
 		name = "TB育成",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202701,
 		lock_name = "Lv.30",
+		eng_name = "HANDBOOK",
+		id = 202701,
+		pt = 68925,
 		unlock = {
 			23505
 		},
@@ -1261,12 +1261,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202801] = {
-		pt = 68926,
 		name = "オフニャ",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202801,
 		lock_name = "Lv.40",
+		eng_name = "HANDBOOK",
+		id = 202801,
+		pt = 68926,
 		unlock = {
 			23506
 		},
@@ -1294,12 +1294,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[202901] = {
-		pt = 68927,
 		name = "大講堂",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 202901,
 		lock_name = "Lv.50",
+		eng_name = "HANDBOOK",
+		id = 202901,
+		pt = 68927,
 		unlock = {
 			23507
 		},
@@ -1326,12 +1326,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[203001] = {
-		pt = 68928,
 		name = "兵装開発",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 203001,
 		lock_name = "Lv.60",
+		eng_name = "HANDBOOK",
+		id = 203001,
+		pt = 68928,
 		unlock = {
 			23508
 		},
@@ -1357,12 +1357,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[203101] = {
-		pt = 68929,
 		name = "限界チャレンジ",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 203101,
 		lock_name = "Lv.80",
+		eng_name = "HANDBOOK",
+		id = 203101,
+		pt = 68929,
 		unlock = {
 			23509
 		},
@@ -1388,12 +1388,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[203201] = {
-		pt = 68930,
 		name = "セイレーン作戦",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 203201,
 		lock_name = "Lv.80",
+		eng_name = "HANDBOOK",
+		id = 203201,
+		pt = 68930,
 		unlock = {
 			23509
 		},
@@ -1428,12 +1428,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[203301] = {
-		pt = 68931,
 		name = "METAラボ",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 203301,
 		lock_name = "Lv.80",
+		eng_name = "HANDBOOK",
+		id = 203301,
+		pt = 68931,
 		unlock = {
 			23509
 		},
@@ -1459,12 +1459,12 @@ pg.base.tutorial_handbook_task = {}
 		}
 	}
 	pg.base.tutorial_handbook_task[203401] = {
-		pt = 68932,
 		name = "交流宿舎",
-		eng_name = "HANDBOOK",
 		type = 2,
-		id = 203401,
 		lock_name = "Lv.80",
+		eng_name = "HANDBOOK",
+		id = 203401,
+		pt = 68932,
 		unlock = {
 			23509
 		},

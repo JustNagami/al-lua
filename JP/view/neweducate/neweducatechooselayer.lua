@@ -1,8 +1,8 @@
 local var_0_0 = class("NewEducateChooseLayer", import("view.newEducate.base.NewEducateBaseUI"))
 
 var_0_0.TYPE = {
-	TAROT = 1,
-	ENTYR = 2
+	ENTYR = 2,
+	TAROT = 1
 }
 
 function var_0_0.getUIName(arg_1_0)

@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				quota = 1,
 				maxTargetNumber = 0,
-				target = "TargetSelf",
 				skill_id = 150596,
 				check_target = {
 					"TargetAllHelp",
@@ -30,14 +30,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150587,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150587,
+	color = "red",
 	icon = 150590,
 	last_effect = ""
 }

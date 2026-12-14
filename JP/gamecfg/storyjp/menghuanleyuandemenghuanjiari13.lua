@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
-			say = "遊園地を散歩していると、いつの間にか樫野のミルクスタンドの所まで来ていた。",
 			bgm = "story-fantasyland-light",
+			say = "遊園地を散歩していると、いつの間にか樫野のミルクスタンドの所まで来ていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,10 +19,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お、おはようございます。指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "涼しい格好の彼女が看板を手にこちらに挨拶をしてくれた。",
@@ -44,10 +44,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、牛乳はいかがですか？",
 			typewriter = {
 				speed = 0.05,
@@ -58,10 +58,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今朝の搾りたてを冷やしたものです。美味しいですよ",
 			typewriter = {
 				speed = 0.05,
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "看板を置き、樫野は牛乳を用意しようとした。",
@@ -95,10 +95,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きゃっ。あいたたた……",
 			typewriter = {
 				speed = 0.05,
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "が、牛乳を取ろうと振り向いた時、何かに躓いてしまった。",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "せっかく準備した牛乳がこぼれてしまったため、挽回しようとする樫野。",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "しかし慌てて動いたせいでバランスを崩してしまい、床へと危うく倒れそうに――",
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "柔らかい体を抱きしめると、暑い日のせいか触れた肌がかすかに熱く感じた。",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "樫野は体をこちらに預けて、顔を上げた。",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "距離が近すぎるからか、頬から耳の先まで紅潮しているように見えた。",
@@ -209,10 +209,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、ありがとうございます……",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "屋台が狭く、視界が遮られてしまうせいで…何かにぶつかっちゃって……",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……とにかくこぼした牛乳を片付けないと……",
 			typewriter = {
 				speed = 0.05,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "顔が赤くなったまま、樫野はこちらの腕から離れ、屋台の掃除を再開した。",
@@ -327,10 +327,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ。……一人で大丈夫です！指揮官のお手を煩わせるなんてとんでもないです！",
 			typewriter = {
 				speed = 0.05,
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "首を横に振り雑巾を手に取り、強引？に樫野に手伝ってこぼした牛乳を掃除した。",
@@ -349,27 +349,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_181",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_181",
 			say = "屋台の片付けが終わると、樫野は新しい瓶を取り出し、新鮮な牛乳を中に注いだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "瓶の口に可愛らしいリボンを結び、こちらに手渡してきた――",
@@ -391,10 +391,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これで大丈夫です♪",
 			typewriter = {
 				speed = 0.05,
@@ -405,10 +405,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい、指揮官、牛乳です～",
 			typewriter = {
 				speed = 0.05,
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "瓶を受け取り、樫野の牛乳をあっという間に飲み干すと、夏の暑さが綺麗さっぱり忘れられた。",
@@ -442,10 +442,10 @@ return {
 			expression = 18,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……気に入ってくれて良かったです！",
 			typewriter = {
 				speed = 0.05,
@@ -453,8 +453,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "満足そうに顔を綻ばせた樫野。さっきのトラブルの不安や恥ずかしさもすっかりなくなったようだ。",
@@ -467,10 +467,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900453,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "遊園地で疲れたり……喉が乾いたりしたら……いつでも来てくださいね♪",
 			typewriter = {
 				speed = 0.05,

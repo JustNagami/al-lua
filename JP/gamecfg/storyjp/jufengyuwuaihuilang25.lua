@@ -11,8 +11,8 @@ return {
 			asideType = 3,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -30,19 +30,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_594",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_594",
 			say = "目を開けると、どこか見覚えのある星空が広がっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「テンペスタの実験場」……噂は本当だったのですね。テンペスタ船団の指揮官は、確かに世界の外から来た方でした",
@@ -121,11 +121,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どうしてお気づきに……？世界の外から来た方の、特別な力ですか？",
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "なるほど……あなたに協力を求めたのは、やはり正しい選択でしたね",
@@ -191,11 +191,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ここは、わたくしの心に刻まれた「星空」……霧靄回廊のときから、あなたが辿り着いていたのはいつも、わたくしの心の「星空」なのです",
@@ -220,11 +220,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「実験場」については……本来なら驚くべき情報かもしれません。それは世界から完全に消し去られた「情報」ですから",
@@ -249,11 +249,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「別の視点」から物事を見る機会を、いただけましたから……",
@@ -278,11 +278,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それが何なのか、わたくしにはわかりません……どれだけ視点を変えても、その正体はわからないままです…",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
 			mode = 1,
+			bgName = "star_level_bg_594",
 			sequence = {
 				{
 					"",
@@ -346,8 +346,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

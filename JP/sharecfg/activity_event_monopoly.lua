@@ -18,14 +18,14 @@ pg.base.activity_event_monopoly = {}
 
 ;(function()
 	pg.base.activity_event_monopoly[1] = {
-		ship_dialog = "",
-		sum_lap_reward_show = "",
 		daily_time = 4,
 		ship_reward = "",
+		effective_times = 0,
+		reward_time = 8,
+		ship_dialog = "",
+		sum_lap_reward_show = "",
 		id = 1,
 		version = 1,
-		reward_time = 8,
-		effective_times = 0,
 		map = {
 			1001,
 			1002,
@@ -95,14 +95,14 @@ pg.base.activity_event_monopoly = {}
 		drop_times = {}
 	}
 	pg.base.activity_event_monopoly[2] = {
-		ship_dialog = "",
-		sum_lap_reward_show = "",
 		daily_time = 5,
 		ship_reward = "",
+		effective_times = 0,
+		reward_time = 5,
+		ship_dialog = "",
+		sum_lap_reward_show = "",
 		id = 2,
 		version = 1,
-		reward_time = 5,
-		effective_times = 0,
 		map = {
 			1001,
 			1002,
@@ -158,14 +158,14 @@ pg.base.activity_event_monopoly = {}
 		drop_times = {}
 	}
 	pg.base.activity_event_monopoly[3] = {
-		ship_dialog = "",
-		sum_lap_reward_show = "",
 		daily_time = 5,
 		ship_reward = "",
+		effective_times = 0,
+		reward_time = 0,
+		ship_dialog = "",
+		sum_lap_reward_show = "",
 		id = 3,
 		version = 1,
-		reward_time = 0,
-		effective_times = 0,
 		map = {
 			2001,
 			2002,
@@ -192,14 +192,14 @@ pg.base.activity_event_monopoly = {}
 		drop_times = {}
 	}
 	pg.base.activity_event_monopoly[4] = {
-		ship_dialog = "",
-		sum_lap_reward_show = "",
 		daily_time = 5,
 		ship_reward = "",
+		effective_times = 0,
+		reward_time = 5,
+		ship_dialog = "",
+		sum_lap_reward_show = "",
 		id = 4,
 		version = 2,
-		reward_time = 5,
-		effective_times = 0,
 		map = {
 			3002,
 			3003,
@@ -228,14 +228,14 @@ pg.base.activity_event_monopoly = {}
 		}
 	}
 	pg.base.activity_event_monopoly[5] = {
-		ship_dialog = "",
-		sum_lap_reward_show = "",
 		daily_time = 5,
 		ship_reward = "",
+		effective_times = 0,
+		reward_time = 0,
+		ship_dialog = "",
+		sum_lap_reward_show = "",
 		id = 5,
 		version = 1,
-		reward_time = 0,
-		effective_times = 0,
 		map = {
 			4001,
 			4002,
@@ -262,14 +262,14 @@ pg.base.activity_event_monopoly = {}
 		drop_times = {}
 	}
 	pg.base.activity_event_monopoly[6] = {
-		ship_dialog = "",
-		sum_lap_reward_show = "",
 		daily_time = 5,
 		ship_reward = "",
+		effective_times = 35,
+		reward_time = 5,
+		ship_dialog = "",
+		sum_lap_reward_show = "",
 		id = 6,
 		version = 2,
-		reward_time = 5,
-		effective_times = 35,
 		map = {
 			3002,
 			3003,
@@ -298,14 +298,14 @@ pg.base.activity_event_monopoly = {}
 		}
 	}
 	pg.base.activity_event_monopoly[7] = {
-		ship_dialog = "",
-		sum_lap_reward_show = "",
 		daily_time = 5,
 		ship_reward = "",
+		effective_times = 0,
+		reward_time = 0,
+		ship_dialog = "",
+		sum_lap_reward_show = "",
 		id = 7,
 		version = 1,
-		reward_time = 0,
-		effective_times = 0,
 		map = {
 			5001,
 			5002,
@@ -333,10 +333,10 @@ pg.base.activity_event_monopoly = {}
 	}
 	pg.base.activity_event_monopoly[8] = {
 		daily_time = 3,
+		effective_times = 0,
+		reward_time = 0,
 		id = 8,
 		version = 4,
-		reward_time = 0,
-		effective_times = 0,
 		map = {
 			6001,
 			6002,
@@ -525,10 +525,10 @@ pg.base.activity_event_monopoly = {}
 	}
 	pg.base.activity_event_monopoly[9] = {
 		daily_time = 3,
+		effective_times = 0,
+		reward_time = 0,
 		id = 9,
 		version = 4,
-		reward_time = 0,
-		effective_times = 0,
 		map = {
 			7001,
 			7002,

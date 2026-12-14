@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,13 +31,13 @@ return {
 			}
 		},
 		{
-			actorName = "恐ろしき大魔王",
+			nameColor = "#FF9B93",
 			side = 2,
-			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
+			bgName = "star_level_bg_596",
 			bgm = "theme-vanguard",
 			actor = 900233,
-			nameColor = "#FF9B93",
+			actorName = "恐ろしき大魔王",
 			hidePaintObj = true,
 			say = "クックックッ……そこまでだ！",
 			typewriter = {
@@ -45,9 +45,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,11 +55,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そのセリフ、もう三回目なんですけど……",
@@ -73,9 +73,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐ろしき大魔王",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐ろしき大魔王",
 			hidePaintObj = true,
 			say = "こほん……この万能キューブは強者の象徴、支配するには貧弱な者ではつとまらないッ！",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐ろしき大魔王",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐ろしき大魔王",
 			hidePaintObj = true,
 			say = "だからこそ「恐怖の大魔王」であるこの私にふさわしいッ！このキューブ、絶対手に入れてやる！",
 			typewriter = {
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "させません！悪の大魔王よ、その野望を打ち砕いてみせます！",
@@ -118,11 +118,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "愛と平和と友情と正義と勝利のために、ブリの名に代わってお仕置きよ――！",
@@ -141,9 +141,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐ろしき大魔王",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐ろしき大魔王",
 			hidePaintObj = true,
 			say = "フンッ！勝った者は油断するのが道理、油断した者は敗れるものよ！",
 			typewriter = {
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			side = 2,
+			actor = 900233,
 			actorName = "恐ろしき大魔王",
 			hidePaintObj = true,
 			say = "二連勝したからって、次も勝てるとは限らない！",
@@ -170,9 +170,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐ろしき大魔王",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐ろしき大魔王",
 			hidePaintObj = true,
 			say = "喰らえ――！",
 			typewriter = {

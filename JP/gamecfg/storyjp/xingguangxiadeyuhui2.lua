@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Z52が出した量産艦を中心に、デュイスブルクたち3人は「上がり潮」海域の中で資材の回収に勤しんだ。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "東の空が白んでくる頃、積載がいっぱいになった量産艦がようやく動き出した。",
@@ -69,10 +69,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "久しぶりのぶっ飛んだ収穫♪ルメイもきっと喜んでくれるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "マーキングしておいたし、あとは皆に任せれば大丈夫ね",
 			typewriter = {
 				speed = 0.05,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一晩中頑張った皆と量産艦の休憩室の中に集まった。",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "すると、デュイスブルクが食パンらしきもの、そして7・8本のボトルを取り出しテーブルに置いた。",
@@ -132,10 +132,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "料理がいっぱーい！さてはぶっ飛ばす気なのかな～♪",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "収穫が上々だったからね～。そりゃ奮発しちゃうよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……た、楽しみ…！",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "デュイスブルクは食パンを片手に取り、もう片方の手でボトルを傾け――中身のペースト状のナニカをパンに塗り始めた。",
@@ -237,10 +237,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "シュバイネハクセよ。どう？食べない？",
 			typewriter = {
 				speed = 0.05,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "記憶にある単語であるにも関わらず、頭が一瞬パンクしてしまった。",
@@ -288,9 +288,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（あのペースト状のナニカが…料理だというのか………？）",
 			typewriter = {
 				speed = 0.05,
@@ -306,10 +306,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お！その表情…フードチューブを見たことがないのね！",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、何を考えてるか丸分かりよ。でもここには「本物」がないの",
 			typewriter = {
 				speed = 0.05,
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ボトルを置いて、デュイスブルクは手に持っている食パンにかじりついた。",
@@ -358,10 +358,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "美味しいわね～。ふふふ、本当に美味しい！",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "こちらが動転しているのをよそに、彼女はもう一枚の食パンに「シュバイネハクセ」を塗ってこちらに差し出してきた。",
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "パンを受け取り、そのまま口にした。",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "最初はパンと謎のペーストのままだったが、次第に肉の食感…やがて舌触りも変わった。",
@@ -418,10 +418,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、おいしいでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大量生産の合成食品だけど、味は上々よ",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そしてこの食パンもただの食パンじゃないの",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こうして特製ペーストと組み合わせれば、色んな料理を味わえるわ",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあ、1枚につき料理一品までがオススメね。でないと……",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "微笑みながらテーブルのボトルを次々と開けていくと――不思議と本当に豪華な料理の数々が置かれている気がしてきた。",
@@ -499,10 +499,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "色々聞きたいことがあるでしょう？食べながら話しましょう",
 			typewriter = {
 				speed = 0.05,
@@ -513,10 +513,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			recallOption = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――…………",
 			typewriter = {
 				speed = 0.05,
@@ -676,10 +676,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――島々か…海から現れた敵だし、内陸部と比べて防御が難しくならないか？",
 			typewriter = {
 				speed = 0.05,
@@ -687,13 +687,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それはそうよ。でも艦船は海で戦ったほうが有利でしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -731,13 +731,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあ、私たちの基地に着いたら分かると思うけど♪",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――こんなに大量の残骸が海にあるとはな…",
 			typewriter = {
 				speed = 0.05,
@@ -897,10 +897,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――まさかとは思うが…昔は今よりだいぶ技術が進んでいたのか…？",
 			typewriter = {
 				speed = 0.05,
@@ -908,13 +908,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雲泥の差ね。だから拠点付近で発生しなければものすごくありがたく感じるのよ",
 			typewriter = {
 				speed = 0.05,
@@ -952,13 +952,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "名前はフリッツ・ルメイ、私たちレジスタンスのリーダーよ",
 			typewriter = {
 				speed = 0.05,
@@ -969,10 +969,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――みんなと一緒で艦船だよね？",
 			typewriter = {
 				speed = 0.05,
@@ -995,13 +995,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今戦っている各陣営のリーダーはほとんど艦船よ",
 			typewriter = {
 				speed = 0.05,
@@ -1024,13 +1024,13 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 401520,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "カッコよくて強い！",
 			typewriter = {
 				speed = 0.05,
@@ -1053,13 +1053,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "楽しみにしといて♪",
 			typewriter = {
 				speed = 0.05,
@@ -1067,27 +1067,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_597",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_597",
 			say = "リラックスした雰囲気の中で、何事もなく量産艦が航路を進んでいる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1095,8 +1095,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "途中に広々とした海に浮かぶ、妙な光を放っている荒れた島を見たが…",
@@ -1106,8 +1106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "デュイスブルクによると、それらの島は元々レジスタンスの拠点で――",
@@ -1117,8 +1117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "敵の汚染攻撃を受け、土地が半永久的に汚染されてしまったらしい。",
@@ -1128,8 +1128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "汚染エリアに人間はもちろん、艦船とて長く滞在できない。",
@@ -1139,8 +1139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "本来は浄化設備でなんとかなったが、20年前に最後の設備が経年劣化で機能停止したことにより、やむなく放棄された。",
@@ -1150,8 +1150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "その後、島々が進入禁止エリアとなり、「外なる獣」に占拠された地域と同じ扱いになったという。",
@@ -1161,28 +1161,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_1",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "航行して数時間。夕日が差した頃、ふと船の前方の空気が歪んだように見えた。",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1190,8 +1190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "すると、突如空に浮かぶ十字の構造体がいくつか現れた。",
@@ -1227,8 +1227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "機械と思わしき巨構は音一つ発することなく、ただただ静かに夕日の中で佇んでいる。",
@@ -1238,8 +1238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "造形は記憶の中のいずれの施設とも違い、機能も全く想像がつかない。",
@@ -1265,10 +1265,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここの鏡面海域と同じく、百年前から存在していた古の遺産よ。今でも不思議と動いているの",
 			typewriter = {
 				speed = 0.05,
@@ -1279,10 +1279,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "守りが凄まじく硬く、それでいて隠蔽効果も抜群",
 			typewriter = {
 				speed = 0.05,
@@ -1293,10 +1293,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ルメイがここを本拠地に選んだのはそういうわけ♪",
 			typewriter = {
 				speed = 0.05,
@@ -1307,10 +1307,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、でもあまり近づかないほうがいいわよ",
 			typewriter = {
 				speed = 0.05,
@@ -1321,10 +1321,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれはただ昔のプログラム通りに動いていて、私たちにできるのはあくまで簡単なメンテだけ",
 			typewriter = {
 				speed = 0.05,
@@ -1348,10 +1348,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……こほん。それと…あっちに建物が見えるよね？",
 			typewriter = {
 				speed = 0.05,
@@ -1359,8 +1359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "先の方に巨大な島があるのが見える。",
@@ -1370,8 +1370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "島の中央で「エターナル・スター」ほどではないが壮観な建物が存在感を放っている。",
@@ -1384,10 +1384,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれがレジスタンスの本部よ",
 			typewriter = {
 				speed = 0.05,

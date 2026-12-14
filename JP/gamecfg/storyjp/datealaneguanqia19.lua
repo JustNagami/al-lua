@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
-			say = "しばらくは、八舞姉妹は雷、電と共に擬似天宮市で行動していた。",
 			bgm = "story-mmorpg",
+			nameColor = "#A9F548FF",
+			say = "しばらくは、八舞姉妹は雷、電と共に擬似天宮市で行動していた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -18,17 +18,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "彼女たちは安全区域から敵を密かに翻弄する作戦を立て、いくつものセイレーン補給拠点に奇襲をかけた。",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "雷と電の助力により、八舞姉妹は鹵獲した物資で艤装を強化することができた。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "戦闘力が強化された八舞姉妹は、さらに多くの物資が保存されているセイレーンの中枢拠点を叩こうと意気込んでいた。",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "その時、一隻の飛行艦が視界に現れた。",
 			typewriter = {
@@ -79,10 +79,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500060,
 			actorName = "八舞耶倶矢",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見よ！ あの空に浮かぶ巨大な船を！ あれこそが空中艦「フラクシナス」である！",
 			typewriter = {
 				speed = 0.05,
@@ -103,13 +103,13 @@ return {
 			}
 		},
 		{
-			actor = 301122,
+			say = "回収されちゃいますよー",
 			side = 0,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301122,
 			nameColor = "#A9F548FF",
-			say = "回収されちゃいますよー",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -120,27 +120,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
-			say = "「フラクシナスAL」を中継したためか、長らく機能しなかった雷と電の通信機がようやく復旧した。",
 			bgm = "battle-eagleunion",
+			say = "「フラクシナスAL」を中継したためか、長らく機能しなかった雷と電の通信機がようやく復旧した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -151,10 +151,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、耶俱矢と夕弦から複数の敵の重要区域に関する情報が届いたわ。これで順次片付けていけそうね",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その分野の専門家ではないから何とも……そうね、狂三なら何か独自の見解を持っているかもしれないわ",
 			typewriter = {
 				speed = 0.05,

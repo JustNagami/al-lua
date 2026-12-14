@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_1",
+			bgm = "story-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "テンペスタの仲間たちと合流し、ガンズウェイは今までの戦いを止め、「眠りし海」の聖殿へと一直線に向かった。",
-			bgm = "story-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "彼女に案内されながら、敵を蹴散らしつつ進んでいくと――",
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "凍てついた砂浜にある聖殿は冷たい輝きを放っている。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "そしてその周りの海にはすでに無数の幽霊船が集まっていた。",
@@ -157,11 +157,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "二手に分けたらどう？片方が敵を引き付けている隙に、もう片方が島に上陸するの",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "船団の新入り",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ドルフィンひとりなら絶対に平気だよ♪",
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官、なんとかしてー！",
@@ -438,11 +438,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_1",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あれ？言われてみれば……",
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "聖殿を眺めていたガンズウェイから軽いため息が聞こえた。",
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "――耳元に海風の音が響いた。",
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_1",
 			hidePaintObj = true,
 			say = "吹きすさぶ風、降りしきる雨。重なる黒雲が廻りながら圧してきた。",
@@ -725,27 +725,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_underwater",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_underwater",
 			say = "咄嗟に襲ってきた大波で、体がフネから投げ出された。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "手のひらの感触があっという間に消えてなくなり、冷たく、肌を打つ雨とともに塩に満ちた海へと堕ちていく。",

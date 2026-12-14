@@ -1,8 +1,8 @@
 return {
-	id = 201168,
-	name = "2024tolove联动 剧情战我方支援弹幕",
 	cd = 0,
+	name = "2024tolove联动 剧情战我方支援弹幕",
 	painting = "guanghui",
+	id = 201168,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

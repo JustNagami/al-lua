@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"無効な省エネ\n\n<size=45>三 サイクリング中のハプニング</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_181",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港の公園・人工湖のほとり",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,10 +46,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "んー、いい気持ち～。ずっとこのまま走り続けられたらいいのに……",
 			typewriter = {
 				speed = 0.05,
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "前方に階段を見つけて、急いでブレーキをかけた。",
@@ -84,10 +84,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いたたた……鼻が……うぅ……",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "ぼんやりしていたインドミタブルは、突然の急ブレーキでこっちの背中に激突してしまった。",
@@ -122,10 +122,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "平気ですわ……どうして急に止まったんです？",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっ？そんなはずじゃ……",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっぱり一度来た道を戻って……",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "自転車を止めて二人で路肩に立ち、顔を寄せ合ってマップをのぞき込んだ。",
@@ -214,10 +214,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分岐が多くて、すごくややこしいですね……",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "たしかに道を間違えたみたいですけど、どこで間違えたのかしら……",
 			typewriter = {
 				speed = 0.05,
@@ -242,10 +242,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここか、それともここ？あるいは……",
 			typewriter = {
 				speed = 0.05,
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "地図上のルートが複雑に入り組んでいるせいで、インドミタブルの眉間にシワが寄っていく。",
@@ -293,10 +293,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも……どのルートを使えばいいか……",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん、決めるのは大変ですわ……",
 			typewriter = {
 				speed = 0.05,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "インドミタブルはこっちの顔を見るなり、ふいに手をぎゅっと握ってきた。",
@@ -345,10 +345,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官……この先のナビをお願いしてもいいですか？",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――大丈夫、任せてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ただ、その代わりインドミタブルが「動力システム」を担当してくれないか？",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――道案内自体は問題ないけど、ナビしながら漕ぐのは難しいな",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――それなら、インドミタブルが「動力システム」を担当してくれないか？",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ……それは……",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう……本気にしかけましたわ。指揮官ったらイジワルですわね",
 			typewriter = {
 				speed = 0.05,
@@ -479,10 +479,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次の目的地はボート乗り場ですから、絶対に一番近い道でお願いしますよ……",
 			typewriter = {
 				speed = 0.05,
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "そうして再び自転車に乗り、新しく選んだルートを進んでいく。",
@@ -517,10 +517,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ……はぁ……指揮官、私、ちゃんとがんばってますわ",
 			typewriter = {
 				speed = 0.05,
@@ -531,10 +531,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぁ……しんどい……そろそろ休憩しません……？",
 			typewriter = {
 				speed = 0.05,
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "仕方ありませんね……私のミスが原因ですし……",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当ならもっとのんびりできるはずだったのに……どうしてこんな運動に……",
 			typewriter = {
 				speed = 0.05,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "インドミタブルのぼやきを聞きながら、思わず口元がほころぶ。",
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "最初に想像していた気楽なサイクリングとは違うけれど、これはこれで案外悪くない。",

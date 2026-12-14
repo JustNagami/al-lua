@@ -33,8 +33,8 @@ function var_0_0.register(arg_1_0)
 	arg_1_0:bind(var_0_0.OPEND_FRIEND, function(arg_4_0)
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
 			hideNo = true,
-			limit = 20,
 			yesText = "text_apply",
+			limit = 20,
 			type = MSGBOX_TYPE_INPUT,
 			placeholder = i18n("friend_request_msg_placeholder"),
 			title = i18n("friend_request_msg_title"),

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-fogsea",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "力を合わせて、リヤラ・ベイとヤーンバアデンをなんとか甲板まで引き上げた。",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "しかし吸い込みは今も強まる一方で、偉大なるロイヤル・フォーチュン号はその流れから抜け出せずにいた。",
 			typewriter = {
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "まさに危機的状況だ",
 			typewriter = {
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_wuaihuilang_1",
 			mode = 1,
+			bgName = "bg_wuaihuilang_1",
 			sequence = {
 				{
 					"",
@@ -236,8 +236,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			shakeTime = 2,
 			say = "―――――！！！",
@@ -267,8 +267,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -287,9 +287,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
+			side = 2,
 			say = "深淵から巨大な影が勢いよく飛び出した。",
 			typewriter = {
 				speed = 0.05,

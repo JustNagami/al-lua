@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 100
+				number = 100,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 100
+				number = 100,
+				attr = "cannonPower"
 			}
 		}
 	},
@@ -39,8 +39,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 100
+					number = 100,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -50,34 +50,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 100
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 120
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 120
+					number = 100,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -91,8 +65,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 140
+					number = 120,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -102,8 +76,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 140
+					number = 120,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -117,8 +91,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 160
+					number = 140,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -128,8 +102,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 160
+					number = 140,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -143,8 +117,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 180
+					number = 160,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -154,8 +128,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 180
+					number = 160,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -169,8 +143,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 210
+					number = 180,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -180,8 +154,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 210
+					number = 180,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -195,8 +169,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 240
+					number = 210,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -206,8 +180,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 240
+					number = 210,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -221,8 +195,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 270
+					number = 240,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -232,8 +206,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 270
+					number = 240,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -247,8 +221,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 310
+					number = 270,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -258,8 +232,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 310
+					number = 270,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -273,8 +247,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 350
+					number = 310,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -284,8 +258,34 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 350
+					number = 310,
+					attr = "cannonPower"
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 350,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 350,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -293,12 +293,12 @@ return {
 	desc_get = "增加炮击、装填",
 	name = "专业装填手",
 	init_effect = "jinengchufared",
+	id = 1019093,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "增加炮击、装填",
 	stack = 12,
-	id = 1019093,
+	color = "red",
 	icon = 19090,
 	last_effect = ""
 }

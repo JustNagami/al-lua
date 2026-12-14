@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "――いい感じよ。ヴェールの負荷が急速に低下しているわ",
 			bgm = "story-antix-past",
+			actor = 900191,
+			nameColor = "#A9F548FF",
+			say = "――いい感じよ。ヴェールの負荷が急速に低下しているわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,11 +48,11 @@ return {
 			paintingNoise = true,
 			side = 0,
 			bgName = "bg_tianqiong_3",
-			hideOther = true,
-			dir = 1,
-			actorName = "二人",
 			actor = 900286,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			hideOther = true,
+			actorName = "二人",
 			say = "はい わかったわ",
 			typewriter = {
 				speed = 0.05,
@@ -62,8 +62,8 @@ return {
 				{
 					paintingNoise = true,
 					actor = 900287,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

@@ -1,9 +1,9 @@
 local var_0_0 = class("BackYardDecorationFilterPanel", import("....base.BaseSubView"))
 
 var_0_0.SORT_MODE = {
-	BY_DEFAULT = 1,
+	BY_FUNC = 2,
 	BY_CONFIG = 3,
-	BY_FUNC = 2
+	BY_DEFAULT = 1
 }
 var_0_0.SORT_TAG = {
 	{

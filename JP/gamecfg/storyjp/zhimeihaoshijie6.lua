@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,19 +22,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_italyv2_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "月末、大洋での戦いは予想通り終結し、予定通りサディア帝国へと向かった。",
+			bgName = "bg_italyv2_5",
 			bgm = "story-italy",
+			say = "月末、大洋での戦いは予想通り終結し、予定通りサディア帝国へと向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "一連の儀礼的な行事を経て、ようやく本題である軍事会議を開き、物事を軌道に乗せようとしたその時、衝撃の事実を知った。",
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "サディア帝国の艦隊はまだ集結すら始まっていなかった。",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "ある程度覚悟していたとはいえ、実際に目の当たりにすると、思わずため息をついた。",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "仕方なく滞在を数日間延ばし、帝国首都の美しい風景を楽しむことにした。",
@@ -86,12 +86,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_323",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "メンフィスとヘレナを連れ、ローマでも名高い「聖堂博物院」を訪れた。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,17 +101,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "その名に違わず、館内は圧巻だった。",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "ヘレナは「動物の間」にある彫刻群に興味津々で――",
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "メンフィスは壁画の並ぶアートギャラリーを何やら見ていた。",
@@ -220,10 +220,10 @@ return {
 			portrait = 605020,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
+			actorName = "リットリオ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "リットリオ",
+			hidePaintObj = true,
 			say = "ははは、指揮官！博物院の見学はご満足いただけたかな？",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "思いに耽けていたところ、耳元に朗らかな声が響いた。",
@@ -271,10 +271,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょうど今、各艦隊の集結が完了し、旗艦もローマへ到着した。まもなく軍事会議を開けるとの報せがあってね",
 			typewriter = {
 				speed = 0.05,
@@ -311,10 +311,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "聖堂博物院もそろそろ閉館時間だし……せっかくだから、この後は一日観光でもどうだ？",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "また見学したくなったら、いつでも声をかけてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "時間はたっぷりあるし、帝国には見どころが山ほどあるからね",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん大歓迎だ、メンフィス！さっき、壁画の前で熱心に見入っていたのは――",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "フィレンツェも、ジェノヴァも素晴らしいが、水都と呼ばれるヴェネツィアもぜひ訪れてみてくれ！",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "話題がバカンスに変わると、メンフィスとリットリオの会話は一気に盛り上がった。",
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "ここ数日で集めた情報によれば、地中海におけるセイレーンの戦力は予想通り、各戦区の中でも最も脆弱だった。",
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "それに対して、掃討作戦はロイヤル、アイリス、鉄血、サディア帝国の四陣営協同で行われている。",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "鉄血艦隊とアイリス艦隊は、それぞれビスマルクとリシュリューが率いているという。",

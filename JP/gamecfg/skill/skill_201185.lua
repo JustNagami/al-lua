@@ -65,9 +65,9 @@ return {
 	uiEffect = "",
 	name = "2024鲁梅活动 潜艇功能",
 	cd = 0,
-	painting = 0,
-	id = 201185,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = 0,
+	id = 201185
 }

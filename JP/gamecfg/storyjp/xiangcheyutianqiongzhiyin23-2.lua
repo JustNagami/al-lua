@@ -7,17 +7,17 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_493",
+			bgm = "story-weimu-link",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "――……ごめん「ヘレナ」。その提案は受け入れられない",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "「ヘレナ」は喜びも悲しみもせず、ただ静かにこちらを見つめており、ただ会話を続けるしかなかった。",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "「ヘレナ」は唇を噛みしめ、軽くため息をついた。",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "レキシントンは少し離れたところに立っていた。ただ自分がそれに気づかなかっただけで、おそらくずっとそこにいたのだろう。",
 			typewriter = {
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "レキシントンの声は震えていた、それでも彼女は精一杯心を落ち着かせて話し続けた。",
 			typewriter = {
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "「ヘレナ」はその瞳でこちらをじっと見つめ、自分も真っ直ぐその視線に向き合った。",
 			typewriter = {
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "ようやく彼女はかすかな微笑みを返した。",
 			typewriter = {
@@ -694,9 +694,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
+			side = 2,
 			say = "青色の奔流の中で、世界は光に包まれ始めた――",
 			typewriter = {
 				speed = 0.05,
@@ -710,14 +710,14 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
-			spacing = 30,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			rectAlpha = 0,
+			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1

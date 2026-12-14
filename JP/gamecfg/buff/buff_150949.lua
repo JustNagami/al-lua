@@ -9,8 +9,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.015
+					number = 0.015,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -20,8 +20,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.015
+					number = 0.015,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -31,8 +31,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.015
+					number = 0.015,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -42,8 +42,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.015
+					number = 0.015,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -53,8 +53,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.015
+					number = 0.015,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -64,8 +64,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.015
+					number = 0.015,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -89,8 +89,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -100,8 +100,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -122,8 +122,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -144,8 +144,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.02
+					number = 0.02,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -169,8 +169,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.025
+					number = 0.025,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -180,8 +180,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.025
+					number = 0.025,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -191,8 +191,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.025
+					number = 0.025,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -202,8 +202,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.025
+					number = 0.025,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -213,8 +213,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.025
+					number = 0.025,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -224,8 +224,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.025
+					number = 0.025,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -249,8 +249,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -260,8 +260,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -271,8 +271,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -282,8 +282,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -293,8 +293,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -304,8 +304,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.03
+					number = 0.03,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -329,8 +329,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.035
+					number = 0.035,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -340,8 +340,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.035
+					number = 0.035,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -351,8 +351,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.035
+					number = 0.035,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -362,8 +362,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.035
+					number = 0.035,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -373,8 +373,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.035
+					number = 0.035,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -384,8 +384,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.035
+					number = 0.035,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -409,8 +409,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -420,8 +420,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -431,8 +431,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -442,8 +442,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -453,8 +453,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -464,8 +464,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.04
+					number = 0.04,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -489,8 +489,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.045
+					number = 0.045,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -500,8 +500,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.045
+					number = 0.045,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -511,8 +511,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.045
+					number = 0.045,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -522,8 +522,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.045
+					number = 0.045,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -533,8 +533,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.045
+					number = 0.045,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -544,8 +544,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.045
+					number = 0.045,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -569,8 +569,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -580,8 +580,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -591,8 +591,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -602,8 +602,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -613,8 +613,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -624,8 +624,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.05
+					number = 0.05,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -649,8 +649,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.055
+					number = 0.055,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -660,8 +660,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.055
+					number = 0.055,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -671,8 +671,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.055
+					number = 0.055,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -682,8 +682,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.055
+					number = 0.055,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -693,8 +693,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.055
+					number = 0.055,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -704,8 +704,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.055
+					number = 0.055,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -729,8 +729,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_N_6",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_FROM_TAG_1_N_6"
 				}
 			},
 			{
@@ -740,8 +740,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_N_6",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_FROM_TAG_2_N_6"
 				}
 			},
 			{
@@ -751,8 +751,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_3_N_6",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_FROM_TAG_3_N_6"
 				}
 			},
 			{
@@ -762,8 +762,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_N_6",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_FROM_TAG_4_N_6"
 				}
 			},
 			{
@@ -773,8 +773,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_5_N_6",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_FROM_TAG_5_N_6"
 				}
 			},
 			{
@@ -784,8 +784,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.06
+					number = 0.06,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -800,9 +800,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 10,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

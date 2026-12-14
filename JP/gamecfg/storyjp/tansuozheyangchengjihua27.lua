@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "スーパーで買い物を済ませ、戻って家の玄関のドアを開けると、リビングは意外なほど静かだった。",
+			bgName = "bg_project_explorer_room3",
 			bgm = "qe-ova-3",
+			say = "スーパーで買い物を済ませ、戻って家の玄関のドアを開けると、リビングは意外なほど静かだった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "ローラーを呼ぼうとしたその時、彼女の声が半開きの寝室から聞こえてきた……",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg26",
 			mode = 1,
+			bgName = "bg_project_explorer_cg26",
 			sequence = {
 				{
 					"",
@@ -49,17 +49,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "ローラーはベッドにうつ伏せになり、タロットカードを扱いながら真剣に本を読んでいた。",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "一瞬にして頬から耳先まで赤くなり、彼女は慌てて目の前のカードを枕で隠した。",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "突然、ローラーは黙り込んだ。",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "よっぽど恥ずかしいのか、顔は一瞬にして真っ赤になった。",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			say = "これ以上聞かれないようにしたいのか、彼女はいきなりこちらの胸の中に飛び込んできた。",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg26",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -306,27 +306,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_explorer_room3",
 			say = "夕食を準備するためにキッチンへ向かうと、彼女は小走りで追いかけてきて、少し躊躇った後、こう尋ねてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -337,10 +337,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room3",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "あの……{tb}……",
 			typewriter = {
@@ -349,14 +349,14 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_explorer_room3",
-			hidePaintObj = true,
-			actorName = "ローラー",
 			side = 2,
-			say = "ご飯を食べ終わったら……明日の恋愛運を占ってあげましょうか？",
+			bgName = "bg_project_explorer_room3",
 			tbActor = true,
+			actor = 3200,
+			actorName = "ローラー",
+			hidePaintObj = true,
+			say = "ご飯を食べ終わったら……明日の恋愛運を占ってあげましょうか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -366,10 +366,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_project_explorer_room3",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "…「星」のカードの意味を、少しだけ教えてあげますよ～",
 			typewriter = {

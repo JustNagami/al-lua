@@ -67,8 +67,8 @@ function var_0_0.Init(arg_2_0, arg_2_1)
 			end
 
 			setAnchoredPosition(iter_5_1, {
-				x = 0,
 				z = 0,
+				x = 0,
 				y = var_5_0
 			})
 		end

@@ -13,8 +13,8 @@ return {
 			},
 			arg_list = {
 				targetRelativeCorrdinate = {
-					hrz = 70,
-					vrt = -25
+					vrt = -25,
+					hrz = 70
 				}
 			}
 		},

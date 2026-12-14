@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_172",
-			say = "黒い石畳に縁取られた温泉が白い湯気を立ち上らせ、淡い桜の花びらが何枚か湯の上に浮かんでいる。",
 			bgm = "bar-soft",
+			say = "黒い石畳に縁取られた温泉が白い湯気を立ち上らせ、淡い桜の花びらが何枚か湯の上に浮かんでいる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 332210,
 			side = 2,
 			bgName = "star_level_bg_172",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 332210,
 			nameColor = "#A9F548FF",
 			say = "体を起こして湯から立ち上がった能代は周りの岩場に身を預け、こちらに向けて手を振った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

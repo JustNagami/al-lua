@@ -16,9 +16,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 200939,
 				time = 5,
-				target = "TargetSelf",
-				skill_id = 200939
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -27,14 +27,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 死神之影精英 定期刷新浮游炮",
 	time = 12,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 死神之影精英 定期刷新浮游炮",
+	init_effect = "",
+	id = 200945,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200945,
+	color = "yellow",
 	icon = 200945,
 	last_effect = ""
 }

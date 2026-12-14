@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 206030,
-			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "あ…お兄ちゃん！…にナビィ姉ちゃん…",
 			bgm = "qe-ova-1",
+			actor = 206030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "あ…お兄ちゃん！…にナビィ姉ちゃん…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ナビィ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ポンコツ{tb}見てよ。一人でぬいぐるみを抱えてぼーっとしてるなんて、わけわかんないね",
 			typewriter = {
 				speed = 0.05,
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_700",
 			hidePaintObj = true,
 			say = "ユニコーンは小さく頷いた後、首を横に振った。",
@@ -122,12 +122,12 @@ return {
 			}
 		},
 		{
-			actor = 206030,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも来てみたけど…ユニコーン、何をすればいいか分からなくて、だからここで考えてたの…",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その気持ちだけで十分だよ",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ユニコーンが来てくれてよかった",
 			typewriter = {
 				speed = 0.05,
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_700",
 			hidePaintObj = true,
 			say = "ユニコーンは笑顔を見せた。",
@@ -213,10 +213,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ナビィ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…ふーん、別にぐいぐいしなくても、ポンコツ{tb}に認めてもらえるのね",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_700",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ナビィ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ。べ、別に認められたいってわけじゃないからね！",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_700",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			fontsize = 24,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "ちょっと、たまにはこうやって甘えるのも悪くないかもって思っただけ…",
 			typewriter = {
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_700",
 			hidePaintObj = true,
 			say = "ユニコーンの頭を優しく撫でてから、ナビィと共にその場を後にした。",

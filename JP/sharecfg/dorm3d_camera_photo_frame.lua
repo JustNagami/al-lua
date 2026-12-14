@@ -27,8 +27,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 
 ;(function()
 	pg.base.dorm3d_camera_photo_frame[1001] = {
-		rarity = 2,
 		name = "デフォルト",
+		rarity = 2,
 		farme_path = "photo_frame_default",
 		frameTfName = "DefaultFrame",
 		desc = "入手するとカメラ機能で「デフォルト」フレームを適用可能",
@@ -47,8 +47,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1002] = {
-		rarity = 2,
 		name = "動画",
+		rarity = 2,
 		farme_path = "photo_frame_vcr",
 		frameTfName = "VcrFrame",
 		desc = "入手するとカメラ機能で「動画風」フレームを適用可能",
@@ -67,8 +67,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1003] = {
-		rarity = 2,
 		name = "切符",
+		rarity = 2,
 		farme_path = "photo_frame_counterfoil",
 		frameTfName = "CounterfoilFrame",
 		desc = "入手するとカメラ機能で「切符風」フレームを適用可能",
@@ -87,8 +87,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1004] = {
-		rarity = 3,
 		name = "プロマイド",
+		rarity = 3,
 		farme_path = "photo_frame_polaroid",
 		frameTfName = "InstantFrame",
 		desc = "入手するとカメラ機能で「プロマイド」フレームを適用可能",
@@ -107,8 +107,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1005] = {
-		rarity = 3,
 		name = "カード",
+		rarity = 3,
 		farme_path = "photo_frame_card",
 		frameTfName = "CardInstantFrame",
 		desc = "入手するとカメラ機能で「カード」フレームを適用可能",
@@ -127,8 +127,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1006] = {
-		rarity = 3,
 		name = "トレンド",
+		rarity = 3,
 		farme_path = "photo_frame_ins",
 		frameTfName = "InsFrame",
 		desc = "入手するとカメラ機能で「トレンド」フレームを適用可能",
@@ -147,8 +147,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1007] = {
-		rarity = 3,
 		name = "フィルム",
+		rarity = 3,
 		farme_path = "photo_frame_film",
 		frameTfName = "FilmFrame",
 		desc = "入手するとカメラ機能で「フィルム」フレームを適用可能",
@@ -167,8 +167,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1008] = {
-		rarity = 3,
 		name = "クルミ",
+		rarity = 3,
 		farme_path = "photo_frame_Wood",
 		frameTfName = "WoodFrame",
 		desc = "入手するとカメラ機能で「クルミ」フレームを適用可能",
@@ -187,8 +187,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1009] = {
-		rarity = 3,
 		name = "フォト",
+		rarity = 3,
 		farme_path = "photo_frame_Focus",
 		frameTfName = "FocusFrame",
 		desc = "入手するとカメラ機能で「フォト」フレームを適用可能",
@@ -207,8 +207,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1010] = {
-		rarity = 3,
 		name = "プレイヤー",
+		rarity = 3,
 		farme_path = "photo_frame_player",
 		frameTfName = "PlayerFrame",
 		desc = "入手するとカメラ機能で「プレイヤー」フレームを適用可能",
@@ -227,8 +227,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1011] = {
-		rarity = 3,
 		name = "メッセンジャー",
+		rarity = 3,
 		farme_path = "photo_frame_phone",
 		frameTfName = "PhoneFrame",
 		desc = "入手するとカメラ機能で「メッセンジャー」フレームを適用可能",
@@ -247,8 +247,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1012] = {
-		rarity = 3,
 		name = "ゴージャスゴールド",
+		rarity = 3,
 		farme_path = "photo_frame_picture",
 		frameTfName = "PictureFrame",
 		desc = "入手するとカメラ機能でフレームを適用可能",
@@ -267,8 +267,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1013] = {
-		rarity = 3,
 		name = "メモリアルガーデン",
+		rarity = 3,
 		farme_path = "photo_frame_train",
 		frameTfName = "TrainFrame",
 		desc = "入手するとカメラ機能でフレームを適用可能",
@@ -287,8 +287,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1014] = {
-		rarity = 3,
 		name = "レトロ現像",
+		rarity = 3,
 		farme_path = "photo_frame_tv",
 		frameTfName = "TVFrame",
 		desc = "入手するとカメラ機能でフレームを適用可能",
@@ -307,8 +307,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1015] = {
-		rarity = 3,
 		name = "ホロフィルム",
+		rarity = 3,
 		farme_path = "photo_frame_projection",
 		frameTfName = "ProjectionFrame",
 		desc = "入手するとカメラ機能でフレームを適用可能",
@@ -327,8 +327,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1016] = {
-		rarity = 3,
 		name = "古き日々の扉",
+		rarity = 3,
 		farme_path = "photo_drawframe",
 		frameTfName = "DrawFrame",
 		desc = "入手するとカメラ機能でフレームを適用可能",
@@ -347,8 +347,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1017] = {
-		rarity = 3,
 		name = "未だ見ぬフィルム",
+		rarity = 3,
 		farme_path = "photo_Film2Frame",
 		frameTfName = "Film2Frame",
 		desc = "入手するとカメラ機能でフレームを適用可能",

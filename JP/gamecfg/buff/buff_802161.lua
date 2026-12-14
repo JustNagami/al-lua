@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 802161,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802161,
+	color = "red",
 	icon = 802160,
 	last_effect = "",
 	effect_list = {
@@ -28,8 +28,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_KölnMETA_1",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_TAG_EHC_KölnMETA_1"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_KölnMETA_2",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_TAG_EHC_KölnMETA_2"
 			}
 		},
 		{
@@ -50,8 +50,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_KölnMETA_3",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_TAG_EHC_KölnMETA_3"
 			}
 		}
 	}

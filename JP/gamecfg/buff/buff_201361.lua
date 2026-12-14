@@ -1,7 +1,7 @@
 return {
-	time = 2,
-	name = "2025荷兰活动 扬起郁金之旗",
 	init_effect = "",
+	name = "2025荷兰活动 扬起郁金之旗",
+	time = 2,
 	stack = 1,
 	id = 201361,
 	picture = "",

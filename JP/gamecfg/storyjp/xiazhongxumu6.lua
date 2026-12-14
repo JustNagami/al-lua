@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -30,19 +30,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue",
 			say = "会議をまた一つ終え、ライオンは疲れた体をぐっと伸ばした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,10 +53,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふわぁ……クレオパトラ、次の会議は何時から？",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "む。遠いし……高所まで行くのはだるいな……",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あははは……ゆっくりお休みできるじゃありませんか",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その必要はない。すっかりやる気が出た。もう一度、計画を見直すとしよう",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ、お茶とお菓子をお持ちしますね",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ……おい！そんなに急ぐな！",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここの絨毯を汚して、メイド隊に特訓へ連れていかれても我は助けんぞ",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はいっ……！",
 			typewriter = {
 				speed = 0.05,
@@ -224,22 +224,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_321",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -263,9 +263,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_321",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_321",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -289,9 +289,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_321",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_321",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -319,9 +319,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_321",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_321",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -355,9 +355,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -368,10 +368,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzzz……",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……はっ！？",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何が中止だって……！？……中止させてたまるか！",
 			typewriter = {
 				speed = 0.05,
@@ -433,10 +433,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しまった……いつの間に眠ってたんだ……",
 			typewriter = {
 				speed = 0.05,
@@ -447,10 +447,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今は……3時15分か。うむ……寝過ごしてはいない……",
 			typewriter = {
 				speed = 0.05,
@@ -461,10 +461,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………ちょっと待て。中止だと？",
 			typewriter = {
 				speed = 0.05,
@@ -475,10 +475,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうよ。ごきげんよう、ライオン",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ああ、タイガーか",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何があった？なぜ会議が中止に？しかもよりによってお前が知らせに来るとは……",
 			typewriter = {
 				speed = 0.05,
@@ -522,10 +522,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ロイヤル本島の周辺で異常事態が起きたの。みんな調査に向かってるわ",
 			typewriter = {
 				speed = 0.05,
@@ -536,10 +536,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい、これが初報の報告書よ",
 			typewriter = {
 				speed = 0.05,
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "タイガーは静かに書類を置き、そのまま踵を返した。",
@@ -561,10 +561,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "待て……もう行くのか？",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			portrait = 202380,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
+			actorName = "タイガー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "タイガー",
+			hidePaintObj = true,
 			say = "ええ、私も行くから",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			portrait = 202380,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
+			actorName = "タイガー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "タイガー",
+			hidePaintObj = true,
 			say = "ふふ♪ええ、またすぐに会えるわ",
 			typewriter = {
 				speed = 0.05,
@@ -613,27 +613,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue",
 			say = "眠気を覚ますと、ライオンは戸惑いながら報告書を開いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -644,10 +644,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "セイレーンもいなくなったというのに、総出で調べるほどの異常事態など……",
 			typewriter = {
 				speed = 0.05,
@@ -658,10 +658,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "む……現場は海峡群島か。それなら確かに少し近いな……",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……商船隊が行方不明……沿岸警備艦隊が消失……特定範囲に入った観測機はすべて通信途絶……",
 			typewriter = {
 				speed = 0.05,
@@ -686,10 +686,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……各島との連絡は悉く断絶、光学観測機器にまで妨害あり……",
 			typewriter = {
 				speed = 0.05,
@@ -700,10 +700,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……何らかの特殊な鏡面海域に巻き込まれたものと推測…と？",
 			typewriter = {
 				speed = 0.05,
@@ -714,10 +714,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふむ……書かれている状況は確かに鏡面海域らしい特徴を感じるな",
 			typewriter = {
 				speed = 0.05,
@@ -728,10 +728,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だがセイレーンの「主機」をすべて破壊したんだ……そんな新しい鏡面海域など、どこから湧いたのだ？",
 			typewriter = {
 				speed = 0.05,
@@ -742,10 +742,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "道理でみんな総出で調査するわけだ……",
 			typewriter = {
 				speed = 0.05,
@@ -756,10 +756,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……まあいい、ちょうどメセケテットがLD港で物資を積んでいるところだ",
 			typewriter = {
 				speed = 0.05,
@@ -770,10 +770,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鏡面海域だろうと何だろうと……そいつを使って中に乗り込んでみれば分かるだろう",
 			typewriter = {
 				speed = 0.05,
@@ -784,10 +784,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "クレオパトラ、メセケテットに出航準備をさせろ！",
 			typewriter = {
 				speed = 0.05,
@@ -798,10 +798,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本番前に、ひとつ肩慣らしといこうじゃないか！",
 			typewriter = {
 				speed = 0.05,
@@ -812,10 +812,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かしこまりました！",
 			typewriter = {
 				speed = 0.05,

@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-hrr-pv",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
-			say = "――――！",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "辺境線上にて、帝国の防壁は異界を隔てていた。",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "戦う者一人一人の傍らに光が漂い、その攻撃に邪悪を駆逐する力を付与している。",
 			typewriter = {
@@ -263,21 +263,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 3,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -299,19 +299,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
-			say = "――――！",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "状況を把握した後、経験豊富なサルデーニャ同盟連合諸国は直ちに戦力を組織し、黒き領域に対して反撃を仕掛けた。",
 			typewriter = {
@@ -395,11 +395,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "華麗なる玉座で空を翔け、マルコ・ポーロは敵との制空権を争いながら、空の下での戦いを指揮している。",
 			typewriter = {
@@ -454,17 +454,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -502,9 +502,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "「法聖」",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "複縦陣よ、複縦陣――",
@@ -513,17 +513,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -547,9 +547,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "「法聖」",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "編隊がまばらだわ！そんなことで敵の封鎖を突破できると思っているの？",
@@ -558,17 +558,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -590,10 +590,10 @@ return {
 			}
 		},
 		{
-			actor = 405070,
+			factiontag = "神聖総連帝国",
 			side = 2,
 			bgName = "star_level_bg_504",
-			factiontag = "神聖総連帝国",
+			actor = 405070,
 			nameColor = "#A9F548FF",
 			say = "これはこれは……一風変わった法聖ですね",
 			typewriter = {
@@ -601,17 +601,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

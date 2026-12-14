@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "作戦委任機能では、仲間たちを自動でステージに出撃させ熟練度を入手できるわ！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -20,9 +20,9 @@ return {
 			style = {
 				text = "デイリー任務などで入手できる「作戦全権委任状」を消費すると、通常出撃時と同様のクリア報酬を入手可能よ！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -33,9 +33,9 @@ return {
 			style = {
 				text = "連続作戦を完全自動で1度クリアすると、そのステージの作戦委任が可能になるわ！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},

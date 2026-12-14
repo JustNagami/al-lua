@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "病床で機械の稼働音を聞きながら、思考は次第に落ち着いてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -132,28 +132,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "star_level_bg_493",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あなたと離れてから、私は「実験場θ」でアンチエックスの越境実験を妨害し、彼女たちの実験成果を奪った",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -170,27 +170,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――……実験場θ？またシングルコードの実験場か……",
 			bgm = "story-commander-up",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――……実験場θ？またシングルコードの実験場か……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "心の中で嫌な予感が湧き上がった。",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "すぐさまこっちのエリザベスに連絡し、ミスDにつなげるよう伝えた。おそらく今はミスDしか「META」のエリザベスと連絡が取れないだろう。",
@@ -241,28 +241,28 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_503",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え……まさか下僕のところでそんな事が…？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -273,10 +273,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから彼女は去る前に、キャメロットの出撃準備を済ませるように言い残してたのね……",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これで全てが繋がったわ。今すぐミスDに状況を確認してもらう",
 			typewriter = {
 				speed = 0.05,
@@ -301,10 +301,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ミスD、聞こえたかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -334,9 +334,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_503",
 			paintingNoise = true,
-			dir = 1,
 			actor = 900430,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -346,17 +346,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -384,8 +384,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -397,10 +397,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "位置さえ特定できれば、キャメロットで向かうことができるわ",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも、実験場の支援となると、今の戦力はちょっと心許ないわね……",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "他の陣営にも連絡して、大艦隊でも編成する？",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わかったわ。下僕は？",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では艦隊を召集して待ってるわ",
 			typewriter = {
 				speed = 0.05,
@@ -516,27 +516,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "エリザベスとの通信をわざわざ隠すような事はしなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -544,8 +544,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "通信が終わると、病室で即座に激しい議論が巻き起こった。",
@@ -597,10 +597,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夢の中で、この新装備について色々知ることができたの……きっとお役に立てるはずだわ",
 			typewriter = {
 				speed = 0.05,
@@ -636,10 +636,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私もよ！今回は絶対に置いていかないでね！",
 			typewriter = {
 				speed = 0.05,
@@ -647,8 +647,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -673,10 +673,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なにより、指揮官には事務サポートが必要でしょう！",
 			typewriter = {
 				speed = 0.05,

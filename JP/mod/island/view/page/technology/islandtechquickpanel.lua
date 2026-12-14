@@ -1,9 +1,9 @@
 local var_0_0 = class("IslandTechQuickPanel", import("view.base.BaseSubView"))
 
 var_0_0.TOGGLE_STATUS = {
+	NORMAL = "normal",
 	FINISHED = "finished",
-	STUDYING = "studying",
-	NORMAL = "normal"
+	STUDYING = "studying"
 }
 
 function var_0_0.getUIName(arg_1_0)

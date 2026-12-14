@@ -7,14 +7,14 @@ return {
 	},
 	scripts = {
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "ああ～助手、待ってたよ",
 			bgm = "theme-weimu",
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ああ～助手、待ってたよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -24,8 +24,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "建物の中に入った途端、アンジュはこちらに質問するヒマすら与えず、すぐ仕事を投げてきた。",
@@ -122,28 +122,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_cccpv2_7",
+			bgm = "theme-uc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アンジュが謎のボタンを押すと、居心地の良い別荘地が一瞬にして厳かな会議会場へと変化した。",
-			bgm = "theme-uc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			dir = 1,
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "ここ数日会った顔もあれば初対面の人もいる。ぼんやりとした黒い影だけの人もいた。これが「音声のみ」の人たちなのだろう。",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "急遽開かれたとは思えないほどスムーズに、あっという間に採決フローに入った。",
@@ -302,29 +302,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "議題1：明日の理事会の観測行動は通常通り実施するか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,13 +332,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -370,20 +370,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "賛成22票、反対0票、棄権0票。議題1は満場一致で可決",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "明日は「ヘレナ」がわざわざ設定した重要なタイミングだ。どんな計画であれ、無事に実行されることを願っている。",
@@ -415,13 +415,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -453,20 +453,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "賛成15票、反対1票、棄権6票。議題2は過半数で可決",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "この議題では、オースタ、コレット、ユトピア、リョウコ・アマハラ、李華、スティーブンJr、ルートヴィヒらが賛成票を投じた。",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "一方、ソフィアは反対票を投じた。",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "アンジュやプリンセス・マリアらは棄権票を投じ、自分も同じく棄権票を投じた。",
@@ -533,13 +533,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -571,20 +571,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "賛成11票、反対4票、棄権7票。賛成票が反対票を上回ってるけど、過半数には達せず…行き詰まりになっちゃったね……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -618,13 +618,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "オブザーバー・零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "オブザーバー・零",
+			hidePaintObj = true,
 			say = "アンチエックスシステム、オーダーを受領しました",
 			typewriter = {
 				speed = 0.05,
@@ -671,13 +671,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "オブザーバー・零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "オブザーバー・零",
+			hidePaintObj = true,
 			say = "議長、委員各位、アンチエックスシステムは結論を導き出した",
 			typewriter = {
 				speed = 0.05,
@@ -698,13 +698,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "オブザーバー・零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "オブザーバー・零",
+			hidePaintObj = true,
 			say = "本日の議題3：私たちは{playername}の今後の行動を支持すべきか？",
 			typewriter = {
 				speed = 0.05,
@@ -712,13 +712,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "オブザーバー・零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "オブザーバー・零",
+			hidePaintObj = true,
 			say = "アンチエックスシステムの結論は「賛成」です",
 			typewriter = {
 				speed = 0.05,
@@ -778,8 +778,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "極めて重大な問題が、驚くほど短時間で採決を終えた。",
@@ -789,8 +789,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "挨拶も、補足も、最後を締めくくる言葉もなかった。",
@@ -800,8 +800,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "たとえこれが最後の会議であろうと、世界の運命を決定づけるものであろうと……",
@@ -811,8 +811,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "自分がまだ恍惚としている中で、会場の人影と光は次々と消えていった。",
@@ -822,30 +822,30 @@ return {
 			}
 		},
 		{
-			actor = 900333,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "えー。少し待ちたまえ",
 			bgm = "story-dailyfuture-soft",
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "えー。少し待ちたまえ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -871,8 +871,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "懐かしい呼び声が自分を現実に引き戻し、厳かな会場にほのかな温もりをもたらした。",
@@ -882,8 +882,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "オースタが二つのぼんやりとした光の塊と優雅な女性を連れて近づいてきた。ソフィアとアンジュもその後を続いた。",
@@ -1126,28 +1126,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_570",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ちょっとした寸劇が終わると、会議会場の空間が完全に消え、気づくとまたアンジュの別荘に戻っていた。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1155,8 +1155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "会場から去る直前、近くにいたソフィアが何かを呟いていたような気がした。",
@@ -1168,28 +1168,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
 			actor = 900407,
 			actorName = "ソフィア",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "皆さん…私は必ず戻ってきます",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1200,10 +1200,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "ソフィア",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "待っていてください",
 			typewriter = {
 				speed = 0.05,

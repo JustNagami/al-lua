@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
-			say = "ミステリアスな町に凛とした満月の光が射している。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "ミステリアスな町に凛とした満月の光が射している。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "これもこれで情緒あふれる光景と言えるが――背後から迫りくる馬の音を無視できればの話だ。",
@@ -41,10 +41,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ…はぁ…もっと速く走って！",
 			typewriter = {
 				speed = 0.05,
@@ -55,10 +55,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "絶対に捕まっちゃだめだ！！",
 			typewriter = {
 				speed = 0.05,
@@ -66,8 +66,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "自称・レジェンド探索者のブリストル、そしてそのアシスタントの自分は今、「首なし騎士」の頭を抱えながら、町の出口を目掛けて必死に走っている。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "その本来の持ち主である馬に乗った騎士に追われているのだ。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "どうしてこうなったかというと、すべては彼女が図書館で見つけ出した『首なし騎士 その伝説に潜む真実』という名の写本から始まる――",
@@ -112,10 +112,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう！こんな時に「話せば長くなる」みたいな顔をしないでよ！",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まぁ、雇ったのはブリストルだし、責任持ってここから無事に連れ出すけど…",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "と、とにかくしっかりついてきて！もっともっと速く！",
 			typewriter = {
 				speed = 0.05,
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "そう言ったブリストルだが、首なし騎士の頭をしっかり抱えて離さない。",
@@ -162,12 +162,12 @@ return {
 			}
 		},
 		{
-			actor = 101492,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101492,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "データくん857、ブリストルたちに限界が来たら、背中からプッシュしてね！",
 			typewriter = {
 				speed = 0.05,
@@ -200,13 +200,13 @@ return {
 			}
 		},
 		{
-			actor = 101492,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 101492,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もし足が止まったらそれこそ終わりだよ！",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――心配すんな！ブリストルが止まらない限り、後ろに自分がいる！",
 			typewriter = {
 				speed = 0.05,
@@ -228,13 +228,13 @@ return {
 			}
 		},
 		{
-			actor = 101492,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 101492,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！",
 			typewriter = {
 				speed = 0.05,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "蒼白の月明かりの下で走り続けた。",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "そんな中、周りの景色はますます荒廃になっていき――",
@@ -267,10 +267,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「荒れ果てた沼地を濃い霧が覆い…」",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「腐りきった植物の臭いが鼻をつき、吐き気を催す…」",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「だが止まるわけにはいかない。立ち止まれば死、あるいは死よりも恐ろしい運命が待ち受けている」",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「背後から馬の走る足音がどんどん近づいてきて…いや、あれはとても生き物が発する音とは思えない…」",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「ああ、どんどん近く…金属の甲冑から発する音と、人ならざるものの低い唸り声…」",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「何もない騎士の首から、黒い煙が噴き出しているのを見た…」",
 			typewriter = {
 				speed = 0.05,
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "息が切れ切れになりながらも語り続けたブリストル。",
@@ -375,10 +375,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう！これで緊迫な雰囲気を出せばもっと速く走れるかなと思って！",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほら、こっちは二人で四本足で、馬に乗った首無し騎士も四本足だから！",
 			typewriter = {
 				speed = 0.05,
@@ -400,12 +400,12 @@ return {
 			}
 		},
 		{
-			actor = 101492,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101492,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同じ四本足、こっちが引けを取る理由はないと思うよ！",
 			typewriter = {
 				speed = 0.05,
@@ -413,8 +413,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "あまりにも奇天烈な発想に呆れながらなんとか頷いてフォローしてみた。その時、ふと写本に別のことも書かれていたのを思い出した。",
@@ -476,10 +476,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "時間稼ぎか…じゃあ今すぐ来た道を引き返すのはどう？",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "向こうもブリストルたちが反転すると思わないだろうし、捕まらないように気を付けて進めば、だいぶ時間が稼げるはず！",
 			typewriter = {
 				speed = 0.05,
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "そう言うとブリストルは騎士の頭を抱えた手とは逆の手をこっちの手に置いてきた。",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "肌から熱が伝わり、緊張のせいか、はたまた全力疾走のせいか汗ばんでいることも分かる。",
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "手を握り返し方向を変え、今度は町に向かって駆け出した。",
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "レジェンド探索者のブリストルは爽やかに笑った。",
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "このスリリング満点な逃走劇をどうやら心底楽しんでいるようだ。",
@@ -572,10 +572,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さぁ、夜明けを目指して逃げ続けよう！",
 			typewriter = {
 				speed = 0.05,
@@ -583,8 +583,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

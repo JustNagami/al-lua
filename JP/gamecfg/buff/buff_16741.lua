@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 150
+				number = 150,
+				attr = "airPower"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 150
+				number = 150,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -39,8 +39,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 150
+					number = 150,
+					attr = "airPower"
 				}
 			},
 			{
@@ -50,34 +50,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 150
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "airPower",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 200
+					number = 150,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -91,8 +65,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 250
+					number = 200,
+					attr = "airPower"
 				}
 			},
 			{
@@ -102,8 +76,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 250
+					number = 200,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -117,8 +91,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 300
+					number = 250,
+					attr = "airPower"
 				}
 			},
 			{
@@ -128,8 +102,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 300
+					number = 250,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -143,8 +117,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 350
+					number = 300,
+					attr = "airPower"
 				}
 			},
 			{
@@ -154,8 +128,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 350
+					number = 300,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -169,8 +143,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 400
+					number = 350,
+					attr = "airPower"
 				}
 			},
 			{
@@ -180,8 +154,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 400
+					number = 350,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -195,8 +169,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 450
+					number = 400,
+					attr = "airPower"
 				}
 			},
 			{
@@ -206,8 +180,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 450
+					number = 400,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -221,8 +195,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 500
+					number = 450,
+					attr = "airPower"
 				}
 			},
 			{
@@ -232,8 +206,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 500
+					number = 450,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -247,8 +221,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 550
+					number = 500,
+					attr = "airPower"
 				}
 			},
 			{
@@ -258,8 +232,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 550
+					number = 500,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -273,8 +247,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 600
+					number = 550,
+					attr = "airPower"
 				}
 			},
 			{
@@ -284,15 +258,41 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 600
+					number = 550,
+					attr = "attackRating"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 600,
+					attr = "airPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 600,
+					attr = "attackRating"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 3,

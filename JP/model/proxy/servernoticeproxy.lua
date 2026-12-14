@@ -35,57 +35,57 @@ end
 
 function var_0_0.testData(arg_3_0, arg_3_1)
 	table.insert(arg_3_1, ServerNotice.New({
-		btn_title = "DEWENJUN layer test",
-		title_image = "<config type = 2 param = {'OTHERWORLD_MAP', {openTerminal = true,terminalPage = 2, testData = asddws}} />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
-		id = 1301,
-		icon = 4,
 		time_des = "2018/08/23",
+		title_image = "<config type = 2 param = {'OTHERWORLD_MAP', {openTerminal = true,terminalPage = 2, testData = asddws}} />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
 		title = "test",
 		content = "",
+		btn_title = "DEWENJUN layer test",
+		id = 1301,
+		icon = 4,
 		tag_type = 1,
 		version = tostring(1)
 	}))
 	table.insert(arg_3_1, ServerNotice.New({
-		btn_title = "DEWENJUN test",
-		title_image = "<config type = 2 param = {'OTHERWORLD_MAP'} />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
-		id = 1302,
-		icon = 4,
 		time_des = "2018/08/23",
+		title_image = "<config type = 2 param = {'OTHERWORLD_MAP'} />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
 		title = "test",
 		content = "",
+		btn_title = "DEWENJUN test",
+		id = 1302,
+		icon = 4,
 		tag_type = 1,
 		version = tostring(2)
 	}))
 	table.insert(arg_3_1, ServerNotice.New({
-		btn_title = "URL test",
-		title_image = "<config type = 1 param = 'https://www.google.com' />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
-		id = 1303,
-		icon = 4,
 		time_des = "2018/08/23",
+		title_image = "<config type = 1 param = 'https://www.google.com' />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
 		title = "test",
 		content = "",
+		btn_title = "URL test",
+		id = 1303,
+		icon = 4,
 		tag_type = 1,
 		version = tostring(3)
 	}))
 	table.insert(arg_3_1, ServerNotice.New({
-		btn_title = "URL test",
-		title_image = "<config type = 2 param = {'scene court yard', {OpenShop = true}} />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
-		id = 1304,
-		icon = 4,
 		time_des = "2018/08/23",
+		title_image = "<config type = 2 param = {'scene court yard', {OpenShop = true}} />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
 		title = "test",
 		content = "",
+		btn_title = "URL test",
+		id = 1304,
+		icon = 4,
 		tag_type = 1,
 		version = tostring(4)
 	}))
 	table.insert(arg_3_1, ServerNotice.New({
-		btn_title = "URL test",
-		title_image = "<config type = 3 param = 5292 />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
-		id = 1305,
-		icon = 4,
 		time_des = "2018/08/23",
+		title_image = "<config type = 3 param = 5292 />https://blhxusstatic.oss-us-east-1.aliyuncs.com/bulletinboard_test.png",
 		title = "test",
 		content = "",
+		btn_title = "URL test",
+		id = 1305,
+		icon = 4,
 		tag_type = 1,
 		version = tostring(4)
 	}))

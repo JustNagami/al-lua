@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……ふぅ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "昨日は一日中遊園地を楽しんだ後、自分の部屋のベッドに倒れ込んでいた。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "そして今、意識がぼんやりとしている中、ふと些細な違和感があることに気づいた。",
@@ -58,10 +58,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900454,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "ふふん。グッドモーニング指揮官！",
 			typewriter = {
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "ギシッとベッドから音がして、それからいきなり少女の重量が体にのしかかった。",
@@ -190,8 +190,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -284,10 +284,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官は目を閉じて、アタシにぜーんぶ任せてくれればいいから！",
 			typewriter = {
 				speed = 0.05,
@@ -298,10 +298,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まずはオイルを塗って……うーん♪いい匂い～。んでこれを手のひらで温めて……",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "温められたオイルが肩と背中に塗りたくられ、淡い香りが鼻腔に充満してきた。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "そしてちょうどいい力加減のマッサージが施術され始めた。",
@@ -347,10 +347,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうやら昨日は本当に遊び疲れてるみたい。だってほら、筋肉が全部ガチガチだもん",
 			typewriter = {
 				speed = 0.05,
@@ -358,12 +358,12 @@ return {
 			}
 		},
 		{
-			actor = 900454,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900454,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それで…遊園地は楽しかった？感想をちょっと教えてくれない？",
 			typewriter = {
 				speed = 0.05,
@@ -396,13 +396,13 @@ return {
 			}
 		},
 		{
-			actor = 900454,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900454,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！指揮官がそんなに遊べたのはだいぶ久しぶりでしょ～",
 			typewriter = {
 				speed = 0.05,
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "他愛のない会話をしながらリズミカルなマッサージを受け、なんだか眠気が再び襲ってきた………",
@@ -424,10 +424,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おーい、指揮官、ここは？ここも押していい？",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "答えないなら押すよ！",
 			typewriter = {
 				speed = 0.05,
@@ -473,27 +473,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_109",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_109",
 			say = "夢と現実の狭間を漂う中、ブレマートンの少し愚痴っぽい独り言が聞こえた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -504,10 +504,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう……こんなにマッサージしてあげてるのにすやすや寝ちゃって",
 			typewriter = {
 				speed = 0.05,
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "ベッドが微かに揺れると、頬に温かく優しいキスをされた。",
@@ -542,10 +542,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぐっすり眠ってね、指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おやすみ♪",
 			typewriter = {
 				speed = 0.05,

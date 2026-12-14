@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "翌日。たおやかに澄んだ笛の音が聞こえてきた。",
@@ -28,12 +28,12 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "この曲は、あなたを想って吹かせていただきました",
 			typewriter = {
 				speed = 0.05,
@@ -51,13 +51,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "少しだけです。あなたをここへ導けたのですから、それでちょうどいいでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -65,13 +65,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "この笛の音はほかの人には聞こえません。あなただけのものです♪",
 			typewriter = {
 				speed = 0.05,
@@ -79,13 +79,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "変、ですか……雪のせいで音程が狂ってしまったのかもしれませんね",
 			typewriter = {
 				speed = 0.05,
@@ -93,13 +93,13 @@ return {
 			}
 		},
 		{
-			actor = 307053,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307053,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "あるいは、ただの気のせい……そんな些細なことにはどうかお気になさらず～",
 			typewriter = {
 				speed = 0.05,

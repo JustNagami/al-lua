@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "びっくりハウスに足を踏み入れた途端、熱波が押し寄せてきた。",
 			bgm = "story-magicalnight-pv",
+			say = "びっくりハウスに足を踏み入れた途端、熱波が押し寄せてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -41,11 +41,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "炎に包まれた巨大な鉄の輪がテントの中央に据えられ、周囲の空気が陽炎のように揺らいでいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -55,11 +55,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "その鉄の輪のそばには少女の姿が――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,8 +84,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "少女は跳躍し、燃える鉄の輪を軽やかにくぐり抜け、空中で二回転してから見事に着地した。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,11 +108,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "そして入口に立っている自分に振り向いた。まるで自分が来たことを最初から知っていたかのように。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -137,8 +137,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "少女は嬉しそうに駆け寄ってきて、ぎゅっと手を握ってきた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -162,10 +162,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――確かにすごかった",
 			typewriter = {
 				speed = 0.05,
@@ -190,11 +190,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "少女が指差した先には、数羽のフクロウが棚の上にきちんと並んで止まっており、丸い目を一斉にこちらへ向けていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,11 +204,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "こちらの視線に気づいたのか、フクロウたちは揃って小首を傾げて挨拶した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,8 +247,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "少女の口笛に合わせて、フクロウたちはくるくる回ったり、宙返りしたり、隊列を組んで飛んだりとパフォーマンスをした。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,10 +259,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（パチパチパチ）",
 			typewriter = {
 				speed = 0.05,
@@ -301,11 +301,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "そう言いながら、少女はこちらへ身を寄せ、顔を上げてこちらを見つめた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -329,11 +329,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "言葉を言い終える前に、彼女のお腹が盛大にぐうっと鳴り響いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,11 +343,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "慌ててお腹を押さえた少女は頬を赤く染め、気まずそうな笑みを浮かべた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,11 +371,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "彼女の視線はこちらの手元に吸い込まれた――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -385,11 +385,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "なんと、知らぬ間にお弁当が入った袋が足元にあった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -400,11 +400,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……まさか、自分も手品を覚えたのか……？",
 			typewriter = {
 				speed = 0.05,
@@ -415,11 +415,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "何が起きたのか理解する暇もなく、少女は大喜びして全身をぐっと寄せてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -444,8 +444,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "お弁当の袋を渡すと、彼女は袋から弁当箱を取り出した。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,8 +457,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "手慣れた様子でそれを開けると、目がキラキラと輝き出した。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -496,10 +496,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……覚えてる？前に会ったことがあるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "少女はもごもごと口いっぱいに頬張りながら答えた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -536,11 +536,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "お弁当箱はあっという間に空になり、満足げにお腹をぽんぽんと可愛く叩くと、少女は微笑んだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -565,11 +565,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――どういたしまして。でも会ったことがあるって――それはどこで？",
 			typewriter = {
 				speed = 0.05,
@@ -594,11 +594,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "少女は立ち上がって目の前まで来ると、不意に指で頬をつんとつついた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -676,11 +676,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "彼女はいたずらっぽくウインクし、こっちの肩をぽんと軽く叩いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -732,8 +732,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "ごく当たり前のことを言っているかのような、その声はこちら胸の奥にじんわりと、言葉にできないさざ波を立てた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

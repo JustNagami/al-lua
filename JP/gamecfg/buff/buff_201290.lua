@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 战车改造域 避免对BOSS生效",
 	time = 3,
-	color = "yellow",
+	name = "2025拉斐尔活动 战车改造域 避免对BOSS生效",
+	init_effect = "",
+	id = 201290,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201290,
+	color = "yellow",
 	icon = 201290,
 	last_effect = "",
 	effect_list = {

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			bgm = "story-china",
 			side = 2,
 			bgName = "star_level_bg_144",
 			spine = true,
 			withoutActorName = true,
-			bgm = "story-china",
+			hideRecordIco = true,
 			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "ある夜。異香が夢に入り込み、意識が深い眠りから呼び覚まされた。",
@@ -22,14 +22,14 @@ return {
 			}
 		},
 		{
-			actor = 502121,
 			side = 2,
 			bgName = "star_level_bg_144",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "気がつけば、自分は海籌の傍にいた。当の海籌は机に向かって何かを調合しているようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -451,9 +451,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_144",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_144",
 			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "指揮官、私の言う通りにして……この骨抜きにする「至香」を……嗅ぎ取れたかしら？",
@@ -462,17 +462,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

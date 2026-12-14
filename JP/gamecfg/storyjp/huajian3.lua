@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"花と剣の魔術師\n\n<size=45>三 花のステージ</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_520",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ショーでやるマジックが決まると、二人でマジックボックスを母港の裏にある静かな庭園まで運んだ。",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "午後の太陽は枝葉を照らして、まだら模様の光を映し出し、そよ風は花の香りを運び――",
@@ -57,10 +57,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官～見て！ここがステージだよ！",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん。いい日差しにそよ風や花の香りがして……ここはエレガントなホールより落ち着けるから……",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "マジックがもたらすその純粋な驚きも、ここならより際立つと思うよ",
 			typewriter = {
 				speed = 0.05,
@@ -138,10 +138,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん！雰囲気作りはとても大切なんだから",
 			typewriter = {
 				speed = 0.05,
@@ -149,12 +149,12 @@ return {
 			}
 		},
 		{
-			actor = 901050,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "スリルある「指揮官のハートをぶすっと！」マジックももちろん例外じゃないよ",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……なんだか怖そうだな…別の名前にしないか？",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――このマジックって、ソードボックスイリュージョンって名前じゃなかったっけ…？なんでそんな名前に…？",
 			typewriter = {
 				speed = 0.05,
@@ -245,13 +245,13 @@ return {
 			}
 		},
 		{
-			actor = 901050,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふーん。大人しく待ってて！",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "安心して！箱の穴は全部ちゃんと計算して開けたから、絶対に安全だよ！",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして、あたしがこの鋭そうに見える小道具の剣で、穴に貼られている紙を突き刺して……",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "グサッ！グサッ！グサッ！っと、外から見れば箱がハリネズミのように突き刺され、完全に貫通したかのように見える！",
 			typewriter = {
 				speed = 0.05,
@@ -343,10 +343,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういうことっ！剣を全て引き抜いて箱を開けたらあら不思議！傷一つない指揮官がふつーに歩き出す！",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きっと観客はみんな驚くはずよ！",
 			typewriter = {
 				speed = 0.05,
@@ -384,10 +384,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、心配しないで！こういうのは初めてやるけど、マジックはどれも共通のコツがあるから！",
 			typewriter = {
 				speed = 0.05,
@@ -398,10 +398,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしはすっごく期待してるからね？このマジックを指揮官と一緒にできるんだもん！",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも完璧にこなせるようになるまで……まだみんなには見せられない！",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なので、指揮官〜。今日はあたしの「専属助手」兼「テスト要員の第一号」になってもらうよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一切ケガなく、指揮官も楽しく中から出てこられるまでは！",
 			typewriter = {
 				speed = 0.05,
@@ -467,10 +467,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これはマジックで一番大事な演出だから！みんなの歓声よりもずっとずっと大事だよ～",
 			typewriter = {
 				speed = 0.05,

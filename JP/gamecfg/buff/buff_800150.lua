@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 800150,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -24,9 +24,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
+				skill_id = 800151,
 				maxTargetNumber = 0,
 				target = "TargetSelf",
-				skill_id = 800151,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -55,14 +55,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 800150,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 800150,
+	color = "red",
 	icon = 800150,
 	last_effect = ""
 }

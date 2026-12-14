@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "街に明かりが灯り始める頃、最後の書類に目を通し終えてようやく一息つけ、再びアンケートを確認した。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-10",
+			say = "街に明かりが灯り始める頃、最後の書類に目を通し終えてようやく一息つけ、再びアンケートを確認した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "すると、ピンクの文字で書かれているアンケートに目を惹かれた。",
@@ -62,11 +62,11 @@ return {
 		{
 			portrait = 499100,
 			side = 2,
-			nameColor = "#A9F548FF",
+			actorName = "メークレンブルク",
 			dir = 1,
 			blackBg = true,
 			bgm = "story-dazy-style",
-			actorName = "メークレンブルク",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……ありきたりなバカンスの構想など、夜の魔女にとっては凡俗なる囁きに等しい！",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -85,11 +85,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 499100,
-			actorName = "メークレンブルク",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "メークレンブルク",
 			hidePaintObj = true,
 			say = "ゆえに私は望む。静寂なる夜空を引き裂くパーティー！舞踏会！即ち究極の饗宴なり！！",
 			typewriter = {
@@ -100,11 +100,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 499100,
-			actorName = "メークレンブルク",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "メークレンブルク",
 			hidePaintObj = true,
 			say = "エレキギターを唸らせ、ビートで大地を揺らし、魔女の力と狂騒の調べをゴールデン・ベイの隅々まで轟かせよう！",
 			typewriter = {
@@ -116,18 +116,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――パーティー……舞踏会……エンタメイベント……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "背もたれに身を預け、ここ数日集まった要望を頭の中でまとめてみた。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "アイスの冷たさ、美酒の芳醇さ、ショッピングの楽しさ、パーティーの熱狂……これらの情景が混ざりあい、鮮やかなイメージとなって脳裏を駆け巡った。",
@@ -198,9 +198,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 601090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -210,17 +210,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "――――――！！",
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "執務室の扉が勢いよく開け放たれ、Z52は焦りを滲ませた顔で飛び込んできた。",
@@ -383,10 +383,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どっちも違うよ！そうじゃなくて、大事なことに気づいたの！",
 			typewriter = {
 				speed = 0.05,
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "Z52は真剣なまなざしで、こちらの両手をぎゅっと握りしめてきた。",
@@ -408,10 +408,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今まで何度も引き返してきたのは、ナビが悪かったわけでも、お腹が空いたからでもないよ！",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アタシの何よりも大切な宝物がまだ、母港に残ってたから！",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！指揮官のことだよ！",
 			typewriter = {
 				speed = 0.05,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "眩しいほどの笑顔を咲かせながらZ52は見つめてきた。",
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから一緒に行こう、指揮官！ゴールデン・ベイを目指してかっとばそう！",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "きらきらと期待に満ちたその瞳に感動しながらも、今にも駆け出そうとする彼女の肩をしっかり押さえて引き止めた。",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "母港のみんなを乗せてゴールデン・ベイへ向かうフライトは、あと24時間もしないうちに離陸するからだ。",

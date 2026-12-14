@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-mirrorheart-mystic",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_548",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_548",
 			say = "緊急連絡を受けた後、U-2501は浮上せずに、一人暗闇の中で待機していた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_548",
 			hidePaintObj = true,
 			say = "やがて、彼女は柔らかな光を感じた。",
@@ -62,10 +62,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_548",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……こんなところに光？",
 			typewriter = {
 				speed = 0.05,
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg1",
 			mode = 1,
+			bgName = "bg_hrr_cg1",
 			sequence = {
 				{
 					"",
@@ -82,17 +82,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -105,9 +105,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			hidePaintObj = true,
 			say = "おーい――聞こえる？",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "光と共に現れたのは、朧げな人影だった。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -160,9 +160,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			hidePaintObj = true,
 			say = "それはもちろん、君と儀式を完成させるために光となったからよ！",
 			typewriter = {
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -190,9 +190,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			hidePaintObj = true,
 			say = "そうよ、この儀式には助手がいるわ。誰かが概念錨を打ち込まないといけないの！",
 			typewriter = {
@@ -206,9 +206,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			hidePaintObj = true,
 			say = "君、ちょうど水中にいるでしょ？だから任せたわ～！",
 			typewriter = {
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -236,9 +236,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			hidePaintObj = true,
 			say = "概念錨はこの光のことよ。さあ、今からあなたが目で見て、あなたが耳で聞くの",
 			typewriter = {
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "一瞬。光の中に錨鎖のようなものが現れ、重々しい衝突音が響いてきた。",
@@ -263,9 +263,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			hidePaintObj = true,
 			say = "この光が概念錨よ。光に沿って下へ潜り、これを最深部まで導いて！",
 			typewriter = {
@@ -279,9 +279,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			hidePaintObj = true,
 			say = "これは全世界の存亡に関わってるわ。できるわよね？",
 			typewriter = {
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -318,27 +318,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_cg2",
 			say = "U-2501はたった一人、深淵へと進んでいく。今の深度はとうにかつての記録を超えていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -346,8 +346,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg2",
 			hidePaintObj = true,
 			say = "光は絶え間なく闇を追い払ってくれているが、形のない恐怖が徐々に締め付けていく。",
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
-			bgName = "bg_hrr_cg2",
+			side = 2,
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "bg_hrr_cg2",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……嫌な考え",
@@ -409,9 +409,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg2",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -433,8 +433,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg2",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -447,27 +447,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_cg1",
 			say = "一時間？……一日？……一週間？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "一ヶ月……一年……百年？",
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "時間が曖昧になっていき、薄い光の膜が隔てた外では、深淵が重苦しい圧力を放っている。",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "この光の膜はあまりに脆く、まるで次の瞬間に崩れ去り、即座に死が訪れるかのようだった。",
@@ -508,12 +508,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -531,11 +531,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
-			bgName = "bg_hrr_cg3",
+			side = 2,
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "bg_hrr_cg3",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……悪い考え……焦り始めている",
@@ -544,9 +544,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -568,8 +568,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -582,8 +582,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "U-2501",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神聖総連帝国",
 			dir = 1,
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg4",
 			mode = 1,
+			bgName = "bg_hrr_cg4",
 			sequence = {
 				{
 					"",
@@ -647,17 +647,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -671,8 +671,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "光が現れ始めた。",
@@ -682,8 +682,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "それは深淵の下方から来た、二筋目の光だった。",
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "光は徐々に拡散し、やがて一つの境界線を作り出し、水中と水面の間に再び境界つけた。",
@@ -704,8 +704,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "新たな水面の上には、光に満ちた世界が聳え立っている。",
@@ -715,8 +715,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "新世界――",
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "それはサルデーニャ同盟の世界――",

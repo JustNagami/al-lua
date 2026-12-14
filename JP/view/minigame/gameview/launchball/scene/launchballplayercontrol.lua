@@ -68,8 +68,8 @@ var_0_0.player_skill = {
 	{
 		cd_time = 0.5,
 		play_time = 0.25,
-		weight = 1,
 		name = "atk",
+		weight = 1,
 		type = var_0_5,
 		color = {
 			1,
@@ -98,8 +98,8 @@ var_0_0.player_skill = {
 	{
 		cd_time = 0,
 		play_time = 0,
-		weight = 0,
 		name = "panic",
+		weight = 0,
 		type = var_0_7,
 		buff = {
 			{
@@ -111,17 +111,17 @@ var_0_0.player_skill = {
 	{
 		cd_time = 0,
 		play_time = 1,
-		weight = 0,
 		name = "neglect",
+		weight = 0,
 		type = var_0_7,
 		buff = {
 			{
 				time = 999999,
 				type = var_0_0.buff_neglect,
 				active_rule = {
-					time = 10,
+					weight = 10,
 					play_time = 3.5,
-					weight = 10
+					time = 10
 				}
 			}
 		}
@@ -129,17 +129,17 @@ var_0_0.player_skill = {
 	{
 		cd_time = 0,
 		play_time = 1,
-		weight = 0,
 		name = "sleep",
+		weight = 0,
 		type = var_0_7,
 		buff = {
 			{
 				time = 999999,
 				type = var_0_0.buff_sleep,
 				active_rule = {
-					time = 10,
+					weight = 10,
 					play_time = 3,
-					weight = 10
+					time = 10
 				}
 			}
 		}
@@ -167,8 +167,8 @@ var_0_0.player_skill = {
 	{
 		cd_time = 0,
 		play_time = 0,
-		weight = 0,
 		name = "player3Time",
+		weight = 0,
 		type = var_0_7,
 		buff = {
 			{
@@ -178,18 +178,18 @@ var_0_0.player_skill = {
 		}
 	},
 	{
-		cd_time = 20,
 		name = "player4SkillA",
-		play_time = 1,
 		skill_direct = true,
 		script_time = 0.5,
+		cd_time = 20,
+		play_time = 1,
 		weight = 2,
 		type = var_0_6,
 		script = var_0_0.script_slash,
 		effect = {
-			distance = 200,
-			name = "Slash",
 			time = 0.7,
+			name = "Slash",
+			distance = 200,
 			direct = true,
 			remove_time = 0.5,
 			anim = "Slash"
@@ -198,8 +198,8 @@ var_0_0.player_skill = {
 	{
 		cd_time = 0,
 		play_time = 0,
-		weight = 0,
 		name = "player4SlashTime",
+		weight = 0,
 		type = var_0_7,
 		buff = {
 			{

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underheaven_0",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "かくして、赤黒い霧からなる「永夜」が一瞬にしてかき消された。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "信仰の心象たる光が満ち溢れ、地平線の果てまで神聖で穏やかな雰囲気に包まれた。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "純白の空間に、斉唱の声が響き渡る。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斉唱の声",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -82,11 +82,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「神の軍団よ、我が命を聞け」",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斉唱の声",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斉唱の声",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",

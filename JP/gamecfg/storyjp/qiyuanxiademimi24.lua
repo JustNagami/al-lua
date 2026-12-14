@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_177",
+			bgm = "story-enzecheng-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第三階層・寂滅の魔法塔",
-			bgm = "story-enzecheng-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "一行は寂滅の魔法塔の最上階に辿り着いた。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "最上階の王座には、うずくまって眠っている少女の姿があった。",
@@ -61,11 +61,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】アルビオン。エルダーエルフ王国の近衛団の団長。「淵層の主」。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】アルビオン。エルダーエルフ王国の近衛団の団長。「淵層の主」。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,10 +88,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "眠っているのでしょうか……私たちが来ても一切反応がないですね",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "気持ち良さそうに寝ている……見てるこっちも眠たくなっちゃう",
 			typewriter = {
 				speed = 0.05,
@@ -129,9 +129,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――簡単そうだけど……すごく罠っぽいというか……",
 			typewriter = {
 				speed = 0.05,
@@ -149,13 +149,13 @@ return {
 			}
 		},
 		{
-			actor = 804010,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "たぶん……罠じゃないと思う…",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_177",
-			actorName = "魔法聖典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "【特別ヒント】彼女にエルダーエルフの矢を突き刺せれば、トゥルーエンドへの分岐を迎えます。もし目を覚ましてしまった場合、とてもチャレンジングな戦いが待ち受けています",
 			typewriter = {
@@ -196,10 +196,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――チャレンジングな戦いか……やっぱりやめよう。今は先へ進むことが重要だ",
 			typewriter = {
 				speed = 0.05,
@@ -220,27 +220,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_177",
 			say = "アルビオンの体に触れた瞬間、エルダーエルフの矢は眩い光を放った",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -264,11 +264,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物の補足情報】浄化された後のアルビオン。純粋なエルフの力が使える。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物の補足情報】浄化された後のアルビオン。純粋なエルフの力が使える。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -317,10 +317,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アズィル城……またその名を聞くなんて……とても不思議な気持ちです。そこは私たちの国があった場所でした",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "過去の時代において、あの城では多くの勇気と誇り、そして忠誠と悲劇の物語がありました",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……かつて私たちは、三賢者の導きがあれば、必ずや故郷を厄災の子から取り返せると信じていました",
 			typewriter = {
 				speed = 0.05,
@@ -359,10 +359,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですが今となっては……いえ、もしかしたら、私を呼び覚ましたあなたたちなら、本当に世界を救う力を持っているかもしれません",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そこに今からあなたたちを案内しますね",
 			typewriter = {
 				speed = 0.05,

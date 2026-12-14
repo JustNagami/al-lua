@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "写真看板-检查阵营",
 	time = 0,
-	color = "red",
+	name = "写真看板-检查阵营",
+	init_effect = "",
+	id = 61080,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61080,
+	color = "red",
 	icon = 61080,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 61080,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

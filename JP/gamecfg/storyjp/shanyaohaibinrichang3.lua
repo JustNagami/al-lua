@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
-			say = "夜のバーエリアはひっそり静まり返り、カウンターの向こう側だけが柔らかな琥珀色に灯されていた。",
 			bgm = "doa-az-story-1",
+			say = "夜のバーエリアはひっそり静まり返り、カウンターの向こう側だけが柔らかな琥珀色に灯されていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,28 +27,28 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "寝る前の一杯をシャンディに作ってもらおうと来てみると、カウンターの向こうに堂々と置かれたバスタブに目を見張った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "立ちのぼる湯気の中でシャンディは一人、気だるげにバスタブの縁へと寄りかかり――揺らめく水面にはオレンジピールとローズマリーが数片、浮かんでいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -57,9 +57,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_145",
 			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "あら？いらっしゃい、指揮官さん……ちょうど今夜最初のお客様はどなたかしら……なんて考えていたところでした",
@@ -68,17 +68,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -100,14 +100,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "彼女は濡れた髪をかき上げながら、バスタブの縁へと腕を預けた。肩を伝う水滴が、波打つ湯面へとポトリと落ちていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,14 +155,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "彼女がそっと湯面を撫でると、広がったさざ波が灯りを映し、微笑む彼女の目を艶やかに照らした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -186,10 +186,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――この状態で？",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――自分が来るって分かってたのか？",
 			typewriter = {
 				speed = 0.05,
@@ -283,28 +283,28 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "氷がグラスに落ちる澄んだ音が、薄暗い空間に響いた。彼女は手際よくシェイカーを振り、その軌道は滑らかな弧を描く。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "そして手慣れた動きでカクテルを、冷やしておいたグラスへと注ぎ入れ、仕上げにフレッシュミントとライムを添えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,10 +344,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ、いつもよりまろやかに感じるな",
 			typewriter = {
 				speed = 0.05,
@@ -369,14 +369,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "ゆっくりとグラスを空ける。カクテルの温かさと立ち昇る湯気が、まるで一つに溶け合っていくかのようだった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

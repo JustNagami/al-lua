@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2026风帆四期 剧情战 我方风帆蛋船",
 	init_effect = "",
+	name = "2026风帆四期 剧情战 我方风帆蛋船",
+	time = 3,
 	stack = 1,
 	id = 201950,
 	picture = "",

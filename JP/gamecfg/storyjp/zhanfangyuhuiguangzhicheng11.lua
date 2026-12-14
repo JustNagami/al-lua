@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
-			say = "「ミスD」と手を繋いで7号車との連結部に足を踏み入れると、突如不思議な空間に飛ばされた。",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "story-startravel",
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "「ミスD」と手を繋いで7号車との連結部に足を踏み入れると、突如不思議な空間に飛ばされた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "時間も、空間も、己の存在すら曖昧になり、巨大な力に引っ張られては砕かれていくような感覚だ。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "曖昧な意識が少しずつ、このどこまでも続く虚無に溶け込み、同化していくのでは……そんな気さえする。",
@@ -64,11 +64,11 @@ return {
 			expression = 6,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「君は考えたことがあるかね？『彼女』たちにとって死は終わりではなく、解脱でもない」",
 			painting = {
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "自我が消えかかったとき、耳元にどこか懐かしい声が聞こえてきた。",
@@ -95,11 +95,11 @@ return {
 			expression = 10,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「幸か不幸か、一度でも名前を付けられたものは、人々に覚えられている限り真の意味で消滅することはない」",
 			painting = {
@@ -115,11 +115,11 @@ return {
 			expression = 5,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「我々と違い、『死』は彼女たちにとっては一方通行のものではない」",
 			painting = {
@@ -135,11 +135,11 @@ return {
 			expression = 8,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「生と死はあくまで彼女たちにとって状態の一つでしかない」",
 			painting = {
@@ -155,11 +155,11 @@ return {
 			expression = 7,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「生き続けること――そして死ぬことも、その名前に情報が付与され続ける」",
 			painting = {
@@ -175,11 +175,11 @@ return {
 			expression = 6,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「弁証法的には、彼女たちにとって『死』は良くも悪くもなく、ただの中性的な『概念』だ」",
 			painting = {
@@ -195,11 +195,11 @@ return {
 			expression = 3,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「覚えておけ。彼女たちは個体として『具現化』されるまでは、無数の情報のかけらによって構成された集合体にすぎない」",
 			painting = {
@@ -215,11 +215,11 @@ return {
 			expression = 10,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "「そしてその『集合体』の分割具現を擬似的に再現すること――それこそが私が『デス』に与えた力なのだよ」",
 			painting = {
@@ -268,17 +268,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -286,8 +286,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -310,11 +310,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "おーい！おーーーーい！もう！あんただけはぐれたから、驚かすなって！",
 			painting = {
 				alpha = 0.3,
@@ -326,8 +326,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -350,11 +350,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "あたしじゃないよ！あんたこそなんでここにいるの？このままいたらバラバラになっちゃうよ？",
 			painting = {
 				alpha = 0.3,
@@ -366,8 +366,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -378,11 +378,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "あたしの手を離さないで！今外に出すから！",
 			painting = {
 				alpha = 0.3,
@@ -394,8 +394,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -404,28 +404,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
-			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
+			side = 2,
+			bgm = "theme-lightheven",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "「ミスD」の手に掴まると、さっきまでの虚無の中から金色の輝きがほとばしった。",
-			bgm = "theme-lightheven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "大理石によって作られた虚空の都市。輝かしい金色のアーチの数々。アイリスの香り、そしてかすかに聞こえてくる悠揚なる聖堂の音楽――",
@@ -465,10 +465,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "……指揮官、無事でよかった！ずっと来ないからてっきり…",
 			painting = {
 				alpha = 0.3,
@@ -483,10 +483,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "てっきりどう思ったって！？あたしが動いたんだ、助からないはずがないよ！",
 			painting = {
 				alpha = 0.3,
@@ -498,8 +498,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -511,10 +511,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "執剣者に怪我がなくてよかった",
 			painting = {
 				alpha = 0.3,
@@ -541,10 +541,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "助手だけが迷子になりやがった！本当にバカ！",
 			painting = {
 				alpha = 0.3,
@@ -556,8 +556,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -569,10 +569,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "指揮官に向けてなんてことを！人をバカと呼ぶ人がバカである可能性が高いと記録にも……",
 			painting = {
 				alpha = 0.3,
@@ -587,10 +587,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "バカ！バカって言ったらバカだ！",
 			painting = {
 				alpha = 0.3,
@@ -602,8 +602,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -612,12 +612,12 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "バカじゃない！アルザス、指揮官がバカであるとは認めない！",
 			painting = {
 				alpha = 0.3,
@@ -632,10 +632,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "はあ……どうしていきなり子供のケンカになったの？ねえ、指揮官？",
 			painting = {
 				alpha = 0.3,
@@ -662,10 +662,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "うまく撒けたみたい",
 			painting = {
 				alpha = 0.3,
@@ -680,10 +680,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "えへへ♥無事に敵から逃げられたぁ～",
 			painting = {
 				alpha = 0.3,
@@ -698,10 +698,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "にしてもすごい体験だったねぇ……「概念」が通じていれば空間の距離を無視できるなんて聞いたことがないよ",
 			painting = {
 				alpha = 0.3,
@@ -728,10 +728,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "はあ…はあ…疲れた！そんなに言うなら助手がバカじゃないってちょっとだけ認めてやる！",
 			painting = {
 				alpha = 0.3,
@@ -743,8 +743,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -753,12 +753,12 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "アルザス、勝利！",
 			painting = {
 				alpha = 0.3,
@@ -770,8 +770,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "両手を腰に当てて、アルザスは得意げに戦術的勝利を勝ち誇った。",
@@ -796,10 +796,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "さっきの敵って……その呼び方は頭が悪い！ちょっと名前を考えてやる！",
 			painting = {
 				alpha = 0.3,
@@ -811,8 +811,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -824,10 +824,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そう……「デスシャドウ」だ！",
 			painting = {
 				alpha = 0.3,
@@ -842,10 +842,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そうだ！やつが自分でどう言おうと、こっちは「デスシャドウ」と呼ぶぞ！いいな！",
 			painting = {
 				alpha = 0.3,
@@ -857,8 +857,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -894,10 +894,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "さぁ？でも追ってこようと思えば追ってくるよ！だってあたしにできることならやつもできる！バカじゃなければ！",
 			painting = {
 				alpha = 0.3,
@@ -909,8 +909,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -922,10 +922,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "でも今はもっと重要なことがあるでしょ！ほら、マルティリウムにやってきたんだし！",
 			painting = {
 				alpha = 0.3,
@@ -937,8 +937,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -950,10 +950,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "だからクジラを捕まえに行こう！クジラ狩りだ！",
 			painting = {
 				alpha = 0.3,
@@ -965,8 +965,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "ぴょんぴょんと嬉しそうに跳びながら「ミスD」は空を泳いでいるクジラを指差した。",
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_1",
 			hidePaintObj = true,
 			say = "それより…………",
@@ -989,9 +989,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_huiguangzhicheng_1",
 			paintingNoise = true,
-			dir = 1,
 			actor = 9705040,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -1005,17 +1005,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1061,12 +1061,12 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "「ミスD」は「エリザベス」がバカだから車両から降りたって発言してたけど…",
 			painting = {
 				alpha = 0.3,
@@ -1100,10 +1100,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "なんでー！？",
 			painting = {
 				alpha = 0.3,
@@ -1115,8 +1115,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1147,10 +1147,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そ、そうなんだ……",
 			painting = {
 				alpha = 0.3,
@@ -1162,8 +1162,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1194,10 +1194,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "いや来るな！そもそもあんたは来るべきじゃなかった！",
 			painting = {
 				alpha = 0.3,
@@ -1209,8 +1209,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1222,10 +1222,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "はぁ？！私抜きで「デビル」たちアビータ本体とどう対峙する気？",
 			painting = {
 				alpha = 0.3,
@@ -1240,10 +1240,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "対峙しない！戦わない！クジラを奪ってすぐ逃げる！",
 			painting = {
 				alpha = 0.3,
@@ -1255,8 +1255,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1268,10 +1268,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "クジラにまた別空間に移動されたら困る！だからエリザベスはそこで鏡面海域と「概念」の安定化をして！",
 			painting = {
 				alpha = 0.3,
@@ -1286,10 +1286,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "マルティリウムの「概念」をもっともっと強くして、クジラをここに閉じ込めてほしい！",
 			painting = {
 				alpha = 0.3,
@@ -1301,8 +1301,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1352,10 +1352,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "「車両」はまた元に戻せる！クジラが逃げたら今度はいつ捕まえられるか分からない！",
 			painting = {
 				alpha = 0.3,
@@ -1367,8 +1367,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1430,10 +1430,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "本当にピンチになったら駆けつけるから。安心してマルティリウムを冒険しなさい",
 			painting = {
 				alpha = 0.3,
@@ -1448,10 +1448,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "それじゃあそういうことで…クジラを捕まえに行こう！",
 			painting = {
 				alpha = 0.3,

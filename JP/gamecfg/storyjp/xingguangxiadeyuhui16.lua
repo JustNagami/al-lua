@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-ironblood-strong",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,27 +37,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_chuansong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_chuansong",
 			say = "シルベスタイン島のあちこちで作業に勤しんでいる採掘ロボットたちの姿が見える。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,28 +143,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_134",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "視界の先に大洋の中から一筋の鱗光がきらめき、頭の中から情報が一斉になだれ込んできた。",
-			bgm = "story-antix-past",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -245,26 +245,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（また断片的な記憶が……ちょうどいい）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -324,28 +324,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_chuansong",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しばらくして、採掘を監督しているルメイの所に行った。",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -356,10 +356,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、どうかしたか？深刻そうな表情だが…",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……メンタルキューブ？その言葉を聞いたのは久しぶりだ",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "貴殿の言う通り、我々はメンタルキューブから生まれた存在だ",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だがセイレーンが消えたことによりキューブの採取技術も一緒に失われ、備蓄していたものもとっくに使い切った",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ。深海の海底にある特殊な鉱物だと聞いている。その採取方法はセイレーンにしか分からない",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "仮に技術を取り戻せたにしても、この状況で採取施設を建設するなど夢物語だ",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "ルメイは自嘲めいた苦笑をした。",
@@ -509,9 +509,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（いや、今そんなことを考えても仕方ないか）",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヒッパー……？",
 			typewriter = {
 				speed = 0.05,
@@ -568,10 +568,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ、複雑だ",
 			typewriter = {
 				speed = 0.05,
@@ -582,10 +582,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの子は未だに鉄血公国の指名手配リストに載っている。…レジスタンスとしては捕まえに行ったりしないが",
 			typewriter = {
 				speed = 0.05,
@@ -609,10 +609,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………かつて我々は戦に負けた",
 			typewriter = {
 				speed = 0.05,
@@ -623,10 +623,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "作戦も命令も正しかった。陰謀や内紛もなかった",
 			typewriter = {
 				speed = 0.05,
@@ -663,10 +663,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………昔の話だ",
 			typewriter = {
 				speed = 0.05,
@@ -703,10 +703,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "彼女は一度も認めてくれたことはないが……きっと素直じゃないだけだろう",
 			typewriter = {
 				speed = 0.05,
@@ -717,10 +717,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "デュイスブルクのほうがもっと詳しいはずだが、呼んでくるか？",
 			typewriter = {
 				speed = 0.05,
@@ -744,10 +744,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「時間がない」……？",
 			typewriter = {
 				speed = 0.05,
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "ついさっきまで思い出に耽っていたルメイは瞬く間に察してくれた。",
@@ -769,10 +769,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それはどういうことだ？説明を頼めるか？",
 			typewriter = {
 				speed = 0.05,
@@ -822,10 +822,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "上位個体…チーフクラスか。いたとすれば脅威だ",
 			typewriter = {
 				speed = 0.05,
@@ -849,10 +849,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "警報どころか予兆すらないのに、どうして貴殿はそう推測した？",
 			typewriter = {
 				speed = 0.05,
@@ -873,10 +873,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――さっきの敵の待ち伏せと配置はすでに「獣」の域から出ている。裏で指揮している存在がいる可能性が高い",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――それと基地のことだが、今仲間たちは「エターナル・スター」の修復で気が緩んでいる。その油断を付けこまれやすい状況だ",
 			typewriter = {
 				speed = 0.05,
@@ -901,10 +901,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――慢心はミスを生み、敗北を招く。現に自分もこのことを出撃前に言いそびれている",
 			typewriter = {
 				speed = 0.05,
@@ -930,10 +930,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――「外なる来訪者」…いや、指揮官としての勘を信じてほしい",
 			typewriter = {
 				speed = 0.05,
@@ -959,10 +959,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――100％だ",
 			typewriter = {
 				speed = 0.05,
@@ -988,10 +988,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今レジスタンス基地に連絡する",
 			typewriter = {
 				speed = 0.05,
@@ -999,28 +999,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_chuansong",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "1時間後、基地襲撃が「予定」通りあった。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1031,11 +1031,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			actorName = "通信",
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			actorName = "通信",
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1075,10 +1075,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ、外なる獣の大群がレジスタンス基地を襲ってきました！",
 			typewriter = {
 				speed = 0.05,
@@ -1089,10 +1089,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最高警戒レベルに引き上げましたから、どうにか……こほん！",
 			typewriter = {
 				speed = 0.05,
@@ -1116,10 +1116,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当に見事な読みです！",
 			typewriter = {
 				speed = 0.05,
@@ -1130,10 +1130,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵の襲撃を予測したのは我ではない指揮官だ",
 			typewriter = {
 				speed = 0.05,
@@ -1144,10 +1144,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "仲間たちとこのまま防御を固めろ！主力艦隊が帰還したのち挟撃で獣たちを殲滅するぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -1158,10 +1158,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！シッキーもありがとう！",
 			typewriter = {
 				speed = 0.05,
@@ -1169,8 +1169,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "通信を切ると、ルメイが訝しむ目でこちらを見てきた。",
@@ -1183,10 +1183,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "貴殿の予測通りだ。それで、これから何をすればいい？",
 			typewriter = {
 				speed = 0.05,
@@ -1290,10 +1290,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "採掘完了までは待てない",
 			typewriter = {
 				speed = 0.05,
@@ -1330,10 +1330,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "聞いた通りだ。1機分の素材を採掘でき次第、装置を回収し撤収する",
 			typewriter = {
 				speed = 0.05,
@@ -1385,10 +1385,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Z52、指揮官に協力し航路を割り出せ。何も考えずに飛ばすのは禁止だ",
 			typewriter = {
 				speed = 0.05,
@@ -1399,10 +1399,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "任せて！",
 			typewriter = {
 				speed = 0.05,
@@ -1426,10 +1426,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "援軍？…今このあたりで動ける艦隊は我々だけだぞ",
 			typewriter = {
 				speed = 0.05,
@@ -1466,10 +1466,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "保証はできないな。……だが協力者が多いに越したことはない。やってみよう",
 			typewriter = {
 				speed = 0.05,

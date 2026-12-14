@@ -36,14 +36,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 拟态物初始向前移动",
 	time = 0.5,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 拟态物初始向前移动",
+	init_effect = "",
+	id = 200947,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200947,
+	color = "yellow",
 	icon = 200947,
 	last_effect = ""
 }

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_509",
+			bgm = "story-richang-6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港 ローヤルガーデン",
-			bgm = "story-richang-6",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "晴れ渡る青空の下、異邦人を迎えた、母港では珍しいお茶会が開かれようとしていた。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "机には格式高いデザインで統一されたティーセットが並べられ、ティーパーティーの始まりを今か今かと待ち受けている――",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "その言葉を皮切りにトレイスタンドに盛られたケーキやスコーン、サンドイッチなどが次々と並べられてゆく。",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "サフォークが自身で一つ一つとりわけ、参加者への配膳を進めていく。",
@@ -271,10 +271,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "およ？気に入ってくれて嬉しいです！",
 			typewriter = {
 				speed = 0.05,
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "横で同じくお茶会を楽しんでいたロイヤル戦艦たちが会話に入ってきた。",
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "いつも通り無愛想な表情を浮かべるモナークだが、仲間たちと同じ一緒に席へと腰を下ろした。",
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "彼女の分のティーセットはすでに用意されており、着席と同時に彼女が好んでいるお茶が注がれる。",
@@ -467,8 +467,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "そんな涼しげな潮風の中お茶を楽しむ少女たちの目に、訓練中のブラック★ロックシューターからの爆煙が写る。",
@@ -494,10 +494,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よっぽどの努力家なのですね",
 			typewriter = {
 				speed = 0.05,
@@ -560,10 +560,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わわ。ごめんなさい。モナーク様はそういうところが……",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……どうして話がそんなことに……？",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "微妙な均衡の中で、特別なお茶会が続くーー",

@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_108",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "夜の遊園地。メリーゴーラウンドは幻想的な光を放っている。",
+			bgName = "star_level_bg_108",
 			bgm = "qe-ova-2",
+			say = "夜の遊園地。メリーゴーラウンドは幻想的な光を放っている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			say = "その光の縁で、ローラーは顔を上げながらきらめく光景をぼんやりと見つめていた。",
@@ -56,10 +56,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "……ちょっと、のってみたい……",
 			typewriter = {
@@ -71,10 +71,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "でも……ひとりだと……こわいかも……",
 			typewriter = {
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_108",
 			hidePaintObj = true,
 			say = "ローラーの声は次第に小さくなり、指を不安そうにモジモジさせながらも、メリーゴーラウンドから視線を離さなかった。",
@@ -110,10 +110,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "……うん！",
 			typewriter = {
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg36",
 			mode = 1,
+			bgName = "bg_project_explorer_cg36",
 			sequence = {
 				{
 					"",
@@ -131,17 +131,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "軽やかなワルツ調の音楽が流れる中、ローラーは白い木馬に座り、二人は「肩を並べながら」前へと進んでいる。",
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "ローラーは恐る恐る手すりを握っていて、時折こちらを盗み見てくる。その瞳にはどこかワクワクしたした輝きが宿っていた。",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "その言葉を聞くと、迷わずにローラーが差し出した小さな手を握りしめた。",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg36",
 			hidePaintObj = true,
 			say = "ローラーは嬉しそうにつないだ手を揺らし、ほっとした表情を見せていた。",
@@ -266,27 +266,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_108",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_108",
 			say = "やがて音楽が止み、木馬もゆっくりと動きを止めた。ローラーは少し名残惜しそうな表情を浮かべた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -297,10 +297,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_108",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "またこんども……{tb}とてをつなぎながら、メリーゴーランドにのりたい…！",
 			typewriter = {

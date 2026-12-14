@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
-			say = "母港・寮舎",
 			bgm = "yumia-az-story",
+			say = "母港・寮舎",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -82,10 +82,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アイラさんは本当に服のお話が好きなんですね",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少しでも衣装に興味を持っていただけるのはよろこばしいことよ",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それに共通の話題があったほうが、各陣営の仲間たちとも早く仲良くなれるからね",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろんいいわよ。元々アイラさんに母港を案内するつもりだったからちょうどいいわ",
 			typewriter = {
 				speed = 0.05,
@@ -212,27 +212,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_603",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_603",
 			say = "母港・北方連合寮",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -243,10 +243,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_603",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…北方連合の服装に興味があるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_603",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、服ならクローゼットの中にいっぱい入っているわ。興味があるのなら試着してみる？",
 			typewriter = {
 				speed = 0.05,
@@ -319,27 +319,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "母港・ロイヤル寮",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -376,10 +376,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何よ！私が言いたかったのは、いっそのことファッションブランドでも作ってみない？って話よ",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "デザイナーは美しいこの私がやるわ。これ以上お得な話はないでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -414,27 +414,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_502",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_502",
 			say = "母港・アイリス寮",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -470,10 +470,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今、アイラさんに母港の案内を兼ねて、各陣営の服装を紹介しているところよ",
 			typewriter = {
 				speed = 0.05,
@@ -484,10 +484,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "寮には今モガドールしかいないの？",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん、今のところ～モガドールだけぇ～",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アイラさーん…アイリスの衣装なら、このモガドールに任せてぇ～！",
 			typewriter = {
 				speed = 0.05,
@@ -552,10 +552,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -576,27 +576,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_506",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_506",
 			say = "母港・サディア寮",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -633,10 +633,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だって各陣営のお洋服を見て回ってるのでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -647,10 +647,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "意匠は芸術、芸術と言えばサディア――",
 			typewriter = {
 				speed = 0.05,
@@ -661,10 +661,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "となれば遅かれ早かれうちにたどり着くのは必然！",
 			typewriter = {
 				speed = 0.05,
@@ -675,10 +675,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ということで早速絵を描いていきましょ！",
 			typewriter = {
 				speed = 0.05,
@@ -702,26 +702,26 @@ return {
 			portrait = 11300020,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "アイラ・フォン・デューラー",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんであたし、モデルになっちゃってるんだろ――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

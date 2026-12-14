@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
-			say = "武器庫の修復が完了した後、敵襲対策として要地に複数の罠を仕掛けた。",
 			bgm = "sk-az-pv2",
+			say = "武器庫の修復が完了した後、敵襲対策として要地に複数の罠を仕掛けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "誤ってかかってしまわないよう、罠の設置を終えた後、その位置を確認しに行った。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "立ち去ろうとしたその時、ある部屋から突然、紐が素早く引っ張られる音と、元気な悲鳴が聞こえた――",
 			typewriter = {
@@ -57,25 +57,25 @@ return {
 		{
 			actor = 317021,
 			side = 2,
-			bgName = "star_level_bg_517",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_517",
 			say = "そこの人！おーい――あなたのことだよ、心がきれいそうな人！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -99,8 +99,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "紐の罠によって捕獲された少女忍者が、まるで振り子のようにぶら下がって左右に揺れている。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,8 +135,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "きつく逆さ吊りにされているにもかかわらず、少女は依然としてノリノリだ。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -285,10 +285,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_517",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 317021,
 			nameColor = "#A9F548FF",
 			say = "――お前も「忍者五人衆」の一人なのか？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -322,11 +322,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_517",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 317021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――降伏を受け入れるかどうかは置いておいて、まず一つ聞かせてもらおうか。さっき言っていた「派手な華々しいこと」とは何のことだ？",
 			typewriter = {
 				speed = 0.05,
@@ -371,11 +371,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 317021,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 317021,
 			nameColor = "#A9F548FF",
 			say = "狡猾な笑みを浮かべながら、先ほどとは違う軽やかなリズムで体を揺らし始めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

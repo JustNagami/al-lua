@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 150832,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -41,8 +41,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 150830,
+				target = "TargetSelf",
 				countType = 150830
 			}
 		}
@@ -60,12 +60,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150830,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150830,
+	color = "yellow",
 	icon = 150830,
 	last_effect = ""
 }

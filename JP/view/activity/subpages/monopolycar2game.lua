@@ -20,17 +20,17 @@ local var_0_6 = {
 	"weiershiqinwang_3"
 }
 local var_0_7 = {
-	ruihe_3 = "stand2",
-	qiye_7 = "dance",
-	gaoxiong_5 = "dance",
-	dafeng_5 = "stand2",
-	weiershiqinwang_3 = "stand2",
+	xianghe_3 = "dance",
 	baerdimo_6 = "stand2",
 	xinnong_3 = "stand2",
+	dafeng_5 = "stand2",
+	weiershiqinwang_3 = "stand2",
+	ruihe_3 = "stand2",
+	qiye_7 = "dance",
 	ougen_5 = "stand2",
 	aidang_5 = "dance",
 	yuekegongjue_2 = "stand2",
-	xianghe_3 = "dance"
+	gaoxiong_5 = "dance"
 }
 local var_0_8 = 0.6
 local var_0_9 = "ui/activityuipage/monopolycar2_atlas"

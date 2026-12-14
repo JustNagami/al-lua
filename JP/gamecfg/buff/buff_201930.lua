@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026风帆四期 沉星之渊",
 	init_effect = "",
+	name = "2026风帆四期 沉星之渊",
+	time = 0,
 	stack = 1,
 	id = 201930,
 	picture = "",
@@ -23,9 +23,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201930,
 				time = 12,
-				target = "TargetSelf",
-				skill_id = 201930
+				target = "TargetSelf"
 			}
 		}
 	}

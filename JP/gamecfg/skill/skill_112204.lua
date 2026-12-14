@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
-	painting = 1,
-	id = 112204,
 	picture = "1",
 	aniEffect = "",
 	desc = "",
+	painting = 1,
+	id = 112204,
 	effect_list = {
 		{
 			target_choise = "TargetSelf",

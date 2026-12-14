@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 500
+				number = 500,
+				attr = "dodgeRate"
 			}
 		}
 	},
@@ -59,42 +59,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 500
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					skill_id = 800808,
-					target = "TargetSelf"
-				}
-			},
-			{
-				type = "BattleBuffAddTag",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					tag = "U556meta_yueding"
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 610
+					number = 500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -127,8 +93,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 720
+					number = 610,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -161,8 +127,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 830
+					number = 720,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -195,8 +161,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 940
+					number = 830,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -229,8 +195,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1050
+					number = 940,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -263,8 +229,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1160
+					number = 1050,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -297,8 +263,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1270
+					number = 1160,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -331,8 +297,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1380
+					number = 1270,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -365,20 +331,54 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1500
+					number = 1380,
+					attr = "dodgeRate"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					skill_id = 800808,
+					target = "TargetSelf"
+				}
+			},
+			{
+				type = "BattleBuffAddTag",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					tag = "U556meta_yueding"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1500,
+					attr = "dodgeRate"
+				}
+			}
+		}
+	},
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 800808,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 800808,
+	color = "red",
 	icon = 800800,
 	last_effect = ""
 }

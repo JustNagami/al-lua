@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "（起きている間は休暇で、眠った後は仕事か……）",
 			bgm = "story-darkplan",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（起きている間は休暇で、眠った後は仕事か……）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "複雑な気持ちになりながら、目の前の学園を探索し始めた。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "現実の時間の流れは学園内に関係ないようで、学園の風景はいつも明るい春だ。",
@@ -116,30 +116,30 @@ return {
 			}
 		},
 		{
-			actor = 900486,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_706",
-			hidePaintObj = true,
-			actorName = "レディE",
 			side = 2,
-			say = "あら〜久しぶりね？",
+			bgName = "star_level_bg_706",
 			bgm = "theme-theempressiii",
+			actor = 900486,
+			actorName = "レディE",
+			hidePaintObj = true,
+			say = "あら〜久しぶりね？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "レディEだけでなく、「零」にそっくりな白い服の少女もいた。",
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "二人はいつの間にかすぐそばに姿を現していたようだ。",
@@ -191,10 +191,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "レディE",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあ、そういうことにしておきましょうか",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "レディE",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今日は校長先生に会いに来たの。危険な化学実験を中断させたいんだけど、責任者のレディHに連絡がつかなくて",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "レディE",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それで校長先生に探してもらおうと思ってたんだけど、ちょうど良いわ、あなたも一緒に校長室に行く？",
 			typewriter = {
 				speed = 0.05,
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "これまで、教室棟の正面玄関以外は、全ての建物の入口が施錠されていた。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "しかし今回、レディEは校長室まで行けるような口ぶりだった。行ける範囲が拡大したんだろうか？",
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "提案を受け入れようと思った瞬間、ふと白衣の少女の方に意識が吸い寄せられた。",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "少女は一瞬だけ首を横に振ると、顔を人形にうずめた。",
@@ -342,10 +342,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900486,
 			actorName = "レディE",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ではまた。ゆっくり休暇を楽しんでちょうだい――",
 			typewriter = {
 				speed = 0.05,
@@ -353,27 +353,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "白い光が視界を包み込む。この学園から離れ、ベッドに戻る――そんな風に感じた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -381,8 +381,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "意識が途絶える直前、あることに気づいた。",
@@ -405,13 +405,13 @@ return {
 			}
 		},
 		{
-			actor = 900467,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？",
 			side = 2,
+			bgName = "star_level_bg_1104",
+			dir = 1,
+			actor = 900467,
+			actorName = "？？",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>ハプニング付きの鬼ごっこ</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_660",
+			bgm = "story-richang-wavelight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "午後、目隠しをされたZ14がその場に立ち尽くし、服の裾をきゅっと握りしめていた。",
-			bgm = "story-richang-wavelight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -29,9 +29,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,14 +39,14 @@ return {
 			}
 		},
 		{
-			actor = 401141,
+			say = "うぅ……ど、どうしてあたしが鬼なのぉ……うぅぅ……",
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorScale = 1.1,
-			say = "うぅ……ど、どうしてあたしが鬼なのぉ……うぅぅ……",
+			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -60,10 +60,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こほん、逃げる準備はできてるから、数え始めていいわよ？",
 			typewriter = {
 				speed = 0.05,
@@ -74,12 +74,12 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "あっ…は、はい…1、2…あの、数えるの遅すぎたら、みんな退屈しちゃうかな……？",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "あっ…は、はい…1、2…あの、数えるの遅すぎたら、みんな退屈しちゃうかな……？",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -108,10 +108,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401251,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その分、逃げる時間が増えるしね！",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401461,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "む……船の図書館に隠れるのが良かろう……",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401991,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "口に出したらダメだって！",
 			typewriter = {
 				speed = 0.05,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "深呼吸を数度繰り返して気持ちを落ち着かせてから、Z14は残りを数え終え、目隠しを外した。",
@@ -161,12 +161,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "ひゃあ——！？",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "ひゃあ——！？",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "目隠しを外した瞬間、ちょうど降りてきていた数羽のカモメと目が合った。",
@@ -191,12 +191,12 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "（いつの間に……？！こ、この子たち、まさか！？）",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "（いつの間に……？！こ、この子たち、まさか！？）",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "一羽のカモメが様子を伺うように近づいてくると、続いてカモメがぞろぞろ集まり、彼女の頭上を旋回しながら騒がしく鳴き始めた。",
@@ -218,14 +218,14 @@ return {
 			}
 		},
 		{
-			actor = 401141,
+			say = "きゃぁああ——！こ、来ないでぇ！",
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorScale = 1.1,
-			say = "きゃぁああ——！こ、来ないでぇ！",
+			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -239,10 +239,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401251,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "デッキから悲鳴が…！？何があったの！？",
 			typewriter = {
 				speed = 0.05,
@@ -268,12 +268,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "カ、カモメに囲まれて、動けなくなっちゃった……うぅ……！",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "カ、カモメに囲まれて、動けなくなっちゃった……うぅ……！",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -301,28 +301,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_660",
 			actor = 401991,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわっ！すごい数のカモメ！辺り一面、占拠されちゃってる！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -359,10 +359,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（くんくん）イーン……お昼、何食べました？",
 			typewriter = {
 				speed = 0.05,
@@ -373,12 +373,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "ふ、フライドポテト……？",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "ふ、フライドポテト……？",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -392,10 +392,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（なるほど……）",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401991,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このカモメたちを他の場所に連れてく方法はないかな？例えば、歌を歌うとか？",
 			typewriter = {
 				speed = 0.05,
@@ -417,15 +417,15 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 0,
-			bgName = "bg_church_imas",
-			actor = 401236,
 			withoutActorName = true,
-			hideRecordIco = true,
+			side = 0,
+			dir = 1,
 			hideOther = true,
+			hideRecordIco = true,
+			actor = 401236,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_church_imas",
 			say = "~♪♪♪~",
 			typewriter = {
 				speed = 0.05,
@@ -435,8 +435,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 401463,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -444,17 +444,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -470,11 +470,11 @@ return {
 		{
 			expression = 2,
 			side = 0,
-			bgName = "star_level_bg_660",
-			actorName = "二人",
 			dir = 1,
-			actor = 401232,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_660",
+			actor = 401232,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -485,8 +485,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 401461,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -494,17 +494,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -521,10 +521,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401991,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっと……じゃあ、詩の朗読とか？フィーゼなら、即興でカモメへのソネットを作れるんじゃない？",
 			typewriter = {
 				speed = 0.05,
@@ -561,12 +561,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "他の動物の鳴き声を……え！？あ、あたしがやるの？",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "他の動物の鳴き声を……え！？あ、あたしがやるの？",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -580,10 +580,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401991,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だって、狙われてるのはZ14だし……？",
 			typewriter = {
 				speed = 0.05,
@@ -594,12 +594,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "わ、わかった……やってみる……",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "わ、わかった……やってみる……",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "Z14は勇気を振り絞って顔を上げ、頭上を旋回するカモメに向かって叫んだ――",
@@ -621,14 +621,14 @@ return {
 			}
 		},
 		{
-			actor = 401141,
+			say = "がおぉー……！！！",
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorScale = 1.1,
-			say = "がおぉー……！！！",
+			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -642,12 +642,12 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_660",
+			say = "…………",
 			dir = 1,
 			actorScale = 1.1,
 			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "…………",
 			actorPosition = {
 				x = 0,
 				y = -100
@@ -661,10 +661,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401991,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "効果なしね……",
 			typewriter = {
 				speed = 0.05,
@@ -711,27 +711,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_660",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_660",
 			say = "「フラッシュ大作戦」と称し、カモメたちの写真を山ほど撮りまくった後——カモメの群れからZ14を救い出すことができた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_660",
 			hidePaintObj = true,
 			say = "その後、鬼ごっこの場所はデッキから船内に移り、日が暮れるまで遊び呆けた。満足感を胸に一行は埠頭を後にした。",

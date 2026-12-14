@@ -6,9 +6,9 @@ return {
 			style = {
 				text = "继续和天狼星互动",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -269,
+				dir = 1,
 				posX = 641,
 				uiset = {}
 			},
@@ -45,15 +45,15 @@ return {
 			style = {
 				text = "将准备好的礼物送给天狼星吧！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -236,
+				dir = 1,
 				posX = -102,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Gift",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Gift"
 			}
 		},
 		{
@@ -61,15 +61,15 @@ return {
 			style = {
 				text = "点击此处选中礼物",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 172,
+				dir = 1,
 				posX = 73,
 				uiset = {}
 			},
 			ui = {
-				path = "/OverlayCamera/Overlay/UIMain/gift_panel/content/view/container/1021001",
 				pathIndex = -1,
+				path = "/OverlayCamera/Overlay/UIMain/gift_panel/content/view/container/1021001",
 				triggerType = {
 					2,
 					true
@@ -82,15 +82,15 @@ return {
 			style = {
 				text = "将它送给天狼星吧！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -224,
+				dir = 1,
 				posX = 79,
 				uiset = {}
 			},
 			ui = {
-				path = "/OverlayCamera/Overlay/UIMain/gift_panel/bottom/btn_confirm",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "/OverlayCamera/Overlay/UIMain/gift_panel/bottom/btn_confirm"
 			}
 		},
 		{
@@ -107,15 +107,15 @@ return {
 			alpha = 0.4,
 			delay = 3,
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dGiftUI(Clone)/btn_back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dGiftUI(Clone)/btn_back"
 			}
 		},
 		{
 			alpha = 0.4,
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/btn_back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/btn_back"
 			}
 		}
 	}

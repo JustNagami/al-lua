@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_605",
 			dir = 1,
 			bgm = "theme-weimu",
@@ -18,8 +18,8 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -27,13 +27,13 @@ return {
 			}
 		},
 		{
-			actor = 900479,
 			oldPhoto = true,
-			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_605",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いつも他人を救うために、自ら危険に身を投じていた",
 			typewriter = {
 				speed = 0.05,
@@ -56,13 +56,13 @@ return {
 			}
 		},
 		{
-			actor = 900479,
 			oldPhoto = true,
-			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_605",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも今回は……別の道を選んで",
 			typewriter = {
 				speed = 0.05,
@@ -70,13 +70,13 @@ return {
 			}
 		},
 		{
-			actor = 900479,
 			oldPhoto = true,
-			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_605",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ別の道を選ぶだけでいい……",
 			typewriter = {
 				speed = 0.05,
@@ -84,12 +84,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_570",
+			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いつの間にか、リシャールの新作映画『極光のかなたへ』の公開日を迎えていた。",
-			bgm = "story-memory-grief",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,17 +99,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "レキシントン、ヘレナ、アンジュ、「エンタープライズ」、「メンフィス」、ウィリアム・D・ポーターらと共に「理事会特別上映会」で鑑賞した。",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "その後は、夕食後に天文台へ向かうまで、ずっとアンジュの別荘に滞在することにした。",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "レキシントンも同じだった。しかし彼女は昼食後、一人で誰かと長電話をしていた。",
@@ -150,28 +150,28 @@ return {
 			}
 		},
 		{
-			actor = 107039,
-			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
+			side = 2,
+			actor = 107039,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お姉ちゃん、今夜から作戦が始まるんでしょ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -302,10 +302,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "サラトガちゃん……",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わからないわ",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもね、指揮官の心の中にはもっと「完璧」な未来があるわ",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのもっと完璧な未来で、きっとまた会えると信じているわ",
 			typewriter = {
 				speed = 0.05,
@@ -491,10 +491,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん……約束よ",
 			typewriter = {
 				speed = 0.05,
@@ -529,10 +529,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……さようなら、サラトガちゃん、私の大好きな妹",
 			typewriter = {
 				speed = 0.05,
@@ -540,28 +540,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_1",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "のんびりと過ごせる最後の日は、瞬く間に過ぎ去った。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "「エンタープライズ」と「メンフィス」もこれ以上何も言わなかった。",
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "夕食後、太陽風が強まり、磁気嵐も発生した。やがて夜空に眩いオーロラが姿を見せ始めた。",
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "オースタ、ソフィア、リョウコ・アマハラ、コレット、ユトピア――理事会委員たちは、それぞれの覚悟を胸に出発した。",
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "アンジュは車を運転し、自分をアンカレッジ天文台まで送ってくれた。その後、彼女もチームを率いて自分のやるべきことに没頭し始めた。",
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "観測塔への最後の道のりは、レキシントン、ヘレナと共に歩んだ。",
@@ -624,27 +624,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_1",
 			say = "アンカレッジ天文台の観測塔は高さ1750メートルもある。地上から頂上までエレベーターで1分ほどかかる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -652,8 +652,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "わずか60秒、しかし今この瞬間は、経験したことがないほど長く感じた。",
@@ -663,8 +663,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "レキシントンの方に目を向けると、この十日ほどの光景が脳裏にちらつく。",
@@ -674,8 +674,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "そしてヘレナを見ると、共に歩んだ日々がより鮮明に蘇った。",
@@ -685,8 +685,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "苦痛が伴う道のりではあるものの、前に進まなければならない。",
@@ -696,8 +696,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "そうしないと、あらゆる悲しみを越えられる可能性があったとしても――自分は決してにそこにたどり着けないだろう。",
@@ -707,8 +707,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "天穹に広がるオーロラが手に届きそうなほど近くなり、やがて三人は眩い光に包まれた――",
@@ -717,8 +717,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1

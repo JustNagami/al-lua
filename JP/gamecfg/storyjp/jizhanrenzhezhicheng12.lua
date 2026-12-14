@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_ninjacity_2",
-			say = "二の丸門の外にある橋の修復が済み、外と再び通じるようになると、幾らか往時の賑わいを取り返した。",
 			bgm = "story-ninjacity",
+			say = "二の丸門の外にある橋の修復が済み、外と再び通じるようになると、幾らか往時の賑わいを取り返した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_ninjacity_2",
 			say = "橋の上で辺りを見渡すと、城内各所では修理作業が盛んに行われているようだ。",
 			typewriter = {
@@ -69,30 +69,30 @@ return {
 			}
 		},
 		{
-			actor = 101472,
-			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_539",
+			bgm = "sk-az-pv2",
+			actor = 101472,
 			nameColor = "#A9F548FF",
 			say = "この橋脚さえ壊せば、また橋を破壊できるね……",
-			bgm = "sk-az-pv2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -133,10 +133,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そこまでだ！",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――修理成果の検収……？そもそもお前は誰だ？",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……じゃあ自分は誰だと思う？",
 			typewriter = {
 				speed = 0.05,
@@ -276,10 +276,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……こっちが誰なのかも分からないのに、どうして逃げるんだ？",
 			typewriter = {
 				speed = 0.05,
@@ -377,10 +377,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……大人しく縄にかかるんだな",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101472,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――いきなり話が飛んだな。別に仲間にするなんて言ってないけど？",
 			typewriter = {
 				speed = 0.05,

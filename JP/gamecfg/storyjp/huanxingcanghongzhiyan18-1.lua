@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,12 +24,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
-			say = "天城たちと一緒に合流ポイントに到着すると、ちょうど敵の追撃を振り切った川内たちがやってきた。",
 			bgm = "theme-akagi-inside",
+			say = "天城たちと一緒に合流ポイントに到着すると、ちょうど敵の追撃を振り切った川内たちがやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -52,10 +52,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいえ、皆が無事でよかったです。そもそもこの海域に敵が現れるはずなどなかったのですから",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たちの客人――そして頼りになる援軍ですよ",
 			typewriter = {
 				speed = 0.05,
@@ -106,10 +106,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、同じ空母の瑞鶴と龍鳳ですわ",
 			typewriter = {
 				speed = 0.05,
@@ -117,12 +117,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それにしても、まさか穢れの侵食が天城姉さまのいる世界にも出てくるなんて……！",
 			typewriter = {
 				speed = 0.05,
@@ -148,13 +148,13 @@ return {
 			}
 		},
 		{
-			actor = 307060,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "bg_canghongzhiyan_3",
-			actorName = "二人",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 307060,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "はい！！",
 			typewriter = {
@@ -165,8 +165,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 306070,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1185,
 						y = 0
@@ -222,10 +222,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほかの陣営の子も護衛艦隊に合流するように――これでいいですわね？指揮官様？",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…指揮官様……！",
 			typewriter = {
 				speed = 0.05,
@@ -308,29 +308,29 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "……あの腰巾着が…仕切っている…？",
+			side = 2,
 			bgm = "theme-amagi-cv",
+			actor = 305070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……あの腰巾着が…仕切っている…？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -354,10 +354,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……っ……",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ううん、あなたはよくやっていますよ。良い布陣じゃありませんか",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天城姉さま……？",
 			typewriter = {
 				speed = 0.05,
@@ -409,10 +409,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「赤城、この戦いは任せた」、でしたね？",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから今日はあなたが活躍する番ですよ。未来の航空戦を見せてください",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……はい、天城姉さま！",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ、皆、戦いますわよ！",
 			typewriter = {
 				speed = 0.05,

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 剧情战触发 希佩尔弹幕",
 	time = 10,
+	name = "2024鲁梅活动 剧情战触发 希佩尔弹幕",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

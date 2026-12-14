@@ -52,12 +52,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1019262,
 	time = 2,
-	color = "red",
 	picture = "",
 	desc = "检查TAG",
 	stack = 1,
-	id = 1019262,
+	color = "red",
 	icon = 19260,
 	last_effect = ""
 }

@@ -97,297 +97,297 @@ pg.base.island_storage_filter_template = {}
 	pg.base.island_storage_filter_template[101] = {
 		belong_filter_id = 0,
 		filter_level = 1,
+		args = "",
 		name = "資源",
 		id = 101,
-		args = "",
 		res = "",
 		sort_id = 1010
 	}
 	pg.base.island_storage_filter_template[1011] = {
 		belong_filter_id = 101,
 		filter_level = 2,
+		args = "",
 		name = "分類",
 		id = 1011,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10111] = {
 		belong_filter_id = 1011,
 		filter_level = 3,
+		args = "",
 		name = "基本資源",
 		id = 10111,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10112] = {
 		belong_filter_id = 1011,
 		filter_level = 3,
+		args = "",
 		name = "加工品",
 		id = 10112,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10113] = {
 		belong_filter_id = 1011,
 		filter_level = 3,
+		args = "",
 		name = "生産物",
 		id = 10113,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10114] = {
 		belong_filter_id = 1011,
 		filter_level = 3,
+		args = "",
 		name = "その他",
 		id = 10114,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[1012] = {
 		belong_filter_id = 101,
 		filter_level = 2,
+		args = "",
 		name = "生産地",
 		id = 1012,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10121] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "豊穣の畑",
 		id = 10121,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10122] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "悠々牧場",
 		id = 10122,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10123] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "積岩鉱山",
 		id = 10123,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10124] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "翠緑の森",
 		id = 10124,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10125] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "薫る果樹園",
 		id = 10125,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10132] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "青々苗場",
 		id = 10132,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10133] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "饅頭いけす",
 		id = 10133,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10126] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "饅頭カフェ",
 		id = 10126,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10127] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "有魚飯店",
 		id = 10127,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10128] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "白クマ茶房",
 		id = 10128,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10129] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "饅頭軽食",
 		id = 10129,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10130] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "烏魚焼肉",
 		id = 10130,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10131] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "基地工場",
 		id = 10131,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10140] = {
 		belong_filter_id = 1012,
 		filter_level = 3,
+		args = "",
 		name = "その他",
 		id = 10140,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[102] = {
 		belong_filter_id = 0,
 		filter_level = 1,
+		args = "",
 		name = "消耗品",
 		id = 102,
-		args = "",
 		res = "",
 		sort_id = 1010
 	}
 	pg.base.island_storage_filter_template[1021] = {
 		belong_filter_id = 102,
 		filter_level = 2,
+		args = "",
 		name = "分類",
 		id = 1021,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10211] = {
 		belong_filter_id = 1021,
 		filter_level = 3,
+		args = "",
 		name = "キャラ育成",
 		id = 10211,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10212] = {
 		belong_filter_id = 1021,
 		filter_level = 3,
+		args = "",
 		name = "バフ",
 		id = 10212,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10213] = {
 		belong_filter_id = 1021,
 		filter_level = 3,
+		args = "",
 		name = "その他",
 		id = 10213,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[103] = {
 		belong_filter_id = 0,
 		filter_level = 1,
+		args = "",
 		name = "特殊",
 		id = 103,
-		args = "",
 		res = "",
 		sort_id = 1010
 	}
 	pg.base.island_storage_filter_template[1031] = {
 		belong_filter_id = 103,
 		filter_level = 2,
+		args = "",
 		name = "分類",
 		id = 1031,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10311] = {
 		belong_filter_id = 1031,
 		filter_level = 3,
+		args = "",
 		name = "任務",
 		id = 10311,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10312] = {
 		belong_filter_id = 1031,
 		filter_level = 3,
+		args = "",
 		name = "資金",
 		id = 10312,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[10313] = {
 		belong_filter_id = 1031,
 		filter_level = 3,
+		args = "",
 		name = "その他",
 		id = 10313,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[1010] = {
 		belong_filter_id = 0,
 		filter_level = 2,
+		args = "",
 		name = "ソート",
 		id = 1010,
-		args = "",
 		res = "",
 		sort_id = 0
 	}
 	pg.base.island_storage_filter_template[104] = {
 		belong_filter_id = 1010,
 		filter_level = 3,
+		args = "GetRarity",
 		name = "レアリティ",
 		id = 104,
-		args = "GetRarity",
 		res = "",
 		sort_id = 0
 	}

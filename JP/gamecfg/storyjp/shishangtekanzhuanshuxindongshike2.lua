@@ -7,13 +7,13 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_704",
-			actorName = "ウィリアム・D・ポーター",
 			dir = 1,
-			say = "指揮官、大変……事件だ！助けてぇぇー！",
 			bgm = "story-richang-7",
+			actorName = "ウィリアム・D・ポーター",
+			say = "指揮官、大変……事件だ！助けてぇぇー！",
 			effects = {
 				{
 					active = true,
@@ -28,9 +28,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_704",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_704",
 			actor = 101101,
 			nameColor = "#A9F548FF",
 			say = "……もしもーし？指揮官、聞こえてる？！",
@@ -45,17 +45,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -212,10 +212,10 @@ return {
 			bgName = "star_level_bg_704",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ケガがなくてよかった。あとはこっちでなんとかするから",
 			typewriter = {
 				speed = 0.05,
@@ -452,11 +452,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_704",
 			spine = true,
-			hideRecordIco = true,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/didi",
-			actor = 101101,
 			actorName = "電話",
+			soundeffect = "event:/ui/didi",
+			hideRecordIco = true,
+			actor = 101101,
+			nameColor = "#A9F548FF",
 			say = "はぁ……はぁ……",
 			typewriter = {
 				speed = 0.05,

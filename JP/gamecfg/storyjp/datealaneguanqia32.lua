@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
-			say = "ついに、終わりなき消耗戦に決着の時が訪れた。",
 			bgm = "dal-az-story-up",
+			say = "ついに、終わりなき消耗戦に決着の時が訪れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "ほとんどの手下が倒され、ついにオーディナー・エルの巨大な幻影が実体となって現れた。",
 			typewriter = {
@@ -127,11 +127,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			actor = 11500010,
 			dir = 1,
+			fontsize = 60,
+			actor = 11500010,
 			nameColor = "#A9F548FF",
 			say = "鏖殺公（サンダルフォン）！！",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,8 +144,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -156,9 +156,9 @@ return {
 		{
 			expression = 10,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_595",
 			actor = 11500050,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "これで……お終いですわね",
 			typewriter = {
@@ -166,17 +166,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "精霊たちと母港艦隊の総攻撃によって、その巨大な姿はゆっくりと大気へと溶けていった。",
 			typewriter = {
@@ -225,17 +225,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -313,28 +313,28 @@ return {
 			}
 		},
 		{
-			actor = 900531,
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "battle-dos-onstage",
+			actor = 900531,
 			nameColor = "#FF9B93",
 			say = "いいえ、これで本当の幕引きです",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -433,27 +433,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
-			say = "時空の異常が消えゆくと共に、青い海と空が少しずつその姿を取り戻していった。",
 			bgm = "dal-az-theme",
+			say = "時空の異常が消えゆくと共に、青い海と空が少しずつその姿を取り戻していった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "幻像の塔が再び平穏を取り戻したのを確認し、監視態勢をさらに強化した上で、艦隊を順次撤収させた。",
 			typewriter = {
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "精霊たちも「フラクシナスAL」に乗り込み母港を訪れ、明石が帰還手段を整えるのを待つことに。",
 			typewriter = {
@@ -481,8 +481,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "意味深な終わり方だったが、高位セイレーンとの戦いではいつものことだ。",
 			typewriter = {
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "もし奴が再び現れたら、その時はもう一度打ち倒すまで。",
 			typewriter = {
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "少なくとも今回の戦いは——これにて終わったのだ。",
 			typewriter = {
@@ -511,21 +511,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

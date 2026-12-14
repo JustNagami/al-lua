@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
+			bgm = "story-richang-6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しばらく遊んでいると、職員室にいる石膏オフニャたちがほとんどただの石膏像に戻った。",
-			bgm = "story-richang-6",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "しかし未だに数匹のオフニャが板を高く掲げている……",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "座学勉強・石膏オフニャ",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -68,8 +68,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss05",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -86,9 +86,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -105,9 +105,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -124,9 +124,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -143,9 +143,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -162,9 +162,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -181,9 +181,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -200,9 +200,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -219,9 +219,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -238,9 +238,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -257,9 +257,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -281,10 +281,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう本当に面倒なコ。もしかして怒ってるの？",
 			painting = {
 				alpha = 0.3,
@@ -299,10 +299,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えぇ…またクイズを解かせるつもり…？",
 			painting = {
 				alpha = 0.3,
@@ -314,8 +314,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -327,10 +327,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "勉強は「ほどほど」でいいけど、遊んでばかりいるのもダメってことよ",
 			painting = {
 				alpha = 0.3,
@@ -345,10 +345,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205074,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかしクイズを解くのを再開すると、石膏オフニャたちの数がまた増えてしまう。これまでの努力が水の泡になるわ",
 			painting = {
 				alpha = 0.3,
@@ -363,10 +363,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もっと単純な方法でどうだろうか。これまでの異変はいずれも石膏オフニャが主体じゃなかったり、隠れたりしていた",
 			painting = {
 				alpha = 0.3,
@@ -400,10 +400,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "特殊装備なら石膏オフニャを無力化することも可能だ",
 			painting = {
 				alpha = 0.3,
@@ -418,10 +418,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エンプラ姉…本当に言ってるの？あの石膏オフニャたち、意外と可愛いと思うんだけど…",
 			painting = {
 				alpha = 0.3,
@@ -455,10 +455,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "閉じ込められた仲間の救助活動が最優先だ。指揮官、早めに決断を",
 			painting = {
 				alpha = 0.3,
@@ -470,10 +470,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通信モード",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――ふむ…",
@@ -512,12 +512,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通信モード",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――アルヴィト、デューク・オブ・ヨーク。管理棟に「童心」や「楽しさ」に関係しそうなほかの手がかりはないか？",
 			typewriter = {
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -667,12 +667,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通信モード",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――わかった。「キラキラリトルスター」だけでなく、先生のみんなも一緒に楽しまないと",
 			typewriter = {
@@ -700,12 +700,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通信モード",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――ああ。ここは「みんな」が楽しむ世界だから、「みんな」で参加しないとね",
 			typewriter = {
@@ -714,8 +714,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "学園放送",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -738,8 +738,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "座学勉強・石膏オフニャ",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",

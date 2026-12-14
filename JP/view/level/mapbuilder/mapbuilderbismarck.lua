@@ -13,15 +13,15 @@ function var_0_0.GetAtlasPath(arg_3_0)
 end
 
 local var_0_1 = {
-	[1720001] = "green",
-	[1720002] = "yellow",
+	[2100582] = "yellow",
+	[1720026] = "red",
 	[2100592] = "red",
 	[2100591] = "blue",
 	[1720011] = "blue",
 	[1720012] = "red",
 	[1720025] = "blue",
-	[1720026] = "red",
-	[2100582] = "yellow",
+	[1720001] = "green",
+	[1720002] = "yellow",
 	[2100581] = "green"
 }
 

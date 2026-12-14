@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"風塵積もる此岸\n\n<size=45>二 キャメロットの行方</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "スカパ・フロー　地下外周",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "「虚像幻境」の解除を終え、クイーン・エリザベスがここに来てから半日が過ぎた。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "未だにヴァンガードたちは行方不明、「キャメロット」との連絡は繋がっていない。",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "人工特異点、そして「扉」に故障を起きる可能性を一通り検証したところ――",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "不安を紛らわそうと目を閉じ、「META」の女王から預かった通信装置を起動すると――",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "自分の精神が地下通路から「クイーンズライト号」に飛ばされたかのように感じた。",
@@ -256,8 +256,8 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_592",
 			dir = 1,
+			bgName = "star_level_bg_592",
 			bgm = "story-startravel",
 			actor = 205010,
 			nameColor = "#A9F548FF",
@@ -268,17 +268,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -289,10 +289,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「META」の私！どこにいるの？聞きたいことがあるんだけど！",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "わあああ！！「実験場β」のエリザベス！",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "どうしてここが分かったの！",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「アヴァロンの扉」の安全モードが起動したわ。それについて色々聞きたいからこうして連絡したわ",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "お！エリザベスは運転中だ！今呼んでくる！",
 			typewriter = {
 				speed = 0.05,
@@ -363,28 +363,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "star_level_bg_592",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……安全モードが起動した？たしかにまずいわね…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -395,10 +395,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "で？あんたは「アヴァロンの扉」の中の様子を確認した？",
 			typewriter = {
 				speed = 0.05,
@@ -409,10 +409,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それができてたら、わざわざあんたに連絡しないわよ！",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "しまった……今回の狩りは急に決めちゃったし、それに時間も掛かりそう…",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "安全モード時に使える通信転送浄化装置はまだ未完成だし……",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさかとは思うけど…あんたも安全モード中に内部と通信できないわけ？！",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "違うわ！私が出れば通信どころか、「アヴァロンの扉」に直接連れて行ってやれるわよ！",
 			typewriter = {
 				speed = 0.05,
@@ -479,10 +479,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ早く戻りなさいよ！",
 			typewriter = {
 				speed = 0.05,
@@ -519,10 +519,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "中にいる人と連絡したいんでしょ？あたしにも方法があるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -533,10 +533,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何…？何の方法よ！早く教えなさい！",
 			typewriter = {
 				speed = 0.05,
@@ -547,10 +547,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この前エリザベスに渡した「ドンドンダンゴォーン」だ！",
 			typewriter = {
 				speed = 0.05,
@@ -561,10 +561,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ど…どんど…何？",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ミスDがあんたに渡したクジラのぬいぐるみよ",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……あれ！？",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだ！この間「アヴァロンの扉」から出る前、部屋に「ポンポンドドパァーン」を残した！",
 			typewriter = {
 				speed = 0.05,
@@ -617,10 +617,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「ドンドンダンゴォーン」を使って「ポンポンドドパァーン」に連絡しろ！",
 			typewriter = {
 				speed = 0.05,
@@ -631,10 +631,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "中にいるやつらが声を聞いたら通信に出てくるはず！",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぽんぽん…今度は何よ！",
 			typewriter = {
 				speed = 0.05,
@@ -659,10 +659,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "こいつが「アヴァロンの扉」に残したもう一個のぬいぐるみよ",
 			typewriter = {
 				speed = 0.05,
@@ -673,10 +673,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……疲れた……",
 			typewriter = {
 				speed = 0.05,
@@ -687,10 +687,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もういい？帰った帰った！あたしたちはクジラ狩りに集中しないといけないんだぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -698,28 +698,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "意識が戻り、目の前の光景が再び地下通路のものになった。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -753,11 +753,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			actorName = "奇怪な機械",
+			hidePaintObj = true,
 			say = "ディンディンディン――ドンドンドン――",
 			typewriter = {
 				speed = 0.05,
@@ -776,8 +776,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -813,9 +813,9 @@ return {
 			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -829,8 +829,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -841,8 +841,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -866,8 +866,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "奇怪な機械",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

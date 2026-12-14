@@ -27,18 +27,18 @@ local var_0_14 = {
 local var_0_15 = 0.2
 local var_0_16 = false
 local var_0_17 = {
-	walker = 0.1,
+	cube = 0.2,
 	miner = 0.2,
-	wall = 0,
+	walker = 0.1,
 	oil = 0.2,
-	cube = 0.2
+	wall = 0
 }
 local var_0_18 = {
-	walker = 2,
+	cube = 2,
 	miner = 2,
-	wall = 0,
+	walker = 2,
 	oil = 2,
-	cube = 2
+	wall = 0
 }
 local var_0_19 = {
 	0.5,
@@ -73,11 +73,11 @@ local var_0_32 = 2
 local var_0_33 = 3
 local var_0_34 = 4
 local var_0_35 = {
-	walker = 900,
+	cube = 300,
 	miner = 300,
-	wall = 100,
+	walker = 900,
 	oil = 300,
-	cube = 300
+	wall = 100
 }
 local var_0_36 = 1
 local var_0_37 = {
@@ -122,8 +122,8 @@ local var_0_37 = {
 	}
 }
 local var_0_38 = {
-	cube = 3.5,
 	miner = 3.5,
+	cube = 3.5,
 	walker = 4.5,
 	oil = 3.5
 }

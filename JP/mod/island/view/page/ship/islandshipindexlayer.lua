@@ -214,16 +214,16 @@ function var_0_0.InitData(arg_20_0)
 		groupList = {
 			{
 				dropdown = false,
-				titleTxt = "indexsort_sort",
 				titleENTxt = "indexsort_sorteng",
+				titleTxt = "indexsort_sort",
 				tags = {
 					"sortIndex"
 				}
 			},
 			{
 				dropdown = false,
-				titleTxt = "indexsort_extraindex",
 				titleENTxt = "indexsort_indexeng",
+				titleTxt = "indexsort_extraindex",
 				tags = {
 					"extraIndex"
 				}

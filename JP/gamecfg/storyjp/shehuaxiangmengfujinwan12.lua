@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>バルーン・ダンス</size>",
@@ -17,19 +17,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "人造湖のほとりにある砂浜で寝そべり、穏やかな昼下がりを満喫していると――",
 			bgm = "story-richang-wavelight",
+			say = "人造湖のほとりにある砂浜で寝そべり、穏やかな昼下がりを満喫していると――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			say = "水面で何かが動いているように見えた。",
 			typewriter = {
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			actor = 401151,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 401151,
 			nameColor = "#A9F548FF",
 			say = "Z15はシュッと防水ファスナーを開け、弾けるような笑顔でひょっこりと顔を出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -224,10 +224,10 @@ return {
 			bgName = "star_level_bg_106",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――今日の陽射しが強いせいだろう",
 			typewriter = {
 				speed = 0.05,
@@ -240,10 +240,10 @@ return {
 			bgName = "star_level_bg_106",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――一旦戻って、夜涼しくなったらまた出かけよう",
 			typewriter = {
 				speed = 0.05,

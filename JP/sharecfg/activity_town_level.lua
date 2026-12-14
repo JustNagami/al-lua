@@ -24,12 +24,12 @@ pg.base.activity_town_level = {}
 
 ;(function()
 	pg.base.activity_town_level[1] = {
-		exp = 30,
+		gold = 50000,
 		unlock_story = "HUANGYEJIARIKAITUOJI1",
+		exp = 30,
+		unlock_chara = 3,
 		id = 1,
 		gold_max = 999999000,
-		gold = 50000,
-		unlock_chara = 3,
 		story = 0,
 		unlock_work = {
 			{
@@ -39,12 +39,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[2] = {
-		exp = 60,
+		gold = 200000,
 		unlock_story = "",
+		exp = 60,
+		unlock_chara = 3,
 		id = 2,
 		gold_max = 999999000,
-		gold = 200000,
-		unlock_chara = 3,
 		story = 0,
 		unlock_work = {
 			{},
@@ -54,12 +54,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[3] = {
-		exp = 100,
+		gold = 500000,
 		unlock_story = "HUANGYEJIARIKAITUOJI2",
+		exp = 100,
+		unlock_chara = 4,
 		id = 3,
 		gold_max = 999999000,
-		gold = 500000,
-		unlock_chara = 4,
 		story = 2,
 		unlock_work = {
 			{
@@ -69,12 +69,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[4] = {
-		exp = 200,
+		gold = 1500000,
 		unlock_story = "",
+		exp = 200,
+		unlock_chara = 4,
 		id = 4,
 		gold_max = 999999000,
-		gold = 1500000,
-		unlock_chara = 4,
 		story = 0,
 		unlock_work = {
 			{
@@ -86,12 +86,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[5] = {
-		exp = 300,
+		gold = 5000000,
 		unlock_story = "HUANGYEJIARIKAITUOJI3",
+		exp = 300,
+		unlock_chara = 5,
 		id = 5,
 		gold_max = 999999000,
-		gold = 5000000,
-		unlock_chara = 5,
 		story = 4,
 		unlock_work = {
 			{
@@ -103,12 +103,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[6] = {
-		exp = 400,
+		gold = 10000000,
 		unlock_story = "",
+		exp = 400,
+		unlock_chara = 6,
 		id = 6,
 		gold_max = 999999000,
-		gold = 10000000,
-		unlock_chara = 6,
 		story = 0,
 		unlock_work = {
 			{
@@ -120,12 +120,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[7] = {
-		exp = 600,
+		gold = 20000000,
 		unlock_story = "HUANGYEJIARIKAITUOJI4",
+		exp = 600,
+		unlock_chara = 7,
 		id = 7,
 		gold_max = 999999000,
-		gold = 20000000,
-		unlock_chara = 7,
 		story = 6,
 		unlock_work = {
 			{
@@ -137,12 +137,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[8] = {
-		exp = 800,
+		gold = 40000000,
 		unlock_story = "",
+		exp = 800,
+		unlock_chara = 8,
 		id = 8,
 		gold_max = 999999000,
-		gold = 40000000,
-		unlock_chara = 8,
 		story = 0,
 		unlock_work = {
 			{
@@ -154,12 +154,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[9] = {
-		exp = 1000,
+		gold = 80000000,
 		unlock_story = "",
+		exp = 1000,
+		unlock_chara = 9,
 		id = 9,
 		gold_max = 999999000,
-		gold = 80000000,
-		unlock_chara = 9,
 		story = 0,
 		unlock_work = {
 			{
@@ -171,12 +171,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[10] = {
-		exp = 1100,
+		gold = 160000000,
 		unlock_story = "HUANGYEJIARIKAITUOJI5",
+		exp = 1100,
+		unlock_chara = 9,
 		id = 10,
 		gold_max = 9999999000,
-		gold = 160000000,
-		unlock_chara = 9,
 		story = 0,
 		unlock_work = {
 			{},
@@ -186,12 +186,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[11] = {
-		exp = 1200,
+		gold = 240000000,
 		unlock_story = "",
+		exp = 1200,
+		unlock_chara = 9,
 		id = 11,
 		gold_max = 9999999000,
-		gold = 240000000,
-		unlock_chara = 9,
 		story = 0,
 		unlock_work = {
 			{},
@@ -199,12 +199,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[12] = {
-		exp = 1300,
+		gold = 320000000,
 		unlock_story = "",
+		exp = 1300,
+		unlock_chara = 9,
 		id = 12,
 		gold_max = 9999999000,
-		gold = 320000000,
-		unlock_chara = 9,
 		story = 0,
 		unlock_work = {
 			{},
@@ -212,12 +212,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[13] = {
-		exp = 1400,
+		gold = 640000000,
 		unlock_story = "",
+		exp = 1400,
+		unlock_chara = 9,
 		id = 13,
 		gold_max = 9999999000,
-		gold = 640000000,
-		unlock_chara = 9,
 		story = 0,
 		unlock_work = {
 			{},
@@ -225,12 +225,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[14] = {
-		exp = 1500,
+		gold = 1000000000,
 		unlock_story = "",
+		exp = 1500,
+		unlock_chara = 9,
 		id = 14,
 		gold_max = 9999999000,
-		gold = 1000000000,
-		unlock_chara = 9,
 		story = 0,
 		unlock_work = {
 			{},
@@ -238,12 +238,12 @@ pg.base.activity_town_level = {}
 		}
 	}
 	pg.base.activity_town_level[15] = {
-		exp = 0,
+		gold = 0,
 		unlock_story = "",
+		exp = 0,
+		unlock_chara = 9,
 		id = 15,
 		gold_max = 99999999000,
-		gold = 0,
-		unlock_chara = 9,
 		story = 0,
 		unlock_work = {
 			{},

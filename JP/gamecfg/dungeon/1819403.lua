@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -83,9 +83,9 @@ return {
 						{
 							monsterTemplateID = 16623003,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								0,
 								0,
@@ -99,9 +99,9 @@ return {
 						{
 							monsterTemplateID = 16623001,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								5,
 								0,
@@ -115,9 +115,9 @@ return {
 						{
 							monsterTemplateID = 16623003,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								0,
 								0,
@@ -143,10 +143,10 @@ return {
 						{
 							monsterTemplateID = 16623102,
 							reinforceDelay = 6,
-							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							deadFX = "youeryuan_bomb",
+							score = 0,
 							corrdinate = {
 								8,
 								0,
@@ -162,9 +162,9 @@ return {
 						{
 							monsterTemplateID = 16623001,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								10,
 								0,
@@ -178,9 +178,9 @@ return {
 						{
 							monsterTemplateID = 16623003,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								0,
 								0,
@@ -194,9 +194,9 @@ return {
 						{
 							monsterTemplateID = 16623003,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								0,
 								0,
@@ -210,9 +210,9 @@ return {
 						{
 							monsterTemplateID = 16623001,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								10,
 								0,
@@ -238,10 +238,10 @@ return {
 						{
 							monsterTemplateID = 16623103,
 							reinforceDelay = 6,
-							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							deadFX = "youeryuan_bomb",
+							score = 0,
 							corrdinate = {
 								-5,
 								0,
@@ -257,9 +257,9 @@ return {
 						{
 							monsterTemplateID = 16623001,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								-3,
 								0,
@@ -273,9 +273,9 @@ return {
 						{
 							monsterTemplateID = 16623003,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								5,
 								0,
@@ -289,9 +289,9 @@ return {
 						{
 							monsterTemplateID = 16623003,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								5,
 								0,
@@ -305,9 +305,9 @@ return {
 						{
 							monsterTemplateID = 16623001,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								-3,
 								0,
@@ -364,9 +364,9 @@ return {
 						{
 							monsterTemplateID = 16623002,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								12,
 								0,
@@ -380,9 +380,9 @@ return {
 						{
 							monsterTemplateID = 16623002,
 							deadFX = "youeryuan_bomb",
-							score = 0,
 							delay = 0,
 							moveCast = true,
+							score = 0,
 							corrdinate = {
 								12,
 								0,

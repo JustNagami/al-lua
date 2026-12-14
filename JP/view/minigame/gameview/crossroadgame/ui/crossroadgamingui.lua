@@ -24,9 +24,9 @@ function var_0_0.initUI(arg_2_0)
 	arg_2_0._life = 0
 	arg_2_0.joyData = {
 		go = false,
-		right = false,
+		stop = false,
 		left = false,
-		stop = false
+		right = false
 	}
 
 	onButton(arg_2_0._event, arg_2_0.btnBack, function()

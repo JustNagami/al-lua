@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
-			say = "「META」のエリザベスは虚無を彷徨っている。",
 			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
+			say = "「META」のエリザベスは虚無を彷徨っている。",
 			location = {
 				"？？？·？？？",
 				3
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "「エリザベス」は虚無に目を凝らした。",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "そして、まるで隕石のように大地に激突した。",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "そして、外なる獣の群れとともに暴れまわった。",
 			typewriter = {
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "フネたちの抵抗も、ヒトたる艦船たちの抵抗も、セイレーンの抵抗も潰えた。",
 			typewriter = {
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "世界は死の静寂に包まれ、空間が虚無に戻り――",
 			typewriter = {
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "もう一度、集中して虚無に凝視する。",
 			typewriter = {
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "すると、虚無がさっきとは違う様相を呈し始めた。",
 			typewriter = {
@@ -145,27 +145,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_306",
-			say = "ハイテク感あふれる施設内は、明かりが煌々と灯り、人々の声で賑わっていた。",
+			side = 2,
 			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
+			say = "ハイテク感あふれる施設内は、明かりが煌々と灯り、人々の声で賑わっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			say = "「エリザベス」は人混みと壁をすり抜けて、同期装置のある部屋に向かった。",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			say = "そして、ある存在を装置の前に目撃した。",
 			typewriter = {
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 900489,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_306",
 			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_306",
+			actor = 900489,
 			actorName = "？？？",
 			say = "…………",
 			typewriter = {
@@ -224,17 +224,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -281,9 +281,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
+			side = 2,
 			say = "荒れ果てた世界。外なる獣が群れをなし、「満月の蕾」もまた蠢いている。",
 			typewriter = {
 				speed = 0.05,
@@ -296,17 +296,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			say = "獣の群れは凄まじく、「シェフィールド」たちが前線を辛うじて支えている中、「エリザベス」は眠り続けていた。",
 			typewriter = {
@@ -326,28 +326,28 @@ return {
 		{
 			portrait = 900468,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yuhui_cg_3",
 			actorName = "星の獣",
-			dir = 1,
+			bgm = "theme-starbeast",
 			nameColor = "#FF9B93",
 			say = "――RUVD FVBY WSHJL（身の程知らず）",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			say = "高次元からの声で「エリザベス」が注意を逸らしてしまうと、目の前の世界が一瞬にして砕け散った。",
 			typewriter = {
@@ -430,27 +430,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
-			say = "荒れ果てた世界。「満月の蕾」は萼片を広げた。",
 			bgm = "story-temepest-2",
+			say = "荒れ果てた世界。「満月の蕾」は萼片を広げた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			say = "都市、田園、大地、山川――萼片の表面に数々の風景が映し出された。",
 			typewriter = {
@@ -561,28 +561,28 @@ return {
 		{
 			portrait = 900468,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yuhui_cg_3",
 			actorName = "星の獣",
-			dir = 1,
+			bgm = "theme-starbeast",
 			nameColor = "#FF9B93",
 			say = "――AOL SPNOA VM H MPYLMSF（蛍の光は）",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			say = "高次元からのプレッシャーが圧倒してくる。",
 			typewriter = {
@@ -691,27 +691,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
-			say = "荒れ果てた世界。満月の繭の下には無数の残骸が積み上がっていた。",
 			bgm = "story-temepest-2",
+			say = "荒れ果てた世界。満月の繭の下には無数の残骸が積み上がっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -719,8 +719,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			say = "外なる獣の群れが絶え間なく繭に突進するが、すべて特異点の入口で粉々にされている。",
 			typewriter = {
@@ -742,8 +742,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			say = "獣の群れは尽きず、積み上がっていく屍もまた尽きない。荒廃した世界は獣たちの墓場と化していった。",
 			typewriter = {
@@ -752,29 +752,29 @@ return {
 			}
 		},
 		{
-			actor = 900468,
-			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			nameColor = "#FF9B93",
+			side = 2,
 			dir = 1,
-			say = "――P HT AOL ZAHY ILHZA（私は星の獣）",
 			bgm = "theme-starbeast",
+			actor = 900468,
+			nameColor = "#FF9B93",
+			say = "――P HT AOL ZAHY ILHZA（私は星の獣）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -808,27 +808,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
-			say = "荒れ果てた世界は、やがて屍の世界と化した。",
 			bgm = "theme-objectx-spread",
+			say = "荒れ果てた世界は、やがて屍の世界と化した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -836,8 +836,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "獣たちの無数の残骸は海を白く染めた。",
 			typewriter = {
@@ -846,8 +846,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "やがてそんな世界にも変化が起き――",
 			typewriter = {
@@ -856,8 +856,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "残骸の中で新たな敵が生まれた。",
 			typewriter = {
@@ -877,8 +877,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -895,8 +895,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -913,8 +913,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -931,8 +931,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -951,8 +951,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "なんと、今度は通り抜けた。",
 			typewriter = {
@@ -961,8 +961,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "満月の蕾に映し出された数々の風景は、一つまた一つ死の静寂に変わっていく。",
 			typewriter = {
@@ -1049,27 +1049,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "世界が瞬く間に虚無に還った。",
-			blackBg = true,
+			nameColor = "#A9F548FF",
 			bgm = "bgm-waterwave",
+			blackBg = true,
+			say = "世界が瞬く間に虚無に還った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1077,8 +1077,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "感じることも考えることも叶わない。自身の存在が希薄になり、一瞬一瞬が永遠のように長く引き伸ばされていく。",
 			typewriter = {
@@ -1113,12 +1113,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "点検中の「エリザベス」が突然倒れた。",
-			bgm = "theme-shallowoftheworld",
 			location = {
 				"「クイーンズライト号」周辺",
 				3
@@ -1128,17 +1128,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1162,10 +1162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -1189,10 +1189,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……は、早く撤退して……",
 			typewriter = {
 				speed = 0.05,
@@ -1203,10 +1203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "列車に乗って……「薔薇の塔」に……",
 			typewriter = {
 				speed = 0.05,

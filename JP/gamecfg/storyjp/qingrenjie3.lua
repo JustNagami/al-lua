@@ -4,22 +4,22 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "…………",
 			bgm = "story-richang-11",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "ちょっと予想外だ。バレンタインの当日だというのに、誰も店に来ないなんてありえるのか？",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "店の外に出ると、普段熱気に包まれている商店街は意外にも閑古鳥が鳴いていた。",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "困惑していたその時、道の向こうから……人の群れが現れた。",
@@ -128,10 +128,10 @@ return {
 			portrait = 601100,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "アッティリオ・レゴロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アッティリオ・レゴロ",
+			hidePaintObj = true,
 			say = "うさぎちゃん、みんなを指揮官のところまで案内してー！",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			portrait = 808010,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "シュルクーフ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "シュルクーフ",
+			hidePaintObj = true,
 			say = "あ！みんな、指揮官があそこにいたよ！…指揮官、待って！みんなが手作りチョコを贈りたいって！",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			portrait = 207030,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "イラストリアス",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "イラストリアス",
+			hidePaintObj = true,
 			say = "指揮官さま、ハッピーバレンタイン！イラストリアスのチョコを受け取ってください♪",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			portrait = 901070,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "モガドール",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "モガドール",
+			hidePaintObj = true,
 			say = "しきかぁーん、モガドールが今日のために準備したチョコだよぉ……大丈夫、絶対に変なものなんて入ってないからぁ♥",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			portrait = 403010,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "アドミラル·ヒッパー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アドミラル·ヒッパー",
+			hidePaintObj = true,
 			say = "ふん！バカ指揮官が一番欲しいのは私のチョコに決まってるっての！",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "プリンツ·オイゲン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "プリンツ·オイゲン",
+			hidePaintObj = true,
 			say = "あら、じゃあまず姉妹の間で勝負を決めようかしら♪",
 			typewriter = {
 				speed = 0.05,
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "やってくる仲間たちに気圧されて思わず店の中に戻ろうとしたが……すでに退路が断たれていた。",
@@ -233,12 +233,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ジャベリンたちもみんな指揮官のためにチョコを作りましたよ！",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "耳元の声がだんだんと不鮮明になり、やがて自分は温かいチョコの波に完全に飲まれてしまった……",
@@ -293,27 +293,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "結果、小山に積み上がるほどの量のチョコを受け取ったため、食べ切るのに苦労した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "本当に……甘くて贅沢な悩みだな。",
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "そしてみんなの気持ちに応えるよう――",
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "こっちも一番いい演出で、バレンタインの思い出を作らないと…",
@@ -354,11 +354,11 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
-			rectAlpha = 0,
 			blackBg = true,
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			rectMargin = {
 				100,
 				100,
@@ -378,8 +378,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

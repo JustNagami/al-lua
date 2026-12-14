@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_guild_blue_n",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_guild_blue_n",
 			spacing = 30,
 			bgm = "theme-seaandsun-image",
 			rectMargin = {
@@ -49,9 +49,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -59,11 +59,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
-			bgName = "bg_guild_blue",
 			factiontag = "ロイヤル？？大使",
 			dir = 1,
+			bgName = "bg_guild_blue",
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "コホン！……ここに集まった観光大使の諸君、ならびに特別オブザーバーとして招かれた我が従僕――指揮官",
@@ -72,17 +72,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "会議室内が困惑に満ちた短い沈黙で包まれたが、ジョズエ・カルドゥッチが発言した。",
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ロイヤル？？大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふふん、それは彼女が昨日の賭けでこのわたしに負けたからであって…",
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ユニオン観光大使",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これは「気遣い」の指数を82.97%に上げたほうがいいわね……",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ロイヤル観光大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうだった！バカンスについての会議ね！そんなことにわざわざこのヴァリアント様を呼ぶなんて、才能の無駄遣いもいいところよ",
@@ -375,11 +375,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ロイヤル観光大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "重厚な歴史と文化、麗しき自然の景観。そのすべてを兼ね備えた避暑地といったら、ロイヤル以外にないわ！",
@@ -389,11 +389,11 @@ return {
 			}
 		},
 		{
-			actor = 502080,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "東煌観光大使",
 			dir = 1,
+			actor = 502080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "旅行〜！遊びに行けるなら、どこだっていいよ！旅行だ旅行〜！",
@@ -403,11 +403,11 @@ return {
 			}
 		},
 		{
-			actor = 403020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "鉄血観光大使",
 			dir = 1,
+			actor = 403020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "旅行〜！遊びに行けるなら、どこだっていいよ！旅行だ旅行〜！",
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "チュリッパ観光大使",
 			dir = 1,
+			actor = 1101010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………（読書に夢中）",
@@ -431,11 +431,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ヴィシア観光大使",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………（爆睡中）",
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "次第に各々が勝手なことを言い合う展開となったが……どこか、物足りなさを感じた。",
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "円卓の向こう、隅で珍しく大人しくしている明石へと視線を向けた。",
@@ -467,8 +467,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "明石は両袖を膝の上に、背筋を伸ばして行儀よく座っており、完璧な営業スマイルを見せているが……さっきから一言も発していない。",
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ロイヤル観光大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そういえば……重桜の代表からは提案はないのかしら？",
@@ -492,11 +492,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "重桜観光大使",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "にゃ？",
@@ -521,11 +521,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "重桜観光大使",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "にゃ〜",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "みんな",
+			side = 2,
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -575,11 +575,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ロイヤル観光大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふむ……名案ね！それではみんな何かあれば要望を指揮官宛に送るように",
@@ -589,8 +589,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "言い終える前に、廊下の向こうから激しい足音が近づいてきた。",
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "会議室の扉が吹き飛ばさんばかりに開かれ、一陣の風と共に飛び込んできた影が、目の前でピタリと止まった。",
@@ -611,11 +611,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "特別配達員",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "シュバっと飛ばして…指揮官！特急で届けに来たよ！",
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "Z52から手紙を受け取り、封を切った瞬間、中から精巧に印刷されたハガキが滑り落ちた。",
@@ -651,11 +651,11 @@ return {
 			}
 		},
 		{
-			actor = 403020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "鉄血観光大使",
 			dir = 1,
+			actor = 403020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「賞品：ゴールデン・ベイラグジュアリーバカンスおひとり様VIPプラン」……？！！",
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "ペンを取り、ハガキにある「おひとり様」という文字に横線を引いた。",
@@ -835,11 +835,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "ロイヤル観光大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "従僕がそう言うなら、みんなも喜ぶと思うわ",
@@ -849,11 +849,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "特別配達員",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "決まったの？じゃあ早速かっとばそう！いつでもいけるよ！",
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "Z52はそんなのどこ吹く風と受け流すと、書類棚の裏からサーフボードを引っ張り出して目を輝かせた。",
@@ -888,11 +888,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "特別配達員",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "波は待ってくれないよ！指揮官、先に偵察に行ってくる！",

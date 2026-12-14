@@ -9,11 +9,11 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_319",
 			bgm = "theme-richang-fashion",
+			hideRecordIco = true,
 			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "アラバマのスタジオに入った時、彼女は真剣にライトの角度を調整していた。",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -93,10 +93,10 @@ return {
 			bgName = "star_level_bg_319",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――結構いい感じ。右側に薄めの光があるともっと嬉しいな",
 			typewriter = {
 				speed = 0.05,
@@ -117,14 +117,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "アラバマは小さく頷くと、なぜかストッキングの縁に指をかけて、するりと下ろし始めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,10 +135,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――え、どうして急に脱ぎ始めるの……？",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――とりあえず一度撮ってみよう。ストッキングが視線を誘導できるかもしれないし",
 			typewriter = {
 				speed = 0.05,
@@ -189,14 +189,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "アラバマは考え込むように首を傾げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,14 +232,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "少しだけ身をひねり、光が布地の模様に当たるようにポーズを変えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,10 +279,10 @@ return {
 			bgName = "star_level_bg_319",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫。このままで十分だよ",
 			typewriter = {
 				speed = 0.05,

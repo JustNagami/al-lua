@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "写真看板-暴击率提高",
 	time = 0,
-	color = "red",
+	name = "写真看板-暴击率提高",
+	init_effect = "",
+	id = 61081,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61081,
+	color = "red",
 	icon = 61080,
 	last_effect = "",
 	effect_list = {
@@ -16,8 +16,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.03,
+				attr = "cri",
 				index = {
 					1,
 					2,
@@ -31,8 +31,8 @@ return {
 				"onAircraftCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.03,
+				attr = "cri",
 				index = {
 					1,
 					2,

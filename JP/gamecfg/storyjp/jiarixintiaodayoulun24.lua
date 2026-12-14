@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_180",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "海上の空が深い墨色に染まった。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "まだ「夜」にはなっていないはずなのに、空を見上げると、何故か夜の闇色が目に映り、そして――",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "その闇色を照らし、空一面に広がる鮮やかな光も。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "オーロラ観賞に最適なこの甲板ガーデンに足を踏み入れた途端、思わず目の前の壮大な景色に見入ってしまった。",
@@ -78,12 +78,12 @@ return {
 			}
 		},
 		{
-			actor = 112010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 112010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すみません指揮官、ちょっと通してくださ～い。洗ったばかりの食材を、龍武シェフのところに運びますので〜",
 			painting = {
 				alpha = 0.3,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "ヴェスタルはステンレスのスープ鍋を抱えてやってきた。しかしその鍋に入っているのはスープではなく、さまざまな野菜だ。",
@@ -130,12 +130,12 @@ return {
 			}
 		},
 		{
-			actor = 112010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 112010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冗談で呼んでいるだけですよ。実は、仲間たちそれぞれでバーベキューチームを組んだんです",
 			painting = {
 				alpha = 0.3,
@@ -147,12 +147,12 @@ return {
 			}
 		},
 		{
-			actor = 112010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 112010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちなみに私はローン、龍武、虎賁と同じチームです。私が野菜、そしてローンはお肉の下準備を担当しています",
 			painting = {
 				alpha = 0.3,
@@ -164,12 +164,12 @@ return {
 			}
 		},
 		{
-			actor = 112010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 112010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あと虎賁は龍武のアシスタントですから、焼いて味を付ける龍武が自然とシェフになったわけですよ〜",
 			painting = {
 				alpha = 0.3,
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "ヴェスタルはそう言いながら、ローンのいる場所まで案内してくれた。",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "当の本人は包丁を手に、まな板の上の大きな肉を適切な大きさに手際よく切り分けている。",
@@ -203,12 +203,12 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、指揮官にはここに残して一緒にスッキリしたいところですが、やっぱり先にこのバーベキュー会を楽しんでもらいましょうかね…",
 			painting = {
 				alpha = 0.3,
@@ -220,12 +220,12 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お肉の下ごしらえを「ストレス発散」にしておきます♪",
 			painting = {
 				alpha = 0.3,
@@ -237,12 +237,12 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、もう少し遅い時間になったら、指揮官に会いに行くことにしますよ。ふふ、だって、もうセキュリティシステムの突破口を見つけましたし♪",
 			painting = {
 				alpha = 0.3,
@@ -269,10 +269,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「指揮官キャビンのセキュリティシステムを強行突破しようとする行動を検知。クルーズ船の動力部に異常発生」",
 			painting = {
 				alpha = 0.3,
@@ -308,12 +308,12 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こちらにある下ごしらえ済みのお肉も、指揮官に運んでもらおうかしら～",
 			painting = {
 				alpha = 0.3,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "ローンが下ごしらえしたお肉を持って、ヴェスタルと一緒に食材を龍武のところまで運んだ後、そこらをうろついてみた。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "確かにヴェスタルが言ったように、会場には多くのチームが整然と食材を処理し焼いている。",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "テキパキしたチームもあれば、もちろん――",
@@ -370,12 +370,12 @@ return {
 			}
 		},
 		{
-			actor = 202340,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202340,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えええーー！ウナギをもう少し普通の方法で焼けないの？",
 			painting = {
 				alpha = 0.3,
@@ -387,12 +387,12 @@ return {
 			}
 		},
 		{
-			actor = 101390,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101390,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チーズをたっぷりのせたり、チョコレートソースを塗ったりしたら、もっと面白いと思わない？",
 			painting = {
 				alpha = 0.3,
@@ -404,12 +404,12 @@ return {
 			}
 		},
 		{
-			actor = 502090,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん、やはり決められませんね…ブレンヌスはどう思います？",
 			painting = {
 				alpha = 0.3,
@@ -421,12 +421,12 @@ return {
 			}
 		},
 		{
-			actor = 803021,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 803021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私は…",
 			painting = {
 				alpha = 0.3,
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "名前を呼ばれたブレンヌスは髪を結う動作を止め、真剣に考えた末、答えを出した。",
@@ -452,10 +452,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 803021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今がどれほど楽しけれど、未知なるものへの探求を怠るべきではない",
 			painting = {
 				alpha = 0.3,
@@ -470,10 +470,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 803021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "飲み食いに夢中になっているときこそ、精神は怠惰に陥りやすい。ゆえに……",
 			painting = {
 				alpha = 0.3,
@@ -485,12 +485,12 @@ return {
 			}
 		},
 		{
-			actor = 803021,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 803021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "下ごしらえ済みのウナギを、チーズでもチョコレートソースでもなく",
 			painting = {
 				alpha = 0.3,
@@ -505,10 +505,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 803021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エナジードリンクに浸すべきだと思う！",
 			painting = {
 				alpha = 0.3,
@@ -520,12 +520,12 @@ return {
 			}
 		},
 		{
-			actor = 803021,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 803021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうすれば、おいしい焼きウナギを楽しみつつ、集中力も保てるというわけだ",
 			painting = {
 				alpha = 0.3,
@@ -537,12 +537,12 @@ return {
 			}
 		},
 		{
-			actor = 202340,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202340,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だめだめ、エナジードリンクに浸したら、まずくなるだけでしょ！",
 			painting = {
 				alpha = 0.3,
@@ -566,27 +566,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_180",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_180",
 			say = "盛んに行われた準備作業のあと、バーベキュー大会がついに本格的に幕を開けた――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -603,17 +603,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -621,12 +621,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ニュージャージー",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はいハニー、あーん♪",
 			painting = {
 				alpha = 0.3,
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_niceship_cg3",
 			hidePaintObj = true,
 			say = "ニュージャージーから差し出されたステーキを一口食べた。",
@@ -661,12 +661,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ニュージャージー",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、最大最強のブラック・ドラゴンが心を込めて焼いたお肉だから、おいしいのは当然だよね〜",
 			painting = {
 				alpha = 0.3,
@@ -678,12 +678,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ハルビン",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ははは、ニュージャージーの焼肉の腕前がこんなに上手だとは思わなかったな！この私でも箸が止まらないぞ",
 			painting = {
 				alpha = 0.3,
@@ -695,12 +695,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲仙",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふむ…感情を込めることで料理もより一層おいしくなる、ということでしょうか？",
 			painting = {
 				alpha = 0.3,
@@ -712,12 +712,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲仙",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なるほど、指揮官さまの表情がそれほどに満ち足りているのも頷けますね……では、雲仙も指揮官さまのために何か焼いてさしあげましょう",
 			painting = {
 				alpha = 0.3,
@@ -729,8 +729,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_niceship_cg3",
 			hidePaintObj = true,
 			say = "みんなの少し後ろで、エマヌエーレ・ペッサーニョとパーシュースが並んで座っている。エマヌエーレ・ペッサーニョは望遠鏡で夜空に輝く光を眺めていて――",
@@ -740,12 +740,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "パーシュース",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん…肉眼で見ると、まるで光を詰め込んだ巨大な風船が爆発したみたい……",
 			painting = {
 				alpha = 0.3,
@@ -757,8 +757,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エマヌエーレ・ペッサーニョ",
+			side = 2,
 			bgName = "bg_niceship_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -769,12 +769,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "パーシュース",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官は？今の夜空を見てどう思う？",
 			painting = {
 				alpha = 0.3,
@@ -798,12 +798,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ニュージャージー",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おお！それじゃ、無数の光年の距離を旅をしたオーロラを見ているあたしたちは、まるで一緒に時間を越えたみたいだよね♪",
 			painting = {
 				alpha = 0.3,
@@ -815,12 +815,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ハルビン",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よくわからないが…なんだかロマンチックだな！",
 			painting = {
 				alpha = 0.3,
@@ -832,12 +832,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲仙",
+			side = 2,
 			bgName = "bg_niceship_cg3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、雲仙も指揮官さまと共にいるこの夜空に心奪われてしまいましたね",
 			painting = {
 				alpha = 0.3,
@@ -849,27 +849,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_180",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_180",
 			say = "みんなが歓談する中、海上バーベキュー会は少しずつ終わりを迎えようとしている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

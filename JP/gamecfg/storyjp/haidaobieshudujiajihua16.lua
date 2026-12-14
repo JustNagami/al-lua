@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			actorName = "寰昌",
-			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "……どうして魚が一向に釣れないの…占いの位置は正しいはずなのに……",
+			bgName = "bg_villaisland_cg2",
 			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……どうして魚が一向に釣れないの…占いの位置は正しいはずなのに……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "クルーズ船の埠頭で、釣り大会が大いに盛り上がっていた。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "参加者がどんどん増えたため、埠頭近くの複数のエリアに分けられた。",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "自分の一番近くにいるのは、プロも使う道具で揃えている寰昌で、その隣には八卦羅盤が置かれていた。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "釣りの達人のような雰囲気は出ているが、その独り言の内容から苦戦していることが伺えた。",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "寰昌",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "寰昌",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "寰昌",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "寰昌",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "寰昌",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "寰昌",
+			side = 2,
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -209,27 +209,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_villaisland_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_villaisland_cg2",
 			say = "当のラフィーはリクライニングチェアに横たわっていて、至って普通の釣り竿を持っていた。ただ、今にも眠りに落ちそうだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -240,10 +240,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "ラフィー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ラフィー",
+			hidePaintObj = true,
 			say = "魚……食いついてない……眠い……んん……",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "ラフィー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ラフィー",
+			hidePaintObj = true,
 			say = "Zzzz……",
 			typewriter = {
 				speed = 0.05,
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "ラフィーを起こそうとしたその時、二羽のカモメがラフィーの隣にあるバケツに止まった。",
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "そして二羽そろって頭をぐるっと振ると……二尾の魚がバケツの中に投げ込まれた。",
@@ -328,28 +328,28 @@ return {
 		{
 			portrait = 102330,
 			side = 2,
-			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_villaisland_cg2",
 			actorName = "ファーゴ",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官？今釣り大会に集中してるけど、なにか要件が？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "ファーゴは釣り竿の代わりにコントローラーを持っていて、彼女の目の前で4機のドローンが黙々と漁猟作業を行っていた。",
@@ -384,10 +384,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "ファーゴ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ファーゴ",
+			hidePaintObj = true,
 			say = "そうよ。これはファーゴが開発した新型釣り装備――複数のドローンを同時に制御して漁猟作業を行えるわ。人的効率を397.21%にまで引き上げられる",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "ファーゴ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ファーゴ",
+			hidePaintObj = true,
 			say = "ルールで禁止にされてないから、公平性は損なわれてないと判断したわ",
 			typewriter = {
 				speed = 0.05,
@@ -438,10 +438,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "ファーゴ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ファーゴ",
+			hidePaintObj = true,
 			say = "でも今の効率はあまりよくない。予定値と比べて21.36％の相違あり。しかもどんどん差が開いていってる",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			portrait = 102330,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "ファーゴ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ファーゴ",
+			hidePaintObj = true,
 			say = "うん。……合理な意見ね。採用しよう",
 			typewriter = {
 				speed = 0.05,
@@ -489,27 +489,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_villaisland_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_villaisland_cg2",
 			say = "四万十がいるエリアでは、龍の式紙が海を出入りする光景が目に入った――しかも浮上する度に、その体に多くの魚が貫かれたまま引っかかっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -517,8 +517,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "四万十はただ岸で式紙を操り、魚がいっぱいになったら式紙を呼び戻し、バケツに魚を入れていた。",
@@ -531,10 +531,10 @@ return {
 			portrait = 399060,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "四万十",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "四万十",
+			hidePaintObj = true,
 			say = "指揮官も釣り大会を見学してるの？",
 			typewriter = {
 				speed = 0.05,
@@ -558,10 +558,10 @@ return {
 			portrait = 399060,
 			side = 2,
 			bgName = "bg_villaisland_cg2",
-			hidePaintObj = true,
+			actorName = "四万十",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "四万十",
+			hidePaintObj = true,
 			say = "うーん、そのことだけど……だんだん魚が獲れなくなってきてるの。ちょっと変ね…",
 			typewriter = {
 				speed = 0.05,
@@ -582,8 +582,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg2",
 			hidePaintObj = true,
 			say = "埠頭の先にある海を眺めると、無人機が一機何かを吊り下げながら四万十のいるエリアへ近づいていた。",
@@ -606,27 +606,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_701",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_701",
 			say = "数時間後、同じグループに居る4人の勝敗が決した。そして次のステージに進出するのは――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -702,10 +702,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正統派というか普通の釣りの完全勝利、と言えるのでしょうね",
 			typewriter = {
 				speed = 0.05,
@@ -713,8 +713,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "こうして寰昌はグループ戦を突破した。彼女は実直な釣り人根性を貫き、次の戦いでも輝くことになる――",

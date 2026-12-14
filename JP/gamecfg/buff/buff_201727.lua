@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2026信标BOSS 雷根斯堡meta 单独印记施加判断",
 	init_effect = "",
+	name = "2026信标BOSS 雷根斯堡meta 单独印记施加判断",
+	time = 3,
 	stack = 1,
 	id = 201727,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 201731,
-				target = "TargetSelf",
 				attrCompare = "dodgeRate>0",
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetAttrCompare"
@@ -31,8 +31,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 201732,
-				target = "TargetSelf",
 				attrCompare = "dodgeRate<=0",
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetAttrCompare"

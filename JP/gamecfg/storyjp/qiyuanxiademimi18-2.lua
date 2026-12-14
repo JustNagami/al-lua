@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "battle-tulipa",
 			side = 2,
 			bgName = "star_level_bg_305",
+			soundeffect = "event:/battle/boom2",
+			bgm = "battle-tulipa",
 			nameColor = "#A9F548FF",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -142,11 +142,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_305",
-			actor = 801050,
-			dir = 1,
-			actorName = "二人",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 801050,
+			actorName = "二人",
 			say = "デュケーヌ！？ あなたたち！？",
 			typewriter = {
 				speed = 0.05,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			say = "デュケーヌは目を瞬かせた。どうやら何か事情があるようだ。",
 			typewriter = {
@@ -264,10 +264,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "【場所】不落の要塞、謎に包まれた要塞。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -277,10 +277,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "【組織】王国騎士団、謎に包まれた組織。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,10 +290,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "【人物】ロイヤル・オーク。王国騎士団に所属する騎士、詳細不明。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,10 +303,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "【人物】リヴェンジ。王国騎士団に所属する騎士、詳細不明。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,10 +316,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
+			say = "【人物の補足情報】デュケーヌ、元第91期淵層探索隊の隊員。とある事情により、今は王国騎士団の一員になっている",
 			side = 2,
 			actorName = "魔法聖典",
 			hideRecordIco = true,
-			say = "【人物の補足情報】デュケーヌ、元第91期淵層探索隊の隊員。とある事情により、今は王国騎士団の一員になっている",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デーモンスライム",
+			side = 2,
 			bgName = "star_level_bg_305",
 			nameColor = "#FF9B93",
 			say = "デーピョ～デーピョ～",
@@ -349,8 +349,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_emo",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -367,8 +367,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_emo",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -385,8 +385,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_emo",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -403,8 +403,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_emo",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1

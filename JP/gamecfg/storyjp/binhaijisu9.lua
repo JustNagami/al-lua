@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "{car2026}のメンバーはパドックエリアに集まり、本戦に向けた最後の準備を始めていた。",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-stand",
+			say = "{car2026}のメンバーはパドックエリアに集まり、本戦に向けた最後の準備を始めていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "昨日の予選でポールポジションを獲ったこともあり、こちらのマシンは一番目立つ位置に配置されていた。",
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヴィックスバーグ、華麗に登場――！サンセット・アヴェニュー6時間耐久レースへようこそ！",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "昨日の予選もすっごく見応えがありましたけど、本当の勝負はここからですよ！",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "続いては――選手入場です！一斉に声援を送りましょう！サーキットにいる全員に、幸運が訪れますように！",
 			typewriter = {
 				speed = 0.05,
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "ドライバーたちの姿が次々と映し出されていく。エンタープライズ、瑞鶴、インドミタブル……一筋縄ではいかない実力派ばかりだ。",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "自分たちのチームが映された瞬間、観客席からひときわ大きな歓声が湧き上がった。",
@@ -143,10 +143,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 603031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官――！こっち！こっちよ！",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 603021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "頑張って！",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わぁ――観客席がすっごい盛り上がっていますね！",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうやらみんな、指揮官さんが決勝でも輝かしい活躍を見せてくれると、期待に胸を膨らませているみたいです！",
 			typewriter = {
 				speed = 0.05,
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "観客席の歓声と同時に向こうから、最も警戒すべきライバルたちが視線を投げかけてきた。",
@@ -236,10 +236,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも決勝は予選とは違うんだから",
 			typewriter = {
 				speed = 0.05,
@@ -276,10 +276,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょっとハニーに忠告してあげただけよ～",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107066,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官……昨日のラストラップは見事だった",
 			typewriter = {
 				speed = 0.05,
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "瑞鶴と翔鶴も歩み寄ってきた。",
@@ -354,10 +354,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307062,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官にもう負けないんだから！",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307052,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、一緒に頑張りましょうね。指揮官～",
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "パレードが終わり、いよいよマシンがスタートグリッドへ戻り、フォーメーションラップへと入った。",
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "自分が先頭なので、伸び伸びとタイヤを温めることができる。",
@@ -447,10 +447,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "風速、安定",
 			typewriter = {
 				speed = 0.05,
@@ -461,10 +461,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、最高のコンディションでスタートできますよ",
 			typewriter = {
 				speed = 0.05,
@@ -475,10 +475,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "スタートで大きなトラブルさえなければ、スムーズにコーナーに入れます",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ、1周目から限界まで追い詰めないことです",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今日はスプリントレースではありません。最後まで残ることが勝ちに繋がります",
 			typewriter = {
 				speed = 0.05,
@@ -529,28 +529,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_326",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実況のベニントンよ！まもなく全車がフォーメーションラップを終えるわ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -561,10 +561,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "サンセット・アヴェニュー6時間耐久レース――",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "5――",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "4――",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "3――",
 			typewriter = {
 				speed = 0.05,
@@ -617,10 +617,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "2――",
 			typewriter = {
 				speed = 0.05,
@@ -631,10 +631,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "1――",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "GoGoGo！レーススタート！",
 			typewriter = {
 				speed = 0.05,
@@ -656,8 +656,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_326",
 			hidePaintObj = true,
 			say = "レッドランプが消えた瞬間、ホームストレート全体が一瞬にして爆発したかのような轟音に包まれ、数十台のマシンが咆哮を上げて飛び出していった――",

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-ironblood-strong",
 			sequence = {
 				{
@@ -31,12 +31,12 @@ return {
 			}
 		},
 		{
-			bgName = "bg_zhuiluo_2",
 			mode = 1,
+			bgName = "bg_zhuiluo_2",
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -62,9 +62,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -81,9 +81,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -100,9 +100,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -119,8 +119,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -137,9 +137,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -156,9 +156,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -175,9 +175,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -194,9 +194,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -213,9 +213,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -232,9 +232,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -259,12 +259,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -310,8 +310,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -328,9 +328,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -347,9 +347,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -366,9 +366,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -385,8 +385,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -403,9 +403,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -422,9 +422,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -441,9 +441,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -460,9 +460,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -479,9 +479,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -498,9 +498,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -519,12 +519,12 @@ return {
 			}
 		},
 		{
-			actor = 403040,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くっ……鏡面海域の障壁が破られたわ！",
 			typewriter = {
 				speed = 0.05,
@@ -532,8 +532,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -550,9 +550,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -569,9 +569,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -588,9 +588,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -607,8 +607,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -625,9 +625,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -644,9 +644,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -663,9 +663,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -682,9 +682,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -701,9 +701,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -720,9 +720,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -744,17 +744,17 @@ return {
 			bgName = "bg_zhuiluo_2",
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -762,8 +762,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -780,9 +780,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -799,9 +799,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -818,9 +818,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -837,8 +837,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -855,9 +855,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -874,9 +874,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -893,9 +893,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -912,9 +912,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -931,9 +931,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -950,9 +950,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -977,12 +977,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1028,8 +1028,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1046,9 +1046,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1065,9 +1065,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1084,9 +1084,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1103,8 +1103,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1121,9 +1121,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1140,9 +1140,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1159,9 +1159,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1178,9 +1178,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1197,9 +1197,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1216,9 +1216,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1237,12 +1237,12 @@ return {
 			}
 		},
 		{
-			actor = 403050,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……この新種の敵は、いったい何なの？",
 			typewriter = {
 				speed = 0.05,
@@ -1250,8 +1250,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1268,9 +1268,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1287,9 +1287,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1306,9 +1306,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1325,8 +1325,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1343,9 +1343,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1362,9 +1362,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1381,9 +1381,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1400,9 +1400,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1419,9 +1419,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1438,9 +1438,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1462,17 +1462,17 @@ return {
 			bgName = "bg_zhuiluo_2",
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1480,8 +1480,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1498,9 +1498,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1517,9 +1517,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1536,9 +1536,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1555,8 +1555,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1573,9 +1573,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1592,9 +1592,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1611,9 +1611,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1630,9 +1630,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1649,9 +1649,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1668,9 +1668,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1695,12 +1695,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1746,8 +1746,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1764,9 +1764,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1783,9 +1783,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1802,9 +1802,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1821,8 +1821,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1839,9 +1839,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1858,9 +1858,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1877,9 +1877,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1896,9 +1896,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1915,9 +1915,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1934,9 +1934,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1968,27 +1968,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuiluo_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhuiluo_2",
 			say = "鉄血公国の心臓部は今、炎に包まれていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1996,8 +1996,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "昨日飾りつけられたばかりのリボンが、黒い雨とともに降り注ぎ、あちこちの炎をさらに燃え立たせた。",
@@ -2089,8 +2089,8 @@ return {
 			mode = 1,
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2107,9 +2107,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2126,9 +2126,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2145,9 +2145,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2164,8 +2164,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2182,9 +2182,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2201,9 +2201,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2220,9 +2220,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2239,9 +2239,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2258,9 +2258,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2277,9 +2277,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2304,12 +2304,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -2355,8 +2355,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2373,9 +2373,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2392,9 +2392,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2411,9 +2411,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2430,8 +2430,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2448,9 +2448,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2467,9 +2467,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2486,9 +2486,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2505,9 +2505,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2524,9 +2524,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2543,9 +2543,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2564,8 +2564,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "最終防衛線を守る鉄血公国の艦隊司令である戦艦・ティルピッツが最後の一撃を放ち……",
@@ -2575,8 +2575,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2593,9 +2593,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2612,9 +2612,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2631,9 +2631,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2650,8 +2650,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2668,9 +2668,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2687,9 +2687,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2706,9 +2706,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2725,9 +2725,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2744,9 +2744,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2763,9 +2763,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2784,8 +2784,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "そして、ゆっくりと崩れ落ちた。",
@@ -2795,8 +2795,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2813,9 +2813,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2832,9 +2832,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2851,9 +2851,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2870,8 +2870,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2888,9 +2888,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2907,9 +2907,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2926,9 +2926,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2945,9 +2945,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2964,9 +2964,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -2983,9 +2983,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3004,8 +3004,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "通信機は沈黙し、戦闘音も止んでいた。",
@@ -3015,8 +3015,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3033,9 +3033,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3052,9 +3052,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3071,9 +3071,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3090,8 +3090,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3108,9 +3108,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3127,9 +3127,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3146,9 +3146,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3165,9 +3165,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3184,9 +3184,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3203,9 +3203,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3224,8 +3224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "ティルピッツの頬に雨粒が静かにかかる。それは、ありふれた涼しい雨の夜ようだった。",
@@ -3235,8 +3235,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3253,9 +3253,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3272,9 +3272,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3291,9 +3291,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3310,8 +3310,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3328,9 +3328,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3347,9 +3347,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3366,9 +3366,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3385,9 +3385,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3404,9 +3404,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3423,9 +3423,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3444,30 +3444,30 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			side = 2,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
-			say = "……結局、何ひとつ守れなかった",
 			bgm = "story-weimu-link",
+			actor = 405020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……結局、何ひとつ守れなかった",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -3488,13 +3488,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "希望を――",
 			typewriter = {
 				speed = 0.05,
@@ -3502,13 +3502,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "捨てちゃダメ――",
 			typewriter = {
 				speed = 0.05,
@@ -3516,8 +3516,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "意識が途切れる寸前、彼女は天使の呼び声を聞いた気がした。",
@@ -3533,8 +3533,8 @@ return {
 			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -3668,27 +3668,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuiluo_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhuiluo_2",
 			say = "燃え盛る都市に白髪の少女が静かに舞い降りた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -3699,10 +3699,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは……ひどいね……",
 			typewriter = {
 				speed = 0.05,
@@ -3713,17 +3713,17 @@ return {
 			bgName = "bg_zhuiluo_2",
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -3731,8 +3731,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3749,9 +3749,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3768,9 +3768,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3787,9 +3787,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3806,8 +3806,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3824,9 +3824,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3843,9 +3843,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3862,9 +3862,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3881,9 +3881,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3900,9 +3900,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3919,9 +3919,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3946,8 +3946,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "（――！！）",
@@ -3957,8 +3957,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3975,9 +3975,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -3994,9 +3994,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4013,9 +4013,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4032,8 +4032,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4050,9 +4050,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4069,9 +4069,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4088,9 +4088,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4107,9 +4107,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4126,9 +4126,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4145,9 +4145,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -4220,10 +4220,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "少女が軽く手を振るだけで、近づく敵はすべて白い光に包まれ灰と化した。",
 			typewriter = {
 				speed = 0.05,
@@ -4253,10 +4253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……都市には資材が揃ってるみたい。データディスクを持ってきててよかった",
 			typewriter = {
 				speed = 0.05,
@@ -4267,10 +4267,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "残ってる設備は……なんとか使えそう。心象環境も……うん、ぼくがいれば大丈夫",
 			typewriter = {
 				speed = 0.05,
@@ -4281,10 +4281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先生、緊急事態だから、先生の「力」をちょっとだけ借りるね",
 			typewriter = {
 				speed = 0.05,
@@ -4295,10 +4295,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きっと分かってくれるでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -4306,14 +4306,14 @@ return {
 			}
 		},
 		{
-			bgName = "world_shop_bg",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "world_shop_bg",
 			spacing = 30,
 			bgm = "story-commander-up",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -4389,28 +4389,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_zhuiluo_2",
-			actor = 499110,
 			dir = 1,
+			bgName = "bg_zhuiluo_2",
+			bgm = "theme-maxiimmelmann-ironbloodmeta",
+			actor = 499110,
 			nameColor = "#A9F548FF",
 			say = "私、どうして……うっ、頭が痛い……",
-			bgm = "theme-maxiimmelmann-ironbloodmeta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -4421,10 +4421,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "マックス・インメルマン、目が覚めたんだね！",
 			typewriter = {
 				speed = 0.05,
@@ -4448,10 +4448,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぼくはボノム・リシャールだよ",
 			typewriter = {
 				speed = 0.05,
@@ -4462,10 +4462,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ごめんね、今は緊急事態で、できることも限られてるから……ちょっと我慢して！",
 			typewriter = {
 				speed = 0.05,
@@ -4489,10 +4489,10 @@ return {
 			portrait = 407010,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
+			actorName = "{namecode:437:齐柏林伯爵}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:437:齐柏林伯爵}",
+			hidePaintObj = true,
 			say = "……マックス……インメルマン？",
 			typewriter = {
 				speed = 0.05,
@@ -4503,10 +4503,10 @@ return {
 			portrait = 403040,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
+			actorName = "{namecode:429:德意志}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:429:德意志}",
+			hidePaintObj = true,
 			say = "死ぬ間際の幻でも見てるのかしら……こんな時に……一体何を…？",
 			typewriter = {
 				speed = 0.05,
@@ -4530,10 +4530,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "君は敵をやっつけてきて。この子たちはぼくが見るから。こう見えてお世話するのは得意なんだよ～",
 			typewriter = {
 				speed = 0.05,
@@ -4544,11 +4544,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			actor = 499110,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 499110,
 			nameColor = "#A9F548FF",
 			say = "わかったわ……敵の血をもって、この侵攻に終止符を打つ！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -4596,28 +4596,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_zhuiluo_2",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よし、応急処置完了っと",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -4667,10 +4667,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん、えへへ……天使ってほどじゃないよ？",
 			typewriter = {
 				speed = 0.05,
@@ -4694,10 +4694,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん。聞きたいことはたくさんあるだろうけど、話はあとね",
 			typewriter = {
 				speed = 0.05,
@@ -4708,10 +4708,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900534,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まずは生き残った人を集めよう。話は安全な場所に移ってからで",
 			typewriter = {
 				speed = 0.05,
@@ -4732,22 +4732,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 3,
+			mode = 1,
+			blackBg = true,
 			bgm = "theme-starbeast",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -4769,20 +4769,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -4832,10 +4832,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くっ……なんてことだ…！",
 			typewriter = {
 				speed = 0.05,
@@ -4872,10 +4872,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本部は廃墟と化していた……見たことない敵が地上で暴れ回っていて、生存者の姿は一人も確認できなかった！",
 			typewriter = {
 				speed = 0.05,
@@ -4899,10 +4899,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "外なる獣の新種だろうか……あの嵐とともに現れた…",
 			typewriter = {
 				speed = 0.05,
@@ -4926,10 +4926,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ふぅ。一度落ち着こう",
 			typewriter = {
 				speed = 0.05,
@@ -4953,10 +4953,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "新種が急速に広がっている。すぐレジスタンス基地に戻り、全員に備えるよう知らせねば",
 			typewriter = {
 				speed = 0.05,

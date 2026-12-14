@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "戦闘終了後、審判号を基地車両の形態に戻し、一行は応接室で「カラビニエーレ」と対面した。",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "お互いの認識のズレが大きく、案の定自己紹介はあまりスムーズには進まなかった。",
@@ -70,11 +70,11 @@ return {
 			}
 		},
 		{
-			actor = 9701110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "あなたたちの傭兵団はすごい強さですね！まさか神の戦車まで持っているなんて！",
@@ -84,11 +84,11 @@ return {
 			}
 		},
 		{
-			actor = 9701110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "「審判号」と言うんですね！……まさに神の戦車にふさわしい名前です！",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "一瞬「カラビニエーレ」に事情を説明しようと思ったが、セイレーンや実験場のことから始めるには煩雑すぎる……",
@@ -122,27 +122,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_aircraft_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_aircraft_future",
 			say = "「カラビニエーレ」はメンフィスやヘレナたちの名前には反応せず、クレマンソーに対しても特別な反応を示さなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "だが、プリンツ・オイゲンを見た時には神妙な面持ちになり、マインツを見るや否や、その場で固まってしまった。",
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "クレマンソーと顔を見合わせた後、二人してプリンツ・オイゲンの目配せに気づいた。",
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "簡単なやり取りの後、こうして、会話から情報を引き出す役目はオイゲンに回った。",
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "自分のような傭兵団の団長よりも、「カラビニエーレ」は明らかに彼女に対して敬意を払っていた。",
@@ -300,10 +300,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「カラビニエーレ」、レーゲンスブルク市へ任務の報告に戻るのよね？",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実は私たちも、ちょうどそこへ行くための案内役を探してたところなの。雇用依頼として受けてもらえないかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -343,10 +343,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ありがとう。じゃあ審判号で移動しながら話しましょうか",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さっきあなたが言ってたことにすごく興味があって。ほかにも何か注目すべきことはあったりする？",
 			typewriter = {
 				speed = 0.05,
@@ -370,9 +370,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -382,17 +382,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -447,9 +447,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -459,17 +459,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -569,9 +569,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -581,17 +581,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -661,9 +661,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -673,17 +673,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -721,27 +721,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_aircraft_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_aircraft_future",
 			say = "おしゃべりな「カラビニエーレ」は優秀な情報提供者だった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "世界情勢から生活風土まで、彼女の断片的な言葉からこの実験場の基本状況を繋ぎ合わせることができた。",
@@ -760,8 +760,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "この世界を主導する勢力の名は「神聖総連帝国」、その勢力範囲はエウロパ大陸内に及ぶ。",
@@ -771,8 +771,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "帝国国外の区域は、ごく少数の地域を除いて、大多数がすでに黒き領域に飲み込まれている。",
@@ -782,8 +782,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "そしてこの帝国の技術レベルは他の実験場でいうサルデーニャ同盟よりもさらに低いようだ。",

@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1104",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1104",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 10517,
 			nameColor = "#FFFFFF",
+			actorName = 10517,
 			say = "ワオ！あたしの大好きなシュワシュワフルーツキャンディじゃない！",
 			typewriter = {
 				speed = 0.05,
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			actorName = 10517,
 			nameColor = "#FFFFFF",
+			actorName = 10517,
 			say = "わざわざ選んでくれたの？パッケージまで可愛い！サンキュー！",
 			typewriter = {
 				speed = 0.05,

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024 斯特拉斯堡活动EX 修改白鹰精英损管效果",
 	time = 3,
+	name = "2024 斯特拉斯堡活动EX 修改白鹰精英损管效果",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				group = 200978,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{

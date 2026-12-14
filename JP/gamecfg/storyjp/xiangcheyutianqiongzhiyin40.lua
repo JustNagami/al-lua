@@ -4,15 +4,15 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			spacing = 30,
-			mode = 1,
 			bgName = "star_level_bg_571",
+			mode = 1,
+			spacing = 30,
+			bgm = "story-weimu-link",
 			stopbgm = true,
 			asideType = 4,
-			bgm = "story-weimu-link",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,9 +32,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -49,17 +49,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -67,19 +67,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "世界が色褪せ、星々が墜ちゆく時、自分とヘレナは定められた別れを迎えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -118,10 +118,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			nameColor = "#BDBDBD",
+			actorName = "ヘレナ",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ",
+			nameColor = "#BDBDBD",
 			hidePaintObj = true,
 			say = "――バイバイ",
 			typewriter = {
@@ -130,9 +130,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光が消えると、自分はアンカレッジ天文台に戻っていた。",
 			typewriter = {
@@ -140,17 +140,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "アビータの作戦は成功した。",
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "世界は静謐に包まれている。",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "今回初めて……アンチエックスシステムを含め、全員でエックスの侵攻から実験場を守り抜くことができた。",
@@ -195,14 +195,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -222,19 +222,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_1",
 			say = "これからエックスと対峙する際は、一方的な撤退や逃亡だけの状況にはならないだろう。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "守り抜ける陣地を得た。前進を続けるための拠点を手に入れた。",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "これからは全てが変わっていく。",
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "……自分たちにとっても、そしてアンチエックスシステムにとってもだ。",
@@ -275,14 +275,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -302,19 +302,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_1",
 			say = "実験場θについて、「ヘレナ」は去る前に特別なメッセージを残してくれた――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -324,28 +324,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "star_level_bg_594",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "戻ったらすぐに、アビータに実験場θの最終処理方針を尋ねてみて",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -362,10 +362,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_594",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "もし「適切に処理する」という答えが返ってきたらまずいわ",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_594",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あの子たちにとって「適切に処理する」というのは「完全に消去する」と同じ意味だから",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_594",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "必ずあの子たちから、明確に「残す」と言質を取って",
 			typewriter = {
 				speed = 0.05,
@@ -401,9 +401,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "答えは「ヘレナ」の予想通りだった。",
 			typewriter = {
@@ -411,17 +411,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "すぐさまエンプレスに実験場θを残してもらいたい旨を伝え、彼女の承諾を得ることができた。",
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "念のため、「ギンギツネ」にも同じことを伝えた。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "これで――実験場θの問題はひとまず決着がついた。",
@@ -468,28 +468,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "艦隊と合流すると、余燼のメンバーたちは「エンタープライズ」の先導で先に帰還したことを知った。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "フリードリヒ・デア・グローセも余燼に同行し、帰還することを選んだそうだ。",
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "「エセックス」は依然として昏睡状態に陥ったままだという。",
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "「ロドニー」は力を使った影響で不安定な状態に陥った。",
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "マルコ・ポーロは大きな戦果をあげた後、幸福そうな笑みを浮かべながら再び深い眠りについた。",
@@ -541,8 +541,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "「ヨークタウン」たちと新しい連絡手段を確保した後、「コンパイルフィールド」の一行はマルコ・ポーロを連れて帰還した。",
@@ -552,8 +552,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "そして「エリザベス」たちといえば、すでにキャメロットの出発準備を終わらせていた。",
@@ -591,10 +591,10 @@ return {
 		{
 			portrait = 900403,
 			side = 2,
-			bgName = "star_level_bg_598",
-			hideRecordIco = true,
 			dir = 1,
+			bgName = "star_level_bg_598",
 			bgm = "theme-ucnf-image",
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官、お心遣いありがとうございます",
@@ -603,17 +603,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -624,11 +624,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですがご提案について、丁重にお断りさせていただきます",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -638,11 +638,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "理事会第5任務艦隊にはまだ任務が残っていますし、私たちも戦場から逃げ出すような臆病者ではありません",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -652,11 +652,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アンチエックスシステム、あなたたちにも感謝しています",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -666,11 +666,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたたちはこれまでの使命を立派に果たしてきましたが、これからもお願いします",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -680,11 +680,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私は「審判者計画」に干渉するつもりはありません。私の出現によって「審判者計画」が妨げられることも望んでいません",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -694,11 +694,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですから、あなたたちの案を受け入れることはできません",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -708,11 +708,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たちには各々の使命があります",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -722,11 +722,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たちは過去を埋め、あなたたちは未来を切り開く",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -736,11 +736,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "たとえ、これが今生の別れだとしても、私たちは同じ戦線にいる永遠の同志です",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -750,11 +750,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ましてや……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -764,11 +764,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まだ起きていない未来を、今の誰が語れるというのでしょうか？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -778,11 +778,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もしある日、エックスとの決戦の時が訪れたなら……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -792,11 +792,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もしその決戦が存在し得るのなら……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -806,23 +806,23 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "必ず再会を果たしましょう、「謎の人」",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "必ず再会を果たしましょう、「謎の人」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -840,9 +840,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_1",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -858,9 +858,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_1",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -876,9 +876,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_1",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -894,28 +894,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「ギンギツネ」の艦隊が去ると、自分はキャメロットの方へと向かった。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "そこにはレキシントン、メンフィス、ヘレナ、「エリザベス」、そしてビスマルクが……",
@@ -934,8 +934,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "仲間たちが、使命が、そして――未来が待っている。",
@@ -945,12 +945,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -988,8 +988,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{

@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_3",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,9 +65,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_story_task",
 			factiontag = "警察学校教官",
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "story-nonightcity",
 			actor = 399042,
 			nameColor = "#A9F548FF",
@@ -78,17 +78,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警察学校教官",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "「警察機構のアドバイザー」と呼ぶべきかしら？それとも……「愛しい優等生くん」のほうがいいかしら？",
@@ -114,10 +114,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（ここは流れ通りにやるか、それとも……）",
 			typewriter = {
@@ -140,11 +140,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――それは……先生がどんな立場でこっちに向き合いたいかによるな",
 			typewriter = {
@@ -191,10 +191,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――……それは、ツェンカー警部のことか？",
 			typewriter = {
@@ -218,11 +218,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警察学校教官",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "でも、今こうして私のところへ来たということは……もう心の中で、何か結論が出ているのではなくて？",
@@ -267,10 +267,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――どっちかの話を鵜呑みにするような真似はしない。証拠がなきゃ判断はできない",
 			typewriter = {
@@ -284,10 +284,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――だが……ツェンカー警部は、先生がアーカイブ施設の爆破を仕組んだ状況証拠を見せてくれた。それをどう釈明するつもりだ？",
 			typewriter = {
@@ -356,11 +356,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警察学校教官",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "早く立ち去ってよかったです……でないと資料どころか、無事に出られたかどうかも怪しかったんですよ？",
@@ -374,10 +374,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
+			actorName = "ナレーション",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "ナレーション",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "あなたは吾妻先生から資料を受け取りました。そこには、ゼロ課全体がすでに潜伏者たちの拠点となっていることを示す記録が綴られていました",
 			typewriter = {
@@ -390,10 +390,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
+			actorName = "ナレーション",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "ナレーション",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "さらに驚くべきことに、組織により深く潜んでいる存在も示唆されていました",
 			typewriter = {
@@ -406,10 +406,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――そんな……だからツェンカー警部を襲ったのか？",
 			typewriter = {
@@ -453,10 +453,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――そうだったのか……でも、なぜ報告しなかった？",
 			typewriter = {
@@ -512,28 +512,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "bg_story_task",
-			factiontag = "監督",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			factiontag = "監督",
+			nameColor = "#A9F548FF",
+			bgName = "bg_story_task",
 			say = "カットぉー！にゃ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

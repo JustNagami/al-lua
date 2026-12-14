@@ -1,15 +1,15 @@
 return {
-	id = "LUCK89904",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK89904",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 899040,
 			dir = 1,
+			actor = 899040,
 			say = "試練を乗り越え、このような成績を収められたのはひとえに指揮官のおかげです",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 5,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 899040,
 			dir = 1,
+			actor = 899040,
 			say = "指揮官が傍にいてくださるのなら――どんな困難にも、どんな苦境にも臆せず立ち向かえます",
 			painting = {
 				alpha = 0.3,

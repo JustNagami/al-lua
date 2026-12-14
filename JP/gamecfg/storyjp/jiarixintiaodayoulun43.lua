@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"トキメク休日大航海\n\n<size=45>盛夏の宝船で帆をあげよう</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_133",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "気が付いたら、甲板プールまでやってきていた。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			withoutActorName = true,
-			side = 2,
-			bgName = "star_level_bg_133",
-			spine = true,
 			spineOrderIndex = 1,
+			side = 2,
+			spine = true,
+			withoutActorName = true,
+			bgName = "star_level_bg_133",
 			hideRecordIco = true,
 			actor = 599012,
 			nameColor = "#A9F548FF",
@@ -121,17 +121,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -139,14 +139,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――このクルーズ船は期待をはるかに上回ったサプライズだったな",
 			typewriter = {
@@ -174,14 +174,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――いや、考えたことがつい口に…",
 			typewriter = {
@@ -209,14 +209,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――じゃあ……レストランは豪華で、客室も居心地が良かった。レジャー施設も何でも揃っていてとても楽しませてもらってる",
 			typewriter = {
@@ -225,14 +225,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それにこの甲板プールもなかなかのセンスで水温がちょうどいいし、すぐ隣には休憩エリアやドリンクコーナーがあるからすごい便利だ",
 			typewriter = {
@@ -260,11 +260,11 @@ return {
 			}
 		},
 		{
-			actor = 599012,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			dir = 1,
+			actor = 599012,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "素材は良質なものを使っていて、表面には滑り止めの加工もされていて、踏み心地がいいんだ",
@@ -316,14 +316,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――いいこと？",
 			typewriter = {
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――不満なところ？なんだか購入者アンケートみたいな感じになっているな…",
 			typewriter = {
@@ -424,14 +424,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――次のクルーズ？",
 			typewriter = {
@@ -478,14 +478,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			spineOrderIndex = 1,
 			hideRecordIco = true,
 			actor = 599012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――でもクルーズ船ならもうあるじゃないか",
 			typewriter = {
@@ -551,11 +551,11 @@ return {
 			}
 		},
 		{
-			withoutActorName = true,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 599012,
 			nameColor = "#A9F548FF",

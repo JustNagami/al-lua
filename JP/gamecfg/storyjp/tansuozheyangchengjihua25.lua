@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "とある週末の午後、ローラーと一緒に商店街にやってきた。彼女は陽気な小鳥のように、軽やかな足取りで歩いている。",
+			bgName = "star_level_bg_171",
 			bgm = "qe-ova-13",
+			say = "とある週末の午後、ローラーと一緒に商店街にやってきた。彼女は陽気な小鳥のように、軽やかな足取りで歩いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,10 +32,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "見て！あのケーキ屋さん、店の前に長い列ができてますね～",
 			typewriter = {
@@ -47,10 +47,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "一緒に行ってみませんか？",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg24",
 			mode = 1,
+			bgName = "bg_project_explorer_cg24",
 			sequence = {
 				{
 					"",
@@ -68,17 +68,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			say = "順番が来て店に入ると、すぐさま甘い香りが漂ってきた。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			say = "ローラーは小走りで冷蔵ショーケースの前まで行き、色とりどりのケーキに釘付けになっている。",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			say = "ローラーは顔を上げて、期待の目でこちらを見てきた。",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			say = "ローラーは眉をひそめ、かなり悩んでいるようだ。",
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg24",
 			hidePaintObj = true,
 			say = "ローラーは再び眩い笑顔を見せ、声も弾むように高くなっていた。",
@@ -239,27 +239,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_171",
 			say = "二つの精巧なケーキボックスを手に、ローラーと店の外のテラス席に座った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -270,10 +270,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "いただきます——！",
 			typewriter = {
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "ローラーはケーキを小さくすくって口に運ぶと、満足そうに目を細めた。",
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "う～ん……！おいしい～！",
 			typewriter = {
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "そしてそのスプーンでたっぷりすくうと、そのままこちらに差し出した。",
@@ -322,10 +322,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "{tb}も食べてみてください！あ～ん",
 			typewriter = {
@@ -337,10 +337,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "……おいしいでしょ！あっ、ちょっと…待って……",
 			typewriter = {
@@ -352,10 +352,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "こ、これって…間接キスになるのかな……！？だ……大丈夫、大丈夫なはず！",
 			typewriter = {
@@ -367,10 +367,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "そういえば、向こうにもすごく美味しいプリン屋さんがあるらしいですよ……！こ……今度、行きませんか？",
 			typewriter = {
@@ -382,10 +382,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_171",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "それでは、約束ですよ—",
 			typewriter = {
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "何気ない週末の午後は、ふとした出来事と約束によって、特別なものとなった。",

@@ -9,10 +9,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandomByWeight",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetHarmRandomByWeight",
 			arg_list = {
 				weapon_id = 170653,
 				emitter = "BattleBulletEmitter"
@@ -22,10 +22,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					weapon_id = 170653,
 					emitter = "BattleBulletEmitter"
@@ -36,8 +36,8 @@ return {
 	uiEffect = "",
 	name = "专属弹幕-Z52雷",
 	cd = 0,
-	painting = 0,
-	id = 30393,
 	picture = "0",
-	desc = "专属弹幕-Z52II雷"
+	desc = "专属弹幕-Z52II雷",
+	painting = 0,
+	id = 30393
 }

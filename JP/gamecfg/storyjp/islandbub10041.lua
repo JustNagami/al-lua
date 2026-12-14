@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100400,
-			animation = "nod",
+			say = "いい感じ……太陽の恵みがぎゅっと詰まっていますね。",
 			hideType = 2,
-			say = "いい感じ……太陽の恵みがぎゅっと詰まっていますね。"
+			characterId = 100400,
+			animation = "nod"
 		}
 	}
 }

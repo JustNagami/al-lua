@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "对战列航战破甲",
 	time = 1,
+	name = "对战列航战破甲",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

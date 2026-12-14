@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "フリードリヒ・カールが収容された後、怪異事件調査センターと市庁舎で速やかに合同捜査を開始した。",
 			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "フリードリヒ・カールが収容された後、怪異事件調査センターと市庁舎で速やかに合同捜査を開始した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -42,28 +42,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "市庁舎の応接室。自分の目の前のテーブルには紅茶と、先日受け取った招待状が置かれている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -86,10 +86,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――市庁舎にそんな風に呼ばれる人がいるとは聞いたこともない……",
 			typewriter = {
 				speed = 0.05,
@@ -102,9 +102,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "しかも「直接お会いしてお礼を伝えたい」とはね",
 			typewriter = {
@@ -113,13 +113,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ふふ、面白いわ",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -152,13 +152,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			side = 2,
 			bgName = "star_level_bg_300",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600030,
-			actorName = "？？？",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "お待たせしてしまったかしらぁ？",
 			typewriter = {
@@ -170,10 +170,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――いや……",
 			typewriter = {
 				speed = 0.05,
@@ -181,13 +181,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "はじめまして、私はゴールデン・ハインド。あなたをお招きした「レディ」よ。ひとまずは……代理市長と思ってちょうだい♪",
 			typewriter = {
@@ -199,10 +199,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（代理市長……？どうやら市庁舎も穏やかではないらしい……）",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――それで、今日わざわざこの場を設けたのは……失踪事件のためか？",
 			typewriter = {
 				speed = 0.05,
@@ -229,9 +229,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ええ。怪異事件調査センターの発足以来、最も手を焼いた妖異事件……それを解決してくださったんだもの。だから何かお礼をしなくちゃ",
 			typewriter = {
@@ -243,10 +243,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――「解決」ね……市庁舎は動きも結論を出すのも速いな",
 			typewriter = {
 				speed = 0.05,
@@ -254,13 +254,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "街には秩序が、市民には答えが必要だもの。時には表向きの結論を早く出してあげないと、皆幸せに暮らせられないでしょ〜？",
 			typewriter = {
@@ -272,10 +272,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――その口ぶりだと、これが本当の幕引きとは思っていないようだな",
 			typewriter = {
 				speed = 0.05,
@@ -283,13 +283,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "もちろん。そちらも簡単に丸め込まれはしないでしょう？",
 			typewriter = {
@@ -303,9 +303,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "市庁舎は調査センターの今後の行動に、一切の協力を惜しまないつもりよ",
 			typewriter = {
@@ -319,9 +319,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "必要とするものがあれば――情報、資源、権限、通行の便宜……私のできる範囲でなんでも提供するから",
 			typewriter = {
@@ -330,13 +330,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "「真犯人」が見つかるなら……ね〜",
 			typewriter = {
@@ -348,10 +348,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――交渉成立だ。よろしく頼む",
 			typewriter = {
 				speed = 0.05,
@@ -359,13 +359,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
 			actor = 9600030,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "それじゃあ……次にお会いできる時を楽しみにしているわ",
 			typewriter = {
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -391,9 +391,9 @@ return {
 			bgName = "star_level_bg_300",
 			factiontag = "レディ",
 			dir = 1,
-			NextIcon = 1,
-			actor = 9600030,
 			nameColor = "#A9F548FF",
+			actor = 9600030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……もしかしたら、あなたたちこそ私がずっと探し求めてきた……世界を変え得る種なのかもしれないわね",
 			typewriter = {

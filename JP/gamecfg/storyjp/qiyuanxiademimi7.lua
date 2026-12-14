@@ -9,8 +9,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_581",
 			dir = 1,
+			bgName = "star_level_bg_581",
 			bgm = "theme-fushun-adventure",
 			actor = 206080,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "オーロラってふわふっわだね……すっごくおいしそう♪",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おいし……そう？",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あはは、パーシュースとすごく気が合いそうね",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官……少し休憩を取ってもいいでしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ずっと防護呪文を展開し続けてきたせいで、かなり魔力を消耗していまして……",
 			typewriter = {
 				speed = 0.05,
@@ -151,10 +151,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いくつかあるけど、一番近いところは「魔物に占領された」って書いてあるわ",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ私についてきて。なんだか近くにシェルターがあるような気がして",
 			typewriter = {
 				speed = 0.05,
@@ -192,11 +192,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【特殊注記】：近くに既知のシェルターはありません。そのままお進みください",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【特殊注記】：近くに既知のシェルターはありません。そのままお進みください",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -219,10 +219,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！信じて！今まで直感が外れたことはないから！",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "十分だよ。任せて！",
 			typewriter = {
 				speed = 0.05,
@@ -257,27 +257,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_583",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_583",
 			say = "30分後、暴風雪を凌げる洞窟が本当に見つかった",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -327,10 +327,10 @@ return {
 			portrait = 101161,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
+			actorName = "ベンソン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ベンソン",
+			hidePaintObj = true,
 			say = "たーーすーーけーーてーー！！",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			portrait = 101271,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
+			actorName = "ベイリー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ベイリー",
+			hidePaintObj = true,
 			say = "だれかーベイリーたちをたすけてーー！",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、誰かが助けを求めているみたいです…！",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "極光の地には知恵を持つ魔物もたくさんいるのよ。この助けを求める声だって、魔物の罠かも",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ううん、多分違うよ。何かのチャンスなんじゃないかな…？",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、助けに行こうよ！",
 			typewriter = {
 				speed = 0.05,

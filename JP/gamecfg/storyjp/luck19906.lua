@@ -1,8 +1,8 @@
 return {
-	id = "LUCK19906",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK19906",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 199060,
@@ -23,8 +23,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199060,
 			dir = 1,
+			actor = 199060,
 			say = "カンザス、指揮官のためにいつでも出撃可能だ。仮眠を取りたくても…指揮官のために、頑張って覚醒状態を維持し続ける",
 			painting = {
 				alpha = 0.3,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-rosy-short",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ブリストルは満面の笑顔で「もくもくホラーくん」を受け取り、そのまま去っていった。",
-			bgm = "story-richang-rosy-short",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よかったぁ！ブリストルとても喜んでくれたね…あれ？指揮官、なんだかとても心配そうな顔をしてるけど…？",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう、そんなに心配しなくても大丈夫だよ～！効果範囲は使う人周辺だけだし、出力だってちゃんと抑えるようにしてあるから！",
 			typewriter = {
 				speed = 0.05,
@@ -87,27 +87,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_2",
 			say = "数日後、執務室でララと他の依頼について話し合っていると――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -131,10 +131,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう？私にはあんまり……",
 			typewriter = {
 				speed = 0.05,
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "その時、冷たい風が執務室を吹き抜け、周りの景色が一変した。",
@@ -153,27 +153,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_174",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_174",
 			say = "さっきまで明るかった執務室が急に薄暗くなり、周りへ蜘蛛の巣が張り巡らされ、陰鬱な靄が立ち込める……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "だが執務室を出ても、目の前の光景に変わりはなかった。",
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "仄暗い空、立ち込める霧、蜘蛛の巣…どこからともなく聞こえてくるすすり泣きの声に背筋が凍る。",
@@ -245,10 +245,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ししし指揮官！？はわわ――こ、ここが、急にすごく怖くなって……",
 			typewriter = {
 				speed = 0.05,
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "その時、ギラギラと光る「もくもくホラーくん」を抱えてブリストルが現れた。",
@@ -296,10 +296,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_174",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん、今の雰囲気はまさに「ソレ」でしょ～？ヒューッと冷たい風に吹かれて――あいたっ！",
 			typewriter = {
 				speed = 0.05,
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_174",
 			hidePaintObj = true,
 			say = "「もくもくホラーくん」をララに返し、Z43と一緒にブリストルへこんこんと説教したことで、母港はようやく静けさを取り戻した。",

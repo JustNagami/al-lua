@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "双发实心弹-风帆M暴伤",
 	time = 0,
-	color = "yellow",
+	name = "双发实心弹-风帆M暴伤",
+	init_effect = "",
+	id = 61162,
 	picture = "",
 	desc = "风帆M 主炮暴击伤害提升20%",
 	stack = 1,
-	id = 61162,
+	color = "yellow",
 	icon = 61160,
 	last_effect = "",
 	effect_list = {
@@ -16,8 +16,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
 				number = 0.2,
+				attr = "criDamage",
 				index = {
 					1
 				}

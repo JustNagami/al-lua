@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "yumia-az-battle",
 			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
+			bgm = "yumia-az-battle",
 			nameColor = "#A9F548FF",
 			say = "ドカ————ン！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "一行の連携攻撃の前には、敵もそう長くは持ちこたえられなかった。",
 			typewriter = {
@@ -134,28 +134,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_zhuiluo_2",
+			side = 2,
+			oldPhoto = true,
+			bgm = "battle-dos-onstage",
 			nameColor = "#A9F548FF",
 			say = "燃える残骸が水面いっぱいに広がっている。",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			oldPhoto = true,
 			say = "残骸が一番密集している中心部には、二つの影が静かに向き合っている。",
@@ -298,12 +298,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
 			oldPhoto = true,
-			say = "ドカ————ン！",
 			soundeffect = "event:/battle/boom2",
+			say = "ドカ————ン！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -379,28 +379,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 11300020,
-			nameColor = "#A9F548FF",
 			dir = 1,
 			blackBg = true,
-			say = "——ユミア！",
 			bgm = "yumia-az-story",
+			actor = 11300020,
+			nameColor = "#A9F548FF",
+			say = "——ユミア！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -410,9 +410,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yumia_6",
 			actor = 11300020,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "——ユミア！",
 			typewriter = {
@@ -420,17 +420,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yumia_6",
 			say = "頂上部エリアにいた一行は上昇気流に乗って、天穹の塔の上空へと舞い上がっていた。",
 			typewriter = {
@@ -531,8 +531,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yumia_6",
 			say = "これまでそれぞれに散らばっていた塔のエリアも、一つまた一つと空中に浮かび上がり、激しく震えながら組み直されていく。",
 			typewriter = {
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yumia_6",
 			say = "緑色の輝きに照らされ、一行の姿がだんだんとぼやけはじめた。",
 			typewriter = {

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_190",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "森に囲まれたリゾートヴィラ。花の香りと澄んだ空気が部屋の中まで流れ込み、海辺とはまた一味違った趣がある。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "そう考えていた矢先、扉がノックされた。",
@@ -76,10 +76,10 @@ return {
 			portrait = 301290,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
+			actorName = "島風",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "島風",
+			hidePaintObj = true,
 			say = "指揮官殿！書類が届いています！ご査収を！",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			portrait = 301290,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
+			actorName = "島風",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "島風",
+			hidePaintObj = true,
 			say = "他にも届けに行かねばならぬゆえ、島風はこれにて失礼します！",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "島風は風のように去っていった。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "そう思った瞬間、光が部屋を包み始めた。",
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "その瞬間、ようやくある事に気づいた。",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "シナリオの開始時刻が、本のどこにも書かれていなかった事に――",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -329,17 +329,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

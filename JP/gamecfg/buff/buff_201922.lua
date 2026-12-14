@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026虎UR活动 剧情战 无限回血",
 	init_effect = "",
+	name = "2026虎UR活动 剧情战 无限回血",
+	time = 0,
 	stack = 1,
 	id = 201922,
 	picture = "",
@@ -13,9 +13,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201922,
 				time = 1,
-				target = "TargetSelf",
-				skill_id = 201922
+				target = "TargetSelf"
 			}
 		}
 	}

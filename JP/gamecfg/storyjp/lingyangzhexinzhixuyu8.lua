@@ -10,12 +10,12 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
+			dynamicBgType = -2,
+			bgm = "qe-ova-3",
 			actor = -2,
 			actorName = "ナビィ",
-			bgm = "qe-ova-3",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今日の宿題にすっごく難しい問題があって全然解けないよ……",
 			typewriter = {
@@ -23,17 +23,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "ナビィ",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "{tb}、ちょっと教えてー？",
@@ -72,11 +72,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "やった～！助かったよ～",
 			typewriter = {
@@ -88,11 +88,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "解き方が分かれば、次に難しい問題が出てきても怖くないもんね！",
 			typewriter = {
@@ -104,11 +104,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "頭をリフレッシュさせるってこと？",
 			typewriter = {
@@ -117,13 +117,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room1",
-			actorName = "ナビィ",
-			optionFlag = 2,
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			actor = -2,
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "確かに少し遊ぶと気分転換になるね…",
 			typewriter = {
@@ -135,11 +135,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "よし、宿題は後回しにしよう〜",
 			typewriter = {

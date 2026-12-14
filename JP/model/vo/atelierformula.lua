@@ -2,8 +2,8 @@ local var_0_0 = class("AtelierFormula", import("model.vo.BaseVO"))
 
 var_0_0.TYPE = {
 	TOOL = 3,
-	EQUIP = 1,
 	OTHER = 4,
+	EQUIP = 1,
 	ITEM = 2
 }
 

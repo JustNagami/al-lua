@@ -1,15 +1,15 @@
 local var_0_0 = class("BossRushKurskReScene", import("..BossRushKurskScene"))
 local var_0_1 = {
-	buff_time = "stop",
 	unlock_story = "",
-	drop_display = "",
 	type = 1,
-	end_time = "",
 	pic_list = "",
 	pt_list = "",
 	id_2 = 0,
 	link_id = 0,
 	convert_pay = "",
+	buff_time = "stop",
+	end_time = "",
+	drop_display = "",
 	drop_client = {
 		{
 			1,

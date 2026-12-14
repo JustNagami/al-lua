@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_540",
+			bgm = "story-richang-rosy-short",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港・ララの臨時工房にて",
-			bgm = "story-richang-rosy-short",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "「ララは願いを叶える発明品を作り出せる」という噂を耳にして、早速工房を訪れたのだが…",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "工房には想像以上の人だかりができていた――",
@@ -58,10 +58,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ビジネスが詰んでいるにゃ～！その素敵な発明品で何とかしてほしいにゃ～！",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ララの才能をそんなことに無駄遣いさせるだなんて！もちろんお仕事に活かすべきよ！",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "ララの周りに集まった面々は、それぞれの思いと期待を口々に語っていた。",
@@ -162,10 +162,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「願いを叶える発明」？それなら……えっと……",
 			typewriter = {
 				speed = 0.05,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_540",
 			hidePaintObj = true,
 			say = "みんなの熱い視線がララに集まった。",
@@ -187,10 +187,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ…皆の目的がなにか分かればできると思うよ～！こんなに期待されてるなら、頑張らないとねー！",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_540",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官～願い事がないなら、これからの作業を手伝ってくれる～？",
 			typewriter = {
 				speed = 0.05,

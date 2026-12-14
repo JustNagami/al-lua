@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "login-2022401us",
 			side = 2,
 			bgName = "bg_qiyuan_cg7",
+			soundeffect = "event:/battle/boom2",
+			bgm = "login-2022401us",
 			nameColor = "#A9F548FF",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "爆発と閃光が入り交じる中、厄災の子の完璧に見えた防御に僅かな隙が生まれた。",
 			typewriter = {
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マッセナ",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "その刹那、マッセナは蒼い光となって厄災の子に槍を突き刺した。",
 			typewriter = {
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「無駄よ、バラージカーテン――」",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "エムデンの言葉と共に、古代ゴーレムの攻撃は激しさを増す。砲火が網のように周囲を覆い、濃い霧すら燃やし尽くすほどのものとなった。",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "しかし、マッセナの正確無比な回避行動により、彼女は一切攻撃を食らわなかった。燃え盛る火花でさえも彼女への接近は許されなかった。",
 			typewriter = {
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "いよいよ相手を射程圏内に捉えたその時――マッセナは体をひっくり返し、ポジションを調整した。",
 			typewriter = {
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "そして次の瞬間――",
 			typewriter = {
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "彼女の体の周りで蒼い槍の影が形をなし、厄災の子に向かって勢い良く射出された。",
 			typewriter = {
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マッセナ",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「……なに？」",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「……傷が、癒えない……」",
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「……やってくれたわね」",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「私を怒らせた代償は重いわよ」",
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "厄災の子がゆっくりと腕を挙げると、空は切り裂かれ、無限の悪意とともに燃え盛る流星が姿を表した。",
 			typewriter = {
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「クレマンソー、いつまであの雑魚どもと遊んでる気？」",
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「さっさと始末しなさい！でないと、呪いが残した死の影が、あなたを飲み込むわよ」",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "漆黒の魔法陣がクレマンソーの足元で展開され、そして一瞬にして流星がその真下へと移された。",
 			typewriter = {
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「クレマンソー、何をしてるの？」",
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「死んでしまうわよ」",
@@ -494,8 +494,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "苦痛がクレマンソーの表情を歪めた。まるで何かが彼女の生命力を貪っているかのようだ。",
 			typewriter = {
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "無数の黒い鎖が魔法陣の中で浮き上がり、封じられた流星に向かって次々と呪文を打ち込んだ。",
 			typewriter = {
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「厄災の子」エムデン",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「いずれ私は再びこの地へと舞い戻る。その時あなたはただの白骨と化しているわ」",
@@ -619,14 +619,14 @@ return {
 			}
 		},
 		{
-			actor = 402071,
 			side = 2,
 			bgName = "bg_qiyuan_cg7",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "「魔法聖典」がその真の姿を現した。柔らかな光が流星を照らし、純白の花が次々と咲き誇った。",
 			hideRecordIco = true,
+			actor = 402071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "「魔法聖典」がその真の姿を現した。柔らかな光が流星を照らし、純白の花が次々と咲き誇った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "意識が疲弊に飲み込まれる最後の瞬間、総攻撃命令を下した。そして、最後の力を振り絞り、邪悪を浄化できるエルダーエルフの矢を投げつけた。",
 			typewriter = {
@@ -733,8 +733,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "祝福が刻まれたエルダーエルフの矢は、厄災の子の胸に突き刺さり――",
 			typewriter = {
@@ -743,8 +743,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "冷たくて寂しい死ではなかった。月明かりのような清らかな光が傷口から放たれた。それは消滅であり、救済でもあった――",
 			typewriter = {
@@ -753,9 +753,9 @@ return {
 			}
 		},
 		{
+			spacing = 40,
 			time = 50,
 			mode = 6,
-			spacing = 40,
 			bgm = "theme-fushun-adventure",
 			layout = {
 				{

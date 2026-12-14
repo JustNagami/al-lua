@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
-			say = "「氷龍破風（ビンロンポーファン）」――東煌による「嵐」を突破するための作戦のコードネームだ。",
 			bgm = "theme-donghuang",
+			say = "「氷龍破風（ビンロンポーファン）」――東煌による「嵐」を突破するための作戦のコードネームだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "長きに渡って準備されてきた作戦のため、現在東煌にある全ての作戦指揮系統が最終準備を行っている。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "もちろん、艦隊を指揮する自分もだ。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "しかし、とある事がどうしても心のどこかに引っかかる――",
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "東煌の子の話だと、例の「嵐」が強まったせいで、外への偵察もほとんど成果が出ていないわ",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもおかげでなんとか北方連合のカラギンスキー基地と連絡がついた",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょうどソビエツキー・ソユーズから通信が来ているわ。指揮官と直接話したいらしいよ",
 			typewriter = {
 				speed = 0.05,
@@ -185,9 +185,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_157",
 			paintingNoise = true,
-			dir = 1,
 			actor = 705020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -197,17 +197,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -245,10 +245,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エウロパでの「夢」の件についてはご存知だと思いますが――",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "各部隊にも移転命令を出しましたが、それでも一歩遅れて、移転できたのは5割程度",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして――こちらから伝えたいことがあります",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "北方連合が持っている情報を共有しましょう",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "攻撃側は重桜艦隊で、ユニオン艦隊はマーシャル基地に向かっているという情報もあれば――",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戦況が混乱しているため、戦力を大洋に派遣しての確認はできませんが……",
 			typewriter = {
 				speed = 0.05,
@@ -536,10 +536,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_157",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どういたしまして。では、「氷龍破風」作戦の成功を祈ります",
 			typewriter = {
 				speed = 0.05,
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			hidePaintObj = true,
 			say = "北方連合との通信を終え、現状整理に務めた。",

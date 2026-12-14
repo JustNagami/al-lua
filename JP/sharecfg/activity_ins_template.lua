@@ -702,16 +702,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[1] = {
 		ship_group = 30701,
 		name = "Ootori_Shikikan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/chicheng_1%24Ikb5FUtHpU%5EtPE5bY%5Emz%40xnNrO%40hzuA.png",
 		title = "",
-		sculpture = "chicheng_idol",
+		message_persist = "ins_1",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_1",
+		sculpture = "chicheng_idol",
 		id = 1,
 		group_id = 1,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -745,16 +745,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[2] = {
 		ship_group = 99901,
 		name = "GascogneT8",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/jiasikenie_1LsNhpq%40tglef%237JCOvYB38v%5E%40XBbvDk.png",
 		title = "",
-		sculpture = "jiasikenie_idol",
+		message_persist = "ins_5",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_5",
+		sculpture = "jiasikenie_idol",
 		id = 2,
 		group_id = 2,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -787,16 +787,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[3] = {
 		ship_group = 99901,
 		name = "GascogneT8",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/jiasikenie_2F%2101zalZ0K%21U0nRat%2315mgbJa5gelLh.png",
 		title = "",
-		sculpture = "jiasikenie_idol",
+		message_persist = "ins_6",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_6",
+		sculpture = "jiasikenie_idol",
 		id = 3,
 		group_id = 3,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -829,16 +829,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[4] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/kelifulan_1Efu&mlduqfJKp2kvywwaepFfZW@@Jin3.png",
 		title = "",
-		sculpture = "kelifulan_idol",
+		message_persist = "ins_9",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_9",
+		sculpture = "kelifulan_idol",
 		id = 4,
 		group_id = 4,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -873,16 +873,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[5] = {
 		ship_group = 20208,
 		name = "ShiningS",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xiefei_2P0uX42A1e25%25O%26podT%263%25%21%404U2%24S4EE.png",
 		title = "",
-		sculpture = "xiefeierde_idol",
+		message_persist = "ins_14",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_14",
+		sculpture = "xiefeierde_idol",
 		id = 5,
 		group_id = 5,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -915,16 +915,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[6] = {
 		ship_group = 40301,
 		name = "R-Guitarist",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xipeier_1Oox7BqPy1sI7t6GtYatuP%5E%26o2Vq3i%23Pw.png",
 		title = "",
-		sculpture = "xipeier_idol",
+		message_persist = "ins_17",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_17",
+		sculpture = "xipeier_idol",
 		id = 6,
 		group_id = 6,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -958,16 +958,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[7] = {
 		ship_group = 30701,
 		name = "Ootori_Shikikan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/chicheng_4k9dI6MllpODb2hSLdTUyalNE!!fr&o5.png",
 		title = "",
-		sculpture = "chicheng_idol",
+		message_persist = "ins_4",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_4",
+		sculpture = "chicheng_idol",
 		id = 7,
 		group_id = 7,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1002,16 +1002,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[8] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/kelifulan_3tUYCDA%23WVTO26OVvD6Jk%5EuEYUMxWPpIB.png",
 		title = "",
-		sculpture = "kelifulan_idol",
+		message_persist = "ins_11",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_11",
+		sculpture = "kelifulan_idol",
 		id = 8,
 		group_id = 8,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1045,16 +1045,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[9] = {
 		ship_group = 20208,
 		name = "ShiningS",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xiefei_4OX%40mjJoN8Ia009k5s%40OQBcALiSM%23k0S%5E.png",
 		title = "",
-		sculpture = "xiefeierde_idol",
+		message_persist = "ins_16",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_16",
+		sculpture = "xiefeierde_idol",
 		id = 9,
 		group_id = 9,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1087,16 +1087,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[10] = {
 		ship_group = 40301,
 		name = "R-Guitarist",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xipeier_4a%24k4fBrEbml6dXVa2vv8A3%40WTD9Zo%23i.png",
 		title = "",
-		sculpture = "xipeier_idol",
+		message_persist = "ins_20",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_20",
+		sculpture = "xipeier_idol",
 		id = 10,
 		group_id = 10,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1130,16 +1130,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[11] = {
 		ship_group = 99901,
 		name = "GascogneT8",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/jiasikenie_3VwehZxC%26KS9Zjq2%23xkiRSm3CXD14x8H%25.png",
 		title = "",
-		sculpture = "jiasikenie_idol",
+		message_persist = "ins_7",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_7",
+		sculpture = "jiasikenie_idol",
 		id = 11,
 		group_id = 11,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1173,16 +1173,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[12] = {
 		ship_group = 30701,
 		name = "Ootori_Shikikan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/chicheng_2hOFxAlh%23MCLPr5zZuIqpyNedqgVEBg.png",
 		title = "",
-		sculpture = "chicheng_idol",
+		message_persist = "ins_2",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_2",
+		sculpture = "chicheng_idol",
 		id = 12,
 		group_id = 12,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1216,16 +1216,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[13] = {
 		ship_group = 40301,
 		name = "R-Guitarist",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xipeier_2QPCv2gIt%26%40AP%23vHP%23PV%5ESMQX4ouLr6Mb.png",
 		title = "",
-		sculpture = "xipeier_idol",
+		message_persist = "ins_18",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_18",
+		sculpture = "xipeier_idol",
 		id = 13,
 		group_id = 13,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1259,16 +1259,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[14] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/kelifulan_2RrkxyWvs%23o5OAyX%23Fsm0b4S9XJb9lm8H.png",
 		title = "",
-		sculpture = "kelifulan_idol",
+		message_persist = "ins_10",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_10",
+		sculpture = "kelifulan_idol",
 		id = 14,
 		group_id = 14,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1302,16 +1302,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[15] = {
 		ship_group = 20208,
 		name = "ShiningS",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xiefei_1NNeEr1KRnuITsR2%25BUKM%25CA16udaN5r.png",
 		title = "",
-		sculpture = "xiefeierde_idol",
+		message_persist = "ins_13",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_13",
+		sculpture = "xiefeierde_idol",
 		id = 15,
 		group_id = 15,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1344,16 +1344,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[16] = {
 		ship_group = 40301,
 		name = "R-Guitarist",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xipeier_3rziwQ&WVGLRxGec!3A2wwnSZy!rC$p6R.png",
 		title = "",
-		sculpture = "xipeier_idol",
+		message_persist = "ins_19",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_19",
+		sculpture = "xipeier_idol",
 		id = 16,
 		group_id = 16,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1386,16 +1386,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[17] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/kelifulan_4e29txW1%23pD84lb5%5ERu%24ivuxpkUuyOPBq.png",
 		title = "",
-		sculpture = "kelifulan_idol",
+		message_persist = "ins_12",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_12",
+		sculpture = "kelifulan_idol",
 		id = 17,
 		group_id = 17,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1429,16 +1429,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[18] = {
 		ship_group = 99901,
 		name = "GascogneT8",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/jiasikenie_4krcKK@NO3kn5V6ptv2t0oBaW!qM9fON.png",
 		title = "",
-		sculpture = "jiasikenie_idol",
+		message_persist = "ins_8",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_8",
+		sculpture = "jiasikenie_idol",
 		id = 18,
 		group_id = 18,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1472,16 +1472,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[19] = {
 		ship_group = 30701,
 		name = "Ootori_Shikikan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/chicheng_3OX%213sNFSrkL%23kMU%23%26Pwkaia646i64fe.png",
 		title = "",
-		sculpture = "chicheng_idol",
+		message_persist = "ins_3",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_3",
+		sculpture = "chicheng_idol",
 		id = 19,
 		group_id = 19,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1514,16 +1514,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[20] = {
 		ship_group = 20208,
 		name = "ShiningS",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/xiefei_3Df1%402g%25GqDpcXORaMpk9%5E0j2KrB1VAI.png",
 		title = "",
-		sculpture = "xiefeierde_idol",
+		message_persist = "ins_15",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_15",
+		sculpture = "xiefeierde_idol",
 		id = 20,
 		group_id = 20,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1557,16 +1557,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[21] = {
 		ship_group = 30514,
 		name = "S8u6r6ug8A",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/suruga_7niQ944V4hxflukW.png",
 		title = "",
-		sculpture = "junhe_5",
+		message_persist = "ins_36",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_36",
+		sculpture = "junhe_5",
 		id = 21,
 		group_id = 21,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1599,16 +1599,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[22] = {
 		ship_group = 30505,
 		name = "SakuraCombinedFleet",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/nagato_1R9NzvGecaGI5IYf.png",
 		title = "",
-		sculpture = "changmen_3",
+		message_persist = "ins_21",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_21",
+		sculpture = "changmen_3",
 		id = 22,
 		group_id = 22,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1642,16 +1642,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[23] = {
 		ship_group = 30105,
 		name = "AYANAMIN",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/ayanami_BHbKqTYu042Hvurn.png",
 		title = "",
-		sculpture = "lingbo_8",
+		message_persist = "ins_24",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_24",
+		sculpture = "lingbo_8",
 		id = 23,
 		group_id = 23,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1684,16 +1684,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[24] = {
 		ship_group = 30110,
 		name = "HibikiChannel",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/hibiki_krugPEDnApP1oKfe.png",
 		title = "",
-		sculpture = "xiang_2",
+		message_persist = "ins_33",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_33",
+		sculpture = "xiang_2",
 		id = 24,
 		group_id = 24,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1726,16 +1726,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[25] = {
 		ship_group = 30221,
 		name = "Nshiro",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/noshiro_69MS72GrXUaHrKxN.png",
 		title = "",
-		sculpture = "nengdai_2",
+		message_persist = "ins_30",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_30",
+		sculpture = "nengdai_2",
 		id = 25,
 		group_id = 25,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1769,16 +1769,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[26] = {
 		ship_group = 20603,
 		name = "UnicornI72",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/unicorn_VdJjO0BckrLlNbFW.png",
 		title = "",
-		sculpture = "dujiaoshou_5",
+		message_persist = "ins_28",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_28",
+		sculpture = "dujiaoshou_5",
 		id = 26,
 		group_id = 26,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1811,16 +1811,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[27] = {
 		ship_group = 49902,
 		name = "SymphonicStigma",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/friedrich_fvY4LFN7XsKePSTl.png",
 		title = "",
-		sculpture = "feiteliedadi_2",
+		message_persist = "ins_25",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_25",
+		sculpture = "feiteliedadi_2",
 		id = 27,
 		group_id = 27,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2019,
@@ -1855,16 +1855,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[28] = {
 		ship_group = 30505,
 		name = "SakuraCombinedFleet",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/nagato2_L5QfbheHVoTBDVe1.png",
 		title = "",
-		sculpture = "changmen_3",
+		message_persist = "ins_22",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_22",
+		sculpture = "changmen_3",
 		id = 28,
 		group_id = 28,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -1896,16 +1896,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[29] = {
 		ship_group = 30404,
 		name = "KirinnKS",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/kirijima_DAmnxVtFtYya5DN9.png",
 		title = "",
-		sculpture = "wudao_4",
+		message_persist = "ins_23",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_23",
+		sculpture = "wudao_4",
 		id = 29,
 		group_id = 29,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -1938,16 +1938,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[30] = {
 		ship_group = 30607,
 		name = "PhoenixWhale",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/ryuuhou_IQYm4Jsq6Nt7gn89.png",
 		title = "",
-		sculpture = "longfeng_2",
+		message_persist = "ins_26",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_26",
+		sculpture = "longfeng_2",
 		id = 30,
 		group_id = 30,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -1981,16 +1981,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[31] = {
 		ship_group = 40135,
 		name = "Funf♡3536",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/Z35_wREOYZC6LofFrEMS.png",
 		title = "",
-		sculpture = "z35_2",
+		message_persist = "ins_27",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_27",
+		sculpture = "z35_2",
 		id = 31,
 		group_id = 31,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2023,16 +2023,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[32] = {
 		ship_group = 30181,
 		name = "fuwarin1118",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/kasumi_1JUNbfhhbjyqMlwY.png",
 		title = "",
-		sculpture = "xia_2",
+		message_persist = "ins_37",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_37",
+		sculpture = "xia_2",
 		id = 32,
 		group_id = 32,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2065,16 +2065,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[33] = {
 		ship_group = 30208,
 		name = "RageofONI",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/onioko_eCP1Ai3H7ACBWTAY.png",
 		title = "",
-		sculpture = "guinu_2",
+		message_persist = "ins_34",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_34",
+		sculpture = "guinu_2",
 		id = 33,
 		group_id = 33,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2107,16 +2107,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[34] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/Cleveland_QtFUxl3RNyBbF5Ck.png",
 		title = "",
-		sculpture = "kelifulan_5",
+		message_persist = "ins_35",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_35",
+		sculpture = "kelifulan_5",
 		id = 34,
 		group_id = 34,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2149,16 +2149,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[35] = {
 		ship_group = 20603,
 		name = "UnicornI72",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/unicorn_jZLC8BqI7mok6Spf.png",
 		title = "",
-		sculpture = "dujiaoshou_5",
+		message_persist = "ins_29",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_29",
+		sculpture = "dujiaoshou_5",
 		id = 35,
 		group_id = 35,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2191,16 +2191,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[36] = {
 		ship_group = 20207,
 		name = "MINAMIpton",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/Southampton_v7O7X8rDNCAlGi5G.png",
 		title = "",
-		sculpture = "nananpudun_2",
+		message_persist = "ins_31",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_31",
+		sculpture = "nananpudun_2",
 		id = 36,
 		group_id = 36,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2233,16 +2233,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[37] = {
 		ship_group = 20702,
 		name = "ArkRoyal_Defense",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/royal_ark_fcJJwalfHigsGXJT.png",
 		title = "",
-		sculpture = "huangjiafangzhou_4",
+		message_persist = "ins_32",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_32",
+		sculpture = "huangjiafangzhou_4",
 		id = 37,
 		group_id = 37,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2275,16 +2275,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[38] = {
 		ship_group = 20121,
 		name = "Javelin☆",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_8Tb4NVtTgzKZOwscA.png",
 		title = "",
-		sculpture = "biaoqiang",
+		message_persist = "ins_45",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_45",
+		sculpture = "biaoqiang",
 		id = 38,
 		group_id = 38,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2318,16 +2318,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[39] = {
 		ship_group = 40304,
 		name = "SPEE_FIGHT",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_57MRsvpltDK2cHKRr.png",
 		title = "",
-		sculpture = "deyizhi",
+		message_persist = "ins_42",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_42",
+		sculpture = "deyizhi",
 		id = 39,
 		group_id = 39,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2360,16 +2360,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[40] = {
 		ship_group = 20101,
 		name = "ThornyA",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_12RXOzC2VgXVFOFxrQ.png",
 		title = "",
-		sculpture = "nvjiang",
+		message_persist = "ins_58",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_58",
+		sculpture = "nvjiang",
 		id = 40,
 		group_id = 40,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2402,16 +2402,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[41] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_1meMjltpQvitGoGoX.png",
 		title = "",
-		sculpture = "kelifulan",
+		message_persist = "ins_38",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_38",
+		sculpture = "kelifulan",
 		id = 41,
 		group_id = 41,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2445,16 +2445,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[42] = {
 		ship_group = 30705,
 		name = "KADEKURU",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_2DY3sGDq9xW8F8Fb6.png",
 		title = "",
-		sculpture = "xianghe",
+		message_persist = "ins_39",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_39",
+		sculpture = "xianghe",
 		id = 42,
 		group_id = 42,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2488,16 +2488,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[43] = {
 		ship_group = 20603,
 		name = "UnicornI72",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_28jXSZSxTbaU5D5BNF.png",
 		title = "",
-		sculpture = "dujiaoshou",
+		message_persist = "ins_55",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_55",
+		sculpture = "dujiaoshou",
 		id = 43,
 		group_id = 43,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2530,16 +2530,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[44] = {
 		ship_group = 10601,
 		name = "L.I.",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_108QzjOhTll0Zu19I2.png",
 		title = "",
-		sculpture = "changdao",
+		message_persist = "ins_59",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_59",
+		sculpture = "changdao",
 		id = 44,
 		group_id = 44,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2572,16 +2572,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[45] = {
 		ship_group = 10125,
 		name = "DD_Hammann",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_27aOto4Y3UEha5BIxS.png",
 		title = "",
-		sculpture = "haman",
+		message_persist = "ins_56",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_56",
+		sculpture = "haman",
 		id = 45,
 		group_id = 45,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2614,16 +2614,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[46] = {
 		ship_group = 40123,
 		name = "Zerstorer23",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_18SPAbNeJ4bw4k2spY.png",
 		title = "",
-		sculpture = "z23",
+		message_persist = "ins_51",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_51",
+		sculpture = "z23",
 		id = 46,
 		group_id = 46,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2657,16 +2657,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[47] = {
 		ship_group = 20220,
 		name = "forMaster_Sirius",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_16xbqsbDpr8aFyb4OH.png",
 		title = "",
-		sculpture = "tianlangxing",
+		message_persist = "ins_49",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_49",
+		sculpture = "tianlangxing",
 		id = 47,
 		group_id = 47,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2699,16 +2699,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[48] = {
 		ship_group = 30707,
 		name = "OutrangeTH",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_26Ip8tPejuVpHH9Fcl.png",
 		title = "",
-		sculpture = "dafeng",
+		message_persist = "ins_54",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_54",
+		sculpture = "dafeng",
 		id = 48,
 		group_id = 48,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2741,16 +2741,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[49] = {
 		ship_group = 10709,
 		name = "EssexG1",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_13UUBD3SpIBQtQj1Cm.png",
 		title = "",
-		sculpture = "aisaikesi",
+		message_persist = "ins_60",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_60",
+		sculpture = "aisaikesi",
 		id = 49,
 		group_id = 49,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2783,16 +2783,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[50] = {
 		ship_group = 50201,
 		name = "Yi Xian",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_15iXfOO5o93oJMRSbB.png",
 		title = "",
-		sculpture = "yixian",
+		message_persist = "ins_48",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_48",
+		sculpture = "yixian",
 		id = 50,
 		group_id = 50,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2826,16 +2826,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[51] = {
 		ship_group = 30132,
 		name = "Mutsuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_7H3uRIiWmS8zXivL6.png",
 		title = "",
-		sculpture = "muyue",
+		message_persist = "ins_44",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_44",
+		sculpture = "muyue",
 		id = 51,
 		group_id = 51,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2868,16 +2868,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[52] = {
 		ship_group = 40303,
 		name = "P.Eugen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_6ShAoWmFLfZcWJ0AU.png",
 		title = "",
-		sculpture = "ougen",
+		message_persist = "ins_43",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_43",
+		sculpture = "ougen",
 		id = 52,
 		group_id = 52,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2911,16 +2911,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[53] = {
 		ship_group = 10706,
 		name = "Enterprise",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_3h7RHI6LzXSZtd1Wt.png",
 		title = "",
-		sculpture = "qiye",
+		message_persist = "ins_40",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_40",
+		sculpture = "qiye",
 		id = 53,
 		group_id = 53,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2954,16 +2954,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[54] = {
 		ship_group = 20212,
 		name = "Belfast_inService",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_4Ah0X5MeviPv3Uynv.png",
 		title = "",
-		sculpture = "beierfasite",
+		message_persist = "ins_41",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_41",
+		sculpture = "beierfasite",
 		id = 54,
 		group_id = 54,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -2997,16 +2997,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[55] = {
 		ship_group = 30701,
 		name = "Ootori_Shikikan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_14j8vmU0jHVsUtNNZ1.png",
 		title = "",
-		sculpture = "chicheng",
+		message_persist = "ins_47",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_47",
+		sculpture = "chicheng",
 		id = 55,
 		group_id = 55,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3040,16 +3040,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[56] = {
 		ship_group = 10706,
 		name = "Enterprise",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_11cPOY1eoLcgxAyJnw.png",
 		title = "",
-		sculpture = "qiye",
+		message_persist = "ins_46",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_46",
+		sculpture = "qiye",
 		id = 56,
 		group_id = 56,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3082,16 +3082,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[57] = {
 		ship_group = 40303,
 		name = "P.Eugen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_17xzdIIknT0QWU5dih.png",
 		title = "",
-		sculpture = "ougen",
+		message_persist = "ins_50",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_50",
+		sculpture = "ougen",
 		id = 57,
 		group_id = 57,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3125,16 +3125,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[58] = {
 		ship_group = 31201,
 		name = "akashi_TUUHAN",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_318Tu5UfiWrXHwUUmn.png",
 		title = "",
-		sculpture = "mingshi",
+		message_persist = "ins_53",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_53",
+		sculpture = "mingshi",
 		id = 58,
 		group_id = 58,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3167,16 +3167,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[59] = {
 		ship_group = 30109,
 		name = "NINJA-AKATSUKI",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_20zh2EE3NMp4kGFiXG.png",
 		title = "",
-		sculpture = "xiao",
+		message_persist = "ins_52",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_52",
+		sculpture = "xiao",
 		id = 59,
 		group_id = 59,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3209,16 +3209,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[60] = {
 		ship_group = 40123,
 		name = "Zerstorer23",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/spring_32C9tzmiGBJXeiMxxE.png",
 		title = "",
-		sculpture = "z23",
+		message_persist = "ins_57",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_57",
+		sculpture = "z23",
 		id = 60,
 		group_id = 60,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3253,16 +3253,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[61] = {
 		ship_group = 50201,
 		name = "Yi Xian",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_yixian_Hl2itAb9YRxHTktp.png",
 		title = "",
-		sculpture = "yixian",
+		message_persist = "ins_61",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_61",
+		sculpture = "yixian",
 		id = 61,
 		group_id = 61,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3295,16 +3295,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[62] = {
 		ship_group = 40303,
 		name = "P.Eugen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_ougen_lS7JisPYJMACh2b6.png",
 		title = "",
-		sculpture = "ougen",
+		message_persist = "ins_62",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_62",
+		sculpture = "ougen",
 		id = 62,
 		group_id = 62,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3337,16 +3337,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[63] = {
 		ship_group = 10703,
 		name = "SisterSara",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_salatuojia_35eJiU9eH7dB3aso.png",
 		title = "",
-		sculpture = "salatuojia",
+		message_persist = "ins_63",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_63",
+		sculpture = "salatuojia",
 		id = 63,
 		group_id = 63,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3379,16 +3379,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[64] = {
 		ship_group = 30405,
 		name = "Amagi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_tiancheng_q3pUwRxue8YsBggh.png",
 		title = "",
-		sculpture = "tiancheng",
+		message_persist = "ins_64",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_64",
+		sculpture = "tiancheng",
 		id = 64,
 		group_id = 64,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3421,16 +3421,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[65] = {
 		ship_group = 50203,
 		name = "PINGHAI",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_pinghai_OZtRoZcILjB484RF.png",
 		title = "",
-		sculpture = "pinghai",
+		message_persist = "ins_65",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_65",
+		sculpture = "pinghai",
 		id = 65,
 		group_id = 65,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3463,16 +3463,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[66] = {
 		ship_group = 80101,
 		name = "Le.Triomphant",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_edu_1Hv3iG4eGajBqrD5.png",
 		title = "",
-		sculpture = "kaixuan",
+		message_persist = "ins_66",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_66",
+		sculpture = "kaixuan",
 		id = 66,
 		group_id = 66,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3505,16 +3505,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[67] = {
 		ship_group = 20603,
 		name = "UnicornI72",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_dujiaoshou_gkfvWp7rc0RGhVwf.png",
 		title = "",
-		sculpture = "dujiaoshou",
+		message_persist = "ins_67",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_67",
+		sculpture = "dujiaoshou",
 		id = 67,
 		group_id = 67,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3547,16 +3547,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[68] = {
 		ship_group = 30505,
 		name = "SakuraCombinedFleet",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_changmen_Xkhro2qqR6KLunvR.png",
 		title = "",
-		sculpture = "changmen",
+		message_persist = "ins_68",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_68",
+		sculpture = "changmen",
 		id = 68,
 		group_id = 68,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3589,16 +3589,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[69] = {
 		ship_group = 99901,
 		name = "GascogneT8",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_jiasikenie_3TV8Tpdnn2Tv1coM.png",
 		title = "",
-		sculpture = "jiasikenie",
+		message_persist = "ins_69",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_69",
+		sculpture = "jiasikenie",
 		id = 69,
 		group_id = 69,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3632,16 +3632,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[70] = {
 		ship_group = 49902,
 		name = "SymphonicStigma",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_feitelie_VD0RhyHlpeIDHb1n.png",
 		title = "",
-		sculpture = "feiteliedadi",
+		message_persist = "ins_70",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_70",
+		sculpture = "feiteliedadi",
 		id = 70,
 		group_id = 70,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3674,16 +3674,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[71] = {
 		ship_group = 10519,
 		name = "2700P.Justice",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_rangbaer_oQ5UOaTaRUEMNv5k.png",
 		title = "",
-		sculpture = "masazhusai",
+		message_persist = "ins_71",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_71",
+		sculpture = "masazhusai",
 		id = 71,
 		group_id = 71,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3716,16 +3716,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[72] = {
 		ship_group = 20215,
 		name = "AuroraRose",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_ouruola_vnbClpL7OysexQ17.png",
 		title = "",
-		sculpture = "ouruola",
+		message_persist = "ins_72",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_72",
+		sculpture = "ouruola",
 		id = 72,
 		group_id = 72,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3758,16 +3758,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[73] = {
 		ship_group = 30115,
 		name = "LuckyShigure",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_xuefeng_2WpanPX4QYSsq8BQ.png",
 		title = "",
-		sculpture = "shiyu",
+		message_persist = "ins_73",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_73",
+		sculpture = "shiyu",
 		id = 73,
 		group_id = 73,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3800,16 +3800,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[74] = {
 		ship_group = 40501,
 		name = "Bismarck",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_bisimai_JHh0Ia8mfT192UQO.png",
 		title = "",
-		sculpture = "bisimai",
+		message_persist = "ins_74",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_74",
+		sculpture = "bisimai",
 		id = 74,
 		group_id = 74,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3842,16 +3842,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[75] = {
 		ship_group = 10212,
 		name = "Honolulu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_huonululu_TVnI52QiZtaNJ9Y3.png",
 		title = "",
-		sculpture = "huonululu",
+		message_persist = "ins_75",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_75",
+		sculpture = "huonululu",
 		id = 75,
 		group_id = 75,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3884,16 +3884,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[76] = {
 		ship_group = 39904,
 		name = "AzumaB65",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_wuqi_5FMIdb2u1nRsD4xA.png",
 		title = "",
-		sculpture = "wuqi",
+		message_persist = "ins_76",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_76",
+		sculpture = "wuqi",
 		id = 76,
 		group_id = 76,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3927,16 +3927,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[77] = {
 		ship_group = 29902,
 		name = "Monarch",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_junzhu_GW6eLTCljTKJH93D.png",
 		title = "",
-		sculpture = "junzhu",
+		message_persist = "ins_77",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_77",
+		sculpture = "junzhu",
 		id = 77,
 		group_id = 77,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -3969,16 +3969,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[78] = {
 		ship_group = 20220,
 		name = "forMaster_Sirius",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_tianlangxing_reDwfR3wAbtARp1k.png",
 		title = "",
-		sculpture = "tianlangxing",
+		message_persist = "ins_78",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_78",
+		sculpture = "tianlangxing",
 		id = 78,
 		group_id = 78,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4011,16 +4011,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[79] = {
 		ship_group = 10205,
 		name = "HelenaSG",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_hailunna_3izbPW2if8DtJrFZ.png",
 		title = "",
-		sculpture = "hailunna",
+		message_persist = "ins_79",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_79",
+		sculpture = "hailunna",
 		id = 79,
 		group_id = 79,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4054,16 +4054,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[80] = {
 		ship_group = 10117,
 		name = "Lafite.82",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_lafei_qD1hxXzb7uuLVCWH.png",
 		title = "",
-		sculpture = "lafei",
+		message_persist = "ins_80",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_80",
+		sculpture = "lafei",
 		id = 80,
 		group_id = 80,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4096,16 +4096,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[81] = {
 		ship_group = 30312,
 		name = "Atago",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_atago_0PBS23m3I52O68FB.png",
 		title = "",
-		sculpture = "aidang",
+		message_persist = "ins_81",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_81",
+		sculpture = "aidang",
 		id = 81,
 		group_id = 81,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4138,16 +4138,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[82] = {
 		ship_group = 20604,
 		name = "CenAlpha",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_banrenma_gLis4J3p8EoVu5JE.png",
 		title = "",
-		sculpture = "banrenma",
+		message_persist = "ins_82",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_82",
+		sculpture = "banrenma",
 		id = 82,
 		group_id = 82,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4180,16 +4180,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[83] = {
 		ship_group = 20703,
 		name = "Illustrious",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_guanghui_VgdwUjHOX8gKbcVt.png",
 		title = "",
-		sculpture = "guanghui",
+		message_persist = "ins_83",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_83",
+		sculpture = "guanghui",
 		id = 83,
 		group_id = 83,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4222,16 +4222,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[84] = {
 		ship_group = 30105,
 		name = "AYANAMIN",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_lingbo_4lQGhqtR0fxdJAfT.png",
 		title = "",
-		sculpture = "lingbo",
+		message_persist = "ins_84",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_84",
+		sculpture = "lingbo",
 		id = 84,
 		group_id = 84,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4265,16 +4265,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[85] = {
 		ship_group = 30701,
 		name = "Ootori_Shikikan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_chicheng_YcZfGCgUWjKfLVhl.png",
 		title = "",
-		sculpture = "chicheng",
+		message_persist = "ins_85",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_85",
+		sculpture = "chicheng",
 		id = 85,
 		group_id = 85,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4307,16 +4307,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[86] = {
 		ship_group = 49901,
 		name = "RoonDESU",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_luoen_VVLA33NrLl42Svdj.png",
 		title = "",
-		sculpture = "luoen",
+		message_persist = "ins_87",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_87",
+		sculpture = "luoen",
 		id = 86,
 		group_id = 86,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4349,16 +4349,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[87] = {
 		ship_group = 40123,
 		name = "Zerstorer23",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200528_Z23_Qh5sHZBYKu6EnKVc.png",
 		title = "",
-		sculpture = "z23",
+		message_persist = "ins_86",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_86",
+		sculpture = "z23",
 		id = 87,
 		group_id = 87,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4392,16 +4392,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[88] = {
 		ship_group = 20227,
 		name = "Howe_Cookies",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_hao1_OwvHFbksKtUk0v7z.png",
 		title = "",
-		sculpture = "hao",
+		message_persist = "ins_93",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_93",
+		sculpture = "hao",
 		id = 88,
 		group_id = 88,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4434,16 +4434,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[89] = {
 		ship_group = 20606,
 		name = "Per",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_yingxianzuo1_1LZhzvMpmTiUmfev.png",
 		title = "",
-		sculpture = "yingxianzuo",
+		message_persist = "ins_89",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_89",
+		sculpture = "yingxianzuo",
 		id = 89,
 		group_id = 89,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4476,16 +4476,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[90] = {
 		ship_group = 20510,
 		name = "Hermione",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_hemin1_W8iwP4F94EQf3IyD.png",
 		title = "",
-		sculpture = "hemin",
+		message_persist = "ins_88",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_88",
+		sculpture = "hemin",
 		id = 90,
 		group_id = 90,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4518,16 +4518,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[91] = {
 		ship_group = 20133,
 		name = "Cmdr_Valiant",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_yingyong1_ejPA7FdfygEacCJM.png",
 		title = "",
-		sculpture = "yingyong",
+		message_persist = "ins_90",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_90",
+		sculpture = "yingyong",
 		id = 91,
 		group_id = 91,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4561,16 +4561,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[92] = {
 		ship_group = 20701,
 		name = "Icarus_Wing",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_yikaluosi2_FOLcdXHkjzLtBbbv.png",
 		title = "",
-		sculpture = "yikaluosi",
+		message_persist = "ins_91",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_91",
+		sculpture = "yikaluosi",
 		id = 92,
 		group_id = 92,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4603,16 +4603,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[93] = {
 		ship_group = 20509,
 		name = "Eagle",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_ying1_PKilcJDxuMmc4GnJ.png",
 		title = "",
-		sculpture = "ying",
+		message_persist = "ins_92",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_92",
+		sculpture = "ying",
 		id = 93,
 		group_id = 93,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4645,16 +4645,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[94] = {
 		ship_group = 20509,
 		name = "Per",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_yingxianzuo2_B7EFmKq5pcJUqvez.png",
 		title = "",
-		sculpture = "yingxianzuo",
+		message_persist = "ins_95",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_95",
+		sculpture = "yingxianzuo",
 		id = 94,
 		group_id = 94,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4687,16 +4687,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[95] = {
 		ship_group = 20606,
 		name = "Eagle",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_ying2_aYSwak8lGvvDKBZg.png",
 		title = "",
-		sculpture = "ying",
+		message_persist = "ins_96",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_96",
+		sculpture = "ying",
 		id = 95,
 		group_id = 95,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4730,16 +4730,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[96] = {
 		ship_group = 20701,
 		name = "Hermione",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_hemin2_Jx5r8cHKbunFkYDv.png",
 		title = "",
-		sculpture = "hemin",
+		message_persist = "ins_97",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_97",
+		sculpture = "hemin",
 		id = 96,
 		group_id = 96,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4772,16 +4772,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[97] = {
 		ship_group = 20227,
 		name = "Icarus_Wing",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_yikaluosi1_6cawBX1aQDZxtOS3.png",
 		title = "",
-		sculpture = "yikaluosi",
+		message_persist = "ins_98",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_98",
+		sculpture = "yikaluosi",
 		id = 97,
 		group_id = 97,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4815,16 +4815,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[98] = {
 		ship_group = 20133,
 		name = "Cmdr_Valiant",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_yingyong2_QkkIQtIaKzDOFBcc.png",
 		title = "",
-		sculpture = "yingyong",
+		message_persist = "ins_99",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_99",
+		sculpture = "yingyong",
 		id = 98,
 		group_id = 98,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4857,16 +4857,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[99] = {
 		ship_group = 20510,
 		name = "Howe_Cookies",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200723_hao2_0hQK0vet0zEIDgcj.png",
 		title = "",
-		sculpture = "hao",
+		message_persist = "ins_94",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_94",
+		sculpture = "hao",
 		id = 99,
 		group_id = 99,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4899,16 +4899,16 @@ pg.base.activity_ins_template = {}
 	pg.base.activity_ins_template[100] = {
 		ship_group = 30505,
 		name = "SakuraCombinedFleet",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_changmen_eQUEkx9XPUmlMtWL.png",
 		title = "",
-		sculpture = "changmen",
+		message_persist = "ins_104",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_104",
+		sculpture = "changmen",
 		id = 100,
 		group_id = 100,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4943,16 +4943,16 @@ end)()
 	pg.base.activity_ins_template[101] = {
 		ship_group = 29901,
 		name = "Neptune",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_haiwangxing_iXzW8QJd2UMHiIIV.png",
 		title = "",
-		sculpture = "haiwangxing",
+		message_persist = "ins_100",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_100",
+		sculpture = "haiwangxing",
 		id = 101,
 		group_id = 101,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -4985,16 +4985,16 @@ end)()
 	pg.base.activity_ins_template[102] = {
 		ship_group = 10738,
 		name = "Shangri-La",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_aisaikesi1_o875Whm8oAxM5Fzt.png",
 		title = "",
-		sculpture = "xianggelila",
+		message_persist = "ins_101",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_101",
+		sculpture = "xianggelila",
 		id = 102,
 		group_id = 102,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5028,16 +5028,16 @@ end)()
 	pg.base.activity_ins_template[103] = {
 		ship_group = 10738,
 		name = "Shangri-La",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_aisaikesi2_35wPjhxGPycEUs0z.png",
 		title = "",
-		sculpture = "xianggelila",
+		message_persist = "ins_102",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_102",
+		sculpture = "xianggelila",
 		id = 103,
 		group_id = 103,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5070,16 +5070,16 @@ end)()
 	pg.base.activity_ins_template[104] = {
 		ship_group = 10213,
 		name = "Lucky Lou",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_shengluyisi_Pg4ZbB9vqFyV1cKg.png",
 		title = "",
-		sculpture = "shengluyisi",
+		message_persist = "ins_103",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_103",
+		sculpture = "shengluyisi",
 		id = 104,
 		group_id = 104,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5112,16 +5112,16 @@ end)()
 	pg.base.activity_ins_template[105] = {
 		ship_group = 30702,
 		name = "Ran_mew",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_jiahe_EJjcQNU71ogszDOu.png",
 		title = "",
-		sculpture = "jiahe",
+		message_persist = "ins_105",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_105",
+		sculpture = "jiahe",
 		id = 105,
 		group_id = 105,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5154,16 +5154,16 @@ end)()
 	pg.base.activity_ins_template[106] = {
 		ship_group = 20220,
 		name = "forMaster_Sirius",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_tianlangxing_5D0N3c6YfxQ4pBxx.png",
 		title = "",
-		sculpture = "tianlangxing",
+		message_persist = "ins_106",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_106",
+		sculpture = "tianlangxing",
 		id = 106,
 		group_id = 106,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5196,16 +5196,16 @@ end)()
 	pg.base.activity_ins_template[107] = {
 		ship_group = 10316,
 		name = "Justice_B",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_baerdimo_wMa0jV0XlBrkYk77.png",
 		title = "",
-		sculpture = "baerdimo",
+		message_persist = "ins_107",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_107",
+		sculpture = "baerdimo",
 		id = 107,
 		group_id = 107,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5238,16 +5238,16 @@ end)()
 	pg.base.activity_ins_template[108] = {
 		ship_group = 90111,
 		name = "VivaLaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_edu_LId2SsFPQeyMeyle.png",
 		title = "",
-		sculpture = "edu",
+		message_persist = "ins_108",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_108",
+		sculpture = "edu",
 		id = 108,
 		group_id = 108,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5280,16 +5280,16 @@ end)()
 	pg.base.activity_ins_template[109] = {
 		ship_group = 30317,
 		name = "Suzu✩",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_linggu_xyegzlGHPnXN35si.png",
 		title = "",
-		sculpture = "linggu",
+		message_persist = "ins_109",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_109",
+		sculpture = "linggu",
 		id = 109,
 		group_id = 109,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5322,16 +5322,16 @@ end)()
 	pg.base.activity_ins_template[110] = {
 		ship_group = 39904,
 		name = "AzumaB65",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_wuqi_ZBZZSjsOTgy6Falc.png",
 		title = "",
-		sculpture = "wuqi",
+		message_persist = "ins_110",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_110",
+		sculpture = "wuqi",
 		id = 110,
 		group_id = 110,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5364,16 +5364,16 @@ end)()
 	pg.base.activity_ins_template[111] = {
 		ship_group = 30116,
 		name = "SnowStorm",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_xuefeng_16A9Nykoy4VSpBaT.png",
 		title = "",
-		sculpture = "xuefeng",
+		message_persist = "ins_111",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_111",
+		sculpture = "xuefeng",
 		id = 111,
 		group_id = 111,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5407,16 +5407,16 @@ end)()
 	pg.base.activity_ins_template[112] = {
 		ship_group = 30114,
 		name = "NikuSuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_xili_VJ2ATNaCGGHMJF7C.png",
 		title = "",
-		sculpture = "xili",
+		message_persist = "ins_112",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_112",
+		sculpture = "xili",
 		id = 112,
 		group_id = 112,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5449,16 +5449,16 @@ end)()
 	pg.base.activity_ins_template[113] = {
 		ship_group = 30707,
 		name = "OutrangeTH",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_dafeng_QGROgeFqaYVF2a8r.png",
 		title = "",
-		sculpture = "dafeng",
+		message_persist = "ins_113",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_113",
+		sculpture = "dafeng",
 		id = 113,
 		group_id = 113,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5491,16 +5491,16 @@ end)()
 	pg.base.activity_ins_template[114] = {
 		ship_group = 30511,
 		name = "Mikasa",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_sanli_WzqACvnZwxfngaka.png",
 		title = "",
-		sculpture = "sanli",
+		message_persist = "ins_114",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_114",
+		sculpture = "sanli",
 		id = 114,
 		group_id = 114,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5533,16 +5533,16 @@ end)()
 	pg.base.activity_ins_template[115] = {
 		ship_group = 10212,
 		name = "Honolulu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200917_huonululu_qXzx9CbXBHq1dKco.png",
 		title = "",
-		sculpture = "huonululu",
+		message_persist = "ins_115",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_115",
+		sculpture = "huonululu",
 		id = 115,
 		group_id = 115,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5575,16 +5575,16 @@ end)()
 	pg.base.activity_ins_template[116] = {
 		ship_group = 20704,
 		name = "Victorious",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_shengli_htfsow1OyMuVOMsW.png",
 		title = "",
-		sculpture = "shengli",
+		message_persist = "ins_116",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_116",
+		sculpture = "shengli",
 		id = 116,
 		group_id = 116,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5617,16 +5617,16 @@ end)()
 	pg.base.activity_ins_template[117] = {
 		ship_group = 60502,
 		name = "VV_Littorio",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_lituoliao_Zw50ym2ExRb9v3HK.png",
 		title = "",
-		sculpture = "lituoliao",
+		message_persist = "ins_117",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_117",
+		sculpture = "lituoliao",
 		id = 117,
 		group_id = 117,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5659,16 +5659,16 @@ end)()
 	pg.base.activity_ins_template[118] = {
 		ship_group = 89902,
 		name = "Champagne",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_xiangbin_v83k5MLJiGTg5S9o.png",
 		title = "",
-		sculpture = "xiangbin",
+		message_persist = "ins_118",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_118",
+		sculpture = "xiangbin",
 		id = 118,
 		group_id = 118,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5701,16 +5701,16 @@ end)()
 	pg.base.activity_ins_template[119] = {
 		ship_group = 20705,
 		name = "Formidable",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_kewei_jub3TZunt5R0Ty1B.png",
 		title = "",
-		sculpture = "kewei",
+		message_persist = "ins_119",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_119",
+		sculpture = "kewei",
 		id = 119,
 		group_id = 119,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5743,16 +5743,16 @@ end)()
 	pg.base.activity_ins_template[120] = {
 		ship_group = 40146,
 		name = "viersech",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_z46_vPeBZkosIE9j9WRR.png",
 		title = "",
-		sculpture = "z46",
+		message_persist = "ins_120",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_120",
+		sculpture = "z46",
 		id = 120,
 		group_id = 120,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5785,16 +5785,16 @@ end)()
 	pg.base.activity_ins_template[121] = {
 		ship_group = 40305,
 		name = "GRAFSPEE",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_sipeibojue_03sYFeaiJFvPyxht.png",
 		title = "",
-		sculpture = "sipeibojue",
+		message_persist = "ins_121",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_121",
+		sculpture = "sipeibojue",
 		id = 121,
 		group_id = 121,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5827,16 +5827,16 @@ end)()
 	pg.base.activity_ins_template[122] = {
 		ship_group = 20204,
 		name = "Dido_Doll",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_daiduo_bL7nwhyvhEllauXv.png",
 		title = "",
-		sculpture = "daiduo",
+		message_persist = "ins_122",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_122",
+		sculpture = "daiduo",
 		id = 122,
 		group_id = 122,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5869,16 +5869,16 @@ end)()
 	pg.base.activity_ins_template[123] = {
 		ship_group = 10324,
 		name = "Bremerton",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_bulaimodun_oANrOb8KIisxRL5a.png",
 		title = "",
-		sculpture = "bulaimodun",
+		message_persist = "ins_123",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_123",
+		sculpture = "bulaimodun",
 		id = 123,
 		group_id = 123,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5911,16 +5911,16 @@ end)()
 	pg.base.activity_ins_template[124] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_linuo_r8e00aLH5Ux7ZWTd.png",
 		title = "",
-		sculpture = "kelifulan",
+		message_persist = "ins_124",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_124",
+		sculpture = "kelifulan",
 		id = 124,
 		group_id = 124,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5953,16 +5953,16 @@ end)()
 	pg.base.activity_ins_template[125] = {
 		ship_group = 89901,
 		name = "S.Louis",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_luyijiushi_skbzAFjVZPLTiw1L.png",
 		title = "",
-		sculpture = "luyijiushi",
+		message_persist = "ins_125",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_125",
+		sculpture = "luyijiushi",
 		id = 125,
 		group_id = 125,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -5995,16 +5995,16 @@ end)()
 	pg.base.activity_ins_template[126] = {
 		ship_group = 80801,
 		name = "P.P.O",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_xukufu_hTbAr2Zll76K6YFo.png",
 		title = "",
-		sculpture = "xukufu",
+		message_persist = "ins_126",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_126",
+		sculpture = "xukufu",
 		id = 126,
 		group_id = 126,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6038,16 +6038,16 @@ end)()
 	pg.base.activity_ins_template[127] = {
 		ship_group = 70505,
 		name = "Proj23.Ros",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_suweiai_G2PQA7nG2s1JnS6a.png",
 		title = "",
-		sculpture = "suweiailuoxiya",
+		message_persist = "ins_127",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_127",
+		sculpture = "suweiailuoxiya",
 		id = 127,
 		group_id = 127,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6080,16 +6080,16 @@ end)()
 	pg.base.activity_ins_template[128] = {
 		ship_group = 30221,
 		name = "Nshiro",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/200924_nengdai_dX6myGLYASrSpoeU.png",
 		title = "",
-		sculpture = "nengdai_2",
+		message_persist = "ins_128",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_128",
+		sculpture = "nengdai_2",
 		id = 128,
 		group_id = 128,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6122,16 +6122,16 @@ end)()
 	pg.base.activity_ins_template[129] = {
 		ship_group = 20703,
 		name = "Illustrious",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_guanghui1_EhDd0ekenNWbgHpc.png",
 		title = "",
-		sculpture = "guanghui_idol",
+		message_persist = "ins_129",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_129",
+		sculpture = "guanghui_idol",
 		id = 129,
 		group_id = 129,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6164,16 +6164,16 @@ end)()
 	pg.base.activity_ins_template[130] = {
 		ship_group = 30707,
 		name = "OutrangeTH",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_dafeng2_8djwdIf8kBr8stzI.png",
 		title = "",
-		sculpture = "dafeng_idol",
+		message_persist = "ins_130",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_130",
+		sculpture = "dafeng_idol",
 		id = 130,
 		group_id = 130,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6206,16 +6206,16 @@ end)()
 	pg.base.activity_ins_template[131] = {
 		ship_group = 80101,
 		name = "Le.Triomphant",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_edu1_EacOZRPFUBE1PbRH.png",
 		title = "",
-		sculpture = "kaixuan",
+		message_persist = "ins_131",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_131",
+		sculpture = "kaixuan",
 		id = 131,
 		group_id = 131,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6248,16 +6248,16 @@ end)()
 	pg.base.activity_ins_template[132] = {
 		ship_group = 90112,
 		name = "VivaLaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_edu2_a7w5m8hauFXFJzWc.png",
 		title = "",
-		sculpture = "edu_idol",
+		message_persist = "ins_132",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_132",
+		sculpture = "edu_idol",
 		id = 132,
 		group_id = 132,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6291,16 +6291,16 @@ end)()
 	pg.base.activity_ins_template[133] = {
 		ship_group = 20204,
 		name = "Dido_Doll",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_daiduo1_P58RKhaz1uYWvyrr.png",
 		title = "",
-		sculpture = "daiduo_idol",
+		message_persist = "ins_133",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_133",
+		sculpture = "daiduo_idol",
 		id = 133,
 		group_id = 133,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6333,16 +6333,16 @@ end)()
 	pg.base.activity_ins_template[134] = {
 		ship_group = 10316,
 		name = "Justice_B",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_baerdimo1_WV5G4ZGC7PvpbvHG.png",
 		title = "",
-		sculpture = "baerdimo_idol",
+		message_persist = "ins_134",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_134",
+		sculpture = "baerdimo_idol",
 		id = 134,
 		group_id = 134,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6376,16 +6376,16 @@ end)()
 	pg.base.activity_ins_template[135] = {
 		ship_group = 49901,
 		name = "RoonDESU",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_luoen2_Q2ejRhCejfEEi6qH.png",
 		title = "",
-		sculpture = "luoen_idol",
+		message_persist = "ins_135",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_135",
+		sculpture = "luoen_idol",
 		id = 135,
 		group_id = 135,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6419,16 +6419,16 @@ end)()
 	pg.base.activity_ins_template[136] = {
 		ship_group = 70104,
 		name = "Ташкент",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_tashigan2_O1iUhqF5Qm6tfUbx.png",
 		title = "",
-		sculpture = "tashigan_idol",
+		message_persist = "ins_136",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_136",
+		sculpture = "tashigan_idol",
 		id = 136,
 		group_id = 136,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6461,16 +6461,16 @@ end)()
 	pg.base.activity_ins_template[137] = {
 		ship_group = 10802,
 		name = "G_Albacore",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_daqinghuayu1_TZVbWIdfZi9ITmfM.png",
 		title = "",
-		sculpture = "daqinghuayu_idol",
+		message_persist = "ins_137",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_137",
+		sculpture = "daqinghuayu_idol",
 		id = 137,
 		group_id = 137,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6503,16 +6503,16 @@ end)()
 	pg.base.activity_ins_template[138] = {
 		ship_group = 30707,
 		name = "OutrangeTH",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_dafeng1_PYqIkeLy97MjQziA.png",
 		title = "",
-		sculpture = "dafeng_idol",
+		message_persist = "ins_138",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_138",
+		sculpture = "dafeng_idol",
 		id = 138,
 		group_id = 138,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6545,16 +6545,16 @@ end)()
 	pg.base.activity_ins_template[139] = {
 		ship_group = 49901,
 		name = "RoonDESU",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_luoen1_QOdf8ZiuWcqTWKUG.png",
 		title = "",
-		sculpture = "luoen_idol",
+		message_persist = "ins_139",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_139",
+		sculpture = "luoen_idol",
 		id = 139,
 		group_id = 139,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6588,16 +6588,16 @@ end)()
 	pg.base.activity_ins_template[140] = {
 		ship_group = 10316,
 		name = "Justice_B",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_baerdimo2_OaZMjIlLG2wxSpVV.png",
 		title = "",
-		sculpture = "baerdimo_idol",
+		message_persist = "ins_140",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_140",
+		sculpture = "baerdimo_idol",
 		id = 140,
 		group_id = 140,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6630,16 +6630,16 @@ end)()
 	pg.base.activity_ins_template[141] = {
 		ship_group = 20703,
 		name = "Formidable",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_guanghui2_O84hsfibnNI6PNDK.png",
 		title = "",
-		sculpture = "kewei",
+		message_persist = "ins_141",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_141",
+		sculpture = "kewei",
 		id = 141,
 		group_id = 141,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6672,16 +6672,16 @@ end)()
 	pg.base.activity_ins_template[142] = {
 		ship_group = 70104,
 		name = "Ташкент",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_tashigan1_JduKlollA5EQzEQ7.png",
 		title = "",
-		sculpture = "tashigan_idol",
+		message_persist = "ins_142",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_142",
+		sculpture = "tashigan_idol",
 		id = 142,
 		group_id = 142,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6714,16 +6714,16 @@ end)()
 	pg.base.activity_ins_template[143] = {
 		ship_group = 20204,
 		name = "Dido_Doll",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_daiduo2_9kT9up0Pp6aXJcfi.png",
 		title = "",
-		sculpture = "daiduo_idol",
+		message_persist = "ins_143",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_143",
+		sculpture = "daiduo_idol",
 		id = 143,
 		group_id = 143,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6757,16 +6757,16 @@ end)()
 	pg.base.activity_ins_template[144] = {
 		ship_group = 10802,
 		name = "G_Albacore",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201029_daqinghuayu2_gwQlDthHnEJ1EPie.png",
 		title = "",
-		sculpture = "daqinghuayu_idol",
+		message_persist = "ins_144",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_144",
+		sculpture = "daqinghuayu_idol",
 		id = 144,
 		group_id = 144,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6799,16 +6799,16 @@ end)()
 	pg.base.activity_ins_template[145] = {
 		ship_group = 1060004,
 		name = "Misaki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_haixiao1_jO5usWuXySfEhjTq.png",
 		title = "",
-		sculpture = "haixiao_DOA",
+		message_persist = "ins_145",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_145",
+		sculpture = "haixiao_DOA",
 		id = 145,
 		group_id = 145,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6842,16 +6842,16 @@ end)()
 	pg.base.activity_ins_template[146] = {
 		ship_group = 1060005,
 		name = "Nagisa",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_zhixiao2_xEMKH4zJRzG9h8Sx.png",
 		title = "",
-		sculpture = "zhixiao_DOA",
+		message_persist = "ins_146",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_146",
+		sculpture = "zhixiao_DOA",
 		id = 146,
 		group_id = 146,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6884,16 +6884,16 @@ end)()
 	pg.base.activity_ins_template[147] = {
 		ship_group = 1060001,
 		name = "Marie",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_maliluosi1_6Tg3qlrvyUeGS2pp.png",
 		title = "",
-		sculpture = "maliluosi_doa",
+		message_persist = "ins_147",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_147",
+		sculpture = "maliluosi_doa",
 		id = 147,
 		group_id = 147,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6927,16 +6927,16 @@ end)()
 	pg.base.activity_ins_template[148] = {
 		ship_group = 1060002,
 		name = "Honoka",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_suixiang2_gONpjvFlbt364JGB.png",
 		title = "",
-		sculpture = "suixiang_doa",
+		message_persist = "ins_150",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_150",
+		sculpture = "suixiang_doa",
 		id = 148,
 		group_id = 148,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -6969,16 +6969,16 @@ end)()
 	pg.base.activity_ins_template[149] = {
 		ship_group = 30303,
 		name = "REPORTER_AOBA",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_monika2_oLIMhCcUuwkMw6Ws.png",
 		title = "",
-		sculpture = "qingye",
+		message_persist = "ins_148",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_148",
+		sculpture = "qingye",
 		id = 149,
 		group_id = 149,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7011,16 +7011,16 @@ end)()
 	pg.base.activity_ins_template[150] = {
 		ship_group = 1060006,
 		name = "Nyotengu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_nvtiangou2_usQIXIVrG6cVIJCr.png",
 		title = "",
-		sculpture = "nvtiangou_DOA",
+		message_persist = "ins_149",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_149",
+		sculpture = "nvtiangou_DOA",
 		id = 150,
 		group_id = 150,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7053,16 +7053,16 @@ end)()
 	pg.base.activity_ins_template[151] = {
 		ship_group = 1060007,
 		name = "Monica",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_monika1_JCoJenw30AXIwO6v.png",
 		title = "",
-		sculpture = "monika_DOA",
+		message_persist = "ins_154",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_154",
+		sculpture = "monika_DOA",
 		id = 151,
 		group_id = 151,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7096,16 +7096,16 @@ end)()
 	pg.base.activity_ins_template[152] = {
 		ship_group = 1060001,
 		name = "Marie",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_maliluosi2_SxbbsSdtCfu5m1M4.png",
 		title = "",
-		sculpture = "maliluosi_doa",
+		message_persist = "ins_152",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_152",
+		sculpture = "maliluosi_doa",
 		id = 152,
 		group_id = 152,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7139,16 +7139,16 @@ end)()
 	pg.base.activity_ins_template[153] = {
 		ship_group = 30127,
 		name = "Nin_Kuroshio",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_xia1_CS7XTzywtfbyYtyY.png",
 		title = "",
-		sculpture = "heichao",
+		message_persist = "ins_151",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_151",
+		sculpture = "heichao",
 		id = 153,
 		group_id = 153,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7182,16 +7182,16 @@ end)()
 	pg.base.activity_ins_template[154] = {
 		ship_group = 1060002,
 		name = "Honoka",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_suixiang1_uxikPSRevRVmhCy0.png",
 		title = "",
-		sculpture = "suixiang_doa",
+		message_persist = "ins_157",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_157",
+		sculpture = "suixiang_doa",
 		id = 154,
 		group_id = 154,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7225,16 +7225,16 @@ end)()
 	pg.base.activity_ins_template[155] = {
 		ship_group = 1060004,
 		name = "Misaki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_zhixiao1_Ginsz4BeYhqInkS1.png",
 		title = "",
-		sculpture = "haixiao_DOA",
+		message_persist = "ins_153",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_153",
+		sculpture = "haixiao_DOA",
 		id = 155,
 		group_id = 155,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7267,16 +7267,16 @@ end)()
 	pg.base.activity_ins_template[156] = {
 		ship_group = 1060006,
 		name = "Nyotengu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_nvtiangou1_KMUF6SqJlEEgPU4V.png",
 		title = "",
-		sculpture = "nvtiangou_DOA",
+		message_persist = "ins_155",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_155",
+		sculpture = "nvtiangou_DOA",
 		id = 156,
 		group_id = 156,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7309,16 +7309,16 @@ end)()
 	pg.base.activity_ins_template[157] = {
 		ship_group = 1060003,
 		name = "Kasumi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_xia2_M04PFjvZOiFqFSjw.png",
 		title = "",
-		sculpture = "xia_DOA",
+		message_persist = "ins_156",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_156",
+		sculpture = "xia_DOA",
 		id = 157,
 		group_id = 157,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7351,16 +7351,16 @@ end)()
 	pg.base.activity_ins_template[158] = {
 		ship_group = 1060004,
 		name = "Misaki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201126_haixiao2_zC8Pp6B14zLy1sh6.png",
 		title = "",
-		sculpture = "haixiao_DOA",
+		message_persist = "ins_158",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_158",
+		sculpture = "haixiao_DOA",
 		id = 158,
 		group_id = 158,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7393,16 +7393,16 @@ end)()
 	pg.base.activity_ins_template[159] = {
 		ship_group = 10227,
 		name = "Marblehead",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201222_mabuerheide_PFAl5uow8nPVJL07.png",
 		title = "",
-		sculpture = "mabuerheide_3",
+		message_persist = "ins_159",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_159",
+		sculpture = "mabuerheide_3",
 		id = 159,
 		group_id = 159,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7436,16 +7436,16 @@ end)()
 	pg.base.activity_ins_template[160] = {
 		ship_group = 10144,
 		name = "BlackCat",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201222_kubo_D78rZqW4ZLSvwkOg.png",
 		title = "",
-		sculpture = "kubo_3",
+		message_persist = "ins_160",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_160",
+		sculpture = "kubo_3",
 		id = 160,
 		group_id = 160,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7478,16 +7478,16 @@ end)()
 	pg.base.activity_ins_template[161] = {
 		ship_group = 10124,
 		name = "Sims",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201222_haman_KtvXo6F1o8fo5EaA.png",
 		title = "",
-		sculpture = "ximusi",
+		message_persist = "ins_161",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_161",
+		sculpture = "ximusi",
 		id = 161,
 		group_id = 161,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7520,16 +7520,16 @@ end)()
 	pg.base.activity_ins_template[162] = {
 		ship_group = 30114,
 		name = "NikuSuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201222_xili_AohA9Nxlv8WAoZj1.png",
 		title = "",
-		sculpture = "xili_5",
+		message_persist = "ins_162",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_162",
+		sculpture = "xili_5",
 		id = 162,
 		group_id = 162,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7562,16 +7562,16 @@ end)()
 	pg.base.activity_ins_template[163] = {
 		ship_group = 10313,
 		name = "Minnie.Hunter",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201222_mingniabolisi_IQnDpcU3p8iHbCUM.png",
 		title = "",
-		sculpture = "mingniabolisi_4",
+		message_persist = "ins_163",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_163",
+		sculpture = "mingniabolisi_4",
 		id = 163,
 		group_id = 163,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7604,16 +7604,16 @@ end)()
 	pg.base.activity_ins_template[164] = {
 		ship_group = 10130,
 		name = "DD.Jenkins",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201222_jiejinsi_kpSw6X7e08pBfK7p.png",
 		title = "",
-		sculpture = "jiejinsi_3",
+		message_persist = "ins_164",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_164",
+		sculpture = "jiejinsi_3",
 		id = 164,
 		group_id = 164,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7646,16 +7646,16 @@ end)()
 	pg.base.activity_ins_template[165] = {
 		ship_group = 40502,
 		name = "Tirpitz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_tierbici_M5HUJsDndp8kPyEP.jpg",
 		title = "",
-		sculpture = "tierbici_4",
+		message_persist = "ins_165",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_165",
+		sculpture = "tierbici_4",
 		id = 165,
 		group_id = 165,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7689,16 +7689,16 @@ end)()
 	pg.base.activity_ins_template[166] = {
 		ship_group = 20212,
 		name = "Belfast_inService",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_beierfasite_qrRz1RMQTwBz9vdr.jpg",
 		title = "",
-		sculpture = "beierfasite_8",
+		message_persist = "ins_166",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_166",
+		sculpture = "beierfasite_8",
 		id = 166,
 		group_id = 166,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7732,16 +7732,16 @@ end)()
 	pg.base.activity_ins_template[167] = {
 		ship_group = 30405,
 		name = "Amagi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_tiancheng_HgWnScrfb2fKUKx5.jpg",
 		title = "",
-		sculpture = "tiancheng",
+		message_persist = "ins_167",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_167",
+		sculpture = "tiancheng",
 		id = 167,
 		group_id = 167,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7774,16 +7774,16 @@ end)()
 	pg.base.activity_ins_template[168] = {
 		ship_group = 40808,
 		name = "HAI_110 ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_u110_9yr5KrpQGuZCNgBX.jpg",
 		title = "",
-		sculpture = "U110_5",
+		message_persist = "ins_168",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_168",
+		sculpture = "U110_5",
 		id = 168,
 		group_id = 168,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2020,
@@ -7816,16 +7816,16 @@ end)()
 	pg.base.activity_ins_template[169] = {
 		ship_group = 30184,
 		name = "Puuta",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_liangyue_p4ogMn5u5vrSoOj4.jpg",
 		title = "",
-		sculpture = "liangyue_3",
+		message_persist = "ins_169",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_169",
+		sculpture = "liangyue_3",
 		id = 169,
 		group_id = 169,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -7859,16 +7859,16 @@ end)()
 	pg.base.activity_ins_template[170] = {
 		ship_group = 49903,
 		name = "Mainz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_meiyinci_3r2umasq3PBjHKVE.jpg",
 		title = "",
-		sculpture = "meiyinci",
+		message_persist = "ins_170",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_170",
+		sculpture = "meiyinci",
 		id = 170,
 		group_id = 170,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -7901,16 +7901,16 @@ end)()
 	pg.base.activity_ins_template[171] = {
 		ship_group = 30708,
 		name = "Shinano",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_xinnong_RnJm9pyF8H6jGxRJ.jpg",
 		title = "",
-		sculpture = "xinnong",
+		message_persist = "ins_171",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_171",
+		sculpture = "xinnong",
 		id = 171,
 		group_id = 171,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -7944,16 +7944,16 @@ end)()
 	pg.base.activity_ins_template[172] = {
 		ship_group = 40128,
 		name = "Zerstörer28",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_z1_IvGPDYeN6oIdmtf2.jpg",
 		title = "",
-		sculpture = "Z28_3",
+		message_persist = "ins_172",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_172",
+		sculpture = "Z28_3",
 		id = 172,
 		group_id = 172,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -7986,16 +7986,16 @@ end)()
 	pg.base.activity_ins_template[173] = {
 		ship_group = 10225,
 		name = "Biloxi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_biluokexi_odGrs4J4jr0NcHTW.jpg",
 		title = "",
-		sculpture = "biluokexi_5",
+		message_persist = "ins_173",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_173",
+		sculpture = "biluokexi_5",
 		id = 173,
 		group_id = 173,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8029,16 +8029,16 @@ end)()
 	pg.base.activity_ins_template[174] = {
 		ship_group = 30609,
 		name = "Chiyoda",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_qiansui_yxIVM23h3zqCD5L6.jpg",
 		title = "",
-		sculpture = "qiandaitian",
+		message_persist = "ins_174",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_174",
+		sculpture = "qiandaitian",
 		id = 174,
 		group_id = 174,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8072,16 +8072,16 @@ end)()
 	pg.base.activity_ins_template[175] = {
 		ship_group = 80801,
 		name = "P.P.O",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_xukufu_ysapOjfP0JHOFiVO.jpg",
 		title = "",
-		sculpture = "xukufu",
+		message_persist = "ins_175",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_175",
+		sculpture = "xukufu",
 		id = 175,
 		group_id = 175,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8114,16 +8114,16 @@ end)()
 	pg.base.activity_ins_template[176] = {
 		ship_group = 30508,
 		name = "Tosa",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_tuzuo_JgJNZNrxS6P2gr0P.jpg",
 		title = "",
-		sculpture = "tuzuo",
+		message_persist = "ins_176",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_176",
+		sculpture = "tuzuo",
 		id = 176,
 		group_id = 176,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8156,16 +8156,16 @@ end)()
 	pg.base.activity_ins_template[177] = {
 		ship_group = 30403,
 		name = "Haruna",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_zhenming_6FNmTrS1eb2kYfJc.jpg",
 		title = "",
-		sculpture = "Zhenming_4",
+		message_persist = "ins_177",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_177",
+		sculpture = "Zhenming_4",
 		id = 177,
 		group_id = 177,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8199,16 +8199,16 @@ end)()
 	pg.base.activity_ins_template[178] = {
 		ship_group = 39903,
 		name = "Kitakaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_beifeng_XexaAgwyZbny5ug2.jpg",
 		title = "",
-		sculpture = "beifeng",
+		message_persist = "ins_178",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_178",
+		sculpture = "beifeng",
 		id = 178,
 		group_id = 178,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8241,16 +8241,16 @@ end)()
 	pg.base.activity_ins_template[179] = {
 		ship_group = 70102,
 		name = "Grozny",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_weiyan_F4dD6JI6y9aWmnD3.jpg",
 		title = "",
-		sculpture = "weiyan",
+		message_persist = "ins_179",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_179",
+		sculpture = "weiyan",
 		id = 179,
 		group_id = 179,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8283,16 +8283,16 @@ end)()
 	pg.base.activity_ins_template[180] = {
 		ship_group = 30512,
 		name = "Kii",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_jiyi_rF1YKlUeCFqW5yST.jpg",
 		title = "",
-		sculpture = "jiyi",
+		message_persist = "ins_180",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_180",
+		sculpture = "jiyi",
 		id = 180,
 		group_id = 180,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8326,16 +8326,16 @@ end)()
 	pg.base.activity_ins_template[181] = {
 		ship_group = 30111,
 		name = "RAI",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_xiao_xdIuDRmR5SATsnhw.jpg",
 		title = "",
-		sculpture = "lei",
+		message_persist = "ins_181",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_181",
+		sculpture = "lei",
 		id = 181,
 		group_id = 181,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8368,16 +8368,16 @@ end)()
 	pg.base.activity_ins_template[182] = {
 		ship_group = 10601,
 		name = "L.I.",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_changdao_PjKjZaO8LwY7R4ke.jpg",
 		title = "",
-		sculpture = "changdao",
+		message_persist = "ins_182",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_182",
+		sculpture = "changdao",
 		id = 182,
 		group_id = 182,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8411,16 +8411,16 @@ end)()
 	pg.base.activity_ins_template[183] = {
 		ship_group = 49904,
 		name = "Odin",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_aoding_q8ELPRn7LGCa2UQt.jpg",
 		title = "",
-		sculpture = "aoding_2",
+		message_persist = "ins_183",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_183",
+		sculpture = "aoding_2",
 		id = 183,
 		group_id = 183,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8454,16 +8454,16 @@ end)()
 	pg.base.activity_ins_template[184] = {
 		ship_group = 39902,
 		name = "Izumo",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/201229_chuyun_d16K7yYzeBe1GwXa.jpg",
 		title = "",
-		sculpture = "chuyun",
+		message_persist = "ins_184",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_184",
+		sculpture = "chuyun",
 		id = 184,
 		group_id = 184,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8496,16 +8496,16 @@ end)()
 	pg.base.activity_ins_template[185] = {
 		ship_group = 50203,
 		name = "PINGHAI",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_pinghai_ninp7Mlb8fnC2LMm.png",
 		title = "",
-		sculpture = "pinghai",
+		message_persist = "ins_185",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_185",
+		sculpture = "pinghai",
 		id = 185,
 		group_id = 185,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8538,16 +8538,16 @@ end)()
 	pg.base.activity_ins_template[186] = {
 		ship_group = 29903,
 		name = "CaitSith",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_chaijun_r4VE3TClU6e2ZyZo.png",
 		title = "",
-		sculpture = "chaijun",
+		message_persist = "ins_186",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_186",
+		sculpture = "chaijun",
 		id = 186,
 		group_id = 186,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8580,16 +8580,16 @@ end)()
 	pg.base.activity_ins_template[187] = {
 		ship_group = 70203,
 		name = "Chapaev",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_qiabayefu_PdWSWj0ZJudm8jnl.png",
 		title = "",
-		sculpture = "qiabayefu",
+		message_persist = "ins_187",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_187",
+		sculpture = "qiabayefu",
 		id = 187,
 		group_id = 187,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8623,16 +8623,16 @@ end)()
 	pg.base.activity_ins_template[188] = {
 		ship_group = 10324,
 		name = "Bremerton",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_bulaimodun_r43keyZBHRxGphHs.png",
 		title = "",
-		sculpture = "bulaimodun",
+		message_persist = "ins_188",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_188",
+		sculpture = "bulaimodun",
 		id = 188,
 		group_id = 188,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8665,16 +8665,16 @@ end)()
 	pg.base.activity_ins_template[189] = {
 		ship_group = 60303,
 		name = "Pola",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_bola_MNoYGzKR82HS0V9K.png",
 		title = "",
-		sculpture = "bola",
+		message_persist = "ins_189",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_189",
+		sculpture = "bola",
 		id = 189,
 		group_id = 189,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8707,16 +8707,16 @@ end)()
 	pg.base.activity_ins_template[190] = {
 		ship_group = 10226,
 		name = "HerosAides",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_linuo_Flqb4FTkPfXVvhOL.png",
 		title = "",
-		sculpture = "linuo",
+		message_persist = "ins_190",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_190",
+		sculpture = "linuo",
 		id = 190,
 		group_id = 190,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8750,16 +8750,16 @@ end)()
 	pg.base.activity_ins_template[191] = {
 		ship_group = 80501,
 		name = "Richelieu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_lisailiu_vl2fJV8qHtIAhiPh.png",
 		title = "",
-		sculpture = "lisailiu",
+		message_persist = "ins_191",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_191",
+		sculpture = "lisailiu",
 		id = 191,
 		group_id = 191,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8792,16 +8792,16 @@ end)()
 	pg.base.activity_ins_template[192] = {
 		ship_group = 90401,
 		name = "gateaumistress",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_aerjiliya_xslMRKvwoxCGYUrM.png",
 		title = "",
-		sculpture = "dunkeerke",
+		message_persist = "ins_192",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_192",
+		sculpture = "dunkeerke",
 		id = 192,
 		group_id = 192,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8834,16 +8834,16 @@ end)()
 	pg.base.activity_ins_template[193] = {
 		ship_group = 50201,
 		name = "Yi Xian",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_yixian_VxNxOpevcFuEViYB.png",
 		title = "",
-		sculpture = "yixian",
+		message_persist = "ins_193",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_193",
+		sculpture = "yixian",
 		id = 193,
 		group_id = 193,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8877,16 +8877,16 @@ end)()
 	pg.base.activity_ins_template[194] = {
 		ship_group = 89902,
 		name = "ChangChun",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_changchun_suAZeXJWaiF5XkiW.png",
 		title = "",
-		sculpture = "changchun",
+		message_persist = "ins_195",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_195",
+		sculpture = "changchun",
 		id = 194,
 		group_id = 194,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8919,16 +8919,16 @@ end)()
 	pg.base.activity_ins_template[195] = {
 		ship_group = 50103,
 		name = "Champagne",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_xiangbin_Pu22uWxBPYe2RBB7.png",
 		title = "",
-		sculpture = "xiangbin",
+		message_persist = "ins_194",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_194",
+		sculpture = "xiangbin",
 		id = 195,
 		group_id = 195,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -8961,16 +8961,16 @@ end)()
 	pg.base.activity_ins_template[196] = {
 		ship_group = 20132,
 		name = "Eskimo",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_aisijimo_yUrByvS4zavVSlvk.png",
 		title = "",
-		sculpture = "aisijimo",
+		message_persist = "ins_196",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_196",
+		sculpture = "aisijimo",
 		id = 196,
 		group_id = 196,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9004,16 +9004,16 @@ end)()
 	pg.base.activity_ins_template[197] = {
 		ship_group = 20204,
 		name = "Dido_Doll",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_daiduo_WyZbKZ3DqwuWDTQn.png",
 		title = "",
-		sculpture = "daiduo",
+		message_persist = "ins_197",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_197",
+		sculpture = "daiduo",
 		id = 197,
 		group_id = 197,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9047,16 +9047,16 @@ end)()
 	pg.base.activity_ins_template[198] = {
 		ship_group = 29904,
 		name = "Drake",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_deleike_6A5Xu0gYXHaRW0Bl.png",
 		title = "",
-		sculpture = "deleike",
+		message_persist = "ins_198",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_198",
+		sculpture = "deleike",
 		id = 198,
 		group_id = 198,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9090,16 +9090,16 @@ end)()
 	pg.base.activity_ins_template[199] = {
 		ship_group = 31901,
 		name = "Kashino",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_jianye_MvM724pbsV2UKdKY.png",
 		title = "",
-		sculpture = "jianye",
+		message_persist = "ins_199",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_199",
+		sculpture = "jianye",
 		id = 199,
 		group_id = 199,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9133,16 +9133,16 @@ end)()
 	pg.base.activity_ins_template[200] = {
 		ship_group = 30318,
 		name = "Kuma✩",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_xiongye_sZLW0tLmOlIPPEqU.png",
 		title = "",
-		sculpture = "xiongye",
+		message_persist = "ins_200",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_200",
+		sculpture = "xiongye",
 		id = 200,
 		group_id = 200,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9177,16 +9177,16 @@ end)()
 	pg.base.activity_ins_template[201] = {
 		ship_group = 60502,
 		name = "VV_Littorio",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210204_lituoliao_enB60jziAfyB6Wx1.png",
 		title = "",
-		sculpture = "lituoliao",
+		message_persist = "ins_201",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_201",
+		sculpture = "lituoliao",
 		id = 201,
 		group_id = 201,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9219,16 +9219,16 @@ end)()
 	pg.base.activity_ins_template[202] = {
 		ship_group = 70504,
 		name = "Proj23.Bel",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210225_suweiaibeilaluosi_48JOxk0c81EEQUbQ.jpg",
 		title = "",
-		sculpture = "suweiaibeilaluosi",
+		message_persist = "ins_202",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_202",
+		sculpture = "suweiaibeilaluosi",
 		id = 202,
 		group_id = 202,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9262,16 +9262,16 @@ end)()
 	pg.base.activity_ins_template[203] = {
 		ship_group = 70301,
 		name = "Tallinn",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210225_talin_qVoBU9yRK6THYwV4.jpg",
 		title = "",
-		sculpture = "talin",
+		message_persist = "ins_203",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_203",
+		sculpture = "talin",
 		id = 203,
 		group_id = 203,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9305,16 +9305,16 @@ end)()
 	pg.base.activity_ins_template[204] = {
 		ship_group = 70206,
 		name = "Мурманск",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210225_moermansike_DH0EziRHkbHEzrmr.jpg",
 		title = "",
-		sculpture = "moermansike",
+		message_persist = "ins_204",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_204",
+		sculpture = "moermansike",
 		id = 204,
 		group_id = 204,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9348,16 +9348,16 @@ end)()
 	pg.base.activity_ins_template[205] = {
 		ship_group = 70108,
 		name = "Громкий",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210225_hongliang_WqjnH1B8vAzlkgFs.jpg",
 		title = "",
-		sculpture = "hongliang",
+		message_persist = "ins_205",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_205",
+		sculpture = "hongliang",
 		id = 205,
 		group_id = 205,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9391,16 +9391,16 @@ end)()
 	pg.base.activity_ins_template[206] = {
 		ship_group = 70107,
 		name = "ремящий",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210225_leiming_sW6xXpXu8Gb8sU2M.jpg",
 		title = "",
-		sculpture = "leiming",
+		message_persist = "ins_206",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_206",
+		sculpture = "leiming",
 		id = 206,
 		group_id = 206,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9434,16 +9434,16 @@ end)()
 	pg.base.activity_ins_template[207] = {
 		ship_group = 70204,
 		name = "Киров",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210225_jiluofu_s295jYQ1wbFZYJ6A.jpg",
 		title = "",
-		sculpture = "jiluofu",
+		message_persist = "ins_207",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_207",
+		sculpture = "jiluofu",
 		id = 207,
 		group_id = 207,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9477,16 +9477,16 @@ end)()
 	pg.base.activity_ins_template[208] = {
 		ship_group = 60106,
 		name = "Captain.Da.Recco",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210422_daleike_vxKETDQKhYWefZU3.jpg",
 		title = "",
-		sculpture = "daleike",
+		message_persist = "ins_208",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_208",
+		sculpture = "daleike",
 		id = 208,
 		group_id = 208,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9519,16 +9519,16 @@ end)()
 	pg.base.activity_ins_template[209] = {
 		ship_group = 60501,
 		name = "VV_Veneto",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210422_weineituo_133LW8WsZpGm3NFw.jpg",
 		title = "",
-		sculpture = "weineituo",
+		message_persist = "ins_209",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_209",
+		sculpture = "weineituo",
 		id = 209,
 		group_id = 209,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9563,16 +9563,16 @@ end)()
 	pg.base.activity_ins_template[210] = {
 		ship_group = 60201,
 		name = "C_Abruzzi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210422_abuluqi_lKqItW7VIso21b6P.jpg",
 		title = "",
-		sculpture = "abuluqi",
+		message_persist = "ins_210",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_210",
+		sculpture = "abuluqi",
 		id = 210,
 		group_id = 210,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9606,16 +9606,16 @@ end)()
 	pg.base.activity_ins_template[211] = {
 		ship_group = 60701,
 		name = "Aquila",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210422_tianying_Rp4gSIQiUspLmT51.jpg",
 		title = "",
-		sculpture = "tianying",
+		message_persist = "ins_211",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_211",
+		sculpture = "tianying",
 		id = 211,
 		group_id = 211,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9648,16 +9648,16 @@ end)()
 	pg.base.activity_ins_template[212] = {
 		ship_group = 60801,
 		name = "Torricelli",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210422_tuolichaili_GjBdiEUwqCmvFhoJ.jpg",
 		title = "",
-		sculpture = "tuolichaili",
+		message_persist = "ins_212",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_212",
+		sculpture = "tuolichaili",
 		id = 212,
 		group_id = 212,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9691,16 +9691,16 @@ end)()
 	pg.base.activity_ins_template[213] = {
 		ship_group = 60104,
 		name = "Maestrale",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210422_xibeifeng_Ba9ZWrVxQ65kQUuC.jpg",
 		title = "",
-		sculpture = "xibeifeng",
+		message_persist = "ins_213",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_213",
+		sculpture = "xibeifeng",
 		id = 213,
 		group_id = 213,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9733,16 +9733,16 @@ end)()
 	pg.base.activity_ins_template[214] = {
 		ship_group = 60105,
 		name = "Libeccio",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210422_xinanfeng_lqj7zbq30NngDR6p.jpg",
 		title = "",
-		sculpture = "xinanfeng",
+		message_persist = "ins_214",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_214",
+		sculpture = "xinanfeng",
 		id = 214,
 		group_id = 214,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9776,16 +9776,16 @@ end)()
 	pg.base.activity_ins_template[215] = {
 		ship_group = 10714,
 		name = "Ticonderoga",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_tikangdeluojia_ADs1wWESGWofVi2k.jpg",
 		title = "",
-		sculpture = "tikangdeluojia",
+		message_persist = "ins_220",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_220",
+		sculpture = "tikangdeluojia",
 		id = 215,
 		group_id = 215,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9818,16 +9818,16 @@ end)()
 	pg.base.activity_ins_template[216] = {
 		ship_group = 10517,
 		name = "BlackDragon",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_xinzexi_A3jAS8RIc0aUpnFt.jpg",
 		title = "",
-		sculpture = "xinzexi",
+		message_persist = "ins_221",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_221",
+		sculpture = "xinzexi",
 		id = 216,
 		group_id = 216,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9861,16 +9861,16 @@ end)()
 	pg.base.activity_ins_template[217] = {
 		ship_group = 10806,
 		name = "CharmArcher",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_sheshuiyu_OfKWFbuldEY21Xas.jpg",
 		title = "",
-		sculpture = "sheshuiyu",
+		message_persist = "ins_217",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_217",
+		sculpture = "sheshuiyu",
 		id = 217,
 		group_id = 217,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9904,16 +9904,16 @@ end)()
 	pg.base.activity_ins_template[218] = {
 		ship_group = 30801,
 		name = "I19_sensuisenntai",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_yi19_QsVF4mGVWbO7bS0O.jpg",
 		title = "",
-		sculpture = "i19",
+		message_persist = "ins_218",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_218",
+		sculpture = "i19",
 		id = 218,
 		group_id = 218,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9947,16 +9947,16 @@ end)()
 	pg.base.activity_ins_template[219] = {
 		ship_group = 10314,
 		name = "HappyEveryDay!",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_jiujinshan_Il32J9n7uhiyzMwZ.jpg",
 		title = "",
-		sculpture = "jiujinshan",
+		message_persist = "ins_219",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_219",
+		sculpture = "jiujinshan",
 		id = 219,
 		group_id = 219,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -9990,16 +9990,16 @@ end)()
 	pg.base.activity_ins_template[220] = {
 		ship_group = 10229,
 		name = "USSBOISE",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_boyixi_cw7eZhzFMKQfRBGw.jpg",
 		title = "",
-		sculpture = "boyixi",
+		message_persist = "ins_216",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_216",
+		sculpture = "boyixi",
 		id = 220,
 		group_id = 220,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10033,16 +10033,16 @@ end)()
 	pg.base.activity_ins_template[221] = {
 		ship_group = 10147,
 		name = "Bear-MKII",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_molisen_gYZKDHx2EJ1Hu3Ty.jpg",
 		title = "",
-		sculpture = "molisen",
+		message_persist = "ins_215",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_215",
+		sculpture = "molisen",
 		id = 221,
 		group_id = 221,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10076,16 +10076,16 @@ end)()
 	pg.base.activity_ins_template[222] = {
 		ship_group = 50204,
 		name = "Yingrui",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210527_yingrui_1dA7MCJAHtCAGu4y.jpg",
 		title = "",
-		sculpture = "yingrui_2",
+		message_persist = "ins_222",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_222",
+		sculpture = "yingrui_2",
 		id = 222,
 		group_id = 222,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10119,16 +10119,16 @@ end)()
 	pg.base.activity_ins_template[223] = {
 		ship_group = 20705,
 		name = "Formidable",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210603_kewei_M6n1fNbEiNIJ6ECd.png",
 		title = "",
-		sculpture = "kewei",
+		message_persist = "ins_223",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_223",
+		sculpture = "kewei",
 		id = 223,
 		group_id = 223,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10162,16 +10162,16 @@ end)()
 	pg.base.activity_ins_template[224] = {
 		ship_group = 89902,
 		name = "Isuzuzu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210603_wushiling_naJbc7aLYiTHoEWb.png",
 		title = "",
-		sculpture = "wushiling",
+		message_persist = "ins_224",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_224",
+		sculpture = "wushiling",
 		id = 224,
 		group_id = 224,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10205,16 +10205,16 @@ end)()
 	pg.base.activity_ins_template[225] = {
 		ship_group = 30205,
 		name = "Champagne",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210603_xiangbin_JI3TTW4oNBK05ZzF.png",
 		title = "",
-		sculpture = "xiangbin",
+		message_persist = "ins_225",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_225",
+		sculpture = "xiangbin",
 		id = 225,
 		group_id = 225,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10247,16 +10247,16 @@ end)()
 	pg.base.activity_ins_template[226] = {
 		ship_group = 40601,
 		name = "Weser",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210603_weixi_lQNpGaveBxe3Zc4w.png",
 		title = "",
-		sculpture = "weixi_3",
+		message_persist = "ins_226",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_226",
+		sculpture = "weixi_3",
 		id = 226,
 		group_id = 226,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10290,16 +10290,16 @@ end)()
 	pg.base.activity_ins_template[227] = {
 		ship_group = 10112,
 		name = "L.B.Thatcher",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210603_saqieer_lnO4wpUtUStITJp5.png",
 		title = "",
-		sculpture = "saqieer",
+		message_persist = "ins_227",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_227",
+		sculpture = "saqieer",
 		id = 227,
 		group_id = 227,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10332,16 +10332,16 @@ end)()
 	pg.base.activity_ins_template[228] = {
 		ship_group = 70104,
 		name = "Ташкент",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210603_tashigan_5k0EwFK70QgPKwnu.png",
 		title = "",
-		sculpture = "tashigan_idol",
+		message_persist = "ins_228",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_228",
+		sculpture = "tashigan_idol",
 		id = 228,
 		group_id = 228,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10374,16 +10374,16 @@ end)()
 	pg.base.activity_ins_template[229] = {
 		ship_group = 10209,
 		name = "Cleveland☆Knight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210603_kelifulan_PoGLZTZcG3wjjE8W.png",
 		title = "",
-		sculpture = "kelifulan_idol",
+		message_persist = "ins_229",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_229",
+		sculpture = "kelifulan_idol",
 		id = 229,
 		group_id = 229,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10417,16 +10417,16 @@ end)()
 	pg.base.activity_ins_template[230] = {
 		ship_group = 40703,
 		name = "FlugzeugträgerB ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210610_shitelasai_9cawaGSvtiNnlF0f.png",
 		title = "",
-		sculpture = "shitelasai",
+		message_persist = "ins_230",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_230",
+		sculpture = "shitelasai",
 		id = 230,
 		group_id = 230,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10459,16 +10459,16 @@ end)()
 	pg.base.activity_ins_template[231] = {
 		ship_group = 10214,
 		name = "Cleve-FC.1",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210610_mengbiliai_ga7139CsouyGOGdH.png",
 		title = "",
-		sculpture = "mengbiliai",
+		message_persist = "ins_231",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_231",
+		sculpture = "mengbiliai",
 		id = 231,
 		group_id = 231,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10502,16 +10502,16 @@ end)()
 	pg.base.activity_ins_template[232] = {
 		ship_group = 20224,
 		name = "White Princess",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210610_heitaizi_GB1QJeOawFz5g22D.png",
 		title = "",
-		sculpture = "heitaizi",
+		message_persist = "ins_232",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_232",
+		sculpture = "heitaizi",
 		id = 232,
 		group_id = 232,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10544,16 +10544,16 @@ end)()
 	pg.base.activity_ins_template[233] = {
 		ship_group = 20703,
 		name = "Illustrious",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210610_guanghuixiYbeoObtbX39LCD.png",
 		title = "",
-		sculpture = "guanghui",
+		message_persist = "ins_233",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_233",
+		sculpture = "guanghui",
 		id = 233,
 		group_id = 233,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10586,16 +10586,16 @@ end)()
 	pg.base.activity_ins_template[234] = {
 		ship_group = 49902,
 		name = "SymphonicStigma",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210610_feiteliedadi_SVN5tZnRa6Bz7xka.png",
 		title = "",
-		sculpture = "feiteliedadi",
+		message_persist = "ins_234",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_234",
+		sculpture = "feiteliedadi",
 		id = 234,
 		group_id = 234,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10628,16 +10628,16 @@ end)()
 	pg.base.activity_ins_template[235] = {
 		ship_group = 1070004,
 		name = "Azusa_Miura",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210722_sanpuy3W8Mq2PhRuj5IY1.png",
 		title = "",
-		sculpture = "zi",
+		message_persist = "ins_235",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_235",
+		sculpture = "zi",
 		id = 235,
 		group_id = 235,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10670,16 +10670,16 @@ end)()
 	pg.base.activity_ins_template[236] = {
 		ship_group = 1070001,
 		name = "Haruka_Amami",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210722_chunxiangpWGt966m6ErbFh4u.png",
 		title = "",
-		sculpture = "chunxiang",
+		message_persist = "ins_236",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_236",
+		sculpture = "chunxiang",
 		id = 236,
 		group_id = 236,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10713,16 +10713,16 @@ end)()
 	pg.base.activity_ins_template[237] = {
 		ship_group = 1070002,
 		name = "Chihaya_Kisaragi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210722_qianzaoverkEsx3AOvtwHCi.png",
 		title = "",
-		sculpture = "qianzao",
+		message_persist = "ins_237",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_237",
+		sculpture = "qianzao",
 		id = 237,
 		group_id = 237,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10757,16 +10757,16 @@ end)()
 	pg.base.activity_ins_template[238] = {
 		ship_group = 1070003,
 		name = "Iori_Minase",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210722_yizhi5vaM9sqB9DjHu8TE.png",
 		title = "",
-		sculpture = "yizhi",
+		message_persist = "ins_238",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_238",
+		sculpture = "yizhi",
 		id = 238,
 		group_id = 238,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10799,16 +10799,16 @@ end)()
 	pg.base.activity_ins_template[239] = {
 		ship_group = 1070005,
 		name = "Ritsuko_Akizuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210722_lvziJEAUq1fdiLzBb8my.png",
 		title = "",
-		sculpture = "lvzi",
+		message_persist = "ins_239",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_239",
+		sculpture = "lvzi",
 		id = 239,
 		group_id = 239,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10842,16 +10842,16 @@ end)()
 	pg.base.activity_ins_template[240] = {
 		ship_group = 1070006,
 		name = "Ami_Futami",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210722_yameih1ZjPBGgZ9CCL8yZ.png",
 		title = "",
-		sculpture = "yamei",
+		message_persist = "ins_240",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_240",
+		sculpture = "yamei",
 		id = 240,
 		group_id = 240,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10884,16 +10884,16 @@ end)()
 	pg.base.activity_ins_template[241] = {
 		ship_group = 1070007,
 		name = "Mami_Futami",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210722_zhenmeiUAFlYc2l5rzpNqOs.png",
 		title = "",
-		sculpture = "zhenmei",
+		message_persist = "ins_241",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_241",
+		sculpture = "zhenmei",
 		id = 241,
 		group_id = 241,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10926,16 +10926,16 @@ end)()
 	pg.base.activity_ins_template[242] = {
 		ship_group = 30207,
 		name = "Yura",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210916_youliang_BVBmNW5cBrRqtRxq.png",
 		title = "",
-		sculpture = "youliang",
+		message_persist = "ins_242",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_242",
+		sculpture = "youliang",
 		id = 242,
 		group_id = 242,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -10968,16 +10968,16 @@ end)()
 	pg.base.activity_ins_template[243] = {
 		ship_group = 30129,
 		name = "Hayaizo",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210916_daofeng_FOzKZlwbJrYSpx5A.png",
 		title = "",
-		sculpture = "daofeng",
+		message_persist = "ins_243",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_243",
+		sculpture = "daofeng",
 		id = 243,
 		group_id = 243,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11011,16 +11011,16 @@ end)()
 	pg.base.activity_ins_template[244] = {
 		ship_group = 30712,
 		name = "Misato",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210916_gecheng_TAfo1bKlL5w0VKV0.png",
 		title = "",
-		sculpture = "gecheng",
+		message_persist = "ins_244",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_244",
+		sculpture = "gecheng",
 		id = 244,
 		group_id = 244,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11053,16 +11053,16 @@ end)()
 	pg.base.activity_ins_template[245] = {
 		ship_group = 30306,
 		name = "ChiKUMA",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210916_zhumo_Okj8DYmy9pdjcji7.png",
 		title = "",
-		sculpture = "zhumo",
+		message_persist = "ins_245",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_245",
+		sculpture = "zhumo",
 		id = 245,
 		group_id = 245,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11095,16 +11095,16 @@ end)()
 	pg.base.activity_ins_template[246] = {
 		ship_group = 30147,
 		name = "Umikaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210916_haifeng_dRJRGVUWhzcs6wtv.png",
 		title = "",
-		sculpture = "haifeng",
+		message_persist = "ins_246",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_246",
+		sculpture = "haifeng",
 		id = 246,
 		group_id = 246,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11137,16 +11137,16 @@ end)()
 	pg.base.activity_ins_template[247] = {
 		ship_group = 30148,
 		name = "Yamakaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210916_shanfeng_zxuisAQEQrg9JR3b.png",
 		title = "",
-		sculpture = "shanfeng",
+		message_persist = "ins_247",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_247",
+		sculpture = "shanfeng",
 		id = 247,
 		group_id = 247,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11179,16 +11179,16 @@ end)()
 	pg.base.activity_ins_template[248] = {
 		ship_group = 30114,
 		name = "NikuSuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210923_xili_OpsQPLWLA9IXR7Sj.png",
 		title = "",
-		sculpture = "xili",
+		message_persist = "ins_248",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_248",
+		sculpture = "xili",
 		id = 248,
 		group_id = 248,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11221,16 +11221,16 @@ end)()
 	pg.base.activity_ins_template[249] = {
 		ship_group = 30707,
 		name = "OutrangeTH",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210923_dafeng_x41NrBcZXUEOeO7p.png",
 		title = "",
-		sculpture = "dafeng",
+		message_persist = "ins_249",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_249",
+		sculpture = "dafeng",
 		id = 249,
 		group_id = 249,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11264,16 +11264,16 @@ end)()
 	pg.base.activity_ins_template[250] = {
 		ship_group = 80201,
 		name = "DancerEmile",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210923_aimierbeierting_N2tY7gWwTQImnEbD.png",
 		title = "",
-		sculpture = "aimierbeierding",
+		message_persist = "ins_250",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_250",
+		sculpture = "aimierbeierding",
 		id = 250,
 		group_id = 250,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11306,16 +11306,16 @@ end)()
 	pg.base.activity_ins_template[251] = {
 		ship_group = 30165,
 		name = "Michishio ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210923_manchao_eCIuuzqI1s4WrtFH.png",
 		title = "",
-		sculpture = "manchao",
+		message_persist = "ins_251",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_251",
+		sculpture = "manchao",
 		id = 251,
 		group_id = 251,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11349,16 +11349,16 @@ end)()
 	pg.base.activity_ins_template[252] = {
 		ship_group = 20112,
 		name = "Fortune",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210923_mingyunnvshen_k0QcJXyqjtVgPV4n.png",
 		title = "",
-		sculpture = "mingyunnvshen",
+		message_persist = "ins_252",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_252",
+		sculpture = "mingyunnvshen",
 		id = 252,
 		group_id = 252,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11391,16 +11391,16 @@ end)()
 	pg.base.activity_ins_template[253] = {
 		ship_group = 90111,
 		name = "VivaLaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210923_tgBhxPDjfSAqGDna.png",
 		title = "",
-		sculpture = "edu",
+		message_persist = "ins_253",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_253",
+		sculpture = "edu",
 		id = 253,
 		group_id = 253,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11433,16 +11433,16 @@ end)()
 	pg.base.activity_ins_template[254] = {
 		ship_group = 10519,
 		name = "2700P.Justice",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210930_masazhusaiGK84aUGv2tYOXCpU.png",
 		title = "",
-		sculpture = "masazhusai",
+		message_persist = "ins_254",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_254",
+		sculpture = "masazhusai",
 		id = 254,
 		group_id = 254,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11476,16 +11476,16 @@ end)()
 	pg.base.activity_ins_template[255] = {
 		ship_group = 10306,
 		name = "INDI_LOVE",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210930_botelanKa0Dfpoi27ueDbLT.png",
 		title = "",
-		sculpture = "botelan",
+		message_persist = "ins_255",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_255",
+		sculpture = "botelan",
 		id = 255,
 		group_id = 255,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11518,16 +11518,16 @@ end)()
 	pg.base.activity_ins_template[256] = {
 		ship_group = 40205,
 		name = "Nürnberg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/210930_niulunbaoDT7STeq6F6L9SQjP.png",
 		title = "",
-		sculpture = "niulunbao",
+		message_persist = "ins_256",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_256",
+		sculpture = "niulunbao",
 		id = 256,
 		group_id = 256,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11560,16 +11560,16 @@ end)()
 	pg.base.activity_ins_template[257] = {
 		ship_group = 1080001,
 		name = "Rikka",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211125_baoduoliuhuaTI1xQEyE220dUbXS.png",
 		title = "",
-		sculpture = "baoduoliuhua",
+		message_persist = "ins_257",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_257",
+		sculpture = "baoduoliuhua",
 		id = 257,
 		group_id = 257,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11602,16 +11602,16 @@ end)()
 	pg.base.activity_ins_template[258] = {
 		ship_group = 1080002,
 		name = "Akane",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211125_xintiaoqianwblXNQ2wLFqX4Mn3.png",
 		title = "",
-		sculpture = "qian",
+		message_persist = "ins_258",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_258",
+		sculpture = "qian",
 		id = 258,
 		group_id = 258,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11644,16 +11644,16 @@ end)()
 	pg.base.activity_ins_template[259] = {
 		ship_group = 1080004,
 		name = "Namiko",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211125_naimeiziAkAk9WmNvRobIHeg.png",
 		title = "",
-		sculpture = "naimeizi",
+		message_persist = "ins_259",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_259",
+		sculpture = "naimeizi",
 		id = 259,
 		group_id = 259,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11687,16 +11687,16 @@ end)()
 	pg.base.activity_ins_template[260] = {
 		ship_group = 1080003,
 		name = "Hass",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211125_lianWb6INCJdz7lQyTQ3.png",
 		title = "",
-		sculpture = "lian",
+		message_persist = "ins_260",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_260",
+		sculpture = "lian",
 		id = 260,
 		group_id = 260,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11730,16 +11730,16 @@ end)()
 	pg.base.activity_ins_template[261] = {
 		ship_group = 1080005,
 		name = "Yume",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211125_nanmengyaUawy1O71UGDPGOzk.png",
 		title = "",
-		sculpture = "mengya",
+		message_persist = "ins_261",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_261",
+		sculpture = "mengya",
 		id = 261,
 		group_id = 261,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11772,16 +11772,16 @@ end)()
 	pg.base.activity_ins_template[262] = {
 		ship_group = 1080006,
 		name = "Chise",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211125_feiniaochuanqianlaiardoMXen9ZTLhCTk.png",
 		title = "",
-		sculpture = "qianlai",
+		message_persist = "ins_262",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_262",
+		sculpture = "qianlai",
 		id = 262,
 		group_id = 262,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11814,16 +11814,16 @@ end)()
 	pg.base.activity_ins_template[263] = {
 		ship_group = 1080007,
 		name = "Mujina",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211125_heXAFYoUEnjPCkAi2z.png",
 		title = "",
-		sculpture = "he",
+		message_persist = "ins_263",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_263",
+		sculpture = "he",
 		id = 263,
 		group_id = 263,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11856,16 +11856,16 @@ end)()
 	pg.base.activity_ins_template[264] = {
 		ship_group = 40503,
 		name = "U.V.Hutten",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_hutengYMEhwBC6O4Suu9Yq.png",
 		title = "",
-		sculpture = "wuerlixi_2",
+		message_persist = "ins_264",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_264",
+		sculpture = "wuerlixi_2",
 		id = 264,
 		group_id = 264,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11899,16 +11899,16 @@ end)()
 	pg.base.activity_ins_template[265] = {
 		ship_group = 40310,
 		name = "PrinzAdalbert",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_adaerboteTiFIEwBtnoT5DWZ9.png",
 		title = "",
-		sculpture = "adaerbote",
+		message_persist = "ins_265",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_265",
+		sculpture = "adaerbote",
 		id = 265,
 		group_id = 265,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11941,16 +11941,16 @@ end)()
 	pg.base.activity_ins_template[266] = {
 		ship_group = 40206,
 		name = "Magdeburg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_magedebao9emgbHhOKx6sGefr.png",
 		title = "",
-		sculpture = "magedebao",
+		message_persist = "ins_266",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_266",
+		sculpture = "magedebao",
 		id = 266,
 		group_id = 266,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2021,
@@ -11984,16 +11984,16 @@ end)()
 	pg.base.activity_ins_template[267] = {
 		ship_group = 40602,
 		name = "Elbe",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_yibeivAxL78ZurC8x9YTQ.png",
 		title = "",
-		sculpture = "yibei",
+		message_persist = "ins_267",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_267",
+		sculpture = "yibei",
 		id = 267,
 		group_id = 267,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12026,16 +12026,16 @@ end)()
 	pg.base.activity_ins_template[268] = {
 		ship_group = 40812,
 		name = "U.B.1206",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_u12061cnHX5aKEOBd4Xkw.png",
 		title = "",
-		sculpture = "U1206",
+		message_persist = "ins_268",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_268",
+		sculpture = "U1206",
 		id = 268,
 		group_id = 268,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12069,16 +12069,16 @@ end)()
 	pg.base.activity_ins_template[269] = {
 		ship_group = 39905,
 		name = "Hakuryū",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_bailong6FJq4iKyGFyHLCio.png",
 		title = "",
-		sculpture = "bailong_2",
+		message_persist = "ins_269",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_269",
+		sculpture = "bailong_2",
 		id = 269,
 		group_id = 269,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12111,16 +12111,16 @@ end)()
 	pg.base.activity_ins_template[270] = {
 		ship_group = 20229,
 		name = "Penelope",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_peineiluopoQZSWC87dicXR2J9B.png",
 		title = "",
-		sculpture = "peineiluopo_3",
+		message_persist = "ins_270",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_270",
+		sculpture = "peineiluopo_3",
 		id = 270,
 		group_id = 270,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12153,16 +12153,16 @@ end)()
 	pg.base.activity_ins_template[271] = {
 		ship_group = 10802,
 		name = "G_Albacore",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_daqinghuayu1cnHX5aKEOBd4Xkw.png",
 		title = "",
-		sculpture = "daqinghuayu_3",
+		message_persist = "ins_271",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_271",
+		sculpture = "daqinghuayu_3",
 		id = 271,
 		group_id = 271,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12196,16 +12196,16 @@ end)()
 	pg.base.activity_ins_template[272] = {
 		ship_group = 20133,
 		name = "Icarus_Wing",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_yikaluositAaH3oK9KIt7NREk.png",
 		title = "",
-		sculpture = "yikaluosi_4",
+		message_persist = "ins_272",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_272",
+		sculpture = "yikaluosi_4",
 		id = 272,
 		group_id = 272,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12239,16 +12239,16 @@ end)()
 	pg.base.activity_ins_template[273] = {
 		ship_group = 30314,
 		name = "ToriUmi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/211229_niaohai6H2U3ult6BOOAe14.png",
 		title = "",
-		sculpture = "niaohai_2",
+		message_persist = "ins_273",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_273",
+		sculpture = "niaohai_2",
 		id = 273,
 		group_id = 273,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12281,16 +12281,16 @@ end)()
 	pg.base.activity_ins_template[274] = {
 		ship_group = 50601,
 		name = "ChenHai",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_zhenhaiYmKIdbJcUzYw0m6P.png",
 		title = "",
-		sculpture = "zhenhai",
+		message_persist = "ins_274",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_274",
+		sculpture = "zhenhai",
 		id = 274,
 		group_id = 274,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12324,16 +12324,16 @@ end)()
 	pg.base.activity_ins_template[275] = {
 		ship_group = 10149,
 		name = "Bristol",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_bulisituoerimBN9xBV5Pnay1M9.png",
 		title = "",
-		sculpture = "bulisituoer",
+		message_persist = "ins_275",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_275",
+		sculpture = "bulisituoer",
 		id = 275,
 		group_id = 275,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12367,16 +12367,16 @@ end)()
 	pg.base.activity_ins_template[276] = {
 		ship_group = 20230,
 		name = "Charybdis",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_kalvbudisi2WGP3TpaFllAMSRX.png",
 		title = "",
-		sculpture = "kalvbudisi_2",
+		message_persist = "ins_276",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_276",
+		sculpture = "kalvbudisi_2",
 		id = 276,
 		group_id = 276,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12410,16 +12410,16 @@ end)()
 	pg.base.activity_ins_template[277] = {
 		ship_group = 30163,
 		name = "Asashio",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_zhaochaoYTEPqwKFXvnos1tS.png",
 		title = "",
-		sculpture = "zhaochao_5",
+		message_persist = "ins_277",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_277",
+		sculpture = "zhaochao_5",
 		id = 277,
 		group_id = 277,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12453,16 +12453,16 @@ end)()
 	pg.base.activity_ins_template[278] = {
 		ship_group = 50207,
 		name = "HaiTien",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_haitian1AFG3FrT3BUVGK5L.png",
 		title = "",
-		sculpture = "haitian_2",
+		message_persist = "ins_278",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_278",
+		sculpture = "haitian_2",
 		id = 278,
 		group_id = 278,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12496,16 +12496,16 @@ end)()
 	pg.base.activity_ins_template[279] = {
 		ship_group = 30182,
 		name = "FlowerMoon",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_huayuein7AjpOePQVnASUo.png",
 		title = "",
-		sculpture = "huayue_4",
+		message_persist = "ins_279",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_279",
+		sculpture = "huayue_4",
 		id = 279,
 		group_id = 279,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12538,16 +12538,16 @@ end)()
 	pg.base.activity_ins_template[280] = {
 		ship_group = 20227,
 		name = "Hermione",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_hemin5zebZXmfb1WQU4Rs.png",
 		title = "",
-		sculpture = "hemin_5",
+		message_persist = "ins_280",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_280",
+		sculpture = "hemin_5",
 		id = 280,
 		group_id = 280,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12580,16 +12580,16 @@ end)()
 	pg.base.activity_ins_template[281] = {
 		ship_group = 30105,
 		name = "AYANAMIN",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_lingboPC9wlt8KSuYYmIY7.png",
 		title = "",
-		sculpture = "lingbo_13",
+		message_persist = "ins_281",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_281",
+		sculpture = "lingbo_13",
 		id = 281,
 		group_id = 281,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12622,16 +12622,16 @@ end)()
 	pg.base.activity_ins_template[282] = {
 		ship_group = 10503,
 		name = "Pennsylvania",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_binxifaniya6u0e3Eiwn8zB9eGe.png",
 		title = "",
-		sculpture = "binxifaniya_2",
+		message_persist = "ins_282",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_282",
+		sculpture = "binxifaniya_2",
 		id = 282,
 		group_id = 282,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12665,16 +12665,16 @@ end)()
 	pg.base.activity_ins_template[283] = {
 		ship_group = 50208,
 		name = "HaiChi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220127_haiqiRjYVrN4aSaCJe6AF.png",
 		title = "",
-		sculpture = "haiqi_2",
+		message_persist = "ins_283",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_283",
+		sculpture = "haiqi_2",
 		id = 283,
 		group_id = 283,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12708,16 +12708,16 @@ end)()
 	pg.base.activity_ins_template[284] = {
 		ship_group = 71801,
 		name = "Кронштадт",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220224_kalangshitadeg3lfJ9QJBl3m2lB3.png",
 		title = "",
-		sculpture = "kalangshitade",
+		message_persist = "ins_284",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_284",
+		sculpture = "kalangshitade",
 		id = 284,
 		group_id = 284,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12750,16 +12750,16 @@ end)()
 	pg.base.activity_ins_template[285] = {
 		ship_group = 70110,
 		name = "Киев",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220224_jifukpTokAk86T53L8AK.png",
 		title = "",
-		sculpture = "jifu",
+		message_persist = "ins_285",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_285",
+		sculpture = "jifu",
 		id = 285,
 		group_id = 285,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12792,16 +12792,16 @@ end)()
 	pg.base.activity_ins_template[286] = {
 		ship_group = 70701,
 		name = "Волга",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220224_fuerjiayY9VzZ3PajyYG0rP.png",
 		title = "",
-		sculpture = "fuerjia",
+		message_persist = "ins_286",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_286",
+		sculpture = "fuerjia",
 		id = 286,
 		group_id = 286,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12834,16 +12834,16 @@ end)()
 	pg.base.activity_ins_template[287] = {
 		ship_group = 70109,
 		name = "Сообразительный",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220224_lingminsN2RccCbYvI1w9rl.png",
 		title = "",
-		sculpture = "lingmin",
+		message_persist = "ins_287",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_287",
+		sculpture = "lingmin",
 		id = 287,
 		group_id = 287,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12877,16 +12877,16 @@ end)()
 	pg.base.activity_ins_template[288] = {
 		ship_group = 70506,
 		name = "Архангельск",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220224_aerhangeersike6NbBXU3Rgn3vvIjc.png",
 		title = "",
-		sculpture = "aerhangeersike",
+		message_persist = "ins_288",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_288",
+		sculpture = "aerhangeersike",
 		id = 288,
 		group_id = 288,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12919,16 +12919,16 @@ end)()
 	pg.base.activity_ins_template[289] = {
 		ship_group = 60107,
 		name = "PompeyTheGreat",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220324_pangpeiWOVkZQO3PyUFqBI8.png",
 		title = "",
-		sculpture = "pangpeimagenuo",
+		message_persist = "ins_289",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_289",
+		sculpture = "pangpeimagenuo",
 		id = 289,
 		group_id = 289,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -12961,16 +12961,16 @@ end)()
 	pg.base.activity_ins_template[290] = {
 		ship_group = 60304,
 		name = "Trieste",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220324_deliyasitekRNjhk1VmlmIsrVK.png",
 		title = "",
-		sculpture = "diliyasite",
+		message_persist = "ins_290",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_290",
+		sculpture = "diliyasite",
 		id = 290,
 		group_id = 290,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13003,16 +13003,16 @@ end)()
 	pg.base.activity_ins_template[291] = {
 		ship_group = 60702,
 		name = "orepmI",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220324_diguo0KRlCDuWfqVhq7no.png",
 		title = "",
-		sculpture = "diguo",
+		message_persist = "ins_291",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_291",
+		sculpture = "diguo",
 		id = 291,
 		group_id = 291,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13045,16 +13045,16 @@ end)()
 	pg.base.activity_ins_template[292] = {
 		ship_group = 30401,
 		name = "BarrowYoko",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220324_jingangBI9dzTiIXazHhcHW.png",
 		title = "",
-		sculpture = "jingang_4",
+		message_persist = "ins_292",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_292",
+		sculpture = "jingang_4",
 		id = 292,
 		group_id = 292,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13088,16 +13088,16 @@ end)()
 	pg.base.activity_ins_template[293] = {
 		ship_group = 30164,
 		name = "Ooshio",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220324_dachaoFJZSx7NdXQHHXpEK.png",
 		title = "",
-		sculpture = "dachao_5",
+		message_persist = "ins_293",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_293",
+		sculpture = "dachao_5",
 		id = 293,
 		group_id = 293,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13131,16 +13131,16 @@ end)()
 	pg.base.activity_ins_template[294] = {
 		ship_group = 10806,
 		name = "CharmArcher",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220324_sheshuiyuq7geG9rgpbQsDVOO.png",
 		title = "",
-		sculpture = "sheshuiyu_2",
+		message_persist = "ins_294",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_294",
+		sculpture = "sheshuiyu_2",
 		id = 294,
 		group_id = 294,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13173,16 +13173,16 @@ end)()
 	pg.base.activity_ins_template[295] = {
 		ship_group = 40207,
 		name = "Emden ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220428_aimudeng_UOmYzTlqkcx52luR.png",
 		title = "",
-		sculpture = "aimudeng",
+		message_persist = "ins_295",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_295",
+		sculpture = "aimudeng",
 		id = 295,
 		group_id = 295,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13216,16 +13216,16 @@ end)()
 	pg.base.activity_ins_template[296] = {
 		ship_group = 40404,
 		name = "Lützow ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220428_lvzuofu_Wx3vpMwpTWU5E0bw.png",
 		title = "",
-		sculpture = "lvzuofu",
+		message_persist = "ins_296",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_296",
+		sculpture = "lvzuofu",
 		id = 296,
 		group_id = 296,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13258,16 +13258,16 @@ end)()
 	pg.base.activity_ins_template[297] = {
 		ship_group = 40208,
 		name = "Elbing ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220428_aierbin_o7MjHaDCob1sxVZG.png",
 		title = "",
-		sculpture = "aierbin",
+		message_persist = "ins_297",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_297",
+		sculpture = "aierbin",
 		id = 297,
 		group_id = 297,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13301,16 +13301,16 @@ end)()
 	pg.base.activity_ins_template[298] = {
 		ship_group = 40311,
 		name = "Yorck ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220428_yueke_MmI5W4iHqehuYlMt.png",
 		title = "",
-		sculpture = "yueke_ger",
+		message_persist = "ins_298",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_298",
+		sculpture = "yueke_ger",
 		id = 298,
 		group_id = 298,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13343,16 +13343,16 @@ end)()
 	pg.base.activity_ins_template[299] = {
 		ship_group = 40504,
 		name = "Thüringen ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220428_tulingen_6zCbg67Xr364DM7v.png",
 		title = "",
-		sculpture = "tulingen",
+		message_persist = "ins_299",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_299",
+		sculpture = "tulingen",
 		id = 299,
 		group_id = 299,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13386,16 +13386,16 @@ end)()
 	pg.base.activity_ins_template[300] = {
 		ship_group = 40403,
 		name = "Seydlitz ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220428_saidelici_xiBDMg7j1Y7jhalG.png",
 		title = "",
-		sculpture = "saidelici",
+		message_persist = "ins_300",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_300",
+		sculpture = "saidelici",
 		id = 300,
 		group_id = 300,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13431,16 +13431,16 @@ end)()
 	pg.base.activity_ins_template[301] = {
 		ship_group = 20513,
 		name = "Vanguard",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220526_qianwei_PVrZXXIrPzGOrsED.png",
 		title = "",
-		sculpture = "qianwei",
+		message_persist = "ins_301",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_301",
+		sculpture = "qianwei",
 		id = 301,
 		group_id = 301,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13473,16 +13473,16 @@ end)()
 	pg.base.activity_ins_template[302] = {
 		ship_group = 20712,
 		name = "Indomitable",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220526_bunao_vJxNMFrr2m0AqWSU.png",
 		title = "",
-		sculpture = "bunao",
+		message_persist = "ins_302",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_302",
+		sculpture = "bunao",
 		id = 302,
 		group_id = 302,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13516,16 +13516,16 @@ end)()
 	pg.base.activity_ins_template[303] = {
 		ship_group = 20134,
 		name = "Jervis",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220526_jiaweisi_yeWNRXChGejET6kw.png",
 		title = "",
-		sculpture = "jiaweisi",
+		message_persist = "ins_303",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_303",
+		sculpture = "jiaweisi",
 		id = 303,
 		group_id = 303,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13559,16 +13559,16 @@ end)()
 	pg.base.activity_ins_template[304] = {
 		ship_group = 20231,
 		name = "Bellona",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220526_sizhannvshen_uFLNT7qz30y0NGzg.png",
 		title = "",
-		sculpture = "sizhannvshen",
+		message_persist = "ins_304",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_304",
+		sculpture = "sizhannvshen",
 		id = 304,
 		group_id = 304,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13602,16 +13602,16 @@ end)()
 	pg.base.activity_ins_template[305] = {
 		ship_group = 20510,
 		name = "Cmdr_Valiant",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220526_fuchou_Uphn6iQBr372YCSj.png",
 		title = "",
-		sculpture = "yingyong",
+		message_persist = "ins_305",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_305",
+		sculpture = "yingyong",
 		id = 305,
 		group_id = 305,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13644,16 +13644,16 @@ end)()
 	pg.base.activity_ins_template[306] = {
 		ship_group = 40303,
 		name = "P.Eugen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220526_ougenqinwang_HpUKXhXHjfm7iq98.png",
 		title = "",
-		sculpture = "ougen_6",
+		message_persist = "ins_306",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_306",
+		sculpture = "ougen_6",
 		id = 306,
 		group_id = 306,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13686,16 +13686,16 @@ end)()
 	pg.base.activity_ins_template[307] = {
 		ship_group = 49905,
 		name = "Aegir",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220526_aijier_ClW4UXJjTpv8Tqoq.png",
 		title = "",
-		sculpture = "aijier_2",
+		message_persist = "ins_307",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_307",
+		sculpture = "aijier_2",
 		id = 307,
 		group_id = 307,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13728,16 +13728,16 @@ end)()
 	pg.base.activity_ins_template[308] = {
 		ship_group = 20509,
 		name = "Howe_Cookies",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220601_hao_laxaBGRGvrK6WncL.png",
 		title = "",
-		sculpture = "hao_5",
+		message_persist = "ins_308",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_308",
+		sculpture = "hao_5",
 		id = 308,
 		group_id = 308,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13771,16 +13771,16 @@ end)()
 	pg.base.activity_ins_template[309] = {
 		ship_group = 70102,
 		name = "Grozny",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220601_weiyan_oQRjViEBhHY14Jiy.png",
 		title = "",
-		sculpture = "weiyan_5",
+		message_persist = "ins_309",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_309",
+		sculpture = "weiyan_5",
 		id = 309,
 		group_id = 309,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13813,16 +13813,16 @@ end)()
 	pg.base.activity_ins_template[310] = {
 		ship_group = 30608,
 		name = "Chitose",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220601_qiansui_0DrcUNsjnC7m0aLR.png",
 		title = "",
-		sculpture = "qiansui_3",
+		message_persist = "ins_310",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_310",
+		sculpture = "qiansui_3",
 		id = 310,
 		group_id = 310,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13855,16 +13855,16 @@ end)()
 	pg.base.activity_ins_template[311] = {
 		ship_group = 40502,
 		name = "Tirpitz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220601_tierbici_rNXNzoRUwEZRohUl.png",
 		title = "",
-		sculpture = "tierbici_5",
+		message_persist = "ins_311",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_311",
+		sculpture = "tierbici_5",
 		id = 311,
 		group_id = 311,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13897,16 +13897,16 @@ end)()
 	pg.base.activity_ins_template[312] = {
 		ship_group = 49901,
 		name = "RoonDESU",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220601_luoen_DTRGKgWXFEYRzhsr.png",
 		title = "",
-		sculpture = "luoen_4",
+		message_persist = "ins_312",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_312",
+		sculpture = "luoen_4",
 		id = 312,
 		group_id = 312,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13939,16 +13939,16 @@ end)()
 	pg.base.activity_ins_template[313] = {
 		ship_group = 10229,
 		name = "USSBOISE",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220601_boyixi_NS1DFMopPloHZgr2.png",
 		title = "",
-		sculpture = "boyixi_4",
+		message_persist = "ins_313",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_313",
+		sculpture = "boyixi_4",
 		id = 313,
 		group_id = 313,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -13982,16 +13982,16 @@ end)()
 	pg.base.activity_ins_template[314] = {
 		ship_group = 90101,
 		name = "LeMars ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220601_lemaer_tb1oJoiPvPgXAnpQ.png",
 		title = "",
-		sculpture = "lemaer_4",
+		message_persist = "ins_314",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_314",
+		sculpture = "lemaer_4",
 		id = 314,
 		group_id = 314,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14024,16 +14024,16 @@ end)()
 	pg.base.activity_ins_template[315] = {
 		ship_group = 30129,
 		name = "Hayaizo",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220630_daofeng_mRZpZJNicaPTy9QA.png",
 		title = "",
-		sculpture = "daofeng_5",
+		message_persist = "ins_315",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_315",
+		sculpture = "daofeng_5",
 		id = 315,
 		group_id = 315,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14067,16 +14067,16 @@ end)()
 	pg.base.activity_ins_template[316] = {
 		ship_group = 90113,
 		name = "L'Indomptable",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220630_buqu_70XwMsdyP1nYOsbe.png",
 		title = "",
-		sculpture = "buqu_2",
+		message_persist = "ins_316",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_316",
+		sculpture = "buqu_2",
 		id = 316,
 		group_id = 316,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14110,16 +14110,16 @@ end)()
 	pg.base.activity_ins_template[317] = {
 		ship_group = 90701,
 		name = "Joffre",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220630_xiafei_fulNfHQA6d7WdXOc.png",
 		title = "",
-		sculpture = "xiafei_2",
+		message_persist = "ins_317",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_317",
+		sculpture = "xiafei_2",
 		id = 317,
 		group_id = 317,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14152,16 +14152,16 @@ end)()
 	pg.base.activity_ins_template[318] = {
 		ship_group = 30213,
 		name = "Jintuu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220630_shentong_5Gfvwq6fzIzE7PGd.png",
 		title = "",
-		sculpture = "shentong_4",
+		message_persist = "ins_318",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_318",
+		sculpture = "shentong_4",
 		id = 318,
 		group_id = 318,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14195,16 +14195,16 @@ end)()
 	pg.base.activity_ins_template[319] = {
 		ship_group = 10225,
 		name = "Biloxi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220630_biluokexi_NcLlu2Cez6EjYRh12.png",
 		title = "",
-		sculpture = "biluokexi_6",
+		message_persist = "ins_319",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_319",
+		sculpture = "biluokexi_6",
 		id = 319,
 		group_id = 319,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14237,16 +14237,16 @@ end)()
 	pg.base.activity_ins_template[320] = {
 		ship_group = 20232,
 		name = "RoyalMaid.E",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220630_jinqu_0Y4TuarlFjuY3AzD.png",
 		title = "",
-		sculpture = "jinqu",
+		message_persist = "ins_320",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_320",
+		sculpture = "jinqu",
 		id = 320,
 		group_id = 320,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14280,16 +14280,16 @@ end)()
 	pg.base.activity_ins_template[321] = {
 		ship_group = 60503,
 		name = "Roma ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220728_luoma_Eprqvtv2gtUj1eFR.png",
 		title = "",
-		sculpture = "luoma",
+		message_persist = "ins_321",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_321",
+		sculpture = "luoma",
 		id = 321,
 		group_id = 321,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14323,16 +14323,16 @@ end)()
 	pg.base.activity_ins_template[322] = {
 		ship_group = 60802,
 		name = "DaVinci ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220728_dafenqi_meKLcVyTz0coaKbu.png",
 		title = "",
-		sculpture = "dafenqi",
+		message_persist = "ins_322",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_322",
+		sculpture = "dafenqi",
 		id = 322,
 		group_id = 322,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14366,16 +14366,16 @@ end)()
 	pg.base.activity_ins_template[323] = {
 		ship_group = 60202,
 		name = "Giuseppe ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220728_jialibodi_tuti3Io5pVhVr3h3.png",
 		title = "",
-		sculpture = "zhusaipei",
+		message_persist = "ins_323",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_323",
+		sculpture = "zhusaipei",
 		id = 323,
 		group_id = 323,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14408,16 +14408,16 @@ end)()
 	pg.base.activity_ins_template[324] = {
 		ship_group = 60109,
 		name = "Emanuele ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220728_peisagenuo_R2aM1hMS33r7s7T1.png",
 		title = "",
-		sculpture = "aimannuaier",
+		message_persist = "ins_324",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_324",
+		sculpture = "aimannuaier",
 		id = 324,
 		group_id = 324,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14450,16 +14450,16 @@ end)()
 	pg.base.activity_ins_template[325] = {
 		ship_group = 60108,
 		name = "Alfredo ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220728_aerfuleiduo_CoddwHWvhkMo91sY.png",
 		title = "",
-		sculpture = "aerfuleiduo",
+		message_persist = "ins_325",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_325",
+		sculpture = "aerfuleiduo",
 		id = 325,
 		group_id = 325,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14493,16 +14493,16 @@ end)()
 	pg.base.activity_ins_template[326] = {
 		ship_group = 60305,
 		name = "Bolzano ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20220728_boerzhanuo_fCRUCUPJ9pdn2WzY.png",
 		title = "",
-		sculpture = "boerzhanuo",
+		message_persist = "ins_326",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_326",
+		sculpture = "boerzhanuo",
 		id = 326,
 		group_id = 326,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14535,16 +14535,16 @@ end)()
 	pg.base.activity_ins_template[327] = {
 		ship_group = 30510,
 		name = "Musashi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220915_wuzang_F20ck5K4OJXg53Fp.png",
 		title = "",
-		sculpture = "wuzang",
+		message_persist = "ins_327",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_327",
+		sculpture = "wuzang",
 		id = 327,
 		group_id = 327,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14578,16 +14578,16 @@ end)()
 	pg.base.activity_ins_template[328] = {
 		ship_group = 30223,
 		name = "Sakawa ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220915_jiuxiong_2ayj0Us0mqtSnstM.png",
 		title = "",
-		sculpture = "jiuyun",
+		message_persist = "ins_328",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_328",
+		sculpture = "jiuyun",
 		id = 328,
 		group_id = 328,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14621,16 +14621,16 @@ end)()
 	pg.base.activity_ins_template[329] = {
 		ship_group = 30187,
 		name = "Wakatsuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220915_ruoyue_S1EKMDca8wzP118U.png",
 		title = "",
-		sculpture = "ruoyue",
+		message_persist = "ins_329",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_329",
+		sculpture = "ruoyue",
 		id = 329,
 		group_id = 329,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14664,16 +14664,16 @@ end)()
 	pg.base.activity_ins_template[330] = {
 		ship_group = 30104,
 		name = "Miyuki ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220915_shenxue_M1XTvlaOa5Qwzzsh.png",
 		title = "",
-		sculpture = "shenxue",
+		message_persist = "ins_330",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_330",
+		sculpture = "shenxue",
 		id = 330,
 		group_id = 330,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14706,16 +14706,16 @@ end)()
 	pg.base.activity_ins_template[331] = {
 		ship_group = 30310,
 		name = "Haguro ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220915_yuhei_Dc9OuNPMM3Qsl6h2.png",
 		title = "",
-		sculpture = "yuhei",
+		message_persist = "ins_331",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_331",
+		sculpture = "yuhei",
 		id = 331,
 		group_id = 331,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14748,16 +14748,16 @@ end)()
 	pg.base.activity_ins_template[332] = {
 		ship_group = 50601,
 		name = "ChenHai",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220922_zhenhai_KvGOYt6A6JZwB3Hp.png",
 		title = "",
-		sculpture = "zhenhai",
+		message_persist = "ins_332",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_332",
+		sculpture = "zhenhai",
 		id = 332,
 		group_id = 332,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14791,16 +14791,16 @@ end)()
 	pg.base.activity_ins_template[333] = {
 		ship_group = 80108,
 		name = "Brézé",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220922_buleize_YL7hBjs1VO4XHRGe.png",
 		title = "",
-		sculpture = "Mayebuleize_2",
+		message_persist = "ins_333",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_333",
+		sculpture = "Mayebuleize_2",
 		id = 333,
 		group_id = 333,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14833,16 +14833,16 @@ end)()
 	pg.base.activity_ins_template[334] = {
 		ship_group = 10501,
 		name = "Nevada",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220922_neihuada_b6UksOIOhZWQHSSn.png",
 		title = "",
-		sculpture = "neihuada",
+		message_persist = "ins_334",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_334",
+		sculpture = "neihuada",
 		id = 334,
 		group_id = 334,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14876,16 +14876,16 @@ end)()
 	pg.base.activity_ins_template[335] = {
 		ship_group = 30505,
 		name = "SakuraCombinedFleet",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220922_changmen_7715sgkh5zeukO8Z.png",
 		title = "",
-		sculpture = "changmen",
+		message_persist = "ins_335",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_335",
+		sculpture = "changmen",
 		id = 335,
 		group_id = 335,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14918,16 +14918,16 @@ end)()
 	pg.base.activity_ins_template[336] = {
 		ship_group = 29901,
 		name = "Neptune",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220922_haiwangxing_echaPeDxqKO4id8E.png",
 		title = "",
-		sculpture = "haiwangxing",
+		message_persist = "ins_336",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_336",
+		sculpture = "haiwangxing",
 		id = 336,
 		group_id = 336,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -14960,16 +14960,16 @@ end)()
 	pg.base.activity_ins_template[337] = {
 		ship_group = 10207,
 		name = "Juneau",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/220922_zhunuo_VsCxAHnkFpZnQmSj.png",
 		title = "",
-		sculpture = "Zhunuo_2",
+		message_persist = "ins_337",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_337",
+		sculpture = "Zhunuo_2",
 		id = 337,
 		group_id = 337,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15002,16 +15002,16 @@ end)()
 	pg.base.activity_ins_template[338] = {
 		ship_group = 20135,
 		name = "Janus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221027_yanusi_Z2wQWVJxppr797YU.png",
 		title = "",
-		sculpture = "Yanusi_3",
+		message_persist = "ins_338",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_338",
+		sculpture = "Yanusi_3",
 		id = 338,
 		group_id = 338,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15045,16 +15045,16 @@ end)()
 	pg.base.activity_ins_template[339] = {
 		ship_group = 20607,
 		name = "Albion",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221027_aerbien_BXeJmWr8GWwRVpfC.png",
 		title = "",
-		sculpture = "Aerbien_2",
+		message_persist = "ins_339",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_339",
+		sculpture = "Aerbien_2",
 		id = 339,
 		group_id = 339,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15087,16 +15087,16 @@ end)()
 	pg.base.activity_ins_template[340] = {
 		ship_group = 20209,
 		name = "Manchester",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221027_manchesite_G8jyDYz6Rk7WEyMS.png",
 		title = "",
-		sculpture = "manchesite_3",
+		message_persist = "ins_340",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_340",
+		sculpture = "manchesite_3",
 		id = 340,
 		group_id = 340,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15129,16 +15129,16 @@ end)()
 	pg.base.activity_ins_template[341] = {
 		ship_group = 10502,
 		name = "Oklahoma",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221027_ekelahema_sm7Xw4BX8SqeySfW.png",
 		title = "",
-		sculpture = "Ekelahema_2",
+		message_persist = "ins_341",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_341",
+		sculpture = "Ekelahema_2",
 		id = 341,
 		group_id = 341,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15172,16 +15172,16 @@ end)()
 	pg.base.activity_ins_template[342] = {
 		ship_group = 1090001,
 		name = "Reisalin Stout",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221124_laisha_F5XHKED3jtWDTQsu.png",
 		title = "",
-		sculpture = "laisha",
+		message_persist = "ins_342",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_342",
+		sculpture = "laisha",
 		id = 342,
 		group_id = 342,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15215,16 +15215,16 @@ end)()
 	pg.base.activity_ins_template[343] = {
 		ship_group = 1090002,
 		name = "Klaudia Valentz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221124_keluodiya_JP_JffZQFP6CDkG6CyX.png",
 		title = "",
-		sculpture = "keluodiya",
+		message_persist = "ins_343",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_343",
+		sculpture = "keluodiya",
 		id = 343,
 		group_id = 343,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15258,16 +15258,16 @@ end)()
 	pg.base.activity_ins_template[344] = {
 		ship_group = 1090003,
 		name = "Patricia Abelheim",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221124_patelixia_MCC9pUcFt7DDvSkW.png",
 		title = "",
-		sculpture = "patelixia",
+		message_persist = "ins_344",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_344",
+		sculpture = "patelixia",
 		id = 344,
 		group_id = 344,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15300,16 +15300,16 @@ end)()
 	pg.base.activity_ins_template[345] = {
 		ship_group = 1090005,
 		name = "Serri Glaus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221124_saili_3g2TXunLFrHkEYWN.png",
 		title = "",
-		sculpture = "saili",
+		message_persist = "ins_345",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_345",
+		sculpture = "saili",
 		id = 345,
 		group_id = 345,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15342,16 +15342,16 @@ end)()
 	pg.base.activity_ins_template[346] = {
 		ship_group = 1090004,
 		name = "Lila Decyrus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221124_lila_K4xyhkeCXMaaE5ps.png",
 		title = "",
-		sculpture = "lila",
+		message_persist = "ins_346",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_346",
+		sculpture = "lila",
 		id = 346,
 		group_id = 346,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15385,16 +15385,16 @@ end)()
 	pg.base.activity_ins_template[347] = {
 		ship_group = 10707,
 		name = "CarVesGAL6",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221222_dahuangfeng_kkT5Wxyw5mYk2XPr.png",
 		title = "",
-		sculpture = "dahuangfengII",
+		message_persist = "ins_347",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_347",
+		sculpture = "dahuangfengII",
 		id = 347,
 		group_id = 347,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15428,16 +15428,16 @@ end)()
 	pg.base.activity_ins_template[348] = {
 		ship_group = 10705,
 		name = "YorkTown",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221222_yuekecheng_xrfuckN5Wbqe3nnQ.png",
 		title = "",
-		sculpture = "yuekechengII",
+		message_persist = "ins_348",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_348",
+		sculpture = "yuekechengII",
 		id = 348,
 		group_id = 348,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15471,16 +15471,16 @@ end)()
 	pg.base.activity_ins_template[349] = {
 		ship_group = 10125,
 		name = "DD_Hammann",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221222_haman_V8wbZdk44Jb2G2Mh.png",
 		title = "",
-		sculpture = "hamanII",
+		message_persist = "ins_349",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_349",
+		sculpture = "hamanII",
 		id = 349,
 		group_id = 349,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15514,16 +15514,16 @@ end)()
 	pg.base.activity_ins_template[350] = {
 		ship_group = 10303,
 		name = "Northampton",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221222_beianpudun_ZgMrAxXNMS4f2KSU.png",
 		title = "",
-		sculpture = "beianpudunII",
+		message_persist = "ins_350",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_350",
+		sculpture = "beianpudunII",
 		id = 350,
 		group_id = 350,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15556,16 +15556,16 @@ end)()
 	pg.base.activity_ins_template[351] = {
 		ship_group = 10701,
 		name = "Langley",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20221222_lanli_WS4K84ckH5FDxEcU.png",
 		title = "",
-		sculpture = "lanliII",
+		message_persist = "ins_351",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_351",
+		sculpture = "lanliII",
 		id = 351,
 		group_id = 351,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2022,
@@ -15598,16 +15598,16 @@ end)()
 	pg.base.activity_ins_template[352] = {
 		ship_group = 51901,
 		name = "Ting An",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_FMKWV9sMBHuuyHYa_dingan.png",
 		title = "",
-		sculpture = "dingan_2",
+		message_persist = "ins_352",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_352",
+		sculpture = "dingan_2",
 		id = 352,
 		group_id = 352,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15641,16 +15641,16 @@ end)()
 	pg.base.activity_ins_template[353] = {
 		ship_group = 20608,
 		name = "Theseus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_texiusi_WZyajGZxeWvm5szg.png",
 		title = "",
-		sculpture = "texiusi_2",
+		message_persist = "ins_353",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_353",
+		sculpture = "texiusi_2",
 		id = 353,
 		group_id = 353,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15684,16 +15684,16 @@ end)()
 	pg.base.activity_ins_template[354] = {
 		ship_group = 70205,
 		name = "Kuybyshev",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_zJefSSaWLMLMqzNp_gubixuefu.png",
 		title = "",
-		sculpture = "gubixuefu_2",
+		message_persist = "ins_354",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_354",
+		sculpture = "gubixuefu_2",
 		id = 354,
 		group_id = 354,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15726,16 +15726,16 @@ end)()
 	pg.base.activity_ins_template[355] = {
 		ship_group = 50602,
 		name = "Hua Jia",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_AEh6N5CF57uwzBfv_huajia.png",
 		title = "",
-		sculpture = "huajia_2",
+		message_persist = "ins_355",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_355",
+		sculpture = "huajia_2",
 		id = 355,
 		group_id = 355,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15768,16 +15768,16 @@ end)()
 	pg.base.activity_ins_template[356] = {
 		ship_group = 50201,
 		name = "Yi Xian",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_AnCGsEPTDSTDCBkx_yixian.png",
 		title = "",
-		sculpture = "yixian",
+		message_persist = "ins_356",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_356",
+		sculpture = "yixian",
 		id = 356,
 		group_id = 356,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15811,16 +15811,16 @@ end)()
 	pg.base.activity_ins_template[357] = {
 		ship_group = 89903,
 		name = "Brest",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_epXs8F4ZRT2EFHu2_buleisite.png",
 		title = "",
-		sculpture = "buleisite",
+		message_persist = "ins_357",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_357",
+		sculpture = "buleisite",
 		id = 357,
 		group_id = 357,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15853,16 +15853,16 @@ end)()
 	pg.base.activity_ins_template[358] = {
 		ship_group = 29905,
 		name = "Plymouth",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_YqGSs22p2gdPHDwd_pulimaosi.png",
 		title = "",
-		sculpture = "pulimaosi",
+		message_persist = "ins_358",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_358",
+		sculpture = "pulimaosi",
 		id = 358,
 		group_id = 358,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15895,16 +15895,16 @@ end)()
 	pg.base.activity_ins_template[359] = {
 		ship_group = 59901,
 		name = "Bin Jiang",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_HQXAe4Rpd5ns6hu3_haerbin.png",
 		title = "",
-		sculpture = "haerbin",
+		message_persist = "ins_359",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_359",
+		sculpture = "haerbin",
 		id = 359,
 		group_id = 359,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15938,16 +15938,16 @@ end)()
 	pg.base.activity_ins_template[360] = {
 		ship_group = 79901,
 		name = "Chkalov",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_qikaluofu_Z8FvGe6x3YFAbw4N.png",
 		title = "",
-		sculpture = "qikaluofu",
+		message_persist = "ins_360",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_360",
+		sculpture = "qikaluofu",
 		id = 360,
 		group_id = 360,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -15981,16 +15981,16 @@ end)()
 	pg.base.activity_ins_template[361] = {
 		ship_group = 49907,
 		name = "Prinz-Rupprecht",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230118_cLQue5VWyjYXhXHN_lupuleixite.png",
 		title = "",
-		sculpture = "lupuleixite",
+		message_persist = "ins_361",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_361",
+		sculpture = "lupuleixite",
 		id = 361,
 		group_id = 361,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16024,16 +16024,16 @@ end)()
 	pg.base.activity_ins_template[362] = {
 		ship_group = 20707,
 		name = "Implacable",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230223_yuanchou_L8WSf7USTf5bPGZa.png",
 		title = "",
-		sculpture = "yuanchou",
+		message_persist = "ins_362",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_362",
+		sculpture = "yuanchou",
 		id = 362,
 		group_id = 362,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16067,16 +16067,16 @@ end)()
 	pg.base.activity_ins_template[363] = {
 		ship_group = 20233,
 		name = "Scylla",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230223_sikula_vULwqsLX6ZGLgvTt.png",
 		title = "",
-		sculpture = "sikula",
+		message_persist = "ins_363",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_363",
+		sculpture = "sikula",
 		id = 363,
 		group_id = 363,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16110,16 +16110,16 @@ end)()
 	pg.base.activity_ins_template[364] = {
 		ship_group = 20602,
 		name = "Argus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230223_baiyanjuren_gGXWLhL73nt6getg.png",
 		title = "",
-		sculpture = "baiyanjuren",
+		message_persist = "ins_364",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_364",
+		sculpture = "baiyanjuren",
 		id = 364,
 		group_id = 364,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16152,16 +16152,16 @@ end)()
 	pg.base.activity_ins_template[365] = {
 		ship_group = 20514,
 		name = "RoyalOak",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230223_huangjiaxiangshu_TzJY5nCtECxc223q.png",
 		title = "",
-		sculpture = "huangjiaxiangshu",
+		message_persist = "ins_365",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_365",
+		sculpture = "huangjiaxiangshu",
 		id = 365,
 		group_id = 365,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16195,16 +16195,16 @@ end)()
 	pg.base.activity_ins_template[366] = {
 		ship_group = 20136,
 		name = "Hero",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230223_yingxiong_mnrHMTtp5FJ22UPN.png",
 		title = "",
-		sculpture = "yingxiong",
+		message_persist = "ins_366",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_366",
+		sculpture = "yingxiong",
 		id = 366,
 		group_id = 366,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16237,16 +16237,16 @@ end)()
 	pg.base.activity_ins_template[367] = {
 		ship_group = 70207,
 		name = "Voroshilov",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230323_N83ydx2yvB8M75bE_fuluoxiluofu.png",
 		title = "",
-		sculpture = "fuluoxiluofu",
+		message_persist = "ins_367",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_367",
+		sculpture = "fuluoxiluofu",
 		id = 367,
 		group_id = 367,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16280,16 +16280,16 @@ end)()
 	pg.base.activity_ins_template[368] = {
 		ship_group = 70302,
 		name = "Kursk",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230323_wwzVL569ezzwVpMW_kuersike.png",
 		title = "",
-		sculpture = "kuersike",
+		message_persist = "ins_368",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_368",
+		sculpture = "kuersike",
 		id = 368,
 		group_id = 368,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16324,16 +16324,16 @@ end)()
 	pg.base.activity_ins_template[369] = {
 		ship_group = 70507,
 		name = "Sevastopol",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230323_5fT6dbnGtN82tLRS_saiwasituoboer.png",
 		title = "",
-		sculpture = "saiwasituoboer",
+		message_persist = "ins_369",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_369",
+		sculpture = "saiwasituoboer",
 		id = 369,
 		group_id = 369,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16367,16 +16367,16 @@ end)()
 	pg.base.activity_ins_template[370] = {
 		ship_group = 40501,
 		name = "Bismarck",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230525_gcvS5PNsePJWjTJV_bsm.png",
 		title = "",
-		sculpture = "bisimai",
+		message_persist = "ins_370",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_370",
+		sculpture = "bisimai",
 		id = 370,
 		group_id = 370,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16410,16 +16410,16 @@ end)()
 	pg.base.activity_ins_template[371] = {
 		ship_group = 40210,
 		name = "Regensburg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230525_Xg6a32tjyw6caR2P_lgsb.png",
 		title = "",
-		sculpture = "leigensibao",
+		message_persist = "ins_371",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_371",
+		sculpture = "leigensibao",
 		id = 371,
 		group_id = 371,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16453,16 +16453,16 @@ end)()
 	pg.base.activity_ins_template[372] = {
 		ship_group = 40603,
 		name = "Jade",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230525_X29PEpyZ7pyKpXy6_yade.png",
 		title = "",
-		sculpture = "yade",
+		message_persist = "ins_372",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_372",
+		sculpture = "yade",
 		id = 372,
 		group_id = 372,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16495,16 +16495,16 @@ end)()
 	pg.base.activity_ins_template[374] = {
 		ship_group = 40199,
 		name = "Alvensleben",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230525_nTU6FWBPdBRbAJrz_aerwensilaiben.png",
 		title = "",
-		sculpture = "aotuo",
+		message_persist = "ins_373",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_373",
+		sculpture = "aotuo",
 		id = 374,
 		group_id = 374,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16537,16 +16537,16 @@ end)()
 	pg.base.activity_ins_template[375] = {
 		ship_group = 20603,
 		name = "UnicornI72",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230601_sfYZkcUXRndTxfpD_dujiaoshou.png",
 		title = "",
-		sculpture = "dujiaoshou",
+		message_persist = "ins_374",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_374",
+		sculpture = "dujiaoshou",
 		id = 375,
 		group_id = 375,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16580,16 +16580,16 @@ end)()
 	pg.base.activity_ins_template[376] = {
 		ship_group = 40309,
 		name = "Eisen_Fight",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230601_aHBuC3GevH6nMRNw_haiyinlixi.png",
 		title = "",
-		sculpture = "haiyinlixi",
+		message_persist = "ins_375",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_375",
+		sculpture = "haiyinlixi",
 		id = 376,
 		group_id = 376,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16622,16 +16622,16 @@ end)()
 	pg.base.activity_ins_template[377] = {
 		ship_group = 30105,
 		name = "AYANAMIN",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230601_ZjYHawT8T2mkvhZA_lafei.png",
 		title = "",
-		sculpture = "lingbo",
+		message_persist = "ins_376",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_376",
+		sculpture = "lingbo",
 		id = 377,
 		group_id = 377,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16665,16 +16665,16 @@ end)()
 	pg.base.activity_ins_template[378] = {
 		ship_group = 30405,
 		name = "Amagi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230601_DjneaSPRQ9Fq9Qk5_tiancheng.png",
 		title = "",
-		sculpture = "tiancheng",
+		message_persist = "ins_377",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_377",
+		sculpture = "tiancheng",
 		id = 378,
 		group_id = 378,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16708,16 +16708,16 @@ end)()
 	pg.base.activity_ins_template[379] = {
 		ship_group = 70203,
 		name = "Chapaev",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230601_6rHw9xX9YpbpMC7c_qiabayefu.png",
 		title = "",
-		sculpture = "qiabayefu",
+		message_persist = "ins_378",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_378",
+		sculpture = "qiabayefu",
 		id = 379,
 		group_id = 379,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16750,16 +16750,16 @@ end)()
 	pg.base.activity_ins_template[380] = {
 		ship_group = 60306,
 		name = "Gorizia",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230629_qBMjeZHLqnhpeMYd_geliqiya.png",
 		title = "",
-		sculpture = "geliqiya",
+		message_persist = "ins_380",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_380",
+		sculpture = "geliqiya",
 		id = 380,
 		group_id = 380,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16793,16 +16793,16 @@ end)()
 	pg.base.activity_ins_template[381] = {
 		ship_group = 60110,
 		name = "Attilio",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230629_fZjUb58nkfFEnPHY_adiliao.png",
 		title = "",
-		sculpture = "adiliao",
+		message_persist = "ins_381",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_381",
+		sculpture = "adiliao",
 		id = 381,
 		group_id = 381,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16836,16 +16836,16 @@ end)()
 	pg.base.activity_ins_template[382] = {
 		ship_group = 60507,
 		name = "Andrea",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230629_wYYMyA8HtfkWqpHF_andelieya.png",
 		title = "",
-		sculpture = "andelieyaduoliya",
+		message_persist = "ins_382",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_382",
+		sculpture = "andelieyaduoliya",
 		id = 382,
 		group_id = 382,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16879,16 +16879,16 @@ end)()
 	pg.base.activity_ins_template[390] = {
 		ship_group = 90502,
 		name = "Clemenceau",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230817_GCLcyMc6PCVN4OXa_kelaimengsuo.png",
 		title = "",
-		sculpture = "kelaimengsuo",
+		message_persist = "ins_390",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_390",
+		sculpture = "kelaimengsuo",
 		id = 390,
 		group_id = 390,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16922,16 +16922,16 @@ end)()
 	pg.base.activity_ins_template[391] = {
 		ship_group = 80702,
 		name = "Painlevé",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230817_S5I556b2iFgnVtNc_banerwei.png",
 		title = "",
-		sculpture = "banerwei",
+		message_persist = "ins_391",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_391",
+		sculpture = "banerwei",
 		id = 391,
 		group_id = 391,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -16965,16 +16965,16 @@ end)()
 	pg.base.activity_ins_template[392] = {
 		ship_group = 80203,
 		name = "Guichen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230817_VUYDEI3Qgjb13zxV_jishang.png",
 		title = "",
-		sculpture = "jishang",
+		message_persist = "ins_392",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_392",
+		sculpture = "jishang",
 		id = 392,
 		group_id = 392,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17007,16 +17007,16 @@ end)()
 	pg.base.activity_ins_template[393] = {
 		ship_group = 80301,
 		name = "Suffren",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230817_rbBm1T7puCBACDBv_xufulun.png",
 		title = "",
-		sculpture = "xufulun",
+		message_persist = "ins_393",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_393",
+		sculpture = "xufulun",
 		id = 393,
 		group_id = 393,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17050,16 +17050,16 @@ end)()
 	pg.base.activity_ins_template[394] = {
 		ship_group = 80502,
 		name = "Lyon",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230817_z0gaEWm6HiZh0mgz_liang.png",
 		title = "",
-		sculpture = "liang",
+		message_persist = "ins_394",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_394",
+		sculpture = "liang",
 		id = 394,
 		group_id = 394,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17093,16 +17093,16 @@ end)()
 	pg.base.activity_ins_template[395] = {
 		ship_group = 90104,
 		name = "Kersaint",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230817_FoDQWmsGS2weF5cO_kaiersheng.png",
 		title = "",
-		sculpture = "kaiersheng",
+		message_persist = "ins_395",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_395",
+		sculpture = "kaiersheng",
 		id = 395,
 		group_id = 395,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17135,16 +17135,16 @@ end)()
 	pg.base.activity_ins_template[396] = {
 		ship_group = 30319,
 		name = "Unzen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230914_B3TfDKVmu7NAMwkn_yunxian.png",
 		title = "",
-		sculpture = "yunxian",
+		message_persist = "ins_396",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_396",
+		sculpture = "yunxian",
 		id = 396,
 		group_id = 396,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17178,16 +17178,16 @@ end)()
 	pg.base.activity_ins_template[397] = {
 		ship_group = 30513,
 		name = "owari",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230914_jSfeS6XLzp7cOeOW_weizhang.png",
 		title = "",
-		sculpture = "weizhang",
+		message_persist = "ins_397",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_397",
+		sculpture = "weizhang",
 		id = 397,
 		group_id = 397,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17221,16 +17221,16 @@ end)()
 	pg.base.activity_ins_template[398] = {
 		ship_group = 30189,
 		name = "Hatsuzuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230914_vHX2MDv8AfkbLqWH_chuyue.png",
 		title = "",
-		sculpture = "chuyue",
+		message_persist = "ins_398",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_398",
+		sculpture = "chuyue",
 		id = 398,
 		group_id = 398,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17264,16 +17264,16 @@ end)()
 	pg.base.activity_ins_template[399] = {
 		ship_group = 30206,
 		name = "Natori ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230914_6I1e5wxRVEDW6PSh_mingqu.png",
 		title = "",
-		sculpture = "mingqu",
+		message_persist = "ins_399",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_399",
+		sculpture = "mingqu",
 		id = 399,
 		group_id = 399,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17306,16 +17306,16 @@ end)()
 	pg.base.activity_ins_template[400] = {
 		ship_group = 30190,
 		name = "Asanagi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230914_mTnQKiMHGwJaDLc3_zhaozhi.png",
 		title = "",
-		sculpture = "zhaozhi",
+		message_persist = "ins_400",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_400",
+		sculpture = "zhaozhi",
 		id = 400,
 		group_id = 400,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17349,16 +17349,16 @@ end)()
 	pg.base.activity_ins_template[401] = {
 		ship_group = 31901,
 		name = "Kashino",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230914_Nbg8czFpWDfXBC3P_jianye.png",
 		title = "",
-		sculpture = "jianye",
+		message_persist = "ins_401",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_401",
+		sculpture = "jianye",
 		id = 401,
 		group_id = 401,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17392,16 +17392,16 @@ end)()
 	pg.base.activity_ins_template[402] = {
 		ship_group = 39905,
 		name = "Hakuryū",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230914_S0ROUE0sScrelh7W_bailong.png",
 		title = "",
-		sculpture = "bailong_2",
+		message_persist = "ins_402",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_402",
+		sculpture = "bailong_2",
 		id = 402,
 		group_id = 402,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17435,16 +17435,16 @@ end)()
 	pg.base.activity_ins_template[403] = {
 		ship_group = 30708,
 		name = "Shinano",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230921_mETznCI4me8vOO3S_xinnong.png",
 		title = "",
-		sculpture = "xinnong",
+		message_persist = "ins_403",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_403",
+		sculpture = "xinnong",
 		id = 403,
 		group_id = 403,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17477,16 +17477,16 @@ end)()
 	pg.base.activity_ins_template[404] = {
 		ship_group = 20506,
 		name = "TywysogWales",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230921_yNZvBleOeYyLbRtn_weiershiqinwang.png",
 		title = "",
-		sculpture = "weiershiqinwang",
+		message_persist = "ins_404",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_404",
+		sculpture = "weiershiqinwang",
 		id = 404,
 		group_id = 404,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17519,16 +17519,16 @@ end)()
 	pg.base.activity_ins_template[405] = {
 		ship_group = 20602,
 		name = "Argus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230921_0elRehmmd2Tn4sVj_baiyanjuren.png",
 		title = "",
-		sculpture = "baiyanjuren",
+		message_persist = "ins_405",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_405",
+		sculpture = "baiyanjuren",
 		id = 405,
 		group_id = 405,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17561,16 +17561,16 @@ end)()
 	pg.base.activity_ins_template[406] = {
 		ship_group = 20121,
 		name = "Javelin☆",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230921_GTvj1Loa3NI2nd5o_biaoqiang.png",
 		title = "",
-		sculpture = "biaoqiang",
+		message_persist = "ins_406",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_406",
+		sculpture = "biaoqiang",
 		id = 406,
 		group_id = 406,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17603,16 +17603,16 @@ end)()
 	pg.base.activity_ins_template[407] = {
 		ship_group = 40123,
 		name = "Zerstörer.23",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230921_GaSmhrtJEUdexTGh_z23.png",
 		title = "",
-		sculpture = "z23",
+		message_persist = "ins_407",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_407",
+		sculpture = "z23",
 		id = 407,
 		group_id = 407,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17646,16 +17646,16 @@ end)()
 	pg.base.activity_ins_template[408] = {
 		ship_group = 30223,
 		name = "Sakawa ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230921_VI7Se6UopUCsMtTR_jiuyun.png",
 		title = "",
-		sculpture = "jiuyun",
+		message_persist = "ins_408",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_408",
+		sculpture = "jiuyun",
 		id = 408,
 		group_id = 408,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17690,16 +17690,16 @@ end)()
 	pg.base.activity_ins_template[409] = {
 		ship_group = 40503,
 		name = "U.V.Hutten",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230928_MV3mfqiBrWcUQwhM_wuerlixi.png",
 		title = "",
-		sculpture = "wuerlixi_2",
+		message_persist = "ins_409",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_409",
+		sculpture = "wuerlixi_2",
 		id = 409,
 		group_id = 409,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17732,16 +17732,16 @@ end)()
 	pg.base.activity_ins_template[410] = {
 		ship_group = 10709,
 		name = "EssexG1",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20230928_SGpvN6sEjaJrlI2d_aisaikesi.png",
 		title = "",
-		sculpture = "aisaikesi",
+		message_persist = "ins_410",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_410",
+		sculpture = "aisaikesi",
 		id = 410,
 		group_id = 410,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17775,16 +17775,16 @@ end)()
 	pg.base.activity_ins_template[411] = {
 		ship_group = 960002,
 		name = "São Martinho",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231026_fgQAb5UhWbd26Tcd_shengmading.png",
 		title = "",
-		sculpture = "Shengmading_2",
+		message_persist = "ins_411",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_411",
+		sculpture = "Shengmading_2",
 		id = 411,
 		group_id = 411,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17818,16 +17818,16 @@ end)()
 	pg.base.activity_ins_template[412] = {
 		ship_group = 960001,
 		name = "Royal Fortune",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231026_EhsEPKS1rsDKWk5f_huagnjiacaifu.png",
 		title = "",
-		sculpture = "Huangjiacaifu_2",
+		message_persist = "ins_412",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_412",
+		sculpture = "Huangjiacaifu_2",
 		id = 412,
 		group_id = 412,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17861,16 +17861,16 @@ end)()
 	pg.base.activity_ins_template[413] = {
 		ship_group = 960004,
 		name = "Mary Celeste",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231026_kWNONy7osarehau8_mali.png",
 		title = "",
-		sculpture = "mali_2",
+		message_persist = "ins_413",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_413",
+		sculpture = "mali_2",
 		id = 413,
 		group_id = 413,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17904,16 +17904,16 @@ end)()
 	pg.base.activity_ins_template[414] = {
 		ship_group = 50207,
 		name = "HaiTien",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231026_R5RRJqlDckNTw2aQ_haitian.png",
 		title = "",
-		sculpture = "haitian_4",
+		message_persist = "ins_414",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_414",
+		sculpture = "haitian_4",
 		id = 414,
 		group_id = 414,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17947,16 +17947,16 @@ end)()
 	pg.base.activity_ins_template[415] = {
 		ship_group = 960005,
 		name = "Whydah",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231026_uRVjxq5siz5Nr1uH_weida.png",
 		title = "",
-		sculpture = "weida_2",
+		message_persist = "ins_415",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_415",
+		sculpture = "weida_2",
 		id = 415,
 		group_id = 415,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -17989,16 +17989,16 @@ end)()
 	pg.base.activity_ins_template[416] = {
 		ship_group = 960003,
 		name = "Golden Hind",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231026_H8MxN7pwLT5R5N4D_jinlu.png",
 		title = "",
-		sculpture = "jinluhao_2",
+		message_persist = "ins_416",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_416",
+		sculpture = "jinluhao_2",
 		id = 416,
 		group_id = 416,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18033,16 +18033,16 @@ end)()
 	pg.base.activity_ins_template[417] = {
 		ship_group = 960006,
 		name = "Adventure Galley",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231026_WE1T6VumDeBGwhKZ_jialimaoxian.png",
 		title = "",
-		sculpture = "jialimaoxian_2",
+		message_persist = "ins_417",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_417",
+		sculpture = "jialimaoxian_2",
 		id = 417,
 		group_id = 417,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18075,16 +18075,16 @@ end)()
 	pg.base.activity_ins_template[418] = {
 		ship_group = 1100001,
 		name = "Asuka",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231123_feiniao_xpKCRfwVCS871o5f.png",
 		title = "",
-		sculpture = "feiniao",
+		message_persist = "ins_418",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_418",
+		sculpture = "feiniao",
 		id = 418,
 		group_id = 418,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18118,16 +18118,16 @@ end)()
 	pg.base.activity_ins_template[419] = {
 		ship_group = 1100007,
 		name = "Yūyaki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231123_xishao_grsSjTYWgeiigOme.png",
 		title = "",
-		sculpture = "xishao",
+		message_persist = "ins_419",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_419",
+		sculpture = "xishao",
 		id = 419,
 		group_id = 419,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18160,16 +18160,16 @@ end)()
 	pg.base.activity_ins_template[420] = {
 		ship_group = 1100006,
 		name = "Murasaki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231123_zi_iuTdsjeXlsjp7Xoc.png",
 		title = "",
-		sculpture = "zi_shanluan",
+		message_persist = "ins_420",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_420",
+		sculpture = "zi_shanluan",
 		id = 420,
 		group_id = 420,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18202,16 +18202,16 @@ end)()
 	pg.base.activity_ins_template[421] = {
 		ship_group = 1100003,
 		name = "Homura",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231123_yan_5LccimSEeZtKIZEE.png",
 		title = "",
-		sculpture = "yan",
+		message_persist = "ins_421",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_421",
+		sculpture = "yan",
 		id = 421,
 		group_id = 421,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18245,16 +18245,16 @@ end)()
 	pg.base.activity_ins_template[422] = {
 		ship_group = 1100005,
 		name = "Fubuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231123_xuebugui_OyTY8PFp6YwLRrF8.png",
 		title = "",
-		sculpture = "xuebugui",
+		message_persist = "ins_422",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_422",
+		sculpture = "xuebugui",
 		id = 422,
 		group_id = 422,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18287,16 +18287,16 @@ end)()
 	pg.base.activity_ins_template[423] = {
 		ship_group = 1100004,
 		name = "Yumi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231123_xuequan_3bJtFTWjsd697YwQ.png",
 		title = "",
-		sculpture = "xuequan",
+		message_persist = "ins_423",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_423",
+		sculpture = "xuequan",
 		id = 423,
 		group_id = 423,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18329,16 +18329,16 @@ end)()
 	pg.base.activity_ins_template[424] = {
 		ship_group = 1100002,
 		name = "Ikaruga",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231123_banjiu_tGKpkbULdiLDDaLj.png",
 		title = "",
-		sculpture = "banjiu",
+		message_persist = "ins_424",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_424",
+		sculpture = "banjiu",
 		id = 424,
 		group_id = 424,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18371,16 +18371,16 @@ end)()
 	pg.base.activity_ins_template[425] = {
 		ship_group = 11802,
 		name = "Guam",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231221_THQ0GPjS7IRBwtPC_guandao.png",
 		title = "",
-		sculpture = "guandao",
+		message_persist = "ins_425",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_425",
+		sculpture = "guandao",
 		id = 425,
 		group_id = 425,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18413,16 +18413,16 @@ end)()
 	pg.base.activity_ins_template[426] = {
 		ship_group = 10117,
 		name = "Lafite.82",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231221_OWaFtQ37QPDV0nzW_lafeiII.png",
 		title = "",
-		sculpture = "lafeiII_3",
+		message_persist = "ins_426",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_426",
+		sculpture = "lafeiII_3",
 		id = 426,
 		group_id = 426,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18456,16 +18456,16 @@ end)()
 	pg.base.activity_ins_template[427] = {
 		ship_group = 10401,
 		name = "Constellation",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231221_vHuD7qDgIBYBUfdT_xingzuo.png",
 		title = "",
-		sculpture = "xingzuo",
+		message_persist = "ins_427",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_427",
+		sculpture = "xingzuo",
 		id = 427,
 		group_id = 427,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18499,16 +18499,16 @@ end)()
 	pg.base.activity_ins_template[428] = {
 		ship_group = 10808,
 		name = "Flasher",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231221_GV7jEtJQNBL8kETl_songdiao.png",
 		title = "",
-		sculpture = "songdiao",
+		message_persist = "ins_428",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_428",
+		sculpture = "songdiao",
 		id = 428,
 		group_id = 428,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18541,16 +18541,16 @@ end)()
 	pg.base.activity_ins_template[429] = {
 		ship_group = 10730,
 		name = "San Jacinto",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231221_X5KIIvxZYeWnZTGh_shenghaxintuo.png",
 		title = "",
-		sculpture = "shenghaxintuo",
+		message_persist = "ins_429",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_429",
+		sculpture = "shenghaxintuo",
 		id = 429,
 		group_id = 429,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18583,16 +18583,16 @@ end)()
 	pg.base.activity_ins_template[430] = {
 		ship_group = 10327,
 		name = "Louisville",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231221_E2GZzoxIIUzvth75_luyisiweier.png",
 		title = "",
-		sculpture = "luyisiweier",
+		message_persist = "ins_430",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_430",
+		sculpture = "luyisiweier",
 		id = 430,
 		group_id = 430,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18626,16 +18626,16 @@ end)()
 	pg.base.activity_ins_template[431] = {
 		ship_group = 10305,
 		name = "Houston",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231221_HEncPlQKg8XWW8L4_xiusidunII.png",
 		title = "",
-		sculpture = "xiusidunII_2",
+		message_persist = "ins_431",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_431",
+		sculpture = "xiusidunII_2",
 		id = 431,
 		group_id = 431,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18668,16 +18668,16 @@ end)()
 	pg.base.activity_ins_template[432] = {
 		ship_group = 19904,
 		name = "Kearsarge",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231228_0wexouhlnnsUxGB0_qiershazhi.png",
 		title = "",
-		sculpture = "qiershazhi_2",
+		message_persist = "ins_432",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_432",
+		sculpture = "qiershazhi_2",
 		id = 432,
 		group_id = 432,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18711,16 +18711,16 @@ end)()
 	pg.base.activity_ins_template[433] = {
 		ship_group = 49909,
 		name = "Hindenburg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231228_vI1PWJpHu4XrCGH5_xingdengbao.png",
 		title = "",
-		sculpture = "xingdengbao_2",
+		message_persist = "ins_433",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_433",
+		sculpture = "xingdengbao_2",
 		id = 433,
 		group_id = 433,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18753,16 +18753,16 @@ end)()
 	pg.base.activity_ins_template[434] = {
 		ship_group = 39906,
 		name = "Shimanto",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231228_TJFVA6rnimxVuxT7_siwanshi.png",
 		title = "",
-		sculpture = "siwanshi_2",
+		message_persist = "ins_434",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_434",
+		sculpture = "siwanshi_2",
 		id = 434,
 		group_id = 434,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18795,16 +18795,16 @@ end)()
 	pg.base.activity_ins_template[435] = {
 		ship_group = 49908,
 		name = "Felix Schultz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231228_qQ8zjXnEScSa6oNy_shuerci.png",
 		title = "",
-		sculpture = "feilikesishuerci_2",
+		message_persist = "ins_435",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_435",
+		sculpture = "feilikesishuerci_2",
 		id = 435,
 		group_id = 435,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2023,
@@ -18838,16 +18838,16 @@ end)()
 	pg.base.activity_ins_template[436] = {
 		ship_group = 99902,
 		name = "Flandre",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231228_NeFzwRHdBZAiYoaP_fulandeer.png",
 		title = "",
-		sculpture = "fulandeer_2",
+		message_persist = "ins_436",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_436",
+		sculpture = "fulandeer_2",
 		id = 436,
 		group_id = 436,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -18881,16 +18881,16 @@ end)()
 	pg.base.activity_ins_template[437] = {
 		ship_group = 30186,
 		name = "Kazagumo",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231228_anBHcNV5si8tzuWl_fengyun.png",
 		title = "",
-		sculpture = "fengyun_4",
+		message_persist = "ins_437",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_437",
+		sculpture = "fengyun_4",
 		id = 437,
 		group_id = 437,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -18923,16 +18923,16 @@ end)()
 	pg.base.activity_ins_template[438] = {
 		ship_group = 20135,
 		name = "Janus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20231228_g0bgalDo8yXgiEk6_yanusi.png",
 		title = "",
-		sculpture = "yanusi_5",
+		message_persist = "ins_438",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_438",
+		sculpture = "yanusi_5",
 		id = 438,
 		group_id = 438,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -18966,16 +18966,16 @@ end)()
 	pg.base.activity_ins_template[439] = {
 		ship_group = 50401,
 		name = "Huan Ch'ang",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240130_TH65yUGYBardWVTJ_huanchang.png",
 		title = "",
-		sculpture = "huanchang",
+		message_persist = "ins_439",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_439",
+		sculpture = "huanchang",
 		id = 439,
 		group_id = 439,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19009,16 +19009,16 @@ end)()
 	pg.base.activity_ins_template[440] = {
 		ship_group = 50209,
 		name = "Chi An",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240130_dnZD6ZnyYRkVICGF_jian.png",
 		title = "",
-		sculpture = "jian",
+		message_persist = "ins_440",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_440",
+		sculpture = "jian",
 		id = 440,
 		group_id = 440,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19051,16 +19051,16 @@ end)()
 	pg.base.activity_ins_template[441] = {
 		ship_group = 50105,
 		name = "Lung Wu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240130_0fpddNN4U5KsNxKF_longwu.png",
 		title = "",
-		sculpture = "longwu",
+		message_persist = "ins_441",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_441",
+		sculpture = "longwu",
 		id = 441,
 		group_id = 441,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19094,16 +19094,16 @@ end)()
 	pg.base.activity_ins_template[442] = {
 		ship_group = 50106,
 		name = "Hu Pen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240130_FotjCBiuFwcj5fQi_huben.png",
 		title = "",
-		sculpture = "huben",
+		message_persist = "ins_442",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_442",
+		sculpture = "huben",
 		id = 442,
 		group_id = 442,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19137,16 +19137,16 @@ end)()
 	pg.base.activity_ins_template[443] = {
 		ship_group = 50107,
 		name = "Fei Yuen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240130_7ArjEQPRVpYwLp6O_feiyun.png",
 		title = "",
-		sculpture = "feiyun",
+		message_persist = "ins_443",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_443",
+		sculpture = "feiyun",
 		id = 443,
 		group_id = 443,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19180,16 +19180,16 @@ end)()
 	pg.base.activity_ins_template[444] = {
 		ship_group = 40208,
 		name = "Elbing ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240130_1kpoI1jFrQ7YxitK_aierbin.png",
 		title = "",
-		sculpture = "aierbin_4",
+		message_persist = "ins_444",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_444",
+		sculpture = "aierbin_4",
 		id = 444,
 		group_id = 444,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19222,16 +19222,16 @@ end)()
 	pg.base.activity_ins_template[445] = {
 		ship_group = 20606,
 		name = "Per",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240206_UmIcVk2BfitciVYW_yingxianzuo.png",
 		title = "",
-		sculpture = "yingxianzuo_3",
+		message_persist = "ins_445",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_445",
+		sculpture = "yingxianzuo_3",
 		id = 445,
 		group_id = 445,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19264,16 +19264,16 @@ end)()
 	pg.base.activity_ins_template[446] = {
 		ship_group = 20607,
 		name = "Albion",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240206_LwYDn2tVgNK5Lsil_aerbien.png",
 		title = "",
-		sculpture = "aerbien_3",
+		message_persist = "ins_446",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_446",
+		sculpture = "aerbien_3",
 		id = 446,
 		group_id = 446,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19306,16 +19306,16 @@ end)()
 	pg.base.activity_ins_template[447] = {
 		ship_group = 19903,
 		name = "Anchorage",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240206_X7Yw3kX1EXet2t8H_ankeleiqi.png",
 		title = "",
-		sculpture = "ankeleiqi_3",
+		message_persist = "ins_447",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_447",
+		sculpture = "ankeleiqi_3",
 		id = 447,
 		group_id = 447,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19348,16 +19348,16 @@ end)()
 	pg.base.activity_ins_template[448] = {
 		ship_group = 20401,
 		name = "Renown",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240206_HnS12r68altQh6Zk_shengwang.png",
 		title = "",
-		sculpture = "shengwang_2",
+		message_persist = "ins_448",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_448",
+		sculpture = "shengwang_2",
 		id = 448,
 		group_id = 448,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19391,16 +19391,16 @@ end)()
 	pg.base.activity_ins_template[449] = {
 		ship_group = 70502,
 		name = "Sovetsky Soyuz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240229_3zEDizHnvU4sknCp_suweiaitongmeng.png",
 		title = "",
-		sculpture = "suweiaitongmengNew",
+		message_persist = "ins_449",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_449",
+		sculpture = "suweiaitongmengNew",
 		id = 449,
 		group_id = 449,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19434,16 +19434,16 @@ end)()
 	pg.base.activity_ins_template[450] = {
 		ship_group = 70111,
 		name = "Ognevoy",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240229_bLMjpknbl4iKrYsH_huoli.png",
 		title = "",
-		sculpture = "huoli",
+		message_persist = "ins_450",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_450",
+		sculpture = "huoli",
 		id = 450,
 		group_id = 450,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19477,16 +19477,16 @@ end)()
 	pg.base.activity_ins_template[451] = {
 		ship_group = 70508,
 		name = "Poltava",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240229_M4w6l1ehN4J1KhO7_boertawa.png",
 		title = "",
-		sculpture = "boertawa",
+		message_persist = "ins_451",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_451",
+		sculpture = "boertawa",
 		id = 451,
 		group_id = 451,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19520,16 +19520,16 @@ end)()
 	pg.base.activity_ins_template[452] = {
 		ship_group = 70112,
 		name = "Svirepy",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240229_WcOdOqXvzCx8fnZk_xiongmeng.png",
 		title = "",
-		sculpture = "xiongmeng",
+		message_persist = "ins_452",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_452",
+		sculpture = "xiongmeng",
 		id = 452,
 		group_id = 452,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19563,16 +19563,16 @@ end)()
 	pg.base.activity_ins_template[453] = {
 		ship_group = 21304,
 		name = "Abercrombie",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240229_COZVzpUolDa2HjhT_abeikelongbi.png",
 		title = "",
-		sculpture = "abeikelongbi_4",
+		message_persist = "ins_453",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_453",
+		sculpture = "abeikelongbi_4",
 		id = 453,
 		group_id = 453,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19605,16 +19605,16 @@ end)()
 	pg.base.activity_ins_template[454] = {
 		ship_group = 10145,
 		name = "A.M.Sumner",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240229_n5qBJg2hG434pXsw_ailunsamuna.png",
 		title = "",
-		sculpture = "ailunsamuna_3",
+		message_persist = "ins_454",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_454",
+		sculpture = "ailunsamuna_3",
 		id = 454,
 		group_id = 454,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19648,16 +19648,16 @@ end)()
 	pg.base.activity_ins_template[455] = {
 		ship_group = 29902,
 		name = "Monarch",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240229_404s9aVT2xsQybFJ_junzhu.png",
 		title = "",
-		sculpture = "junzhu_4",
+		message_persist = "ins_455",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_455",
+		sculpture = "junzhu_4",
 		id = 455,
 		group_id = 455,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19691,16 +19691,16 @@ end)()
 	pg.base.activity_ins_template[457] = {
 		ship_group = 20137,
 		name = "Nubian",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240328_e2MgWVjpk5zamCzy_nubiyaren.png",
 		title = "",
-		sculpture = "nubiyaren",
+		message_persist = "ins_457",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_457",
+		sculpture = "nubiyaren",
 		id = 457,
 		group_id = 457,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19733,16 +19733,16 @@ end)()
 	pg.base.activity_ins_template[458] = {
 		ship_group = 20234,
 		name = "Liverpool",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240328_i76DWf4KsFuMi4Lg_liwupu.png",
 		title = "",
-		sculpture = "liwupu",
+		message_persist = "ins_458",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_458",
+		sculpture = "liwupu",
 		id = 458,
 		group_id = 458,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19775,16 +19775,16 @@ end)()
 	pg.base.activity_ins_template[459] = {
 		ship_group = 20313,
 		name = "Devonshire",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240328_MDyIjQ160YhBfVJX_dewenjun.png",
 		title = "",
-		sculpture = "dewenjun",
+		message_persist = "ins_459",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_459",
+		sculpture = "dewenjun",
 		id = 459,
 		group_id = 459,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19817,16 +19817,16 @@ end)()
 	pg.base.activity_ins_template[460] = {
 		ship_group = 20703,
 		name = "Illustrious",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240425_m1Ehj4oVF6rBtTW1_kewei.png",
 		title = "",
-		sculpture = "guanghui",
+		message_persist = "ins_460",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_460",
+		sculpture = "guanghui",
 		id = 460,
 		group_id = 460,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19859,16 +19859,16 @@ end)()
 	pg.base.activity_ins_template[461] = {
 		ship_group = 30221,
 		name = "Nshiro",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240425_1w8lght2kih8wiBe_nengdai.png",
 		title = "",
-		sculpture = "nengdai_idol",
+		message_persist = "ins_461",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_461",
+		sculpture = "nengdai_idol",
 		id = 461,
 		group_id = 461,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19901,16 +19901,16 @@ end)()
 	pg.base.activity_ins_template[462] = {
 		ship_group = 40303,
 		name = "P.Eugen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240425_gKBCWnb8Qyps2tvW_ougen.png",
 		title = "",
-		sculpture = "ougen_7",
+		message_persist = "ins_462",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_462",
+		sculpture = "ougen_7",
 		id = 462,
 		group_id = 462,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19944,16 +19944,16 @@ end)()
 	pg.base.activity_ins_template[463] = {
 		ship_group = 30401,
 		name = "BarrowYoko",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240425_ML8md7tEVaYSJZTZ_jingang.png",
 		title = "",
-		sculpture = "jingang_idol",
+		message_persist = "ins_463",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_463",
+		sculpture = "jingang_idol",
 		id = 463,
 		group_id = 463,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -19987,16 +19987,16 @@ end)()
 	pg.base.activity_ins_template[464] = {
 		ship_group = 80103,
 		name = "L.Téméraire",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240425_p0qZRW7ODpY6jZZR_lumang.png",
 		title = "",
-		sculpture = "lumang_4",
+		message_persist = "ins_464",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_464",
+		sculpture = "lumang_4",
 		id = 464,
 		group_id = 464,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20030,16 +20030,16 @@ end)()
 	pg.base.activity_ins_template[465] = {
 		ship_group = 10229,
 		name = "USSBOISE",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240425_kO8vJO3iMrWheazG_boyixi.png",
 		title = "",
-		sculpture = "boyixi_idol",
+		message_persist = "ins_465",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_465",
+		sculpture = "boyixi_idol",
 		id = 465,
 		group_id = 465,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20073,16 +20073,16 @@ end)()
 	pg.base.activity_ins_template[466] = {
 		ship_group = 10601,
 		name = "L.I.",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240516_00rQc85q4OOTL6gm_changdao.png",
 		title = "",
-		sculpture = "changdao_4",
+		message_persist = "ins_466",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_466",
+		sculpture = "changdao_4",
 		id = 466,
 		group_id = 466,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20115,16 +20115,16 @@ end)()
 	pg.base.activity_ins_template[467] = {
 		ship_group = 40207,
 		name = "Emden ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240516_SJ1JzBIcCCOlNhhg_aimudeng.png",
 		title = "",
-		sculpture = "aimudeng_4",
+		message_persist = "ins_467",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_467",
+		sculpture = "aimudeng_4",
 		id = 467,
 		group_id = 467,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20157,16 +20157,16 @@ end)()
 	pg.base.activity_ins_template[468] = {
 		ship_group = 80503,
 		name = "Alsace",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240521_HwGfOSGsVNxKJght_aersasi.png",
 		title = "",
-		sculpture = "aersasi_2",
+		message_persist = "ins_468",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_468",
+		sculpture = "aersasi_2",
 		id = 468,
 		group_id = 468,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20199,16 +20199,16 @@ end)()
 	pg.base.activity_ins_template[469] = {
 		ship_group = 80302,
 		name = "Brennus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240521_sIJ7DPavzjEBftG9_bulunnusi.png",
 		title = "",
-		sculpture = "bulunnusi_2",
+		message_persist = "ins_469",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_469",
+		sculpture = "bulunnusi_2",
 		id = 469,
 		group_id = 469,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20241,16 +20241,16 @@ end)()
 	pg.base.activity_ins_template[470] = {
 		ship_group = 90105,
 		name = "Fleuret",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240521_4RmRJU140mqFb6h2_huajian.png",
 		title = "",
-		sculpture = "huajian",
+		message_persist = "ins_470",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_470",
+		sculpture = "huajian",
 		id = 470,
 		group_id = 470,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20283,16 +20283,16 @@ end)()
 	pg.base.activity_ins_template[471] = {
 		ship_group = 90106,
 		name = "Épée",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240521_WzYGOCatUVRgLlxj_zhongjian.png",
 		title = "",
-		sculpture = "zhongjian_2",
+		message_persist = "ins_471",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_471",
+		sculpture = "zhongjian_2",
 		id = 471,
 		group_id = 471,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20325,16 +20325,16 @@ end)()
 	pg.base.activity_ins_template[472] = {
 		ship_group = 59901,
 		name = "Bin Jiang",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240521_rfgoHxjfSRsql27M_binjiang.png",
 		title = "",
-		sculpture = "haerbin_3",
+		message_persist = "ins_472",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_472",
+		sculpture = "haerbin_3",
 		id = 472,
 		group_id = 472,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20368,16 +20368,16 @@ end)()
 	pg.base.activity_ins_template[473] = {
 		ship_group = 90107,
 		name = "Mogador",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240521_v26SNNzH6jSLhOCf_mojiaduoer.png",
 		title = "",
-		sculpture = "mojiaduoer_2",
+		message_persist = "ins_473",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_473",
+		sculpture = "mojiaduoer_2",
 		id = 473,
 		group_id = 473,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20410,16 +20410,16 @@ end)()
 	pg.base.activity_ins_template[474] = {
 		ship_group = 20233,
 		name = "Scylla",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240530_WhauwyWnFF1CTe5M_sikula.png",
 		title = "",
-		sculpture = "sikula_3",
+		message_persist = "ins_474",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_474",
+		sculpture = "sikula_3",
 		id = 474,
 		group_id = 474,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20452,16 +20452,16 @@ end)()
 	pg.base.activity_ins_template[475] = {
 		ship_group = 70104,
 		name = "Ташкент",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240530_3Se7fprdO7QWSomF_tashigan.png",
 		title = "",
-		sculpture = "tashigan_4",
+		message_persist = "ins_475",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_475",
+		sculpture = "tashigan_4",
 		id = 475,
 		group_id = 475,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20495,16 +20495,16 @@ end)()
 	pg.base.activity_ins_template[476] = {
 		ship_group = 29903,
 		name = "CaitSith",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240530_DLCCo6xwVJYtaRXp_chaijun.png",
 		title = "",
-		sculpture = "chaijun_5",
+		message_persist = "ins_476",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_476",
+		sculpture = "chaijun_5",
 		id = 476,
 		group_id = 476,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20538,16 +20538,16 @@ end)()
 	pg.base.activity_ins_template[477] = {
 		ship_group = 70302,
 		name = "Kursk",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240530_4xhQ4cXVYL1U7dIc_kuersike.png",
 		title = "",
-		sculpture = "kuersike_3",
+		message_persist = "ins_477",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_477",
+		sculpture = "kuersike_3",
 		id = 477,
 		group_id = 477,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20581,16 +20581,16 @@ end)()
 	pg.base.activity_ins_template[478] = {
 		ship_group = 30508,
 		name = "Tosa",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240530_v3MfICyH6O4DnzGM_tuzuo.png",
 		title = "",
-		sculpture = "tuzuo_3",
+		message_persist = "ins_478",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_478",
+		sculpture = "tuzuo_3",
 		id = 478,
 		group_id = 478,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20624,16 +20624,16 @@ end)()
 	pg.base.activity_ins_template[479] = {
 		ship_group = 40406,
 		name = "Hervör alvitr",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240627_1Uf7RMpHWug7EvOH_yaerweite.png",
 		title = "",
-		sculpture = "yaerweite_2",
+		message_persist = "ins_479",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_479",
+		sculpture = "yaerweite_2",
 		id = 479,
 		group_id = 479,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20667,16 +20667,16 @@ end)()
 	pg.base.activity_ins_template[480] = {
 		ship_group = 40147,
 		name = "☆WildeKatze47☆",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240627_jH7TcsiABaWjjyd0_Z47.png",
 		title = "",
-		sculpture = "z47",
+		message_persist = "ins_480",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_480",
+		sculpture = "z47",
 		id = 480,
 		group_id = 480,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20710,16 +20710,16 @@ end)()
 	pg.base.activity_ins_template[481] = {
 		ship_group = 40813,
 		name = "Unbeschwert31",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240627_tKkfixw8mixmrOUf_U31.png",
 		title = "",
-		sculpture = "u31",
+		message_persist = "ins_481",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_481",
+		sculpture = "u31",
 		id = 481,
 		group_id = 481,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20752,16 +20752,16 @@ end)()
 	pg.base.activity_ins_template[482] = {
 		ship_group = 40143,
 		name = "Z·DEVIL·43",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240627_zAEDujqiYNiiTLmm_Z43.png",
 		title = "",
-		sculpture = "z43",
+		message_persist = "ins_482",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_482",
+		sculpture = "z43",
 		id = 482,
 		group_id = 482,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20794,16 +20794,16 @@ end)()
 	pg.base.activity_ins_template[483] = {
 		ship_group = 90402,
 		name = "Strasbourg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240725_IKRI2xcjasuFo1BE_sitelasibao.png",
 		title = "",
-		sculpture = "sitelasibao",
+		message_persist = "ins_483",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_483",
+		sculpture = "sitelasibao",
 		id = 483,
 		group_id = 483,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20837,16 +20837,16 @@ end)()
 	pg.base.activity_ins_template[484] = {
 		ship_group = 90303,
 		name = "Dupleix",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240725_7X97Rj0tIilh5BcH_dipulaikesi.png",
 		title = "",
-		sculpture = "dipulaikesi",
+		message_persist = "ins_484",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_484",
+		sculpture = "dipulaikesi",
 		id = 484,
 		group_id = 484,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20880,16 +20880,16 @@ end)()
 	pg.base.activity_ins_template[485] = {
 		ship_group = 60108,
 		name = "Alfredo ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240725_1JfTktouCuj9WIDP_guogan.png",
 		title = "",
-		sculpture = "aerfuleiduo",
+		message_persist = "ins_485",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_485",
+		sculpture = "aerfuleiduo",
 		id = 485,
 		group_id = 485,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20923,16 +20923,16 @@ end)()
 	pg.base.activity_ins_template[486] = {
 		ship_group = 10233,
 		name = "Fargo",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240815_DU11bWVzqbrRmNKp_fage.png",
 		title = "",
-		sculpture = "fage",
+		message_persist = "ins_486",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_486",
+		sculpture = "fage",
 		id = 486,
 		group_id = 486,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -20966,16 +20966,16 @@ end)()
 	pg.base.activity_ins_template[487] = {
 		ship_group = 10328,
 		name = "Pittsburgh",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240815_U0W4abddH1h4awFr_pizibao.png",
 		title = "",
-		sculpture = "pizibao",
+		message_persist = "ins_487",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_487",
+		sculpture = "pizibao",
 		id = 487,
 		group_id = 487,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21008,16 +21008,16 @@ end)()
 	pg.base.activity_ins_template[488] = {
 		ship_group = 10515,
 		name = "Indiana",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240815_nXp9OxfgWl3GjqlJ_yindianna.png",
 		title = "",
-		sculpture = "yindianna",
+		message_persist = "ins_488",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_488",
+		sculpture = "yindianna",
 		id = 488,
 		group_id = 488,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21050,16 +21050,16 @@ end)()
 	pg.base.activity_ins_template[489] = {
 		ship_group = 10809,
 		name = "Herring",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240815_cetEZ1cVBJHxdpc8_feiyu.png",
 		title = "",
-		sculpture = "feiyu",
+		message_persist = "ins_489",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_489",
+		sculpture = "feiyu",
 		id = 489,
 		group_id = 489,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21093,16 +21093,16 @@ end)()
 	pg.base.activity_ins_template[490] = {
 		ship_group = 10152,
 		name = "Bell",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240815_oiacLXzjloqNCIJM_beier.png",
 		title = "",
-		sculpture = "beier",
+		message_persist = "ins_490",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_490",
+		sculpture = "beier",
 		id = 490,
 		group_id = 490,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21135,16 +21135,16 @@ end)()
 	pg.base.activity_ins_template[491] = {
 		ship_group = 30604,
 		name = "Zuihō",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240829_KTliljI5u68CzFml_ruifeng.png",
 		title = "",
-		sculpture = "ruifeng",
+		message_persist = "ins_491",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_491",
+		sculpture = "ruifeng",
 		id = 491,
 		group_id = 491,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21178,16 +21178,16 @@ end)()
 	pg.base.activity_ins_template[492] = {
 		ship_group = 20702,
 		name = "ArkRoyal_Defense",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240905_pkHpmuD1WPV32Z75_huangjiafangzhou.png",
 		title = "",
-		sculpture = "huangjiafangzhou_6",
+		message_persist = "ins_492",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_492",
+		sculpture = "huangjiafangzhou_6",
 		id = 492,
 		group_id = 492,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21221,16 +21221,16 @@ end)()
 	pg.base.activity_ins_template[493] = {
 		ship_group = 30132,
 		name = "Mutsuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240905_oBm6Z0OqgWsyqSEg_muyue.png",
 		title = "",
-		sculpture = "muyue_5",
+		message_persist = "ins_493",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_493",
+		sculpture = "muyue_5",
 		id = 493,
 		group_id = 493,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21264,16 +21264,16 @@ end)()
 	pg.base.activity_ins_template[494] = {
 		ship_group = 30405,
 		name = "Amagi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240912_MtYb8zt0hoirJDMz_tiancheng.png",
 		title = "",
-		sculpture = "tiancheng_cv_2",
+		message_persist = "ins_494",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_494",
+		sculpture = "tiancheng_cv_2",
 		id = 494,
 		group_id = 494,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21306,16 +21306,16 @@ end)()
 	pg.base.activity_ins_template[495] = {
 		ship_group = 30701,
 		name = "Ootori_Shikikan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240912_6DtwO0Pa2Lx6Cr40_chicheng.png",
 		title = "",
-		sculpture = "chicheng",
+		message_persist = "ins_495",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_495",
+		sculpture = "chicheng",
 		id = 495,
 		group_id = 495,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21349,16 +21349,16 @@ end)()
 	pg.base.activity_ins_template[496] = {
 		ship_group = 30225,
 		name = "Watarase",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240912_DCXsBzGwvAGmG2BX_dulianglai.png",
 		title = "",
-		sculpture = "dulianglai_2",
+		message_persist = "ins_496",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_496",
+		sculpture = "dulianglai_2",
 		id = 496,
 		group_id = 496,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21392,16 +21392,16 @@ end)()
 	pg.base.activity_ins_template[497] = {
 		ship_group = 30226,
 		name = "Ayase",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240912_nKQfviWY53PLkjHv_linglai.png",
 		title = "",
-		sculpture = "linglai_2",
+		message_persist = "ins_497",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_497",
+		sculpture = "linglai_2",
 		id = 497,
 		group_id = 497,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21435,16 +21435,16 @@ end)()
 	pg.base.activity_ins_template[498] = {
 		ship_group = 30191,
 		name = "Suzunami",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240912_xggRD9AYtWzyBYmP_liangbo.png",
 		title = "",
-		sculpture = "liangbo_2",
+		message_persist = "ins_498",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_498",
+		sculpture = "liangbo_2",
 		id = 498,
 		group_id = 498,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21478,16 +21478,16 @@ end)()
 	pg.base.activity_ins_template[499] = {
 		ship_group = 20208,
 		name = "ShiningS",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240912_oWRVZmHXIUGLG2zS_xiefeierde.png",
 		title = "",
-		sculpture = "xiefeierde_6",
+		message_persist = "ins_499",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_499",
+		sculpture = "xiefeierde_6",
 		id = 499,
 		group_id = 499,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21520,16 +21520,16 @@ end)()
 	pg.base.activity_ins_template[500] = {
 		ship_group = 20220,
 		name = "forMaster_Sirius",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240919_GU8F1yHvsCdr8tz1_tianlangxing.png",
 		title = "",
-		sculpture = "tianlangxing_5",
+		message_persist = "ins_500",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_500",
+		sculpture = "tianlangxing_5",
 		id = 500,
 		group_id = 500,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21562,16 +21562,16 @@ end)()
 	pg.base.activity_ins_template[501] = {
 		ship_group = 31901,
 		name = "Kashino",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240919_ejd7taUZlW4LjLGg_jianye.png",
 		title = "",
-		sculpture = "jianye_5",
+		message_persist = "ins_501",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_501",
+		sculpture = "jianye_5",
 		id = 501,
 		group_id = 501,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21605,16 +21605,16 @@ end)()
 	pg.base.activity_ins_template[502] = {
 		ship_group = 30606,
 		name = "Ryūjō",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240919_xJguI0pk7tRxGVT7_longxiang.png",
 		title = "",
-		sculpture = "longxiang_4",
+		message_persist = "ins_502",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_502",
+		sculpture = "longxiang_4",
 		id = 502,
 		group_id = 502,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21647,16 +21647,16 @@ end)()
 	pg.base.activity_ins_template[503] = {
 		ship_group = 30510,
 		name = "Musashi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240919_yQBOJOeMvZozRh00_wuzang.png",
 		title = "",
-		sculpture = "wuzang_3",
+		message_persist = "ins_503",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_503",
+		sculpture = "wuzang_3",
 		id = 503,
 		group_id = 503,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21689,16 +21689,16 @@ end)()
 	pg.base.activity_ins_template[504] = {
 		ship_group = 39905,
 		name = "Hakuryū",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/20240926_w2wYDMszBf7LJAqC_bailong.png",
 		title = "",
-		sculpture = "bailong_4",
+		message_persist = "ins_504",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_504",
+		sculpture = "bailong_4",
 		id = 504,
 		group_id = 504,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21732,16 +21732,16 @@ end)()
 	pg.base.activity_ins_template[505] = {
 		ship_group = 960007,
 		name = "Ganj-i-sawai",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241024_gangyishawah1tsgJdtPpOCoQBY.png",
 		title = "",
-		sculpture = "gangyishawa",
+		message_persist = "ins_505",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_505",
+		sculpture = "gangyishawa",
 		id = 505,
 		group_id = 505,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21775,16 +21775,16 @@ end)()
 	pg.base.activity_ins_template[506] = {
 		ship_group = 960008,
 		name = "Fancy",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241024_huanxianghaomrlpOrCk33eGLERY.png",
 		title = "",
-		sculpture = "huanxianghao",
+		message_persist = "ins_506",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_506",
+		sculpture = "huanxianghao",
 		id = 506,
 		group_id = 506,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21817,16 +21817,16 @@ end)()
 	pg.base.activity_ins_template[507] = {
 		ship_group = 960009,
 		name = "Amity",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241024_hemuhao8BEu4LVwRbE7iWrT.png",
 		title = "",
-		sculpture = "hemuhao",
+		message_persist = "ins_507",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_507",
+		sculpture = "hemuhao",
 		id = 507,
 		group_id = 507,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21859,16 +21859,16 @@ end)()
 	pg.base.activity_ins_template[508] = {
 		ship_group = 960010,
 		name = "Portsmouth Adventure",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241024_pucimaosiNBaBuM62zD5mVJPg.png",
 		title = "",
-		sculpture = "pucimaosi",
+		message_persist = "ins_508",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_508",
+		sculpture = "pucimaosi",
 		id = 508,
 		group_id = 508,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21901,16 +21901,16 @@ end)()
 	pg.base.activity_ins_template[509] = {
 		ship_group = 960011,
 		name = "Dolphin",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241024_hiatunhaoUSXzAZoV1R8M31Sf.png",
 		title = "",
-		sculpture = "haitunhao",
+		message_persist = "ins_509",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_509",
+		sculpture = "haitunhao",
 		id = 509,
 		group_id = 509,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21945,16 +21945,16 @@ end)()
 	pg.base.activity_ins_template[510] = {
 		ship_group = 30513,
 		name = "owari",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241024_weizhangPVLlPeGMsoOIw3b7.png",
 		title = "",
-		sculpture = "weizhang_3",
+		message_persist = "ins_510",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_510",
+		sculpture = "weizhang_3",
 		id = 510,
 		group_id = 510,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -21987,16 +21987,16 @@ end)()
 	pg.base.activity_ins_template[511] = {
 		ship_group = 10149,
 		name = "Bristol",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241024_bulisituoerbrEefICPatNlt7Gs.png",
 		title = "",
-		sculpture = "bulisituoer_3",
+		message_persist = "ins_511",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_511",
+		sculpture = "bulisituoer_3",
 		id = 511,
 		group_id = 511,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22030,16 +22030,16 @@ end)()
 	pg.base.activity_ins_template[512] = {
 		ship_group = 1110001,
 		name = "Lala Satalin Deviluke",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241121_lalafzpGPiykLy5ew6rB.png",
 		title = "",
-		sculpture = "lala_tolove",
+		message_persist = "ins_512",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_512",
+		sculpture = "lala_tolove",
 		id = 512,
 		group_id = 512,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22073,16 +22073,16 @@ end)()
 	pg.base.activity_ins_template[513] = {
 		ship_group = 1110002,
 		name = "Nana Asta Deviluke",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241121_nana1yb8ZqLqMLwHdjJt.png",
 		title = "",
-		sculpture = "nana_tolove",
+		message_persist = "ins_513",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_513",
+		sculpture = "nana_tolove",
 		id = 513,
 		group_id = 513,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22115,16 +22115,16 @@ end)()
 	pg.base.activity_ins_template[514] = {
 		ship_group = 1110003,
 		name = "Momo Belia Deviluke",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241121_mengmengeOmXbbq9AeoElwyC.png",
 		title = "",
-		sculpture = "mengmeng_tolove",
+		message_persist = "ins_514",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_514",
+		sculpture = "mengmeng_tolove",
 		id = 514,
 		group_id = 514,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22158,16 +22158,16 @@ end)()
 	pg.base.activity_ins_template[515] = {
 		ship_group = 1110005,
 		name = "Sairenji Haruna",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241121_xiliansigJzsetj11JJd08rP.png",
 		title = "",
-		sculpture = "xiliansi_tolove",
+		message_persist = "ins_515",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_515",
+		sculpture = "xiliansi_tolove",
 		id = 515,
 		group_id = 515,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22200,16 +22200,16 @@ end)()
 	pg.base.activity_ins_template[516] = {
 		ship_group = 1110004,
 		name = "Konjiki no Yami",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241121_jinseanyingMikRnH0ri8ZVrNSu.png",
 		title = "",
-		sculpture = "jinseanying_tolove",
+		message_persist = "ins_516",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_516",
+		sculpture = "jinseanying_tolove",
 		id = 516,
 		group_id = 516,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22242,16 +22242,16 @@ end)()
 	pg.base.activity_ins_template[517] = {
 		ship_group = 1110006,
 		name = "Kotegawa Yui",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241121_gushouchuanwn8JVTJkdQuFY9mQ.png",
 		title = "",
-		sculpture = "gushouchuan_tolove",
+		message_persist = "ins_517",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_517",
+		sculpture = "gushouchuan_tolove",
 		id = 517,
 		group_id = 517,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22284,16 +22284,16 @@ end)()
 	pg.base.activity_ins_template[518] = {
 		ship_group = 40704,
 		name = "Fritz Rumey",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241219_fulicijQ2RcbGSfGIZca9S.png",
 		title = "",
-		sculpture = "fulici",
+		message_persist = "ins_518",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_518",
+		sculpture = "fulici",
 		id = 518,
 		group_id = 518,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22327,16 +22327,16 @@ end)()
 	pg.base.activity_ins_template[519] = {
 		ship_group = 40211,
 		name = "Duisburg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241219_duyisibaovoyIEnc8KUJat4G1.png",
 		title = "",
-		sculpture = "duyisibao",
+		message_persist = "ins_519",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_519",
+		sculpture = "duyisibao",
 		id = 519,
 		group_id = 519,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22370,16 +22370,16 @@ end)()
 	pg.base.activity_ins_template[520] = {
 		ship_group = 40152,
 		name = "Blitz-Z52",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241219_Z52f4Ntpn5et5WEeWb3.png",
 		title = "",
-		sculpture = "Z52",
+		message_persist = "ins_520",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_520",
+		sculpture = "Z52",
 		id = 520,
 		group_id = 520,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22413,16 +22413,16 @@ end)()
 	pg.base.activity_ins_template[521] = {
 		ship_group = 40109,
 		name = "Wolke9",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241219_Z96mMVunp3vWUSU2Yi.png",
 		title = "",
-		sculpture = "Z9",
+		message_persist = "ins_521",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_521",
+		sculpture = "Z9",
 		id = 521,
 		group_id = 521,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22456,16 +22456,16 @@ end)()
 	pg.base.activity_ins_template[522] = {
 		ship_group = 40111,
 		name = "Z11_Spielefan",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241219_Z11rPiwrLCgnkV2f9Gm.png",
 		title = "",
-		sculpture = "Z11",
+		message_persist = "ins_522",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_522",
+		sculpture = "Z11",
 		id = 522,
 		group_id = 522,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22499,16 +22499,16 @@ end)()
 	pg.base.activity_ins_template[523] = {
 		ship_group = 40501,
 		name = "Bismarck",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_bisimaiNCexV4qRMIhpLOKk.png",
 		title = "",
-		sculpture = "bisimai_4",
+		message_persist = "ins_523",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_523",
+		sculpture = "bisimai_4",
 		id = 523,
 		group_id = 523,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22543,16 +22543,16 @@ end)()
 	pg.base.activity_ins_template[524] = {
 		ship_group = 49905,
 		name = "Aegir",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_aijier57UWjLqb2PTXVRtR.png",
 		title = "",
-		sculpture = "aijier_4",
+		message_persist = "ins_524",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_524",
+		sculpture = "aijier_4",
 		id = 524,
 		group_id = 524,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22586,16 +22586,16 @@ end)()
 	pg.base.activity_ins_template[525] = {
 		ship_group = 20135,
 		name = "Janus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_yanusil2rYtigS4Cjb5iWm.png",
 		title = "",
-		sculpture = "yanusi_6",
+		message_persist = "ins_525",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_525",
+		sculpture = "yanusi_6",
 		id = 525,
 		group_id = 525,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22629,16 +22629,16 @@ end)()
 	pg.base.activity_ins_template[526] = {
 		ship_group = 69902,
 		name = "Napoli",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_nabulesiQKKGmI4c3kGhAasi.png",
 		title = "",
-		sculpture = "nabulesi_2",
+		message_persist = "ins_526",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_526",
+		sculpture = "nabulesi_2",
 		id = 526,
 		group_id = 526,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22672,16 +22672,16 @@ end)()
 	pg.base.activity_ins_template[527] = {
 		ship_group = 79902,
 		name = "Admiral Nakhimov",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_naximofuHIf7O6ugWP3UvYhZ.png",
 		title = "",
-		sculpture = "naximofu_2",
+		message_persist = "ins_527",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_527",
+		sculpture = "naximofu_2",
 		id = 527,
 		group_id = 527,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22715,16 +22715,16 @@ end)()
 	pg.base.activity_ins_template[528] = {
 		ship_group = 19905,
 		name = "Halford",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_haerfudeRBhMLG9Sr0robOgy.png",
 		title = "",
-		sculpture = "haerfude_2",
+		message_persist = "ins_528",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_528",
+		sculpture = "haerfude_2",
 		id = 528,
 		group_id = 528,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22758,16 +22758,16 @@ end)()
 	pg.base.activity_ins_template[529] = {
 		ship_group = 89904,
 		name = "Bayard",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_beiyadeKI0aMD493ETGUBle.png",
 		title = "",
-		sculpture = "beiyade_2",
+		message_persist = "ins_529",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_529",
+		sculpture = "beiyade_2",
 		id = 529,
 		group_id = 529,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2024,
@@ -22800,16 +22800,16 @@ end)()
 	pg.base.activity_ins_template[530] = {
 		ship_group = 39907,
 		name = "Daisen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/241226_dashansOZwh8mVIAiQ9U2I.png",
 		title = "",
-		sculpture = "dashan_2",
+		message_persist = "ins_530",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_530",
+		sculpture = "dashan_2",
 		id = 530,
 		group_id = 530,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -22842,16 +22842,16 @@ end)()
 	pg.base.activity_ins_template[531] = {
 		ship_group = 50210,
 		name = "Hai Yung",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250116_hairongauPki1BAB60KVRQg.png",
 		title = "",
-		sculpture = "hairong",
+		message_persist = "ins_531",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_531",
+		sculpture = "hairong",
 		id = 531,
 		group_id = 531,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -22884,16 +22884,16 @@ end)()
 	pg.base.activity_ins_template[532] = {
 		ship_group = 50301,
 		name = "Chien Wu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250116_jianwu8jU7LUETREYDI3R7.png",
 		title = "",
-		sculpture = "jianwu",
+		message_persist = "ins_532",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_532",
+		sculpture = "jianwu",
 		id = 532,
 		group_id = 532,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -22926,16 +22926,16 @@ end)()
 	pg.base.activity_ins_template[533] = {
 		ship_group = 50108,
 		name = "Chang Feng",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250116_changfengVyU7LB7PEIQ0c8VS.png",
 		title = "",
-		sculpture = "changfeng",
+		message_persist = "ins_533",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_533",
+		sculpture = "changfeng",
 		id = 533,
 		group_id = 533,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -22969,16 +22969,16 @@ end)()
 	pg.base.activity_ins_template[534] = {
 		ship_group = 50109,
 		name = "Fu Po",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250116_fuboVyU7LB7PEIQ0c8VS.png",
 		title = "",
-		sculpture = "fubo",
+		message_persist = "ins_534",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_534",
+		sculpture = "fubo",
 		id = 534,
 		group_id = 534,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23011,16 +23011,16 @@ end)()
 	pg.base.activity_ins_template[535] = {
 		ship_group = 50102,
 		name = "Fushun2",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250116_fushunItjIhlH8bZ2WK85r.png",
 		title = "",
-		sculpture = "fushun_g",
+		message_persist = "ins_535",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_535",
+		sculpture = "fushun_g",
 		id = 535,
 		group_id = 535,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23054,16 +23054,16 @@ end)()
 	pg.base.activity_ins_template[536] = {
 		ship_group = 49903,
 		name = "Mainz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250123_meiyincir5QehVdUKgZUZrsX.png",
 		title = "",
-		sculpture = "meiyinci_3",
+		message_persist = "ins_536",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_536",
+		sculpture = "meiyinci_3",
 		id = 536,
 		group_id = 536,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23097,16 +23097,16 @@ end)()
 	pg.base.activity_ins_template[537] = {
 		ship_group = 10517,
 		name = "BlackDragon",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250123_xinzexiJZmBm5dL4yTxRKj7.png",
 		title = "",
-		sculpture = "xinzexi_4",
+		message_persist = "ins_537",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_537",
+		sculpture = "xinzexi_4",
 		id = 537,
 		group_id = 537,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23140,16 +23140,16 @@ end)()
 	pg.base.activity_ins_template[538] = {
 		ship_group = 70206,
 		name = "Мурманск",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250123_moermansikeus1TFXJH3UoQbNuB.png",
 		title = "",
-		sculpture = "moermansike_3",
+		message_persist = "ins_538",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_538",
+		sculpture = "moermansike_3",
 		id = 538,
 		group_id = 538,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23182,16 +23182,16 @@ end)()
 	pg.base.activity_ins_template[539] = {
 		ship_group = 80202,
 		name = "Jeanne d'Arc",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250123_shengnvzhendeOd8AzEpTaDGnNO7b.png",
 		title = "",
-		sculpture = "shengnvzhende_3",
+		message_persist = "ins_539",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_539",
+		sculpture = "shengnvzhende_3",
 		id = 539,
 		group_id = 539,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23224,16 +23224,16 @@ end)()
 	pg.base.activity_ins_template[540] = {
 		ship_group = 19904,
 		name = "Kearsarge",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250123_qiershazhipgPThQHZ0mCiKBYQ.png",
 		title = "",
-		sculpture = "qiershazhi_3",
+		message_persist = "ins_540",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_540",
+		sculpture = "qiershazhi_3",
 		id = 540,
 		group_id = 540,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23266,16 +23266,16 @@ end)()
 	pg.base.activity_ins_template[541] = {
 		ship_group = 60508,
 		name = "Raffaello",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250227_lafeiers4WyF0dKyiecwldG.png",
 		title = "",
-		sculpture = "lafeier",
+		message_persist = "ins_541",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_541",
+		sculpture = "lafeier",
 		id = 541,
 		group_id = 541,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23308,16 +23308,16 @@ end)()
 	pg.base.activity_ins_template[542] = {
 		ship_group = 60803,
 		name = "Maggiore Baracca",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250227_balakaRinmjfTiRDGI7rbv.png",
 		title = "",
-		sculpture = "balaka",
+		message_persist = "ins_542",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_542",
+		sculpture = "balaka",
 		id = 542,
 		group_id = 542,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23351,16 +23351,16 @@ end)()
 	pg.base.activity_ins_template[543] = {
 		ship_group = 60111,
 		name = "Giosuè Carducci",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250227_jiaosuaiH4WPVRsf3DjLm1wK.png",
 		title = "",
-		sculpture = "jiaosuai",
+		message_persist = "ins_543",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_543",
+		sculpture = "jiaosuai",
 		id = 543,
 		group_id = 543,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23394,16 +23394,16 @@ end)()
 	pg.base.activity_ins_template[544] = {
 		ship_group = 60203,
 		name = "Bartolomeo Colleoni",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250227_batuoluomeiaolErgEtKqFl7kJFQ0.png",
 		title = "",
-		sculpture = "batuoluomeiao",
+		message_persist = "ins_544",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_544",
+		sculpture = "batuoluomeiao",
 		id = 544,
 		group_id = 544,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23436,16 +23436,16 @@ end)()
 	pg.base.activity_ins_template[545] = {
 		ship_group = 50209,
 		name = "Chi An",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250227_jianLSRjlHaTDYoK3SQZ.png",
 		title = "",
-		sculpture = "jian",
+		message_persist = "ins_545",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_545",
+		sculpture = "jian",
 		id = 545,
 		group_id = 545,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23479,16 +23479,16 @@ end)()
 	pg.base.activity_ins_template[546] = {
 		ship_group = 20233,
 		name = "Scylla",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250227_sikulaIGOL2KfHgiSlFnB7.png",
 		title = "",
-		sculpture = "sikula_3",
+		message_persist = "ins_546",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_546",
+		sculpture = "sikula_3",
 		id = 546,
 		group_id = 546,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23522,16 +23522,16 @@ end)()
 	pg.base.activity_ins_template[547] = {
 		ship_group = 10713,
 		name = "Franklin",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250327_fulankelinDSbp683inu2ek6Xu.png",
 		title = "",
-		sculpture = "fulankelin",
+		message_persist = "ins_547",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_547",
+		sculpture = "fulankelin",
 		id = 547,
 		group_id = 547,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23565,16 +23565,16 @@ end)()
 	pg.base.activity_ins_template[548] = {
 		ship_group = 10234,
 		name = "Santa Fe",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250327_shengtafeiQcv1Z5ctF76AKtx4.png",
 		title = "",
-		sculpture = "shengtafei",
+		message_persist = "ins_548",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_548",
+		sculpture = "shengtafei",
 		id = 548,
 		group_id = 548,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23608,16 +23608,16 @@ end)()
 	pg.base.activity_ins_template[549] = {
 		ship_group = 10153,
 		name = "Miller",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250327_mileoR8EXJUtiZWK0Udi.png",
 		title = "",
-		sculpture = "mile",
+		message_persist = "ins_549",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_549",
+		sculpture = "mile",
 		id = 549,
 		group_id = 549,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23651,16 +23651,16 @@ end)()
 	pg.base.activity_ins_template[550] = {
 		ship_group = 70207,
 		name = "Voroshilov",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250327_fuluoxiluofuNTQJNKuicWZBa0cJ.png",
 		title = "",
-		sculpture = "fuluoxiluofu",
+		message_persist = "ins_550",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_550",
+		sculpture = "fuluoxiluofu",
 		id = 550,
 		group_id = 550,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23694,16 +23694,16 @@ end)()
 	pg.base.activity_ins_template[551] = {
 		ship_group = 30317,
 		name = "Suzu?",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250327_lingguprb3MfM6aaVmhCIg.png",
 		title = "",
-		sculpture = "linggu",
+		message_persist = "ins_551",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_551",
+		sculpture = "linggu",
 		id = 551,
 		group_id = 551,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23737,16 +23737,16 @@ end)()
 	pg.base.activity_ins_template[552] = {
 		ship_group = 110201,
 		name = "De Zeven Provinci?n",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250424_qisheng11Mjqo90dKaiOX1x.png",
 		title = "",
-		sculpture = "qisheng",
+		message_persist = "ins_552",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_552",
+		sculpture = "qisheng",
 		id = 552,
 		group_id = 552,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23779,16 +23779,16 @@ end)()
 	pg.base.activity_ins_template[553] = {
 		ship_group = 110101,
 		name = "Evertsen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250424_aifosenuelEAmoLrsUMv4NT.png",
 		title = "",
-		sculpture = "aifosen",
+		message_persist = "ins_553",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_553",
+		sculpture = "aifosen",
 		id = 553,
 		group_id = 553,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23822,16 +23822,16 @@ end)()
 	pg.base.activity_ins_template[554] = {
 		ship_group = 70208,
 		name = "Oleg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250424_aoliegeaMieEcOzNOCT75U4.png",
 		title = "",
-		sculpture = "aoliege",
+		message_persist = "ins_554",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_554",
+		sculpture = "aoliege",
 		id = 554,
 		group_id = 554,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23865,16 +23865,16 @@ end)()
 	pg.base.activity_ins_template[555] = {
 		ship_group = 70509,
 		name = "Kazan ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250424_kashanaMieEcOzNOCT75U4.png",
 		title = "",
-		sculpture = "kashan",
+		message_persist = "ins_555",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_555",
+		sculpture = "kashan",
 		id = 555,
 		group_id = 555,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23907,16 +23907,16 @@ end)()
 	pg.base.activity_ins_template[556] = {
 		ship_group = 70202,
 		name = "Pamiat' Merkuria",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250514_shuixngjinian0ADTNxensapk2eM3.png",
 		title = "",
-		sculpture = "shuixingjinian",
+		message_persist = "ins_556",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_556",
+		sculpture = "shuixingjinian",
 		id = 556,
 		group_id = 556,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23950,16 +23950,16 @@ end)()
 	pg.base.activity_ins_template[557] = {
 		ship_group = 20516,
 		name = "Lion",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250520_shiYqYw1No2lHMKKbun.png",
 		title = "",
-		sculpture = "shi_2",
+		message_persist = "ins_557",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_557",
+		sculpture = "shi_2",
 		id = 557,
 		group_id = 557,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -23992,16 +23992,16 @@ end)()
 	pg.base.activity_ins_template[558] = {
 		ship_group = 20138,
 		name = "Trafalgar",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250520_telafaerjiaHuUIr73ildv3WA02.png",
 		title = "",
-		sculpture = "telafaerjia_2",
+		message_persist = "ins_558",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_558",
+		sculpture = "telafaerjia_2",
 		id = 558,
 		group_id = 558,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24034,16 +24034,16 @@ end)()
 	pg.base.activity_ins_template[559] = {
 		ship_group = 20235,
 		name = "Cleopatra",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250520_keliaopeitelarakfOnmfGOBknM4i.png",
 		title = "",
-		sculpture = "keliaopeitela_2",
+		message_persist = "ins_559",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_559",
+		sculpture = "keliaopeitela_2",
 		id = 559,
 		group_id = 559,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24076,16 +24076,16 @@ end)()
 	pg.base.activity_ins_template[560] = {
 		ship_group = 20139,
 		name = "Gallant",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250520_yongqi5OjobLY4pV9XgaHn.png",
 		title = "",
-		sculpture = "yongqi_2",
+		message_persist = "ins_560",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_560",
+		sculpture = "yongqi_2",
 		id = 560,
 		group_id = 560,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24118,16 +24118,16 @@ end)()
 	pg.base.activity_ins_template[561] = {
 		ship_group = 20236,
 		name = "Trinidad",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250520_telinidageH2q5J3zz3I4n7w.png",
 		title = "",
-		sculpture = "telinida_2",
+		message_persist = "ins_561",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_561",
+		sculpture = "telinida_2",
 		id = 561,
 		group_id = 561,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24160,16 +24160,16 @@ end)()
 	pg.base.activity_ins_template[562] = {
 		ship_group = 39906,
 		name = "Shimanto",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250520_siwanshi5OjobLY4pV9XgaHn.png",
 		title = "",
-		sculpture = "siwanshi_3",
+		message_persist = "ins_562",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_562",
+		sculpture = "siwanshi_3",
 		id = 562,
 		group_id = 562,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24202,16 +24202,16 @@ end)()
 	pg.base.activity_ins_template[563] = {
 		ship_group = 70504,
 		name = "Proj23.Bel",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250529_suweiaibeilaluosirRz5EpX2WLxrwvEo.png",
 		title = "",
-		sculpture = "suweiaibeilaluosi_3",
+		message_persist = "ins_563",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_563",
+		sculpture = "suweiaibeilaluosi_3",
 		id = 563,
 		group_id = 563,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24244,16 +24244,16 @@ end)()
 	pg.base.activity_ins_template[564] = {
 		ship_group = 20705,
 		name = "Formidable",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250529_keweiEKxJkdk0rtAJES4b.png",
 		title = "",
-		sculpture = "kewei_6",
+		message_persist = "ins_564",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_564",
+		sculpture = "kewei_6",
 		id = 564,
 		group_id = 564,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24286,16 +24286,16 @@ end)()
 	pg.base.activity_ins_template[565] = {
 		ship_group = 40314,
 		name = "Friedrich Carl",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250529_feiteliekaerSJGnfK8pZsSMfLnL.png",
 		title = "",
-		sculpture = "feiteliekaer_3",
+		message_persist = "ins_565",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_565",
+		sculpture = "feiteliekaer_3",
 		id = 565,
 		group_id = 565,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24328,16 +24328,16 @@ end)()
 	pg.base.activity_ins_template[566] = {
 		ship_group = 30189,
 		name = "Hatsuzuki",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250529_chuyuepWVUEWxH51sXq3wj.png",
 		title = "",
-		sculpture = "chuyue_3",
+		message_persist = "ins_566",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_566",
+		sculpture = "chuyue_3",
 		id = 566,
 		group_id = 566,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24370,16 +24370,16 @@ end)()
 	pg.base.activity_ins_template[567] = {
 		ship_group = 10509,
 		name = "Colorado",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250529_keluoladuoFrkGus7XP2M0p0d2.png",
 		title = "",
-		sculpture = "keluoladuo_4",
+		message_persist = "ins_567",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_567",
+		sculpture = "keluoladuo_4",
 		id = 567,
 		group_id = 567,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24413,16 +24413,16 @@ end)()
 	pg.base.activity_ins_template[568] = {
 		ship_group = 10121,
 		name = "BLACK★ROCK SHOOTER",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250603_BRSVYJ7JrDJgJTUqtH3.png",
 		title = "",
-		sculpture = "heiyansheshou",
+		message_persist = "ins_568",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_568",
+		sculpture = "heiyansheshou",
 		id = 568,
 		group_id = 568,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24455,16 +24455,16 @@ end)()
 	pg.base.activity_ins_template[569] = {
 		ship_group = 10122,
 		name = "DEAD MASTER",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250603_DMzpuzSHEW21Vmwhve.png",
 		title = "",
-		sculpture = "siwangzhuzai",
+		message_persist = "ins_569",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_569",
+		sculpture = "siwangzhuzai",
 		id = 569,
 		group_id = 569,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24497,16 +24497,16 @@ end)()
 	pg.base.activity_ins_template[570] = {
 		ship_group = 40407,
 		name = "Admiral Zenker",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250626_zengkektcq8n69M44IMzXx.png",
 		title = "",
-		sculpture = "zengkehaijunshangjiang",
+		message_persist = "ins_570",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_570",
+		sculpture = "zengkehaijunshangjiang",
 		id = 570,
 		group_id = 570,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24539,16 +24539,16 @@ end)()
 	pg.base.activity_ins_template[571] = {
 		ship_group = 40814,
 		name = "U.B.552",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250626_U552MXNqyfhto3cPNg87.png",
 		title = "",
-		sculpture = "U552",
+		message_persist = "ins_571",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_571",
+		sculpture = "U552",
 		id = 571,
 		group_id = 571,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24581,16 +24581,16 @@ end)()
 	pg.base.activity_ins_template[572] = {
 		ship_group = 40113,
 		name = "AAAZielplanerin13",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250626_Z13RnOYN9fFd06RuRav.png",
 		title = "",
-		sculpture = "Z13",
+		message_persist = "ins_572",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_572",
+		sculpture = "Z13",
 		id = 572,
 		group_id = 572,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24623,16 +24623,16 @@ end)()
 	pg.base.activity_ins_template[573] = {
 		ship_group = 29901,
 		name = "Neptune",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250626_haiwangxingktcq8n69M44IMzXx.png",
 		title = "",
-		sculpture = "haiwangxing",
+		message_persist = "ins_573",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_573",
+		sculpture = "haiwangxing",
 		id = 573,
 		group_id = 573,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24665,16 +24665,16 @@ end)()
 	pg.base.activity_ins_template[574] = {
 		ship_group = 1130001,
 		name = "Yumia Liessfeldt",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250724_youmiyajm6vGVERvE1xmnKU.png",
 		title = "",
-		sculpture = "youmiya",
+		message_persist = "ins_574",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_574",
+		sculpture = "youmiya",
 		id = 574,
 		group_id = 574,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24707,16 +24707,16 @@ end)()
 	pg.base.activity_ins_template[575] = {
 		ship_group = 1130002,
 		name = "Isla von Duerer",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250724_ailaEx8PiNEKZGHjhgtC.png",
 		title = "",
-		sculpture = "aila",
+		message_persist = "ins_575",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_575",
+		sculpture = "aila",
 		id = 575,
 		group_id = 575,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24749,16 +24749,16 @@ end)()
 	pg.base.activity_ins_template[576] = {
 		ship_group = 1130003,
 		name = "Nina Friede",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250724_ninacJoxdThdZM1vsDW7.png",
 		title = "",
-		sculpture = "nina",
+		message_persist = "ins_576",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_576",
+		sculpture = "nina",
 		id = 576,
 		group_id = 576,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24791,16 +24791,16 @@ end)()
 	pg.base.activity_ins_template[577] = {
 		ship_group = 1130004,
 		name = "Lenja",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250724_leiniyanER1fFgYyULgD0rM.png",
 		title = "",
-		sculpture = "leiniya",
+		message_persist = "ins_577",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_577",
+		sculpture = "leiniya",
 		id = 577,
 		group_id = 577,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24833,16 +24833,16 @@ end)()
 	pg.base.activity_ins_template[578] = {
 		ship_group = 80401,
 		name = "Masséna",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250814_masainaXtJUjz1uBqnZ8OQC.png",
 		title = "",
-		sculpture = "masaina",
+		message_persist = "ins_578",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_578",
+		sculpture = "masaina",
 		id = 578,
 		group_id = 578,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24875,16 +24875,16 @@ end)()
 	pg.base.activity_ins_template[579] = {
 		ship_group = 80601,
 		name = "Bois Belleau",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250814_beilaosenlinLOZW43SdlmUBM1u8.png",
 		title = "",
-		sculpture = "beilaosenlin",
+		message_persist = "ins_579",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_579",
+		sculpture = "beilaosenlin",
 		id = 579,
 		group_id = 579,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24917,16 +24917,16 @@ end)()
 	pg.base.activity_ins_template[580] = {
 		ship_group = 80105,
 		name = "Le hardi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250814_dadanuPotioTklKlmi1rL.png",
 		title = "",
-		sculpture = "dadan",
+		message_persist = "ins_580",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_580",
+		sculpture = "dadan",
 		id = 580,
 		group_id = 580,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -24959,16 +24959,16 @@ end)()
 	pg.base.activity_ins_template[581] = {
 		ship_group = 80303,
 		name = "Duquesne ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250814_dikainaineD4Ec6EWtcsp8q.png",
 		title = "",
-		sculpture = "dikaina",
+		message_persist = "ins_581",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_581",
+		sculpture = "dikaina",
 		id = 581,
 		group_id = 581,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25001,16 +25001,16 @@ end)()
 	pg.base.activity_ins_template[582] = {
 		ship_group = 80204,
 		name = "Duguay-Trouin ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250814_digaiteluyinnzANNqvl3Vb0Dnn3.png",
 		title = "",
-		sculpture = "digaiteluyin",
+		message_persist = "ins_582",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_582",
+		sculpture = "digaiteluyin",
 		id = 582,
 		group_id = 582,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25043,16 +25043,16 @@ end)()
 	pg.base.activity_ins_template[583] = {
 		ship_group = 10709,
 		name = "EssexG1",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250814_aisaikesiYnvJf3nkiroURFct.png",
 		title = "",
-		sculpture = "aisaikesi",
+		message_persist = "ins_583",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_583",
+		sculpture = "aisaikesi",
 		id = 583,
 		group_id = 583,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25086,16 +25086,16 @@ end)()
 	pg.base.activity_ins_template[584] = {
 		ship_group = 30716,
 		name = "Hakuhō ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250912_baifengSdvy7dojqEMQpzgJ.png",
 		title = "",
-		sculpture = "baifeng",
+		message_persist = "ins_584",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_584",
+		sculpture = "baifeng",
 		id = 584,
 		group_id = 584,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25128,16 +25128,16 @@ end)()
 	pg.base.activity_ins_template[585] = {
 		ship_group = 31702,
 		name = "I404 ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250912_i404602VMauNTnazR7Xk.png",
 		title = "",
-		sculpture = "i404",
+		message_persist = "ins_585",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_585",
+		sculpture = "i404",
 		id = 585,
 		group_id = 585,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25170,16 +25170,16 @@ end)()
 	pg.base.activity_ins_template[586] = {
 		ship_group = 30516,
 		name = "Omi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250912_jinjiangk6hsviGP7K0VmaGD.png",
 		title = "",
-		sculpture = "jinjiang",
+		message_persist = "ins_586",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_586",
+		sculpture = "jinjiang",
 		id = 586,
 		group_id = 586,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25213,16 +25213,16 @@ end)()
 	pg.base.activity_ins_template[587] = {
 		ship_group = 30320,
 		name = "Asama ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250912_qianjianZmMMmxBDtf5K4ohP.png",
 		title = "",
-		sculpture = "qianjian",
+		message_persist = "ins_587",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_587",
+		sculpture = "qianjian",
 		id = 587,
 		group_id = 587,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25255,16 +25255,16 @@ end)()
 	pg.base.activity_ins_template[588] = {
 		ship_group = 30227,
 		name = "Minase",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250912_shuiwulai0IP4i5poVCVn4DTR.png",
 		title = "",
-		sculpture = "shuiwulai",
+		message_persist = "ins_588",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_588",
+		sculpture = "shuiwulai",
 		id = 588,
 		group_id = 588,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25297,16 +25297,16 @@ end)()
 	pg.base.activity_ins_template[589] = {
 		ship_group = 30192,
 		name = "Taekaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250912_miaofengQC1VEDMFGoTnErEW.png",
 		title = "",
-		sculpture = "miaofeng",
+		message_persist = "ins_589",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_589",
+		sculpture = "miaofeng",
 		id = 589,
 		group_id = 589,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25339,16 +25339,16 @@ end)()
 	pg.base.activity_ins_template[590] = {
 		ship_group = 30319,
 		name = "Unzen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250919_yunxian01V83KL8f8lO0Gif.png",
 		title = "",
-		sculpture = "yunxian_3",
+		message_persist = "ins_590",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_590",
+		sculpture = "yunxian_3",
 		id = 590,
 		group_id = 590,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25381,16 +25381,16 @@ end)()
 	pg.base.activity_ins_template[591] = {
 		ship_group = 70301,
 		name = "Tallinn",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250919_talin80ZY6LiPDCfNEpza.png",
 		title = "",
-		sculpture = "talin_4",
+		message_persist = "ins_591",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_591",
+		sculpture = "talin_4",
 		id = 591,
 		group_id = 591,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25423,16 +25423,16 @@ end)()
 	pg.base.activity_ins_template[592] = {
 		ship_group = 11802,
 		name = "Guam",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250919_guandaoaxfND7eifRsAmUB0.png",
 		title = "",
-		sculpture = "guandao_3",
+		message_persist = "ins_592",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_592",
+		sculpture = "guandao_3",
 		id = 592,
 		group_id = 592,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25465,16 +25465,16 @@ end)()
 	pg.base.activity_ins_template[593] = {
 		ship_group = 70502,
 		name = "Sovetsky Soyuz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250919_suweiaitongmengiUBtR7MjUcqqf3ud.png",
 		title = "",
-		sculpture = "suweiaitongmeng_3",
+		message_persist = "ins_593",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_593",
+		sculpture = "suweiaitongmeng_3",
 		id = 593,
 		group_id = 593,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25507,16 +25507,16 @@ end)()
 	pg.base.activity_ins_template[594] = {
 		ship_group = 80302,
 		name = "Brennus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250919_bulunnusiZu1m8TdxKi2w8i9r.png",
 		title = "",
-		sculpture = "bulunnusi_3",
+		message_persist = "ins_594",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_594",
+		sculpture = "bulunnusi_3",
 		id = 594,
 		group_id = 594,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25549,16 +25549,16 @@ end)()
 	pg.base.activity_ins_template[595] = {
 		ship_group = 99901,
 		name = "GascogneT8",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250919_jiasikenieqwbkOKo02VBzzWQy.png",
 		title = "",
-		sculpture = "jiasikenie_3",
+		message_persist = "ins_595",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_595",
+		sculpture = "jiasikenie_3",
 		id = 595,
 		group_id = 595,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25591,16 +25591,16 @@ end)()
 	pg.base.activity_ins_template[596] = {
 		ship_group = 80503,
 		name = "Alsace",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/250919_aersasilKX1vyDSHuq6rYId.png",
 		title = "",
-		sculpture = "aersasi_3",
+		message_persist = "ins_596",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_596",
+		sculpture = "aersasi_3",
 		id = 596,
 		group_id = 596,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25633,16 +25633,16 @@ end)()
 	pg.base.activity_ins_template[597] = {
 		ship_group = 1140001,
 		name = "Hestia",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251009_hesitiyasX14UwGiscKcQutL.png",
 		title = "",
-		sculpture = "hesitiya",
+		message_persist = "ins_597",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_597",
+		sculpture = "hesitiya",
 		id = 597,
 		group_id = 597,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25675,16 +25675,16 @@ end)()
 	pg.base.activity_ins_template[598] = {
 		ship_group = 1140002,
 		name = "Ryu Lion",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251009_liuliangywfVbowWkuFCg0eV.png",
 		title = "",
-		sculpture = "liuliang",
+		message_persist = "ins_598",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_598",
+		sculpture = "liuliang",
 		id = 598,
 		group_id = 598,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25717,16 +25717,16 @@ end)()
 	pg.base.activity_ins_template[599] = {
 		ship_group = 960012,
 		name = "Queen Anne's Revenge",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251023_anninvwangfuchouhaovFuSundBKlFo0aeb.png",
 		title = "",
-		sculpture = "anninvwang",
+		message_persist = "ins_599",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_599",
+		sculpture = "anninvwang",
 		id = 599,
 		group_id = 599,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25759,16 +25759,16 @@ end)()
 	pg.base.activity_ins_template[600] = {
 		ship_group = 960014,
 		name = "Pearl",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251023_zhenzhuhaoapm1KdZS0uqfUxSY.png",
 		title = "",
-		sculpture = "zhenzhuhao",
+		message_persist = "ins_600",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_600",
+		sculpture = "zhenzhuhao",
 		id = 600,
 		group_id = 600,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25801,16 +25801,16 @@ end)()
 	pg.base.activity_ins_template[601] = {
 		ship_group = 960013,
 		name = "Lyme",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251023_laimuhao0wGHJcgjP28Sl88a.png",
 		title = "",
-		sculpture = "laimuhao",
+		message_persist = "ins_601",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_601",
+		sculpture = "laimuhao",
 		id = 601,
 		group_id = 601,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25843,16 +25843,16 @@ end)()
 	pg.base.activity_ins_template[602] = {
 		ship_group = 960015,
 		name = "Royal James",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251023_huangjiazhanmusihao37YCcvH8GbjHwJUX.png",
 		title = "",
-		sculpture = "huangjiazhanmusi",
+		message_persist = "ins_602",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_602",
+		sculpture = "huangjiazhanmusi",
 		id = 602,
 		group_id = 602,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25885,16 +25885,16 @@ end)()
 	pg.base.activity_ins_template[603] = {
 		ship_group = 960016,
 		name = "Adventure",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251023_maoxianhao6bedmm8c440NvC5Q.png",
 		title = "",
-		sculpture = "maoxianhao",
+		message_persist = "ins_603",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_603",
+		sculpture = "maoxianhao",
 		id = 603,
 		group_id = 603,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25927,16 +25927,16 @@ end)()
 	pg.base.activity_ins_template[604] = {
 		ship_group = 1150002,
 		name = "Tobiichi Origami",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251120_zhezhijmbNgBii4OqiKZvM.png",
 		title = "",
-		sculpture = "zhezhi",
+		message_persist = "ins_604",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_604",
+		sculpture = "zhezhi",
 		id = 604,
 		group_id = 604,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -25969,16 +25969,16 @@ end)()
 	pg.base.activity_ins_template[605] = {
 		ship_group = 1150005,
 		name = "Kurumi Tokisaki ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251120_kuangsan4JdXmsogDGS7QQ4F.png",
 		title = "",
-		sculpture = "kuangsan",
+		message_persist = "ins_605",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_605",
+		sculpture = "kuangsan",
 		id = 605,
 		group_id = 605,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26011,16 +26011,16 @@ end)()
 	pg.base.activity_ins_template[606] = {
 		ship_group = 1150004,
 		name = "Yoshino",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251120_sisinaiFVXwNUI6FDTZPDY6.png",
 		title = "",
-		sculpture = "sisinai",
+		message_persist = "ins_606",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_606",
+		sculpture = "sisinai",
 		id = 606,
 		group_id = 606,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26053,16 +26053,16 @@ end)()
 	pg.base.activity_ins_template[607] = {
 		ship_group = 1150003,
 		name = "Itsuka Kotori",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251120_qinliGW1YDtkvM5jXW64E.png",
 		title = "",
-		sculpture = "qinli",
+		message_persist = "ins_607",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_607",
+		sculpture = "qinli",
 		id = 607,
 		group_id = 607,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26095,16 +26095,16 @@ end)()
 	pg.base.activity_ins_template[608] = {
 		ship_group = 1150006,
 		name = "Yamai Kguya Yamai Yuzuru",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251120_bawufXDbvLSfTS69gNWN.png",
 		title = "",
-		sculpture = "bawu",
+		message_persist = "ins_608",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_608",
+		sculpture = "bawu",
 		id = 608,
 		group_id = 608,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26137,16 +26137,16 @@ end)()
 	pg.base.activity_ins_template[609] = {
 		ship_group = 1150001,
 		name = "Yatogami Tōka",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251120_shixiangjMFzYCWWn5CzxEk9.png",
 		title = "",
-		sculpture = "shixiang",
+		message_persist = "ins_609",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_609",
+		sculpture = "shixiang",
 		id = 609,
 		group_id = 609,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26181,16 +26181,16 @@ end)()
 	pg.base.activity_ins_template[610] = {
 		ship_group = 10235,
 		name = "Pasadena",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251218_pasadinaaF7tS1iBQw07N3xT.png",
 		title = "",
-		sculpture = "pasadina",
+		message_persist = "ins_610",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_610",
+		sculpture = "pasadina",
 		id = 610,
 		group_id = 610,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26223,16 +26223,16 @@ end)()
 	pg.base.activity_ins_template[611] = {
 		ship_group = 10110,
 		name = "William D. Porter",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251218_boteB8R5oh3g1KImYkrV.png",
 		title = "",
-		sculpture = "bote",
+		message_persist = "ins_611",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_611",
+		sculpture = "bote",
 		id = 611,
 		group_id = 611,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26265,16 +26265,16 @@ end)()
 	pg.base.activity_ins_template[612] = {
 		ship_group = 10716,
 		name = "Lexington II",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251218_liekexingdunIIxnLUEEFQ7yJDmvwt.png",
 		title = "",
-		sculpture = "liekexingdunII",
+		message_persist = "ins_612",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_612",
+		sculpture = "liekexingdunII",
 		id = 612,
 		group_id = 612,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26308,16 +26308,16 @@ end)()
 	pg.base.activity_ins_template[613] = {
 		ship_group = 10725,
 		name = "Cowpens",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251218_kebensigJqqJN4GlWXFfv47.png",
 		title = "",
-		sculpture = "kebensi",
+		message_persist = "ins_613",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_613",
+		sculpture = "kebensi",
 		id = 613,
 		group_id = 613,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26350,16 +26350,16 @@ end)()
 	pg.base.activity_ins_template[614] = {
 		ship_group = 10155,
 		name = "Clarence K. Bronson",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251218_kelalunsiugkEZ6A1edr1Gp2b.png",
 		title = "",
-		sculpture = "kelalunsi",
+		message_persist = "ins_614",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_614",
+		sculpture = "kelalunsi",
 		id = 614,
 		group_id = 614,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26392,16 +26392,16 @@ end)()
 	pg.base.activity_ins_template[615] = {
 		ship_group = 119901,
 		name = "Gouden leeuw",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251225_jinshiKgCLqa3hTJzhjFBc.png",
 		title = "",
-		sculpture = "jinshi",
+		message_persist = "ins_615",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_615",
+		sculpture = "jinshi",
 		id = 615,
 		group_id = 615,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26434,16 +26434,16 @@ end)()
 	pg.base.activity_ins_template[616] = {
 		ship_group = 49910,
 		name = "Mecklenburg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251225_meikelunbaop91segGnEdtsah5o.png",
 		title = "",
-		sculpture = "meikelunbao",
+		message_persist = "ins_616",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_616",
+		sculpture = "meikelunbao",
 		id = 616,
 		group_id = 616,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26476,16 +26476,16 @@ end)()
 	pg.base.activity_ins_template[617] = {
 		ship_group = 79903,
 		name = "Dmitri Donskoi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251225_dimitelizNpNGE9TjtSvYwgg.png",
 		title = "",
-		sculpture = "dimiteli",
+		message_persist = "ins_617",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_617",
+		sculpture = "dimiteli",
 		id = 617,
 		group_id = 617,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26518,16 +26518,16 @@ end)()
 	pg.base.activity_ins_template[618] = {
 		ship_group = 19906,
 		name = "Kansas",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251225_kansasiZ8QTMr5e6OrS0QfI.png",
 		title = "",
-		sculpture = "kansasi",
+		message_persist = "ins_618",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_618",
+		sculpture = "kansasi",
 		id = 618,
 		group_id = 618,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26560,16 +26560,16 @@ end)()
 	pg.base.activity_ins_template[619] = {
 		ship_group = 69903,
 		name = "Cuniberti",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/251225_kunibeierdiLv0Lic6DZlVCYE3l.png",
 		title = "",
-		sculpture = "kunibeierdi",
+		message_persist = "ins_619",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_619",
+		sculpture = "kunibeierdi",
 		id = 619,
 		group_id = 619,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2025,
@@ -26602,16 +26602,16 @@ end)()
 	pg.base.activity_ins_template[620] = {
 		ship_group = 30311,
 		name = "Takao",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260122_gaoxiongUpOIqgkG4aLDNhof.png",
 		title = "",
-		sculpture = "gaoxiong",
+		message_persist = "ins_620",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_620",
+		sculpture = "gaoxiong",
 		id = 620,
 		group_id = 620,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26645,16 +26645,16 @@ end)()
 	pg.base.activity_ins_template[621] = {
 		ship_group = 60509,
 		name = "Francesco Caracciolo",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260122_fulangxisikevCid4PrTkWhwiKOm.png",
 		title = "",
-		sculpture = "fulangxisike",
+		message_persist = "ins_621",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_621",
+		sculpture = "fulangxisike",
 		id = 621,
 		group_id = 621,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26687,16 +26687,16 @@ end)()
 	pg.base.activity_ins_template[622] = {
 		ship_group = 60204,
 		name = "Alberto di Giussano",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260122_aerbeituocu9FOhN9ovPuCbsd.png",
 		title = "",
-		sculpture = "aerbeituo",
+		message_persist = "ins_622",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_622",
+		sculpture = "aerbeituo",
 		id = 622,
 		group_id = 622,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26729,16 +26729,16 @@ end)()
 	pg.base.activity_ins_template[623] = {
 		ship_group = 60112,
 		name = "Ugolino Vivaldi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260122_wugelini8xVFOH1XUvlNWg7Q.png",
 		title = "",
-		sculpture = "wugelini",
+		message_persist = "ins_623",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_623",
+		sculpture = "wugelini",
 		id = 623,
 		group_id = 623,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26771,16 +26771,16 @@ end)()
 	pg.base.activity_ins_template[624] = {
 		ship_group = 10520,
 		name = "Alabama",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260122_alabama7kziH7sMh44kShTP.png",
 		title = "",
-		sculpture = "alabama",
+		message_persist = "ins_624",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_624",
+		sculpture = "alabama",
 		id = 624,
 		group_id = 624,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26813,16 +26813,16 @@ end)()
 	pg.base.activity_ins_template[625] = {
 		ship_group = 50302,
 		name = "Chang Wu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260212_zhangwuUzrsUYGZtE14YFbc.png",
 		title = "",
-		sculpture = "zhangwu",
+		message_persist = "ins_625",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_625",
+		sculpture = "zhangwu",
 		id = 625,
 		group_id = 625,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26856,16 +26856,16 @@ end)()
 	pg.base.activity_ins_template[626] = {
 		ship_group = 50212,
 		name = "Hai Chou",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260212_haichouVRhLJKYutIenYG2g.png",
 		title = "",
-		sculpture = "haichou",
+		message_persist = "ins_626",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_626",
+		sculpture = "haichou",
 		id = 626,
 		group_id = 626,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26898,16 +26898,16 @@ end)()
 	pg.base.activity_ins_template[627] = {
 		ship_group = 30708,
 		name = "Shinano",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260212_xinnongpUztdp93M7OShNUq.png",
 		title = "",
-		sculpture = "xinnong",
+		message_persist = "ins_627",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_627",
+		sculpture = "xinnong",
 		id = 627,
 		group_id = 627,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26940,16 +26940,16 @@ end)()
 	pg.base.activity_ins_template[628] = {
 		ship_group = 50107,
 		name = "Fei Yuen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260212_feiyunoR227DdshUHMdtHp.png",
 		title = "",
-		sculpture = "feiyun",
+		message_persist = "ins_628",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_628",
+		sculpture = "feiyun",
 		id = 628,
 		group_id = 628,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -26982,16 +26982,16 @@ end)()
 	pg.base.activity_ins_template[629] = {
 		ship_group = 49902,
 		name = "SymphonicStigma",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260212_feiteliedadiA7xyjLjzDNrVgiuz.png",
 		title = "",
-		sculpture = "feiteliedadi",
+		message_persist = "ins_629",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_629",
+		sculpture = "feiteliedadi",
 		id = 629,
 		group_id = 629,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27024,16 +27024,16 @@ end)()
 	pg.base.activity_ins_template[630] = {
 		ship_group = 70303,
 		name = "Moskva",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260226_mosikegCHu4bLaYJSyJuyw.png",
 		title = "",
-		sculpture = "mosike",
+		message_persist = "ins_630",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_630",
+		sculpture = "mosike",
 		id = 630,
 		group_id = 630,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27066,16 +27066,16 @@ end)()
 	pg.base.activity_ins_template[631] = {
 		ship_group = 70113,
 		name = "Ozornoy",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260226_wanpizuOQLDzrOK5lF8nj.png",
 		title = "",
-		sculpture = "wanpi",
+		message_persist = "ins_631",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_631",
+		sculpture = "wanpi",
 		id = 631,
 		group_id = 631,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27108,16 +27108,16 @@ end)()
 	pg.base.activity_ins_template[632] = {
 		ship_group = 70209,
 		name = "Krasny Kavkaz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260226_hongseshanmai4J33PXn7FYSaejsU.png",
 		title = "",
-		sculpture = "hongseshanmai",
+		message_persist = "ins_632",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_632",
+		sculpture = "hongseshanmai",
 		id = 632,
 		group_id = 632,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27150,16 +27150,16 @@ end)()
 	pg.base.activity_ins_template[633] = {
 		ship_group = 70210,
 		name = "Bogatyr",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260226_bojiatelirAJYQq1TZb2Y6JLx.png",
 		title = "",
-		sculpture = "bojiateli",
+		message_persist = "ins_633",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_633",
+		sculpture = "bojiateli",
 		id = 633,
 		group_id = 633,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27192,16 +27192,16 @@ end)()
 	pg.base.activity_ins_template[634] = {
 		ship_group = 30717,
 		name = "Unryū",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260326_yunlong2Zx0i2l6dav8zElm.png",
 		title = "",
-		sculpture = "yunlong",
+		message_persist = "ins_634",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_634",
+		sculpture = "yunlong",
 		id = 634,
 		group_id = 634,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27234,16 +27234,16 @@ end)()
 	pg.base.activity_ins_template[635] = {
 		ship_group = 30228,
 		name = "Kizu",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260326_mujinD6EopPEDVIclQT47.png",
 		title = "",
-		sculpture = "mujin",
+		message_persist = "ins_635",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_635",
+		sculpture = "mujin",
 		id = 635,
 		group_id = 635,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27276,16 +27276,16 @@ end)()
 	pg.base.activity_ins_template[636] = {
 		ship_group = 30229,
 		name = "Nayoro",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260326_mingjiO6qUqxkhGvob1lLw.png",
 		title = "",
-		sculpture = "mingji",
+		message_persist = "ins_636",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_636",
+		sculpture = "mingji",
 		id = 636,
 		group_id = 636,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27318,16 +27318,16 @@ end)()
 	pg.base.activity_ins_template[637] = {
 		ship_group = 10990,
 		name = "Elise",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260417DOA_yilisivRxdPHqhS625LGo0.png",
 		title = "",
-		sculpture = "yilisi_DOA",
+		message_persist = "ins_637",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_637",
+		sculpture = "yilisi_DOA",
 		id = 637,
 		group_id = 637,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27360,16 +27360,16 @@ end)()
 	pg.base.activity_ins_template[638] = {
 		ship_group = 10991,
 		name = "Shizuku",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260417DOA_na7VVh5d8tnraRnPvy.png",
 		title = "",
-		sculpture = "na_DOA",
+		message_persist = "ins_638",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_638",
+		sculpture = "na_DOA",
 		id = 638,
 		group_id = 638,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27402,16 +27402,16 @@ end)()
 	pg.base.activity_ins_template[639] = {
 		ship_group = 10992,
 		name = "Shandy",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260417DOA_xiangdixMvsqnKWndLvty7s.png",
 		title = "",
-		sculpture = "xiangdi_DOA",
+		message_persist = "ins_639",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_639",
+		sculpture = "xiangdi_DOA",
 		id = 639,
 		group_id = 639,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27444,16 +27444,16 @@ end)()
 	pg.base.activity_ins_template[640] = {
 		ship_group = 10993,
 		name = "Tsukushi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260417DOA_zhuzib6OApJE8uC4SBsec.png",
 		title = "",
-		sculpture = "zhuzi_DOA",
+		message_persist = "ins_640",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_640",
+		sculpture = "zhuzi_DOA",
 		id = 640,
 		group_id = 640,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27486,16 +27486,16 @@ end)()
 	pg.base.activity_ins_template[641] = {
 		ship_group = 10994,
 		name = "Patty",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260417DOA_paidiiqiMsC88yXuOGUr2.png",
 		title = "",
-		sculpture = "paidi_DOA",
+		message_persist = "ins_641",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_641",
+		sculpture = "paidi_DOA",
 		id = 641,
 		group_id = 641,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27528,16 +27528,16 @@ end)()
 	pg.base.activity_ins_template[642] = {
 		ship_group = 10995,
 		name = "Yukino",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260417DOA_qiannaiBwyUtrDux7rSrMPg.png",
 		title = "",
-		sculpture = "qiannai_DOA",
+		message_persist = "ins_642",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_642",
+		sculpture = "qiannai_DOA",
 		id = 642,
 		group_id = 642,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27570,16 +27570,16 @@ end)()
 	pg.base.activity_ins_template[650] = {
 		ship_group = 90107,
 		name = "Mogador",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260528_mojiaduoer8ST2s74KVqEaWODu.png",
 		title = "",
-		sculpture = "mojiaduoer_4",
+		message_persist = "ins_650",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_650",
+		sculpture = "mojiaduoer_4",
 		id = 650,
 		group_id = 650,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27612,16 +27612,16 @@ end)()
 	pg.base.activity_ins_template[651] = {
 		ship_group = 20135,
 		name = "Janus",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260528_yanusiRmKV1SxJiQbkeCOy.png",
 		title = "",
-		sculpture = "yanusi_7",
+		message_persist = "ins_651",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_651",
+		sculpture = "yanusi_7",
 		id = 651,
 		group_id = 651,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27654,16 +27654,16 @@ end)()
 	pg.base.activity_ins_template[652] = {
 		ship_group = 40207,
 		name = "Emden ",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260528_aimudengVHTsIkTCSfK4quI1.png",
 		title = "",
-		sculpture = "aimudeng_5",
+		message_persist = "ins_652",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_652",
+		sculpture = "aimudeng_5",
 		id = 652,
 		group_id = 652,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27696,16 +27696,16 @@ end)()
 	pg.base.activity_ins_template[653] = {
 		ship_group = 30405,
 		name = "Amagi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260528_tianchengcvmAMsD4VOPAoaRamn.png",
 		title = "",
-		sculpture = "tiancheng_cv_3",
+		message_persist = "ins_653",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_653",
+		sculpture = "tiancheng_cv_3",
 		id = 653,
 		group_id = 653,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27738,16 +27738,16 @@ end)()
 	pg.base.activity_ins_template[654] = {
 		ship_group = 49906,
 		name = "August.V.Parseval",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260528_aogusiterV4F6FaDIOTul6wx.png",
 		title = "",
-		sculpture = "aogusite_4",
+		message_persist = "ins_654",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_654",
+		sculpture = "aogusite_4",
 		id = 654,
 		group_id = 654,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27780,16 +27780,16 @@ end)()
 	pg.base.activity_ins_template[644] = {
 		ship_group = 40815,
 		name = "U-2501>w<",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260520_U25011zEfHem9uMyHI2CE.png",
 		title = "",
-		sculpture = "u2501",
+		message_persist = "ins_644",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_644",
+		sculpture = "u2501",
 		id = 644,
 		group_id = 644,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27822,16 +27822,16 @@ end)()
 	pg.base.activity_ins_template[646] = {
 		ship_group = 40507,
 		name = "Götz von Berlichingen",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260520_gezi0udHZa8KBXFbE6xJ.png",
 		title = "",
-		sculpture = "gezi",
+		message_persist = "ins_646",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_646",
+		sculpture = "gezi",
 		id = 646,
 		group_id = 646,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27864,16 +27864,16 @@ end)()
 	pg.base.activity_ins_template[647] = {
 		ship_group = 40317,
 		name = "Prinz Moritz",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260520_moliciCYkonoz7udoQ4SOl.png",
 		title = "",
-		sculpture = "molici",
+		message_persist = "ins_647",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_647",
+		sculpture = "molici",
 		id = 647,
 		group_id = 647,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27907,16 +27907,16 @@ end)()
 	pg.base.activity_ins_template[648] = {
 		ship_group = 40114,
 		name = "Zerstörer14",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260520_Z14W3FPHJbgqXGBqXja.png",
 		title = "",
-		sculpture = "Z14",
+		message_persist = "ins_648",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_648",
+		sculpture = "Z14",
 		id = 648,
 		group_id = 648,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27949,16 +27949,16 @@ end)()
 	pg.base.activity_ins_template[649] = {
 		ship_group = 40115,
 		name = "Fahrzeugkiller15",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260520_Z15EFkXnH8LURNwoiM1.png",
 		title = "",
-		sculpture = "Z15",
+		message_persist = "ins_649",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_649",
+		sculpture = "Z15",
 		id = 649,
 		group_id = 649,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -27992,16 +27992,16 @@ end)()
 	pg.base.activity_ins_template[643] = {
 		ship_group = 40152,
 		name = "Blitz-Z52",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260514_Z52flU4zLOcOkLLWqho.png",
 		title = "",
-		sculpture = "Z52",
+		message_persist = "ins_643",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_643",
+		sculpture = "Z52",
 		id = 643,
 		group_id = 643,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28034,16 +28034,16 @@ end)()
 	pg.base.activity_ins_template[655] = {
 		ship_group = 81801,
 		name = "Cherbourg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260625_sebao73qtVT1YqHWZlFBa.png",
 		title = "",
-		sculpture = "sebao",
+		message_persist = "ins_655",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_655",
+		sculpture = "sebao",
 		id = 655,
 		group_id = 655,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28076,16 +28076,16 @@ end)()
 	pg.base.activity_ins_template[656] = {
 		ship_group = 80602,
 		name = "Arromanches",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260625_aluomangshidGMSqMPArwBuHWo4.png",
 		title = "",
-		sculpture = "aluomangshi",
+		message_persist = "ins_656",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_656",
+		sculpture = "aluomangshi",
 		id = 656,
 		group_id = 656,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28119,16 +28119,16 @@ end)()
 	pg.base.activity_ins_template[657] = {
 		ship_group = 80106,
 		name = "L'Intrépide",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260625_wujuvIiPeRndf1gU0z0L.png",
 		title = "",
-		sculpture = "wuju",
+		message_persist = "ins_657",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_657",
+		sculpture = "wuju",
 		id = 657,
 		group_id = 657,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28161,16 +28161,16 @@ end)()
 	pg.base.activity_ins_template[658] = {
 		ship_group = 71379,
 		name = "A2",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260716_a2za1cuZaaulpx42mt.png",
 		title = "",
-		sculpture = "A2",
+		message_persist = "ins_658",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_658",
+		sculpture = "A2",
 		id = 658,
 		group_id = 658,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28203,16 +28203,16 @@ end)()
 	pg.base.activity_ins_template[659] = {
 		ship_group = 71380,
 		name = "2B",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260716_2bigfCRJz24jFrHmBG.png",
 		title = "",
-		sculpture = "2B",
+		message_persist = "ins_659",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_659",
+		sculpture = "2B",
 		id = 659,
 		group_id = 659,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28245,16 +28245,16 @@ end)()
 	pg.base.activity_ins_template[660] = {
 		ship_group = 20237,
 		name = "Superb",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260723_hualiPCmT8d1gdUOboPE8.png",
 		title = "",
-		sculpture = "huali",
+		message_persist = "ins_660",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_660",
+		sculpture = "huali",
 		id = 660,
 		group_id = 660,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28287,16 +28287,16 @@ end)()
 	pg.base.activity_ins_template[661] = {
 		ship_group = 20314,
 		name = "Surrey",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260723_salikMmqSy4oZ0VK2QZl.png",
 		title = "",
-		sculpture = "Sali",
+		message_persist = "ins_661",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_661",
+		sculpture = "Sali",
 		id = 661,
 		group_id = 661,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28329,16 +28329,16 @@ end)()
 	pg.base.activity_ins_template[662] = {
 		ship_group = 20115,
 		name = "Griffin",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260723_gelifenHykxwnvTj0d8l8Uv.png",
 		title = "",
-		sculpture = "gelifen",
+		message_persist = "ins_662",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_662",
+		sculpture = "gelifen",
 		id = 662,
 		group_id = 662,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28372,16 +28372,16 @@ end)()
 	pg.base.activity_ins_template[668] = {
 		ship_group = 30119,
 		name = "Amatsukaze",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260813_SN3i3r1CstRm1Oug.png",
 		title = "",
-		sculpture = "tianjinfeng",
+		message_persist = "ins_668",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_668",
+		sculpture = "tianjinfeng",
 		id = 668,
 		group_id = 668,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28415,16 +28415,16 @@ end)()
 	pg.base.activity_ins_template[663] = {
 		ship_group = 10720,
 		name = "Bennington",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260813_vLshC6JBNtrIB7Up.png",
 		title = "",
-		sculpture = "benningdun",
+		message_persist = "ins_663",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_663",
+		sculpture = "benningdun",
 		id = 663,
 		group_id = 663,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28457,16 +28457,16 @@ end)()
 	pg.base.activity_ins_template[664] = {
 		ship_group = 10236,
 		name = "Vicksburg",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260813_uIIdptXLd6QGwiJa.png",
 		title = "",
-		sculpture = "weikesibao",
+		message_persist = "ins_664",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_664",
+		sculpture = "weikesibao",
 		id = 664,
 		group_id = 664,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28499,16 +28499,16 @@ end)()
 	pg.base.activity_ins_template[665] = {
 		ship_group = 10156,
 		name = "Collett",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260813_tfwGGL4TsqrJgvnt.png",
 		title = "",
-		sculpture = "kelaite",
+		message_persist = "ins_665",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_665",
+		sculpture = "kelaite",
 		id = 665,
 		group_id = 665,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28541,16 +28541,16 @@ end)()
 	pg.base.activity_ins_template[666] = {
 		ship_group = 10157,
 		name = "Harrison",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260813_8ZNZxUrsTOEj1r7D.png",
 		title = "",
-		sculpture = "halisen",
+		message_persist = "ins_666",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_666",
+		sculpture = "halisen",
 		id = 666,
 		group_id = 666,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28584,16 +28584,16 @@ end)()
 	pg.base.activity_ins_template[667] = {
 		ship_group = 10158,
 		name = "John Rodgers",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260813_qeDJ7UAYL0WGZq4S.png",
 		title = "",
-		sculpture = "yuehanluojiesi",
+		message_persist = "ins_667",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_667",
+		sculpture = "yuehanluojiesi",
 		id = 667,
 		group_id = 667,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28627,16 +28627,16 @@ end)()
 	pg.base.activity_ins_template[669] = {
 		ship_group = 20238,
 		name = "Tiger",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260908_huC6fJIPyL8kxAq0Ze.png",
 		title = "",
-		sculpture = "hu",
+		message_persist = "ins_669",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_669",
+		sculpture = "hu",
 		id = 669,
 		group_id = 669,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28669,16 +28669,16 @@ end)()
 	pg.base.activity_ins_template[670] = {
 		ship_group = 30409,
 		name = "Azuchi",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260908_antum47khkGBLgnkajkq.png",
 		title = "",
-		sculpture = "antu",
+		message_persist = "ins_670",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_670",
+		sculpture = "antu",
 		id = 670,
 		group_id = 670,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28712,16 +28712,16 @@ end)()
 	pg.base.activity_ins_template[671] = {
 		ship_group = 31703,
 		name = "I14",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260908_i149DPTUrujhjwM35Du.png",
 		title = "",
-		sculpture = "I14",
+		message_persist = "ins_671",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_671",
+		sculpture = "I14",
 		id = 671,
 		group_id = 671,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28755,16 +28755,16 @@ end)()
 	pg.base.activity_ins_template[672] = {
 		ship_group = 20140,
 		name = "Hasty",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260908_congmangoj36lbDIdwgf1ZYT.png",
 		title = "",
-		sculpture = "congmang",
+		message_persist = "ins_672",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_672",
+		sculpture = "congmang",
 		id = 672,
 		group_id = 672,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28797,16 +28797,16 @@ end)()
 	pg.base.activity_ins_template[673] = {
 		ship_group = 20119,
 		name = "Hostile",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "https://blhxstatic.yo-star.com/pic/260908_diduizemwC6nQJfkJTfuU.png",
 		title = "",
-		sculpture = "didui",
+		message_persist = "ins_673",
 		is_active = 0,
 		official_type = 0,
-		message_persist = "ins_673",
+		sculpture = "didui",
 		id = 673,
 		group_id = 673,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28840,16 +28840,16 @@ end)()
 	pg.base.activity_ins_template[674] = {
 		ship_group = 960017,
 		name = "Mercury",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "shuixinghao",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "shuixinghao",
 		id = 674,
 		group_id = 674,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28868,16 +28868,16 @@ end)()
 	pg.base.activity_ins_template[675] = {
 		ship_group = 960018,
 		name = "Jernbarden",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "tiejiaohao",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "tiejiaohao",
 		id = 675,
 		group_id = 675,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28896,16 +28896,16 @@ end)()
 	pg.base.activity_ins_template[676] = {
 		ship_group = 960019,
 		name = "Selimiye",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "sailimiye",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "sailimiye",
 		id = 676,
 		group_id = 676,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28924,16 +28924,16 @@ end)()
 	pg.base.activity_ins_template[677] = {
 		ship_group = 960020,
 		name = "Ormen Lange",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "changshehao",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "changshehao",
 		id = 677,
 		group_id = 677,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28952,16 +28952,16 @@ end)()
 	pg.base.activity_ins_template[678] = {
 		ship_group = 960021,
 		name = "Real bey",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "leiyierbei",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "leiyierbei",
 		id = 678,
 		group_id = 678,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -28980,16 +28980,16 @@ end)()
 	pg.base.activity_ins_template[679] = {
 		ship_group = 118001,
 		name = "Liliel Angel Paratroopers",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "lilisha",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "lilisha",
 		id = 679,
 		group_id = 679,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29008,16 +29008,16 @@ end)()
 	pg.base.activity_ins_template[680] = {
 		ship_group = 118002,
 		name = "Miriella Angel Paratroopers",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "jumeihuali",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "jumeihuali",
 		id = 680,
 		group_id = 680,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29036,16 +29036,16 @@ end)()
 	pg.base.activity_ins_template[681] = {
 		ship_group = 70511,
 		name = "Imperatritsa Mariya",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "maliyahuanghou",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "maliyahuanghou",
 		id = 681,
 		group_id = 681,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29064,16 +29064,16 @@ end)()
 	pg.base.activity_ins_template[682] = {
 		ship_group = 70510,
 		name = "Sinop",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "xinuopu",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "xinuopu",
 		id = 682,
 		group_id = 682,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29092,16 +29092,16 @@ end)()
 	pg.base.activity_ins_template[683] = {
 		ship_group = 70213,
 		name = "Molotov",
-		oalist_pic_persist = "",
 		type = 1,
 		picture_persist = "",
 		title = "",
-		sculpture = "moluotuofu",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "moluotuofu",
 		id = 683,
 		group_id = 683,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29120,16 +29120,16 @@ end)()
 	pg.base.activity_ins_template[20001] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "饅頭ニュースのフォローお願いします！",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20001,
 		group_id = 20001,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29148,16 +29148,16 @@ end)()
 	pg.base.activity_ins_template[20002] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "「母港ニュース」サラトガ映画製作所に新技術導入",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20002,
 		group_id = 20002,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29176,16 +29176,16 @@ end)()
 	pg.base.activity_ins_template[20003] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "「母港物語」いよいよクライマックス！指揮官の常駐スポットNo.1を探れ！撫順の奇妙な大冒険（1）",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 1,
-		message_persist = "",
+		sculpture = "",
 		id = 20003,
 		group_id = 20003,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29204,16 +29204,16 @@ end)()
 	pg.base.activity_ins_template[20004] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港ファッション】爽やかサマー、トレンドを先取り",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20004,
 		group_id = 20004,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29232,16 +29232,16 @@ end)()
 	pg.base.activity_ins_template[20006] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "「母港物語」新ロケーションが解禁！撫順の奇妙な大冒険（2）",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 1,
-		message_persist = "",
+		sculpture = "",
 		id = 20006,
 		group_id = 20006,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29260,16 +29260,16 @@ end)()
 	pg.base.activity_ins_template[20005] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "「母港特ダネ」バカンスの最新情報！！",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20005,
 		group_id = 20005,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29288,16 +29288,16 @@ end)()
 	pg.base.activity_ins_template[20007] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "「母港物語」火山の謎を探ろう！撫順の奇妙な大冒険（3）",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 1,
-		message_persist = "",
+		sculpture = "",
 		id = 20007,
 		group_id = 20007,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29316,16 +29316,16 @@ end)()
 	pg.base.activity_ins_template[20008] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港ニュース】ドリームサーカスが開幕、連日大盛況！",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20008,
 		group_id = 20008,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29344,16 +29344,16 @@ end)()
 	pg.base.activity_ins_template[20011] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港ニュース】シーサイドスピードバトル――新たなレース企画を発表！",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20011,
 		group_id = 20011,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29372,16 +29372,16 @@ end)()
 	pg.base.activity_ins_template[20012] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港ファッション】近づく轟音、「戦装束」の準備はいかが？",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20012,
 		group_id = 20012,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29400,16 +29400,16 @@ end)()
 	pg.base.activity_ins_template[20009] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "「母港特ダネ」もしかして良いことかも？",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20009,
 		group_id = 20009,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29428,16 +29428,16 @@ end)()
 	pg.base.activity_ins_template[20010] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港取材】怪談作家プリンツ・モーリッツに特別インタビュー！",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20010,
 		group_id = 20010,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29456,16 +29456,16 @@ end)()
 	pg.base.activity_ins_template[20013] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港ニュース】母港幸福度調査、実施中！今、あなたは幸せですか？",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20013,
 		group_id = 20013,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29484,16 +29484,16 @@ end)()
 	pg.base.activity_ins_template[20014] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "「母港物語」幽霊現る！？ 重桜温泉大浴場で心霊現象か！？",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 1,
-		message_persist = "",
+		sculpture = "",
 		id = 20014,
 		group_id = 20014,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29512,16 +29512,16 @@ end)()
 	pg.base.activity_ins_template[20015] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港物語】大募集！あなたにとって「ロマン」とは？",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 1,
-		message_persist = "",
+		sculpture = "",
 		id = 20015,
 		group_id = 20015,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29540,16 +29540,16 @@ end)()
 	pg.base.activity_ins_template[20016] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港特ダネ】ハロウィンイベント中に奇妙な現象が起きても、それは正常です ",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20016,
 		group_id = 20016,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29568,16 +29568,16 @@ end)()
 	pg.base.activity_ins_template[20017] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港インタビュー】明石さん独占取材――大商人伝説！",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 0,
-		message_persist = "",
+		sculpture = "",
 		id = 20017,
 		group_id = 20017,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,
@@ -29596,16 +29596,16 @@ end)()
 	pg.base.activity_ins_template[20018] = {
 		ship_group = 0,
 		name = "",
-		oalist_pic_persist = "",
 		type = 2,
 		picture_persist = "",
 		title = "【母港物語】メークレンブルクの空飛ぶ冒険記",
-		sculpture = "",
+		message_persist = "",
 		is_active = 1,
 		official_type = 1,
-		message_persist = "",
+		sculpture = "",
 		id = 20018,
 		group_id = 20018,
+		oalist_pic_persist = "",
 		time = {
 			{
 				2026,

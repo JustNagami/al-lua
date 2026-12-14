@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "队伍中存在任意FF，旗舰受到伤害降低，依据指挥属性",
 	time = 0,
-	color = "yellow",
+	name = "队伍中存在任意FF，旗舰受到伤害降低，依据指挥属性",
+	init_effect = "",
+	id = 40490,
 	picture = "",
 	desc = "该入口提供战外挂载到战内",
 	stack = 1,
-	id = 40490,
+	color = "yellow",
 	icon = 40490,
 	last_effect = "",
 	effect_list = {

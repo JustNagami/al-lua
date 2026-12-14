@@ -669,8 +669,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 1,
 						mapType = 2,
+						lastDigit = 1,
 						leastChapterId = 10101
 					}
 				},
@@ -717,8 +717,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 2,
 						mapType = 2,
+						lastDigit = 2,
 						leastChapterId = 10102
 					}
 				},
@@ -765,8 +765,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 3,
 						mapType = 2,
+						lastDigit = 3,
 						leastChapterId = 10103
 					}
 				},
@@ -813,8 +813,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 4,
 						mapType = 2,
+						lastDigit = 4,
 						leastChapterId = 10104
 					}
 				},
@@ -860,8 +860,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 1,
 						mapType = 2,
+						lastDigit = 1,
 						leastChapterId = 10301
 					}
 				},
@@ -900,8 +900,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 2,
 						mapType = 2,
+						lastDigit = 2,
 						leastChapterId = 10302
 					}
 				},
@@ -940,8 +940,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 3,
 						mapType = 2,
+						lastDigit = 3,
 						leastChapterId = 10303
 					}
 				},
@@ -980,8 +980,8 @@ pg.base.item_lack = {}
 					"scene level",
 					{},
 					{
-						lastDigit = 4,
 						mapType = 2,
+						lastDigit = 4,
 						leastChapterId = 10304
 					}
 				},

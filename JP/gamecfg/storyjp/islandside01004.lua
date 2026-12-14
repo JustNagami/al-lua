@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01004",
 	mode = 10,
+	id = "ISLANDSIDE01004",
 	map = {
 		{
 			100200,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "ふぅ……急ぎの仕事はすべて完了！これで港も落ち着いたなぁ",
 			animation = "rest",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "ふぅ……急ぎの仕事はすべて完了！これで港も落ち着いたなぁ",
 			face2Face = {
 				{
 					0,
@@ -35,103 +35,103 @@ return {
 			}
 		},
 		{
+			say = "本当に、いつ見ても気持ちのいい光景だよ",
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "本当に、いつ見ても気持ちのいい光景だよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "えっ？指揮官！何か新しい指示でも？",
 			animation = "doubt",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "えっ？指揮官！何か新しい指示でも？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――最近お疲れさま。何か必要なこととかってある？手助けになるようなものなら何でもいい",
 			animation = "talk",
 			characterId = 0,
-			say = "――最近お疲れさま。何か必要なこととかってある？手助けになるようなものなら何でもいい",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "なんだか願い事みたい……そうだなぁ……ずっと指揮官のために働きたい！",
 			animation = "clap",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "なんだか願い事みたい……そうだなぁ……ずっと指揮官のために働きたい！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "依頼管理人",
-			characterId = 100200,
 			say = "港がスムーズに動いてる盛況を見てるだけで、私のモチベはフルチャージだからっ！",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "でも……そうは言っても、私ってけっこう四季に影響されやすくて……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "でも……そうは言っても、私ってけっこう四季に影響されやすくて……",
+			subName = "依頼管理人",
+			characterId = 100200,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "季節によって眠くなったり、だるくなったりして……もっと元気があれば、たくさんのお仕事ができるのにね～",
 			animation = "talk",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "季節によって眠くなったり、だるくなったりして……もっと元気があれば、たくさんのお仕事ができるのにね～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "なので、何か手助けになるようなものって言ったら……",
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "なので、何か手助けになるようなものって言ったら……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "たぶん、すぐに元気が出て、頭が冴えるようなものかな？",
 			animation = "think",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "たぶん、すぐに元気が出て、頭が冴えるようなものかな？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "それがあればもっと集中できて、もっと効率よく指揮官からの任務をこなせると思う！",
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "それがあればもっと集中できて、もっと効率よく指揮官からの任務をこなせると思う！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――そうか……心当たりのありそうな人に聞いてみるよ",
 			animation = "nod",
 			characterId = 0,
-			say = "――そうか……心当たりのありそうな人に聞いてみるよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

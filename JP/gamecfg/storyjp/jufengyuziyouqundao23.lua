@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "その夜、金属の岩窟で一日中探索をして疲れたロイヤル・フォーチュンは木製のコンパスを手に、期待に胸を膨らませながら夢の世界へと旅立った——",
-			bgm = "story-tempest-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,28 +33,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-unknown-undefined",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "無限に広がる海には、ぎっしりと残響艦隊が並んでいた。",
-			bgm = "theme-unknown-undefined",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "だが、かつて無敵だったこの艦隊は今や絶体絶命の危機に陥っている。",
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私は……コンパイラー……",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたは▇ ▇ ▇ ▇ ▇のシステムに侵入し、▇ ▇の記録を改ざんした……",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなた、いったい何者……！？",
 			typewriter = {
 				speed = 0.05,
@@ -128,28 +128,28 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "天穹の上には、太陽よりも明るい光の塊が浮かんでいる。",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "天穹の上には、太陽よりも明るい光の塊が浮かんでいる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "光の中にはまるで無数の巨大な目があり、無感情で下にある全ての脅威を見下ろしていた。",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "光の中にはまるで無数の巨大な目があり、無感情で下にある全ての脅威を見下ろしていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -159,10 +159,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お前は▇ ▇ ▇ ▇ ▇の▇ ▇ ▇を▇ ▇ ▇ ▇ ▇ ▇に改造したのか？▇ ▇ ▇ ▇ ▇ ▇ ▇！？",
 			typewriter = {
 				speed = 0.05,
@@ -202,9 +202,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			bgm = "story-tempest-marching",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -215,17 +215,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンは驚きのあまり、手にした木製コンパスを落としそうになった。",
@@ -244,11 +244,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あのちびっ子、自分をコンパイラーだって言ったよね……？",
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それに、あの光の塊はいったい……",
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "何だかポリス連盟の「守り手への祝福」ルーンと似てる気がするけど……",

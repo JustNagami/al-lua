@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_666",
-			say = "チケット売り場に近寄ってみても誰もいなかった。",
 			bgm = "theme-magicalnight-mystic",
+			say = "チケット売り場に近寄ってみても誰もいなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_666",
 			say = "振り返って聞こうとしたとき、ここまで連れてきてくれた少女の姿はどこにもなかった。",
 			typewriter = {
@@ -76,9 +76,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			bgName = "star_level_bg_665",
 			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = "login",
@@ -88,17 +88,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -141,10 +141,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――危ない！",
 			typewriter = {
@@ -213,11 +213,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "ふふふ♪普通の歓迎より、こういう開場の方ずっと面白いでしょう？",
@@ -292,10 +292,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――……え？",
 			typewriter = {
@@ -384,10 +384,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――まだチケットを買ってないんだけど……",
 			typewriter = {
@@ -401,10 +401,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――そもそも、なんでこんなところに突然サーカスキャンプが……というかこれは許可を取ったの？",
 			typewriter = {
@@ -413,11 +413,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "あらあら、お客人ったら真面目～。ふふふ♪",
@@ -442,14 +442,14 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "彼女は一歩近づき、そっと指でこちらの胸元に円を描いた。",
 			hideRecordIco = true,
+			actor = 818011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "彼女は一歩近づき、そっと指でこちらの胸元に円を描いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -486,11 +486,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "私は……そういう手助けが大好き♪",
@@ -504,10 +504,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――どういう意味？",
 			typewriter = {
@@ -546,11 +546,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "{playername}、楽しんでいって",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "ここで、あなたの答えを待ってるわぁ",

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-battle-16bit-sfc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "パスコードを入力すると、アカシタワーの地下区域にあるハイヴベースのドアが開いた。",
-			bgm = "story-battle-16bit-sfc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "地図に従って進んでいくと、三人は「レストラン」と書かれたエリアにたどり着いた。",
@@ -44,29 +44,29 @@ return {
 			}
 		},
 		{
-			actor = 100020,
-			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "姉ちゃんたち、もしかして道を間違えたプリン？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,12 +87,12 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100000,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん、確かにレストランっぽくないプリン……あ、見て、箱の中に何かあるプリン！",
 			typewriter = {
 				speed = 0.05,
@@ -100,8 +100,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -188,12 +188,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "燃え上がれ、わたしのゴールデンソウルプリン！",
 			typewriter = {
 				speed = 0.05,
@@ -201,8 +201,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -213,8 +213,8 @@ return {
 		{
 			expression = 0,
 			side = 2,
-			bgName = "star_level_bg_148",
 			dir = 1,
+			bgName = "star_level_bg_148",
 			bgm = "login-2022401us",
 			actor = 100011,
 			nameColor = "#A9F548FF",
@@ -225,17 +225,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -243,13 +243,13 @@ return {
 			}
 		},
 		{
-			actor = 100020,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_148",
-			actorName = "二人",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 100020,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "お姉ちゃーん、プリーン！ 姉ちゃん、プリンー！",
 			typewriter = {
@@ -271,10 +271,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 100011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここは任せてプリン！",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 100011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "二人は先に行って、止まるんじゃないプリン！",
 			typewriter = {
 				speed = 0.05,
@@ -296,8 +296,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "こうして、ブリ戦隊の長女、試作型ブリMKIIは妹たちのために道を切り開くため、その場に留まることとなった――",

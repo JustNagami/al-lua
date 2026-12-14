@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光が消えた後、意識が戻った。",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "気分が悪いどころか、質の良い睡眠をしたようにスッキリしている。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "関連者の真意がどうであれ、とにかく今回も良い結果になった。",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "窓外へ目を向けると、そこには低木、雑草、それから酷く損壊した宮殿の遺跡があった。",
@@ -166,13 +166,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
+			hidePainting = true,
 			dir = 1,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "うっ……ここは……審判号でありますか？",
 			typewriter = {
 				speed = 0.05,
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "聞き覚えのある声が聞こえてきた。",
@@ -194,10 +194,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……あれ？指揮官……？もう帰ったのではありませんでしたか？",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……自分は夢でも見ているのでしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "来たって……どういう意味でしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "待ってください？！一緒にってことは…こ、これは夢ではなく、本当に指揮官たちと一緒に来てしまったのですか？！",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -286,10 +286,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "どうしてこうなったのですか！",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ああ……言われてみればそうかもしれません！まだ代金をいただいてませんから！",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "今貰ってもいいでしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "――延長、ですか？",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701110,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……世界を超えた傭兵契約、面白そうです！問題ないであります！",
 			typewriter = {
 				speed = 0.05,

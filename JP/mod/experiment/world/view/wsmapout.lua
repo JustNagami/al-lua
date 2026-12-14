@@ -2,15 +2,15 @@ local var_0_0 = class("WSMapOut", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	map = "table",
-	transform = "userdata",
-	emotion = "string",
 	gid = "number",
+	emotion = "string",
+	transform = "userdata",
 	emotionTFs = "table",
 	fleet = "table"
 }
 var_0_0.Listeners = {
-	onUpdateSelectedFleet = "OnUpdateSelectedFleet",
-	onUpdateFleetEmotion = "OnUpdateFleetEmotion"
+	onUpdateFleetEmotion = "OnUpdateFleetEmotion",
+	onUpdateSelectedFleet = "OnUpdateSelectedFleet"
 }
 
 function var_0_0.Build(arg_1_0)

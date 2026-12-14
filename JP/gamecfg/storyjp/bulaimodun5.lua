@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"今日はお休み相談屋\n\n<size=45>五 悩みを聞かせてちょうだい！</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
-			say = "部屋の外でボルチモアを見送った後、ブレマートンはこっちが贈った寝間着に着替えるために一度部屋に戻った。",
 			bgm = "story-richang-3",
+			say = "部屋の外でボルチモアを見送った後、ブレマートンはこっちが贈った寝間着に着替えるために一度部屋に戻った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "扉の前で待っている間、ふと床に「相談小屋」と書かれている立て札が落ちているのに気づいた。",
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "立て札を拾い上げた。",
@@ -60,29 +60,29 @@ return {
 			}
 		},
 		{
-			actor = 103244,
-			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 103244,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃじゃーん！お・ま・た・せ！ほら、よく似合ってるでしょ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,10 +98,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "って指揮官？なんでそこに立て札を立てたの？",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おっ！今の指揮官なんだか相談屋っぽい！",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあアタシもノリに合わせて～",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと…どこから話せばいいかな……",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "別に？それぐらいアタシには楽勝だよ！",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも強いて言えば、ストレスは確かにあったわね…",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "対面でもちゃんとお悩み解決できるか、自分のアドバイスは適切かどうか……このあたりかな？",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！だから結果は最高なの！",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……あとは……ふとした時に少し集中できなくなったというか……",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん？指揮官はどうしてテニスボールが当たったことを知ってるの？",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ！分かった！だからアタシに「しっかり休め」って作戦を立てたのね！",
 			typewriter = {
 				speed = 0.05,
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "こちらが頷くと、ブレマートンは明るい笑顔を見せた。",
@@ -333,10 +333,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "りょうかーい！指揮官とボルチモアの願いを叶えるためにもアタシ、きちんとリラックスして、しっかり休むよ～",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…でもその前にぃ～。指揮官、ゲームに付き合って♪",
 			typewriter = {
 				speed = 0.05,

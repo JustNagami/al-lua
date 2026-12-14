@@ -1,11 +1,11 @@
 local var_0_0 = class("BaseSubView", import("view.base.BaseEventLogic"))
 
 var_0_0.STATES = {
+	LOADED = 3,
 	DESTROY = 5,
-	NONE = 1,
 	LOADING = 2,
 	INITED = 4,
-	LOADED = 3
+	NONE = 1
 }
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)

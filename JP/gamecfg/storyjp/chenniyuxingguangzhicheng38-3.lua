@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "ミスDのおかげでなんとか落下が止まり、ようやく周囲で起きていることを把握できた。",
 			bgm = "theme-richard",
+			side = 2,
+			say = "ミスDのおかげでなんとか落下が止まり、ようやく周囲で起きていることを把握できた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,9 +31,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "bg_xingguangcheng_2",
 			actor = 900549,
-			dir = 1,
 			nameColor = "#FFC960",
 			say = "「カミエータ」、ブースト推進だ—",
 			typewriter = {
@@ -41,17 +41,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "「ソオブラジーテリヌイ」は滑空メカで態勢を立て直そうとしている。",
 			typewriter = {
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "右手を拳銃のような形に構えて撃つと、落下中の「ソオブラジーテリヌイ」とそのメカ軍団が灰となって消えた。",
 			typewriter = {
@@ -127,9 +127,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "bg_xingguangcheng_2",
 			actor = 900550,
-			dir = 1,
 			nameColor = "#FFC960",
 			say = "リシャール……！",
 			typewriter = {
@@ -137,17 +137,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "「サラトガ」は艦載機の制御をやめ、目の前に迫るリシャールをただ静かに見つめた。",
 			typewriter = {
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "落下中の「サラトガ」とその艦載機が灰となって消えた。",
 			typewriter = {
@@ -216,28 +216,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "こっそり覗き見するのはよくないねー。伝説の探索者！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "黒い突風が突然現れた蛾を全て引き裂くと、一つの影が浮かび上がった。",
 			typewriter = {
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "「ブリストル」が変化した無数の蛾は一瞬にして消滅し、かろうじて数匹だけが風に乗って遠くの霧の中へと飛んでいった。",
 			typewriter = {
@@ -319,28 +319,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "次はキミだよ、お人好しの探偵さん",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "リシャールはまるで幽霊のように、落下中の「エセックス」のそばにすっと現れた。",
 			typewriter = {
@@ -404,8 +404,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			actor = 900406,
 			dir = 1,
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "……そうはさせません！",
 			typewriter = {
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "二つの黒い力が激突し、しばらく拮抗したものの、「エセックス」は廃墟の地面に激しく叩きつけられた。",
 			typewriter = {
@@ -435,28 +435,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "ふふん、次は—",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -470,8 +470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "リシャールの視線はベニントン一行へと向いた。",
 			typewriter = {
@@ -509,13 +509,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			nameColor = "#FFC960",
 			dir = 1,
-			say = "分かったわ。「D」、目標に接近するから手伝って。近づいてから作業するわ",
 			bgm = "story-whiterichard-chasing",
+			actor = 900315,
+			nameColor = "#FFC960",
+			say = "分かったわ。「D」、目標に接近するから手伝って。近づいてから作業するわ",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -525,17 +525,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -552,8 +552,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "だーかーらー！クジラがないとダメだって！",
 			painting = {
@@ -566,8 +566,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -579,8 +579,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "平気よ。私がやるわ",
 			painting = {
@@ -596,8 +596,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "リソース転用、データ転送モード――",
 			painting = {
@@ -613,8 +613,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			nameColor = "#BDBDBD",
 			dir = 1,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "ロドニー",
 			say = "…………？",
@@ -627,17 +627,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -648,8 +648,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "え？どういうこと？はわわわわ――",
 			painting = {
@@ -662,8 +662,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -675,26 +675,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_xingguangcheng_2",
+			bgm = "battle-starcity-rhythm",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "――ミスD、昔マルティリウムで「ロドニー」に接近するように「ヘレナ」から頼まれたとき、クジラがなければできないと言ってたはずだ…！",
-			bgm = "battle-starcity-rhythm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -794,8 +794,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "ミスDがマスターテープを思い切り投げると、リシャールは予想通りそれを追った。",
 			typewriter = {

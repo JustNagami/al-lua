@@ -18,8 +18,8 @@ var_0_0.ROUND_RESULT = {
 	OTHER_WIN = 2
 }
 var_0_0.GAME_RESULT = {
-	VICTORY = 1,
-	DEFEAT = 2
+	DEFEAT = 2,
+	VICTORY = 1
 }
 var_0_0.hitRadiusMax = 231
 var_0_0.hitRadiusMin = 50
@@ -36,8 +36,8 @@ var_0_0.BallSpeed = 0.1
 var_0_0.BallQTESpeed = 0.01
 var_0_0.BallRandomDelat = {
 	Top = 300,
-	Bottom = 300,
 	Left = 300,
+	Bottom = 300,
 	Right = 300
 }
 

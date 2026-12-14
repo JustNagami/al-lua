@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_150",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 503013,
 			nameColor = "#A9F548FF",
 			say = "建武のデザインスタジオの前まで来ると、半開きの扉の隙間から、彼女が机に向かって何かを描いているのが見えた。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 503013,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503013,
 			nameColor = "#A9F548FF",
 			say = "鉛筆が紙の上をさらさらと走り、流れるような曲線を刻んでいく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -164,10 +164,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――見事なデザインでちょっと難しいな。もう少し……細部を見せてくれれば…？",
 			typewriter = {
 				speed = 0.05,
@@ -252,10 +252,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――フォルム……カラー、マテリアル？",
 			typewriter = {
 				speed = 0.05,
@@ -339,10 +339,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――つまりこの服を着た建武自身も、服の採点を左右するってこと？",
 			typewriter = {
 				speed = 0.05,
@@ -370,8 +370,8 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
 			soundeffect = "event:/ui/kuaimen",
+			hideRecordIco = true,
 			actor = 503013,
 			nameColor = "#A9F548FF",
 			say = "カシャッ",
@@ -406,10 +406,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――この一枚を「デザイナーと三要素」って名付けるのはどう？",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ちょっと待って。生地の肌触りも……？",
 			typewriter = {
 				speed = 0.05,

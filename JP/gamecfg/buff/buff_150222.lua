@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.1
+				number = 0.1,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.08
+				number = 0.08,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -38,14 +38,14 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 150222,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150222,
+	color = "red",
 	icon = 150220,
 	last_effect = ""
 }

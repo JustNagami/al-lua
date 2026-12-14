@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "battle-hrr",
 			bgName = "star_level_bg_549",
 			say = "光のない夜に、黒い奔流が波状攻撃を仕掛け続けている。",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_549",
 			say = "大地と黒き領域の曖昧な境界線は、うねり、変化し、やがて復元不可能な侵食になる。",
 			typewriter = {

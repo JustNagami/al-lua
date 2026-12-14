@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-donghuang-static",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――――！！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-donghuang-static",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――――！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,10 +76,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、こっちの量産艦の損害状況が大きくなってきているわ",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵は新しいⅣ型量産艦を投入してきたようよ。ほら、この写真通り……",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "半分海に沈んでいるけど…もしかしたら最初から投入されていた可能性もあるわ",
 			typewriter = {
 				speed = 0.05,
@@ -223,13 +223,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "――",
 			soundeffect = "event:/ui/didi",
+			say = "――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -239,10 +239,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、敵はⅣ型量産艦を投入して、我々の量産艦隊の損害が激しくなっています",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そこで提案ですが、「凍雨」を使って攻撃を試みるのはいかがでしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -292,10 +292,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！Ⅳ型の情報を手に入れてから、BP基地はすでに対処法をシミュレーションしてきました！",
 			typewriter = {
 				speed = 0.05,
@@ -306,10 +306,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ご安心ください！きっと通るはずです！",
 			typewriter = {
 				speed = 0.05,

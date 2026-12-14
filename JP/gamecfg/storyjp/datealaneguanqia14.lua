@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "————！",
 			bgm = "battle-roma-sky",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,17 +20,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "数発の爆弾が爆ぜる隙を突いて、少女とパペットはモールの中へと駆け込んだ。",
@@ -144,28 +144,28 @@ return {
 		{
 			portrait = "sisinai",
 			side = 2,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			actorName = "？？？",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_148",
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "「まったくもー、あいつら問答無用でいきなり攻撃してくるじゃーん！四糸乃～、怪我してないかーい？」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "ぷるぷる揺れるハンドパペットと視線を合わせた四糸乃は首を振ったが、すぐ小さく顔をしかめた。",
@@ -213,10 +213,10 @@ return {
 			portrait = "sisinai",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「うわー！？ここってばもう満員だった？」",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私はジャーヴィス、こちらがジェーナスです。多分そちらと同じく、思わぬ形で巻き込まれたようです",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それでジェーナスはあなたの怪我に気づいて、手当てをしたいと声をかけたわけです",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ごめん……なさい……",
 			typewriter = {
 				speed = 0.05,
@@ -334,10 +334,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ……はい！任せてください！四糸乃ちゃん、怪我の手当てをしますね",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "は、はい……お願いします",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "断定はできませんが、これまでの状況から考えると、ここはおそらく鏡面海域という……セイレーンの実験場だと思います",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと、セイレーンとはつまり、外で見境なく攻撃してくるあの連中のことです",
 			typewriter = {
 				speed = 0.05,
@@ -429,10 +429,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……異世界、ですか……",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "建物がたくさん組み合わさっているみたいです……",
 			typewriter = {
 				speed = 0.05,
@@ -509,10 +509,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、ありがとう…ございます",
 			typewriter = {
 				speed = 0.05,
@@ -536,10 +536,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……よしのん、ここがその天宮市に似ているなら、ひょっとして道も分かったりしますか？",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大まかで十分です……少なくとも無駄足を踏まずに済みますので",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうすれば、援軍が到着すると同時にセイレーンを掃討できますし、私たちも鏡面海域から脱出できます",
 			typewriter = {
 				speed = 0.05,

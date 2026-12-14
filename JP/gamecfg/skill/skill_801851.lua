@@ -9,24 +9,24 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillHeal",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillHeal",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetPlayerVanguardFleet",
 				"TargetRandom"
 			},
 			arg_list = {
-				maxHPRatio = 0.035,
-				randomCount = 1
+				randomCount = 1,
+				maxHPRatio = 0.035
 			}
 		},
 		{
-			type = "BattleSkillHeal",
-			casterAniEffect = "",
-			target_choise = "TargetSelf",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillHeal",
+			target_choise = "TargetSelf",
 			arg_list = {
 				maxHPRatio = 0.035
 			}
@@ -35,24 +35,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.035,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.035
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.035
 				}
@@ -62,24 +62,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.04,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.04
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.04
 				}
@@ -89,24 +89,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.045,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.045
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.045
 				}
@@ -116,24 +116,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.05,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.05
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.05
 				}
@@ -143,24 +143,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.055,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.055
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.055
 				}
@@ -170,24 +170,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.06,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.06
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.06
 				}
@@ -197,24 +197,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.065,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.065
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.065
 				}
@@ -224,24 +224,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.07,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.07
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.07
 				}
@@ -251,24 +251,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.075,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.075
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.075
 				}
@@ -278,24 +278,24 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
 				target_choise = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
 					"TargetRandom"
 				},
 				arg_list = {
-					maxHPRatio = 0.08,
-					randomCount = 1
+					randomCount = 1,
+					maxHPRatio = 0.08
 				}
 			},
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetSelf",
 				arg_list = {
 					maxHPRatio = 0.08
 				}

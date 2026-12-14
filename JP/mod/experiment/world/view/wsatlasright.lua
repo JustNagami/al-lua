@@ -4,20 +4,20 @@ var_0_0.Fields = {
 	isDisplay = "boolean",
 	btnSwitch = "userdata",
 	rtNameBg = "userdata",
-	btnSettings = "userdata",
-	world = "table",
+	rtDisplayIcon = "userdata",
+	delegateTimer = "table",
 	btnDeleConfirm = "userdata",
-	rtWorldInfo = "userdata",
+	btnSettings = "userdata",
 	rtMapInfo = "userdata",
 	wsWorldInfo = "table",
 	rtDelegatePanel = "userdata",
-	rtDisplayIcon = "userdata",
+	world = "table",
 	transform = "userdata",
 	rtDisplayPanel = "userdata",
 	btnDeleCancel = "userdata",
 	rtBg = "userdata",
 	btnDelegate = "userdata",
-	delegateTimer = "table"
+	rtWorldInfo = "userdata"
 }
 
 function var_0_0.Setup(arg_1_0)

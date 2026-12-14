@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK3",
 	mode = 10,
+	id = "ISLANDDAILYTASK3",
 	map = {
 		{
 			100300,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "ふぅ――やっと来た！本当にありがとう！",
 			animation = "clap",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "ふぅ――やっと来た！本当にありがとう！",
 			face2Face = {
 				{
 					0,
@@ -35,18 +35,18 @@ return {
 			}
 		},
 		{
+			say = "あぁ……また忙しくなっちゃうけど……指揮官の役に立てるならそれでいいの",
 			subName = "物流スタッフ",
 			characterId = 100300,
-			say = "あぁ……また忙しくなっちゃうけど……指揮官の役に立てるならそれでいいの",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "えへへ。安心して！いくら私でも、ずっとサボってるわけじゃないから",
 			subName = "物流スタッフ",
 			characterId = 100300,
-			say = "えへへ。安心して！いくら私でも、ずっとサボってるわけじゃないから",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

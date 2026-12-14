@@ -17,8 +17,8 @@ pg.base.activity_mall_level = {}
 
 ;(function()
 	pg.base.activity_mall_level[1] = {
-		lv = 1,
 		unlock_function = "",
+		lv = 1,
 		upgrade_task = {
 			{
 				1,
@@ -382,8 +382,8 @@ pg.base.activity_mall_level = {}
 		}
 	}
 	pg.base.activity_mall_level[3] = {
-		lv = 3,
 		unlock_function = "",
+		lv = 3,
 		upgrade_task = {
 			{
 				2,
@@ -760,8 +760,8 @@ pg.base.activity_mall_level = {}
 		}
 	}
 	pg.base.activity_mall_level[5] = {
-		lv = 5,
 		unlock_function = "",
+		lv = 5,
 		upgrade_task = {
 			{
 				2,
@@ -1137,8 +1137,8 @@ pg.base.activity_mall_level = {}
 		}
 	}
 	pg.base.activity_mall_level[7] = {
-		lv = 7,
 		unlock_function = "",
+		lv = 7,
 		upgrade_task = {
 			{
 				2,
@@ -1323,8 +1323,8 @@ pg.base.activity_mall_level = {}
 		}
 	}
 	pg.base.activity_mall_level[8] = {
-		lv = 8,
 		unlock_function = "",
+		lv = 8,
 		upgrade_task = {
 			{
 				3,

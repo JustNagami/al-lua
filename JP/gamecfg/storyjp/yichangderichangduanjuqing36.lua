@@ -20,10 +20,10 @@ return {
 			expression = 6,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
-			NextIcon = 1,
 			actor = 317031,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "どうして？",
 			typewriter = {
 				speed = 0.05,
@@ -43,11 +43,11 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 317031,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……うん。約束する",
 			typewriter = {
@@ -56,13 +56,13 @@ return {
 			}
 		},
 		{
-			actor = 317031,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 317031,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "……どっちでもいい。元々、もう使うつもりもなかったし",
 			typewriter = {
 				speed = 0.05,

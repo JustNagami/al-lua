@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_515",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "3日目の朝、ジャベリンは端末の通知音で目を覚ました。",
+			bgName = "star_level_bg_515",
 			bgm = "login_us_0401",
+			say = "3日目の朝、ジャベリンは端末の通知音で目を覚ました。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デバイス",
+			side = 2,
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デバイス",
+			side = 2,
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "勢いよくベッドから飛び上がると同時に、雑貨に足をぶつけてしまった。喜びと痛みが同時に押し寄せてきた。",
@@ -123,11 +123,11 @@ return {
 			}
 		},
 		{
-			actor = 199040,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "社長",
 			dir = 1,
+			bgName = "star_level_bg_169",
+			actor = 199040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "当社は福利厚生に優れた会社だ。週休二日、食事と寮も提供する",
@@ -136,17 +136,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "そこは、きらびやかなCBDのオフィスビルにある会社だった。社長のキアサージは福利厚生と壮大な展望を説明しながら、オフィスエリアへ案内してくれた。",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "オフィスエリアはおよそ50平方メートルといったところで、数十台のPCが隙間なく並んでいるものの、PCの前には誰もいなかった。",
@@ -230,11 +230,11 @@ return {
 			}
 		},
 		{
-			actor = 199040,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "社長",
 			dir = 1,
+			actor = 199040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "覚えておくといい。毎朝9時にすべてのPCを起動し、正常稼働を確認すること",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "キアサージは質問をかわし、ジャベリンの席を案内すると、そのまま立ち去った。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "ジャベリンも深く気にせず、一台ずつPCを起動してから自分の席へ戻り、社内コミュニケーションシステムを開いた。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "次の瞬間、チャットウィンドウが画面に飛び出してきた。",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "オラージュ（退職済み）",
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "ジャベリンは不思議に思って個別チャットを開いた。彼女が何か言うより先に、相手からメッセージが届いた。",
@@ -478,29 +478,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ、お腹すいた……先に白米食べ放題を一日楽しんでおけばよかった。前に応募した仕事から返事が来てないか見てみよう……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "ジャベリンは目を閉じて両手を合わせ、他の内定の知らせが来てることを祈ってから、端末を開いた。",
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "プロジェクトアシスタント職……新着なし",
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "営業職……新着なし",
@@ -541,8 +541,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "コミュニティ清掃職……これも新着なし？！",
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "ジャベリンは求人サイトを開き、その会社の情報を検索し始めた。",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "やっぱり下調べが必要だと思い、ジャベリンはその会社のオンラインカスタマーサポートに連絡した。",
@@ -691,8 +691,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "ジャベリンは質問するのをやめた。端末には、彼女とカスタマーサポートとのやり取りが表示されている。最後に表示されたのは……",
@@ -702,12 +702,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
-			say = "『逃げるんだよォォーッ！』",
 			fontsize = 60,
+			say = "『逃げるんだよォォーッ！』",
 			dialogShake = {
 				speed = 0.08,
 				x = 15,

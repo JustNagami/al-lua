@@ -1,13 +1,13 @@
 return {
-	id = "W1017",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1017",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
 			option_force_center = true,
+			dir = 1,
 			say = "特別なアイテムを消費すると、エリアの隠れた調査ポイントを発見可能……",
 			typewriter = {
 				speed = 0.05,

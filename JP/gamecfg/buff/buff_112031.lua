@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 100
+				number = 100,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -29,8 +29,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				skill_id = 112031,
+				quota = 1,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 100
+					number = 100,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -84,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.01
+					number = -0.01,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -95,8 +95,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -129,8 +129,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 200
+					number = 200,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -140,8 +140,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.02
+					number = -0.02,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -151,8 +151,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -185,8 +185,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 300
+					number = 300,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -196,8 +196,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.03
+					number = -0.03,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -207,8 +207,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -241,8 +241,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 400
+					number = 400,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -252,8 +252,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -263,8 +263,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -297,8 +297,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 500
+					number = 500,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -308,8 +308,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -319,8 +319,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -353,8 +353,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 600
+					number = 600,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -364,8 +364,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -375,8 +375,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -409,8 +409,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 700
+					number = 700,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -420,8 +420,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.07
+					number = -0.07,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -431,8 +431,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -465,8 +465,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 800
+					number = 800,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -476,8 +476,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.08
+					number = -0.08,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -487,8 +487,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -521,8 +521,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 900
+					number = 900,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -532,8 +532,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.09
+					number = -0.09,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -543,8 +543,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					quota = 1,
 					skill_id = 112031,
+					quota = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -577,8 +577,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1000
+					number = 1000,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -588,8 +588,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.1
+					number = -0.1,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -599,8 +599,8 @@ return {
 				},
 				arg_list = {
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					skill_id = 112031,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetShipTag"
@@ -612,14 +612,14 @@ return {
 			}
 		}
 	},
-	init_effect = "jinengchufablue",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "jinengchufablue",
+	id = 112031,
 	picture = "",
 	desc = "提高防空属性",
 	stack = 1,
-	id = 112031,
+	color = "blue",
 	icon = 112030,
 	last_effect = ""
 }

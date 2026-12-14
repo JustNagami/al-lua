@@ -4,14 +4,14 @@ return {
 	shipGroup = 20220,
 	scripts = {
 		{
-			say = "通话过程中背景会变为",
+			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello1",
 			wait = 3,
-			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello1"
+			say = "通话过程中背景会变为"
 		},
 		{
-			say = "会结束当前播放",
-			wait = 1,
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello2",
+			wait = 1,
+			say = "会结束当前播放",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -42,19 +42,19 @@ return {
 			}
 		},
 		{
-			say = "播放结束后在下方出现",
+			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello3",
 			wait = 1,
-			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello3"
+			say = "播放结束后在下方出现"
 		},
 		{
-			say = "在挂断状态持",
+			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello4",
 			wait = 1,
-			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello4"
+			say = "在挂断状态持"
 		},
 		{
-			say = "语音全部播放完",
-			wait = 1,
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello5",
+			wait = 1,
+			say = "语音全部播放完",
 			options = {
 				{
 					content = "选项1",
@@ -67,21 +67,21 @@ return {
 			}
 		},
 		{
-			say = "选项1",
+			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello6",
 			optionFlag = 1,
 			wait = 1,
-			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello6"
+			say = "选项1"
 		},
 		{
-			say = "选项2",
+			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello7",
 			optionFlag = 2,
 			wait = 1,
-			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello7"
+			say = "选项2"
 		},
 		{
-			say = "到语音列表",
+			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello9",
 			wait = 1,
-			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello9"
+			say = "到语音列表"
 		}
 	}
 }

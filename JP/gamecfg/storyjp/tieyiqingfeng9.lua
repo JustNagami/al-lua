@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_2",
 			hidePaintObj = true,
-			say = "結局、キリスィマスィ島の通信設備でもサンディエゴ基地には連絡が繋がらなかった。",
 			bgm = "battle-eagleunion",
+			say = "結局、キリスィマスィ島の通信設備でもサンディエゴ基地には連絡が繋がらなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_2",
 			hidePaintObj = true,
 			say = "しかし、予想外の人物が彼女たちに呼びかけてきた。",
@@ -65,10 +65,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "キリスィマスィ島は完全に占領されたものと思ったが…無事で良かった",
 			typewriter = {
 				speed = 0.05,
@@ -132,9 +132,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "bg_tieyiqingfeng_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 107060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -144,17 +144,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -180,10 +180,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こっちもキリスィマスィ島が敵の手に落ちた可能性があったため、艦隊と一緒に今向かっているところだ",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エンタープライズ、大洋はどうなっている？襲撃してくる敵の正体が分かるか？サンディエゴ基地の仲間たちは？",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いや…大洋だけじゃない。サンディエゴ基地やNYシティ、DC特区とも連絡がつかない",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そんな……",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エンタープライズ、あなたも「夢」の影響から脱したのよね？",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ。私は――",
 			typewriter = {
 				speed = 0.05,
@@ -306,12 +306,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuiluo_2",
+			bgm = "battle-ash-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "目の前に広がるのは燃えた世界。",
-			bgm = "battle-ash-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -323,17 +323,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "そして、懐かしくも見知らぬ、もう一人の……",
@@ -368,10 +368,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……私にはまだやることがある。ここで時間を無駄にするわけにはいかない",
 			typewriter = {
 				speed = 0.05,
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "彼女が軽く手を振ると、目の前の全てが一瞬にして炎に包まれ――",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "虚像の幻境が崩壊した。",
@@ -429,9 +429,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_tieyiqingfeng_2",
 			paintingNoise = true,
-			dir = 1,
 			bgm = "battle-eagleunion",
 			actor = 107060,
 			nameColor = "#A9F548FF",
@@ -442,17 +442,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -628,10 +628,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "バンカー・ヒルたちは重桜のマーシャル基地からやってきた敵と戦っている",
 			typewriter = {
 				speed = 0.05,
@@ -657,10 +657,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "バンカー・ヒルたちにはすでに打電し、重桜基地を刺激しないように指示を飛ばしている",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "各基地の安否を確認出来次第、一気に仲間たちを目覚めさせて――",
 			typewriter = {
 				speed = 0.05,
@@ -715,10 +715,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "待てエンタープライズ、確かに仲間たちを目覚めさせる方法は分かったが……",
 			typewriter = {
 				speed = 0.05,
@@ -729,10 +729,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "謎の敵が跋扈していて、かつ通信が回復していない以上、戦力を分散させるのは危険だぞ",
 			typewriter = {
 				speed = 0.05,
@@ -773,10 +773,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "札を使って幻境への入口を開き、侵入後もう一枚の札を仲間たちに投下して目覚めさせつつ、大編隊で敵を掃討したらどうだろうか？",
 			typewriter = {
 				speed = 0.05,
@@ -787,10 +787,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのことだけど…札を仲間にベタッと貼り付けるのは精度的にかなり難しいわよ",
 			typewriter = {
 				speed = 0.05,
@@ -844,10 +844,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵に気づかれると、それぞれの救出艦隊が各個撃破されてしまう危険性があるが…",
 			typewriter = {
 				speed = 0.05,
@@ -858,10 +858,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……声をかけるぐらいなら、わたしのドローンでも十分こなせる",
 			typewriter = {
 				speed = 0.05,
@@ -885,10 +885,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "艦載機隊は護衛と残敵掃討に集中し、札の投下と声がけはドローンに任せればいい",
 			typewriter = {
 				speed = 0.05,
@@ -899,10 +899,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その方が動作精度を確保できるし、仲間たちの救出も確実",
 			typewriter = {
 				speed = 0.05,
@@ -941,10 +941,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…よし、敵の掃除は私たちの艦載機隊が担当する",
 			typewriter = {
 				speed = 0.05,
@@ -970,10 +970,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おう。派手に暴れさせてもらうぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -986,9 +986,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tieyiqingfeng_cg2",
-			mode = 1,
 			hidePainting = true,
+			mode = 1,
+			bgName = "bg_tieyiqingfeng_cg2",
 			sequence = {
 				{
 					"",
@@ -996,17 +996,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1014,8 +1014,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePainting = true,
 			hidePaintObj = true,
 			bgName = "bg_tieyiqingfeng_cg2",
@@ -1026,13 +1026,13 @@ return {
 			}
 		},
 		{
-			actor = 102330,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_cg2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "目標地点、サンディエゴ基地。ボイス再生モードをNINJABELLに変更。設定完了",
 			typewriter = {
 				speed = 0.05,
@@ -1040,8 +1040,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePainting = true,
 			hidePaintObj = true,
 			bgName = "bg_tieyiqingfeng_cg2",
@@ -1067,13 +1067,13 @@ return {
 			}
 		},
 		{
-			actor = 102330,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_cg2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次。パスクア島――",
 			typewriter = {
 				speed = 0.05,
@@ -1081,8 +1081,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePainting = true,
 			hidePaintObj = true,
 			bgName = "bg_tieyiqingfeng_cg2",

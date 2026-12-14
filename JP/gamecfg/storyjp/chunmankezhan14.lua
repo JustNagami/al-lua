@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
-			say = "ホールにまだ熱気が残っているものの、机や椅子は全部片付けられ、閉店時間が来た。",
 			bgm = "story-kezhan-china",
+			say = "ホールにまだ熱気が残っているものの、机や椅子は全部片付けられ、閉店時間が来た。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,10 +31,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "――ふぅ、充実した一日だったな……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -82,11 +82,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（もごもご）",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "――ありがとう、シーシュース……って、シーシュース？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,11 +124,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――助かったよ……んーでも、記憶違いじゃなければ、シーシュースはお客さんだよな？",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "――……本当に大丈夫なのか？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,11 +216,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――報酬って……給料のことか？計算してみないと……",
 			typewriter = {
 				speed = 0.05,
@@ -332,11 +332,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "小籠包をシーシュースの口へ運んでいくと、彼女はひな鳥のように口をつけて、ひと口、ふた口と食べていく……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,11 +346,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "柔らかくて暖かい感触がしばらく続いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -360,11 +360,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "何やら点心よりもずっと味わい深いものを堪能しているようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -414,8 +414,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "シーシュースは小籠包を口にくわえたまま、笑顔でこちらに迫ってくる。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,8 +427,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "こちらが反応するよりも早く、ぷにっとした感触がほんのりした温かさと共に唇に触れた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

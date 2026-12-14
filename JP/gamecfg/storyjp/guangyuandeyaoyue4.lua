@@ -9,11 +9,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_507",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_507",
 			bgm = "story-tempest-daily-light",
+			hideRecordIco = true,
 			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
@@ -23,9 +23,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -116,10 +116,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――ヤーンバアデン、こっちを見てくれ……こっちの声はまだ届いているか？",
 			typewriter = {
@@ -210,10 +210,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――大丈夫か？",
 			typewriter = {
@@ -238,11 +238,11 @@ return {
 			}
 		},
 		{
-			actor = 9600181,
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
 			dir = 1,
+			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "あのざわめきが、少し引いた……",
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 9600181,
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
 			dir = 1,
+			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "指揮官……もっと近くに。祈るより、あなたに触られるほうが、落ち着く",
@@ -270,10 +270,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――それで苦しさが和らぐならずっと傍にいよう",
 			typewriter = {
@@ -359,10 +359,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――大丈夫。ここにいる",
 			typewriter = {
@@ -409,10 +409,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――落ち着いて。別の方法を考える……",
 			typewriter = {
@@ -473,10 +473,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――ヤーンバアデン、しっかりして",
 			typewriter = {

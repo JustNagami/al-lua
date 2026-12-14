@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_539",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "昼下がりの海岸沿いを散歩していると、ふと見覚えのある人影を見かけた。",
@@ -25,9 +25,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 10600101,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "エリーゼはハンモックに身を預け、遥か遠くの水平線を静かに眺めている。",
-			hideRecordIco = true,
 			spinePos = {
 				-250.5,
 				100
@@ -74,9 +74,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "指揮官？奇遇ですね。けれどこの時間……お仕事の方は大丈夫ですか？",
@@ -89,17 +89,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -111,11 +111,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ちょうど一段落つけたところなんだ。エリーゼは……休憩中？",
 			spinePos = {
 				-250.5,
@@ -240,11 +240,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――じゃあこれは……学んだことを実践している最中…というところか",
 			spinePos = {
 				-250.5,
@@ -333,11 +333,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――母港の皆が言う通りだ。確かに今のエリーゼはいつもよりずっと肩の力が抜けて見える",
 			spinePos = {
 				-250.5,
@@ -426,11 +426,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 5,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――エリーゼが隣にいると、確かに落ち着くな",
 			spinePos = {
 				-250.5,

@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001012",
 	mode = 10,
+	id = "ISLAND1001012",
 	map = {
 		{
 			100200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "――……これで全部かな？確認は取れた？",
 			characterId = 0,
 			animation = "talk",
-			say = "――……これで全部かな？確認は取れた？",
 			face2Face = {
 				{
 					0,
@@ -34,46 +34,46 @@ return {
 			}
 		},
 		{
+			animation = "nod",
 			say = "はい。質も量も問題なし。お疲れさま、指揮官",
 			characterId = 100200,
 			subName = "依頼管理人",
-			animation = "nod",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――それならよかった。ついでに聞くけど、明石がどこにいるか知ってる？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "think",
 			say = "明石？あそこの饅頭カフェが見える？よくその辺で見かけるから、一度行ってみるといいかもよ",
 			characterId = 100200,
 			subName = "依頼管理人",
-			animation = "think",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――饅頭カフェの近くか……じゃあ行ってくる！",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "bye",
 			say = "ふふ。それじゃあ指揮官、またね！",
 			characterId = 100200,
 			subName = "依頼管理人",
-			animation = "bye",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

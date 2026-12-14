@@ -10,10 +10,10 @@ return {
 				say = {
 					text = var_0_0[1],
 					style = {
-						alpha = 0.4,
-						mode = 1,
-						dir = 1,
 						posY = -110,
+						mode = 1,
+						alpha = 0.4,
+						dir = 1,
 						posX = 0
 					}
 				}

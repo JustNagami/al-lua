@@ -19,8 +19,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 802462,
-				target = "TargetSelf",
 				isBuffStackByCheckTarget = true,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerMainFleet"
 				}
@@ -34,8 +34,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 802463,
-				target = "TargetSelf",
 				isBuffStackByCheckTarget = true,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet"
 				}
@@ -48,8 +48,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 802464,
-				minTargetNumber = 3,
 				target = "TargetSelf",
+				minTargetNumber = 3,
 				check_target = {
 					"TargetPlayerVanguardFleet"
 				}
@@ -66,14 +66,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 802460,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802460,
+	color = "red",
 	icon = 802460,
 	last_effect = ""
 }

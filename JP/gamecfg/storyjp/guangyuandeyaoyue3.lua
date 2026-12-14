@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_570",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-tempest-daily-light",
+			hideRecordIco = true,
 			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "見識に富むポリュマテースよ……私の呼び声に応えて来たのね",
@@ -158,10 +158,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205075,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――よく似合ってるよ。ただ後ろが少し緩んでるのが気になるかな",
 			typewriter = {
@@ -170,11 +170,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "ふふ、さすが私が最も信を置く鑑賞者。そなたの目利きは一度も私を失望させたことがないわ",
@@ -247,11 +247,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "よくできたわね……やはり私が見込んだ者よ。ならば次は……",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "心を惹きつける最高の姿を記録に残すとしましょう",
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "いいわ",
@@ -474,11 +474,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "満足したわ",
@@ -492,10 +492,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205075,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――撮影は満足した？",
 			typewriter = {

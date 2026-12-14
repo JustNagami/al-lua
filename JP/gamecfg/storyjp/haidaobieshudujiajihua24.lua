@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
-			say = "仕事がひと段落したので、海辺で少し休憩することにした。",
 			bgm = "story-villaisland-night",
+			say = "仕事がひと段落したので、海辺で少し休憩することにした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			say = "どうやら更衣室は誰も使っていないようで、ちょうどいい機会にと水着に着替えることにした。",
 			typewriter = {
@@ -45,28 +45,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
 			say = "だーれだ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "少し茶目っ気のある声と共に、独特な香りを感じた。",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			}
 		},
 		{
-			actor = 202361,
+			spine = true,
 			side = 2,
 			bgName = "bg_story_task",
-			spine = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "さっすが～指揮官なら分かると思ってたわ",
 			typewriter = {
@@ -105,17 +105,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -123,28 +123,28 @@ return {
 			}
 		},
 		{
-			actor = 202361,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "暗闇が去ると、首筋をくすぐっていたトリニダードの髪の香りも同時に離れていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202361,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "香りを追って振り返ると、彼女はすでに更衣室にいて、カーテンで体を隠していた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -281,10 +281,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――水着がよく似合っている",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――後ろに鏡があるからね。バレバレだったよ",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			actor = 202361,
 			optionFlag = 1,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "それにしても、指揮官が「隠れ」狩人だったとは思わなかったわ",
 			typewriter = {
@@ -380,10 +380,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――理由は…とりあえず後ろを見てみて？",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			actor = 202361,
 			optionFlag = 2,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "最初から気づいてたのに私に教えないなんて、指揮官ったら本当に意地悪よね～",
 			typewriter = {
@@ -449,10 +449,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――償い？…どういうこと？",
 			typewriter = {
 				speed = 0.05,

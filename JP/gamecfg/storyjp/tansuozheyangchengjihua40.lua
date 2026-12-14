@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "ローラーは海と対話する方法を発見した。一本の釣り竿、バケツいっぱいの餌、そして無限の根性を通して。",
 			bgm = "qe-ova-13",
+			say = "ローラーは海と対話する方法を発見した。一本の釣り竿、バケツいっぱいの餌、そして無限の根性を通して。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "今や彼女は、そこそこ名の知れたアングラーになっていた。",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg17",
 			mode = 1,
+			bgName = "bg_project_explorer_cg17",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			say = "全力で戦う両者の駆け引きで、傍観しているこちらにも緊張が伝わる。",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			say = "竿を引き上げる最後の瞬間、銀色の魚が水面を飛び跳ね、二人して驚愕の声を上げた。",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg17",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

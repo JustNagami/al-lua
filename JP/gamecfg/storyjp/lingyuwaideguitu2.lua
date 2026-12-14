@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"領域外からの帰還\n\n<size=45>二 竜宮の策</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_daofeng_4",
+			bgm = "map-longgong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「ナラク」を顕現させた儀式の中心だった竜宮城は今、海中に戻っていた。",
-			bgm = "map-longgong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "青、金、菫色の光が交錯する幻の空の下で、重桜の艦船たちが忙しく動いていて――",
@@ -60,10 +60,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "皆さん、儀式とともに現れた敵の掃討が終わりました",
 			typewriter = {
 				speed = 0.05,
@@ -113,10 +113,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "思ってたよりもひどい状況ですね…",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よかったです～。時間はどれぐらい掛かりそうですか？",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "3日もですか…「大結界」が受けたナラクの侵食もひどいものですし、これ以上何も起きないことを願うばかりです…",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今から設置すれば、伊吹たちの修復とほぼ同時に完了できるの",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そしたら一緒に儀式を執り行い、竜宮城の力で「大結界」の復元を行えるわ",
 			typewriter = {
 				speed = 0.05,
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "その時、空から一縷の光が艦船たちの前に降り注ぎ、そしてヒトの形へと変わっていった。",
@@ -274,10 +274,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大和さんからの言付けがあります――",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
+			side = 2,
 			say = "金色の光が瞬き、次の瞬間、雲仙が纏っていた俗世離れな雰囲気がまるで別人かのように変わった。",
 			typewriter = {
 				speed = 0.05,
@@ -305,10 +305,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「竜宮城の様子は如何に？」",
 			typewriter = {
 				speed = 0.05,
@@ -319,10 +319,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "予想よりはひどく損傷していますね。「大結界」の修復が始まるのは3日後になるかと…",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「よい」",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「して、件の任は？」",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「組み直したら、オロチと共に『返魂の儀』の要枢に置くように」",
 			typewriter = {
 				speed = 0.05,
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "雲仙が手を振ると、艦船たちの前の光がぱっと四散した。",
@@ -427,10 +427,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ…「返魂の儀」が無事に行われるためにも、重桜の「大結界」を早く直しませんと",
 			typewriter = {
 				speed = 0.05,

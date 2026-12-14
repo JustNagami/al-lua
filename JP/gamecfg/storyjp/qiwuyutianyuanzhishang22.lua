@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_zhedie_2",
+			side = 2,
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "船から離ると、目に入った景色は地下河川の港でなく海だった。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "アンジュは分かりやすく落ち込んで見せたが、すぐに元気を取り戻した。",
@@ -203,9 +203,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhedie_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "NY港に到着すると、アンジュは無人の軍用車両を徴用し、全員を乗せて都市防衛司令部へ向かった。",
 			typewriter = {
@@ -217,17 +217,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "車が進むにつれて、最初はぼやけていた都市の姿が徐々にクリアになっていく。",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "テナントの照明があちこちで煌めいているが、どこも寂れており、厳粛な空気が漂っている。",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "街では、隊を成してパトロールしているロボットを一番よく見かけ、たまに車が通る程度だ。",
@@ -271,10 +271,10 @@ return {
 			portrait = 900332,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "アンジュ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "あれらはLI防衛線から下げてきた兵士だよ。一部はいったんNY港に残って、ほかはそのままEVAへ向かうわ",
 			typewriter = {
 				speed = 0.05,
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "がらんとした街には、それ以外誰もいなかったが、大型の建物に限っては数少ない市民の姿が見えた。",
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "市民たちは警察と都市警備隊で何やら準備をしている。",
@@ -307,10 +307,10 @@ return {
 			portrait = 900332,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "アンジュ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "NY港はLI防衛線と一緒に囮として使われたわ。本当はここに市民なんていないはずなの",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			portrait = 900332,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "アンジュ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "でも、市民の中にもEVAへの避難を拒否した人がいてね…",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			portrait = 900332,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "アンジュ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "もうあちこち移動したくない人や、立派な都市を敵に易々と渡したくない人とか……",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			portrait = 900332,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "アンジュ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "彼らの選択を尊重するわ",
 			typewriter = {
 				speed = 0.05,
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "車が公園を抜けると、見覚えのあるビルが視界に入ってきた。",
@@ -384,13 +384,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "アンジュ",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "つまるところ休暇よ！ここで適当にぶらついても大丈夫！",
 			painting = {
 				alpha = 0.3,
@@ -411,17 +411,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やったぁ！……アンジュ博士、さすがね！",
 			painting = {
 				alpha = 0.3,
@@ -447,8 +447,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -466,10 +466,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "と言っても、みんなバラバラになるのは流石に無理だよね。それで次はどこ行くの？",
 			painting = {
 				alpha = 0.3,
@@ -481,13 +481,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "アンジュ",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "ちょっと考えさせてね……あ。もうお昼時じゃない！昔オースタのやつに紹介されたいいレストランにしよう！",
 			painting = {
 				alpha = 0.3,
@@ -499,13 +499,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "アンジュ",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "まだあるかな…開いてたらそこでご飯よ！",
 			painting = {
 				alpha = 0.3,
@@ -517,13 +517,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "アンジュ",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "そのあとは商店街にでも行って、映画も見に行こう！",
 			painting = {
 				alpha = 0.3,
@@ -538,10 +538,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はいはい、相変わらず場当たりですね…とりあえずまずはそのレストランに行きましょ？",
 			painting = {
 				alpha = 0.3,
@@ -553,12 +553,12 @@ return {
 			}
 		},
 		{
-			actor = 107270,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107270,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "博士、店の名前を送ってもらっていいですか？まだ営業しているか調べておきます",
 			painting = {
 				alpha = 0.3,
@@ -570,13 +570,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "アンジュ",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "アンジュ",
+			hidePaintObj = true,
 			say = "りょーかい！「グラナート」って名前よ",
 			painting = {
 				alpha = 0.3,
@@ -588,12 +588,12 @@ return {
 			}
 		},
 		{
-			actor = 107270,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107270,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「グラナート」ですね。わかりました",
 			painting = {
 				alpha = 0.3,
@@ -607,10 +607,10 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			bgName = "bg_zhedie_2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……グラナートは今、どうなってるんだろう",
 			typewriter = {
 				speed = 0.05,
@@ -623,17 +623,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -680,27 +680,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhedie_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhedie_2",
 			say = "その後ろには商店街エリアがあった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -708,8 +708,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "ホーネットⅡ",
+			side = 1,
 			bgName = "bg_zhedie_1",
 			nameColor = "#A9F548FF",
 			say = "あ、せっかくだからノーザンプトン、写真を一枚頼まれてくれない？",
@@ -724,17 +724,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -742,8 +742,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "ホーネットⅡ",
+			side = 1,
 			bgName = "bg_zhedie_1",
 			nameColor = "#A9F548FF",
 			say = "私たち全員と広告にいるリシャールを一枚に収めて",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "ホーネットⅡ",
+			side = 1,
 			bgName = "bg_zhedie_1",
 			nameColor = "#A9F548FF",
 			say = "ほら、私たちが指揮官とデートしてるのを知ったらきっとムッとするでしょ？",
@@ -764,8 +764,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "ホーネットⅡ",
+			side = 1,
 			bgName = "bg_zhedie_1",
 			nameColor = "#A9F548FF",
 			say = "だからこうしてあなたも顔だけ一緒に写ってるから許して～ってね♪",
@@ -775,12 +775,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ホーネットⅡ",
+			side = 2,
 			bgName = "bg_zhedie_1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官も大丈夫？よし、じゃあど真ん中は指揮官、ハムマンとラングレーはこっち、ヨークタウン姉は指揮官の隣で……",
 			painting = {
 				alpha = 0.3,
@@ -792,12 +792,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ノーザンプトンⅡ",
+			side = 2,
 			bgName = "bg_zhedie_1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私はこっちね。ドローンを操縦しながら写真を撮るのは難しいけど…１、２、笑って――",
 			painting = {
 				alpha = 0.3,
@@ -809,9 +809,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_zhedie_2",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ここは昔、ヨークタウンと一緒に回った場所。",
 			typewriter = {
@@ -825,17 +825,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -843,8 +843,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "だが今や、ネオン灯が寂しく照らしているだけ。",
@@ -854,27 +854,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhedie_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhedie_2",
 			say = "複数の検問所を通ってから、都市防衛司令部に到着した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

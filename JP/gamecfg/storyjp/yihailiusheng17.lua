@@ -7,19 +7,19 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			soundeffect = "event:/battle/boom2",
 			dir = 1,
 			bgm = "story-worldα-brokenlight",
 			actor = 9702010,
 			nameColor = "#FFC960",
+			soundeffect = "event:/battle/boom2",
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -121,11 +121,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 9702010,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 9702010,
 			nameColor = "#FFC960",
 			say = "強烈で、抗いようのない脅威……エックスからの脅威……",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -239,11 +239,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 9702010,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 9702010,
 			nameColor = "#FFC960",
 			say = "それも今日で終わりを告げる……",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "まるで世界全てが燃え盛っているかのようだ。",
 			typewriter = {
@@ -376,17 +376,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "燃える海水。燃える雲。燃え落ちる稲妻……",
 			typewriter = {
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "遠く離れたところにいる巨獣が咆哮を上げ、吹きすさぶ熱風が一瞬にして小さな艦隊を飲み込んだ。",
 			typewriter = {
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "だが、眩い光が炸裂し、この地獄の如き海に脱出路を作り出した。",
 			typewriter = {
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			say = "――――",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "突然、通信機が鳴った。",
 			typewriter = {
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			say = "――――",
@@ -607,29 +607,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
-			bgName = "bg_helena_cg1",
-			nameColor = "#C3ABFF",
+			side = 2,
 			dir = 1,
-			say = "ここで溺れてはいけない",
+			bgName = "bg_helena_cg1",
 			bgm = "theme-helena",
+			nameColor = "#C3ABFF",
+			say = "ここで溺れてはいけない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
 			bgName = "bg_helena_cg1",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -649,9 +649,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			bgm = "theme-helena",
 			rectOffset = {
@@ -667,8 +667,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -676,19 +676,19 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
-			bgName = "bg_helena_cg2",
+			side = 2,
 			nameColor = "#C3ABFF",
 			dir = 1,
+			bgName = "bg_helena_cg2",
 			say = "いいえ――そんなことはない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -696,8 +696,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
 			bgName = "bg_helena_cg2",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -708,8 +708,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
 			bgName = "bg_helena_cg2",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg2",
 			say = "無数の「断片」が蒼穹に煌めき、まるで星々のように、ありとあらゆる場所を照らした。",
 			typewriter = {
@@ -730,8 +730,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg2",
 			say = "そして「心象」が奔流となり、星々と共に抗いがたい勢いで打ち下ろされる。",
 			typewriter = {
@@ -740,28 +740,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
+			dir = 1,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
-			dir = 1,
 			say = "檻といっても……この程度……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -769,8 +769,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -781,8 +781,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -805,8 +805,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ(META)",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -817,8 +817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg4",
 			say = "青い巨人が天穹から腕を伸ばす。",
 			typewriter = {
@@ -826,17 +826,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -844,8 +844,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg4",
 			say = "「断片」は「心象」に基づき、ここに融合する。",
 			typewriter = {
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -866,8 +866,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヘレナ",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,

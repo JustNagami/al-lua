@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-tempest-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "帰路にて、ガンズウェイとパールは天文台から持ち帰った古の遺産を調べていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -107,11 +107,11 @@ return {
 			}
 		},
 		{
-			actor = 9600140,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……洞察する目が危機を先に知らせてくれてなかったら、今回の事件はどうなっていたことか……",

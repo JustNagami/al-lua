@@ -1,10 +1,10 @@
 local var_0_0 = class("WSTimer", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	tweens = "table",
+	inMapTweens = "table",
 	inMapTimers = "table",
-	timers = "table",
-	inMapTweens = "table"
+	tweens = "table",
+	timers = "table"
 }
 var_0_0.Listeners = {}
 

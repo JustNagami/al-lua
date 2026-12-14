@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_109",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "ドライバー交代後に休憩室に来たところ、室内は暖色の小さなテーブルランプが一つだけ灯っていた。",
+			bgName = "star_level_bg_109",
 			bgm = "story-nonightcity",
+			say = "ドライバー交代後に休憩室に来たところ、室内は暖色の小さなテーブルランプが一つだけ灯っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,13 +28,13 @@ return {
 			}
 		},
 		{
-			actor = 102311,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_109",
-			actorName = "ラフィーII&ヒューストンII",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 102311,
+			actorName = "ラフィーII&ヒューストンII",
 			hidePaintObj = true,
 			say = "指揮官、レースお疲れさま",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "机の上にエナジーバー、バナナ、電解質ドリンク、チョコバーがあり……そしてその隣にはウサミミ衣装のヒューストンとラフィーがいた。",
@@ -96,10 +96,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは指揮官のためのエネルギー補給セットだよ。どれから食べる？",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ラフィー、耐久レースドライバー向けの補給ガイドを調べた……それでヒューストンがアイテム選んだ……",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エナジーバーは体力を素早く回復してくれて、電解質ドリンクは失われた水分を補ってくれる――あとこれも！",
 			typewriter = {
 				speed = 0.05,
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "ヒューストンはチョコバーを一本取り出し、口元に差し出してきた。",
@@ -162,10 +162,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "レース後半は、糖分も戦闘力のうち！",
 			typewriter = {
 				speed = 0.05,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "ラフィーもチョコバーを一本手に取り、ヒューストンと共に左右から挟むように近寄ってきて、同時にチョコバーを差し出してきた。",
@@ -197,13 +197,13 @@ return {
 			}
 		},
 		{
-			actor = 102311,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_109",
-			actorName = "ラフィーII&ヒューストンII",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 102311,
+			actorName = "ラフィーII&ヒューストンII",
 			hidePaintObj = true,
 			say = "指揮官、お口を開けて――あーん――",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "チョコレートの甘さが舌先に広がり、サクサク食感と合わさってちょうどいい美味しさだ。",
@@ -239,10 +239,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やった！じゃあ次は……",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ラフィーも食べたい……指揮官と一緒に食べたい……",
 			typewriter = {
 				speed = 0.05,
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "ラフィーは目をこすり、お菓子の箱からもう一本のチョコバーを取り出し口に咥えた。",
@@ -278,10 +278,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん？指揮官、あの……じゃあ私も……",
 			typewriter = {
 				speed = 0.05,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "ヒューストンも真似してチョコバーを口に咥えた。耳まで真っ赤に染まり、言葉もしどろもどろだ。",
@@ -303,10 +303,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101511,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こうすれば……エネルギー補給がもっと早くなる……",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102311,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ、そうだよね！みんなで食べれば、回復効果が倍増だよ！……",
 			typewriter = {
 				speed = 0.05,
@@ -328,13 +328,13 @@ return {
 			}
 		},
 		{
-			actor = 102311,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_109",
-			actorName = "ラフィーII&ヒューストンII",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 102311,
+			actorName = "ラフィーII&ヒューストンII",
 			hidePaintObj = true,
 			say = "指揮官～",
 			typewriter = {
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "チョコレートの甘さのその先に、何があるか――食べる前から答えはもう分かっていた。",

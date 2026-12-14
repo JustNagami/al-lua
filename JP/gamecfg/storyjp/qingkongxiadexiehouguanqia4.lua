@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "battle-dos-onstage",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "以後のヘスティアも迷路のような建物群をひたすら探索し続けた——",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
+				dur = 1,
+				black = true,
 				delay = 1,
-				dur = 1,
-				black = true,
 				alpha = {
 					1,
 					0
@@ -42,11 +42,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "うーん……このあたりはもう調べ終わったけど、出口はないみたいだ……",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -60,11 +60,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "中央のエリアはあのモンスターたちが巣くっていて、通り抜けるのは無理だし……",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -78,11 +78,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "うーん、ここで頭を抱えていても仕方がないから、通路でも掘って進もうかな……。",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -95,12 +95,12 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "まったく掘れない……。",
+			bgName = "star_level_bg_650",
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -110,17 +110,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -131,11 +131,11 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "壁も床も、どれもカチカチで全然歯が立たない！！",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -149,11 +149,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "くぅ……",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -167,11 +167,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "ダメだ……こうなったら運に任せるしか……",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -184,12 +184,12 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "ん？ここのモンスターがもう倒されてる？",
+			bgName = "star_level_bg_650",
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -199,17 +199,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -217,13 +217,13 @@ return {
 			}
 		},
 		{
-			actor = 900528,
+			say = "もしかして……ここにも冒険者がいるのかな！？",
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900528,
 			nameColor = "#A9F548FF",
-			say = "もしかして……ここにも冒険者がいるのかな！？",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -234,12 +234,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "——",
 			typewriter = {
 				speed = 0.05,
@@ -247,8 +247,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "sairenzhongxun_6",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -270,11 +270,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900528,
 			say = "？！モンスター……",
+			dir = 1,
+			actor = 900528,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -290,13 +290,13 @@ return {
 			}
 		},
 		{
-			actor = 900529,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900529,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "伏せてください！",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 0.6,
 					x = -2000
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "緑色の影が一閃し、傷を負ったモンスターはあっけなく崩れ落ちた。",
@@ -328,13 +328,13 @@ return {
 			}
 		},
 		{
-			actor = 900528,
+			say = "これは一体……！って、え？エルフ君！",
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900528,
 			nameColor = "#A9F548FF",
-			say = "これは一体……！って、え？エルフ君！",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -348,10 +348,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900529,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヘスティア様？どうしてこんなところに……",
 			typewriter = {
 				speed = 0.05,
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "ヘスティアが答える間もなく、リューの背後から不穏な物音が響いた。振り返れば、何体ものモンスターが群れを成してこちらへ押し寄せてきた。",
@@ -385,8 +385,8 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_306",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "danmachi-az-story",
 			actor = 118020,
 			nameColor = "#A9F548FF",
@@ -397,17 +397,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -450,10 +450,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぁ、任せたよ。",
 			typewriter = {
 				speed = 0.05,

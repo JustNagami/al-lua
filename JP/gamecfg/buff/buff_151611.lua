@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "damageRatioByCannon",
-				number = 0.01
+				number = 0.01,
+				attr = "damageRatioByCannon"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.01
+					number = 0.01,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.013
+					number = 0.013,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.016
+					number = 0.016,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.019
+					number = 0.019,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.022
+					number = 0.022,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.025
+					number = 0.025,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.028
+					number = 0.028,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.031
+					number = 0.031,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.034
+					number = 0.034,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.04
+					number = 0.04,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 151611,
+	time = 0,
 	picture = "",
 	desc = "炮击伤害提高",
 	stack = 5,
-	id = 151611,
+	color = "red",
 	icon = 151610,
 	last_effect = ""
 }

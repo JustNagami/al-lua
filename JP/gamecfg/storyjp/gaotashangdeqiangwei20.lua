@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-lion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "薔薇の塔に近い作戦区域として、ウェセックス戦区はもとより「グロリアス」の完全支配下にあった。",
-			bgm = "theme-lion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "加えて、獣の群れのほとんどが「満月の蕾」目掛けて移動しているため、薔薇の塔からワイト島までの空路は比較的安全に見えた。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "ライオンら一行がメセケテットで最速でワイト島に到着すると、その後海上で戦闘陣形を組んで敵の正面突破を図った。",
@@ -58,10 +58,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……「満月の蕾」の下まで辿り着けば、いよいよ「エリザベス」殿が用意してくれた高性能爆薬を設置できるな",
 			typewriter = {
 				speed = 0.05,
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "念のため、一応多めに持ってきたし、「グロリアス」の艦載機の支援部隊もついている。まさに二重の備えってやつだ",
 			typewriter = {
 				speed = 0.05,
@@ -99,10 +99,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふん、大事な作戦のためだ。我も今回の探検のために爆薬は持ってきている",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我々は人工的な特異点を一つ作るだけでも想像を絶する資源を費やした。こっちだと400以上も「天然もの」がそこら中に転がっている始末……",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかも今、そのうちの一つを自らの手で破壊しないと、大切なすべてを一瞬で失ってしまうときた",
 			typewriter = {
 				speed = 0.05,
@@ -154,10 +154,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ……昨日まではナイルのほとりで、新時代の幕開けを展望していたが……",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それが今や不可解な敵と死闘を繰り広げ、世界の存亡の危機と向き合うことになるなんてな……",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんて言うか、不気味な夢でも見てるような気分だ……",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんな状況でさえ、たじろぐ我が……戻った後どう報告書をまとめればいいんだか……",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……頭の中がぐちゃぐちゃでな。仕事のことでも考えないと、落ち着いていられないんだ",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "というより、エリザベス殿はこんな緊迫した状況に慣れているようだな。何か経験談を聞かせてもらっても？",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…我々は檻の看守を倒し、有限ながらも自由を手に入れた",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……貴重な心構え、感謝する",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エリザベス殿のおかげで、報告書の形が見えてきた気がするぞ",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それで、救難信号の件だが……",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我々が受信した救難信号には「永陽の名のもとに」という内容があった",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「永陽」……それはお前たちの同盟の合言葉か何かか？",
 			typewriter = {
 				speed = 0.05,
@@ -517,10 +517,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ならば我から正式に申し入れたい。「永陽計画」に参加させてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -544,10 +544,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今はまだ……ナイルの総督として、だな",
 			typewriter = {
 				speed = 0.05,
@@ -610,10 +610,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ、無論だ。良き協力関係を築こう",
 			typewriter = {
 				speed = 0.05,
@@ -660,27 +660,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
-			say = "一方その頃――",
-			hidePaintObj = true,
 			bgm = "story-royalnavy-serious",
+			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "一方その頃――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -694,10 +694,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ライオンたちが通るウェセックスとは異なり、ウェールズやコーンウォールは、「グロリアス」の戦力がほとんど配置されていない地域だった。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "ライオンたちが通るウェセックスとは異なり、ウェールズやコーンウォールは、「グロリアス」の戦力がほとんど配置されていない地域だった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -711,10 +711,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "そのため、ここでの戦闘は危険を極めた上、「クイーンズライト号」で目的地まで直行することもできなかった。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "そのため、ここでの戦闘は危険を極めた上、「クイーンズライト号」で目的地まで直行することもできなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -729,10 +729,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "ただ、幸いなことに火力は十分に揃っていた――",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "ただ、幸いなことに火力は十分に揃っていた――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -748,28 +748,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "セイレーンと「META」の連合艦隊による猛攻の前に、外なる獣の群れは成す術もなく制圧された。",
-			bgm = "story-antix-past",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -781,8 +781,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "あっという間に作戦目標となる蕾の真下に辿り着けた。",
@@ -836,10 +836,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それと「エリザベス」、あんたもよくやった！",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ひぃぃ！ごめんなさい！……「エリザベス」、怪我は大丈夫だった？",
 			typewriter = {
 				speed = 0.05,
@@ -894,10 +894,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900488,
 			actorName = "グレンヴィル(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "陛下、コンパイラーが高性能爆薬の設置を始めた！",
 			typewriter = {
 				speed = 0.05,
@@ -976,28 +976,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_2",
+			bgm = "theme-ucnf-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "空中に浮かぶ満月の蕾をじっと見つめた。",
-			bgm = "theme-ucnf-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1005,8 +1005,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "その時、萼片がゆっくりと開くとともに蕾が咲き始め、その内側に絶えず変化し続ける空間を覗かせた。",
@@ -1016,8 +1016,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "次の瞬間、ミスDが跨るクジラが突如、5ｍ……10m……100mと巨大化していった。",
@@ -1027,8 +1027,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "クジラは空高く跳ね上がり、自分とミスDを乗せたまま、満月の蕾の中心へと真っすぐ突入していった。",

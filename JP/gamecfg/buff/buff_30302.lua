@@ -6,9 +6,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 30302,
-				countTarget = 10,
 				gunnerBonus = true,
+				countTarget = 10,
+				countType = 30302,
 				index = {
 					1
 				}
@@ -20,8 +20,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30302,
+				target = "TargetSelf",
 				countType = 30302
 			}
 		}
@@ -29,14 +29,14 @@ return {
 	{
 		desc = "主炮每进行10次攻击，触发全弹发射-哈尔福德II"
 	},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 30302,
 	picture = "",
 	desc = "主炮每进行10次攻击，触发全弹发射-哈尔福德II",
 	stack = 1,
-	id = 30302,
+	color = "red",
 	icon = 30300,
 	last_effect = ""
 }

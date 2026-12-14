@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "story-ironblood-strong",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -94,10 +94,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我がしんがりを務める！全艦、航路の30カイリ先で一度陣形を立て直そう！",
 			typewriter = {
 				speed = 0.05,
@@ -219,12 +219,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_596",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,28 +270,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "量産艦が爆発した衝撃で、意識が虚無へと投げ込まれた。",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "量産艦が爆発した衝撃で、意識が虚無へと投げ込まれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -299,20 +299,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "――――",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/ui/xipai",
 			hidePaintObj = true,
 			blackBg = true,
-			soundeffect = "event:/ui/xipai",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "耳元にカードをシャッフルする音が聞こえ始め――",

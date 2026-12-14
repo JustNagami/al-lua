@@ -1,8 +1,8 @@
 return {
-	id = 201109,
-	name = "2024天城航母活动 EX 三阶段狂暴",
 	cd = 0,
+	name = "2024天城航母活动 EX 三阶段狂暴",
 	painting = 0,
+	id = 201109,
 	effect_list = {
 		{
 			type = "BattleSkillEditCustomWarning",

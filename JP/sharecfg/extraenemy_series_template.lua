@@ -15,10 +15,10 @@ pg.base.extraenemy_series_template = {}
 
 ;(function()
 	pg.base.extraenemy_series_template[1] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "AREA-1",
 		id = 1,
+		chapter_name = "AREA-1",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "異常海域・第1作戦エリア",
 		pre_chapter = {},
 		story_worldboss = {
@@ -89,10 +89,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[2] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "AREA-2",
 		id = 2,
+		chapter_name = "AREA-2",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "異常海域・第2作戦エリア",
 		pre_chapter = {
 			1
@@ -169,10 +169,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[3] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "AREA-3",
 		id = 3,
+		chapter_name = "AREA-3",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "異常海域・第3作戦エリア",
 		pre_chapter = {
 			1
@@ -249,10 +249,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[4] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "AREA-4",
 		id = 4,
+		chapter_name = "AREA-4",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "異常海域・第4作戦エリア",
 		pre_chapter = {
 			1
@@ -329,10 +329,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[5] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "AREA-5",
 		id = 5,
+		chapter_name = "AREA-5",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "異常海域・第5作戦エリア",
 		pre_chapter = {
 			1
@@ -409,10 +409,10 @@ pg.base.extraenemy_series_template = {}
 		}
 	}
 	pg.base.extraenemy_series_template[6] = {
-		damage_resource = 586,
-		pos_x = 0,
-		chapter_name = "AREA-6",
 		id = 6,
+		chapter_name = "AREA-6",
+		pos_x = 0,
+		damage_resource = 586,
 		chapter_name2 = "異常海域・第6作戦エリア",
 		pre_chapter = {
 			2,

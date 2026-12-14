@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = 23,
-				number = -0.4
+				number = -0.4,
+				type = 23
 			}
 		},
 		{
@@ -31,9 +31,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "准备速度提高",
 	stack = 1,

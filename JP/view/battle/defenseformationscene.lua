@@ -150,8 +150,8 @@ function var_0_0.Register(arg_3_0)
 			})
 		else
 			pg.MsgboxMgr.GetInstance():ShowMsgBox({
-				zIndex = -30,
 				hideNo = false,
+				zIndex = -30,
 				content = i18n("ship_formationUI_quest_remove", arg_12_2:getName()),
 				onYes = arg_12_1,
 				onNo = arg_12_0

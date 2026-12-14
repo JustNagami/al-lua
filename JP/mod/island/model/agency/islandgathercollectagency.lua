@@ -3,8 +3,8 @@ local var_0_0 = class("IslandGatherCollectAgency", import(".IslandBaseAgency"))
 var_0_0.AddGatherUnit = "IslandGatherCollectAgency:AddGatherUnit"
 var_0_0.RemoveGatherUnit = "IslandGatherCollectAgency:RemoveGatherUnit"
 var_0_0.ShowTpye = {
-	FriendSee = 2,
 	OnlySelf = 1,
+	FriendSee = 2,
 	FriendSeeAndSign = 3
 }
 

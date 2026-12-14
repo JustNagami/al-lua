@@ -6,10 +6,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 1090034,
-				target = "TargetSelf",
 				maxWeaponNumber = 0,
+				skill_id = 1090034,
 				check_weapon = true,
+				target = "TargetSelf",
 				label = {
 					"USS"
 				}
@@ -21,10 +21,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 1090035,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				label = {
 					"USS"
 				}
@@ -46,8 +46,8 @@ return {
 			},
 			arg_list = {
 				rant = 2500,
-				skill_id = 1090033,
 				time = 20,
+				skill_id = 1090033,
 				target = "TargetSelf"
 			}
 		}
@@ -62,14 +62,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 1090030,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090030,
+	color = "blue",
 	icon = 4090,
 	last_effect = ""
 }

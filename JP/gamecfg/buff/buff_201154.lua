@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024风帆二期活动 寂静之海",
 	time = 0,
+	name = "2024风帆二期活动 寂静之海",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.1
+				number = -0.1,
+				attr = "injureRatio"
 			}
 		}
 	}

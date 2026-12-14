@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 10,
-				skill_id = 151582
+				skill_id = 151582,
+				time = 10
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "jinengchufared",
-	name = "I404-1",
 	time = 0,
-	color = "yellow",
+	name = "I404-1",
+	init_effect = "jinengchufared",
+	id = 151583,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151583,
+	color = "yellow",
 	icon = 151580,
 	last_effect = ""
 }

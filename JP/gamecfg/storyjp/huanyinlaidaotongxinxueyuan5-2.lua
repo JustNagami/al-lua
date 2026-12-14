@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "105周の試合を経て、石膏オフニャは全員敗北してしまった。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "打ち負かされた石膏オフニャは石膏像に戻り、ついにトラックも動きを止めた。",
@@ -47,10 +47,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はあ…はあ…未来の海上の騎士の力、思い知ったか！",
 			painting = {
 				alpha = 0.3,
@@ -65,10 +65,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 204040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正々堂々の勝負なら、レナウンは負けません！",
 			painting = {
 				alpha = 0.3,
@@ -83,10 +83,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えーい！やっぱりサンディエゴたちはNo.1！",
 			painting = {
 				alpha = 0.3,
@@ -101,10 +101,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さてと、次は――",
 			painting = {
 				alpha = 0.3,
@@ -141,28 +141,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_705",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "こうして艦船たちは運動場でひと時の休息時間を楽しんだ。",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_705",
 			hidePaintObj = true,
 			say = "と言っても大人しく休むはずもなく、遊ぶことが大好きなリトル艦船たちはすぐ遊びに興じた。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_705",
 			hidePaintObj = true,
 			say = "うっかり邪魔しないよう、通信回線を公開チャンネルから個人チャンネルに切り替えた。",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_705",
 			hidePaintObj = true,
 			say = "運動場で様々な遊具を囲んで、賑やかにわいわいしている仲間を横に、Z47は一人シーソーに乗って、黙々とスマホをいじっている。",
@@ -231,10 +231,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "シッキーがそういうなら…スマホいじるのやめとこう…",
 			painting = {
 				alpha = 0.3,
@@ -249,10 +249,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも…みんなと何を話せばいいかわかんない……シッキーもここにいないし…",
 			painting = {
 				alpha = 0.3,
@@ -290,12 +290,12 @@ return {
 			}
 		},
 		{
-			actor = 401471,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401471,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当にそう？異変のせいでうまく送信できなかっただけだったけど…シッキー珍しく既読スルーしてたし…",
 			painting = {
 				alpha = 0.3,
@@ -310,10 +310,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……あたしのメッセージ、役に立ったんだ……",
 			painting = {
 				alpha = 0.3,
@@ -328,10 +328,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ…ご褒美をもらっていい？",
 			painting = {
 				alpha = 0.3,
@@ -356,12 +356,12 @@ return {
 			}
 		},
 		{
-			actor = 401471,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401471,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これが終わったら、二人っきりで……",
 			painting = {
 				alpha = 0.3,
@@ -389,10 +389,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん。後で知らないなんて言わせないからね",
 			painting = {
 				alpha = 0.3,
@@ -404,28 +404,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_603",
+			bgm = "level",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "通信チャンネルを戻して、一度現状を整理してみた。",
-			bgm = "level",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_603",
 			hidePaintObj = true,
 			say = "状況を紐解いてみると、ふと数日前に許可した申請書のことが脳裏をよぎった。",

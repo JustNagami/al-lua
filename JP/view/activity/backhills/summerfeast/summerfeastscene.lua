@@ -44,13 +44,13 @@ end
 
 function var_0_0.GetTheDay()
 	local var_3_0 = os.time({
-		year = 2019,
-		month = 8,
 		hour = 0,
+		month = 8,
+		year = 2019,
 		min = 0,
 		sec = 0,
-		day = 29,
-		isdst = false
+		isdst = false,
+		day = 29
 	})
 
 	return os.date("*t", var_3_0).yday

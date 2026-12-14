@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_313",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "光が消えると、目に映ったのは穏やかな陽射しだった。",
+			bgName = "star_level_bg_313",
 			bgm = "theme-dailyfuture",
+			say = "光が消えると、目に映ったのは穏やかな陽射しだった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "見慣れた風景の中で、少女の新たな一日が始まろうとしている。",
@@ -64,10 +64,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あまりにも長く……",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "リアルな夢だった……",
 			typewriter = {
 				speed = 0.05,
@@ -118,10 +118,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いったい……私の身に何が起きたの……？",
 			typewriter = {
 				speed = 0.05,
@@ -129,21 +129,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "目覚まし時計",
+			side = 2,
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "―――――",
 			soundeffect = "event:/ui/didi",
+			say = "―――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "突然鳴り響いた目覚まし時計が少女の考えを遮った。",
@@ -156,10 +156,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ……授業に行く準備をしないと！",
 			typewriter = {
 				speed = 0.05,
@@ -167,8 +167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "少女は慌てて服を着用し、化粧鏡の前に立った。",
@@ -181,11 +181,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_313",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "？？？",
-			actor = 9702010,
 			nameColor = "#BDBDBD",
+			dir = 1,
+			paintingNoise = true,
+			actor = 9702010,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -194,29 +194,29 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_313",
-			mode = 8,
 			nextBgName = "star_level_bg_313",
+			mode = 8,
+			bgName = "star_level_bg_313",
 			blurTimeFactor = {
 				0.7,
 				1
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
-			say = "その瞬間、少女の目に映ったのはどこか見覚えのある、しかし明らかに「他人」の顔だった。",
 			bgm = "story-darkplan",
+			say = "その瞬間、少女の目に映ったのはどこか見覚えのある、しかし明らかに「他人」の顔だった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "だが、次の瞬間には何事もなかったかのように元に戻っていた。",
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "何度見てみても、先ほどの何かは現れなかった。",
@@ -253,10 +253,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……さっきの夢のせいで、まだ寝ぼけてるのね",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫大丈夫……悪夢はただの夢……現実では何も起きない……！",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヘレナ……しっかりしなさい……そろそろ授業の時間よ！",
 			typewriter = {
 				speed = 0.05,

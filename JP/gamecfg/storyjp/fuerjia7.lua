@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_706",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "朦朧としている中で、何か温かく柔らかいものが頬にそっと触れているのを感じた。",
+			bgName = "star_level_bg_706",
 			bgm = "story-richang-light",
+			say = "朦朧としている中で、何か温かく柔らかいものが頬にそっと触れているのを感じた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "耳元では静かな呼吸音が聞こえ、パンの甘い匂いがほのかに鼻を刺激した。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "ゆっくり目を開けると俯いて眠っているヴォルガが見えた。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "そっと体を起こそうとすると、こちらのわずかな身じろぎでヴォルガは目を覚まし、寝ぼけ眼をこすった。",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "辺りは変わらず静かで先ほどと違いがない。まるで時間が止まっているかのように錯覚するほどだ。",
@@ -156,10 +156,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと……",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょうど良かった、ですか？",
 			typewriter = {
 				speed = 0.05,
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "両腕を広げ、大きく伸びをする。",
@@ -312,10 +312,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、やっと分かってくれましたか～。ヴォルガの「健康ミッション」、ちゃんと効果があったみたいです！",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "予定どおりには進まなかったですけど……うぅ……",
 			typewriter = {
 				speed = 0.05,
@@ -366,10 +366,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい……",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん……でも、午前中に行ったパン屋さんは、ヴォルガの好きな場所ですし……",
 			typewriter = {
 				speed = 0.05,
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "ヴォルガは首をかしげたまま、まだ意味を掴みかねている様子だ。",
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "吹き抜けた風でヴォルガの髪がなびき、その頬にはほんのり朱が差していた。",
@@ -468,10 +468,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官にそう言ってもらえて、すごく嬉しいです……",
 			typewriter = {
 				speed = 0.05,
@@ -492,8 +492,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "短い沈黙のあと、ヴォルガはまっすぐに見つめてきた。",
@@ -506,10 +506,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも……指揮官が望むなら、疲れたときはいつでも私のそばで休んでくださいね～",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もしものときは……ううん、もしもなんてなくていいです。これからもずっとずっとヴォルガを頼ってください！",
 			typewriter = {
 				speed = 0.05,
@@ -547,10 +547,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はいっ！",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？いいんですか？",
 			typewriter = {
 				speed = 0.05,
@@ -614,10 +614,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん……そうですね……",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官が作ってくれるものなら、なんでもいいですよ～",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はーい♪",
 			typewriter = {
 				speed = 0.05,
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "陽に温められた石畳の上で、ヴォルガは自然と歩幅をゆるめ、そっと腕を絡めてきた。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "肩を並べて帰路につく。寄り添う自分と彼女の影が互いの足取りよりもゆったりと伸びていた――",

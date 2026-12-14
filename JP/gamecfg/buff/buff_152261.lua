@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_3",
-				number = 0.04
+				number = 0.04,
+				attr = "damageToArmorRateEnhance_3"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.04,
+				attr = "cri",
 				index = {
 					1
 				}
@@ -39,18 +39,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.04
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.04,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.04,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -66,18 +66,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.046
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.046,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.046,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -93,18 +93,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.052
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.052,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.052,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -120,18 +120,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.06
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.06,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.06,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -147,18 +147,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.066
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.066,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.066,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -174,18 +174,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.072
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.072,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.072,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -201,18 +201,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.08
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.08,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.08,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -228,18 +228,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.086
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.086,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.086,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -255,18 +255,18 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.092
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
 					number = 0.092,
+					attr = "damageToArmorRateEnhance_3"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.092,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -282,8 +282,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageToArmorRateEnhance_3",
-					number = 0.1
+					number = 0.1,
+					attr = "damageToArmorRateEnhance_3"
 				}
 			},
 			{
@@ -292,8 +292,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 0.1,
+					attr = "cri",
 					index = {
 						1
 					}
@@ -301,14 +301,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 152261,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152261,
+	color = "yellow",
 	icon = 152260,
 	last_effect = ""
 }

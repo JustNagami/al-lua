@@ -1,8 +1,8 @@
 return {
-	id = 201619,
-	name = "2025约战联动 角色支援 八舞",
 	cd = 0,
+	name = "2025约战联动 角色支援 八舞",
 	painting = 0,
+	id = 201619,
 	effect_list = {
 		{
 			target_choise = "TargetHarmRandomByWeight",
@@ -11,8 +11,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3335014,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}
@@ -24,8 +24,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3335016,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}
@@ -35,11 +35,11 @@ return {
 			type = "BattleSkillFire",
 			arg_list = {
 				emitter = "BattleBulletEmitter",
-				delay = 1.9,
 				weapon_id = 3335017,
+				delay = 1.9,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

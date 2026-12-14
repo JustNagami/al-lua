@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "翌朝、端末に届いたホーネットからのメッセージを見て、待ち合わせ場所に向かった。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さては宿屋のベッドがあまりにも気持ちよくて、ついつい寝坊しちゃった？",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はは、寝坊の話はここまで！",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？でも砂金採りの装備ってどうせ例のアレだろ？昨日エセックスにも確認したけど…",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうなんだけど、インディアナが新しい遊びを入れたほうな面白いって",
 			typewriter = {
 				speed = 0.05,
@@ -141,13 +141,13 @@ return {
 			}
 		},
 		{
-			actor = 504010,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_178",
-			actorName = "二人",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 504010,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "「磁石釣り」？！",
 			typewriter = {
@@ -169,10 +169,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "釣りと言っても魚を釣るんじゃなく、ナイロンロープに強力な磁石を結びつけて、川に投げ入れる宝探しって感じだよ",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うむ、指揮官の言う通り…これなら絶対に何かが採れる……",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_178",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "準備ができたら、私とベルが近くの川に案内するよ！",
 			typewriter = {
 				speed = 0.05,
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "装備を受け取り、ベルたちと一緒にリゾートタウン近くの川に向かった。",
@@ -344,28 +344,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_500",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "んー今更だけど、砂金採り体験はやっぱり中だるみしちゃうかな…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -401,10 +401,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ならば砂金採りの方法を少し調整してみては如何でしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -415,10 +415,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "砂金採りの体裁のまま、手元の材料を使って装備の改修を許可するとか",
 			typewriter = {
 				speed = 0.05,
@@ -466,10 +466,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "了解～！",
 			typewriter = {
 				speed = 0.05,
@@ -477,29 +477,29 @@ return {
 			}
 		},
 		{
-			actor = 303030,
-			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 303030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "テステス～、はい、こちらではピリピリワクワク「第1回ウェスタン砂金採り大会」が開催中です！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -664,10 +664,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あー。適当に投げただけなんだが……",
 			typewriter = {
 				speed = 0.05,
@@ -678,10 +678,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあまあ、大げさな解説だって実況の醍醐味だよ。ボルチモアも早く慣れなきゃ～",
 			typewriter = {
 				speed = 0.05,
@@ -702,8 +702,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "青葉とアルフレードが川沿いを走り回り「実況」を行っている。",
@@ -725,8 +725,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "そんなことを漠然と考えながら、砂金採りを続けていると――",
@@ -739,10 +739,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "や、やめてよ～。あたしは見学しに来ただけで、参加するつもりはないってば…！",
 			typewriter = {
 				speed = 0.05,
@@ -753,10 +753,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうなの？めっちゃ乗り気っぽいのに…？",
 			typewriter = {
 				speed = 0.05,
@@ -767,10 +767,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかも装備もちゃんと持ってるじゃない。本当はみんなと一緒に楽しみたいんでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -781,10 +781,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あーあー聞こえなーい！あたしはたまたま装備を手に取っただけだってー！",
 			typewriter = {
 				speed = 0.05,
@@ -795,10 +795,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それに汗だくになったらどうしよう…指揮官が近くにいるし……",
 			typewriter = {
 				speed = 0.05,
@@ -809,10 +809,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぐへへ、ヘリングも汗のことで悩んでるの？……じゃあモガドールがいい方法を教えてあげる……♥",
 			typewriter = {
 				speed = 0.05,
@@ -823,10 +823,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？何？",
 			typewriter = {
 				speed = 0.05,
@@ -837,10 +837,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "服を脱いじゃえば、そんなに暑くならないよぉ……♥",
 			typewriter = {
 				speed = 0.05,
@@ -851,10 +851,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "変なことを吹き込むのはやめてください",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それに、私の見えない所でマントを脱ごうとしないでください",
 			typewriter = {
 				speed = 0.05,
@@ -892,10 +892,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ダメなものはダメです",
 			typewriter = {
 				speed = 0.05,
@@ -903,27 +903,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_500",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_500",
 			say = "しばらくして、ホーネットとベルが時間切れを宣言し、みんなの成果を確認する流れになった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -934,10 +934,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まぁ、川から何が出てきても不思議じゃないってわかってたけど…",
 			typewriter = {
 				speed = 0.05,
@@ -948,10 +948,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんで魚雷まで……？",
 			typewriter = {
 				speed = 0.05,
@@ -962,10 +962,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こほん。それについては私たちにもさっぱり……",
 			typewriter = {
 				speed = 0.05,
@@ -976,10 +976,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "とにかく、いっぱいがんばった分、結構収穫があるわ",
 			typewriter = {
 				speed = 0.05,
@@ -990,10 +990,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どれどれ…魚雷のほかには、スパナ、金庫、小石……タイヤ…？",
 			typewriter = {
 				speed = 0.05,
@@ -1004,10 +1004,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれ……誰も金を見つけられなかったの？",
 			typewriter = {
 				speed = 0.05,
@@ -1058,10 +1058,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "う、うん！ベルもそう思う！",
 			typewriter = {
 				speed = 0.05,
@@ -1072,10 +1072,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ、それじゃあ今日のイベントはこれでおしまい……！",
 			typewriter = {
 				speed = 0.05,

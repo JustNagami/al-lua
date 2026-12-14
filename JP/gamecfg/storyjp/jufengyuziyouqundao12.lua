@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_1",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "テンペスタ船団が自由群島に到着してから5日目。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "トレジャーハンターの二人が到着してからも、いくつかの船団が自由群島にたどり着き、復讐の女王船団はその到来を盛大に歓迎した。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "だが、港での喧騒はテンペスタ船団とは一切関係がなかった。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "全ての小島を4日間かけて調査し終えた後、ドルフィンはある結論に至った。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "一行は落胆したものの、遺跡の規模や面積が比較的良い島を船団の拠点として選び、そこをテンペスタ島と名付けた。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "その後、一緒に中規模の島の遺跡を一緒に探索しようと、復讐の女王船団に連絡をとった。",
@@ -103,11 +103,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大灯台に超すごいお宝が眠ってる可能性があるの～！ここから始めよ！",
@@ -117,11 +117,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "賛成よ！この自由群島は良いところだけど、周りが暗くてどんよりしてるから気分まで落ち込んじゃう！",
@@ -146,27 +146,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "中規模の島の一つである、3号島の大灯台にたどり着くと、復讐の女王船団のメンバーがそこで待っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -174,11 +174,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "よ、よろしくな！あたしは復讐の女王船団のアドベンチャー、灯台の探検はあたしが案内するよ…！",
@@ -188,11 +188,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ここに来て5日目になるけど、はじめましてだね。アドベンチャー！",
@@ -217,11 +217,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それが終わったから、やっとみんなと一緒に冒険できるわ！",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……危ないところが嫌なのに、一緒に遺跡の冒険に行く気になったわけ？",
@@ -335,11 +335,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
-			bgName = "bg_jufengv3_1",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			bgName = "bg_jufengv3_1",
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大灯台の防御壁内に入るには、宝の地図が必要だから、ちゃんと後をついてきて！",
@@ -348,17 +348,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "一行はアドベンチャーと一緒にいくつかの重厚なゲートを通り抜け、無事灯台の下までたどり着くことができた。",
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どれどれ……",
@@ -466,11 +466,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "登れそうにない…！",
@@ -480,11 +480,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ドルフィン、そっちは何か見つかった？",
@@ -539,8 +539,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "――――！！",
@@ -637,8 +637,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatioByAir",
-				number = -0.04
+				number = -0.04,
+				attr = "injureRatioByAir"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.04
+					number = -0.04,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.046
+					number = -0.046,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.052
+					number = -0.052,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.06
+					number = -0.06,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.066
+					number = -0.066,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.072
+					number = -0.072,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.08
+					number = -0.08,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.086
+					number = -0.086,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.092
+					number = -0.092,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
@@ -152,20 +152,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByAir",
-					number = -0.1
+					number = -0.1,
+					attr = "injureRatioByAir"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 14842,
+	time = 0,
 	picture = "",
 	desc = "降低受到的航空伤害",
 	stack = 1,
-	id = 14842,
+	color = "blue",
 	icon = 14840,
 	last_effect = ""
 }

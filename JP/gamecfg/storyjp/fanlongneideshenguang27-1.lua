@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_5",
-			say = "作戦計画の細部が固まると、艦船たちが一緒に動き出した。",
 			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
+			say = "作戦計画の細部が固まると、艦船たちが一緒に動き出した。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "サルデーニャ同盟は初めて真の意味でひとつにまとまり――まさしく「同盟」と呼ぶにふさわしい存在となった。",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "共同作戦司令部から次々と指令が発せられる中、各国の艦隊は3つからなるセイレーン艦隊を迎撃し始めた。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "さらに、サディア島にある永夜の領域の中枢結節点が稼働し、「ローマを破壊する」という意図をありありと見せつけた。",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "その挑発とも言える行為は当然、セイレーンの防御システムの反撃を引き起こした。",
 			typewriter = {

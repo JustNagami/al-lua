@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_311",
-			say = "大きな音と共に、酒蔵の扉が蹴破られ、砂ぼこりが周囲を飲み込んだ。",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			say = "大きな音と共に、酒蔵の扉が蹴破られ、砂ぼこりが周囲を飲み込んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "自分は伝説の探索者として、邪悪な秘密結社の跡を追っている。そして、この追跡は複数の大陸を跨ぐほど、非常に長い間続いていた。",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "情報提供者の情報を頼りに、この地下に隠された酒蔵を見つけた。噂では、秘密結社はここで禁忌の存在の実験を行っているらしい。",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "しかし今、激戦が繰り広げられると思ったこの場所には、武装して待ち構えている敵の姿は見当たらなかった。",
 			typewriter = {
@@ -85,11 +85,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "代わりにいたのは、ドロドロとした液体にまみれた華奢な少女だった……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -112,11 +112,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "無邪気な少女は自身の指を咥えながら、舌足らずで喋りながらこっちを見ていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -126,11 +126,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――あなたは……？",
 			typewriter = {
 				speed = 0.05,
@@ -193,8 +193,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "切羽詰まった質問攻めに思考が途切れ、少女もいつの間にか近くまで来ていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -206,8 +206,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "彼女の背後にある尻尾のように揺れ動く巨大な触手がとても目立った。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -218,10 +218,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_311",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "――……なるほど、どうやら情報にあった禁忌の存在のようだな",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "物凄く喜んでいる様子を見ると、どうやらその「称号」に気に入ったようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -309,8 +309,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "知ってることを全部教えてください！",
 			typewriter = {
@@ -336,12 +336,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――自分は探索者だ。今は邪悪な秘密結社を調べている。そしてあなたは、その秘密結社によって作り出された禁忌の存在だ",
 			typewriter = {
 				speed = 0.05,
@@ -352,9 +352,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "うっ……難しくてわかりません！でも聞いててすごく面白そう！",
 			typewriter = {
@@ -366,12 +366,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――自分は探索者だ。邪悪な秘密結社に対抗するため、禁忌の方法で最強の助手を創り出した。その助手こそ、あなただ",
 			typewriter = {
 				speed = 0.05,
@@ -382,9 +382,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "ロイヤル・ジェームズが……あなたの……最強の助手？大好き！すっごく面白そう！",
 			typewriter = {
@@ -396,12 +396,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――残念だけどこっちも何も分からないんだ。というかここはどこ？あなたは誰？そもそも自分は？",
 			typewriter = {
 				speed = 0.05,
@@ -425,11 +425,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "ロイヤル・ジェームズの背後の触手が嬉しそうに動き出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -531,8 +531,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "ロイヤル・ジェームズは遠心力を利用し、全く反応できない勢いでこちらに飛んでくると、そのまま全体重を乗せてきた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -544,8 +544,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "彼女が両腕を自分の体に回すと、柔らかな髪が首に当たって、くすぐったい感覚が全身に走る。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

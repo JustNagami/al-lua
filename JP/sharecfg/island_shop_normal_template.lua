@@ -34,36 +34,36 @@ pg.base.island_shop_normal_template = {}
 ;(function()
 	pg.base.island_shop_normal_template[10012] = {
 		refresh_player = "",
-		id = 10012,
+		exist_time = "stop",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10012,
 		refresh_time = 0,
-		exist_time = "stop"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10013] = {
 		refresh_player = "",
-		id = 10013,
+		exist_time = "stop",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10013,
 		refresh_time = 0,
-		exist_time = "stop"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10014] = {
 		refresh_player = "",
-		id = 10014,
+		exist_time = "stop",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10014,
 		refresh_time = 0,
-		exist_time = "stop"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10015] = {
 		refresh_player = "",
-		id = 10015,
 		refresh_free = 0,
 		refresh_set = 0,
+		id = 10015,
 		refresh_time = 0,
 		unlock = "",
 		exist_time = {
@@ -95,9 +95,9 @@ pg.base.island_shop_normal_template = {}
 	}
 	pg.base.island_shop_normal_template[10016] = {
 		refresh_player = "",
-		id = 10016,
 		refresh_free = 0,
 		refresh_set = 0,
+		id = 10016,
 		refresh_time = 0,
 		unlock = "",
 		exist_time = {
@@ -129,9 +129,9 @@ pg.base.island_shop_normal_template = {}
 	}
 	pg.base.island_shop_normal_template[10017] = {
 		refresh_player = "",
-		id = 10017,
 		refresh_free = 0,
 		refresh_set = 0,
+		id = 10017,
 		refresh_time = 0,
 		unlock = "",
 		exist_time = {
@@ -163,94 +163,94 @@ pg.base.island_shop_normal_template = {}
 	}
 	pg.base.island_shop_normal_template[10021] = {
 		refresh_player = "",
-		id = 10021,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10021,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10111] = {
 		refresh_player = "",
-		id = 10111,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10111,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10112] = {
 		refresh_player = "",
-		id = 10112,
+		exist_time = "always",
 		refresh_free = 0,
 		refresh_set = 0,
+		id = 10112,
 		refresh_time = 0,
-		exist_time = "always",
 		unlock = {
 			404
 		}
 	}
 	pg.base.island_shop_normal_template[10113] = {
 		refresh_player = "",
-		id = 10113,
+		exist_time = "always",
 		refresh_free = 0,
 		refresh_set = 0,
+		id = 10113,
 		refresh_time = 0,
-		exist_time = "always",
 		unlock = {
 			405
 		}
 	}
 	pg.base.island_shop_normal_template[10132] = {
 		refresh_player = "",
-		id = 10132,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10132,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[50131] = {
 		refresh_player = "",
-		id = 50131,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 50131,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[50132] = {
 		refresh_player = "",
-		id = 50132,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 50132,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[50133] = {
 		refresh_player = "",
-		id = 50133,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 50133,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[50123] = {
 		refresh_player = "",
-		id = 50123,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 50123,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[50124] = {
 		refresh_player = "",
-		id = 50124,
 		refresh_free = 0,
 		refresh_set = 0,
+		id = 50124,
 		refresh_time = 0,
 		unlock = "",
 		exist_time = {
@@ -282,72 +282,72 @@ pg.base.island_shop_normal_template = {}
 	}
 	pg.base.island_shop_normal_template[10024] = {
 		refresh_player = "",
-		id = 10024,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10024,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10027] = {
 		refresh_player = "",
-		id = 10027,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10027,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10030] = {
 		refresh_player = "",
-		id = 10030,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10030,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10033] = {
 		refresh_player = "",
-		id = 10033,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10033,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10034] = {
 		refresh_player = "",
-		id = 10034,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10034,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10035] = {
 		refresh_player = "",
-		id = 10035,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10035,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[10037] = {
 		refresh_player = "",
-		id = 10037,
+		exist_time = "always",
 		refresh_free = 0,
-		unlock = "",
 		refresh_set = 0,
+		id = 10037,
 		refresh_time = 0,
-		exist_time = "always"
+		unlock = ""
 	}
 	pg.base.island_shop_normal_template[90001] = {
 		refresh_player = "",
-		id = 90001,
 		refresh_free = 0,
 		refresh_set = 0,
+		id = 90001,
 		refresh_time = 0,
 		unlock = "",
 		exist_time = {

@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 150
+				number = 150,
+				attr = "airPower"
 			}
 		},
 		{
@@ -35,8 +35,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 152621,
+				target = "TargetSelf",
 				countType = 152622
 			}
 		}
@@ -50,8 +50,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 150
+					number = 150,
+					attr = "airPower"
 				}
 			},
 			{
@@ -71,8 +71,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -87,8 +87,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 180
+					number = 180,
+					attr = "airPower"
 				}
 			},
 			{
@@ -108,8 +108,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -124,8 +124,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 210
+					number = 210,
+					attr = "airPower"
 				}
 			},
 			{
@@ -145,8 +145,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -161,8 +161,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 250
+					number = 250,
+					attr = "airPower"
 				}
 			},
 			{
@@ -182,8 +182,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -198,8 +198,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 280
+					number = 280,
+					attr = "airPower"
 				}
 			},
 			{
@@ -219,8 +219,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -235,8 +235,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 310
+					number = 310,
+					attr = "airPower"
 				}
 			},
 			{
@@ -256,8 +256,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -272,8 +272,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 350
+					number = 350,
+					attr = "airPower"
 				}
 			},
 			{
@@ -293,8 +293,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -309,8 +309,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 390
+					number = 390,
+					attr = "airPower"
 				}
 			},
 			{
@@ -330,8 +330,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -346,8 +346,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 430
+					number = 430,
+					attr = "airPower"
 				}
 			},
 			{
@@ -367,8 +367,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
@@ -383,8 +383,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 500
+					number = 500,
+					attr = "airPower"
 				}
 			},
 			{
@@ -404,21 +404,21 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 152621,
+					target = "TargetSelf",
 					countType = 152622
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 152622,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 152622,
+	color = "red",
 	icon = 152620,
 	last_effect = ""
 }

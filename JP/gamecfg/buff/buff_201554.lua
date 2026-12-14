@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025风帆三期 SP BOSS召唤自爆",
 	init_effect = "",
+	name = "2025风帆三期 SP BOSS召唤自爆",
+	time = 0,
 	stack = 1,
 	id = 201554,
 	picture = "",
@@ -13,9 +13,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201554,
 				time = 1,
-				target = "TargetSelf",
-				skill_id = 201554
+				target = "TargetSelf"
 			}
 		}
 	}

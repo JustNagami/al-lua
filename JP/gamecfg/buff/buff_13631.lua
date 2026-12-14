@@ -28,14 +28,14 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 13631,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 13631,
+	color = "blue",
 	icon = 13630,
 	last_effect = ""
 }

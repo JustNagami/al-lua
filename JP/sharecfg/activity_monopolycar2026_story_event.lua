@@ -19,10 +19,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 
 ;(function()
 	pg.base.activity_monopolycar2026_story_event[1] = {
+		main_story = "BINHAIJISU3",
 		name = "日常剧情1",
 		id = 1,
 		icon = 601080,
-		main_story = "BINHAIJISU3",
 		story = "BINHAIJISU13",
 		pos = {
 			x = -106,
@@ -30,10 +30,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[2] = {
+		main_story = "BINHAIJISU4",
 		name = "日常剧情2",
 		id = 2,
 		icon = 101492,
-		main_story = "BINHAIJISU4",
 		story = "BINHAIJISU14",
 		pos = {
 			x = 735,
@@ -41,10 +41,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[3] = {
+		main_story = "BINHAIJISU5",
 		name = "日常剧情3",
 		id = 3,
 		icon = 101561,
-		main_story = "BINHAIJISU5",
 		story = "BINHAIJISU15",
 		pos = {
 			x = -616,
@@ -52,10 +52,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[4] = {
+		main_story = "BINHAIJISU6",
 		name = "日常剧情4",
 		id = 4,
 		icon = 207122,
-		main_story = "BINHAIJISU6",
 		story = "BINHAIJISU16",
 		pos = {
 			x = -147,
@@ -63,10 +63,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[5] = {
+		main_story = "BINHAIJISU7",
 		name = "日常剧情5",
 		id = 5,
 		icon = 103165,
-		main_story = "BINHAIJISU7",
 		story = "BINHAIJISU17",
 		pos = {
 			x = 670,
@@ -74,10 +74,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[6] = {
+		main_story = "BINHAIJISU8",
 		name = "日常剧情6",
 		id = 6,
 		icon = 407042,
-		main_story = "BINHAIJISU8",
 		story = "BINHAIJISU18",
 		pos = {
 			x = -682,
@@ -85,10 +85,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[7] = {
+		main_story = "BINHAIJISU9",
 		name = "日常剧情7",
 		id = 7,
 		icon = 107201,
-		main_story = "BINHAIJISU9",
 		story = "BINHAIJISU19",
 		pos = {
 			x = -609,
@@ -96,10 +96,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[8] = {
+		main_story = "BINHAIJISU10",
 		name = "日常剧情8",
 		id = 8,
 		icon = 102311,
-		main_story = "BINHAIJISU10",
 		story = "BINHAIJISU20",
 		pos = {
 			x = 183,
@@ -107,10 +107,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[9] = {
+		main_story = "BINHAIJISU11",
 		name = "日常剧情9",
 		id = 9,
 		icon = 102361,
-		main_story = "BINHAIJISU11",
 		story = "BINHAIJISU21",
 		pos = {
 			x = 317,
@@ -118,10 +118,10 @@ pg.base.activity_monopolycar2026_story_event = {}
 		}
 	}
 	pg.base.activity_monopolycar2026_story_event[10] = {
+		main_story = "BINHAIJISU12",
 		name = "日常剧情10",
 		id = 10,
 		icon = 305103,
-		main_story = "BINHAIJISU12",
 		story = "BINHAIJISU22",
 		pos = {
 			x = -544,

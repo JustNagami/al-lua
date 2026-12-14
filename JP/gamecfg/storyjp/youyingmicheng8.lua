@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_497",
+			side = 2,
 			actorName = "アナウンス",
+			bgName = "star_level_bg_497",
+			bgm = "story-visioncity-1",
 			NextIcon = 1,
 			say = "【収容区……危険……】【ど……どうか近づかないで……近づかないで……】",
-			bgm = "story-visioncity-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
 			say = "やっぱり、何かあったのね",
+			actor = 900557,
+			NextIcon = 1,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -57,10 +57,10 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
 			say = "どうやら、うちの『店子』たちがだいぶ脱走しちゃったみたい",
+			actor = 900557,
+			NextIcon = 1,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_497",
 			nameColor = "#A9F548FF",
 			say = "足早にロビーを抜けた。しかし、廊下を進むほど辺りの光景は見慣れないものへと変わっていった。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_497",
 			nameColor = "#A9F548FF",
 			say = "安全標識が貼られているはずの壁には、いつの間にか人形がびっしり並んだガラスのショーケースが大量に現れ始めた。",
@@ -111,10 +111,10 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
 			say = "……ちょっと、この人形たちはいったい何なの？！",
+			actor = 900557,
+			NextIcon = 1,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -125,14 +125,14 @@ return {
 			}
 		},
 		{
-			actor = 900557,
+			say = "あのね、盗み見するのは行儀が悪いって教えられなかった？",
 			side = 2,
 			bgName = "star_level_bg_497",
 			factiontag = "妖異エージェント",
 			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 900557,
 			NextIcon = 1,
-			say = "あのね、盗み見するのは行儀が悪いって教えられなかった？",
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -143,31 +143,31 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_497",
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			bgm = "story-ghostnight-fascinsting",
+			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "ショーケースの中の人形たちが一斉に目玉を動かし、こちらを向いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -180,9 +180,9 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 201401,
 			nameColor = "#FF9B93",
+			actor = 201401,
+			NextIcon = 1,
 			say = "指揮官、いじわる",
 			typewriter = {
 				speed = 0.05,
@@ -195,9 +195,9 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 201401,
 			nameColor = "#FF9B93",
+			actor = 201401,
+			NextIcon = 1,
 			say = "ヘイスティをここに置き去りにして、自分だけ遊びに行っちゃうなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -210,11 +210,11 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異エージェント",
 			dir = 1,
+			NextIcon = 1,
 			actorName = "天津風",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			portrait = 301191,
 			say = "ふーん、この前収容したばかりのくせに文句があるみたいね？この子って、指揮官がジャベリンと出会ったきっかけを作った子でしょ？",
 			typewriter = {
@@ -228,9 +228,9 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 201401,
 			nameColor = "#FF9B93",
+			actor = 201401,
+			NextIcon = 1,
 			say = "ヘイスティはただ、街で誰かと一緒に遊びたかっただけ……そしたら、指揮官を見つけて……",
 			typewriter = {
 				speed = 0.05,
@@ -243,9 +243,9 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 201401,
 			nameColor = "#FF9B93",
+			actor = 201401,
+			NextIcon = 1,
 			say = "でもそれからというもの、ずっとわたしをあの冷たい冷たい球の中に閉じ込めるんだもん……",
 			typewriter = {
 				speed = 0.05,
@@ -258,9 +258,9 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 201401,
 			nameColor = "#FF9B93",
+			actor = 201401,
+			NextIcon = 1,
 			say = "でも、新顔のお姉さんが、わたしたちみんなを出してくれたんだ～",
 			typewriter = {
 				speed = 0.05,
@@ -271,11 +271,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_497",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（新顔のお姉さん……フリードリヒ・カール？）",
 			typewriter = {
 				speed = 0.05,
@@ -297,42 +297,42 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_497",
 			side = 2,
+			bgName = "star_level_bg_497",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "ヘイスティの声が消えると、今度はガラスのショーケースから細かなささやきが漏れてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_497",
 			side = 2,
+			bgName = "star_level_bg_497",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "「イカナイデ……」「ココニイテ……」「ヒトリボッチハサムイヨ……」「ワラッテ、ソシタラオイテイカレナクナル……」",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_497",
 			side = 2,
+			bgName = "star_level_bg_497",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "声はいくつも重なり合い、人形の一体一体が同じ子供の分身になっているようだった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,9 +344,9 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 201401,
 			nameColor = "#FF9B93",
+			actor = 201401,
+			NextIcon = 1,
 			say = "えへへ〜指揮官、一緒にゲームしよう！",
 			typewriter = {
 				speed = 0.05,
@@ -354,12 +354,12 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			side = 2,
+			actor = 201401,
 			NextIcon = 1,
 			say = "ルールは簡単。明かりがついてる間は動いていい。でも明かりが消えたら動いちゃダメ",
 			typewriter = {
@@ -373,9 +373,9 @@ return {
 			bgName = "star_level_bg_497",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 201401,
 			nameColor = "#FF9B93",
+			actor = 201401,
+			NextIcon = 1,
 			say = "もし動いちゃったら、ここに残ってわたしの新しいお友達になるの",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "頭上の明かりがすっと消えると、同時に何か冷たいものがこちらの手首や首筋にすっと寄り添ってくるのを感じた。",
@@ -393,8 +393,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -402,8 +402,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "無数の細い糸がまとわりついたような感じで、こちらのどんな些細な動きすらも見逃さないつもりらしい。",
@@ -415,13 +415,13 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			NextIcon = 1,
+			say = "……指揮官？",
 			factiontag = "妖異エージェント",
 			dir = 1,
 			blackBg = true,
-			actor = 900557,
 			nameColor = "#A9F548FF",
-			say = "……指揮官？",
+			actor = 900557,
+			NextIcon = 1,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -445,22 +445,22 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "数秒後、照明が再び灯った。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "数秒後、照明が再び灯った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -470,12 +470,12 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "わぁ、指揮官は無事ステージ1をクリアしたのね〜。じゃあステージ2に進もう！",
 			typewriter = {
 				speed = 0.05,
@@ -485,12 +485,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――ヘイスティ、戻ってきたら遊んであげるから、またあとでにしてくれない？",
 			typewriter = {
 				speed = 0.05,
@@ -500,12 +500,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――ジャベリンがまだ市庁舎で待ってるから、助けに行かなきゃいけない",
 			typewriter = {
 				speed = 0.05,
@@ -515,12 +515,12 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "戻ってくるまで待つの……？",
 			typewriter = {
 				speed = 0.05,
@@ -528,14 +528,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "ヘイスティは目を伏せ、指先でそっとスカートの裾をつまんだ。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "ヘイスティは目を伏せ、指先でそっとスカートの裾をつまんだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -544,12 +544,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "嫌",
 			typewriter = {
 				speed = 0.05,
@@ -559,12 +559,12 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "「すぐ戻る」って言って扉を閉めて灯りも消して、結局離れていかれる……",
 			typewriter = {
 				speed = 0.05,
@@ -574,12 +574,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "人形だけは急にいなくならない。人形だけがここに座って、わたしと一緒にいてくれる",
 			typewriter = {
 				speed = 0.05,
@@ -587,14 +587,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "ヘイスティの声は次第にか細くなっていく中で、その後ろのショーケースでは「笑顔」がどんどん増え、びっしりとガラスを埋め尽くしていった。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "ヘイスティの声は次第にか細くなっていく中で、その後ろのショーケースでは「笑顔」がどんどん増え、びっしりとガラスを埋め尽くしていった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -603,12 +603,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――なら、一緒に行こう",
 			typewriter = {
 				speed = 0.05,
@@ -618,12 +618,12 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "……えっ？",
 			typewriter = {
 				speed = 0.05,
@@ -633,12 +633,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――もう閉じ込めない。こっちの妖異として一緒に連れて行ってあげる",
 			typewriter = {
 				speed = 0.05,
@@ -648,12 +648,12 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "わたしがうるさいって嫌ったりしないの……？",
 			typewriter = {
 				speed = 0.05,
@@ -663,12 +663,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――わからないね……",
 			typewriter = {
 				speed = 0.05,
@@ -678,12 +678,12 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			say = "……こういう時は否定するものじゃないの？",
 			typewriter = {
 				speed = 0.05,
@@ -693,12 +693,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――でも、うるさいからって聞こえないふりはしないよ",
 			typewriter = {
 				speed = 0.05,
@@ -706,28 +706,28 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "ヘイスティはぽかんとこちらを見つめ、やがてパンと手を叩くと、うれしそうに椅子から飛び降りた。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "ヘイスティはぽかんとこちらを見つめ、やがてパンと手を叩くと、うれしそうに椅子から飛び降りた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "さっきまでこっちに絡みついていた糸が一本ずつほどけていく感じがした。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "さっきまでこっちに絡みついていた糸が一本ずつほどけていく感じがした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -736,12 +736,12 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			say = "みんな、今日はもう閉館だよ〜",
 			typewriter = {
 				speed = 0.05,
@@ -749,12 +749,12 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			nameColor = "#A9F548FF",
 			side = 2,
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
+			actor = 201401,
 			NextIcon = 1,
 			say = "わたし、一緒にお出かけできる人を見つけたから！",
 			typewriter = {
@@ -763,28 +763,28 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "ガラスのショーケースも、暖かな黄色の明かりもいつの間にか消えていた。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "ガラスのショーケースも、暖かな黄色の明かりもいつの間にか消えていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "ショーケースの奥に隠されていた装備保管室の扉が現れた。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "ショーケースの奥に隠されていた装備保管室の扉が現れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -793,12 +793,12 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
 			actor = 201401,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			say = "ごめんね〜。隠しておかないと装備を取ったらまたどっか行っちゃうって思ってたから",
 			typewriter = {
 				speed = 0.05,
@@ -806,26 +806,26 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
 			side = 2,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "ヘイスティがこちらの隣に来るとそのまま手をつないできて、期待の眼差しで見上げてきた。",
 			hideRecordIco = true,
+			actor = 201401,
+			nameColor = "#A9F548FF",
+			say = "ヘイスティがこちらの隣に来るとそのまま手をつないできて、期待の眼差しで見上げてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201401,
 			nameColor = "#A9F548FF",
 			side = 2,
 			factiontag = "妖異",
 			dir = 1,
 			blackBg = true,
+			actor = 201401,
 			NextIcon = 1,
 			say = "指揮官、どこへ行ってもわたしがついていってあげるからね",
 			typewriter = {
@@ -836,12 +836,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――うん。ジャベリンの装備を持ってみんなで市庁舎へ行こう",
 			typewriter = {
 				speed = 0.05,
@@ -851,12 +851,12 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			hideRecordIco = true,
 			actor = 201401,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――ジャベリンがまだ待ってる",
 			typewriter = {
 				speed = 0.05,

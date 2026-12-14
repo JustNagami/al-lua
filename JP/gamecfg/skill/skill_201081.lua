@@ -1,8 +1,8 @@
 return {
-	id = 201081,
-	name = "2024天城航母活动 灵狐第一波闪烁",
 	cd = 0,
+	name = "2024天城航母活动 灵狐第一波闪烁",
 	painting = 0,
+	id = 201081,
 	effect_list = {
 		{
 			type = "BattleSkillTeleport",
@@ -24,8 +24,8 @@ return {
 				delay = 0.1,
 				effect = "shanshuo",
 				casterRelativeCorrdinate = {
-					hrz = 0,
-					vrt = -10
+					vrt = -10,
+					hrz = 0
 				}
 			}
 		}

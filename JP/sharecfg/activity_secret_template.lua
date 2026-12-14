@@ -57,11 +57,11 @@ pg.base.activity_secret_template = {}
 		{
 			"event:/cv/900565/zhenli_2"
 		},
-		resource = "caidantexiao",
+		story = "",
 		effect = "maozhuatexiao",
-		page = "",
+		resource = "caidantexiao",
 		id = 68771,
-		story = ""
+		page = ""
 	}
 	pg.base.activity_secret_template[68772] = {
 		resource_transform = {
@@ -108,11 +108,11 @@ pg.base.activity_secret_template = {}
 		{
 			"event:/cv/900565/zhenli_2"
 		},
-		resource = "caidantexiao",
+		story = "CAIDAN1",
 		effect = "",
-		page = "",
+		resource = "caidantexiao",
 		id = 68772,
-		story = "CAIDAN1"
+		page = ""
 	}
 	pg.base.activity_secret_template[68773] = {
 		resource_transform = {
@@ -159,11 +159,11 @@ pg.base.activity_secret_template = {}
 		{
 			"event:/cv/900565/zhenli_2"
 		},
-		resource = "caidantexiao",
+		story = "",
 		effect = "",
-		page = "",
+		resource = "caidantexiao",
 		id = 68773,
-		story = ""
+		page = ""
 	}
 	pg.base.activity_secret_template[68774] = {
 		resource_transform = {
@@ -210,10 +210,10 @@ pg.base.activity_secret_template = {}
 		{
 			"event:/cv/900565/zhenli_2"
 		},
-		resource = "caidantexiao",
+		story = "",
 		effect = "",
-		page = "",
+		resource = "caidantexiao",
 		id = 68774,
-		story = ""
+		page = ""
 	}
 end)()

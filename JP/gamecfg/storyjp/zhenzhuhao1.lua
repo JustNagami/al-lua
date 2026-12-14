@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"大海の音\n\n<size=45>一 島の市場</size>",
@@ -17,27 +17,27 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 9600140,
-			say = "指揮官、こっちですよ～",
 			bgm = "theme-SeaAndSun-soft",
+			actor = 9600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指揮官、こっちですよ～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "砂浜には、ズック生地のテントの露店が立ち並び、太陽の光を浴びてキラキラと輝いている。",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "露店の真ん中に立つパールがそっと手を振り、優しい笑顔を見せた。",
@@ -145,27 +145,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_188",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_188",
 			say = "パールと一緒に市場をぶらぶらと見て回った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "パールは興味がそそられるものをいくつか見つけたようだったが、それをこちらが買おうとすると、彼女はすぐさま次の店へと向かった。",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "そうして市場巡りが半分を過ぎても、何一つ購入していなかった。",

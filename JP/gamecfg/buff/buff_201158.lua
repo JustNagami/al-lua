@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024风帆二期活动 幻想之力",
 	time = 0,
+	name = "2024风帆二期活动 幻想之力",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -25,9 +25,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201158,
 				time = 15,
-				target = "TargetSelf",
-				skill_id = 201158
+				target = "TargetSelf"
 			}
 		}
 	}

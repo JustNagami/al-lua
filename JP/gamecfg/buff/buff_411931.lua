@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "驱逐-后勤-机动I具体效果",
 	time = 0,
-	color = "yellow",
+	name = "驱逐-后勤-机动I具体效果",
+	init_effect = "",
+	id = 411931,
 	picture = "",
 	desc = "驱逐-后勤-机动I",
 	stack = 1,
-	id = 411931,
+	color = "yellow",
 	icon = 411930,
 	last_effect = "",
 	effect_list = {

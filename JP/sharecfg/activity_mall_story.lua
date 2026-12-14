@@ -48,12 +48,12 @@ pg.base.activity_mall_story = {}
 
 ;(function()
 	pg.base.activity_mall_story[101] = {
-		lua = "",
+		desc = "水に映る心",
 		name = "黄金の浜",
 		type = 1,
 		id = 101,
 		icon = "huangjinhaian",
-		desc = "水に映る心",
+		lua = "",
 		posion = {
 			653,
 			-269,
@@ -61,12 +61,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[102] = {
-		lua = "",
+		desc = "水辺のカンツォーナ",
 		name = "埠頭",
 		type = 1,
 		id = 102,
 		icon = "gangkou",
-		desc = "水辺のカンツォーナ",
+		lua = "",
 		posion = {
 			1019,
 			168,
@@ -74,12 +74,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[103] = {
-		lua = "",
+		desc = "紅月が幻夢を想い耽る",
 		name = "人工群島",
 		type = 1,
 		id = 103,
 		icon = "rengongqundao",
-		desc = "紅月が幻夢を想い耽る",
+		lua = "",
 		posion = {
 			1005,
 			-78,
@@ -87,12 +87,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[104] = {
-		lua = "",
+		desc = "青凪の人魚",
 		name = "天穹ホテル",
 		type = 1,
 		id = 104,
 		icon = "qiongdingjiudian",
-		desc = "青凪の人魚",
+		lua = "",
 		posion = {
 			-341,
 			-20,
@@ -100,12 +100,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[105] = {
-		lua = "",
+		desc = "ランプ魔人の願いゲーム",
 		name = "黄金ビル",
 		type = 1,
 		id = 105,
 		icon = "fujindasha",
-		desc = "ランプ魔人の願いゲーム",
+		lua = "",
 		posion = {
 			-40,
 			62,
@@ -113,12 +113,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[106] = {
-		lua = "",
+		desc = "ウイッチ・スター・ランデヴー",
 		name = "宴会ホール",
 		type = 1,
 		id = 106,
 		icon = "tianfangyanhuiting",
-		desc = "ウイッチ・スター・ランデヴー",
+		lua = "",
 		posion = {
 			155,
 			35,
@@ -126,12 +126,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[107] = {
-		lua = "",
+		desc = "バルーン・ダンス",
 		name = "潮風ホテル",
 		type = 1,
 		id = 107,
 		icon = "haifengjiudian",
-		desc = "バルーン・ダンス",
+		lua = "",
 		posion = {
 			172,
 			-331,
@@ -139,12 +139,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[108] = {
-		lua = "",
+		desc = "空想と現実を融合させた科学技術展示場。仮想と現実の境界を越える不思議な体験ができる。",
 		name = "展示場",
 		type = 1,
 		id = 108,
 		icon = "kejiguan",
-		desc = "空想と現実を融合させた科学技術展示場。仮想と現実の境界を越える不思議な体験ができる。",
+		lua = "",
 		posion = {
 			-252,
 			-242,
@@ -152,12 +152,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[109] = {
-		lua = "",
+		desc = "歓声と絶叫が響く夢のテーマパーク。純粋な楽しさに浸れる場所。",
 		name = "遊園地",
 		type = 1,
 		id = 109,
 		icon = "youleyuan",
-		desc = "歓声と絶叫が響く夢のテーマパーク。純粋な楽しさに浸れる場所。",
+		lua = "",
 		posion = {
 			-546,
 			-224,
@@ -165,12 +165,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[110] = {
-		lua = "",
+		desc = "豊かな香りが漂うスパイス市場。世界中のスパイスが並ぶ活気あるマーケット。",
 		name = "スパイス市場",
 		type = 1,
 		id = 110,
 		icon = "xiangliaoshichang",
-		desc = "豊かな香りが漂うスパイス市場。世界中のスパイスが並ぶ活気あるマーケット。",
+		lua = "",
 		posion = {
 			-700,
 			476,
@@ -178,12 +178,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[111] = {
-		lua = "",
+		desc = "店がひしめく観光街。精巧な工芸品からローカルグルメまで何でも揃う。",
 		name = "観光街",
 		type = 1,
 		id = 111,
 		icon = "fengqingjie",
-		desc = "店がひしめく観光街。精巧な工芸品からローカルグルメまで何でも揃う。",
+		lua = "",
 		posion = {
 			-478,
 			408,
@@ -191,12 +191,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[112] = {
-		lua = "",
+		desc = "巨大なアクアリウム。多彩な海の生物を間近で観察できる。",
 		name = "水族館",
 		type = 1,
 		id = 112,
 		icon = "shuizuguan",
-		desc = "巨大なアクアリウム。多彩な海の生物を間近で観察できる。",
+		lua = "",
 		posion = {
 			-680,
 			254,
@@ -204,12 +204,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[113] = {
-		lua = "",
+		desc = "広大な砂漠エリア。砂漠ツアーや体験キャンプイベントに最適。",
 		name = "砂地",
 		type = 1,
 		id = 113,
 		icon = "qiansha",
-		desc = "広大な砂漠エリア。砂漠ツアーや体験キャンプイベントに最適。",
+		lua = "",
 		posion = {
 			140,
 			531,
@@ -217,12 +217,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[114] = {
-		lua = "",
+		desc = "左右対称の花壇が中央の東屋を囲み、花の香りとともに鮮やかな景色が広がる。",
 		name = "奇跡の園",
 		type = 1,
 		id = 114,
 		icon = "qijihuayuan",
-		desc = "左右対称の花壇が中央の東屋を囲み、花の香りとともに鮮やかな景色が広がる。",
+		lua = "",
 		posion = {
 			-164,
 			401,
@@ -230,12 +230,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[115] = {
-		lua = "",
+		desc = "砂漠と都会の間にひっそりと佇む水の空間。一点の緑すらもゴールデン・ベイの富の象徴である。",
 		name = "人造湖",
 		type = 1,
 		id = 115,
 		icon = "rengonghu",
-		desc = "砂漠と都会の間にひっそりと佇む水の空間。一点の緑すらもゴールデン・ベイの富の象徴である。",
+		lua = "",
 		posion = {
 			472,
 			517,
@@ -243,12 +243,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[201] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN1",
+		desc = "指揮官閣下、お目覚めの時間ですよ",
 		name = "指揮官閣下、お目覚めの時間ですよ",
 		type = 2,
 		id = 201,
 		icon = "icon_1",
-		desc = "指揮官閣下、お目覚めの時間ですよ",
+		lua = "SHEHUAXIANGMENGFUJINWAN1",
 		posion = {
 			327,
 			198,
@@ -256,12 +256,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[202] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN19",
+		desc = "現れては消える宝石",
 		name = "現れては消える宝石",
 		type = 2,
 		id = 202,
 		icon = "icon_1",
-		desc = "現れては消える宝石",
+		lua = "SHEHUAXIANGMENGFUJINWAN19",
 		posion = {
 			-341,
 			-20,
@@ -269,12 +269,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[203] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN20",
+		desc = "カモメの行方",
 		name = "カモメの行方",
 		type = 2,
 		id = 203,
 		icon = "icon_1",
-		desc = "カモメの行方",
+		lua = "SHEHUAXIANGMENGFUJINWAN20",
 		posion = {
 			1019,
 			168,
@@ -282,12 +282,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[204] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN21",
+		desc = "屋上の「海賊」",
 		name = "屋上の「海賊」",
 		type = 2,
 		id = 204,
 		icon = "icon_1",
-		desc = "屋上の「海賊」",
+		lua = "SHEHUAXIANGMENGFUJINWAN21",
 		posion = {
 			172,
 			-331,
@@ -295,12 +295,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[205] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN22",
+		desc = "ランプの願い",
 		name = "ランプの願い",
 		type = 2,
 		id = 205,
 		icon = "icon_1",
-		desc = "ランプの願い",
+		lua = "SHEHUAXIANGMENGFUJINWAN22",
 		posion = {
 			-478,
 			408,
@@ -308,12 +308,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[206] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN23",
+		desc = "魔法？ガーデンの宴",
 		name = "魔法？ガーデンの宴",
 		type = 2,
 		id = 206,
 		icon = "icon_1",
-		desc = "魔法？ガーデンの宴",
+		lua = "SHEHUAXIANGMENGFUJINWAN23",
 		posion = {
 			140,
 			531,
@@ -321,12 +321,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[207] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN24",
+		desc = "奇跡の光",
 		name = "奇跡の光",
 		type = 2,
 		id = 207,
 		icon = "icon_1",
-		desc = "奇跡の光",
+		lua = "SHEHUAXIANGMENGFUJINWAN24",
 		posion = {
 			-164,
 			401,
@@ -334,12 +334,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[208] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN2",
+		desc = "指揮官閣下、お目覚めの時間ですよ",
 		name = "指揮官閣下、お目覚めの時間ですよ",
 		type = 2,
 		id = 208,
 		icon = "icon_1",
-		desc = "指揮官閣下、お目覚めの時間ですよ",
+		lua = "SHEHUAXIANGMENGFUJINWAN2",
 		posion = {
 			653,
 			-269,
@@ -347,12 +347,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[301] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN13",
+		desc = "",
 		name = "現れては消える宝石",
 		type = 3,
 		id = 301,
 		icon = "gangkou",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN13",
 		posion = {
 			1019,
 			168,
@@ -360,12 +360,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[302] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN14",
+		desc = "",
 		name = "カモメの行方",
 		type = 3,
 		id = 302,
 		icon = "rengongqundao",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN14",
 		posion = {
 			1005,
 			-78,
@@ -373,12 +373,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[303] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN15",
+		desc = "",
 		name = "屋上の「海賊」",
 		type = 3,
 		id = 303,
 		icon = "youleyuan",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN15",
 		posion = {
 			-546,
 			-224,
@@ -386,12 +386,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[304] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN16",
+		desc = "",
 		name = "ランプの願い",
 		type = 3,
 		id = 304,
 		icon = "xiangliaoshichang",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN16",
 		posion = {
 			-700,
 			476,
@@ -399,12 +399,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[305] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN17",
+		desc = "",
 		name = "魔法？ガーデンの宴",
 		type = 3,
 		id = 305,
 		icon = "fengqingjie",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN17",
 		posion = {
 			-478,
 			408,
@@ -412,12 +412,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[306] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN18",
+		desc = "",
 		name = "奇跡の光",
 		type = 3,
 		id = 306,
 		icon = "qiansha",
-		desc = "",
+		lua = "SHEHUAXIANGMENGFUJINWAN18",
 		posion = {
 			140,
 			531,
@@ -425,12 +425,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[401] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN3",
+		desc = "1",
 		name = "貴方に捧げる贈り物",
 		type = 4,
 		id = 401,
 		icon = "yanusi",
-		desc = "1",
+		lua = "SHEHUAXIANGMENGFUJINWAN3",
 		posion = {
 			960,
 			540,
@@ -438,12 +438,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[402] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN4",
+		desc = "2",
 		name = "ハプニング付きの鬼ごっこ",
 		type = 4,
 		id = 402,
 		icon = "mojiaduoer",
-		desc = "2",
+		lua = "SHEHUAXIANGMENGFUJINWAN4",
 		posion = {
 			960,
 			540,
@@ -451,12 +451,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[403] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN5",
+		desc = "3",
 		name = "砂像大会進行中！",
 		type = 4,
 		id = 403,
 		icon = "luyijiushi",
-		desc = "3",
+		lua = "SHEHUAXIANGMENGFUJINWAN5",
 		posion = {
 			960,
 			540,
@@ -464,12 +464,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[404] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN6",
+		desc = "4",
 		name = "お相手はどの子？",
 		type = 4,
 		id = 404,
 		icon = "u2501",
-		desc = "4",
+		lua = "SHEHUAXIANGMENGFUJINWAN6",
 		posion = {
 			960,
 			540,
@@ -477,12 +477,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[405] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN7",
+		desc = "5",
 		name = "特番撮影始動",
 		type = 4,
 		id = 405,
 		icon = "aimudeng",
-		desc = "5",
+		lua = "SHEHUAXIANGMENGFUJINWAN7",
 		posion = {
 			960,
 			540,
@@ -490,12 +490,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[406] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN8",
+		desc = "6",
 		name = "湯気に煙る",
 		type = 4,
 		id = 406,
 		icon = "gezi",
-		desc = "6",
+		lua = "SHEHUAXIANGMENGFUJINWAN8",
 		posion = {
 			960,
 			540,
@@ -503,12 +503,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[407] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN9",
+		desc = "7",
 		name = "クロスカントリー競走",
 		type = 4,
 		id = 407,
 		icon = "tianchengcv",
-		desc = "7",
+		lua = "SHEHUAXIANGMENGFUJINWAN9",
 		posion = {
 			960,
 			540,
@@ -516,12 +516,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[408] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN10",
+		desc = "8",
 		name = "雲の上の波しぶき",
 		type = 4,
 		id = 408,
 		icon = "moliciqinwang",
-		desc = "8",
+		lua = "SHEHUAXIANGMENGFUJINWAN10",
 		posion = {
 			960,
 			540,
@@ -529,12 +529,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[409] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN11",
+		desc = "9",
 		name = "溶け合う鼓動",
 		type = 4,
 		id = 409,
 		icon = "aogusite",
-		desc = "9",
+		lua = "SHEHUAXIANGMENGFUJINWAN11",
 		posion = {
 			960,
 			540,
@@ -542,12 +542,12 @@ pg.base.activity_mall_story = {}
 		}
 	}
 	pg.base.activity_mall_story[410] = {
-		lua = "SHEHUAXIANGMENGFUJINWAN12",
+		desc = "10",
 		name = "蜜漬けの余韻",
 		type = 4,
 		id = 410,
 		icon = "z15",
-		desc = "10",
+		lua = "SHEHUAXIANGMENGFUJINWAN12",
 		posion = {
 			960,
 			540,

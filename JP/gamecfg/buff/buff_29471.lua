@@ -19,21 +19,21 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 29471,
+				target = "TargetSelf",
 				countType = 29470
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 29471,
 	picture = "",
 	desc = "主武器每进行9次攻击，触发专属弹幕-希佩尔海军上将μI",
 	stack = 1,
-	id = 29471,
+	color = "red",
 	icon = 29470,
 	last_effect = ""
 }

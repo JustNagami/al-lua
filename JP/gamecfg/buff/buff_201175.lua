@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2024大凤meta 领域监听",
 	init_effect = "",
+	name = "2024大凤meta 领域监听",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 99,
 	id = 201175,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCount",
@@ -14,9 +14,9 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				maxHPRatio = 0.5,
+				countType = 201175,
 				countTarget = 1,
-				countType = 201175
+				maxHPRatio = 0.5
 			}
 		},
 		{

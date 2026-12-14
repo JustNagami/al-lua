@@ -554,8 +554,8 @@ pg.base.activity_sp_story = {}
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_546",
 		name = "EPS-1 奏者の夢",
 		story = "HUANMENGJIANZOUQU1",
@@ -565,11 +565,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[2] = {
 		story_type = 1,
-		name = "EPS-2 合同演習の招待",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "star_level_bg_546",
+		name = "EPS-2 合同演習の招待",
 		story = "HUANMENGJIANZOUQU2",
 		change_bgm = "story-richang-light",
 		id = 2,
@@ -585,11 +585,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[3] = {
 		story_type = 1,
-		name = "EPS-3 何もない昼食会",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_1",
+		name = "EPS-3 何もない昼食会",
 		story = "HUANMENGJIANZOUQU3",
 		change_bgm = "level-french1",
 		id = 3,
@@ -605,11 +605,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[4] = {
 		story_type = 2,
-		name = "EPS-4 平和間奏曲",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_1",
+		name = "EPS-4 平和間奏曲",
 		story = "1826001",
 		change_bgm = "story-richang-light",
 		id = 4,
@@ -625,11 +625,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[5] = {
 		story_type = 1,
-		name = "EPS-5 会談",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_2",
+		name = "EPS-5 会談",
 		story = "HUANMENGJIANZOUQU5",
 		change_bgm = "story-richang-sooth",
 		id = 5,
@@ -645,11 +645,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[6] = {
 		story_type = 1,
-		name = "EPS-6 奏者の夜",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_2",
+		name = "EPS-6 奏者の夜",
 		story = "HUANMENGJIANZOUQU6",
 		change_bgm = "story-richang-sooth",
 		id = 6,
@@ -665,11 +665,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[7] = {
 		story_type = 1,
-		name = "EPS-7 聖堂施設に隠された秘密",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_2",
+		name = "EPS-7 聖堂施設に隠された秘密",
 		story = "HUANMENGJIANZOUQU7",
 		change_bgm = "theme-vichy-church",
 		id = 7,
@@ -685,11 +685,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[8] = {
 		story_type = 1,
-		name = "EPS-8 「■■」がいる夢",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_1",
+		name = "EPS-8 「■■」がいる夢",
 		story = "HUANMENGJIANZOUQU8",
 		change_bgm = "story-richang-light",
 		id = 8,
@@ -705,11 +705,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[9] = {
 		story_type = 1,
-		name = "EPS-9 良き一日",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_1",
+		name = "EPS-9 良き一日",
 		story = "HUANMENGJIANZOUQU9",
 		change_bgm = "story-richang-light",
 		id = 9,
@@ -725,11 +725,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[10] = {
 		story_type = 1,
-		name = "EPS-10 明日も良き一日？",
 		label_key = "",
-		unlock_conditions = "前の物語を読むと開放",
 		change_prefab = "",
+		unlock_conditions = "前の物語を読むと開放",
 		change_background = "bg_story_shengmixieer_1",
+		name = "EPS-10 明日も良き一日？",
 		story = "HUANMENGJIANZOUQU10",
 		change_bgm = "story-richang-light",
 		id = 10,
@@ -747,8 +747,8 @@ pg.base.activity_sp_story = {}
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_531",
 		name = "EPS-1 御狐の出航",
 		story = "MAIZANGYUBIANZHIHUA1",
@@ -758,11 +758,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[12] = {
 		story_type = 1,
-		name = "EPS-2 霊山探訪",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "star_level_bg_532",
+		name = "EPS-2 霊山探訪",
 		story = "MAIZANGYUBIANZHIHUA2",
 		change_bgm = "story-richang-light",
 		id = 12,
@@ -778,11 +778,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[13] = {
 		story_type = 1,
-		name = "EPS-3 重桜の大結界",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "bg_story_tiancheng6",
+		name = "EPS-3 重桜の大結界",
 		story = "MAIZANGYUBIANZHIHUA3",
 		change_bgm = "story-4",
 		id = 13,
@@ -798,11 +798,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[14] = {
 		story_type = 1,
-		name = "EPS-4 墨に染まった夢",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "star_level_bg_508",
+		name = "EPS-4 墨に染まった夢",
 		story = "MAIZANGYUBIANZHIHUA4",
 		change_bgm = "musashi-2",
 		id = 14,
@@ -818,11 +818,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[15] = {
 		story_type = 1,
-		name = "EPS-5 凶時訪れる",
 		label_key = "",
-		unlock_conditions = "EPS-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-4をクリア",
 		change_background = "star_level_bg_504",
+		name = "EPS-5 凶時訪れる",
 		story = "MAIZANGYUBIANZHIHUA5",
 		change_bgm = "nagato-boss",
 		id = 15,
@@ -838,11 +838,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[16] = {
 		story_type = 1,
-		name = "EPS-6 過去に根付く執念",
 		label_key = "",
-		unlock_conditions = "EPS-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-5をクリア",
 		change_background = "star_level_bg_510",
+		name = "EPS-6 過去に根付く執念",
 		story = "MAIZANGYUBIANZHIHUA6",
 		change_bgm = "musashi-2",
 		id = 16,
@@ -858,11 +858,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[17] = {
 		story_type = 1,
-		name = "EPS-7 阻止の準備",
 		label_key = "",
-		unlock_conditions = "EPS-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-6をクリア",
 		change_background = "bg_bianzhihua_1",
+		name = "EPS-7 阻止の準備",
 		story = "MAIZANGYUBIANZHIHUA7",
 		change_bgm = "story-nailuo-theme",
 		id = 17,
@@ -878,11 +878,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[18] = {
 		story_type = 1,
-		name = "EPS-8 決戦兵器",
 		label_key = "",
-		unlock_conditions = "EPS-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-7をクリア",
 		change_background = "bg_bianzhihua_1",
+		name = "EPS-8 決戦兵器",
 		story = "MAIZANGYUBIANZHIHUA8",
 		change_bgm = "story-nailuo-theme",
 		id = 18,
@@ -898,11 +898,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[19] = {
 		story_type = 1,
-		name = "EPS-9 後退",
 		label_key = "",
-		unlock_conditions = "EPS-8をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-8をクリア",
 		change_background = "bg_bianzhihua_1",
+		name = "EPS-9 後退",
 		story = "MAIZANGYUBIANZHIHUA9",
 		change_bgm = "story-nailuo-theme",
 		id = 19,
@@ -918,11 +918,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[20] = {
 		story_type = 1,
-		name = "EPS-10 雷鳴散る",
 		label_key = "",
-		unlock_conditions = "EPS-9をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-9をクリア",
 		change_background = "bg_bianzhihua_1",
+		name = "EPS-10 雷鳴散る",
 		story = "MAIZANGYUBIANZHIHUA10",
 		change_bgm = "story-nailuo-theme",
 		id = 20,
@@ -938,11 +938,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[21] = {
 		story_type = 1,
-		name = "EPS-11 意思を託す",
 		label_key = "",
-		unlock_conditions = "EPS-10をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-10をクリア",
 		change_background = "bg_bianzhihua_1",
+		name = "EPS-11 意思を託す",
 		story = "MAIZANGYUBIANZHIHUA11",
 		change_bgm = "story-nailuo-theme",
 		id = 21,
@@ -958,11 +958,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[22] = {
 		story_type = 1,
-		name = "EPS-12 散りゆく花",
 		label_key = "",
-		unlock_conditions = "EPS-11をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-11をクリア",
 		change_background = "bg_bianzhihua_2",
+		name = "EPS-12 散りゆく花",
 		story = "MAIZANGYUBIANZHIHUA12",
 		change_bgm = "story-nailuo-theme",
 		id = 22,
@@ -979,11 +979,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[23] = {
 		story_type = 1,
-		name = "EPS-13 指揮官",
 		label_key = "",
-		unlock_conditions = "EPS-12をクリア",
 		change_prefab = "Map_1840002",
+		unlock_conditions = "EPS-12をクリア",
 		change_background = "bg_bianzhihua_2",
+		name = "EPS-13 指揮官",
 		story = "MAIZANGYUBIANZHIHUA13",
 		change_bgm = "story-nailuo-theme",
 		id = 23,
@@ -1001,8 +1001,8 @@ pg.base.activity_sp_story = {}
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_504",
 		name = "EP1-1 オブザーバーとの取引",
 		story = "HUANXINGCANGHONGZHIYAN1",
@@ -1012,11 +1012,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[32] = {
 		story_type = 1,
-		name = "EP1-2 テスターの消滅",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP1-2 テスターの消滅",
 		story = "HUANXINGCANGHONGZHIYAN2",
 		change_bgm = "battle-eagleunion",
 		id = 32,
@@ -1032,11 +1032,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[33] = {
 		story_type = 1,
-		name = "EP1-3 オミッターの消滅",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP1-3 オミッターの消滅",
 		story = "HUANXINGCANGHONGZHIYAN3",
 		change_bgm = "battle-eagleunion",
 		id = 33,
@@ -1052,11 +1052,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[34] = {
 		story_type = 1,
-		name = "EP1-4 ピュリファイアーの消滅",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "bg_story_task",
+		name = "EP1-4 ピュリファイアーの消滅",
 		story = "HUANXINGCANGHONGZHIYAN4",
 		change_bgm = "story-commander-up",
 		id = 34,
@@ -1072,11 +1072,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[35] = {
 		story_type = 1,
-		name = "EP2-1 特異点へ",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EP2-1 特異点へ",
 		story = "HUANXINGCANGHONGZHIYAN5",
 		change_bgm = "bsm-2",
 		id = 35,
@@ -1094,11 +1094,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[36] = {
 		story_type = 1,
-		name = "EP2-2 「再現」のサンプル",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP2-2 「再現」のサンプル",
 		story = "HUANXINGCANGHONGZHIYAN6",
 		change_bgm = "battle-eagleunion",
 		id = 36,
@@ -1114,11 +1114,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[37] = {
 		story_type = 1,
-		name = "EP2-3 出発",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_507",
+		name = "EP2-3 出発",
 		story = "HUANXINGCANGHONGZHIYAN7",
 		change_bgm = "story-finalbattle-unity",
 		id = 37,
@@ -1134,11 +1134,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[38] = {
 		story_type = 1,
-		name = "EP3-1 エウロパの戦場",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "bg_port_chuanwu1",
+		name = "EP3-1 エウロパの戦場",
 		story = "HUANXINGCANGHONGZHIYAN8",
 		change_bgm = "story-newsakura",
 		id = 38,
@@ -1154,11 +1154,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[39] = {
 		story_type = 1,
-		name = "EP3-2 浮きドック再び",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "bg_canghongzhiyan_1",
+		name = "EP3-2 浮きドック再び",
 		story = "HUANXINGCANGHONGZHIYAN9",
 		change_bgm = "story-nailuo-theme",
 		id = 39,
@@ -1174,11 +1174,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[40] = {
 		story_type = 1,
-		name = "EP4-1 異常のMETA",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_canghongzhiyan_1",
+		name = "EP4-1 異常のMETA",
 		story = "HUANXINGCANGHONGZHIYAN10",
 		change_bgm = "story-nailuo-theme",
 		id = 40,
@@ -1194,11 +1194,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[41] = {
 		story_type = 2,
-		name = "EP4-2 ナラクでの邂逅",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_canghongzhiyan_1",
+		name = "EP4-2 ナラクでの邂逅",
 		story = "1856001",
 		change_bgm = "story-nailuo-theme",
 		id = 41,
@@ -1214,11 +1214,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[42] = {
 		story_type = 1,
-		name = "EP4-3 邂逅と会話",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_bianzhihua_3",
+		name = "EP4-3 邂逅と会話",
 		story = "HUANXINGCANGHONGZHIYAN12",
 		change_bgm = "battle-nightmare-theme",
 		id = 42,
@@ -1234,11 +1234,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[43] = {
 		story_type = 1,
-		name = "EPS-1 切り開かれた道",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_499",
+		name = "EPS-1 切り開かれた道",
 		story = "HUANXINGCANGHONGZHIYAN13",
 		change_bgm = "story-darkplan",
 		id = 43,
@@ -1255,11 +1255,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[44] = {
 		story_type = 1,
-		name = "EPS-2 天城の夢",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "bg_canghongzhiyan_2",
+		name = "EPS-2 天城の夢",
 		story = "HUANXINGCANGHONGZHIYAN14",
 		change_bgm = "story-tiancheng",
 		id = 44,
@@ -1275,11 +1275,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[45] = {
 		story_type = 1,
-		name = "EP5-1 帰郷",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "bg_canghongzhiyan_2",
+		name = "EP5-1 帰郷",
 		story = "HUANXINGCANGHONGZHIYAN15",
 		change_bgm = "story-tiancheng",
 		id = 45,
@@ -1295,11 +1295,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[46] = {
 		story_type = 1,
-		name = "EP5-2 団円",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "star_level_bg_111",
+		name = "EP5-2 団円",
 		story = "HUANXINGCANGHONGZHIYAN16",
 		change_bgm = "theme-amagi-cv",
 		id = 46,
@@ -1315,11 +1315,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[47] = {
 		story_type = 1,
-		name = "EP5-3 対局",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "bg_canghongzhiyan_3",
+		name = "EP5-3 対局",
 		story = "HUANXINGCANGHONGZHIYAN17",
 		change_bgm = "theme-amagi-cv",
 		id = 47,
@@ -1335,11 +1335,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[48] = {
 		story_type = 2,
-		name = "EP5-4 意外",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "bg_canghongzhiyan_1",
+		name = "EP5-4 意外",
 		story = "1856002",
 		change_bgm = "story-nailuo-theme",
 		id = 48,
@@ -1355,11 +1355,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[49] = {
 		story_type = 1,
-		name = "EP5-5 対応",
 		label_key = "",
-		unlock_conditions = "EP5-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-4をクリア",
 		change_background = "star_level_bg_192",
+		name = "EP5-5 対応",
 		story = "HUANXINGCANGHONGZHIYAN19",
 		change_bgm = "theme-nagato-meta",
 		id = 49,
@@ -1375,11 +1375,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[50] = {
 		story_type = 1,
-		name = "EP5-6 逆転",
 		label_key = "",
-		unlock_conditions = "EP5-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-5をクリア",
 		change_background = "bg_canghongzhiyan_4",
+		name = "EP5-6 逆転",
 		story = "HUANXINGCANGHONGZHIYAN20",
 		change_bgm = "theme-nagato-meta",
 		id = 50,
@@ -1395,11 +1395,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[51] = {
 		story_type = 1,
-		name = "EP6-1 ナラクの「検視」",
 		label_key = "",
-		unlock_conditions = "EP5-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-6をクリア",
 		change_background = "bg_canghongzhiyan_1",
+		name = "EP6-1 ナラクの「検視」",
 		story = "HUANXINGCANGHONGZHIYAN21",
 		change_bgm = "theme-amagi-cv",
 		id = 51,
@@ -1415,11 +1415,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[52] = {
 		story_type = 2,
-		name = "EP6-2 偽物真形",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "bg_canghongzhiyan_1",
+		name = "EP6-2 偽物真形",
 		story = "1856003",
 		change_bgm = "theme-amagi-cv",
 		id = 52,
@@ -1435,11 +1435,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[53] = {
 		story_type = 1,
-		name = "EP6-3 浄化",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "star_level_bg_191",
+		name = "EP6-3 浄化",
 		story = "HUANXINGCANGHONGZHIYAN23",
 		change_bgm = "theme-akagi-meta",
 		id = 53,
@@ -1455,11 +1455,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[54] = {
 		story_type = 1,
-		name = "EPS-3 心と思いと",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "star_level_bg_504",
+		name = "EPS-3 心と思いと",
 		story = "HUANXINGCANGHONGZHIYAN24",
 		change_bgm = "battle-unknown-approaching",
 		id = 54,
@@ -1476,11 +1476,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[55] = {
 		story_type = 1,
-		name = "EP7-1 破片",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "bg_canghongzhiyan_4",
+		name = "EP7-1 破片",
 		story = "HUANXINGCANGHONGZHIYAN25",
 		change_bgm = "story-amagi-up",
 		id = 55,
@@ -1496,11 +1496,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[56] = {
 		story_type = 2,
-		name = "EP7-2 灼心",
 		label_key = "",
-		unlock_conditions = "EP7-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-1をクリア",
 		change_background = "bg_canghongzhiyan_4",
+		name = "EP7-2 灼心",
 		story = "1856004",
 		change_bgm = "theme-akagi-meta",
 		id = 56,
@@ -1516,11 +1516,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[57] = {
 		story_type = 1,
-		name = "EP7-3 熔解",
 		label_key = "",
-		unlock_conditions = "EP7-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-2をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP7-3 熔解",
 		story = "HUANXINGCANGHONGZHIYAN27",
 		change_bgm = "story-flowerdust-soft",
 		id = 57,
@@ -1536,11 +1536,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[58] = {
 		story_type = 1,
-		name = "EP7-4 大団円",
 		label_key = "",
-		unlock_conditions = "EP7-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-3をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP7-4 大団円",
 		story = "HUANXINGCANGHONGZHIYAN28",
 		change_bgm = "battle-eagleunion",
 		id = 58,
@@ -1556,11 +1556,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[59] = {
 		story_type = 1,
-		name = "EP8-1 ナラク制圧戦",
 		label_key = "",
-		unlock_conditions = "EP7-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-4をクリア",
 		change_background = "bg_canghongzhiyan_4",
+		name = "EP8-1 ナラク制圧戦",
 		story = "HUANXINGCANGHONGZHIYAN29",
 		change_bgm = "theme-amagi-cv",
 		id = 59,
@@ -1576,11 +1576,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[60] = {
 		story_type = 1,
-		name = "EP8-2 NA中央海域制圧戦",
 		label_key = "",
-		unlock_conditions = "EP8-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-1をクリア",
 		change_background = "bg_canghongzhiyan_6",
+		name = "EP8-2 NA中央海域制圧戦",
 		story = "HUANXINGCANGHONGZHIYAN30",
 		change_bgm = "battle-donghuang-static",
 		id = 60,
@@ -1596,11 +1596,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[61] = {
 		story_type = 1,
-		name = "EP8-3 千鈞一髮",
 		label_key = "",
-		unlock_conditions = "EP8-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-2をクリア",
 		change_background = "bg_canghongzhiyan_6",
+		name = "EP8-3 千鈞一髮",
 		story = "HUANXINGCANGHONGZHIYAN31",
 		change_bgm = "story-newsakura",
 		id = 61,
@@ -1616,11 +1616,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[62] = {
 		story_type = 1,
-		name = "EP9-1 帰途",
 		label_key = "",
-		unlock_conditions = "EP8-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-3をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EP9-1 帰途",
 		story = "HUANXINGCANGHONGZHIYAN32",
 		change_bgm = "story-startravel",
 		id = 62,
@@ -1637,11 +1637,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[63] = {
 		story_type = 1,
-		name = "EX-1 予備脱出経路F",
 		label_key = "",
-		unlock_conditions = "EP9-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP9-1をクリア",
 		change_background = "star_level_bg_503",
+		name = "EX-1 予備脱出経路F",
 		story = "HUANXINGCANGHONGZHIYAN33",
 		change_bgm = "story-darkplan",
 		id = 63,
@@ -1657,11 +1657,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[64] = {
 		story_type = 1,
-		name = "EX-2 誤差",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EX-2 誤差",
 		story = "HUANXINGCANGHONGZHIYAN34",
 		change_bgm = "theme-thetowerXVI",
 		id = 64,
@@ -1677,11 +1677,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[65] = {
 		story_type = 1,
-		name = "EX-3 「タワー」",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "bg_story_tower",
+		name = "EX-3 「タワー」",
 		story = "HUANXINGCANGHONGZHIYAN35",
 		change_bgm = "bsm-2",
 		id = 65,
@@ -1697,11 +1697,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[66] = {
 		story_type = 1,
-		name = "EX-4 オブザーバーの独白",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EX-4 オブザーバーの独白",
 		story = "HUANXINGCANGHONGZHIYAN36",
 		change_bgm = "theme-themagicianI",
 		id = 66,
@@ -1717,11 +1717,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[67] = {
 		story_type = 1,
-		name = "EX-5 世界の幻影",
 		label_key = "",
-		unlock_conditions = "EX-4をクリア",
 		change_prefab = "Map_1850004",
+		unlock_conditions = "EX-4をクリア",
 		change_background = "bg_canghongzhiyan_6",
+		name = "EX-5 世界の幻影",
 		story = "HUANXINGCANGHONGZHIYAN37",
 		change_bgm = "theme-akagi-meta",
 		id = 67,
@@ -1739,8 +1739,8 @@ pg.base.activity_sp_story = {}
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "bg_jufengv1_2",
 		name = "EP1-1コンパスの導き",
 		story = "JUFENGYUCHENMIANZHIHAI1",
@@ -1750,11 +1750,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[69] = {
 		story_type = 1,
-		name = "EP1-2海賊団との再会",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "bg_jufengv1_2",
+		name = "EP1-2海賊団との再会",
 		story = "JUFENGYUCHENMIANZHIHAI2",
 		change_bgm = "theme-tempest-up",
 		id = 69,
@@ -1770,11 +1770,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[70] = {
 		story_type = 1,
-		name = "EP1-3テンペスタ、集まれ！",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP1-3テンペスタ、集まれ！",
 		story = "JUFENGYUCHENMIANZHIHAI3",
 		change_bgm = "theme-tempest",
 		id = 70,
@@ -1790,11 +1790,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[71] = {
 		story_type = 2,
-		name = "EP1-4トレジャーハンター",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_162",
+		name = "EP1-4トレジャーハンター",
 		story = "1868001",
 		change_bgm = "story-temepest-2",
 		id = 71,
@@ -1810,11 +1810,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[72] = {
 		story_type = 1,
-		name = "EP2-1復活と永遠の命",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "bg_jufengv2_cg1",
+		name = "EP2-1復活と永遠の命",
 		story = "JUFENGYUCHENMIANZHIHAI5",
 		change_bgm = "story-temepest-2",
 		id = 72,
@@ -1830,11 +1830,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[73] = {
 		story_type = 2,
-		name = "EP2-2宝船の巡航",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "bg_jufengv1_2",
+		name = "EP2-2宝船の巡航",
 		story = "1868002",
 		change_bgm = "theme-tempest-up",
 		id = 73,
@@ -1850,11 +1850,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[74] = {
 		story_type = 1,
-		name = "EP2-3新入り",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "bg_jufengv2_cg4",
+		name = "EP2-3新入り",
 		story = "JUFENGYUCHENMIANZHIHAI7",
 		change_bgm = "theme-SeaAndSun-soft",
 		id = 74,
@@ -1870,11 +1870,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[75] = {
 		story_type = 1,
-		name = "EP2-4ひっそりこっそり",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "bg_jufengv1_1",
+		name = "EP2-4ひっそりこっそり",
 		story = "JUFENGYUCHENMIANZHIHAI8",
 		change_bgm = "theme-tempest",
 		id = 75,
@@ -1890,11 +1890,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[76] = {
 		story_type = 1,
-		name = "EP3-1手がかり",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "bg_jufengv2_1",
+		name = "EP3-1手がかり",
 		story = "JUFENGYUCHENMIANZHIHAI9",
 		change_bgm = "battle-nightmare-theme",
 		id = 76,
@@ -1910,11 +1910,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[77] = {
 		story_type = 1,
-		name = "EP3-2眠りし海",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "bg_jufengv2_1",
+		name = "EP3-2眠りし海",
 		story = "JUFENGYUCHENMIANZHIHAI10",
 		change_bgm = "battle-nightmare-theme",
 		id = 77,
@@ -1930,11 +1930,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[78] = {
 		story_type = 2,
-		name = "EP3-3風雨の司祭",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_jufengv2_1",
+		name = "EP3-3風雨の司祭",
 		story = "1868003",
 		change_bgm = "battle-nightmare-theme",
 		id = 78,
@@ -1950,11 +1950,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[79] = {
 		story_type = 1,
-		name = "EP3-4嵐と聖殿",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_525",
+		name = "EP3-4嵐と聖殿",
 		story = "JUFENGYUCHENMIANZHIHAI12",
 		change_bgm = "story-temepest-2",
 		id = 79,
@@ -1970,11 +1970,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[80] = {
 		story_type = 1,
-		name = "EP4-1深淵に蠢くもの",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "bg_jufengv2_cg6",
+		name = "EP4-1深淵に蠢くもの",
 		story = "JUFENGYUCHENMIANZHIHAI13",
 		change_bgm = "story-temepest-2",
 		id = 80,
@@ -1990,11 +1990,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[81] = {
 		story_type = 2,
-		name = "EP4-2静寂の魂",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_jufengv2_2",
+		name = "EP4-2静寂の魂",
 		story = "1868004",
 		change_bgm = "battle-nightmare-theme",
 		id = 81,
@@ -2010,11 +2010,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[82] = {
 		story_type = 1,
-		name = "EP4-3女神主機",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_jufengv2_2",
+		name = "EP4-3女神主機",
 		story = "JUFENGYUCHENMIANZHIHAI15",
 		change_bgm = "battle-nightmare-theme",
 		id = 82,
@@ -2030,11 +2030,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[83] = {
 		story_type = 1,
-		name = "EP4-4テンペスタの選択",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_524",
+		name = "EP4-4テンペスタの選択",
 		story = "JUFENGYUCHENMIANZHIHAI16",
 		change_bgm = "theme-ganjisawai",
 		id = 83,
@@ -2050,11 +2050,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[84] = {
 		story_type = 1,
-		name = "EP5-1風雨の闇",
 		label_key = "",
-		unlock_conditions = "EP4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-4をクリア",
 		change_background = "bg_jufengv2_cg7",
+		name = "EP5-1風雨の闇",
 		story = "JUFENGYUCHENMIANZHIHAI17",
 		change_bgm = "theme-ganjisawai",
 		id = 84,
@@ -2070,11 +2070,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[85] = {
 		story_type = 1,
-		name = "EP5-2風雨の交響",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_underwater",
+		name = "EP5-2風雨の交響",
 		story = "JUFENGYUCHENMIANZHIHAI18",
 		change_bgm = "theme-SeaAndSun-soft",
 		id = 85,
@@ -2090,11 +2090,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[86] = {
 		story_type = 1,
-		name = "EP5-3戻されたコンパス",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "star_level_bg_539",
+		name = "EP5-3戻されたコンパス",
 		story = "JUFENGYUCHENMIANZHIHAI19",
 		change_bgm = "story-temepest-1",
 		id = 86,
@@ -2110,11 +2110,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[87] = {
 		story_type = 1,
-		name = "EX-1眠りし海の伝説",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "star_level_bg_162",
+		name = "EX-1眠りし海の伝説",
 		story = "JUFENGYUCHENMIANZHIHAI20",
 		change_bgm = "theme-tempest-up",
 		id = 87,
@@ -2130,11 +2130,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[88] = {
 		story_type = 1,
-		name = "EX-2テンペスタのメッセージ",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "star_level_bg_524",
+		name = "EX-2テンペスタのメッセージ",
 		story = "JUFENGYUCHENMIANZHIHAI21",
 		change_bgm = "theme-ganjisawai",
 		id = 88,
@@ -2150,11 +2150,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[89] = {
 		story_type = 1,
-		name = "EX-3司祭と使者",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "Map_1860001",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "bg_jufengv2_1",
+		name = "EX-3司祭と使者",
 		story = "JUFENGYUCHENMIANZHIHAI22",
 		change_bgm = "battle-nightmare-theme",
 		id = 89,
@@ -2172,8 +2172,8 @@ pg.base.activity_sp_story = {}
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "bg_tolove_1",
 		name = "EPS-1旅の始まり",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA1",
@@ -2183,11 +2183,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[91] = {
 		story_type = 1,
-		name = "EP1-1ゲームメーカーグレート",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "bg_tolove_1",
+		name = "EP1-1ゲームメーカーグレート",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA2",
 		change_bgm = "story-richang-refreshing",
 		id = 91,
@@ -2203,11 +2203,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[92] = {
 		story_type = 1,
-		name = "EP1-2艤装初体験？",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "bg_tolove_1",
+		name = "EP1-2艤装初体験？",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA3",
 		change_bgm = "story-richang-refreshing",
 		id = 92,
@@ -2223,11 +2223,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[93] = {
 		story_type = 2,
-		name = "EP1-3ロイヤル、参上！",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "bg_tolove_1",
+		name = "EP1-3ロイヤル、参上！",
 		story = "1878001",
 		change_bgm = "story-richang-refreshing",
 		id = 93,
@@ -2243,11 +2243,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[94] = {
 		story_type = 1,
-		name = "EP1-4女王の招待",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "bg_tolove_1",
+		name = "EP1-4女王の招待",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA5",
 		change_bgm = "story-richang-refreshing",
 		id = 94,
@@ -2263,11 +2263,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[95] = {
 		story_type = 1,
-		name = "EP2-1敵の再来",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "bg_tolove_1",
+		name = "EP2-1敵の再来",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA6",
 		change_bgm = "story-richang-refreshing",
 		id = 95,
@@ -2283,11 +2283,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[96] = {
 		story_type = 2,
-		name = "EP2-2コピー体の挑戦",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "bg_tolove_1",
+		name = "EP2-2コピー体の挑戦",
 		story = "1878002",
 		change_bgm = "story-richang-refreshing",
 		id = 96,
@@ -2303,11 +2303,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[97] = {
 		story_type = 1,
-		name = "EP2-3お茶会",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "bg_tolove_1",
+		name = "EP2-3お茶会",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA8",
 		change_bgm = "story-richang-refreshing",
 		id = 97,
@@ -2323,11 +2323,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[98] = {
 		story_type = 1,
-		name = "EPS-2次の計画",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "star_level_bg_115",
+		name = "EPS-2次の計画",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA9",
 		change_bgm = "story-richang-refreshing",
 		id = 98,
@@ -2343,11 +2343,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[99] = {
 		story_type = 1,
-		name = "EP3-1第一チェックポイント",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "bg_tolove_2",
+		name = "EP3-1第一チェックポイント",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA10",
 		change_bgm = "main",
 		id = 99,
@@ -2363,11 +2363,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[100] = {
 		story_type = 1,
-		name = "EP3-2第二チェックポイント",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_tolove_2",
+		name = "EP3-2第二チェックポイント",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA11",
 		change_bgm = "main",
 		id = 100,
@@ -2383,11 +2383,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[101] = {
 		story_type = 1,
-		name = "EP3-3第三チェックポイント",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "bg_tolove_2",
+		name = "EP3-3第三チェックポイント",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA12",
 		change_bgm = "main",
 		id = 101,
@@ -2403,11 +2403,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[102] = {
 		story_type = 2,
-		name = "EP3-4リバランス",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "bg_tolove_2",
+		name = "EP3-4リバランス",
 		story = "1878003",
 		change_bgm = "main",
 		id = 102,
@@ -2425,11 +2425,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[103] = {
 		story_type = 1,
-		name = "EP4-1再び海へ",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_tolove_2",
+		name = "EP4-1再び海へ",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA14",
 		change_bgm = "main",
 		id = 103,
@@ -2445,11 +2445,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[104] = {
 		story_type = 2,
-		name = "EP4-2状況打破の一手",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_tolove_2",
+		name = "EP4-2状況打破の一手",
 		story = "1878004",
 		change_bgm = "main",
 		id = 104,
@@ -2465,11 +2465,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[105] = {
 		story_type = 2,
-		name = "EP5-1最終チャレンジ",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_tolove_2",
+		name = "EP5-1最終チャレンジ",
 		story = "1878005",
 		change_bgm = "main",
 		id = 105,
@@ -2485,11 +2485,11 @@ pg.base.activity_sp_story = {}
 	}
 	pg.base.activity_sp_story[106] = {
 		story_type = 1,
-		name = "EPS-3エピローグは終わらない",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "bg_tolove_3",
+		name = "EPS-3エピローグは終わらない",
 		story = "WEIXIANFAMINGPOJINZHONGGUANQIA17",
 		change_bgm = "main",
 		id = 106,
@@ -2507,8 +2507,8 @@ pg.base.activity_sp_story = {}
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_597",
 		name = "EP1-1出会い",
 		story = "XINGGUANGXIADEYUHUI1",
@@ -2520,11 +2520,11 @@ end)()
 ;(function()
 	pg.base.activity_sp_story[108] = {
 		story_type = 1,
-		name = "EP1-2交流を深めよう",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "bg_yuhui_cg_1",
+		name = "EP1-2交流を深めよう",
 		story = "XINGGUANGXIADEYUHUI2",
 		change_bgm = "battle-ironblood-defence",
 		id = 108,
@@ -2540,11 +2540,11 @@ end)()
 	}
 	pg.base.activity_sp_story[109] = {
 		story_type = 1,
-		name = "EP1-3レジスタンス",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "bg_yuhui_cg_2",
+		name = "EP1-3レジスタンス",
 		story = "XINGGUANGXIADEYUHUI3",
 		change_bgm = "story-richang-partynight",
 		id = 109,
@@ -2560,11 +2560,11 @@ end)()
 	}
 	pg.base.activity_sp_story[110] = {
 		story_type = 1,
-		name = "EP1-4夕暮れに染まる基地",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_597",
+		name = "EP1-4夕暮れに染まる基地",
 		story = "XINGGUANGXIADEYUHUI4",
 		change_bgm = "story-ironblood-light",
 		id = 110,
@@ -2580,11 +2580,11 @@ end)()
 	}
 	pg.base.activity_sp_story[111] = {
 		story_type = 2,
-		name = "EP1-5海に沈んで",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EP1-5海に沈んで",
 		story = "1886001",
 		change_bgm = "story-startravel",
 		id = 111,
@@ -2600,11 +2600,11 @@ end)()
 	}
 	pg.base.activity_sp_story[112] = {
 		story_type = 1,
-		name = "EPS1-1遥かなる対局",
 		label_key = "",
-		unlock_conditions = "EP1-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-5をクリア",
 		change_background = "star_level_bg_111",
+		name = "EPS1-1遥かなる対局",
 		story = "XINGGUANGXIADEYUHUI6",
 		change_bgm = "theme-amagi-cv",
 		id = 112,
@@ -2620,11 +2620,11 @@ end)()
 	}
 	pg.base.activity_sp_story[113] = {
 		story_type = 1,
-		name = "EPS1-2重桜のパビリオンにて",
 		label_key = "",
-		unlock_conditions = "EPS1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS1-1をクリア",
 		change_background = "star_level_bg_147",
+		name = "EPS1-2重桜のパビリオンにて",
 		story = "XINGGUANGXIADEYUHUI7",
 		change_bgm = "theme-themagicianI",
 		id = 113,
@@ -2640,11 +2640,11 @@ end)()
 	}
 	pg.base.activity_sp_story[114] = {
 		story_type = 1,
-		name = "EPS1-3昔馴染み？",
 		label_key = "",
-		unlock_conditions = "EPS1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS1-2をクリア",
 		change_background = "star_level_bg_300",
+		name = "EPS1-3昔馴染み？",
 		story = "XINGGUANGXIADEYUHUI8",
 		change_bgm = "story-ironblood-light",
 		id = 114,
@@ -2660,11 +2660,11 @@ end)()
 	}
 	pg.base.activity_sp_story[115] = {
 		story_type = 1,
-		name = "EP2-1二度目のチャンス",
 		label_key = "",
-		unlock_conditions = "EPS1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS1-3をクリア",
 		change_background = "bg_yuhui_1",
+		name = "EP2-1二度目のチャンス",
 		story = "XINGGUANGXIADEYUHUI9",
 		change_bgm = "story-ironblood-light",
 		id = 115,
@@ -2682,11 +2682,11 @@ end)()
 	}
 	pg.base.activity_sp_story[116] = {
 		story_type = 1,
-		name = "EP2-2エターナル・スター修復作戦",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "bg_story_chuansong",
+		name = "EP2-2エターナル・スター修復作戦",
 		story = "XINGGUANGXIADEYUHUI10",
 		change_bgm = "story-ironblood-strong",
 		id = 116,
@@ -2702,11 +2702,11 @@ end)()
 	}
 	pg.base.activity_sp_story[117] = {
 		story_type = 1,
-		name = "EP2-3エナジーミネラル",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_596",
+		name = "EP2-3エナジーミネラル",
 		story = "XINGGUANGXIADEYUHUI11",
 		change_bgm = "story-ironblood-strong",
 		id = 117,
@@ -2722,11 +2722,11 @@ end)()
 	}
 	pg.base.activity_sp_story[118] = {
 		story_type = 2,
-		name = "EP2-4狩りに殉ず",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EP2-4狩りに殉ず",
 		story = "1886002",
 		change_bgm = "story-startravel",
 		id = 118,
@@ -2742,11 +2742,11 @@ end)()
 	}
 	pg.base.activity_sp_story[119] = {
 		story_type = 1,
-		name = "EPS2-1間接位置特定",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "star_level_bg_111",
+		name = "EPS2-1間接位置特定",
 		story = "XINGGUANGXIADEYUHUI13",
 		change_bgm = "theme-unzen",
 		id = 119,
@@ -2762,11 +2762,11 @@ end)()
 	}
 	pg.base.activity_sp_story[120] = {
 		story_type = 1,
-		name = "EPS2-2指揮官について",
 		label_key = "",
-		unlock_conditions = "EPS2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS2-1をクリア",
 		change_background = "star_level_bg_147",
+		name = "EPS2-2指揮官について",
 		story = "XINGGUANGXIADEYUHUI14",
 		change_bgm = "theme-themagicianI",
 		id = 120,
@@ -2782,11 +2782,11 @@ end)()
 	}
 	pg.base.activity_sp_story[121] = {
 		story_type = 1,
-		name = "EPS2-3思考＆議論",
 		label_key = "",
-		unlock_conditions = "EPS2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS2-2をクリア",
 		change_background = "bg_story_chuansong",
+		name = "EPS2-3思考＆議論",
 		story = "XINGGUANGXIADEYUHUI15",
 		change_bgm = "story-ironblood-strong",
 		id = 121,
@@ -2802,11 +2802,11 @@ end)()
 	}
 	pg.base.activity_sp_story[122] = {
 		story_type = 1,
-		name = "EP3-1準備",
 		label_key = "",
-		unlock_conditions = "EPS2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS2-3をクリア",
 		change_background = "bg_yuhui_3",
+		name = "EP3-1準備",
 		story = "XINGGUANGXIADEYUHUI16",
 		change_bgm = "story-ironblood-strong",
 		id = 122,
@@ -2824,11 +2824,11 @@ end)()
 	}
 	pg.base.activity_sp_story[123] = {
 		story_type = 1,
-		name = "EP3-2基地防衛",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "bg_yuhui_cg_4",
+		name = "EP3-2基地防衛",
 		story = "XINGGUANGXIADEYUHUI17",
 		change_bgm = "theme-starbeast",
 		id = 123,
@@ -2844,11 +2844,11 @@ end)()
 	}
 	pg.base.activity_sp_story[124] = {
 		story_type = 2,
-		name = "EP3-3星空の支配者",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "star_level_bg_111",
+		name = "EP3-3星空の支配者",
 		story = "1886003",
 		change_bgm = "battle-xinnong-image",
 		id = 124,
@@ -2864,11 +2864,11 @@ end)()
 	}
 	pg.base.activity_sp_story[125] = {
 		story_type = 1,
-		name = "EPS3-1法陣の中",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_147",
+		name = "EPS3-1法陣の中",
 		story = "XINGGUANGXIADEYUHUI19",
 		change_bgm = "theme-themagicianI",
 		id = 125,
@@ -2884,11 +2884,11 @@ end)()
 	}
 	pg.base.activity_sp_story[126] = {
 		story_type = 1,
-		name = "EPS3-2可能性の限界",
 		label_key = "",
-		unlock_conditions = "EPS3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS3-1をクリア",
 		change_background = "bg_yuhui_3",
+		name = "EPS3-2可能性の限界",
 		story = "XINGGUANGXIADEYUHUI20",
 		change_bgm = "story-ironblood-strong",
 		id = 126,
@@ -2904,11 +2904,11 @@ end)()
 	}
 	pg.base.activity_sp_story[127] = {
 		story_type = 1,
-		name = "EP4-1決戦準備",
 		label_key = "",
-		unlock_conditions = "EPS3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS3-2をクリア",
 		change_background = "bg_yuhui_cg_6",
+		name = "EP4-1決戦準備",
 		story = "XINGGUANGXIADEYUHUI21",
 		change_bgm = "battle-ironblood-defence",
 		id = 127,
@@ -2925,11 +2925,11 @@ end)()
 	}
 	pg.base.activity_sp_story[128] = {
 		story_type = 2,
-		name = "EP4-2露に消えて",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_yuhui_4",
+		name = "EP4-2露に消えて",
 		story = "1886004",
 		change_bgm = "story-ironblood-strong",
 		id = 128,
@@ -2945,11 +2945,11 @@ end)()
 	}
 	pg.base.activity_sp_story[129] = {
 		story_type = 1,
-		name = "EPS4-1想い",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "star_level_bg_147",
+		name = "EPS4-1想い",
 		story = "XINGGUANGXIADEYUHUI23",
 		change_bgm = "theme-akagi-meta",
 		id = 129,
@@ -2965,11 +2965,11 @@ end)()
 	}
 	pg.base.activity_sp_story[130] = {
 		story_type = 1,
-		name = "EPS4-2瞬間、心、繋いで",
 		label_key = "",
-		unlock_conditions = "EPS4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS4-1をクリア",
 		change_background = "bg_yuhui_3",
+		name = "EPS4-2瞬間、心、繋いで",
 		story = "XINGGUANGXIADEYUHUI24",
 		change_bgm = "battle-ironblood-defence",
 		id = 130,
@@ -2985,11 +2985,11 @@ end)()
 	}
 	pg.base.activity_sp_story[131] = {
 		story_type = 1,
-		name = "EP5-1アナザー・プラン",
 		label_key = "",
-		unlock_conditions = "EPS4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS4-2をクリア",
 		change_background = "star_level_bg_499",
+		name = "EP5-1アナザー・プラン",
 		story = "XINGGUANGXIADEYUHUI25",
 		change_bgm = "story-ironblood-light",
 		id = 131,
@@ -3006,11 +3006,11 @@ end)()
 	}
 	pg.base.activity_sp_story[132] = {
 		story_type = 1,
-		name = "EP5-2想いの具現化",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_yuhui_cg_7",
+		name = "EP5-2想いの具現化",
 		story = "XINGGUANGXIADEYUHUI26",
 		change_bgm = "story-ironblood-light",
 		id = 132,
@@ -3026,11 +3026,11 @@ end)()
 	}
 	pg.base.activity_sp_story[133] = {
 		story_type = 2,
-		name = "EP5-3肩を並べて",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "bg_yuhui_cg_11",
+		name = "EP5-3肩を並べて",
 		story = "1886005",
 		change_bgm = "theme-themagicianI",
 		id = 133,
@@ -3046,11 +3046,11 @@ end)()
 	}
 	pg.base.activity_sp_story[134] = {
 		story_type = 1,
-		name = "EP5-4マジシャンの占い",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "star_level_bg_589",
+		name = "EP5-4マジシャンの占い",
 		story = "XINGGUANGXIADEYUHUI28",
 		change_bgm = "story-mirrorheart-mystic",
 		id = 134,
@@ -3066,11 +3066,11 @@ end)()
 	}
 	pg.base.activity_sp_story[135] = {
 		story_type = 1,
-		name = "EP5-5エピローグ",
 		label_key = "",
-		unlock_conditions = "EP5-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-4をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EP5-5エピローグ",
 		story = "XINGGUANGXIADEYUHUI29",
 		change_bgm = "story-startravel",
 		id = 135,
@@ -3086,11 +3086,11 @@ end)()
 	}
 	pg.base.activity_sp_story[136] = {
 		story_type = 1,
-		name = "EX-1氷山の一角",
 		label_key = "",
-		unlock_conditions = "EP5-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-5をクリア",
 		change_background = "bg_guild_blue_n",
+		name = "EX-1氷山の一角",
 		story = "XINGGUANGXIADEYUHUI30",
 		change_bgm = "story-newsakura",
 		id = 136,
@@ -3106,11 +3106,11 @@ end)()
 	}
 	pg.base.activity_sp_story[137] = {
 		story_type = 1,
-		name = "EX-2そして未来へ",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "star_level_bg_589",
+		name = "EX-2そして未来へ",
 		story = "XINGGUANGXIADEYUHUI31",
 		change_bgm = "theme-richard",
 		id = 137,
@@ -3126,11 +3126,11 @@ end)()
 	}
 	pg.base.activity_sp_story[138] = {
 		story_type = 1,
-		name = "EX-3新しいおもちゃ",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "bg_underheaven_0",
+		name = "EX-3新しいおもちゃ",
 		story = "XINGGUANGXIADEYUHUI32",
 		change_bgm = "theme-underheaven",
 		id = 138,
@@ -3146,11 +3146,11 @@ end)()
 	}
 	pg.base.activity_sp_story[139] = {
 		story_type = 1,
-		name = "EX-4選ばれしもの",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "bg_yuhui_2",
+		name = "EX-4選ばれしもの",
 		story = "XINGGUANGXIADEYUHUI33",
 		change_bgm = "story-ironblood-light",
 		id = 139,
@@ -3168,8 +3168,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_501",
 		name = "EP1-1 一難去って",
 		story = "FANLONGNEIDESHENGUANG1",
@@ -3179,11 +3179,11 @@ end)()
 	}
 	pg.base.activity_sp_story[142] = {
 		story_type = 1,
-		name = "EP1-2 サルデーニャ同盟",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "star_level_bg_530",
+		name = "EP1-2 サルデーニャ同盟",
 		story = "FANLONGNEIDESHENGUANG2",
 		change_bgm = "story-theme-sardinia",
 		id = 142,
@@ -3199,11 +3199,11 @@ end)()
 	}
 	pg.base.activity_sp_story[143] = {
 		story_type = 1,
-		name = "EP1-3 信仰？心象？",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_539",
+		name = "EP1-3 信仰？心象？",
 		story = "FANLONGNEIDESHENGUANG3",
 		change_bgm = "battle-shenguang-holy",
 		id = 143,
@@ -3219,11 +3219,11 @@ end)()
 	}
 	pg.base.activity_sp_story[144] = {
 		story_type = 1,
-		name = "EP1-4 選ばれし者の門",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_305",
+		name = "EP1-4 選ばれし者の門",
 		story = "FANLONGNEIDESHENGUANG4",
 		change_bgm = "story-theme-sardinia",
 		id = 144,
@@ -3239,11 +3239,11 @@ end)()
 	}
 	pg.base.activity_sp_story[145] = {
 		story_type = 1,
-		name = "EPS1-1 夜への第一歩",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "star_level_bg_505",
+		name = "EPS1-1 夜への第一歩",
 		story = "FANLONGNEIDESHENGUANG5",
 		change_bgm = "theme-underheaven",
 		id = 145,
@@ -3259,11 +3259,11 @@ end)()
 	}
 	pg.base.activity_sp_story[146] = {
 		story_type = 1,
-		name = "EPS1-2 門Ⅱ",
 		label_key = "",
-		unlock_conditions = "EPS1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS1-1をクリア",
 		change_background = "star_level_bg_546",
+		name = "EPS1-2 門Ⅱ",
 		story = "FANLONGNEIDESHENGUANG6",
 		change_bgm = "story-theme-sardinia",
 		id = 146,
@@ -3279,11 +3279,11 @@ end)()
 	}
 	pg.base.activity_sp_story[147] = {
 		story_type = 1,
-		name = "EP2-1 マルコ・ポーロの夢",
 		label_key = "",
-		unlock_conditions = "EPS1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS1-2をクリア",
 		change_background = "star_level_bg_505",
+		name = "EP2-1 マルコ・ポーロの夢",
 		story = "FANLONGNEIDESHENGUANG7",
 		change_bgm = "theme-underheaven",
 		id = 147,
@@ -3300,11 +3300,11 @@ end)()
 	}
 	pg.base.activity_sp_story[148] = {
 		story_type = 1,
-		name = "EPS2-1 門Ⅲ",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "bg_shenguang_cg_1",
+		name = "EPS2-1 門Ⅲ",
 		story = "FANLONGNEIDESHENGUANG8",
 		change_bgm = "story-theme-sardinia",
 		id = 148,
@@ -3320,11 +3320,11 @@ end)()
 	}
 	pg.base.activity_sp_story[149] = {
 		story_type = 1,
-		name = "EP2-2 法聖の午後",
 		label_key = "",
-		unlock_conditions = "EPS2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS2-1をクリア",
 		change_background = "bg_story_task",
+		name = "EP2-2 法聖の午後",
 		story = "FANLONGNEIDESHENGUANG9",
 		change_bgm = "battle-shenguang-holy",
 		id = 149,
@@ -3340,11 +3340,11 @@ end)()
 	}
 	pg.base.activity_sp_story[150] = {
 		story_type = 1,
-		name = "EP2-3 影の破壊者",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_506",
+		name = "EP2-3 影の破壊者",
 		story = "FANLONGNEIDESHENGUANG10",
 		change_bgm = "story-shenguang-holy",
 		id = 150,
@@ -3361,11 +3361,11 @@ end)()
 	}
 	pg.base.activity_sp_story[151] = {
 		story_type = 1,
-		name = "EPS2-2 夜への第二歩",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_505",
+		name = "EPS2-2 夜への第二歩",
 		story = "FANLONGNEIDESHENGUANG11",
 		change_bgm = "theme-underheaven",
 		id = 151,
@@ -3381,11 +3381,11 @@ end)()
 	}
 	pg.base.activity_sp_story[152] = {
 		story_type = 1,
-		name = "EPS2-3 門Ⅳ",
 		label_key = "",
-		unlock_conditions = "EPS2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS2-2をクリア",
 		change_background = "bg_shenguang_cg_4",
+		name = "EPS2-3 門Ⅳ",
 		story = "FANLONGNEIDESHENGUANG12",
 		change_bgm = "battle-shenguang-freely",
 		id = 152,
@@ -3401,11 +3401,11 @@ end)()
 	}
 	pg.base.activity_sp_story[153] = {
 		story_type = 1,
-		name = "EP2-4 宣戦布告",
 		label_key = "",
-		unlock_conditions = "EPS2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS2-3をクリア",
 		change_background = "bg_shenguang_3",
+		name = "EP2-4 宣戦布告",
 		story = "FANLONGNEIDESHENGUANG13",
 		change_bgm = "battle-shenguang-freely",
 		id = 153,
@@ -3421,11 +3421,11 @@ end)()
 	}
 	pg.base.activity_sp_story[154] = {
 		story_type = 2,
-		name = "EP3-1 アルノ川迎撃戦",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "bg_shenguang_1",
+		name = "EP3-1 アルノ川迎撃戦",
 		story = "1896001",
 		change_bgm = "story-shenguang-holy",
 		id = 154,
@@ -3443,11 +3443,11 @@ end)()
 	}
 	pg.base.activity_sp_story[155] = {
 		story_type = 1,
-		name = "EPS3-1 夜への第三歩",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "star_level_bg_500",
+		name = "EPS3-1 夜への第三歩",
 		story = "FANLONGNEIDESHENGUANG15",
 		change_bgm = "battle-shenguang-holy",
 		id = 155,
@@ -3463,11 +3463,11 @@ end)()
 	}
 	pg.base.activity_sp_story[156] = {
 		story_type = 1,
-		name = "EP3-2 最終審判の儀式",
 		label_key = "",
-		unlock_conditions = "EPS3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS3-1をクリア",
 		change_background = "star_level_bg_505",
+		name = "EP3-2 最終審判の儀式",
 		story = "FANLONGNEIDESHENGUANG16",
 		change_bgm = "theme-underheaven",
 		id = 156,
@@ -3483,11 +3483,11 @@ end)()
 	}
 	pg.base.activity_sp_story[157] = {
 		story_type = 1,
-		name = "EPS3-2 門V-VI",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_shenguang_1",
+		name = "EPS3-2 門V-VI",
 		story = "FANLONGNEIDESHENGUANG17",
 		change_bgm = "theme-marcopolo",
 		id = 157,
@@ -3503,11 +3503,11 @@ end)()
 	}
 	pg.base.activity_sp_story[158] = {
 		story_type = 1,
-		name = "EP3-3 大胆な計画",
 		label_key = "",
-		unlock_conditions = "EPS3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS3-2をクリア",
 		change_background = "bg_shenguang_cg_7",
+		name = "EP3-3 大胆な計画",
 		story = "FANLONGNEIDESHENGUANG18",
 		change_bgm = "story-shenguang-holy",
 		id = 158,
@@ -3525,11 +3525,11 @@ end)()
 	}
 	pg.base.activity_sp_story[159] = {
 		story_type = 2,
-		name = "EP3-4 光と闇の対決？",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "bg_shenguang_cg_10",
+		name = "EP3-4 光と闇の対決？",
 		story = "1896002",
 		change_bgm = "theme-thehierophantV",
 		id = 159,
@@ -3545,11 +3545,11 @@ end)()
 	}
 	pg.base.activity_sp_story[160] = {
 		story_type = 1,
-		name = "EP3-5 物言わぬ石像",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "bg_shenguang_1",
+		name = "EP3-5 物言わぬ石像",
 		story = "FANLONGNEIDESHENGUANG20",
 		change_bgm = "battle-shenguang-freely",
 		id = 160,
@@ -3565,11 +3565,11 @@ end)()
 	}
 	pg.base.activity_sp_story[161] = {
 		story_type = 1,
-		name = "EP4-1 異変",
 		label_key = "",
-		unlock_conditions = "EP3-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-5をクリア",
 		change_background = "star_level_bg_505",
+		name = "EP4-1 異変",
 		story = "FANLONGNEIDESHENGUANG21",
 		change_bgm = "theme-underheaven",
 		id = 161,
@@ -3586,11 +3586,11 @@ end)()
 	}
 	pg.base.activity_sp_story[162] = {
 		story_type = 1,
-		name = "EPS4-1 門VII",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_shenguang_4",
+		name = "EPS4-1 門VII",
 		story = "FANLONGNEIDESHENGUANG22",
 		change_bgm = "battle-thechariotVII",
 		id = 162,
@@ -3606,11 +3606,11 @@ end)()
 	}
 	pg.base.activity_sp_story[163] = {
 		story_type = 1,
-		name = "EP4-2 双方向干渉",
 		label_key = "",
-		unlock_conditions = "EPS4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS4-1をクリア",
 		change_background = "star_level_bg_505",
+		name = "EP4-2 双方向干渉",
 		story = "FANLONGNEIDESHENGUANG23",
 		change_bgm = "theme-underheaven",
 		id = 163,
@@ -3626,11 +3626,11 @@ end)()
 	}
 	pg.base.activity_sp_story[164] = {
 		story_type = 1,
-		name = "EP4-3 門VIII-X",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_shenguang_4",
+		name = "EP4-3 門VIII-X",
 		story = "FANLONGNEIDESHENGUANG24",
 		change_bgm = "battle-thechariotVII",
 		id = 164,
@@ -3646,11 +3646,11 @@ end)()
 	}
 	pg.base.activity_sp_story[165] = {
 		story_type = 1,
-		name = "EP5-1 誘い込み作戦",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_505",
+		name = "EP5-1 誘い込み作戦",
 		story = "FANLONGNEIDESHENGUANG25",
 		change_bgm = "theme-underheaven",
 		id = 165,
@@ -3666,11 +3666,11 @@ end)()
 	}
 	pg.base.activity_sp_story[166] = {
 		story_type = 1,
-		name = "EP5-2 門Ⅺ",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_shenguang_5",
+		name = "EP5-2 門Ⅺ",
 		story = "FANLONGNEIDESHENGUANG26",
 		change_bgm = "battle-thechariotVII",
 		id = 166,
@@ -3686,11 +3686,11 @@ end)()
 	}
 	pg.base.activity_sp_story[167] = {
 		story_type = 2,
-		name = "EP5-3 EP5-3",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "star_level_bg_595",
+		name = "EP5-3 EP5-3",
 		story = "1896003",
 		change_bgm = "battle-thechariotVII",
 		id = 167,
@@ -3706,11 +3706,11 @@ end)()
 	}
 	pg.base.activity_sp_story[168] = {
 		story_type = 2,
-		name = "EPS5-1 決戦Ⅱ",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "bg_underheaven_0",
+		name = "EPS5-1 決戦Ⅱ",
 		story = "1896004",
 		change_bgm = "theme-underheaven",
 		id = 168,
@@ -3726,11 +3726,11 @@ end)()
 	}
 	pg.base.activity_sp_story[169] = {
 		story_type = 2,
-		name = "EP6-1 決戦Ⅲ",
 		label_key = "",
-		unlock_conditions = "EPS5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS5-1をクリア",
 		change_background = "bg_story_tower",
+		name = "EP6-1 決戦Ⅲ",
 		story = "1896005",
 		change_bgm = "theme-thehierophantV",
 		id = 169,
@@ -3746,11 +3746,11 @@ end)()
 	}
 	pg.base.activity_sp_story[170] = {
 		story_type = 1,
-		name = "EP6-2 神と共に",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "bg_shenguang_cg_11",
+		name = "EP6-2 神と共に",
 		story = "FANLONGNEIDESHENGUANG30",
 		change_bgm = "story-theme-sardinia",
 		id = 170,
@@ -3766,11 +3766,11 @@ end)()
 	}
 	pg.base.activity_sp_story[171] = {
 		story_type = 1,
-		name = "EP6-3 エピローグ",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "star_level_bg_595",
+		name = "EP6-3 エピローグ",
 		story = "FANLONGNEIDESHENGUANG31",
 		change_bgm = "battle-eagleunion",
 		id = 171,
@@ -3786,11 +3786,11 @@ end)()
 	}
 	pg.base.activity_sp_story[172] = {
 		story_type = 1,
-		name = "EX-1 引き継ぎ",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "star_level_bg_499",
+		name = "EX-1 引き継ぎ",
 		story = "FANLONGNEIDESHENGUANG32",
 		change_bgm = "theme-underheaven",
 		id = 172,
@@ -3806,11 +3806,11 @@ end)()
 	}
 	pg.base.activity_sp_story[173] = {
 		story_type = 1,
-		name = "EX-2 いつかまた会える日",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "star_level_bg_541",
+		name = "EX-2 いつかまた会える日",
 		story = "FANLONGNEIDESHENGUANG33",
 		change_bgm = "story-richang-light",
 		id = 173,
@@ -3826,11 +3826,11 @@ end)()
 	}
 	pg.base.activity_sp_story[174] = {
 		story_type = 1,
-		name = "EX-3 チュリッパの新芽",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "star_level_bg_589",
+		name = "EX-3 チュリッパの新芽",
 		story = "FANLONGNEIDESHENGUANG34",
 		change_bgm = "story-startravel",
 		id = 174,
@@ -3846,11 +3846,11 @@ end)()
 	}
 	pg.base.activity_sp_story[175] = {
 		story_type = 1,
-		name = "EX-4 トラブル",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "star_level_bg_147",
+		name = "EX-4 トラブル",
 		story = "FANLONGNEIDESHENGUANG35",
 		change_bgm = "theme-dailyfuture",
 		id = 175,
@@ -3866,11 +3866,11 @@ end)()
 	}
 	pg.base.activity_sp_story[176] = {
 		story_type = 1,
-		name = "EX-5 「ぼく」",
 		label_key = "",
-		unlock_conditions = "EX-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-4をクリア",
 		change_background = "bg_shenguang_6",
+		name = "EX-5 「ぼく」",
 		story = "FANLONGNEIDESHENGUANG36",
 		change_bgm = "story-theme-sardinia",
 		id = 176,
@@ -3888,8 +3888,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_541",
 		name = "EPS-1 晩餐会",
 		story = "YANGQIYUJINZHIQI1",
@@ -3899,11 +3899,11 @@ end)()
 	}
 	pg.base.activity_sp_story[182] = {
 		story_type = 1,
-		name = "EPS-2 NA海域浄化作戦",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "star_level_bg_188",
+		name = "EPS-2 NA海域浄化作戦",
 		story = "YANGQIYUJINZHIQI2",
 		change_bgm = "story-tulipa",
 		id = 182,
@@ -3919,11 +3919,11 @@ end)()
 	}
 	pg.base.activity_sp_story[183] = {
 		story_type = 1,
-		name = "EPS-3 「新港」基地",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "bg_yujin_1",
+		name = "EPS-3 「新港」基地",
 		story = "YANGQIYUJINZHIQI3",
 		change_bgm = "theme-tulipa",
 		id = 183,
@@ -3939,11 +3939,11 @@ end)()
 	}
 	pg.base.activity_sp_story[184] = {
 		story_type = 1,
-		name = "EPS-4 補足情報",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "bg_yujin_2",
+		name = "EPS-4 補足情報",
 		story = "YANGQIYUJINZHIQI4",
 		change_bgm = "story-tulipa",
 		id = 184,
@@ -3959,11 +3959,11 @@ end)()
 	}
 	pg.base.activity_sp_story[185] = {
 		story_type = 1,
-		name = "EPS-5 出航",
 		label_key = "",
-		unlock_conditions = "EPS-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-4をクリア",
 		change_background = "bg_yujin_cg1",
+		name = "EPS-5 出航",
 		story = "YANGQIYUJINZHIQI5",
 		change_bgm = "battle-tulipa",
 		id = 185,
@@ -3979,11 +3979,11 @@ end)()
 	}
 	pg.base.activity_sp_story[186] = {
 		story_type = 2,
-		name = "EPS-6 チュリッパ艦船の初陣・1",
 		label_key = "",
-		unlock_conditions = "EPS-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-5をクリア",
 		change_background = "bg_yujin_3",
+		name = "EPS-6 チュリッパ艦船の初陣・1",
 		story = "1916001",
 		change_bgm = "battle-tulipa",
 		id = 186,
@@ -3999,11 +3999,11 @@ end)()
 	}
 	pg.base.activity_sp_story[187] = {
 		story_type = 2,
-		name = "EPS-7 チュリッパ艦船の初陣・2",
 		label_key = "",
-		unlock_conditions = "EPS-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-6をクリア",
 		change_background = "bg_yujin_cg2",
+		name = "EPS-7 チュリッパ艦船の初陣・2",
 		story = "1916002",
 		change_bgm = "story-tulipa",
 		id = 187,
@@ -4019,11 +4019,11 @@ end)()
 	}
 	pg.base.activity_sp_story[188] = {
 		story_type = 1,
-		name = "EPS-8 烈火と新芽",
 		label_key = "",
-		unlock_conditions = "EPS-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-7をクリア",
 		change_background = "bg_yujin_2",
+		name = "EPS-8 烈火と新芽",
 		story = "YANGQIYUJINZHIQI8",
 		change_bgm = "theme-tulipa",
 		id = 188,
@@ -4041,8 +4041,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_538",
 		name = "EPS-1 新時代の案内人",
 		story = "GAOTASHANGDEQIANGWEI1",
@@ -4052,11 +4052,11 @@ end)()
 	}
 	pg.base.activity_sp_story[192] = {
 		story_type = 1,
-		name = "EP1-1 死の大地",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "bg_gaotaqiangwei_1",
+		name = "EP1-1 死の大地",
 		story = "GAOTASHANGDEQIANGWEI2",
 		change_bgm = "theme-lion",
 		id = 192,
@@ -4072,11 +4072,11 @@ end)()
 	}
 	pg.base.activity_sp_story[193] = {
 		story_type = 1,
-		name = "EP2-1 メセケテット",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "bg_gaotaqiangwei_1",
+		name = "EP2-1 メセケテット",
 		story = "GAOTASHANGDEQIANGWEI3",
 		change_bgm = "theme-lion",
 		id = 193,
@@ -4092,11 +4092,11 @@ end)()
 	}
 	pg.base.activity_sp_story[194] = {
 		story_type = 1,
-		name = "EP2-2 上がり潮",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "star_level_bg_590",
+		name = "EP2-2 上がり潮",
 		story = "GAOTASHANGDEQIANGWEI4",
 		change_bgm = "theme-brokenworld-sad",
 		id = 194,
@@ -4112,11 +4112,11 @@ end)()
 	}
 	pg.base.activity_sp_story[195] = {
 		story_type = 1,
-		name = "EP1-2 時間の速度差",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "bg_gaotaqiangwei_cg2",
+		name = "EP1-2 時間の速度差",
 		story = "GAOTASHANGDEQIANGWEI5",
 		change_bgm = "theme-lion",
 		id = 195,
@@ -4132,11 +4132,11 @@ end)()
 	}
 	pg.base.activity_sp_story[196] = {
 		story_type = 1,
-		name = "EP2-3 陸地と敵",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP2-3 陸地と敵",
 		story = "GAOTASHANGDEQIANGWEI6",
 		change_bgm = "theme-glorious-meta",
 		id = 196,
@@ -4152,11 +4152,11 @@ end)()
 	}
 	pg.base.activity_sp_story[197] = {
 		story_type = 1,
-		name = "EPS-2 戦況把握",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_538",
+		name = "EPS-2 戦況把握",
 		story = "GAOTASHANGDEQIANGWEI7",
 		change_bgm = "theme-lion",
 		id = 197,
@@ -4173,11 +4173,11 @@ end)()
 	}
 	pg.base.activity_sp_story[198] = {
 		story_type = 2,
-		name = "EP3-1 クルマとフネ",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "star_level_bg_600",
+		name = "EP3-1 クルマとフネ",
 		story = "1926001",
 		change_bgm = "theme-glorious-meta",
 		id = 198,
@@ -4193,11 +4193,11 @@ end)()
 	}
 	pg.base.activity_sp_story[199] = {
 		story_type = 1,
-		name = "EP3-2 薔薇の塔の生存者",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "bg_gaotaqiangwei_cg3",
+		name = "EP3-2 薔薇の塔の生存者",
 		story = "GAOTASHANGDEQIANGWEI9",
 		change_bgm = "story-royalnavy-serious",
 		id = 199,
@@ -4213,11 +4213,11 @@ end)()
 	}
 	pg.base.activity_sp_story[200] = {
 		story_type = 1,
-		name = "EP3-3 エリザベスがいない世界",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_gaotaqiangwei_1",
+		name = "EP3-3 エリザベスがいない世界",
 		story = "GAOTASHANGDEQIANGWEI10",
 		change_bgm = "theme-brokenworld-sad",
 		id = 200,
@@ -4233,11 +4233,11 @@ end)()
 	}
 	pg.base.activity_sp_story[201] = {
 		story_type = 1,
-		name = "EP3-4 満月の蕾",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_559",
+		name = "EP3-4 満月の蕾",
 		story = "GAOTASHANGDEQIANGWEI11",
 		change_bgm = "theme-camelot",
 		id = 201,
@@ -4253,11 +4253,11 @@ end)()
 	}
 	pg.base.activity_sp_story[202] = {
 		story_type = 1,
-		name = "EPS-3 クジラ調査",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "bg_gaotaqiangwei_1",
+		name = "EPS-3 クジラ調査",
 		story = "GAOTASHANGDEQIANGWEI12",
 		change_bgm = "theme-lion",
 		id = 202,
@@ -4273,11 +4273,11 @@ end)()
 	}
 	pg.base.activity_sp_story[203] = {
 		story_type = 1,
-		name = "EP4-1 危機深刻化",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "star_level_bg_538",
+		name = "EP4-1 危機深刻化",
 		story = "GAOTASHANGDEQIANGWEI13",
 		change_bgm = "story-antix-past",
 		id = 203,
@@ -4293,11 +4293,11 @@ end)()
 	}
 	pg.base.activity_sp_story[204] = {
 		story_type = 1,
-		name = "EP5-1 未知の探索",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_gaotaqiangwei_2",
+		name = "EP5-1 未知の探索",
 		story = "GAOTASHANGDEQIANGWEI14",
 		change_bgm = "story-temepest-2",
 		id = 204,
@@ -4313,11 +4313,11 @@ end)()
 	}
 	pg.base.activity_sp_story[205] = {
 		story_type = 1,
-		name = "EP4-2 越境洞視",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "star_level_bg_538",
+		name = "EP4-2 越境洞視",
 		story = "GAOTASHANGDEQIANGWEI15",
 		change_bgm = "story-antix-past",
 		id = 205,
@@ -4333,11 +4333,11 @@ end)()
 	}
 	pg.base.activity_sp_story[206] = {
 		story_type = 1,
-		name = "EP5-2 穏健なコンパイラー",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_gaotaqiangwei_1",
+		name = "EP5-2 穏健なコンパイラー",
 		story = "GAOTASHANGDEQIANGWEI16",
 		change_bgm = "theme-glorious-meta",
 		id = 206,
@@ -4353,11 +4353,11 @@ end)()
 	}
 	pg.base.activity_sp_story[207] = {
 		story_type = 1,
-		name = "EP4-3 違うロイヤル",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "bg_gaotaqiangwei_cg4",
+		name = "EP4-3 違うロイヤル",
 		story = "GAOTASHANGDEQIANGWEI17",
 		change_bgm = "story-lion-up",
 		id = 207,
@@ -4373,11 +4373,11 @@ end)()
 	}
 	pg.base.activity_sp_story[208] = {
 		story_type = 2,
-		name = "EPS-4 穏健すぎるコンパイラー",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_306",
+		name = "EPS-4 穏健すぎるコンパイラー",
 		story = "1926002",
 		change_bgm = "theme-glorious-meta",
 		id = 208,
@@ -4394,11 +4394,11 @@ end)()
 	}
 	pg.base.activity_sp_story[209] = {
 		story_type = 1,
-		name = "EP6-1 侵攻計画",
 		label_key = "",
-		unlock_conditions = "EPS-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-4をクリア",
 		change_background = "bg_gaotaqiangwei_1",
+		name = "EP6-1 侵攻計画",
 		story = "GAOTASHANGDEQIANGWEI19",
 		change_bgm = "theme-lion",
 		id = 209,
@@ -4414,11 +4414,11 @@ end)()
 	}
 	pg.base.activity_sp_story[210] = {
 		story_type = 1,
-		name = "EP6-2 永陽の名のもとに",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "bg_gaotaqiangwei_2",
+		name = "EP6-2 永陽の名のもとに",
 		story = "GAOTASHANGDEQIANGWEI20",
 		change_bgm = "theme-ucnf-image",
 		id = 210,
@@ -4434,11 +4434,11 @@ end)()
 	}
 	pg.base.activity_sp_story[211] = {
 		story_type = 1,
-		name = "EP6-3 外なる橋",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP6-3 外なる橋",
 		story = "GAOTASHANGDEQIANGWEI21",
 		change_bgm = "theme-glorious-meta",
 		id = 211,
@@ -4454,11 +4454,11 @@ end)()
 	}
 	pg.base.activity_sp_story[212] = {
 		story_type = 1,
-		name = "EP7-1 より雄大な計画",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "bg_cccpv2_9",
+		name = "EP7-1 より雄大な計画",
 		story = "GAOTASHANGDEQIANGWEI22",
 		change_bgm = "battle-ash-strong",
 		id = 212,
@@ -4474,11 +4474,11 @@ end)()
 	}
 	pg.base.activity_sp_story[213] = {
 		story_type = 1,
-		name = "EP7-2 ミハイル将軍",
 		label_key = "",
-		unlock_conditions = "EP7-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-1をクリア",
 		change_background = "bg_gaotaqiangwei_cg5",
+		name = "EP7-2 ミハイル将軍",
 		story = "GAOTASHANGDEQIANGWEI23",
 		change_bgm = "theme-glorious-meta",
 		id = 213,
@@ -4494,11 +4494,11 @@ end)()
 	}
 	pg.base.activity_sp_story[214] = {
 		story_type = 1,
-		name = "EP7-3 「グロリアス」のお茶会",
 		label_key = "",
-		unlock_conditions = "EP7-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-2をクリア",
 		change_background = "bg_gaotaqiangwei_2",
+		name = "EP7-3 「グロリアス」のお茶会",
 		story = "GAOTASHANGDEQIANGWEI24",
 		change_bgm = "story-antix-past",
 		id = 214,
@@ -4516,11 +4516,11 @@ end)()
 ;(function()
 	pg.base.activity_sp_story[215] = {
 		story_type = 1,
-		name = "EP8-1 戦争準備",
 		label_key = "",
-		unlock_conditions = "EP7-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-3をクリア",
 		change_background = "star_level_bg_538",
+		name = "EP8-1 戦争準備",
 		story = "GAOTASHANGDEQIANGWEI25",
 		change_bgm = "story-antix-past",
 		id = 215,
@@ -4536,11 +4536,11 @@ end)()
 	}
 	pg.base.activity_sp_story[216] = {
 		story_type = 2,
-		name = "EP8-2 第二類偽相体",
 		label_key = "",
-		unlock_conditions = "EP8-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-1をクリア",
 		change_background = "star_level_bg_115",
+		name = "EP8-2 第二類偽相体",
 		story = "1926003",
 		change_bgm = "theme-glorious-meta",
 		id = 216,
@@ -4556,11 +4556,11 @@ end)()
 	}
 	pg.base.activity_sp_story[217] = {
 		story_type = 1,
-		name = "EP8-3 危機一髪",
 		label_key = "",
-		unlock_conditions = "EP8-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-2をクリア",
 		change_background = "star_level_bg_535",
+		name = "EP8-3 危機一髪",
 		story = "GAOTASHANGDEQIANGWEI27",
 		change_bgm = "theme-glorious-meta",
 		id = 217,
@@ -4576,11 +4576,11 @@ end)()
 	}
 	pg.base.activity_sp_story[218] = {
 		story_type = 1,
-		name = "EP8-4 グロリアスの選択",
 		label_key = "",
-		unlock_conditions = "EP8-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-3をクリア",
 		change_background = "star_level_bg_600",
+		name = "EP8-4 グロリアスの選択",
 		story = "GAOTASHANGDEQIANGWEI28",
 		change_bgm = "theme-glorious-meta",
 		id = 218,
@@ -4596,11 +4596,11 @@ end)()
 	}
 	pg.base.activity_sp_story[219] = {
 		story_type = 1,
-		name = "EP9-1 迫られた決断",
 		label_key = "",
-		unlock_conditions = "EP8-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-4をクリア",
 		change_background = "star_level_bg_115",
+		name = "EP9-1 迫られた決断",
 		story = "GAOTASHANGDEQIANGWEI29",
 		change_bgm = "story-memory-grief",
 		id = 219,
@@ -4616,11 +4616,11 @@ end)()
 	}
 	pg.base.activity_sp_story[220] = {
 		story_type = 1,
-		name = "EP9-2 互いの奇跡",
 		label_key = "",
-		unlock_conditions = "EP9-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP9-1をクリア",
 		change_background = "bg_gaotaqiangwei_4",
+		name = "EP9-2 互いの奇跡",
 		story = "GAOTASHANGDEQIANGWEI30",
 		change_bgm = "theme-thechariotVII",
 		id = 220,
@@ -4636,11 +4636,11 @@ end)()
 	}
 	pg.base.activity_sp_story[221] = {
 		story_type = 1,
-		name = "EP9-3 大団円",
 		label_key = "",
-		unlock_conditions = "EP9-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP9-2をクリア",
 		change_background = "star_level_bg_590",
+		name = "EP9-3 大団円",
 		story = "GAOTASHANGDEQIANGWEI31",
 		change_bgm = "theme-shallowoftheworld",
 		id = 221,
@@ -4656,11 +4656,11 @@ end)()
 	}
 	pg.base.activity_sp_story[222] = {
 		story_type = 1,
-		name = "EX-1 大団円の代償",
 		label_key = "",
-		unlock_conditions = "EP9-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP9-3をクリア",
 		change_background = "bg_gaotaqiangwei_6",
+		name = "EX-1 大団円の代償",
 		story = "GAOTASHANGDEQIANGWEI32",
 		change_bgm = "theme-thechariotVII",
 		id = 222,
@@ -4676,11 +4676,11 @@ end)()
 	}
 	pg.base.activity_sp_story[223] = {
 		story_type = 1,
-		name = "EX-2 越境実験",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "star_level_bg_303",
+		name = "EX-2 越境実験",
 		story = "GAOTASHANGDEQIANGWEI33",
 		change_bgm = "story-egypt-mystic",
 		id = 223,
@@ -4696,11 +4696,11 @@ end)()
 	}
 	pg.base.activity_sp_story[224] = {
 		story_type = 1,
-		name = "EX-3 支度オーライ",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "star_level_bg_503",
+		name = "EX-3 支度オーライ",
 		story = "GAOTASHANGDEQIANGWEI34",
 		change_bgm = "theme-frederick",
 		id = 224,
@@ -4716,11 +4716,11 @@ end)()
 	}
 	pg.base.activity_sp_story[225] = {
 		story_type = 1,
-		name = "EX-4 余燼の変化",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EX-4 余燼の変化",
 		story = "GAOTASHANGDEQIANGWEI35",
 		change_bgm = "theme-thetowerXVI",
 		id = 225,
@@ -4736,11 +4736,11 @@ end)()
 	}
 	pg.base.activity_sp_story[226] = {
 		story_type = 1,
-		name = "EX-5 タワーは悪ぶらない",
 		label_key = "",
-		unlock_conditions = "EX-4をクリア",
 		change_prefab = "map_1920001",
+		unlock_conditions = "EX-4をクリア",
 		change_background = "bg_gaotaqiangwei_2",
+		name = "EX-5 タワーは悪ぶらない",
 		story = "GAOTASHANGDEQIANGWEI36",
 		change_bgm = "theme-brokenworld-sad",
 		id = 226,
@@ -4758,8 +4758,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_490",
 		name = "EPS-1をクリア",
 		story = "QIWUYUTIANYUANZHISHANG1",
@@ -4769,11 +4769,11 @@ end)()
 	}
 	pg.base.activity_sp_story[232] = {
 		story_type = 1,
-		name = "EP1-1をクリア",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "star_level_bg_492",
+		name = "EP1-1をクリア",
 		story = "QIWUYUTIANYUANZHISHANG2",
 		change_bgm = "story-amahara-stage2",
 		id = 232,
@@ -4789,11 +4789,11 @@ end)()
 	}
 	pg.base.activity_sp_story[233] = {
 		story_type = 1,
-		name = "EP1-2をクリア",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "bg_amahara_cg1",
+		name = "EP1-2をクリア",
 		story = "QIWUYUTIANYUANZHISHANG3",
 		change_bgm = "story-amahara-stage3",
 		id = 233,
@@ -4809,11 +4809,11 @@ end)()
 	}
 	pg.base.activity_sp_story[234] = {
 		story_type = 1,
-		name = "EP1-3をクリア",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "bg_amahara_1",
+		name = "EP1-3をクリア",
 		story = "QIWUYUTIANYUANZHISHANG4",
 		change_bgm = "story-amahara-stage1",
 		id = 234,
@@ -4829,11 +4829,11 @@ end)()
 	}
 	pg.base.activity_sp_story[235] = {
 		story_type = 1,
-		name = "EP1-4をクリア",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_492",
+		name = "EP1-4をクリア",
 		story = "QIWUYUTIANYUANZHISHANG5",
 		change_bgm = "story-mayrain",
 		id = 235,
@@ -4849,11 +4849,11 @@ end)()
 	}
 	pg.base.activity_sp_story[236] = {
 		story_type = 1,
-		name = "EP1-5をクリア",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "star_level_bg_490",
+		name = "EP1-5をクリア",
 		story = "QIWUYUTIANYUANZHISHANG6",
 		change_bgm = "story-amahara-stage2",
 		id = 236,
@@ -4869,11 +4869,11 @@ end)()
 	}
 	pg.base.activity_sp_story[237] = {
 		story_type = 1,
-		name = "EP2-1をクリア",
 		label_key = "",
-		unlock_conditions = "EP1-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-5をクリア",
 		change_background = "bg_amahara_cg5",
+		name = "EP2-1をクリア",
 		story = "QIWUYUTIANYUANZHISHANG7",
 		change_bgm = "story-amahara-stage2",
 		id = 237,
@@ -4889,11 +4889,11 @@ end)()
 	}
 	pg.base.activity_sp_story[238] = {
 		story_type = 1,
-		name = "EP2-2をクリア",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "star_level_bg_539",
+		name = "EP2-2をクリア",
 		story = "QIWUYUTIANYUANZHISHANG8",
 		change_bgm = "story-island-soft",
 		id = 238,
@@ -4909,11 +4909,11 @@ end)()
 	}
 	pg.base.activity_sp_story[239] = {
 		story_type = 1,
-		name = "EP2-3をクリア",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "bg_tieyiqingfeng_1",
+		name = "EP2-3をクリア",
 		story = "QIWUYUTIANYUANZHISHANG9",
 		change_bgm = "battle-eagleunion",
 		id = 239,
@@ -4929,11 +4929,11 @@ end)()
 	}
 	pg.base.activity_sp_story[240] = {
 		story_type = 1,
-		name = "EP2-4をクリア",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_491",
+		name = "EP2-4をクリア",
 		story = "QIWUYUTIANYUANZHISHANG10",
 		change_bgm = "story-temepest-2",
 		id = 240,
@@ -4949,11 +4949,11 @@ end)()
 	}
 	pg.base.activity_sp_story[241] = {
 		story_type = 1,
-		name = "EP2-5をクリア",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "bg_amahara_2",
+		name = "EP2-5をクリア",
 		story = "QIWUYUTIANYUANZHISHANG11",
 		change_bgm = "musashi-2",
 		id = 241,
@@ -4969,11 +4969,11 @@ end)()
 	}
 	pg.base.activity_sp_story[242] = {
 		story_type = 1,
-		name = "EPS-2をクリア",
 		label_key = "",
-		unlock_conditions = "EP2-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-5をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EPS-2をクリア",
 		story = "QIWUYUTIANYUANZHISHANG12",
 		change_bgm = "theme-starsea-core",
 		id = 242,
@@ -4989,11 +4989,11 @@ end)()
 	}
 	pg.base.activity_sp_story[243] = {
 		story_type = 1,
-		name = "EPS-3をクリア",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "bg_amahara_cg6",
+		name = "EPS-3をクリア",
 		story = "QIWUYUTIANYUANZHISHANG13",
 		change_bgm = "battle-unzen-1",
 		id = 243,
@@ -5009,11 +5009,11 @@ end)()
 	}
 	pg.base.activity_sp_story[244] = {
 		story_type = 2,
-		name = "EP3-1をクリア",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "bg_amahara_cg7",
+		name = "EP3-1をクリア",
 		story = "1966001",
 		change_bgm = "theme-sakuraholyplace",
 		id = 244,
@@ -5030,11 +5030,11 @@ end)()
 	}
 	pg.base.activity_sp_story[245] = {
 		story_type = 1,
-		name = "EP3-2をクリア",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "bg_amahara_3",
+		name = "EP3-2をクリア",
 		story = "QIWUYUTIANYUANZHISHANG15",
 		change_bgm = "battle-boss-ucnf",
 		id = 245,
@@ -5050,11 +5050,11 @@ end)()
 	}
 	pg.base.activity_sp_story[246] = {
 		story_type = 1,
-		name = "EP3-3をクリア",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP3-3をクリア",
 		story = "QIWUYUTIANYUANZHISHANG16",
 		change_bgm = "bgm-waterwave",
 		id = 246,
@@ -5070,11 +5070,11 @@ end)()
 	}
 	pg.base.activity_sp_story[247] = {
 		story_type = 1,
-		name = "EP-？をクリア",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP-？をクリア",
 		story = "QIWUYUTIANYUANZHISHANG17",
 		change_bgm = "bgm-waterwave",
 		id = 247,
@@ -5090,11 +5090,11 @@ end)()
 	}
 	pg.base.activity_sp_story[248] = {
 		story_type = 1,
-		name = "アマハラに踏み入れて・下",
 		label_key = "",
-		unlock_conditions = "EP-？をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP-？をクリア",
 		change_background = "bg_xiangting_2",
+		name = "アマハラに踏み入れて・下",
 		story = "QIWUYUTIANYUANZHISHANG18",
 		change_bgm = "story-worldα-brokenlight",
 		id = 248,
@@ -5110,11 +5110,11 @@ end)()
 	}
 	pg.base.activity_sp_story[249] = {
 		story_type = 1,
-		name = "LI防衛線再び",
 		label_key = "",
-		unlock_conditions = "EP-？をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP-？をクリア",
 		change_background = "star_level_bg_494",
+		name = "LI防衛線再び",
 		story = "QIWUYUTIANYUANZHISHANG19",
 		change_bgm = "story-worldα-grief",
 		id = 249,
@@ -5130,11 +5130,11 @@ end)()
 	}
 	pg.base.activity_sp_story[250] = {
 		story_type = 1,
-		name = "アンジュ救援計画",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "star_level_bg_170",
+		name = "アンジュ救援計画",
 		story = "QIWUYUTIANYUANZHISHANG20",
 		change_bgm = "story-worldα-grief",
 		id = 250,
@@ -5150,11 +5150,11 @@ end)()
 	}
 	pg.base.activity_sp_story[251] = {
 		story_type = 1,
-		name = "弦の中の微光",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_zhedie_2",
+		name = "弦の中の微光",
 		story = "QIWUYUTIANYUANZHISHANG21",
 		change_bgm = "story-worldα-brokenlight",
 		id = 251,
@@ -5170,11 +5170,11 @@ end)()
 	}
 	pg.base.activity_sp_story[252] = {
 		story_type = 1,
-		name = "アンジュ救援計画改",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_306",
+		name = "アンジュ救援計画改",
 		story = "QIWUYUTIANYUANZHISHANG22",
 		change_bgm = "story-worldα-brokenlight",
 		id = 252,
@@ -5190,11 +5190,11 @@ end)()
 	}
 	pg.base.activity_sp_story[253] = {
 		story_type = 1,
-		name = "前準備",
 		label_key = "",
-		unlock_conditions = "EP4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-4をクリア",
 		change_background = "bg_zhedie_2",
+		name = "前準備",
 		story = "QIWUYUTIANYUANZHISHANG23",
 		change_bgm = "story-worldα-brokenlight",
 		id = 253,
@@ -5210,11 +5210,11 @@ end)()
 	}
 	pg.base.activity_sp_story[254] = {
 		story_type = 1,
-		name = "牢獄",
 		label_key = "",
-		unlock_conditions = "EP4-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-5をクリア",
 		change_background = "bg_zhedie_2",
+		name = "牢獄",
 		story = "QIWUYUTIANYUANZHISHANG24",
 		change_bgm = "battle-eagleunion",
 		id = 254,
@@ -5230,11 +5230,11 @@ end)()
 	}
 	pg.base.activity_sp_story[255] = {
 		story_type = 1,
-		name = "前準備・改",
 		label_key = "",
-		unlock_conditions = "EP4-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-6をクリア",
 		change_background = "bg_zhedie_2",
+		name = "前準備・改",
 		story = "QIWUYUTIANYUANZHISHANG25",
 		change_bgm = "story-amahara-stage2",
 		id = 255,
@@ -5250,11 +5250,11 @@ end)()
 	}
 	pg.base.activity_sp_story[256] = {
 		story_type = 1,
-		name = "防衛エリアA",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_zhedie_2",
+		name = "防衛エリアA",
 		story = "QIWUYUTIANYUANZHISHANG26",
 		change_bgm = "theme-starsea-core",
 		id = 256,
@@ -5270,11 +5270,11 @@ end)()
 	}
 	pg.base.activity_sp_story[257] = {
 		story_type = 1,
-		name = "防衛エリアB",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "bg_zhedie_2",
+		name = "防衛エリアB",
 		story = "QIWUYUTIANYUANZHISHANG27",
 		change_bgm = "theme-unzen",
 		id = 257,
@@ -5290,11 +5290,11 @@ end)()
 	}
 	pg.base.activity_sp_story[258] = {
 		story_type = 1,
-		name = "防衛エリアC",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "bg_zhedie_2",
+		name = "防衛エリアC",
 		story = "QIWUYUTIANYUANZHISHANG28",
 		change_bgm = "theme-akagi-inside",
 		id = 258,
@@ -5310,11 +5310,11 @@ end)()
 	}
 	pg.base.activity_sp_story[259] = {
 		story_type = 1,
-		name = "一抹の紅",
 		label_key = "",
-		unlock_conditions = "EP5-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-4をクリア",
 		change_background = "bg_zhedie_2",
+		name = "一抹の紅",
 		story = "QIWUYUTIANYUANZHISHANG29",
 		change_bgm = "battle-unknown-approaching",
 		id = 259,
@@ -5332,11 +5332,11 @@ end)()
 	}
 	pg.base.activity_sp_story[260] = {
 		story_type = 1,
-		name = "黒い壁",
 		label_key = "",
-		unlock_conditions = "EP5-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-5をクリア",
 		change_background = "bg_zhedie_2",
+		name = "黒い壁",
 		story = "QIWUYUTIANYUANZHISHANG30",
 		change_bgm = "theme-longgong-another",
 		id = 260,
@@ -5352,11 +5352,11 @@ end)()
 	}
 	pg.base.activity_sp_story[261] = {
 		story_type = 1,
-		name = "危機一髪",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "bg_amahara_cg10",
+		name = "危機一髪",
 		story = "QIWUYUTIANYUANZHISHANG31",
 		change_bgm = "theme-helena",
 		id = 261,
@@ -5372,11 +5372,11 @@ end)()
 	}
 	pg.base.activity_sp_story[262] = {
 		story_type = 1,
-		name = "その光は海のように青く",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "bg_underwater",
+		name = "その光は海のように青く",
 		story = "QIWUYUTIANYUANZHISHANG32",
 		change_bgm = "theme-helena",
 		id = 262,
@@ -5392,11 +5392,11 @@ end)()
 	}
 	pg.base.activity_sp_story[263] = {
 		story_type = 1,
-		name = "別離",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "bg_amahara_4",
+		name = "別離",
 		story = "QIWUYUTIANYUANZHISHANG33",
 		change_bgm = "story-amahara-stage1",
 		id = 263,
@@ -5412,11 +5412,11 @@ end)()
 	}
 	pg.base.activity_sp_story[264] = {
 		story_type = 1,
-		name = "エピローグ",
 		label_key = "",
-		unlock_conditions = "EP6-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-4をクリア",
 		change_background = "star_level_bg_111",
+		name = "エピローグ",
 		story = "QIWUYUTIANYUANZHISHANG34",
 		change_bgm = "story-amahara-stage1",
 		id = 264,
@@ -5432,11 +5432,11 @@ end)()
 	}
 	pg.base.activity_sp_story[265] = {
 		story_type = 1,
-		name = "アマハラの続き",
 		label_key = "",
-		unlock_conditions = "EP6-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-5をクリア",
 		change_background = "star_level_bg_492",
+		name = "アマハラの続き",
 		story = "QIWUYUTIANYUANZHISHANG35",
 		change_bgm = "theme-akagi-inside",
 		id = 265,
@@ -5452,11 +5452,11 @@ end)()
 	}
 	pg.base.activity_sp_story[266] = {
 		story_type = 1,
-		name = "赤に別れを",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "bg_port_chongdong",
+		name = "赤に別れを",
 		story = "QIWUYUTIANYUANZHISHANG36",
 		change_bgm = "theme-starsea-core",
 		id = 266,
@@ -5472,11 +5472,11 @@ end)()
 	}
 	pg.base.activity_sp_story[267] = {
 		story_type = 1,
-		name = "「ヘレナ」の決意",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "star_level_bg_170",
+		name = "「ヘレナ」の決意",
 		story = "QIWUYUTIANYUANZHISHANG37",
 		change_bgm = "story-richang-light",
 		id = 267,
@@ -5492,11 +5492,11 @@ end)()
 	}
 	pg.base.activity_sp_story[268] = {
 		story_type = 1,
-		name = "きっと大丈夫",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "star_level_bg_589",
+		name = "きっと大丈夫",
 		story = "QIWUYUTIANYUANZHISHANG38",
 		change_bgm = "theme-starsea-core",
 		id = 268,
@@ -5512,11 +5512,11 @@ end)()
 	}
 	pg.base.activity_sp_story[269] = {
 		story_type = 1,
-		name = "甘いエサ",
 		label_key = "",
-		unlock_conditions = "EX-4をクリア",
 		change_prefab = "Map_1960002",
+		unlock_conditions = "EX-4をクリア",
 		change_background = "bg_amahara_4",
+		name = "甘いエサ",
 		story = "QIWUYUTIANYUANZHISHANG39",
 		change_bgm = "story-amahara-stage1",
 		id = 269,
@@ -5534,8 +5534,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "",
 		name = "EPS-1 つまりそういうこと",
 		story = "QINGKONGXIADEXIEHOUGUANQIA1",
@@ -5545,11 +5545,11 @@ end)()
 	}
 	pg.base.activity_sp_story[272] = {
 		story_type = 1,
-		name = "EP1-1 ヘスティアの来訪",
 		label_key = "",
-		unlock_conditions = "SPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "SPS-1をクリア",
 		change_background = "",
+		name = "EP1-1 ヘスティアの来訪",
 		story = "QINGKONGXIADEXIEHOUGUANQIA2",
 		change_bgm = "",
 		id = 272,
@@ -5565,11 +5565,11 @@ end)()
 	}
 	pg.base.activity_sp_story[273] = {
 		story_type = 1,
-		name = "EP1-2 神とダンジョン",
 		label_key = "",
-		unlock_conditions = "1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "1-1をクリア",
 		change_background = "",
+		name = "EP1-2 神とダンジョン",
 		story = "QINGKONGXIADEXIEHOUGUANQIA3",
 		change_bgm = "",
 		id = 273,
@@ -5585,11 +5585,11 @@ end)()
 	}
 	pg.base.activity_sp_story[274] = {
 		story_type = 1,
-		name = "EP1-3 合流",
 		label_key = "",
-		unlock_conditions = "1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "1-2をクリア",
 		change_background = "",
+		name = "EP1-3 合流",
 		story = "QINGKONGXIADEXIEHOUGUANQIA4",
 		change_bgm = "",
 		id = 274,
@@ -5605,11 +5605,11 @@ end)()
 	}
 	pg.base.activity_sp_story[275] = {
 		story_type = 1,
-		name = "EP2-1 リューの物語",
 		label_key = "",
-		unlock_conditions = "1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "1-3をクリア",
 		change_background = "",
+		name = "EP2-1 リューの物語",
 		story = "QINGKONGXIADEXIEHOUGUANQIA5",
 		change_bgm = "",
 		id = 275,
@@ -5625,11 +5625,11 @@ end)()
 	}
 	pg.base.activity_sp_story[276] = {
 		story_type = 1,
-		name = "EP2-2 神と冒険者",
 		label_key = "",
-		unlock_conditions = "2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "2-1をクリア",
 		change_background = "",
+		name = "EP2-2 神と冒険者",
 		story = "QINGKONGXIADEXIEHOUGUANQIA6",
 		change_bgm = "",
 		id = 276,
@@ -5645,11 +5645,11 @@ end)()
 	}
 	pg.base.activity_sp_story[277] = {
 		story_type = 1,
-		name = "EP2-3 補給問題",
 		label_key = "",
-		unlock_conditions = "2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "2-2をクリア",
 		change_background = "",
+		name = "EP2-3 補給問題",
 		story = "QINGKONGXIADEXIEHOUGUANQIA7",
 		change_bgm = "",
 		id = 277,
@@ -5665,11 +5665,11 @@ end)()
 	}
 	pg.base.activity_sp_story[278] = {
 		story_type = 1,
-		name = "EP3-1 料理",
 		label_key = "",
-		unlock_conditions = "2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "2-3をクリア",
 		change_background = "",
+		name = "EP3-1 料理",
 		story = "QINGKONGXIADEXIEHOUGUANQIA8",
 		change_bgm = "",
 		id = 278,
@@ -5686,11 +5686,11 @@ end)()
 	}
 	pg.base.activity_sp_story[279] = {
 		story_type = 1,
-		name = "EP3-2 冒険者の魔法",
 		label_key = "",
-		unlock_conditions = "3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "3-1をクリア",
 		change_background = "",
+		name = "EP3-2 冒険者の魔法",
 		story = "QINGKONGXIADEXIEHOUGUANQIA9",
 		change_bgm = "",
 		id = 279,
@@ -5706,11 +5706,11 @@ end)()
 	}
 	pg.base.activity_sp_story[280] = {
 		story_type = 1,
-		name = "EP3-3 戦利品",
 		label_key = "",
-		unlock_conditions = "3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "3-2をクリア",
 		change_background = "",
+		name = "EP3-3 戦利品",
 		story = "QINGKONGXIADEXIEHOUGUANQIA10",
 		change_bgm = "",
 		id = 280,
@@ -5726,11 +5726,11 @@ end)()
 	}
 	pg.base.activity_sp_story[281] = {
 		story_type = 1,
-		name = "EP4-1 艤装",
 		label_key = "",
-		unlock_conditions = "3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "3-3をクリア",
 		change_background = "",
+		name = "EP4-1 艤装",
 		story = "QINGKONGXIADEXIEHOUGUANQIA11",
 		change_bgm = "",
 		id = 281,
@@ -5746,11 +5746,11 @@ end)()
 	}
 	pg.base.activity_sp_story[282] = {
 		story_type = 1,
-		name = "EP4-2 自由に駆け巡る",
 		label_key = "",
-		unlock_conditions = "4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "4-1をクリア",
 		change_background = "",
+		name = "EP4-2 自由に駆け巡る",
 		story = "QINGKONGXIADEXIEHOUGUANQIA12",
 		change_bgm = "",
 		id = 282,
@@ -5766,11 +5766,11 @@ end)()
 	}
 	pg.base.activity_sp_story[283] = {
 		story_type = 2,
-		name = "EP4-3 初めての実戦",
 		label_key = "",
-		unlock_conditions = "4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "4-2をクリア",
 		change_background = "",
+		name = "EP4-3 初めての実戦",
 		story = "1967001",
 		change_bgm = "",
 		id = 283,
@@ -5786,11 +5786,11 @@ end)()
 	}
 	pg.base.activity_sp_story[284] = {
 		story_type = 1,
-		name = "EP4-4 熟練な冒険者",
 		label_key = "",
-		unlock_conditions = "4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "4-3をクリア",
 		change_background = "",
+		name = "EP4-4 熟練な冒険者",
 		story = "QINGKONGXIADEXIEHOUGUANQIA14",
 		change_bgm = "",
 		id = 284,
@@ -5806,11 +5806,11 @@ end)()
 	}
 	pg.base.activity_sp_story[285] = {
 		story_type = 1,
-		name = "EP4-5 母港へようこそ",
 		label_key = "",
-		unlock_conditions = "4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "4-4をクリア",
 		change_background = "",
+		name = "EP4-5 母港へようこそ",
 		story = "QINGKONGXIADEXIEHOUGUANQIA15",
 		change_bgm = "",
 		id = 285,
@@ -5828,8 +5828,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_163",
 		name = "EPS-1 宝物",
 		story = "JUFENGYUZIYOUQUNDAO1",
@@ -5839,11 +5839,11 @@ end)()
 	}
 	pg.base.activity_sp_story[292] = {
 		story_type = 1,
-		name = "EP1-1 招待状",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "star_level_bg_163",
+		name = "EP1-1 招待状",
 		story = "JUFENGYUZIYOUQUNDAO2",
 		change_bgm = "theme-SeaAndSun-soft",
 		id = 292,
@@ -5859,11 +5859,11 @@ end)()
 	}
 	pg.base.activity_sp_story[293] = {
 		story_type = 1,
-		name = "EP1-2 木製コンパス",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "star_level_bg_194",
+		name = "EP1-2 木製コンパス",
 		story = "JUFENGYUZIYOUQUNDAO3",
 		change_bgm = "danmachi-az-story",
 		id = 293,
@@ -5879,11 +5879,11 @@ end)()
 	}
 	pg.base.activity_sp_story[294] = {
 		story_type = 1,
-		name = "EP1-3 灰岩の島",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP1-3 灰岩の島",
 		story = "JUFENGYUZIYOUQUNDAO4",
 		change_bgm = "story-tempest-marching",
 		id = 294,
@@ -5899,11 +5899,11 @@ end)()
 	}
 	pg.base.activity_sp_story[295] = {
 		story_type = 1,
-		name = "EP2-1 テンペスタの夢Ⅰ",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP2-1 テンペスタの夢Ⅰ",
 		story = "JUFENGYUZIYOUQUNDAO5",
 		change_bgm = "story-tempest-marching",
 		id = 295,
@@ -5919,11 +5919,11 @@ end)()
 	}
 	pg.base.activity_sp_story[296] = {
 		story_type = 1,
-		name = "EP2-2 星空のヴェール",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "bg_jufengv3_cg1",
+		name = "EP2-2 星空のヴェール",
 		story = "JUFENGYUZIYOUQUNDAO6",
 		change_bgm = "theme-tempest-light",
 		id = 296,
@@ -5939,11 +5939,11 @@ end)()
 	}
 	pg.base.activity_sp_story[297] = {
 		story_type = 1,
-		name = "EP2-3 群島に到着",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_525",
+		name = "EP2-3 群島に到着",
 		story = "JUFENGYUZIYOUQUNDAO7",
 		change_bgm = "theme-tempest-light",
 		id = 297,
@@ -5959,11 +5959,11 @@ end)()
 	}
 	pg.base.activity_sp_story[298] = {
 		story_type = 1,
-		name = "EP2-4 宝探しの準備",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP2-4 宝探しの準備",
 		story = "JUFENGYUZIYOUQUNDAO8",
 		change_bgm = "theme-tempest-up",
 		id = 298,
@@ -5979,11 +5979,11 @@ end)()
 	}
 	pg.base.activity_sp_story[299] = {
 		story_type = 1,
-		name = "EP3-1 魔群の海のハンター",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "star_level_bg_194",
+		name = "EP3-1 魔群の海のハンター",
 		story = "JUFENGYUZIYOUQUNDAO9",
 		change_bgm = "theme-tempest-light",
 		id = 299,
@@ -5999,11 +5999,11 @@ end)()
 	}
 	pg.base.activity_sp_story[300] = {
 		story_type = 1,
-		name = "EP3-2 全部掻っ攫って！",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "star_level_bg_162",
+		name = "EP3-2 全部掻っ攫って！",
 		story = "JUFENGYUZIYOUQUNDAO10",
 		change_bgm = "theme-tempest-light",
 		id = 300,
@@ -6019,11 +6019,11 @@ end)()
 	}
 	pg.base.activity_sp_story[301] = {
 		story_type = 1,
-		name = "EP3-3 昔馴染みの来訪",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_jufengv3_1",
+		name = "EP3-3 昔馴染みの来訪",
 		story = "JUFENGYUZIYOUQUNDAO11",
 		change_bgm = "theme-tempest-light",
 		id = 301,
@@ -6040,11 +6040,11 @@ end)()
 	}
 	pg.base.activity_sp_story[302] = {
 		story_type = 1,
-		name = "EP4-1 大灯台の調査",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP4-1 大灯台の調査",
 		story = "JUFENGYUZIYOUQUNDAO12",
 		change_bgm = "story-temepest-1",
 		id = 302,
@@ -6060,11 +6060,11 @@ end)()
 	}
 	pg.base.activity_sp_story[303] = {
 		story_type = 1,
-		name = "EP4-2 招かれざる客",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP4-2 招かれざる客",
 		story = "JUFENGYUZIYOUQUNDAO13",
 		change_bgm = "theme-tempest",
 		id = 303,
@@ -6080,11 +6080,11 @@ end)()
 	}
 	pg.base.activity_sp_story[304] = {
 		story_type = 1,
-		name = "EP4-3 サン・マルチーニョの心配",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP4-3 サン・マルチーニョの心配",
 		story = "JUFENGYUZIYOUQUNDAO14",
 		change_bgm = "theme-ganjisawai",
 		id = 304,
@@ -6100,11 +6100,11 @@ end)()
 	}
 	pg.base.activity_sp_story[305] = {
 		story_type = 1,
-		name = "EP5-1 招かれざる客Ⅱ",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP5-1 招かれざる客Ⅱ",
 		story = "JUFENGYUZIYOUQUNDAO15",
 		change_bgm = "story-tempest-marching",
 		id = 305,
@@ -6120,11 +6120,11 @@ end)()
 	}
 	pg.base.activity_sp_story[306] = {
 		story_type = 1,
-		name = "EP5-2 早朝の残骸",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_jufengv3_cg2",
+		name = "EP5-2 早朝の残骸",
 		story = "JUFENGYUZIYOUQUNDAO16",
 		change_bgm = "battle-nightmare-theme",
 		id = 306,
@@ -6140,11 +6140,11 @@ end)()
 	}
 	pg.base.activity_sp_story[307] = {
 		story_type = 2,
-		name = "EP5-3 臨機応変",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "star_level_bg_524",
+		name = "EP5-3 臨機応変",
 		story = "1978001",
 		change_bgm = "theme-ganjisawai",
 		id = 307,
@@ -6160,11 +6160,11 @@ end)()
 	}
 	pg.base.activity_sp_story[308] = {
 		story_type = 1,
-		name = "EP6-1 疑惑",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "bg_jufengv3_1",
+		name = "EP6-1 疑惑",
 		story = "JUFENGYUZIYOUQUNDAO18",
 		change_bgm = "theme-tempest-light",
 		id = 308,
@@ -6180,11 +6180,11 @@ end)()
 	}
 	pg.base.activity_sp_story[309] = {
 		story_type = 1,
-		name = "EP6-2 遺跡殿堂の調査",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP6-2 遺跡殿堂の調査",
 		story = "JUFENGYUZIYOUQUNDAO19",
 		change_bgm = "story-tempest-marching",
 		id = 309,
@@ -6200,11 +6200,11 @@ end)()
 	}
 	pg.base.activity_sp_story[310] = {
 		story_type = 1,
-		name = "EPS-2 テンペスタの夢Ⅱ",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "star_level_bg_106",
+		name = "EPS-2 テンペスタの夢Ⅱ",
 		story = "JUFENGYUZIYOUQUNDAO20",
 		change_bgm = "theme-SeaAndSun-soft",
 		id = 310,
@@ -6220,11 +6220,11 @@ end)()
 	}
 	pg.base.activity_sp_story[311] = {
 		story_type = 1,
-		name = "EPS-3 再開",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "bg_jufengv3_1",
+		name = "EPS-3 再開",
 		story = "JUFENGYUZIYOUQUNDAO21",
 		change_bgm = "theme-tempest-light",
 		id = 311,
@@ -6240,11 +6240,11 @@ end)()
 	}
 	pg.base.activity_sp_story[312] = {
 		story_type = 1,
-		name = "EP7-1 金属の岩窟調査",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP7-1 金属の岩窟調査",
 		story = "JUFENGYUZIYOUQUNDAO22",
 		change_bgm = "story-tempest-marching",
 		id = 312,
@@ -6260,11 +6260,11 @@ end)()
 	}
 	pg.base.activity_sp_story[313] = {
 		story_type = 1,
-		name = "EP7-2 テンペスタの夢Ⅲ",
 		label_key = "",
-		unlock_conditions = "EP7-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-1をクリア",
 		change_background = "bg_jufengv3_cg3",
+		name = "EP7-2 テンペスタの夢Ⅲ",
 		story = "JUFENGYUZIYOUQUNDAO23",
 		change_bgm = "theme-ganjisawai",
 		id = 313,
@@ -6280,11 +6280,11 @@ end)()
 	}
 	pg.base.activity_sp_story[314] = {
 		story_type = 1,
-		name = "EP7-3 大灯台の調査Ⅱ",
 		label_key = "",
-		unlock_conditions = "EP7-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-2をクリア",
 		change_background = "bg_jufengv3_2",
+		name = "EP7-3 大灯台の調査Ⅱ",
 		story = "JUFENGYUZIYOUQUNDAO24",
 		change_bgm = "story-temepest-2",
 		id = 314,
@@ -6300,11 +6300,11 @@ end)()
 	}
 	pg.base.activity_sp_story[315] = {
 		story_type = 2,
-		name = "EP7-4 勝利を掴む一撃",
 		label_key = "",
-		unlock_conditions = "EP7-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-3をクリア",
 		change_background = "star_level_bg_539",
+		name = "EP7-4 勝利を掴む一撃",
 		story = "1978002",
 		change_bgm = "story-tempest-freedom",
 		id = 315,
@@ -6320,11 +6320,11 @@ end)()
 	}
 	pg.base.activity_sp_story[316] = {
 		story_type = 1,
-		name = "EP7-5 フリーダムポリス",
 		label_key = "",
-		unlock_conditions = "EP7-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-4をクリア",
 		change_background = "star_level_bg_524",
+		name = "EP7-5 フリーダムポリス",
 		story = "JUFENGYUZIYOUQUNDAO26",
 		change_bgm = "theme-ganjisawai",
 		id = 316,
@@ -6340,11 +6340,11 @@ end)()
 	}
 	pg.base.activity_sp_story[317] = {
 		story_type = 1,
-		name = "EX-1 司祭と女神の使令II",
 		label_key = "",
-		unlock_conditions = "EP7-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-5をクリア",
 		change_background = "star_level_bg_163",
+		name = "EX-1 司祭と女神の使令II",
 		story = "JUFENGYUZIYOUQUNDAO27",
 		change_bgm = "theme-tempest-up",
 		id = 317,
@@ -6360,11 +6360,11 @@ end)()
 	}
 	pg.base.activity_sp_story[318] = {
 		story_type = 1,
-		name = "EX-2 未定事項",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "bg_story_task_3",
+		name = "EX-2 未定事項",
 		story = "JUFENGYUZIYOUQUNDAO28",
 		change_bgm = "battle-eagleunion",
 		id = 318,
@@ -6380,11 +6380,11 @@ end)()
 	}
 	pg.base.activity_sp_story[319] = {
 		story_type = 1,
-		name = "EX-3 世界の境界",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "Map_1970001",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "bg_jufengv3_1",
+		name = "EX-3 世界の境界",
 		story = "JUFENGYUZIYOUQUNDAO29",
 		change_bgm = "theme-tempest-light",
 		id = 319,
@@ -6402,8 +6402,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_493",
 		name = "EPS-1 VOICE#1",
 		story = "YIHAILIUSHENG1",
@@ -6413,11 +6413,11 @@ end)()
 	}
 	pg.base.activity_sp_story[322] = {
 		story_type = 1,
-		name = "EP1-1 VOICE#2",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP1-1 VOICE#2",
 		story = "YIHAILIUSHENG2",
 		change_bgm = "bgm-waterwave",
 		id = 322,
@@ -6441,11 +6441,11 @@ end)()
 	}
 	pg.base.activity_sp_story[323] = {
 		story_type = 1,
-		name = "EP1-2 VOICE#3",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP1-2 VOICE#3",
 		story = "YIHAILIUSHENG3",
 		change_bgm = "bgm-waterwave",
 		id = 323,
@@ -6469,11 +6469,11 @@ end)()
 	}
 	pg.base.activity_sp_story[324] = {
 		story_type = 1,
-		name = "EP1-3 VOICE#4",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP1-3 VOICE#4",
 		story = "YIHAILIUSHENG4",
 		change_bgm = "bgm-waterwave",
 		id = 324,
@@ -6497,11 +6497,11 @@ end)()
 	}
 	pg.base.activity_sp_story[325] = {
 		story_type = 1,
-		name = "EP1-4 VOICE#5",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP1-4 VOICE#5",
 		story = "YIHAILIUSHENG5",
 		change_bgm = "bgm-waterwave",
 		id = 325,
@@ -6527,11 +6527,11 @@ end)()
 ;(function()
 	pg.base.activity_sp_story[326] = {
 		story_type = 1,
-		name = "EPS-2 VOICE#6",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "star_level_bg_493",
+		name = "EPS-2 VOICE#6",
 		story = "YIHAILIUSHENG6",
 		change_bgm = "bgm-waterwave",
 		id = 326,
@@ -6555,11 +6555,11 @@ end)()
 	}
 	pg.base.activity_sp_story[327] = {
 		story_type = 1,
-		name = "EP2-1 VOICE#7",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP2-1 VOICE#7",
 		story = "YIHAILIUSHENG7",
 		change_bgm = "bgm-waterwave",
 		id = 327,
@@ -6583,11 +6583,11 @@ end)()
 	}
 	pg.base.activity_sp_story[328] = {
 		story_type = 1,
-		name = "EP3-1 VOICE#8",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP3-1 VOICE#8",
 		story = "YIHAILIUSHENG8",
 		change_bgm = "bgm-waterwave",
 		id = 328,
@@ -6611,11 +6611,11 @@ end)()
 	}
 	pg.base.activity_sp_story[329] = {
 		story_type = 1,
-		name = "EP2-2 VOICE#9",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP2-2 VOICE#9",
 		story = "YIHAILIUSHENG9",
 		change_bgm = "bgm-waterwave",
 		id = 329,
@@ -6639,11 +6639,11 @@ end)()
 	}
 	pg.base.activity_sp_story[330] = {
 		story_type = 1,
-		name = "EP3-2 VOICE#10",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP3-2 VOICE#10",
 		story = "YIHAILIUSHENG10",
 		change_bgm = "bgm-waterwave",
 		id = 330,
@@ -6667,11 +6667,11 @@ end)()
 	}
 	pg.base.activity_sp_story[331] = {
 		story_type = 1,
-		name = "EP2-3 VOICE#11",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP2-3 VOICE#11",
 		story = "YIHAILIUSHENG11",
 		change_bgm = "bgm-waterwave",
 		id = 331,
@@ -6695,11 +6695,11 @@ end)()
 	}
 	pg.base.activity_sp_story[332] = {
 		story_type = 1,
-		name = "EP3-3 VOICE#12",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP3-3 VOICE#12",
 		story = "YIHAILIUSHENG12",
 		change_bgm = "bgm-waterwave",
 		id = 332,
@@ -6723,11 +6723,11 @@ end)()
 	}
 	pg.base.activity_sp_story[333] = {
 		story_type = 1,
-		name = "EP2-4 VOICE#13",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP2-4 VOICE#13",
 		story = "YIHAILIUSHENG13",
 		change_bgm = "bgm-waterwave",
 		id = 333,
@@ -6751,11 +6751,11 @@ end)()
 	}
 	pg.base.activity_sp_story[334] = {
 		story_type = 1,
-		name = "EP3-4 VOICE#14",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP3-4 VOICE#14",
 		story = "YIHAILIUSHENG14",
 		change_bgm = "bgm-waterwave",
 		id = 334,
@@ -6779,11 +6779,11 @@ end)()
 	}
 	pg.base.activity_sp_story[335] = {
 		story_type = 1,
-		name = "EP2-5 VOICE#15",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP2-5 VOICE#15",
 		story = "YIHAILIUSHENG15",
 		change_bgm = "bgm-waterwave",
 		id = 335,
@@ -6807,11 +6807,11 @@ end)()
 	}
 	pg.base.activity_sp_story[336] = {
 		story_type = 1,
-		name = "EP3-5 VOICE#16",
 		label_key = "",
-		unlock_conditions = "EP2-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-5をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP3-5 VOICE#16",
 		story = "YIHAILIUSHENG16",
 		change_bgm = "bgm-waterwave",
 		id = 336,
@@ -6835,11 +6835,11 @@ end)()
 	}
 	pg.base.activity_sp_story[337] = {
 		story_type = 1,
-		name = "EPS-3 VOICE#17",
 		label_key = "",
-		unlock_conditions = "EP3-5をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP3-5をクリア",
 		change_background = "star_level_bg_493",
+		name = "EPS-3 VOICE#17",
 		story = "YIHAILIUSHENG17",
 		change_bgm = "bgm-waterwave",
 		id = 337,
@@ -6864,11 +6864,11 @@ end)()
 	}
 	pg.base.activity_sp_story[338] = {
 		story_type = 1,
-		name = "EPS-4 VOICE#18",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "star_level_bg_493",
+		name = "EPS-4 VOICE#18",
 		story = "YIHAILIUSHENG18",
 		change_bgm = "bgm-waterwave",
 		id = 338,
@@ -6892,11 +6892,11 @@ end)()
 	}
 	pg.base.activity_sp_story[339] = {
 		story_type = 1,
-		name = "EPS-5 VOICE#19",
 		label_key = "",
-		unlock_conditions = "EPS-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-4をクリア",
 		change_background = "star_level_bg_493",
+		name = "EPS-5 VOICE#19",
 		story = "YIHAILIUSHENG19",
 		change_bgm = "bgm-waterwave",
 		id = 339,
@@ -6922,8 +6922,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "bg_tianqiong_cg0",
 		name = "EP1-1 美しさが色褪せて",
 		story = "XIANGCHEYUTIANQIONGZHIYIN1",
@@ -6933,11 +6933,11 @@ end)()
 	}
 	pg.base.activity_sp_story[342] = {
 		story_type = 1,
-		name = "EP1-2 急変",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "bg_port_NY_future",
+		name = "EP1-2 急変",
 		story = "XIANGCHEYUTIANQIONGZHIYIN2",
 		change_bgm = "story-dailyfuture-soft",
 		id = 342,
@@ -6953,11 +6953,11 @@ end)()
 	}
 	pg.base.activity_sp_story[343] = {
 		story_type = 1,
-		name = "EP2-1 旧き都市、旧き夢",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_538",
+		name = "EP2-1 旧き都市、旧き夢",
 		story = "XIANGCHEYUTIANQIONGZHIYIN3",
 		change_bgm = "theme-weimu",
 		id = 343,
@@ -6973,11 +6973,11 @@ end)()
 	}
 	pg.base.activity_sp_story[344] = {
 		story_type = 1,
-		name = "EP3-1 打算",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "bg_port_NY_future",
+		name = "EP3-1 打算",
 		story = "XIANGCHEYUTIANQIONGZHIYIN4",
 		change_bgm = "story-dailyfuture-soft",
 		id = 344,
@@ -6993,11 +6993,11 @@ end)()
 	}
 	pg.base.activity_sp_story[345] = {
 		story_type = 1,
-		name = "EP2-2 総失神事件",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP2-2 総失神事件",
 		story = "XIANGCHEYUTIANQIONGZHIYIN5",
 		change_bgm = "theme-weimu",
 		id = 345,
@@ -7013,11 +7013,11 @@ end)()
 	}
 	pg.base.activity_sp_story[346] = {
 		story_type = 1,
-		name = "EP3-2 第7任務艦隊",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_157",
+		name = "EP3-2 第7任務艦隊",
 		story = "XIANGCHEYUTIANQIONGZHIYIN6",
 		change_bgm = "story-dailyfuture-soft",
 		id = 346,
@@ -7033,11 +7033,11 @@ end)()
 	}
 	pg.base.activity_sp_story[347] = {
 		story_type = 1,
-		name = "EP2-3 懐かしい味",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_tianqiong_1",
+		name = "EP2-3 懐かしい味",
 		story = "XIANGCHEYUTIANQIONGZHIYIN7",
 		change_bgm = "theme-weimu",
 		id = 347,
@@ -7053,11 +7053,11 @@ end)()
 	}
 	pg.base.activity_sp_story[348] = {
 		story_type = 1,
-		name = "EP3-3 余燼を率いる者",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_146",
+		name = "EP3-3 余燼を率いる者",
 		story = "XIANGCHEYUTIANQIONGZHIYIN8",
 		change_bgm = "story-date-light",
 		id = 348,
@@ -7073,11 +7073,11 @@ end)()
 	}
 	pg.base.activity_sp_story[349] = {
 		story_type = 1,
-		name = "EP2-4 少しずつ",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "bg_tianqiong_2",
+		name = "EP2-4 少しずつ",
 		story = "XIANGCHEYUTIANQIONGZHIYIN9",
 		change_bgm = "story-weimu-link",
 		id = 349,
@@ -7093,11 +7093,11 @@ end)()
 	}
 	pg.base.activity_sp_story[350] = {
 		story_type = 1,
-		name = "EP3-4 仲裁機構の実験場",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "bg_zhedie_2",
+		name = "EP3-4 仲裁機構の実験場",
 		story = "XIANGCHEYUTIANQIONGZHIYIN10",
 		change_bgm = "story-dailyfuture-soft",
 		id = 350,
@@ -7113,11 +7113,11 @@ end)()
 	}
 	pg.base.activity_sp_story[351] = {
 		story_type = 1,
-		name = "EP2-5 TORCH",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "star_level_bg_596",
+		name = "EP2-5 TORCH",
 		story = "XIANGCHEYUTIANQIONGZHIYIN11",
 		change_bgm = "battle-boss-ucnf",
 		id = 351,
@@ -7133,11 +7133,11 @@ end)()
 	}
 	pg.base.activity_sp_story[352] = {
 		story_type = 2,
-		name = "EP3-5 異常区域調査",
 		label_key = "",
-		unlock_conditions = "EP2-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-5をクリア",
 		change_background = "bg_tianqiong_3",
+		name = "EP3-5 異常区域調査",
 		story = "1996001",
 		change_bgm = "main-arbitrationsystem-theme",
 		id = 352,
@@ -7153,11 +7153,11 @@ end)()
 	}
 	pg.base.activity_sp_story[353] = {
 		story_type = 1,
-		name = "EPS-1 越境実験NO3",
 		label_key = "",
-		unlock_conditions = "EP3-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-5をクリア",
 		change_background = "bg_tianqiong_4",
+		name = "EPS-1 越境実験NO3",
 		story = "XIANGCHEYUTIANQIONGZHIYIN13",
 		change_bgm = "story-date-light",
 		id = 353,
@@ -7174,11 +7174,11 @@ end)()
 	}
 	pg.base.activity_sp_story[354] = {
 		story_type = 1,
-		name = "EP4-1 旅路",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "bg_logo_oxs",
+		name = "EP4-1 旅路",
 		story = "XIANGCHEYUTIANQIONGZHIYIN14",
 		change_bgm = "story-dailyfuture-upspeed",
 		id = 354,
@@ -7194,11 +7194,11 @@ end)()
 	}
 	pg.base.activity_sp_story[355] = {
 		story_type = 1,
-		name = "EP4-2 コレット",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_aostelab_2",
+		name = "EP4-2 コレット",
 		story = "XIANGCHEYUTIANQIONGZHIYIN15",
 		change_bgm = "story-dailyfuture-upspeed",
 		id = 355,
@@ -7214,11 +7214,11 @@ end)()
 	}
 	pg.base.activity_sp_story[356] = {
 		story_type = 1,
-		name = "EP4-3 オースタとユトピア",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "star_level_bg_490",
+		name = "EP4-3 オースタとユトピア",
 		story = "XIANGCHEYUTIANQIONGZHIYIN16",
 		change_bgm = "story-dailyfuture-upspeed",
 		id = 356,
@@ -7234,11 +7234,11 @@ end)()
 	}
 	pg.base.activity_sp_story[357] = {
 		story_type = 1,
-		name = "EP4-4 リョウコ・アマハラ",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_570",
+		name = "EP4-4 リョウコ・アマハラ",
 		story = "XIANGCHEYUTIANQIONGZHIYIN17",
 		change_bgm = "story-date-light",
 		id = 357,
@@ -7254,11 +7254,11 @@ end)()
 	}
 	pg.base.activity_sp_story[358] = {
 		story_type = 1,
-		name = "EP4-5 アンジュ",
 		label_key = "",
-		unlock_conditions = "EP4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-4をクリア",
 		change_background = "star_level_bg_544",
+		name = "EP4-5 アンジュ",
 		story = "XIANGCHEYUTIANQIONGZHIYIN18",
 		change_bgm = "story-weimu-link",
 		id = 358,
@@ -7274,11 +7274,11 @@ end)()
 	}
 	pg.base.activity_sp_story[359] = {
 		story_type = 1,
-		name = "EP4-6 ソフィア",
 		label_key = "",
-		unlock_conditions = "EP4-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-5をクリア",
 		change_background = "star_level_bg_580",
+		name = "EP4-6 ソフィア",
 		story = "XIANGCHEYUTIANQIONGZHIYIN19",
 		change_bgm = "story-weimu-link",
 		id = 359,
@@ -7294,11 +7294,11 @@ end)()
 	}
 	pg.base.activity_sp_story[360] = {
 		story_type = 1,
-		name = "EP4-7 決意",
 		label_key = "",
-		unlock_conditions = "EP4-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-6をクリア",
 		change_background = "bg_cccpv2_7",
+		name = "EP4-7 決意",
 		story = "XIANGCHEYUTIANQIONGZHIYIN20",
 		change_bgm = "theme-uc",
 		id = 360,
@@ -7314,11 +7314,11 @@ end)()
 	}
 	pg.base.activity_sp_story[361] = {
 		story_type = 1,
-		name = "EP4-8 理事会会議",
 		label_key = "",
-		unlock_conditions = "EP4-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-7をクリア",
 		change_background = "bg_tianqiong_4",
+		name = "EP4-8 理事会会議",
 		story = "XIANGCHEYUTIANQIONGZHIYIN21",
 		change_bgm = "story-memory-grief",
 		id = 361,
@@ -7334,11 +7334,11 @@ end)()
 	}
 	pg.base.activity_sp_story[362] = {
 		story_type = 1,
-		name = "EP4-9 極光のかなたへ",
 		label_key = "",
-		unlock_conditions = "EP4-8をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-8をクリア",
 		change_background = "star_level_bg_493",
+		name = "EP4-9 極光のかなたへ",
 		story = "XIANGCHEYUTIANQIONGZHIYIN22",
 		change_bgm = "theme-helena",
 		id = 362,
@@ -7354,11 +7354,11 @@ end)()
 	}
 	pg.base.activity_sp_story[363] = {
 		story_type = 1,
-		name = "EPS-2 選択",
 		label_key = "",
-		unlock_conditions = "EP4-9をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-9をクリア",
 		change_background = "bg_port_NY_future",
+		name = "EPS-2 選択",
 		story = "XIANGCHEYUTIANQIONGZHIYIN23",
 		change_bgm = "theme-helena",
 		id = 363,
@@ -7374,11 +7374,11 @@ end)()
 	}
 	pg.base.activity_sp_story[364] = {
 		story_type = 3,
-		name = "EPS-2-A 選択-完璧な未来",
 		label_key = "",
-		unlock_conditions = "？",
 		change_prefab = "",
+		unlock_conditions = "？",
 		change_background = "star_level_bg_493",
+		name = "EPS-2-A 選択-完璧な未来",
 		story = "XIANGCHEYUTIANQIONGZHIYIN23-1",
 		change_bgm = "story-weimu-link",
 		id = 364,
@@ -7395,11 +7395,11 @@ end)()
 	}
 	pg.base.activity_sp_story[365] = {
 		story_type = 3,
-		name = "EPS-2-B 選択-目覚め",
 		label_key = "",
-		unlock_conditions = "？",
 		change_prefab = "",
+		unlock_conditions = "？",
 		change_background = "bg_starsea_core_3",
+		name = "EPS-2-B 選択-目覚め",
 		story = "XIANGCHEYUTIANQIONGZHIYIN23-2",
 		change_bgm = "theme-weimu",
 		id = 365,
@@ -7416,11 +7416,11 @@ end)()
 	}
 	pg.base.activity_sp_story[366] = {
 		story_type = 1,
-		name = "EP5-1 全てが元通り？",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "map_1990001",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "bg_tianqiong_1",
+		name = "EP5-1 全てが元通り？",
 		story = "XIANGCHEYUTIANQIONGZHIYIN24",
 		change_bgm = "theme-weimu",
 		id = 366,
@@ -7438,8 +7438,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_596",
 		name = "EP5-2 実験場θ",
 		story = "XIANGCHEYUTIANQIONGZHIYIN25",
@@ -7449,11 +7449,11 @@ end)()
 	}
 	pg.base.activity_sp_story[372] = {
 		story_type = 1,
-		name = "EP6-1 仲間集う",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP6-1 仲間集う",
 		story = "XIANGCHEYUTIANQIONGZHIYIN26",
 		change_bgm = "battle-ucnf",
 		id = 372,
@@ -7477,11 +7477,11 @@ end)()
 	}
 	pg.base.activity_sp_story[373] = {
 		story_type = 1,
-		name = "EP6-2 火急の救援",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP6-2 火急の救援",
 		story = "XIANGCHEYUTIANQIONGZHIYIN27",
 		change_bgm = "theme-uc",
 		id = 373,
@@ -7505,11 +7505,11 @@ end)()
 	}
 	pg.base.activity_sp_story[374] = {
 		story_type = 1,
-		name = "EP6-3 各々の力",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "bg_tianqiong_cg5",
+		name = "EP6-3 各々の力",
 		story = "XIANGCHEYUTIANQIONGZHIYIN28",
 		change_bgm = "theme-marcopolo",
 		id = 374,
@@ -7533,11 +7533,11 @@ end)()
 	}
 	pg.base.activity_sp_story[375] = {
 		story_type = 1,
-		name = "EP6-4 謎の来援",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "bg_tianqiong_5",
+		name = "EP6-4 謎の来援",
 		story = "XIANGCHEYUTIANQIONGZHIYIN29",
 		change_bgm = "story-antix-past",
 		id = 375,
@@ -7561,11 +7561,11 @@ end)()
 	}
 	pg.base.activity_sp_story[376] = {
 		story_type = 1,
-		name = "EP6-5 リセットプロトコル",
 		label_key = "",
-		unlock_conditions = "EP6-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-4をクリア",
 		change_background = "bg_tianqiong_cg7",
+		name = "EP6-5 リセットプロトコル",
 		story = "XIANGCHEYUTIANQIONGZHIYIN30",
 		change_bgm = "story-commander-up",
 		id = 376,
@@ -7589,11 +7589,11 @@ end)()
 	}
 	pg.base.activity_sp_story[377] = {
 		story_type = 1,
-		name = "EP7-1 作戦開始",
 		label_key = "",
-		unlock_conditions = "EP6-5をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP6-5をクリア",
 		change_background = "bg_tianqiong_cg8",
+		name = "EP7-1 作戦開始",
 		story = "XIANGCHEYUTIANQIONGZHIYIN31",
 		change_bgm = "theme-starbeast",
 		id = 377,
@@ -7618,11 +7618,11 @@ end)()
 	}
 	pg.base.activity_sp_story[378] = {
 		story_type = 2,
-		name = "EP7-2 ヨークタウンたちの戦い",
 		label_key = "",
-		unlock_conditions = "EP7-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-1をクリア",
 		change_background = "star_level_bg_596",
+		name = "EP7-2 ヨークタウンたちの戦い",
 		story = "1996002",
 		change_bgm = "theme-weimu",
 		id = 378,
@@ -7646,11 +7646,11 @@ end)()
 	}
 	pg.base.activity_sp_story[379] = {
 		story_type = 2,
-		name = "EP7-3 余燼の今",
 		label_key = "",
-		unlock_conditions = "EP7-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-2をクリア",
 		change_background = "star_level_bg_596",
+		name = "EP7-3 余燼の今",
 		story = "1996003",
 		change_bgm = "theme-frederick",
 		id = 379,
@@ -7674,11 +7674,11 @@ end)()
 	}
 	pg.base.activity_sp_story[380] = {
 		story_type = 2,
-		name = "EP7-4 特別計画艦",
 		label_key = "",
-		unlock_conditions = "EP7-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-3をクリア",
 		change_background = "star_level_bg_596",
+		name = "EP7-4 特別計画艦",
 		story = "1996004",
 		change_bgm = "theme-brokenworld-sad",
 		id = 380,
@@ -7702,11 +7702,11 @@ end)()
 	}
 	pg.base.activity_sp_story[381] = {
 		story_type = 2,
-		name = "EP7-5 交錯する想い",
 		label_key = "",
-		unlock_conditions = "EP7-4をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP7-4をクリア",
 		change_background = "star_level_bg_596",
+		name = "EP7-5 交錯する想い",
 		story = "1996005",
 		change_bgm = "story-dailyfuture-soft",
 		id = 381,
@@ -7732,11 +7732,11 @@ end)()
 	}
 	pg.base.activity_sp_story[382] = {
 		story_type = 2,
-		name = "EP7-6 あまり重要じゃないこと",
 		label_key = "",
-		unlock_conditions = "EP7-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-5をクリア",
 		change_background = "bg_tianqiong_5",
+		name = "EP7-6 あまり重要じゃないこと",
 		story = "1996006",
 		change_bgm = "battle-thechariotVII",
 		id = 382,
@@ -7760,11 +7760,11 @@ end)()
 	}
 	pg.base.activity_sp_story[383] = {
 		story_type = 2,
-		name = "EP7-7 ヴェールの中の戦い",
 		label_key = "",
-		unlock_conditions = "EP7-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-6をクリア",
 		change_background = "bg_tianqiong_cg11",
+		name = "EP7-7 ヴェールの中の戦い",
 		story = "1996007",
 		change_bgm = "story-weimu-link",
 		id = 383,
@@ -7788,11 +7788,11 @@ end)()
 	}
 	pg.base.activity_sp_story[384] = {
 		story_type = 1,
-		name = "EP8-1 天穹に響く音謡",
 		label_key = "",
-		unlock_conditions = "EP7-7をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP7-7をクリア",
 		change_background = "star_level_bg_594",
+		name = "EP8-1 天穹に響く音謡",
 		story = "XIANGCHEYUTIANQIONGZHIYIN38",
 		change_bgm = "theme-helena",
 		id = 384,
@@ -7817,11 +7817,11 @@ end)()
 	}
 	pg.base.activity_sp_story[385] = {
 		story_type = 1,
-		name = "EP8-2 二回目の別れ",
 		label_key = "",
-		unlock_conditions = "EP8-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-1をクリア",
 		change_background = "bg_tianqiong_1",
+		name = "EP8-2 二回目の別れ",
 		story = "XIANGCHEYUTIANQIONGZHIYIN39",
 		change_bgm = "story-weimu-link",
 		id = 385,
@@ -7845,11 +7845,11 @@ end)()
 	}
 	pg.base.activity_sp_story[386] = {
 		story_type = 1,
-		name = "EP8-3 今、過去、未来",
 		label_key = "",
-		unlock_conditions = "EP8-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-2をクリア",
 		change_background = "bg_tianqiong_cg13",
+		name = "EP8-3 今、過去、未来",
 		story = "XIANGCHEYUTIANQIONGZHIYIN40",
 		change_bgm = "story-weimu-link",
 		id = 386,
@@ -7873,11 +7873,11 @@ end)()
 	}
 	pg.base.activity_sp_story[387] = {
 		story_type = 1,
-		name = "EX-1 逆位置のタワー",
 		label_key = "",
-		unlock_conditions = "EP8-3をクリア",
 		change_prefab = "juqing_heisewuqi",
+		unlock_conditions = "EP8-3をクリア",
 		change_background = "bg_tianqiong_cg17",
+		name = "EX-1 逆位置のタワー",
 		story = "XIANGCHEYUTIANQIONGZHIYIN41",
 		change_bgm = "Battle-newwind",
 		id = 387,
@@ -7901,11 +7901,11 @@ end)()
 	}
 	pg.base.activity_sp_story[388] = {
 		story_type = 1,
-		name = "EX-2 新しい時代",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "star_level_bg_544",
+		name = "EX-2 新しい時代",
 		story = "XIANGCHEYUTIANQIONGZHIYIN42",
 		change_bgm = "battle-deepecho",
 		id = 388,
@@ -7929,11 +7929,11 @@ end)()
 	}
 	pg.base.activity_sp_story[389] = {
 		story_type = 1,
-		name = "EX-3 さざなみ",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "bg_tianqiong_1",
+		name = "EX-3 さざなみ",
 		story = "XIANGCHEYUTIANQIONGZHIYIN43",
 		change_bgm = "theme-weimu",
 		id = 389,
@@ -7959,8 +7959,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "bg_story_task_2",
 		name = "EPS-1 舞い戻ったヴィーナスたち",
 		story = "SHANYAOHAIBINGUANQIA1",
@@ -7970,11 +7970,11 @@ end)()
 	}
 	pg.base.activity_sp_story[391] = {
 		story_type = 1,
-		name = "EPS-2 大会準備",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "star_level_bg_103",
+		name = "EPS-2 大会準備",
 		story = "SHANYAOHAIBINGUANQIA2",
 		change_bgm = "doa_story3",
 		id = 391,
@@ -7990,11 +7990,11 @@ end)()
 	}
 	pg.base.activity_sp_story[392] = {
 		story_type = 1,
-		name = "EPS-3 きっちりかっちり",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "star_level_bg_572",
+		name = "EPS-3 きっちりかっちり",
 		story = "SHANYAOHAIBINGUANQIA3",
 		change_bgm = "doa_story3",
 		id = 392,
@@ -8010,11 +8010,11 @@ end)()
 	}
 	pg.base.activity_sp_story[393] = {
 		story_type = 1,
-		name = "EPS-4 コスプレイヤー？",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "star_level_bg_145",
+		name = "EPS-4 コスプレイヤー？",
 		story = "SHANYAOHAIBINGUANQIA4",
 		change_bgm = "doa_huanzhuang",
 		id = 393,
@@ -8030,11 +8030,11 @@ end)()
 	}
 	pg.base.activity_sp_story[394] = {
 		story_type = 1,
-		name = "EPS-5 魅力を武器に",
 		label_key = "",
-		unlock_conditions = "EPS-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-4をクリア",
 		change_background = "star_level_bg_106",
+		name = "EPS-5 魅力を武器に",
 		story = "SHANYAOHAIBINGUANQIA5",
 		change_bgm = "doa-az-story-1",
 		id = 394,
@@ -8050,11 +8050,11 @@ end)()
 	}
 	pg.base.activity_sp_story[395] = {
 		story_type = 1,
-		name = "EPS-6 取材第一",
 		label_key = "",
-		unlock_conditions = "EPS-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-5をクリア",
 		change_background = "star_level_bg_520",
+		name = "EPS-6 取材第一",
 		story = "SHANYAOHAIBINGUANQIA6",
 		change_bgm = "doa_guanqia",
 		id = 395,
@@ -8070,11 +8070,11 @@ end)()
 	}
 	pg.base.activity_sp_story[396] = {
 		story_type = 1,
-		name = "EPS-7 お宝探し大冒険",
 		label_key = "",
-		unlock_conditions = "EPS-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-6をクリア",
 		change_background = "star_level_bg_171",
+		name = "EPS-7 お宝探し大冒険",
 		story = "SHANYAOHAIBINGUANQIA7",
 		change_bgm = "doa-az-story-1",
 		id = 396,
@@ -8090,11 +8090,11 @@ end)()
 	}
 	pg.base.activity_sp_story[397] = {
 		story_type = 1,
-		name = "EPS-8 ファッショントレンド",
 		label_key = "",
-		unlock_conditions = "EPS-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-7をクリア",
 		change_background = "star_level_bg_502",
+		name = "EPS-8 ファッショントレンド",
 		story = "SHANYAOHAIBINGUANQIA8",
 		change_bgm = "doa_story1",
 		id = 397,
@@ -8110,11 +8110,11 @@ end)()
 	}
 	pg.base.activity_sp_story[398] = {
 		story_type = 1,
-		name = "EPS-9 トレンドコーデ",
 		label_key = "",
-		unlock_conditions = "EPS-8をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-8をクリア",
 		change_background = "star_level_bg_701",
+		name = "EPS-9 トレンドコーデ",
 		story = "SHANYAOHAIBINGUANQIA9",
 		change_bgm = "doa-az-story-1",
 		id = 398,
@@ -8130,11 +8130,11 @@ end)()
 	}
 	pg.base.activity_sp_story[399] = {
 		story_type = 1,
-		name = "EPS-10 温泉について",
 		label_key = "",
-		unlock_conditions = "EPS-9をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-9をクリア",
 		change_background = "star_level_bg_306",
+		name = "EPS-10 温泉について",
 		story = "SHANYAOHAIBINGUANQIA10",
 		change_bgm = "doa-az-story-1",
 		id = 399,
@@ -8150,11 +8150,11 @@ end)()
 	}
 	pg.base.activity_sp_story[400] = {
 		story_type = 1,
-		name = "EPS-11 撮影チームについて",
 		label_key = "",
-		unlock_conditions = "EPS-10をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-10をクリア",
 		change_background = "star_level_bg_528",
+		name = "EPS-11 撮影チームについて",
 		story = "SHANYAOHAIBINGUANQIA11",
 		change_bgm = "doa_guanqia",
 		id = 400,
@@ -8170,11 +8170,11 @@ end)()
 	}
 	pg.base.activity_sp_story[401] = {
 		story_type = 1,
-		name = "EPS-12 中継チームについて",
 		label_key = "",
-		unlock_conditions = "EPS-11をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-11をクリア",
 		change_background = "bg_doav3_1",
+		name = "EPS-12 中継チームについて",
 		story = "SHANYAOHAIBINGUANQIA12",
 		change_bgm = "doa-az-pv-1",
 		id = 401,
@@ -8190,11 +8190,11 @@ end)()
 	}
 	pg.base.activity_sp_story[402] = {
 		story_type = 1,
-		name = "EPS-13 大会開幕！",
 		label_key = "",
-		unlock_conditions = "EPS-12をクリア",
 		change_prefab = "map_2020001",
+		unlock_conditions = "EPS-12をクリア",
 		change_background = "bg_doav3_1",
+		name = "EPS-13 大会開幕！",
 		story = "SHANYAOHAIBINGUANQIA13",
 		change_bgm = "doa-az-story-1",
 		id = 402,
@@ -8212,9 +8212,9 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		name = "EP-1 初めての長期休暇",
 		change_prefab = "",
 		change_background = "star_level_bg_706",
+		name = "EP-1 初めての長期休暇",
 		story = "HUIDIANYUZHAO1",
 		change_bgm = "story-darkplan",
 		id = 411,
@@ -8235,13 +8235,13 @@ end)()
 	}
 	pg.base.activity_sp_story[412] = {
 		story_type = 1,
-		name = "EP-2 灯台下暗し",
 		label_key = "",
-		change_bgm = "storys-commander-up",
 		change_prefab = "",
 		change_background = "star_level_bg_306",
-		id = 412,
+		name = "EP-2 灯台下暗し",
 		story = "HUIDIANYUZHAO2",
+		change_bgm = "storys-commander-up",
+		id = 412,
 		pre_event = {
 			411
 		},
@@ -8267,13 +8267,13 @@ end)()
 	}
 	pg.base.activity_sp_story[413] = {
 		story_type = 1,
-		name = "EP-3 霧の中",
 		label_key = "",
-		change_bgm = "theme-underheaven",
 		change_prefab = "",
 		change_background = "star_level_bg_493",
-		id = 413,
+		name = "EP-3 霧の中",
 		story = "HUIDIANYUZHAO3",
+		change_bgm = "theme-underheaven",
+		id = 413,
 		pre_event = {
 			412
 		},
@@ -8299,13 +8299,13 @@ end)()
 	}
 	pg.base.activity_sp_story[414] = {
 		story_type = 1,
-		name = "EP-4 予兆",
 		label_key = "",
-		change_bgm = "battle-eagleunion",
 		change_prefab = "",
 		change_background = "star_level_bg_306",
-		id = 414,
+		name = "EP-4 予兆",
 		story = "HUIDIANYUZHAO4",
+		change_bgm = "battle-eagleunion",
+		id = 414,
 		pre_event = {
 			413
 		},
@@ -8331,13 +8331,13 @@ end)()
 	}
 	pg.base.activity_sp_story[415] = {
 		story_type = 1,
-		name = "EP-5 雲石",
 		label_key = "",
-		change_bgm = "story-richang-light",
 		change_prefab = "",
 		change_background = "star_level_bg_307",
-		id = 415,
+		name = "EP-5 雲石",
 		story = "HUIDIANYUZHAO5",
+		change_bgm = "story-richang-light",
+		id = 415,
 		pre_event = {
 			414
 		},
@@ -8363,13 +8363,13 @@ end)()
 	}
 	pg.base.activity_sp_story[416] = {
 		story_type = 1,
-		name = "EP-6 準備",
 		label_key = "",
-		change_bgm = "story-shenguang-holy",
 		change_prefab = "",
 		change_background = "star_level_bg_507",
-		id = 416,
+		name = "EP-6 準備",
 		story = "HUIDIANYUZHAO6",
+		change_bgm = "story-shenguang-holy",
+		id = 416,
 		pre_event = {
 			415
 		},
@@ -8395,13 +8395,13 @@ end)()
 	}
 	pg.base.activity_sp_story[417] = {
 		story_type = 1,
-		name = "EP-7 ハーモニー",
 		label_key = "",
-		change_bgm = "battle-pacific",
 		change_prefab = "",
 		change_background = "star_level_bg_450",
-		id = 417,
+		name = "EP-7 ハーモニー",
 		story = "HUIDIANYUZHAO7",
+		change_bgm = "battle-pacific",
+		id = 417,
 		pre_event = {
 			416
 		},
@@ -8429,8 +8429,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_518",
 		name = "EP1-1 審判号",
 		story = "SHENGYINQIANDETONGMENG1",
@@ -8440,11 +8440,11 @@ end)()
 	}
 	pg.base.activity_sp_story[422] = {
 		story_type = 2,
-		name = "EP1-2 自由傭兵",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "bg_aircraft_future",
+		name = "EP1-2 自由傭兵",
 		story = "2036001",
 		change_bgm = "theme-hrr",
 		id = 422,
@@ -8460,11 +8460,11 @@ end)()
 	}
 	pg.base.activity_sp_story[423] = {
 		story_type = 1,
-		name = "EP1-3 傭兵の情報",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_518",
+		name = "EP1-3 傭兵の情報",
 		story = "SHENGYINQIANDETONGMENG3",
 		change_bgm = "story-hrr",
 		id = 423,
@@ -8480,11 +8480,11 @@ end)()
 	}
 	pg.base.activity_sp_story[424] = {
 		story_type = 1,
-		name = "EP2-1 公式接触",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_305",
+		name = "EP2-1 公式接触",
 		story = "SHENGYINQIANDETONGMENG4",
 		change_bgm = "theme-hrr",
 		id = 424,
@@ -8500,11 +8500,11 @@ end)()
 	}
 	pg.base.activity_sp_story[425] = {
 		story_type = 1,
-		name = "EP2-2 選挙公の情報",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "star_level_bg_501",
+		name = "EP2-2 選挙公の情報",
 		story = "SHENGYINQIANDETONGMENG5",
 		change_bgm = "story-ironblood-light",
 		id = 425,
@@ -8520,11 +8520,11 @@ end)()
 	}
 	pg.base.activity_sp_story[426] = {
 		story_type = 1,
-		name = "EP2-3 騎士とパーティー",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "bg_hrr_1",
+		name = "EP2-3 騎士とパーティー",
 		story = "SHENGYINQIANDETONGMENG6",
 		change_bgm = "theme-hrr",
 		id = 426,
@@ -8540,11 +8540,11 @@ end)()
 	}
 	pg.base.activity_sp_story[427] = {
 		story_type = 1,
-		name = "EP3-1 神の水路",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_311",
+		name = "EP3-1 神の水路",
 		story = "SHENGYINQIANDETONGMENG7",
 		change_bgm = "story-hrr",
 		id = 427,
@@ -8560,11 +8560,11 @@ end)()
 	}
 	pg.base.activity_sp_story[428] = {
 		story_type = 1,
-		name = "EP3-2 急報",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "star_level_bg_549",
+		name = "EP3-2 急報",
 		story = "SHENGYINQIANDETONGMENG8",
 		change_bgm = "battle-hrr",
 		id = 428,
@@ -8580,11 +8580,11 @@ end)()
 	}
 	pg.base.activity_sp_story[429] = {
 		story_type = 2,
-		name = "EP3-3 ランス市の防衛戦",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "star_level_bg_558",
+		name = "EP3-3 ランス市の防衛戦",
 		story = "2036002",
 		change_bgm = "story-hrr",
 		id = 429,
@@ -8600,11 +8600,11 @@ end)()
 	}
 	pg.base.activity_sp_story[430] = {
 		story_type = 1,
-		name = "EP3-4 救済の火種",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_305",
+		name = "EP3-4 救済の火種",
 		story = "SHENGYINQIANDETONGMENG10",
 		change_bgm = "battle-hrr",
 		id = 430,
@@ -8620,11 +8620,11 @@ end)()
 	}
 	pg.base.activity_sp_story[431] = {
 		story_type = 1,
-		name = "EP4-1 枢機卿の判断",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "star_level_bg_535",
+		name = "EP4-1 枢機卿の判断",
 		story = "SHENGYINQIANDETONGMENG11",
 		change_bgm = "story-shenguang-holy",
 		id = 431,
@@ -8640,11 +8640,11 @@ end)()
 	}
 	pg.base.activity_sp_story[432] = {
 		story_type = 1,
-		name = "EP4-2 選挙侯認証儀式",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "star_level_bg_307",
+		name = "EP4-2 選挙侯認証儀式",
 		story = "SHENGYINQIANDETONGMENG12",
 		change_bgm = "battle-shenguang-freely",
 		id = 432,
@@ -8660,11 +8660,11 @@ end)()
 	}
 	pg.base.activity_sp_story[433] = {
 		story_type = 1,
-		name = "EP4-3 手分け",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "star_level_bg_499",
+		name = "EP4-3 手分け",
 		story = "SHENGYINQIANDETONGMENG13",
 		change_bgm = "story-thehierophantV",
 		id = 433,
@@ -8680,11 +8680,11 @@ end)()
 	}
 	pg.base.activity_sp_story[434] = {
 		story_type = 1,
-		name = "EP4-4 法聖降臨儀式",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_305",
+		name = "EP4-4 法聖降臨儀式",
 		story = "SHENGYINQIANDETONGMENG14",
 		change_bgm = "theme-hrr",
 		id = 434,
@@ -8700,11 +8700,11 @@ end)()
 	}
 	pg.base.activity_sp_story[435] = {
 		story_type = 1,
-		name = "EP4-5 深潜準備",
 		label_key = "",
-		unlock_conditions = "EP4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-4をクリア",
 		change_background = "star_level_bg_534",
+		name = "EP4-5 深潜準備",
 		story = "SHENGYINQIANDETONGMENG15",
 		change_bgm = "theme-marcopolo",
 		id = 435,
@@ -8720,11 +8720,11 @@ end)()
 	}
 	pg.base.activity_sp_story[436] = {
 		story_type = 1,
-		name = "EP4-6 計画あり",
 		label_key = "",
-		unlock_conditions = "EP4-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-5をクリア",
 		change_background = "star_level_bg_548",
+		name = "EP4-6 計画あり",
 		story = "SHENGYINQIANDETONGMENG16",
 		change_bgm = "story-mirrorheart-mystic",
 		id = 436,
@@ -8740,11 +8740,11 @@ end)()
 	}
 	pg.base.activity_sp_story[437] = {
 		story_type = 1,
-		name = "EP5-1 黒き領域",
 		label_key = "",
-		unlock_conditions = "EP4-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-6をクリア",
 		change_background = "bg_hrr_1",
+		name = "EP5-1 黒き領域",
 		story = "SHENGYINQIANDETONGMENG17",
 		change_bgm = "battle-hrr",
 		id = 437,
@@ -8760,11 +8760,11 @@ end)()
 	}
 	pg.base.activity_sp_story[438] = {
 		story_type = 1,
-		name = "EP5-2 緊急起動",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_hrr_cg4",
+		name = "EP5-2 緊急起動",
 		story = "SHENGYINQIANDETONGMENG18",
 		change_bgm = "story-mirrorheart-mystic",
 		id = 438,
@@ -8780,11 +8780,11 @@ end)()
 	}
 	pg.base.activity_sp_story[439] = {
 		story_type = 1,
-		name = "EP5-3 世界接続儀式",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "bg_hrr_2",
+		name = "EP5-3 世界接続儀式",
 		story = "SHENGYINQIANDETONGMENG19",
 		change_bgm = "battle-theemperorIV-question",
 		id = 439,
@@ -8800,11 +8800,11 @@ end)()
 	}
 	pg.base.activity_sp_story[440] = {
 		story_type = 1,
-		name = "EP5-4 干渉",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "bg_underheaven_cg3",
+		name = "EP5-4 干渉",
 		story = "SHENGYINQIANDETONGMENG20",
 		change_bgm = "story-theme-sardinia",
 		id = 440,
@@ -8820,11 +8820,11 @@ end)()
 	}
 	pg.base.activity_sp_story[441] = {
 		story_type = 1,
-		name = "EP6-1 再び空へ",
 		label_key = "",
-		unlock_conditions = "EP5-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-4をクリア",
 		change_background = "star_level_bg_177",
+		name = "EP6-1 再び空へ",
 		story = "SHENGYINQIANDETONGMENG21",
 		change_bgm = "theme-frederick",
 		id = 441,
@@ -8842,11 +8842,11 @@ end)()
 ;(function()
 	pg.base.activity_sp_story[442] = {
 		story_type = 1,
-		name = "EP6-2 皇帝召喚儀式",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "star_level_bg_177",
+		name = "EP6-2 皇帝召喚儀式",
 		story = "SHENGYINQIANDETONGMENG22",
 		change_bgm = "battle-hrr",
 		id = 442,
@@ -8862,11 +8862,11 @@ end)()
 	}
 	pg.base.activity_sp_story[443] = {
 		story_type = 1,
-		name = "EP6-3 合奏",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP6-3 合奏",
 		story = "SHENGYINQIANDETONGMENG23",
 		change_bgm = "story-hrr-pv",
 		id = 443,
@@ -8882,11 +8882,11 @@ end)()
 	}
 	pg.base.activity_sp_story[444] = {
 		story_type = 1,
-		name = "EP6-4 全域反撃",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "star_level_bg_550",
+		name = "EP6-4 全域反撃",
 		story = "SHENGYINQIANDETONGMENG24",
 		change_bgm = "theme-hrr",
 		id = 444,
@@ -8902,11 +8902,11 @@ end)()
 	}
 	pg.base.activity_sp_story[445] = {
 		story_type = 2,
-		name = "EP6-5 近道",
 		label_key = "",
-		unlock_conditions = "EP6-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-4をクリア",
 		change_background = "bg_firedust_5",
+		name = "EP6-5 近道",
 		story = "2036003",
 		change_bgm = "theme-vichy-church",
 		id = 445,
@@ -8922,11 +8922,11 @@ end)()
 	}
 	pg.base.activity_sp_story[446] = {
 		story_type = 1,
-		name = "EP7-1 強制接続",
 		label_key = "",
-		unlock_conditions = "EP6-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-5をクリア",
 		change_background = "bg_firedust_5",
+		name = "EP7-1 強制接続",
 		story = "SHENGYINQIANDETONGMENG26",
 		change_bgm = "theme-vichy-church",
 		id = 446,
@@ -8942,11 +8942,11 @@ end)()
 	}
 	pg.base.activity_sp_story[447] = {
 		story_type = 1,
-		name = "EP7-2 もう一つの可能性",
 		label_key = "",
-		unlock_conditions = "EP7-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-1をクリア",
 		change_background = "bg_hrr_cg6",
+		name = "EP7-2 もう一つの可能性",
 		story = "SHENGYINQIANDETONGMENG27",
 		change_bgm = "theme-vichy-slaughter",
 		id = 447,
@@ -8962,11 +8962,11 @@ end)()
 	}
 	pg.base.activity_sp_story[448] = {
 		story_type = 2,
-		name = "EP7-3 黒き領域の審判",
 		label_key = "",
-		unlock_conditions = "EP7-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-2をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP7-3 黒き領域の審判",
 		story = "2036004",
 		change_bgm = "theme-marcopolo",
 		id = 448,
@@ -8982,11 +8982,11 @@ end)()
 	}
 	pg.base.activity_sp_story[449] = {
 		story_type = 1,
-		name = "EP7-4 空翔る光",
 		label_key = "",
-		unlock_conditions = "EP7-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-3をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP7-4 空翔る光",
 		story = "SHENGYINQIANDETONGMENG29",
 		change_bgm = "story-hrr-pv",
 		id = 449,
@@ -9002,11 +9002,11 @@ end)()
 	}
 	pg.base.activity_sp_story[450] = {
 		story_type = 1,
-		name = "EP7-5 明日のために",
 		label_key = "",
-		unlock_conditions = "EP7-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-4をクリア",
 		change_background = "bg_hrr_3",
+		name = "EP7-5 明日のために",
 		story = "SHENGYINQIANDETONGMENG30",
 		change_bgm = "story-hrr",
 		id = 450,
@@ -9022,11 +9022,11 @@ end)()
 	}
 	pg.base.activity_sp_story[451] = {
 		story_type = 1,
-		name = "EP7-6 皇帝独奏曲",
 		label_key = "",
-		unlock_conditions = "EP7-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-5をクリア",
 		change_background = "bg_hrr_cg9",
+		name = "EP7-6 皇帝独奏曲",
 		story = "SHENGYINQIANDETONGMENG31",
 		change_bgm = "story-hrr-pv",
 		id = 451,
@@ -9042,11 +9042,11 @@ end)()
 	}
 	pg.base.activity_sp_story[452] = {
 		story_type = 2,
-		name = "EP7-7 神の名において",
 		label_key = "",
-		unlock_conditions = "EP7-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-6をクリア",
 		change_background = "bg_hrr_2",
+		name = "EP7-7 神の名において",
 		story = "2036005",
 		change_bgm = "battle-theemperorIV-question",
 		id = 452,
@@ -9062,11 +9062,11 @@ end)()
 	}
 	pg.base.activity_sp_story[453] = {
 		story_type = 2,
-		name = "EP8-1 最後の謎",
 		label_key = "",
-		unlock_conditions = "EP7-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-7をクリア",
 		change_background = "bg_hrr_5",
+		name = "EP8-1 最後の謎",
 		story = "2036006",
 		change_bgm = "theme-thehierophantV",
 		id = 453,
@@ -9082,11 +9082,11 @@ end)()
 	}
 	pg.base.activity_sp_story[454] = {
 		story_type = 1,
-		name = "EP8-2 登りて臨む者",
 		label_key = "",
-		unlock_conditions = "EP8-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-1をクリア",
 		change_background = "star_level_bg_597",
+		name = "EP8-2 登りて臨む者",
 		story = "SHENGYINQIANDETONGMENG34",
 		change_bgm = "theme-hrr",
 		id = 454,
@@ -9102,11 +9102,11 @@ end)()
 	}
 	pg.base.activity_sp_story[455] = {
 		story_type = 1,
-		name = "EP8-3 遠出の前",
 		label_key = "",
-		unlock_conditions = "EP8-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-2をクリア",
 		change_background = "star_level_bg_450",
+		name = "EP8-3 遠出の前",
 		story = "SHENGYINQIANDETONGMENG35",
 		change_bgm = "story-richang-light",
 		id = 455,
@@ -9122,11 +9122,11 @@ end)()
 	}
 	pg.base.activity_sp_story[456] = {
 		story_type = 1,
-		name = "EX-1 継続された契約",
 		label_key = "",
-		unlock_conditions = "EP8-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-3をクリア",
 		change_background = "star_level_bg_493",
+		name = "EX-1 継続された契約",
 		story = "SHENGYINQIANDETONGMENG36",
 		change_bgm = "story-richang-light",
 		id = 456,
@@ -9142,11 +9142,11 @@ end)()
 	}
 	pg.base.activity_sp_story[457] = {
 		story_type = 1,
-		name = "EX-2 新しい始発点",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "bg_port_chongdong",
+		name = "EX-2 新しい始発点",
 		story = "SHENGYINQIANDETONGMENG37",
 		change_bgm = "theme-starsea-core",
 		id = 457,
@@ -9162,11 +9162,11 @@ end)()
 	}
 	pg.base.activity_sp_story[458] = {
 		story_type = 1,
-		name = "EX-3 後方基地",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "star_level_bg_154",
+		name = "EX-3 後方基地",
 		story = "SHENGYINQIANDETONGMENG38",
 		change_bgm = "story-wanderingcity-future",
 		id = 458,
@@ -9182,11 +9182,11 @@ end)()
 	}
 	pg.base.activity_sp_story[459] = {
 		story_type = 1,
-		name = "EX-4 光を追い求める蛾",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "map_2030003B",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "Map_2030002",
+		name = "EX-4 光を追い求める蛾",
 		story = "SHENGYINQIANDETONGMENG39",
 		change_bgm = "Theme-hrr",
 		id = 459,
@@ -9204,8 +9204,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "bg_qimiaoye_cg1",
 		name = "EPS-1 月光の案内人",
 		story = "MEIMENGXUNYANQIMIAOYE1",
@@ -9215,11 +9215,11 @@ end)()
 	}
 	pg.base.activity_sp_story[462] = {
 		story_type = 1,
-		name = "EPS-2 夢の守秘者",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "bg_qimiaoye_1",
+		name = "EPS-2 夢の守秘者",
 		story = "MEIMENGXUNYANQIMIAOYE2",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 462,
@@ -9235,11 +9235,11 @@ end)()
 	}
 	pg.base.activity_sp_story[463] = {
 		story_type = 1,
-		name = "EPS-3 フレイムダンス",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "star_level_bg_665",
+		name = "EPS-3 フレイムダンス",
 		story = "MEIMENGXUNYANQIMIAOYE3",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 463,
@@ -9255,11 +9255,11 @@ end)()
 	}
 	pg.base.activity_sp_story[464] = {
 		story_type = 1,
-		name = "EPS-4 脱出マジック",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "star_level_bg_665",
+		name = "EPS-4 脱出マジック",
 		story = "MEIMENGXUNYANQIMIAOYE4",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 464,
@@ -9275,11 +9275,11 @@ end)()
 	}
 	pg.base.activity_sp_story[465] = {
 		story_type = 1,
-		name = "EPS-5 発明家・オン・ブランコ",
 		label_key = "",
-		unlock_conditions = "EPS-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-4をクリア",
 		change_background = "star_level_bg_665",
+		name = "EPS-5 発明家・オン・ブランコ",
 		story = "MEIMENGXUNYANQIMIAOYE5",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 465,
@@ -9295,11 +9295,11 @@ end)()
 	}
 	pg.base.activity_sp_story[466] = {
 		story_type = 1,
-		name = "EPS-6 夢のブラシ",
 		label_key = "",
-		unlock_conditions = "EPS-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-5をクリア",
 		change_background = "star_level_bg_665",
+		name = "EPS-6 夢のブラシ",
 		story = "MEIMENGXUNYANQIMIAOYE6",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 466,
@@ -9315,11 +9315,11 @@ end)()
 	}
 	pg.base.activity_sp_story[467] = {
 		story_type = 1,
-		name = "EPS-7 ときめきワンショット",
 		label_key = "",
-		unlock_conditions = "EPS-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-6をクリア",
 		change_background = "star_level_bg_665",
+		name = "EPS-7 ときめきワンショット",
 		story = "MEIMENGXUNYANQIMIAOYE7",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 467,
@@ -9335,11 +9335,11 @@ end)()
 	}
 	pg.base.activity_sp_story[468] = {
 		story_type = 1,
-		name = "EPS-8 最後の仲間",
 		label_key = "",
-		unlock_conditions = "EPS-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-7をクリア",
 		change_background = "bg_qimiaoye_2",
+		name = "EPS-8 最後の仲間",
 		story = "MEIMENGXUNYANQIMIAOYE8",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 468,
@@ -9355,11 +9355,11 @@ end)()
 	}
 	pg.base.activity_sp_story[469] = {
 		story_type = 1,
-		name = "EPS-9 ショーは終わらない",
 		label_key = "",
-		unlock_conditions = "EPS-8をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-8をクリア",
 		change_background = "star_level_bg_523",
+		name = "EPS-9 ショーは終わらない",
 		story = "MEIMENGXUNYANQIMIAOYE9",
 		change_bgm = "theme-magicalnight-mystic",
 		id = 469,
@@ -9377,9 +9377,9 @@ end)()
 		story_type = 2,
 		pre_event = "",
 		label_key = "",
-		name = "EP-1 冬の曙",
 		change_prefab = "",
 		change_background = "star_level_bg_147",
+		name = "EP-1 冬の曙",
 		story = "2056000",
 		change_bgm = "story-darkplan",
 		id = 471,
@@ -9400,13 +9400,13 @@ end)()
 	}
 	pg.base.activity_sp_story[472] = {
 		story_type = 1,
-		name = "EP-2 「彼女」の来訪",
 		label_key = "",
-		change_bgm = "main-arbitrationsystem-theme",
 		change_prefab = "",
 		change_background = "bg_port_chongdong",
-		id = 472,
+		name = "EP-2 「彼女」の来訪",
 		story = "YOUKEZILAI2",
+		change_bgm = "main-arbitrationsystem-theme",
+		id = 472,
 		pre_event = {
 			471
 		},
@@ -9432,13 +9432,13 @@ end)()
 	}
 	pg.base.activity_sp_story[473] = {
 		story_type = 1,
-		name = "EP-3 新しい着眼点",
 		label_key = "",
-		change_bgm = "story-richang-light",
 		change_prefab = "",
 		change_background = "star_level_bg_322",
-		id = 473,
+		name = "EP-3 新しい着眼点",
 		story = "YOUKEZILAI3",
+		change_bgm = "story-richang-light",
+		id = 473,
 		pre_event = {
 			472
 		},
@@ -9464,13 +9464,13 @@ end)()
 	}
 	pg.base.activity_sp_story[474] = {
 		story_type = 1,
-		name = "EP-4 次に起きたこと",
 		label_key = "",
-		change_bgm = "theme-antarctica",
 		change_prefab = "",
 		change_background = "star_level_bg_328",
-		id = 474,
+		name = "EP-4 次に起きたこと",
 		story = "YOUKEZILAI4",
+		change_bgm = "theme-antarctica",
+		id = 474,
 		pre_event = {
 			473
 		},
@@ -9496,13 +9496,13 @@ end)()
 	}
 	pg.base.activity_sp_story[475] = {
 		story_type = 1,
-		name = "EP-5 冬の壁",
 		label_key = "",
-		change_bgm = "story-wanderingcity-future",
 		change_prefab = "",
 		change_background = "star_level_bg_603",
-		id = 475,
+		name = "EP-5 冬の壁",
 		story = "YOUKEZILAI5",
+		change_bgm = "story-wanderingcity-future",
+		id = 475,
 		pre_event = {
 			474
 		},
@@ -9528,13 +9528,13 @@ end)()
 	}
 	pg.base.activity_sp_story[476] = {
 		story_type = 1,
-		name = "EP-6 浅層調査",
 		label_key = "",
-		change_bgm = "story-darkplan",
 		change_prefab = "",
 		change_background = "star_level_bg_154",
-		id = 476,
+		name = "EP-6 浅層調査",
 		story = "YOUKEZILAI6",
+		change_bgm = "story-darkplan",
+		id = 476,
 		pre_event = {
 			475
 		},
@@ -9560,13 +9560,13 @@ end)()
 	}
 	pg.base.activity_sp_story[477] = {
 		story_type = 1,
-		name = "EP-7 迷い城",
 		label_key = "",
-		change_bgm = "story-richang-light",
 		change_prefab = "",
 		change_background = "star_level_bg_147",
-		id = 477,
+		name = "EP-7 迷い城",
 		story = "YOUKEZILAI7",
+		change_bgm = "story-richang-light",
+		id = 477,
 		pre_event = {
 			476
 		},
@@ -9594,8 +9594,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_154",
 		name = "EP1-1 初夢",
 		story = "CHENNIYUXINGGUANGZHICHENG1",
@@ -9605,11 +9605,11 @@ end)()
 	}
 	pg.base.activity_sp_story[482] = {
 		story_type = 1,
-		name = "EP1-2 路地裏の異変",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "star_level_bg_154",
+		name = "EP1-2 路地裏の異変",
 		story = "CHENNIYUXINGGUANGZHICHENG2",
 		change_bgm = "story-thinking-philosophy",
 		id = 482,
@@ -9625,11 +9625,11 @@ end)()
 	}
 	pg.base.activity_sp_story[483] = {
 		story_type = 1,
-		name = "EP1-3 第二の名探偵",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_149",
+		name = "EP1-3 第二の名探偵",
 		story = "CHENNIYUXINGGUANGZHICHENG3",
 		change_bgm = "story-wanderingcity-future",
 		id = 483,
@@ -9645,11 +9645,11 @@ end)()
 	}
 	pg.base.activity_sp_story[484] = {
 		story_type = 1,
-		name = "EP1-4 下層エリア",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_603",
+		name = "EP1-4 下層エリア",
 		story = "CHENNIYUXINGGUANGZHICHENG4",
 		change_bgm = "login_us_0401",
 		id = 484,
@@ -9665,11 +9665,11 @@ end)()
 	}
 	pg.base.activity_sp_story[485] = {
 		story_type = 1,
-		name = "EP1-5 メトロスターライトのルール",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "star_level_bg_520",
+		name = "EP1-5 メトロスターライトのルール",
 		story = "CHENNIYUXINGGUANGZHICHENG5",
 		change_bgm = "idol-BlueSpirit-inst",
 		id = 485,
@@ -9685,11 +9685,11 @@ end)()
 	}
 	pg.base.activity_sp_story[486] = {
 		story_type = 1,
-		name = "EP2-1 指摘",
 		label_key = "",
-		unlock_conditions = "EP1-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-5をクリア",
 		change_background = "star_level_bg_520",
+		name = "EP2-1 指摘",
 		story = "CHENNIYUXINGGUANGZHICHENG6",
 		change_bgm = "story-dailyfuture-soft",
 		id = 486,
@@ -9705,11 +9705,11 @@ end)()
 	}
 	pg.base.activity_sp_story[487] = {
 		story_type = 1,
-		name = "EP2-2 アイドルとファンクラブ",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "star_level_bg_529",
+		name = "EP2-2 アイドルとファンクラブ",
 		story = "CHENNIYUXINGGUANGZHICHENG7",
 		change_bgm = "theme-richard-white",
 		id = 487,
@@ -9725,11 +9725,11 @@ end)()
 	}
 	pg.base.activity_sp_story[488] = {
 		story_type = 1,
-		name = "EP2-3 感情フラグメント",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_313",
+		name = "EP2-3 感情フラグメント",
 		story = "CHENNIYUXINGGUANGZHICHENG8",
 		change_bgm = "story-whiterichard-chasing",
 		id = 488,
@@ -9745,11 +9745,11 @@ end)()
 	}
 	pg.base.activity_sp_story[489] = {
 		story_type = 1,
-		name = "EP2-4 事件現場調査",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "star_level_bg_313",
+		name = "EP2-4 事件現場調査",
 		story = "CHENNIYUXINGGUANGZHICHENG9",
 		change_bgm = "theme-richard-white",
 		id = 489,
@@ -9766,11 +9766,11 @@ end)()
 	}
 	pg.base.activity_sp_story[490] = {
 		story_type = 1,
-		name = "EP2-5 等価交換",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "star_level_bg_160",
+		name = "EP2-5 等価交換",
 		story = "CHENNIYUXINGGUANGZHICHENG10",
 		change_bgm = "story-dailyfuture-soft",
 		id = 490,
@@ -9786,11 +9786,11 @@ end)()
 	}
 	pg.base.activity_sp_story[491] = {
 		story_type = 1,
-		name = "EP3-1 調査拡大",
 		label_key = "",
-		unlock_conditions = "EP2-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-5をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP3-1 調査拡大",
 		story = "CHENNIYUXINGGUANGZHICHENG11",
 		change_bgm = "story-whiterichard-chasing",
 		id = 491,
@@ -9806,11 +9806,11 @@ end)()
 	}
 	pg.base.activity_sp_story[492] = {
 		story_type = 1,
-		name = "EP3-2 セキュリティ専門家 ",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "star_level_bg_313",
+		name = "EP3-2 セキュリティ専門家 ",
 		story = "CHENNIYUXINGGUANGZHICHENG12",
 		change_bgm = "login_us_0401",
 		id = 492,
@@ -9826,11 +9826,11 @@ end)()
 	}
 	pg.base.activity_sp_story[493] = {
 		story_type = 1,
-		name = "EP3-3 泥棒の情報",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_xingguangcheng_cg1",
+		name = "EP3-3 泥棒の情報",
 		story = "CHENNIYUXINGGUANGZHICHENG13",
 		change_bgm = "theme-richard-white",
 		id = 493,
@@ -9846,11 +9846,11 @@ end)()
 	}
 	pg.base.activity_sp_story[494] = {
 		story_type = 1,
-		name = "EP3-4 メトロポリスエリアへ",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "star_level_bg_603",
+		name = "EP3-4 メトロポリスエリアへ",
 		story = "CHENNIYUXINGGUANGZHICHENG14",
 		change_bgm = "login_us_0401",
 		id = 494,
@@ -9866,11 +9866,11 @@ end)()
 	}
 	pg.base.activity_sp_story[495] = {
 		story_type = 1,
-		name = "EP4-1 スターライトタワーへの行き方",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "star_level_bg_169",
+		name = "EP4-1 スターライトタワーへの行き方",
 		story = "CHENNIYUXINGGUANGZHICHENG15",
 		change_bgm = "story-dailyfuture-soft",
 		id = 495,
@@ -9886,11 +9886,11 @@ end)()
 	}
 	pg.base.activity_sp_story[496] = {
 		story_type = 1,
-		name = "EP4-2 公演開催許可証",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "star_level_bg_603",
+		name = "EP4-2 公演開催許可証",
 		story = "CHENNIYUXINGGUANGZHICHENG16",
 		change_bgm = "story-dailyfuture-soft",
 		id = 496,
@@ -9906,11 +9906,11 @@ end)()
 	}
 	pg.base.activity_sp_story[497] = {
 		story_type = 1,
-		name = "EP4-3 退勤不可能",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "star_level_bg_169",
+		name = "EP4-3 退勤不可能",
 		story = "CHENNIYUXINGGUANGZHICHENG17",
 		change_bgm = "theme-richard-white",
 		id = 497,
@@ -9926,11 +9926,11 @@ end)()
 	}
 	pg.base.activity_sp_story[498] = {
 		story_type = 1,
-		name = "EP4-4 もっともっと許可証",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP4-4 もっともっと許可証",
 		story = "CHENNIYUXINGGUANGZHICHENG18",
 		change_bgm = "story-whiterichard-chasing",
 		id = 498,
@@ -9946,11 +9946,11 @@ end)()
 	}
 	pg.base.activity_sp_story[499] = {
 		story_type = 1,
-		name = "EP4-5 情報整理",
 		label_key = "",
-		unlock_conditions = "EP4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-4をクリア",
 		change_background = "star_level_bg_194",
+		name = "EP4-5 情報整理",
 		story = "CHENNIYUXINGGUANGZHICHENG19",
 		change_bgm = "doa-az-story-1",
 		id = 499,
@@ -9966,11 +9966,11 @@ end)()
 	}
 	pg.base.activity_sp_story[500] = {
 		story_type = 1,
-		name = "EP5-1 会場使用許可証",
 		label_key = "",
-		unlock_conditions = "EP4-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-5をクリア",
 		change_background = "star_level_bg_603",
+		name = "EP5-1 会場使用許可証",
 		story = "CHENNIYUXINGGUANGZHICHENG20",
 		change_bgm = "login_us_0401",
 		id = 500,
@@ -9986,11 +9986,11 @@ end)()
 	}
 	pg.base.activity_sp_story[501] = {
 		story_type = 1,
-		name = "EP5-2 次の計画は",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "star_level_bg_529",
+		name = "EP5-2 次の計画は",
 		story = "CHENNIYUXINGGUANGZHICHENG21",
 		change_bgm = "story-dailyfuture-soft",
 		id = 501,
@@ -10006,11 +10006,11 @@ end)()
 	}
 	pg.base.activity_sp_story[502] = {
 		story_type = 1,
-		name = "EP5-3 バンド組もう",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "star_level_bg_325",
+		name = "EP5-3 バンド組もう",
 		story = "CHENNIYUXINGGUANGZHICHENG22",
 		change_bgm = "idol-WISHNESS-inst",
 		id = 502,
@@ -10026,11 +10026,11 @@ end)()
 	}
 	pg.base.activity_sp_story[503] = {
 		story_type = 1,
-		name = "EP5-4 Shining☆Forever",
 		label_key = "",
-		unlock_conditions = "EP5-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-3をクリア",
 		change_background = "star_level_bg_150",
+		name = "EP5-4 Shining☆Forever",
 		story = "CHENNIYUXINGGUANGZHICHENG23",
 		change_bgm = "story-dailyfuture-soft",
 		id = 503,
@@ -10046,11 +10046,11 @@ end)()
 	}
 	pg.base.activity_sp_story[504] = {
 		story_type = 1,
-		name = "EP5-5 舞台設備許可証",
 		label_key = "",
-		unlock_conditions = "EP5-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-4をクリア",
 		change_background = "star_level_bg_660",
+		name = "EP5-5 舞台設備許可証",
 		story = "CHENNIYUXINGGUANGZHICHENG24",
 		change_bgm = "theme-richard-white",
 		id = 504,
@@ -10066,11 +10066,11 @@ end)()
 	}
 	pg.base.activity_sp_story[505] = {
 		story_type = 1,
-		name = "EP5-6 P.M広場",
 		label_key = "",
-		unlock_conditions = "EP5-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-5をクリア",
 		change_background = "star_level_bg_529",
+		name = "EP5-6 P.M広場",
 		story = "CHENNIYUXINGGUANGZHICHENG25",
 		change_bgm = "theme-richard-white",
 		id = 505,
@@ -10086,11 +10086,11 @@ end)()
 	}
 	pg.base.activity_sp_story[506] = {
 		story_type = 1,
-		name = "EP5-7 公演衣装許可証",
 		label_key = "",
-		unlock_conditions = "EP5-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-6をクリア",
 		change_background = "star_level_bg_301",
+		name = "EP5-7 公演衣装許可証",
 		story = "CHENNIYUXINGGUANGZHICHENG26",
 		change_bgm = "story-whiterichard-chasing",
 		id = 506,
@@ -10106,11 +10106,11 @@ end)()
 	}
 	pg.base.activity_sp_story[507] = {
 		story_type = 1,
-		name = "EP5-8 呪われた広告カード",
 		label_key = "",
-		unlock_conditions = "EP5-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-7をクリア",
 		change_background = "star_level_bg_301",
+		name = "EP5-8 呪われた広告カード",
 		story = "CHENNIYUXINGGUANGZHICHENG27",
 		change_bgm = "battle-starcity-rhythm",
 		id = 507,
@@ -10126,11 +10126,11 @@ end)()
 	}
 	pg.base.activity_sp_story[508] = {
 		story_type = 1,
-		name = "EP5-9 広告宣伝許可証",
 		label_key = "",
-		unlock_conditions = "EP5-8をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-8をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP5-9 広告宣伝許可証",
 		story = "CHENNIYUXINGGUANGZHICHENG28",
 		change_bgm = "theme-richang-fashion",
 		id = 508,
@@ -10146,11 +10146,11 @@ end)()
 	}
 	pg.base.activity_sp_story[509] = {
 		story_type = 1,
-		name = "EP6-1 ビッグイズビューティ",
 		label_key = "",
-		unlock_conditions = "EP5-9をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-9をクリア",
 		change_background = "star_level_bg_660",
+		name = "EP6-1 ビッグイズビューティ",
 		story = "CHENNIYUXINGGUANGZHICHENG29",
 		change_bgm = "story-dailyfuture-soft",
 		id = 509,
@@ -10166,11 +10166,11 @@ end)()
 	}
 	pg.base.activity_sp_story[510] = {
 		story_type = 1,
-		name = "EP6-2 リシャールの計画",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "star_level_bg_326",
+		name = "EP6-2 リシャールの計画",
 		story = "CHENNIYUXINGGUANGZHICHENG30",
 		change_bgm = "story-cardrive-stand",
 		id = 510,
@@ -10186,11 +10186,11 @@ end)()
 	}
 	pg.base.activity_sp_story[511] = {
 		story_type = 1,
-		name = "EP6-3 ハイスピードレース",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "star_level_bg_326",
+		name = "EP6-3 ハイスピードレース",
 		story = "CHENNIYUXINGGUANGZHICHENG31",
 		change_bgm = "story-cardrive-racing",
 		id = 511,
@@ -10206,11 +10206,11 @@ end)()
 	}
 	pg.base.activity_sp_story[512] = {
 		story_type = 1,
-		name = "EP6-4 警備チーム許可証",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "star_level_bg_503",
+		name = "EP6-4 警備チーム許可証",
 		story = "CHENNIYUXINGGUANGZHICHENG32",
 		change_bgm = "story-whiterichard-chasing",
 		id = 512,
@@ -10226,11 +10226,11 @@ end)()
 	}
 	pg.base.activity_sp_story[513] = {
 		story_type = 1,
-		name = "EP7-1 2つ目の夢",
 		label_key = "",
-		unlock_conditions = "EP6-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-4をクリア",
 		change_background = "star_level_bg_327",
+		name = "EP7-1 2つ目の夢",
 		story = "CHENNIYUXINGGUANGZHICHENG33",
 		change_bgm = "theme-undead",
 		id = 513,
@@ -10246,11 +10246,11 @@ end)()
 	}
 	pg.base.activity_sp_story[514] = {
 		story_type = 1,
-		name = "EP7-2 目覚め",
 		label_key = "",
-		unlock_conditions = "EP7-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-1をクリア",
 		change_background = "star_level_bg_325",
+		name = "EP7-2 目覚め",
 		story = "CHENNIYUXINGGUANGZHICHENG34",
 		change_bgm = "theme-commander-ally",
 		id = 514,
@@ -10266,11 +10266,11 @@ end)()
 	}
 	pg.base.activity_sp_story[515] = {
 		story_type = 1,
-		name = "EP7-3 蛾の蛍火",
 		label_key = "",
-		unlock_conditions = "EP7-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-2をクリア",
 		change_background = "bg_xingguangcheng_2",
+		name = "EP7-3 蛾の蛍火",
 		story = "CHENNIYUXINGGUANGZHICHENG35",
 		change_bgm = "battle-starcity-rhythm",
 		id = 515,
@@ -10286,11 +10286,11 @@ end)()
 	}
 	pg.base.activity_sp_story[516] = {
 		story_type = 2,
-		name = "EP7-4 回遊",
 		label_key = "",
-		unlock_conditions = "EP7-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-3をクリア",
 		change_background = "bg_xingguangcheng_cg2",
+		name = "EP7-4 回遊",
 		story = "2056001",
 		change_bgm = "votefes-up",
 		id = 516,
@@ -10306,11 +10306,11 @@ end)()
 	}
 	pg.base.activity_sp_story[517] = {
 		story_type = 1,
-		name = "EP7-5 フェイスオフ",
 		label_key = "",
-		unlock_conditions = "EP7-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-4をクリア",
 		change_background = "bg_xingguangcheng_2",
+		name = "EP7-5 フェイスオフ",
 		story = "CHENNIYUXINGGUANGZHICHENG37",
 		change_bgm = "theme-richard",
 		id = 517,
@@ -10327,11 +10327,11 @@ end)()
 	}
 	pg.base.activity_sp_story[518] = {
 		story_type = 2,
-		name = "EP8-1 メトロスターライトの戦い",
 		label_key = "",
-		unlock_conditions = "EP7-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP7-5をクリア",
 		change_background = "bg_xingguangcheng_2",
+		name = "EP8-1 メトロスターライトの戦い",
 		story = "2056002",
 		change_bgm = "theme-commander-ally",
 		id = 518,
@@ -10347,11 +10347,11 @@ end)()
 	}
 	pg.base.activity_sp_story[519] = {
 		story_type = 1,
-		name = "EP8-2 スターライトの外",
 		label_key = "",
-		unlock_conditions = "EP8-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-1をクリア",
 		change_background = "bg_xingguangcheng_3",
+		name = "EP8-2 スターライトの外",
 		story = "CHENNIYUXINGGUANGZHICHENG39",
 		change_bgm = "battle-thehierophantV",
 		id = 519,
@@ -10367,11 +10367,11 @@ end)()
 	}
 	pg.base.activity_sp_story[520] = {
 		story_type = 2,
-		name = "EP8-3 メトロスターライトの戦いⅡ",
 		label_key = "",
-		unlock_conditions = "EP8-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-2をクリア",
 		change_background = "bg_xingguangcheng_3",
+		name = "EP8-3 メトロスターライトの戦いⅡ",
 		story = "2056003",
 		change_bgm = "theme-shallowoftheworld",
 		id = 520,
@@ -10387,11 +10387,11 @@ end)()
 	}
 	pg.base.activity_sp_story[521] = {
 		story_type = 2,
-		name = "EP8-4 メトロスターライトの戦いⅢ",
 		label_key = "",
-		unlock_conditions = "EP8-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-3をクリア",
 		change_background = "star_level_bg_592",
+		name = "EP8-4 メトロスターライトの戦いⅢ",
 		story = "2056004",
 		change_bgm = "battle-starcity-rhythm",
 		id = 521,
@@ -10407,11 +10407,11 @@ end)()
 	}
 	pg.base.activity_sp_story[522] = {
 		story_type = 1,
-		name = "EP8-5 混乱",
 		label_key = "",
-		unlock_conditions = "EP8-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-4をクリア",
 		change_background = "bg_xingguangcheng_cg3",
+		name = "EP8-5 混乱",
 		story = "CHENNIYUXINGGUANGZHICHENG42",
 		change_bgm = "theme-lightheven",
 		id = 522,
@@ -10427,11 +10427,11 @@ end)()
 	}
 	pg.base.activity_sp_story[523] = {
 		story_type = 1,
-		name = "EX-1 パンドラの願い",
 		label_key = "",
-		unlock_conditions = "EP8-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP8-5をクリア",
 		change_background = "star_level_bg_543",
+		name = "EX-1 パンドラの願い",
 		story = "CHENNIYUXINGGUANGZHICHENG43",
 		change_bgm = "battle-starcity-rhythm",
 		id = 523,
@@ -10447,11 +10447,11 @@ end)()
 	}
 	pg.base.activity_sp_story[524] = {
 		story_type = 1,
-		name = "EX-2 探索者の秘密",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "star_level_bg_307",
+		name = "EX-2 探索者の秘密",
 		story = "CHENNIYUXINGGUANGZHICHENG44",
 		change_bgm = "theme-donghuang",
 		id = 524,
@@ -10467,11 +10467,11 @@ end)()
 	}
 	pg.base.activity_sp_story[525] = {
 		story_type = 1,
-		name = "EX-3 連合遠征",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "star_level_bg_324",
+		name = "EX-3 連合遠征",
 		story = "CHENNIYUXINGGUANGZHICHENG45",
 		change_bgm = "theme-suihuoproject",
 		id = 525,
@@ -10487,11 +10487,11 @@ end)()
 	}
 	pg.base.activity_sp_story[526] = {
 		story_type = 1,
-		name = "EX-4 toTheAfter",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "Map_2050001",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "bg_xingguangcheng_1",
+		name = "EX-4 toTheAfter",
 		story = "CHENNIYUXINGGUANGZHICHENG46",
 		change_bgm = "theme-richard-white",
 		id = 526,
@@ -10509,8 +10509,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_496",
 		name = "EP1-1 怪異事件調査センター",
 		story = "YOUYINGMICHENG1",
@@ -10520,11 +10520,11 @@ end)()
 	}
 	pg.base.activity_sp_story[528] = {
 		story_type = 1,
-		name = "EP1-2 現場勤務班",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "star_level_bg_495",
+		name = "EP1-2 現場勤務班",
 		story = "YOUYINGMICHENG2",
 		change_bgm = "battle-visioncity-1",
 		id = 528,
@@ -10540,11 +10540,11 @@ end)()
 	}
 	pg.base.activity_sp_story[529] = {
 		story_type = 1,
-		name = "EP1-3 怪異空間",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_495",
+		name = "EP1-3 怪異空間",
 		story = "YOUYINGMICHENG3",
 		change_bgm = "story-visioncity-1",
 		id = 529,
@@ -10560,11 +10560,11 @@ end)()
 	}
 	pg.base.activity_sp_story[530] = {
 		story_type = 2,
-		name = "EP1-4 収容成功",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_300",
+		name = "EP1-4 収容成功",
 		story = "2066001",
 		change_bgm = "battle-visioncity-1",
 		id = 530,
@@ -10580,11 +10580,11 @@ end)()
 	}
 	pg.base.activity_sp_story[531] = {
 		story_type = 1,
-		name = "EP1-5 水面下の会談",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "star_level_bg_600",
+		name = "EP1-5 水面下の会談",
 		story = "YOUYINGMICHENG5",
 		change_bgm = "battle-visioncity-1",
 		id = 531,
@@ -10600,11 +10600,11 @@ end)()
 	}
 	pg.base.activity_sp_story[532] = {
 		story_type = 1,
-		name = "EP1-6 暴走の前触れ",
 		label_key = "",
-		unlock_conditions = "EP1-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-5をクリア",
 		change_background = "bg_youyingmicheng_2",
+		name = "EP1-6 暴走の前触れ",
 		story = "YOUYINGMICHENG6",
 		change_bgm = "story-visioncity-1",
 		id = 532,
@@ -10620,11 +10620,11 @@ end)()
 	}
 	pg.base.activity_sp_story[533] = {
 		story_type = 2,
-		name = "EP2-1 ジャベリンを探して",
 		label_key = "",
-		unlock_conditions = "EP1-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-6をクリア",
 		change_background = "star_level_bg_497",
+		name = "EP2-1 ジャベリンを探して",
 		story = "2066002",
 		change_bgm = "battle-visioncity-1",
 		id = 533,
@@ -10640,11 +10640,11 @@ end)()
 	}
 	pg.base.activity_sp_story[534] = {
 		story_type = 1,
-		name = "EP2-2 孤独を恐れる子",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "bg_youyingmicheng_cg1",
+		name = "EP2-2 孤独を恐れる子",
 		story = "YOUYINGMICHENG8",
 		change_bgm = "battle-visioncity-1",
 		id = 534,
@@ -10660,11 +10660,11 @@ end)()
 	}
 	pg.base.activity_sp_story[535] = {
 		story_type = 1,
-		name = "EP2-3 市庁舎",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "bg_youyingmicheng_6",
+		name = "EP2-3 市庁舎",
 		story = "YOUYINGMICHENG9",
 		change_bgm = "battle-visioncity-1",
 		id = 535,
@@ -10680,11 +10680,11 @@ end)()
 	}
 	pg.base.activity_sp_story[536] = {
 		story_type = 1,
-		name = "EP2-4 人間と妖異",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "bg_youyingmicheng_1",
+		name = "EP2-4 人間と妖異",
 		story = "YOUYINGMICHENG10",
 		change_bgm = "battle-visioncity-1",
 		id = 536,
@@ -10700,11 +10700,11 @@ end)()
 	}
 	pg.base.activity_sp_story[537] = {
 		story_type = 1,
-		name = "EP2-5 特別使者",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "bg_youyingmicheng_cg3",
+		name = "EP2-5 特別使者",
 		story = "YOUYINGMICHENG11",
 		change_bgm = "battle-visioncity-1",
 		id = 537,
@@ -10720,11 +10720,11 @@ end)()
 	}
 	pg.base.activity_sp_story[538] = {
 		story_type = 1,
-		name = "EP3-1 幸福の名において",
 		label_key = "",
-		unlock_conditions = "EP2-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-5をクリア",
 		change_background = "bg_guild_blue_n",
+		name = "EP3-1 幸福の名において",
 		story = "YOUYINGMICHENG12",
 		change_bgm = "battle-visioncity-1",
 		id = 538,
@@ -10740,11 +10740,11 @@ end)()
 	}
 	pg.base.activity_sp_story[539] = {
 		story_type = 1,
-		name = "EP3-2 再会せし力",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "bg_youyingmicheng_4",
+		name = "EP3-2 再会せし力",
 		story = "YOUYINGMICHENG13",
 		change_bgm = "battle-visioncity-1",
 		id = 539,
@@ -10760,11 +10760,11 @@ end)()
 	}
 	pg.base.activity_sp_story[540] = {
 		story_type = 1,
-		name = "EP3-3 新紀元シティNO.5",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "bg_youyingmicheng_4",
+		name = "EP3-3 新紀元シティNO.5",
 		story = "YOUYINGMICHENG14",
 		change_bgm = "battle-visioncity-1",
 		id = 540,
@@ -10780,11 +10780,11 @@ end)()
 	}
 	pg.base.activity_sp_story[541] = {
 		story_type = 1,
-		name = "EP3-4 化け物たち御一行",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "bg_guild_blue_n",
+		name = "EP3-4 化け物たち御一行",
 		story = "YOUYINGMICHENG15",
 		change_bgm = "battle-visioncity-1",
 		id = 541,
@@ -10800,11 +10800,11 @@ end)()
 	}
 	pg.base.activity_sp_story[542] = {
 		story_type = 1,
-		name = "EP3-5 破局",
 		label_key = "",
-		unlock_conditions = "EP3-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-4をクリア",
 		change_background = "bg_youyingmicheng_4",
+		name = "EP3-5 破局",
 		story = "YOUYINGMICHENG16",
 		change_bgm = "story-visioncity-1",
 		id = 542,
@@ -10820,11 +10820,11 @@ end)()
 	}
 	pg.base.activity_sp_story[543] = {
 		story_type = 2,
-		name = "EP3-6 4都市討伐戦Ⅰ",
 		label_key = "",
-		unlock_conditions = "EP3-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-5をクリア",
 		change_background = "bg_youyingmicheng_4",
+		name = "EP3-6 4都市討伐戦Ⅰ",
 		story = "2066003",
 		change_bgm = "story-visioncity-1",
 		id = 543,
@@ -10840,11 +10840,11 @@ end)()
 	}
 	pg.base.activity_sp_story[544] = {
 		story_type = 2,
-		name = "EP3-7 4都市討伐戦Ⅱ",
 		label_key = "",
-		unlock_conditions = "EP3-6をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-6をクリア",
 		change_background = "bg_youyingmicheng_4",
+		name = "EP3-7 4都市討伐戦Ⅱ",
 		story = "2066004",
 		change_bgm = "story-visioncity-1",
 		id = 544,
@@ -10860,11 +10860,11 @@ end)()
 	}
 	pg.base.activity_sp_story[545] = {
 		story_type = 2,
-		name = "EP4-1 安土に挑む",
 		label_key = "",
-		unlock_conditions = "EP3-7をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-7をクリア",
 		change_background = "star_level_bg_170",
+		name = "EP4-1 安土に挑む",
 		story = "2066005",
 		change_bgm = "battle-visioncity-1",
 		id = 545,
@@ -10880,11 +10880,11 @@ end)()
 	}
 	pg.base.activity_sp_story[546] = {
 		story_type = 1,
-		name = "EP4-2 安全着陸",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_guild_blue_n",
+		name = "EP4-2 安全着陸",
 		story = "YOUYINGMICHENG20",
 		change_bgm = "battle-visioncity-1",
 		id = 546,
@@ -10902,11 +10902,11 @@ end)()
 ;(function()
 	pg.base.activity_sp_story[547] = {
 		story_type = 1,
-		name = "EP4-3 子どもたちの議会",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_youyingmicheng_cg5_hx",
+		name = "EP4-3 子どもたちの議会",
 		story = "YOUYINGMICHENG21",
 		change_bgm = "battle-visioncity-1",
 		id = 547,
@@ -10922,11 +10922,11 @@ end)()
 	}
 	pg.base.activity_sp_story[548] = {
 		story_type = 1,
-		name = "EP4-4 勇気と決意",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_306",
+		name = "EP4-4 勇気と決意",
 		story = "YOUYINGMICHENG22",
 		change_bgm = "story-visioncity-1",
 		id = 548,
@@ -10942,11 +10942,11 @@ end)()
 	}
 	pg.base.activity_sp_story[549] = {
 		story_type = 2,
-		name = "EP4-5 普通じゃない後方要員",
 		label_key = "",
-		unlock_conditions = "EP4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-4をクリア",
 		change_background = "bg_youyingmicheng_3",
+		name = "EP4-5 普通じゃない後方要員",
 		story = "2066006",
 		change_bgm = "battle-visioncity-1",
 		id = 549,
@@ -10962,11 +10962,11 @@ end)()
 	}
 	pg.base.activity_sp_story[550] = {
 		story_type = 1,
-		name = "EP4-6 新生ノ焔",
 		label_key = "",
-		unlock_conditions = "EP4-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-5をクリア",
 		change_background = "bg_youyingmicheng_3",
+		name = "EP4-6 新生ノ焔",
 		story = "YOUYINGMICHENG24",
 		change_bgm = "battle-visioncity-1",
 		id = 550,
@@ -10984,8 +10984,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "star_level_bg_524",
 		name = "EPS-1 星渡りの導き手",
 		story = "JUFENGYUWUAIHUILANG1",
@@ -10995,11 +10995,11 @@ end)()
 	}
 	pg.base.activity_sp_story[552] = {
 		story_type = 1,
-		name = "EP1-1 星空逆廻りの日",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "star_level_bg_539",
+		name = "EP1-1 星空逆廻りの日",
 		story = "JUFENGYUWUAIHUILANG2",
 		change_bgm = "theme-tempest-up",
 		id = 552,
@@ -11015,11 +11015,11 @@ end)()
 	}
 	pg.base.activity_sp_story[553] = {
 		story_type = 1,
-		name = "EP1-2 祝うべき一日にて",
 		label_key = "",
-		unlock_conditions = "EP1-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-1をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP1-2 祝うべき一日にて",
 		story = "JUFENGYUWUAIHUILANG3",
 		change_bgm = "theme-tempest-light",
 		id = 553,
@@ -11035,11 +11035,11 @@ end)()
 	}
 	pg.base.activity_sp_story[554] = {
 		story_type = 1,
-		name = "EP1-3 パジャマで異世界転移",
 		label_key = "",
-		unlock_conditions = "EP1-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-2をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP1-3 パジャマで異世界転移",
 		story = "JUFENGYUWUAIHUILANG4",
 		change_bgm = "theme-crownpolis",
 		id = 554,
@@ -11055,11 +11055,11 @@ end)()
 	}
 	pg.base.activity_sp_story[555] = {
 		story_type = 1,
-		name = "EP1-4 お嬢様と護衛役",
 		label_key = "",
-		unlock_conditions = "EP1-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-3をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP1-4 お嬢様と護衛役",
 		story = "JUFENGYUWUAIHUILANG5",
 		change_bgm = "battle-temepest-2",
 		id = 555,
@@ -11075,11 +11075,11 @@ end)()
 	}
 	pg.base.activity_sp_story[556] = {
 		story_type = 2,
-		name = "EP2-1 迷える占い師",
 		label_key = "",
-		unlock_conditions = "EP1-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP1-4をクリア",
 		change_background = "star_level_bg_525",
+		name = "EP2-1 迷える占い師",
 		story = "2078001",
 		change_bgm = "story-tempest-marching",
 		id = 556,
@@ -11095,11 +11095,11 @@ end)()
 	}
 	pg.base.activity_sp_story[557] = {
 		story_type = 1,
-		name = "EP2-2 星軌標識",
 		label_key = "",
-		unlock_conditions = "EP2-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-1をクリア",
 		change_background = "star_level_bg_528",
+		name = "EP2-2 星軌標識",
 		story = "JUFENGYUWUAIHUILANG7",
 		change_bgm = "story-tempest-oldpast",
 		id = 557,
@@ -11115,11 +11115,11 @@ end)()
 	}
 	pg.base.activity_sp_story[558] = {
 		story_type = 1,
-		name = "EP2-3 昔の倒影",
 		label_key = "",
-		unlock_conditions = "EP2-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-2をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP2-3 昔の倒影",
 		story = "JUFENGYUWUAIHUILANG8",
 		change_bgm = "story-tempest-freedom",
 		id = 558,
@@ -11135,11 +11135,11 @@ end)()
 	}
 	pg.base.activity_sp_story[559] = {
 		story_type = 1,
-		name = "EP2-4 迷子のアン",
 		label_key = "",
-		unlock_conditions = "EP2-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-3をクリア",
 		change_background = "bg_underwater",
+		name = "EP2-4 迷子のアン",
 		story = "JUFENGYUWUAIHUILANG9",
 		change_bgm = "story-tempest-oldpast",
 		id = 559,
@@ -11155,11 +11155,11 @@ end)()
 	}
 	pg.base.activity_sp_story[560] = {
 		story_type = 1,
-		name = "EP3-1 倒影再び",
 		label_key = "",
-		unlock_conditions = "EP2-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP2-4をクリア",
 		change_background = "bg_jufengv2_cg2",
+		name = "EP3-1 倒影再び",
 		story = "JUFENGYUWUAIHUILANG10",
 		change_bgm = "story-fogsea-light",
 		id = 560,
@@ -11175,11 +11175,11 @@ end)()
 	}
 	pg.base.activity_sp_story[561] = {
 		story_type = 1,
-		name = "EP3-2 天文台からの警報",
 		label_key = "",
-		unlock_conditions = "EP3-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-1をクリア",
 		change_background = "star_level_bg_504",
+		name = "EP3-2 天文台からの警報",
 		story = "JUFENGYUWUAIHUILANG11",
 		change_bgm = "theme-fogsea",
 		id = 561,
@@ -11195,11 +11195,11 @@ end)()
 	}
 	pg.base.activity_sp_story[562] = {
 		story_type = 2,
-		name = "EP3-3 海魔の蛇",
 		label_key = "",
-		unlock_conditions = "EP3-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-2をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP3-3 海魔の蛇",
 		story = "2078002",
 		change_bgm = "theme-fogsea",
 		id = 562,
@@ -11215,11 +11215,11 @@ end)()
 	}
 	pg.base.activity_sp_story[563] = {
 		story_type = 1,
-		name = "EP4-1 回り道を",
 		label_key = "",
-		unlock_conditions = "EP3-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP3-3をクリア",
 		change_background = "bg_wuaihuilang_cg1",
+		name = "EP4-1 回り道を",
 		story = "JUFENGYUWUAIHUILANG13",
 		change_bgm = "theme-tempest-light",
 		id = 563,
@@ -11235,11 +11235,11 @@ end)()
 	}
 	pg.base.activity_sp_story[564] = {
 		story_type = 1,
-		name = "EP4-2 何食べる？",
 		label_key = "",
-		unlock_conditions = "EP4-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-1をクリア",
 		change_background = "bg_wuaihuilang_cg2",
+		name = "EP4-2 何食べる？",
 		story = "JUFENGYUWUAIHUILANG14",
 		change_bgm = "theme-amahara-core",
 		id = 564,
@@ -11255,11 +11255,11 @@ end)()
 	}
 	pg.base.activity_sp_story[565] = {
 		story_type = 1,
-		name = "EP4-3 逆に見てみよう",
 		label_key = "",
-		unlock_conditions = "EP4-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-2をクリア",
 		change_background = "bg_wuaihuilang_1",
+		name = "EP4-3 逆に見てみよう",
 		story = "JUFENGYUWUAIHUILANG15",
 		change_bgm = "story-fogsea-light",
 		id = 565,
@@ -11275,11 +11275,11 @@ end)()
 	}
 	pg.base.activity_sp_story[566] = {
 		story_type = 2,
-		name = "EP4-4 星沈む深淵",
 		label_key = "",
-		unlock_conditions = "EP4-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-3をクリア",
 		change_background = "star_level_bg_525",
+		name = "EP4-4 星沈む深淵",
 		story = "2078003",
 		change_bgm = "theme-fogsea",
 		id = 566,
@@ -11295,11 +11295,11 @@ end)()
 	}
 	pg.base.activity_sp_story[567] = {
 		story_type = 1,
-		name = "EP4-5 別の道を",
 		label_key = "",
-		unlock_conditions = "EP4-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-4をクリア",
 		change_background = "bg_wuaihuilang_cg2",
+		name = "EP4-5 別の道を",
 		story = "JUFENGYUWUAIHUILANG17",
 		change_bgm = "theme-amahara-core",
 		id = 567,
@@ -11315,11 +11315,11 @@ end)()
 	}
 	pg.base.activity_sp_story[568] = {
 		story_type = 1,
-		name = "EP5-1 導き手の夢",
 		label_key = "",
-		unlock_conditions = "EP4-5をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP4-5をクリア",
 		change_background = "bg_wuaihuilang_cg3",
+		name = "EP5-1 導き手の夢",
 		story = "JUFENGYUWUAIHUILANG18",
 		change_bgm = "theme-crownpolis",
 		id = 568,
@@ -11335,11 +11335,11 @@ end)()
 	}
 	pg.base.activity_sp_story[569] = {
 		story_type = 2,
-		name = "EP5-2 対峙",
 		label_key = "",
-		unlock_conditions = "EP5-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-1をクリア",
 		change_background = "bg_wuaihuilang_2",
+		name = "EP5-2 対峙",
 		story = "2078004",
 		change_bgm = "theme-fogsea",
 		id = 569,
@@ -11355,11 +11355,11 @@ end)()
 	}
 	pg.base.activity_sp_story[570] = {
 		story_type = 1,
-		name = "EP6-1 女神教会の計画",
 		label_key = "",
-		unlock_conditions = "EP5-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP5-2をクリア",
 		change_background = "star_level_bg_524",
+		name = "EP6-1 女神教会の計画",
 		story = "JUFENGYUWUAIHUILANG20",
 		change_bgm = "theme-ganjisawai",
 		id = 570,
@@ -11375,11 +11375,11 @@ end)()
 	}
 	pg.base.activity_sp_story[571] = {
 		story_type = 2,
-		name = "EP6-2 最後の障害",
 		label_key = "",
-		unlock_conditions = "EP6-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-1をクリア",
 		change_background = "bg_wuaihuilang_3",
+		name = "EP6-2 最後の障害",
 		story = "2078005",
 		change_bgm = "theme-tempest",
 		id = 571,
@@ -11395,11 +11395,11 @@ end)()
 	}
 	pg.base.activity_sp_story[572] = {
 		story_type = 1,
-		name = "EP6-3 甘いエピローグ",
 		label_key = "",
-		unlock_conditions = "EP6-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-2をクリア",
 		change_background = "star_level_bg_598",
+		name = "EP6-3 甘いエピローグ",
 		story = "JUFENGYUWUAIHUILANG22",
 		change_bgm = "story-tempest-light",
 		id = 572,
@@ -11415,11 +11415,11 @@ end)()
 	}
 	pg.base.activity_sp_story[573] = {
 		story_type = 1,
-		name = "EX-1 世界と未来のために",
 		label_key = "",
-		unlock_conditions = "EP6-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EP6-3をクリア",
 		change_background = "star_level_bg_548",
+		name = "EX-1 世界と未来のために",
 		story = "JUFENGYUWUAIHUILANG23",
 		change_bgm = "story-temepest-2",
 		id = 573,
@@ -11435,11 +11435,11 @@ end)()
 	}
 	pg.base.activity_sp_story[574] = {
 		story_type = 1,
-		name = "EX-2 同類交流",
 		label_key = "",
-		unlock_conditions = "EX-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-1をクリア",
 		change_background = "star_level_bg_594",
+		name = "EX-2 同類交流",
 		story = "JUFENGYUWUAIHUILANG24",
 		change_bgm = "theme-amahara-core",
 		id = 574,
@@ -11455,11 +11455,11 @@ end)()
 	}
 	pg.base.activity_sp_story[575] = {
 		story_type = 1,
-		name = "EX-3 水星の約束",
 		label_key = "",
-		unlock_conditions = "EX-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EX-2をクリア",
 		change_background = "bg_tianqiong_3",
+		name = "EX-3 水星の約束",
 		story = "JUFENGYUWUAIHUILANG25",
 		change_bgm = "theme-DOS",
 		id = 575,
@@ -11475,11 +11475,11 @@ end)()
 	}
 	pg.base.activity_sp_story[576] = {
 		story_type = 1,
-		name = "EX-4 1/6の光",
 		label_key = "",
-		unlock_conditions = "EX-3をクリア",
 		change_prefab = "map_2070002",
+		unlock_conditions = "EX-3をクリア",
 		change_background = "bg_wuaihuilang_2",
+		name = "EX-4 1/6の光",
 		story = "JUFENGYUWUAIHUILANG26",
 		change_bgm = "theme-fogsea",
 		id = 576,
@@ -11497,8 +11497,8 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		unlock_conditions = "",
 		change_prefab = "",
+		unlock_conditions = "",
 		change_background = "",
 		name = "EPS-1 異世界の新生活",
 		story = "2079004",
@@ -11508,11 +11508,11 @@ end)()
 	}
 	pg.base.activity_sp_story[582] = {
 		story_type = 1,
-		name = "EPS-2 発表会を開こう！",
 		label_key = "",
-		unlock_conditions = "EPS-1をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-1をクリア",
 		change_background = "",
+		name = "EPS-2 発表会を開こう！",
 		story = "TIANSHIMENDEBILANWUTAIZHANHUI2",
 		change_bgm = "",
 		id = 582,
@@ -11528,11 +11528,11 @@ end)()
 	}
 	pg.base.activity_sp_story[583] = {
 		story_type = 1,
-		name = "EPS-3 発表会に向けて",
 		label_key = "",
-		unlock_conditions = "EPS-2をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-2をクリア",
 		change_background = "",
+		name = "EPS-3 発表会に向けて",
 		story = "TIANSHIMENDEBILANWUTAIZHANHUI3",
 		change_bgm = "",
 		id = 583,
@@ -11548,11 +11548,11 @@ end)()
 	}
 	pg.base.activity_sp_story[584] = {
 		story_type = 1,
-		name = "EPS-4 温泉での息抜き",
 		label_key = "",
-		unlock_conditions = "EPS-3をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-3をクリア",
 		change_background = "",
+		name = "EPS-4 温泉での息抜き",
 		story = "TIANSHIMENDEBILANWUTAIZHANHUI4",
 		change_bgm = "",
 		id = 584,
@@ -11568,11 +11568,11 @@ end)()
 	}
 	pg.base.activity_sp_story[585] = {
 		story_type = 1,
-		name = "EPS-5 発表会、大成功！",
 		label_key = "",
-		unlock_conditions = "EPS-4をクリア",
 		change_prefab = "",
+		unlock_conditions = "EPS-4をクリア",
 		change_background = "",
+		name = "EPS-5 発表会、大成功！",
 		story = "TIANSHIMENDEBILANWUTAIZHANHUI5",
 		change_bgm = "",
 		id = 585,
@@ -11590,9 +11590,9 @@ end)()
 		story_type = 1,
 		pre_event = "",
 		label_key = "",
-		name = "EP-1 ペドレリーアの声",
 		change_prefab = "",
 		change_background = "bg_gaotaqiangwei_1",
+		name = "EP-1 ペドレリーアの声",
 		story = "XIAZHONGXUMU1",
 		change_bgm = "Theme-brokenworld-sad",
 		id = 591,
@@ -11613,13 +11613,13 @@ end)()
 	}
 	pg.base.activity_sp_story[592] = {
 		story_type = 1,
-		name = "EP-2 モノクローム・ゲームⅠ",
 		label_key = "",
-		change_bgm = "story-ironblood-strong",
 		change_prefab = "",
 		change_background = "bg_yuhui_2",
-		id = 592,
+		name = "EP-2 モノクローム・ゲームⅠ",
 		story = "XIAZHONGXUMU2",
+		change_bgm = "story-ironblood-strong",
+		id = 592,
 		pre_event = {
 			591
 		},
@@ -11645,13 +11645,13 @@ end)()
 	}
 	pg.base.activity_sp_story[593] = {
 		story_type = 1,
-		name = "EP-3 モノクローム・ゲームⅡ",
 		label_key = "",
-		change_bgm = "Story-weimu-link",
 		change_prefab = "",
 		change_background = "bg_zhuiluo_2",
-		id = 593,
+		name = "EP-3 モノクローム・ゲームⅡ",
 		story = "XIAZHONGXUMU3",
+		change_bgm = "Story-weimu-link",
+		id = 593,
 		pre_event = {
 			592
 		},
@@ -11677,13 +11677,13 @@ end)()
 	}
 	pg.base.activity_sp_story[594] = {
 		story_type = 1,
-		name = "EP-4 モノクローム・ゲームⅢ",
 		label_key = "",
-		change_bgm = "Story-hrr",
 		change_prefab = "",
 		change_background = "bg_hrr_3",
-		id = 594,
+		name = "EP-4 モノクローム・ゲームⅢ",
 		story = "XIAZHONGXUMU4",
+		change_bgm = "Story-hrr",
+		id = 594,
 		pre_event = {
 			593
 		},
@@ -11709,13 +11709,13 @@ end)()
 	}
 	pg.base.activity_sp_story[595] = {
 		story_type = 1,
-		name = "EP-5 小さな棘",
 		label_key = "",
-		change_bgm = "Story-royalnavy-serious",
 		change_prefab = "",
 		change_background = "bg_guild_blue",
-		id = 595,
+		name = "EP-5 小さな棘",
 		story = "XIAZHONGXUMU5",
+		change_bgm = "Story-royalnavy-serious",
+		id = 595,
 		pre_event = {
 			594
 		},
@@ -11741,13 +11741,13 @@ end)()
 	}
 	pg.base.activity_sp_story[596] = {
 		story_type = 1,
-		name = "EP-6 永陽の異変",
 		label_key = "",
-		change_bgm = "Beverly_short_inst",
 		change_prefab = "",
 		change_background = "bg_deepecho_9",
-		id = 596,
+		name = "EP-6 永陽の異変",
 		story = "XIAZHONGXUMU6",
+		change_bgm = "Beverly_short_inst",
+		id = 596,
 		pre_event = {
 			595
 		},
@@ -11773,13 +11773,13 @@ end)()
 	}
 	pg.base.activity_sp_story[597] = {
 		story_type = 1,
-		name = "EP-7 突破口",
 		label_key = "",
-		change_bgm = "Theme-richard",
 		change_prefab = "",
 		change_background = "bg_deepecho_15",
-		id = 597,
+		name = "EP-7 突破口",
 		story = "XIAZHONGXUMU7",
+		change_bgm = "Theme-richard",
+		id = 597,
 		pre_event = {
 			596
 		},

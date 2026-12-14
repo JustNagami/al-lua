@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -62,10 +62,10 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16644203,
-							reinforceDelay = 6,
 							score = 0,
 							delay = 0,
 							moveCast = true,
+							reinforceDelay = 6,
 							corrdinate = {
 								0,
 								0,
@@ -76,17 +76,17 @@ return {
 							},
 							phase = {
 								{
-									switchType = 1,
+									switchParam = 2,
 									dive = "STATE_RAID",
 									switchTo = 2,
 									index = 0,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 10001
 								},
 								{
-									index = 2,
 									switchParam = 4,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										1003554
@@ -94,9 +94,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 3,
 									switchParam = 5,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										1003549
@@ -106,17 +106,17 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 0.5,
 									dive = "STATE_FLOAT",
 									switchTo = 5,
 									index = 4,
-									switchParam = 0.5,
+									switchType = 1,
 									setAI = 10001
 								},
 								{
-									index = 5,
 									switchParam = 1.5,
 									switchTo = 6,
+									index = 5,
 									switchType = 1,
 									addWeapon = {
 										1003539
@@ -126,9 +126,9 @@ return {
 									}
 								},
 								{
-									index = 6,
 									switchParam = 4,
 									switchTo = 7,
+									index = 6,
 									switchType = 1,
 									addWeapon = {
 										1003544,
@@ -139,9 +139,9 @@ return {
 									}
 								},
 								{
-									index = 7,
 									switchParam = 0.5,
 									switchTo = 5,
+									index = 7,
 									switchType = 1,
 									addWeapon = {},
 									removeWeapon = {
@@ -155,9 +155,9 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16644001,
-							moveCast = true,
-							delay = 4,
 							score = 0,
+							delay = 4,
+							moveCast = true,
 							corrdinate = {
 								12,
 								0,
@@ -170,9 +170,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16644001,
-							moveCast = true,
-							delay = 4,
 							score = 0,
+							delay = 4,
+							moveCast = true,
 							corrdinate = {
 								12,
 								0,
@@ -197,8 +197,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16644007,
-							moveCast = true,
 							delay = 4,
+							moveCast = true,
 							corrdinate = {
 								5,
 								0,
@@ -209,11 +209,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 180,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 180,
 									setAI = 20009
 								}
 							}
@@ -232,8 +232,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16645103,
-							moveCast = true,
 							delay = 7,
+							moveCast = true,
 							corrdinate = {
 								-10,
 								0,

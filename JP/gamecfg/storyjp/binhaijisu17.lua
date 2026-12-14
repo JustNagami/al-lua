@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "レース開始前、エセックスはマシンを止め、テクニカルチェックを受ける準備を整えた。",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-racing",
+			say = "レース開始前、エセックスはマシンを止め、テクニカルチェックを受ける準備を整えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "白手袋を嵌めたボルチモアがマシンの各種データを確認している。",
@@ -41,10 +41,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103165,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "車体構造、問題なし……サスペンション、ブレーキ系統にも異常なし",
 			typewriter = {
 				speed = 0.05,
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "ボルチモアは身を起こし、マシンを一周してから運転席のドアを開け、車の中に乗り込むと――",
@@ -66,10 +66,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103165,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……これは何だ？",
 			typewriter = {
 				speed = 0.05,
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "計器盤の液晶画面の右端で、ピクセル調の「猫玉」がころころと転がっていた。",
@@ -91,10 +91,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それ、あたしのデジタルペット。……名前はエラーⅩⅢ世。可愛いでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "コレットはタブレットを取り出し、高速でタップし始めた。",
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "ほどなくして、画面上の「猫玉」がびくっと震え、どこからか「タイヤ空気圧2.3bar」と書かれているフキダシを引き込んできた。",
@@ -179,10 +179,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103165,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ……もうちょっと盛る？",
 			typewriter = {
 				speed = 0.05,
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "コレットは矢継ぎ早にタップを重ねた。",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "各種データが書かれたフキダシが次々と落ちものパズルのように降ってきて、エラーⅩⅢ世は必死に右へ左へと逃げ惑っていた。",
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "やがて「水温98°C」と書かれたフキダシにぶつかり、ぺしゃんこと地面に叩き込まれたように見えた。",
@@ -240,10 +240,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どう……これで大丈夫？",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103165,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぷっ……こほん。いや、通してあげたいところだが……こっちは専門の訓練を受けた身だからな",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ……そんなぁ……",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そっか――了解",
 			typewriter = {
 				speed = 0.05,
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "コレットの目がぱっと輝き、また指が動き始めた。",
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "画面上のエラーⅩⅢ世は起き上がり、口を大きく開きフキダシを一つ、また一つと飲み込んでいき、最後にゲップをしてみせた。",
@@ -357,10 +357,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103165,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぷっ……まあいい。この子は愛嬌あるな。検査はパスだ",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……やっとだよ……",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "ボルチモアがその場から離れていくのを見届けると、コレットはタブレットに目を移した。",

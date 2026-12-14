@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "小暗弹幕破甲",
 	time = 6,
+	name = "小暗弹幕破甲",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByCannon",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatioByCannon"
 			}
 		}
 	}

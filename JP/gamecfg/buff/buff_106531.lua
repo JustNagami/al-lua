@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "随机调酒",
 	time = 1,
+	name = "随机调酒",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

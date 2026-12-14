@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHISHANGTEKANHEDINGJIYI3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHISHANGTEKANHEDINGJIYI3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"母港着せ替え特集！その①\n\n<size=45>きらりと揺れる水面</size>",
@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
-			say = "晴れ渡った日、燦々とした太陽の光によって、無限に広がる青空を海に鏡のように反射させている。",
 			bgm = "story-richang-6",
+			say = "晴れ渡った日、燦々とした太陽の光によって、無限に広がる青空を海に鏡のように反射させている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -182,11 +182,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -221,11 +221,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -260,11 +260,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -299,11 +299,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -338,11 +338,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -357,11 +357,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -435,11 +435,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -474,11 +474,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			spineOrderIndex = 1,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			spineOrderIndex = 1,
+			dir = 1,
 			actor = 305131,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,

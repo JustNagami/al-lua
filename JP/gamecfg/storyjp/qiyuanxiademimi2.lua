@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_502",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光が消えた後、目の前に現れたのは重厚な門だった。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "壮麗な講堂に通じていて、奥には雲を突き抜けるような真っ白な塔がそびえ立っている。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "本を開き、冒頭の基本紹介を飛ばすと…あろうことか、空白だったページに次々と文字が浮かび上がった。",
@@ -87,11 +87,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【場所】ウロボロス魔法学園。優秀な魔法使いを数多く輩出し、魔法界でその名を知らぬ者はいない名門中の名門。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【場所】ウロボロス魔法学園。優秀な魔法使いを数多く輩出し、魔法界でその名を知らぬ者はいない名門中の名門。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,10 +124,10 @@ return {
 			}
 		},
 		{
-			say = "【任務】講堂に入り、第91期卒業生の卒業式に出席しよう",
 			side = 2,
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
+			say = "【任務】講堂に入り、第91期卒業生の卒業式に出席しよう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -147,27 +147,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "重たい木製の扉を開けると、満員の講堂では次々と歓声が上がっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -242,11 +242,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】デュケーヌ。あなたの同級生。ウロボロス魔法学園第91期の優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】デュケーヌ。あなたの同級生。ウロボロス魔法学園第91期の優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -266,10 +266,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――おはよう？",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "のんびりと挨拶なんかしてる場合じゃないぞ",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "【人物】デュケーヌ。あなたの同級生。ウロボロス魔法学園第91期の優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ええと、寝ぼけてるのか？いきなり何わけのわからんことを言ってるんだ…？",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "とにかく早くついて来てくれ、卒業式が始まる",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "デュケーヌに手を引かれ、人混みを抜けて第91期卒業生専用の席へと案内された。",
@@ -347,10 +347,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官！こっちこっち！アルディが指揮官のために、特等席を取っておいたの～！",
 			typewriter = {
 				speed = 0.05,
@@ -361,11 +361,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】ル・アルディ。あなたの同級生。ウロボロス魔法学園第91期の優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】ル・アルディ。あなたの同級生。ウロボロス魔法学園第91期の優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -387,11 +387,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】デュゲイ・トルーアン。あなたの同級生。ウロボロス魔法学園第91期の優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】デュゲイ・トルーアン。あなたの同級生。ウロボロス魔法学園第91期の優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,10 +411,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――今日来ているのは卒業生だけ？",
 			typewriter = {
 				speed = 0.05,
@@ -422,13 +422,13 @@ return {
 			}
 		},
 		{
-			actor = 801050,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 801050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ううん！下級生の代表もあっちの観覧席で見学してるよ",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――【人物】ル・アルディ。あなたの同級生。ウロボロス魔法学園……",
 			typewriter = {
 				speed = 0.05,
@@ -465,12 +465,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
-			say = "！！",
 			soundeffect = "event:/battle/firework",
+			side = 2,
+			say = "！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "講堂の上空で色鮮やかな花火が大きく咲き誇った。",
@@ -494,10 +494,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
+			side = 2,
 			say = "ゆっくりと壇上に上がる黒衣の人物は、魔法一つで全体の視線を釘付けにした。",
 			typewriter = {
 				speed = 0.05,
@@ -514,11 +514,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】クレマンソー。ウロボロス魔法学園史上最年少の校長であり、魔法界最年少の大魔法使いでもある。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】クレマンソー。ウロボロス魔法学園史上最年少の校長であり、魔法界最年少の大魔法使いでもある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -528,11 +528,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【特記事項】彼女にこの聖典の存在を知られてはならない",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【特記事項】彼女にこの聖典の存在を知られてはならない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -565,29 +565,29 @@ return {
 			}
 		},
 		{
-			actor = 905020,
-			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔法学園第91期の優秀な卒業生たち、名もなき若き野心家たちよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -626,10 +626,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "王家魔法部に入り、有能な公務員になる道もある。評議会認定の称号に加え、終身雇用など充実した福利厚生に恵まれた職場よ",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん、代々受け継がれてきた雨漏りするあの赤いテレフォンボックスも「乗り物」として使えるわ",
 			typewriter = {
 				speed = 0.05,
@@ -667,10 +667,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "学園で培った専門知識を存分に発揮し、淵層物資貿易で腕を振るうのもいいでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -694,10 +694,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "5年にわたる厳しい修業を乗り越えれば、淵層の奥から戻ってきた負傷者たちに的確な施術ができるようになるでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -721,10 +721,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "故に最も注目を集め、人々を惹きつけ、成功への近道とされているのが「淵層探索」よ",
 			typewriter = {
 				speed = 0.05,
@@ -735,10 +735,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうかこれだけは忘れないでちょうだい――",
 			typewriter = {
 				speed = 0.05,
@@ -759,27 +759,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "鳴り止まぬ拍手の中、卒業式は静かに幕を下ろした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -814,10 +814,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この時が来たのですね……",
 			typewriter = {
 				speed = 0.05,
@@ -828,10 +828,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう待ちきれないよ。今年はどんな任務が割り振られるのかな",
 			typewriter = {
 				speed = 0.05,
@@ -852,28 +852,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "theme-clemenceau",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ウロボロス魔法学園・校長室",
-			bgm = "theme-clemenceau",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -897,10 +897,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんなを集めた理由はもう察しがついているでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -911,11 +911,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "【人物補足】クレマンソー。ウロボロス魔法学園の校長の肩書き以外にも、アズィル城評議会メンバーとエルダーエルフ王国史の研究者の肩書きも持つ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -925,11 +925,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "また、淵層第三階層の全域を踏破し、生還を果たした唯一の大魔法使いでもある。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -939,11 +939,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
 			say = "【場所】アズィル城。淵層に囲まれた魔法都市。100年前、古王国の首都跡に再建され、復興を遂げたのち、奇淵の探索を担う優秀な探索隊を数多く輩出してきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -953,11 +953,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【場所】淵層。200年前、未曾有の天災により出現した三層構造の深淵。危険な魔物が蔓延り、豊かな資源が存在する未知の領域。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【場所】淵層。200年前、未曾有の天災により出現した三層構造の深淵。危険な魔物が蔓延り、豊かな資源が存在する未知の領域。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -980,10 +980,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "毎年の卒業生の中から、1組だけ学年の名を冠した特別淵層探索隊が編成されるわ",
 			typewriter = {
 				speed = 0.05,
@@ -1020,10 +1020,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チームの指揮官はあなたで、副指揮官はデュケーヌに任せるわ",
 			typewriter = {
 				speed = 0.05,
@@ -1047,10 +1047,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "探索期間は60日以上、90日以内とする",
 			typewriter = {
 				speed = 0.05,
@@ -1087,10 +1087,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんなで力を合わせて頑張ろー",
 			typewriter = {
 				speed = 0.05,

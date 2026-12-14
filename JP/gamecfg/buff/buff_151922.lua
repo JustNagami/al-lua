@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151922,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151922,
+	color = "red",
 	icon = 151920,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "luck",
+				number = 1,
 				target = "TargetSelf",
-				number = 1
+				attr = "luck"
 			}
 		}
 	}

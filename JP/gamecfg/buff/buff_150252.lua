@@ -7,11 +7,11 @@ return {
 			},
 			arg_list = {
 				check_target = "TargetNationalityFriendly",
-				maxTargetNumber = 1,
-				skill_id = 150251,
-				nationality = 9,
+				target = "TargetSelf",
 				rant = 4000,
-				target = "TargetSelf"
+				nationality = 9,
+				maxTargetNumber = 1,
+				skill_id = 150251
 			}
 		},
 		{
@@ -22,11 +22,11 @@ return {
 			arg_list = {
 				minTargetNumber = 2,
 				check_target = "TargetNationalityFriendly",
-				rant = 5500,
+				target = "TargetSelf",
 				nationality = 9,
 				maxTargetNumber = 2,
-				skill_id = 150251,
-				target = "TargetSelf"
+				rant = 5500,
+				skill_id = 150251
 			}
 		},
 		{
@@ -37,10 +37,10 @@ return {
 			arg_list = {
 				minTargetNumber = 3,
 				check_target = "TargetNationalityFriendly",
-				skill_id = 150251,
+				target = "TargetSelf",
 				nationality = 9,
 				rant = 7000,
-				target = "TargetSelf"
+				skill_id = 150251
 			}
 		}
 	},
@@ -53,11 +53,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 4000,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -68,11 +68,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 5500,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 5500,
+					skill_id = 150251
 				}
 			},
 			{
@@ -83,10 +83,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 7000,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -100,11 +100,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 4330,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -115,11 +115,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 5830,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 5830,
+					skill_id = 150251
 				}
 			},
 			{
@@ -130,10 +130,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 7330,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -147,11 +147,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 4660,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -162,11 +162,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 6160,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 6160,
+					skill_id = 150251
 				}
 			},
 			{
@@ -177,10 +177,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 7660,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -194,11 +194,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 4990,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -209,11 +209,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 6490,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 6490,
+					skill_id = 150251
 				}
 			},
 			{
@@ -224,10 +224,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 7990,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -241,11 +241,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 5320,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -256,11 +256,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 6820,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 6820,
+					skill_id = 150251
 				}
 			},
 			{
@@ -271,10 +271,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 8320,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -288,11 +288,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 5650,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -303,11 +303,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 7150,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 7150,
+					skill_id = 150251
 				}
 			},
 			{
@@ -318,10 +318,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 8650,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -335,11 +335,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 5980,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -350,11 +350,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 7480,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 7480,
+					skill_id = 150251
 				}
 			},
 			{
@@ -365,10 +365,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 8980,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -382,11 +382,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 6310,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -397,11 +397,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 7810,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 7810,
+					skill_id = 150251
 				}
 			},
 			{
@@ -412,10 +412,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 9310,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -429,11 +429,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 6640,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -444,11 +444,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 8140,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 8140,
+					skill_id = 150251
 				}
 			},
 			{
@@ -459,10 +459,10 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 9640,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
@@ -476,11 +476,11 @@ return {
 				},
 				arg_list = {
 					check_target = "TargetNationalityFriendly",
-					maxTargetNumber = 1,
-					skill_id = 150251,
-					nationality = 9,
+					target = "TargetSelf",
 					rant = 7000,
-					target = "TargetSelf"
+					nationality = 9,
+					maxTargetNumber = 1,
+					skill_id = 150251
 				}
 			},
 			{
@@ -491,11 +491,11 @@ return {
 				arg_list = {
 					minTargetNumber = 2,
 					check_target = "TargetNationalityFriendly",
-					rant = 8500,
+					target = "TargetSelf",
 					nationality = 9,
 					maxTargetNumber = 2,
-					skill_id = 150251,
-					target = "TargetSelf"
+					rant = 8500,
+					skill_id = 150251
 				}
 			},
 			{
@@ -506,22 +506,22 @@ return {
 				arg_list = {
 					minTargetNumber = 3,
 					check_target = "TargetNationalityFriendly",
-					skill_id = 150251,
+					target = "TargetSelf",
 					nationality = 9,
 					rant = 10000,
-					target = "TargetSelf"
+					skill_id = 150251
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 3,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150252,
 	picture = "",
 	desc = "概率触发器",
 	stack = 1,
-	id = 150252,
+	color = "red",
 	icon = 150250,
 	last_effect = ""
 }

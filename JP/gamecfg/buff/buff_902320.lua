@@ -39,14 +39,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 902320,
 	picture = "",
 	desc = "装备效率提高",
 	stack = 1,
-	id = 902320,
+	color = "red",
 	icon = 14340,
 	last_effect = ""
 }

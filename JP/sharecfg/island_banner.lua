@@ -15,9 +15,9 @@ pg.base.island_banner = {}
 ;(function()
 	pg.base.island_banner[1] = {
 		param = "1005",
+		type = 4,
 		id = 1,
 		pic = "temp1",
-		type = 4,
 		time = {
 			{
 				{
@@ -47,9 +47,9 @@ pg.base.island_banner = {}
 	}
 	pg.base.island_banner[2] = {
 		param = "",
+		type = 0,
 		id = 2,
 		pic = "temp2",
-		type = 0,
 		time = {
 			{
 				{
@@ -78,10 +78,10 @@ pg.base.island_banner = {}
 		}
 	}
 	pg.base.island_banner[3] = {
-		id = 3,
-		pic = "temp4",
 		time = "stop",
 		type = 4,
+		id = 3,
+		pic = "temp4",
 		param = {
 			"IslandSeasonPage",
 			{
@@ -92,9 +92,9 @@ pg.base.island_banner = {}
 		}
 	}
 	pg.base.island_banner[4] = {
+		type = 3,
 		id = 4,
 		pic = "temp5",
-		type = 3,
 		param = {
 			"IslandSeasonPage",
 			{
@@ -131,9 +131,9 @@ pg.base.island_banner = {}
 		}
 	}
 	pg.base.island_banner[5] = {
+		type = 3,
 		id = 5,
 		pic = "temp6",
-		type = 3,
 		param = {
 			"IslandShopPage",
 			{

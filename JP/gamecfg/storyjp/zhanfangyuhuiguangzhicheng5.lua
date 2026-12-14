@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_592",
+			bgm = "story-startravel",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "「扉」と「キャメロット」ごとの偽装を済ませ、「クイーンズライト号」に乗り込んだ。",
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "窓の外には無数の星々が煌めいている。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "だが行き先は遥かなる星の海ではなく、ただひたすらな「虚無」だ。",
@@ -58,10 +58,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そろそろ着くわ。アルザス、準備はいい？",
 			painting = {
 				alpha = 0.3,
@@ -76,10 +76,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "た……多分！アルザス、もう少しで準備完了――",
 			painting = {
 				alpha = 0.3,
@@ -91,12 +91,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "大丈夫よ。リラックスして私に任せて――",
 			painting = {
 				alpha = 0.3,
@@ -108,28 +108,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_592",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "一瞬、時間が止まった。",
-			bgm = "theme-shallowoftheworld",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "客室の中のすべてが止まり、音も何もなくなった。",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "「エリザベス」だけがゆっくりと動き出す。",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "一歩進む毎に、うっすらと自分の残像を残しつつ――",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "アルザスの前に一度立ち止まり、そしてそのままアルザスを「通り抜けた」。",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "…次の瞬間、時間が再び動き出した。",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_592",
 			hidePaintObj = true,
 			say = "「エリザベス」が残した残像は一人、また一人とアルザスを「通り抜け」、「エリザベス」の体に溶け込んだ。",
@@ -211,8 +211,8 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_592",
 			dir = 1,
+			bgName = "star_level_bg_592",
 			bgm = "story-lightheven-up",
 			actor = 9705040,
 			nameColor = "#FFC960",
@@ -227,17 +227,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -254,10 +254,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ご苦労さま。もうイメージをやめていいわよ",
 			painting = {
 				alpha = 0.3,
@@ -272,10 +272,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "…もう終わった…？アルザスの記憶領域にはなにも記録が……",
 			painting = {
 				alpha = 0.3,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……よくやったわね",
 			painting = {
 				alpha = 0.3,
@@ -308,10 +308,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "まさか「死」の概念をこんな風に構築するなんて",
 			painting = {
 				alpha = 0.3,
@@ -326,10 +326,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "はわわわ、さっそくホラー事件発生だわ",
 			painting = {
 				alpha = 0.3,
@@ -341,8 +341,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -354,10 +354,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "「エリザベス」が一瞬でアルザスの背中を通り抜けて…まるで幽霊みたいに…！？",
 			painting = {
 				alpha = 0.3,
@@ -372,10 +372,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "え、エペは何も見てない…見てないよ……",
 			painting = {
 				alpha = 0.3,
@@ -390,10 +390,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "恐ろしく速い移動、私でも見逃してしまった",
 			painting = {
 				alpha = 0.3,
@@ -408,10 +408,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "……ふぅーん",
 			painting = {
 				alpha = 0.3,
@@ -426,10 +426,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ははは、すごいだろ！",
 			painting = {
 				alpha = 0.3,
@@ -441,8 +441,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -454,10 +454,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "クジラを捕まえたらあたしのほうがもっとすごくなるよ！",
 			painting = {
 				alpha = 0.3,
@@ -508,10 +508,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "それで？結局どうなったの？",
 			painting = {
 				alpha = 0.3,
@@ -526,10 +526,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "見た感じ外は何も変わっていないよ？",
 			painting = {
 				alpha = 0.3,
@@ -544,10 +544,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そうだよね…真っ暗で何もない……",
 			painting = {
 				alpha = 0.3,
@@ -562,10 +562,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "「車両」の変化がまだ始まっていないわ",
 			painting = {
 				alpha = 0.3,
@@ -580,10 +580,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ここまで美しい景色なら、1両を使ってその「概念」の基盤にするのもまぁいいかしら…",
 			painting = {
 				alpha = 0.3,
@@ -601,12 +601,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "star_level_bg_592",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "概念転換、7号車。「死」の基盤となりて不可視のものを係留し、その姿を具現せよ！",
 			painting = {
 				alpha = 0.3,

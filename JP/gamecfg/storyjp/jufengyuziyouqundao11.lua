@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_1",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "夕食後、ゴールデン・ハインドはドルフィンを部屋まで送り、ロイヤル・フォーチュンとメアリー・セレストは散策することにした。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "埠頭から騒がしい声が聞えてくる。",
@@ -74,9 +74,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_162",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "二人が埠頭に着くと、そこにはフネが停泊していて、クイーン・アンズ・リベンジは深夜の来訪者たちと何かを熱く語っているようだ。",
 			typewriter = {
@@ -84,17 +84,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "復讐の女王船団の団長、クイーン・アンズ・リベンジよ。ようこそ自由群島へ、名高きトレジャーハンターたち",
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "トレジャーハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あたしはポーツマウス・アドベンチャー、彼女はアミティ、招待状を受け取ってやってきた",
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "ポーツマウス・アドベンチャーが漁網を広げると、そこには無数の船材骸骨獣の残骸があった。",
@@ -190,11 +190,11 @@ return {
 			}
 		},
 		{
-			actor = 9600150,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "わああ……本当に海の魔獣ですよ！",
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "トレジャーハンター",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ううん。大体この半日ね。まあ、やつらはこの星空の範囲内まで追って来れなかったみたいだけど",
@@ -248,11 +248,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "トレジャーハンター",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これは船材骸骨獣と言って、前にも「眠りし海」でたくさん遭遇したわ",
@@ -262,11 +262,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "トレジャーハンター",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それより……島は全然賑やかじゃないのね、もしかしてこの海の魔獣たちのせいかしら？",
@@ -306,11 +306,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "復讐の女王船団",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "二番目よ。テンペスタ船団が一足先にたどり着いたわ",
@@ -320,11 +320,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "トレジャーハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "わわ！ロイヤル・フォーチュンたちも来てるの？色々と面白くなりそうね～",
@@ -334,27 +334,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "その後、クイーン・アンズ・リベンジが島をプレゼントすることを告げると、トレジャーハンターの二人は大いに興奮した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "やがて二人はフネに戻り、ゆっくり休んで翌日に島を選ぶことにした。",
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンとメアリー・セレストも、久しぶりの友人に挨拶することにした。",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "眠りし海の一件から数ヶ月が経ち、ロイヤル・フォーチュンにとっても、二人とここで再会を果たすとは予想外のことだった。",
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "雑談の中、ポーツマウス・アドベンチャーは母港の艦隊、異世界の来訪者と一緒に冒険した事を口にした。",
@@ -406,11 +406,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（異世界の来訪者……もしかして、指揮官にとっての私たちも、異世界の訪問客だったりして……）",

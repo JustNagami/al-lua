@@ -6,11 +6,11 @@ return {
 				"onTorpedoWeaponFire"
 			},
 			arg_list = {
-				target = "TargetSelf",
+				skill_id = 1090291,
 				initialCD = true,
 				time = 10,
 				rant = 1500,
-				skill_id = 1090291
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -30,9 +30,9 @@ return {
 				"onTorpedoWeaponFire"
 			},
 			arg_list = {
-				target = "TargetSelf",
-				initialCD = true,
 				skill_id = 1090290,
+				initialCD = true,
+				target = "TargetSelf",
 				time = 10
 			}
 		}
@@ -49,11 +49,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 1500,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -73,9 +73,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -93,11 +93,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 1660,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -117,9 +117,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -137,11 +137,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 1820,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -161,9 +161,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -181,11 +181,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 1980,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -205,9 +205,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -225,11 +225,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 2140,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -249,9 +249,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -269,11 +269,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 2300,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -293,9 +293,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -313,11 +313,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 2460,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -337,9 +337,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -357,11 +357,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 2640,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -381,9 +381,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -401,11 +401,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 2820,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -425,9 +425,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -445,11 +445,11 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 1090291,
 					initialCD = true,
 					time = 10,
 					rant = 3000,
-					skill_id = 1090291
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -469,9 +469,9 @@ return {
 					"onTorpedoWeaponFire"
 				},
 				arg_list = {
-					target = "TargetSelf",
-					initialCD = true,
 					skill_id = 1090290,
+					initialCD = true,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -480,12 +480,12 @@ return {
 	desc_get = "每次使用鱼雷时有15.0%(满级30.0%)的概率再次发射一轮",
 	name = "鱼雷连射",
 	init_effect = "",
+	id = 1090290,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "每次使用鱼雷时有$1的概率再次发射一轮",
 	stack = 1,
-	id = 1090290,
+	color = "red",
 	icon = 2050,
 	last_effect = ""
 }

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,22 +20,22 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_138",
 			spine = true,
-			hideRecordIco = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-hospitalnight-mystic",
-			actor = 202371,
 			actorName = "{playername}",
+			bgName = "star_level_bg_138",
+			bgm = "theme-hospitalnight-mystic",
+			hideRecordIco = true,
+			actor = 202371,
+			nameColor = "#A9F548FF",
 			say = "――見知らぬ、天井……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,40 +47,40 @@ return {
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "意識が戻ると、頭上の無影灯が放つ冷たい光が目に入った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "体を動かそうとしてみたが、柔らかい革テープで治療椅子に縛り付けられているのに気づいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_138",
-			spine = true,
-			dir = 1,
 			factiontag = "院長",
+			dir = 1,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "ふふ〜やっと目が覚めましたわね、シュパーブの「実験体さん」",
 			typewriter = {
@@ -139,10 +139,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202371,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……いきなり手術を？",
 			typewriter = {
 				speed = 0.05,
@@ -300,12 +300,12 @@ return {
 			}
 		},
 		{
-			actor = 202371,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_138",
-			spine = true,
-			dir = 1,
 			factiontag = "院長",
+			dir = 1,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "……袖口も少しめくれていますわ",
 			typewriter = {
@@ -314,28 +314,28 @@ return {
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "シュパーブは袖の中に指を入れてきた。手首の内側にひんやりとした感触が伝わってきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "袖口を折り畳んでいくたびに、しなやかな指先が肌の上を軽くなぞっていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

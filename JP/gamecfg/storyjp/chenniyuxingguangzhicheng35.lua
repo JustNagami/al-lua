@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-commander-ally",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_325",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_325",
 			say = "ライブステージの設営は順調に進んでいた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_325",
 			hidePaintObj = true,
 			say = "「星の夢」という名の露天テラスは、今やその名にふさわしい姿になった――間もなく、満天の星々が見守る中できらびやかなライブが披露される。",
@@ -66,10 +66,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "皆さん、お疲れさまでした～。少し休んできてくださいね。細かい雑用は私に任せてください！",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ダメダメ！今夜の主役は本番の準備だけしてればいいの。雑用は任せて！",
 			typewriter = {
 				speed = 0.05,
@@ -94,10 +94,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "完璧な姿でステージに立たないと～。ヴィックスバーグはずっと楽しみにしていたでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "奪われたマスターテープを取り戻すためだけじゃなく、私の夢……アイドルへの夢のためにも……",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "思いきりやっちゃって！ヴィックスバーグの貴重なソロライブをいろんな角度からバッチリ記録してあげるから！",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ありがとうございます……！では、私は準備に戻りますね！",
 			typewriter = {
 				speed = 0.05,
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_325",
 			hidePaintObj = true,
 			say = "新人アイドルはリハーサルへと戻っていった。",
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_325",
 			hidePaintObj = true,
 			say = "ロジャースとハリソンも雑務に戻り、ベニントンはビルの通路に戻って警備状況を確認し始めた。",
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_325",
 			hidePaintObj = true,
 			say = "ちょうどそのとき、深い青色の光を放つ一匹の蛾が彼女の視線に留まった。",
@@ -196,10 +196,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "What！？……ここにも異常現象が…！？",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大変……！もしライブが邪魔されたら……",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_325",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ待て――逃げないで、まずは素材を撮らせて！",
 			typewriter = {
 				speed = 0.05,
@@ -235,27 +235,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "ベニントンは蛾を追って通路の奥へ駆け込んだ。すると、曲がり角で蛾の主と出会った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -279,10 +279,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんにちは、えっと……",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101491,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「伝説の調査員ブリストル」とでも呼んでくれ",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はじめまして…？ブリストル？以前どこかで会ったことが？",
 			typewriter = {
 				speed = 0.05,
@@ -334,10 +334,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……本当の自分？",
 			typewriter = {
 				speed = 0.05,
@@ -361,10 +361,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101491,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "艦船――エセックス級空母ベニントン。偽りの夢から目覚め、心の真実と向き合え！",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
+			side = 2,
 			say = "青の奔流に打たれると、ベニントンは夢から覚めたようによろめいた。",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしは……あなたは……あれっ？ここはどこ？……というかここ数日、あたしはいったい何を……？",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "思い出した……この街に来たばかりのとき、一度あなたに会っていた……でも……あのときと同じで何を言ってるのか全然理解できない！",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……悪いけど、あたしはあなたの行方不明の仲間じゃないって！",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヴィックスバーグ……ハリソン……ジョン・ロジャース！",
 			typewriter = {
 				speed = 0.05,
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "ベニントンは「ブリストル」から3匹の蛾を受け取り、ステージへと向かった。",
@@ -547,27 +547,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "ベニントンの姿が通路に消え、「ブリストル」はその場で待機していた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -575,8 +575,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "しばらくすると、放った蛾が全部戻ってきた。その色は深い青色から虹色のオーラを帯びた純白になっていた。",
@@ -589,10 +589,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101491,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官に関する「情報」……約束の報酬、確かに受け取ったよ",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101491,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "臨時協力者として選んでくれてありがとう",
 			typewriter = {
 				speed = 0.05,
@@ -656,10 +656,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101491,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして「ブリストル」はというと……また退場する時間がきたみたいだ",
 			typewriter = {
 				speed = 0.05,
@@ -670,10 +670,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101491,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さようなら、もがく蛾たち",
 			typewriter = {
 				speed = 0.05,
@@ -694,8 +694,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "「ブリストル」は誰もいない前方に向かってゆっくりと一礼をし、突如現れた炎とともに消えた。",

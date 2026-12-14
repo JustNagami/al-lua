@@ -230,14 +230,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150380,
 	picture = "",
 	desc = "鲱鱼2技能",
 	stack = 1,
-	id = 150380,
+	color = "red",
 	icon = 150380,
 	last_effect = ""
 }

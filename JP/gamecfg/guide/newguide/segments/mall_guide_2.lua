@@ -7,21 +7,21 @@ return {
 			style = {
 				text = "テナントの経営についても勉強しておくように！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/MallMapUI(Clone)/ui/bottom/btns/mall",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallMapUI(Clone)/ui/bottom/btns/mall"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/MallMapUI(Clone)/ui/bottom/btns/mall",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/MallMapUI(Clone)/ui/bottom/btns/mall"
 			}
 		},
 		{
@@ -30,9 +30,9 @@ return {
 			style = {
 				text = "テナントの開業準備が完了してるわ！あとは「店員饅頭」を配置すれば営業可能よ！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -43,15 +43,15 @@ return {
 			style = {
 				text = "現在は1Fだけ開放されてるけど、テナントLVが上がると上の階も開放されるわ",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/MallUI(Clone)/floor/content/1",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallUI(Clone)/floor/content/1"
 					}
 				}
 			}
@@ -62,21 +62,21 @@ return {
 			style = {
 				text = "営業開始する前に、まずはタップして「店員饅頭」を配置して！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/MallUI(Clone)/floor/content/1",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallUI(Clone)/floor/content/1"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/MallUI(Clone)/floor/content/1",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/MallUI(Clone)/floor/content/1"
 			}
 		},
 		{
@@ -85,15 +85,15 @@ return {
 			style = {
 				text = "各階がどんな「店員饅頭」を配置すべきか、具体的な必要能力値はここで確認できるわ",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/right/panel/attrs",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/right/panel/attrs"
 					}
 				}
 			}
@@ -104,15 +104,15 @@ return {
 			style = {
 				text = "配置済みの「店員饅頭」に応じてここに評価が表示されるわ。能力が高ければ評価が高くなり、能力評価がSの時は追加報酬ももらえるわ！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/right/panel/rank/close",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/right/panel/rank/close"
 					}
 				}
 			}
@@ -123,21 +123,21 @@ return {
 			style = {
 				text = "前の画面に戻るわ",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/top/back",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/top/back"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/MallStaffUI(Clone)/top/back"
 			}
 		},
 		{
@@ -146,15 +146,15 @@ return {
 			style = {
 				text = "各階層の「店員饅頭」の配置が完了した後、ここをタップすれば営業開始よ！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/open_btn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/open_btn"
 					}
 				}
 			}
@@ -165,21 +165,21 @@ return {
 			style = {
 				text = "テナントのLvアップ条件はここで確認できるわ！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/summary/upgrade_btn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/summary/upgrade_btn"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/summary/upgrade_btn",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/summary/upgrade_btn"
 			}
 		},
 		{
@@ -188,15 +188,15 @@ return {
 			style = {
 				text = "Lvアップすると、売り場と饅頭オーダーをもっと解放可能よ！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/upgrade/conditions",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/upgrade/conditions"
 					}
 				}
 			}
@@ -207,21 +207,21 @@ return {
 			style = {
 				text = "経営報酬をまず確認しましょう",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/award_btn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/award_btn"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/award_btn",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/MallUI(Clone)/ui/right/panel/award_btn"
 			}
 		},
 		{
@@ -230,15 +230,15 @@ return {
 			style = {
 				text = "イベントの限定任務はここで確認できるわ",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 321,
+				dir = 1,
 				posX = -68,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/MallAwardUI(Clone)/task_panel/story/view/content",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/MallAwardUI(Clone)/task_panel/story/view/content"
 					}
 				}
 			}
@@ -249,15 +249,15 @@ return {
 			style = {
 				text = "集めた「満喫心地」はここで提出できるわ。「満喫心地」を提出した数に応じて、対応する累計入手数報酬を入手可能よ！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/MallAwardUI(Clone)/award_panel/input_btn",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/MallAwardUI(Clone)/award_panel/input_btn"
 					}
 				}
 			}
@@ -268,9 +268,9 @@ return {
 			style = {
 				text = "艦船たちのニーズを満たし、「満喫心地」を集め、テナント経営を頑張りましょう！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

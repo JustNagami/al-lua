@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "battle-boss-ucnf",
 			bgName = "star_level_bg_596",
 			say = "「ヴェール」の存在を「検視」で発見した後、回復したばかりの「エリザベス」は無理して「洞視」を使わなかった。",
-			bgm = "battle-boss-ucnf",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "その後「ホーネット」たちを訓練場へ招き、戦術面から全員の戦闘能力の向上を図ろうとした時――",
 			typewriter = {
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "第7艦隊に随行していた「AIプロトコルウォーフェア-玉輪」から出撃命令が届いた。",
 			typewriter = {
@@ -50,10 +50,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「前線より緊急警報を受信」",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「アラスカ司令部の管轄エリア内で『侵食天象』が発生。原因不明の局地的な時空異常も確認」",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「駐在艦隊である理事会第7任務艦隊は直ちに現地に直行し、『侵食天象』を解除し、時空異常の発生原因を突き止めるべし」",
 			typewriter = {
 				speed = 0.05,

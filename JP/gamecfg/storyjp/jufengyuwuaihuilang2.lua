@@ -8,8 +8,8 @@ return {
 			asideType = 1,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -39,20 +39,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_524",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "スローンポリスは六つの「黄金航路」が交わる地にあり、新世界へ向かう最初の寄港地でもある。",
+			bgName = "star_level_bg_524",
 			bgm = "theme-crownpolis",
+			say = "スローンポリスは六つの「黄金航路」が交わる地にあり、新世界へ向かう最初の寄港地でもある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			hidePaintObj = true,
 			say = "その比類なき繁栄で諸ポリスの頂に立ち、その住民権ひとつのために身代を潰す者も後を絶たない。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			hidePaintObj = true,
 			say = "そんな街の片隅で今、懸命に気配を殺した小柄な影が、絶え間なく行き交う商船を隠れ蓑にして外海へと逃れようとしていた。",
@@ -84,9 +84,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "スローンポリス",
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -96,17 +96,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "遥か後方へ遠ざかったポリスの宮殿を振り返る少女の口元には、抑えきれない笑みが浮かんでいた。",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "追っ手がいないことを確かめると、リヤラ・ベイは一気に速度を上げ、詩と自由の待つ彼方へと駆け出した。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "ふと、リヤラは発つ直前に目にした光景を思い出した。",
@@ -241,11 +241,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ステラポリスが高位の使節団を送ってきてたけど、いったい何の用だったんでしょう……？",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "輝かしい未来に思いを耽る少女は、迫ってくる存在に気づいていなかった。",
@@ -331,8 +331,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "壁雲の守り手",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ヤーンバアデン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "目標を捕らえた。仕掛ける",
 			typewriter = {
@@ -346,8 +346,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "壁雲の守り手",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ヤーンバアデン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "確保まで……あと5分",
 			typewriter = {
@@ -358,9 +358,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "スローンポリス",
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -370,17 +370,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "迫りくる「危険」に、リヤラもようやく気づいた。",
@@ -449,27 +449,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "その時、空が不意に暗くなった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -492,8 +492,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "雲が陽を遮ったのではなく、天幕が歪みながら書き換えられている。",
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "昼間には見えない星々が一つ、また一つと姿を現し、そしてゆっくりと海面へ落ちていく。",
@@ -553,8 +553,8 @@ return {
 			asideType = 1,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

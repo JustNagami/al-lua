@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-antix-past",
 			side = 2,
 			bgName = "star_level_bg_538",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-antix-past",
 			nameColor = "#A9F548FF",
 			say = "――――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "戦闘は黄昏から深夜へ、そして夜明けまで続いている。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "仲間たちは各作戦区域であらゆる手段を尽くして外なる獣の群れの力を消耗させていったが、こちらの活動領域は狭まりつつあった。",
 			typewriter = {
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "一晩の戦闘を経て、ほぼ全ての敵が攻撃目標を薔薇の塔に改め、満月の蕾周辺の残骸はそれ以上増えなくなった。",
 			typewriter = {
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "…が、今度は薔薇の塔周辺の作戦区域で残骸が積み上がってきたため、偽相体がいつ現れてもおかしくなくなった。",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "夜明けが近い。ライオンと「エリザベス」はすでに第1作戦区域へ撤退し新たな防衛ラインを構築し始め、コンパイラーもリソースをそちらへ移した。",
 			typewriter = {
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "こちらはといえば、ミスD、コンパイラーと共に薔薇の塔に帰還する手筈になっていたが……",
 			typewriter = {
@@ -139,8 +139,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "わああああ、助手助手助手！！",
 			typewriter = {
@@ -149,8 +149,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -197,27 +197,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
-			say = "指揮中枢のモニター越しで、偽相体が残骸から誕生する瞬間を目撃した。",
 			bgm = "theme-objectx-spread",
+			say = "指揮中枢のモニター越しで、偽相体が残骸から誕生する瞬間を目撃した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -236,8 +236,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -254,8 +254,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -272,8 +272,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -290,8 +290,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -321,8 +321,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -339,8 +339,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -357,8 +357,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -375,8 +375,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -406,8 +406,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -424,8 +424,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -442,8 +442,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -460,8 +460,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -491,17 +491,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "まずいことに、偽相体の群れはコンパイラーの指揮中枢に近い場所に現れた。",
 			typewriter = {

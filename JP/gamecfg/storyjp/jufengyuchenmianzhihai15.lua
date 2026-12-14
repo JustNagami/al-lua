@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_2",
+			bgm = "battle-nightmare-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "聖殿地下・「女神主機」にて",
-			bgm = "battle-nightmare-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "大広間の中央には、地面から天井まで衝くほどの巨大な機械が鎮座していた。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "不規則な形の金属からなる外殻には金色の模様が飾られている。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "大広間の隅っこに立っているファンシーは触手でセイレーンの機械を指した。",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "辺りから危険な気配は感じない。",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "―――――！",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "機械に近づいた途端、カバンからタブレットが起動する音が鳴った。今まで沈黙していた「たーみなる」が突如光りだしたのだ。",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔導書たーみなる",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔導書たーみなる",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "「女神主機」を確認していると、すぐにセイレーン設備によくある「視覚インターフェイス」を見つけた。",
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔導書たーみなる",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "女神主機・コンパイラーの翼",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "いざという時にウィルスに邪魔されないよう、まずはセキュリティチェックを行った。",
@@ -541,8 +541,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "セルフチェックプログラムを立ち上げ、ログを呼び出して使えそうな情報を調べることにした。",
@@ -650,8 +650,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "やがてセルフチェックプログラムが終了し、画面には「異常なし」と表示された。",
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "イングラハムやヘレナたちから教えてもらった知識を思い出しつつ、システムに残された手がかりを探そうとしたが……",
@@ -700,8 +700,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "しばらく努力したが、自分の腕では無理だと気付かされた。",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "ファンシーのほうに振り向くと、彼女は触手を軽くバタバタさせていた。",
@@ -848,8 +848,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "「たーみなる」に助けてもらい、外へと繋がっている隠し通路を開いた。",
@@ -915,8 +915,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔導書たーみなる",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "古の遺産",
 			hidePaintObj = true,

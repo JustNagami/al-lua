@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
-			say = "暑い夏の午後。空腹の中、セミの大合唱をじっと聞きながら出前の到着を待っていた。",
 			bgm = "story-villaisland-night",
+			say = "暑い夏の午後。空腹の中、セミの大合唱をじっと聞きながら出前の到着を待っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			say = "その時、「ピンポンピンポン」と誰かがインターホンを鳴らした。",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "ヴィラのインターホンが繋がると、見慣れた姿――ギャラントの姿が映し出された。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,10 +92,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――警備隊隊長が出前配達もやるのか……？リゾート再建計画は大変なんだな…",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――出来立て熱々だな…こんな炎天下でご苦労さま！ありがとう！",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大変そうだから、ちゃんと休憩を取るんだよ？",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――中に入ってちょっと休まないか？",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――休憩しておいたほうが配達の効率が上がるかもよ",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――それにこんなに大きいピザは誰かと一緒に食べたいなと思ってたところだ",
 			typewriter = {
 				speed = 0.05,
@@ -356,14 +356,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "その言葉を聞くと、ギャラントの目が一瞬で輝き出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,14 +411,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "満足そうにピザを食べているギャラントだが、汗でジャケットが肌に貼りついていることに気づいていなかった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,10 +429,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――まずは汗を拭いて上着を脱ごう。でないと風邪を引いてしまうよ",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――もぐもぐ…美味い！これはもう一切れ欲しくなる…",
 			typewriter = {
 				speed = 0.05,

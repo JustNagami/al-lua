@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "story-ironblood-strong",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――――！！！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――――！！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,11 +76,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "外なる獣の群れ",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――――！！！！",
 			typewriter = {
 				speed = 0.05,
@@ -99,8 +99,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_crystal_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -117,9 +117,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_crystal_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -136,9 +136,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -155,9 +155,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_crystal_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -174,9 +174,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -195,10 +195,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
+			side = 2,
 			say = "時間が経つにつれ「外なる獣」の群れは数を増やしている。",
 			typewriter = {
 				speed = 0.05,
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "戦況はあっという間に絶望的なものになった。",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "最大限に努力したものの、通信がつながっている仲間たちが一人また一人と減っていく。",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "撤退することはもはや不可能だ。",
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "必勝を期した作戦だというのに、現実は惨敗。",
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "通信機から聞こえたデュイスブルクの声が悔しさと悲しさで震えている。",
@@ -327,12 +327,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "辺りが死のような静寂に包まれた。",
@@ -454,12 +454,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -505,28 +505,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "量産艦が爆発した衝撃で、意識が虚無へと投げ込まれた。",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "量産艦が爆発した衝撃で、意識が虚無へと投げ込まれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -534,21 +534,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "謎の音",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "――――",
-			blackBg = true,
 			soundeffect = "event:/ui/xipai",
+			blackBg = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "耳元にカードをシャッフルする音が聞こえてきた――",

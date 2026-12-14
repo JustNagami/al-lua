@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-starbeast",
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			say = "水銀のように光り輝く海面で、異形の巨獣が暴れ回っている。",
@@ -83,10 +83,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "ホーネット(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "エンプラ姉、ヨークタウン姉さん、あの奇妙な敵も……偽相獣なの？",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "ヨークタウン(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "あれはまだ形成されていないクラスVI……いいえ、クラスVIIかもしれないわ",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エンタープライズ(META)",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ホーネット(META)",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,10 +136,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "ホーネット(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "こうして……姉さんたちと肩を並べて戦える日が来るなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ホーネット(META)",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -163,10 +163,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "ホーネット(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "全力で戦うわ！",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エンタープライズ(META)",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エンタープライズ(META)",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エンタープライズ(META)",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -218,10 +218,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "ヨークタウン(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……大丈夫よ。今日の環境は私の存在を証明する条件が安定してるから",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "ヨークタウン(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "みんな頑張っているのに、見ているだけなんてできないわ",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "ヨークタウン(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "心配しないで、全力を出さなければ問題ないはずよ",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "ヨークタウン(META)",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "むしろあなたこそほどほどにね……空間の安定性を壊したりして、ムーンの支援を妨げないように",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エンタープライズ(META)",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -286,10 +286,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "ホーネット(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……え？？",
 			typewriter = {
 				speed = 0.05,

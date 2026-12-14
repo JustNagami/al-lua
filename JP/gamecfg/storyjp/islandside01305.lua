@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01305",
 	mode = 10,
+	id = "ISLANDSIDE01305",
 	map = {
 		{
 			100200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "talk",
 			characterId = 0,
 			say = "――倉庫はぐちゃぐちゃだったけど、なんとか肥料は見つけられた",
-			animation = "talk",
 			face2Face = {
 				{
 					0,
@@ -34,35 +34,35 @@ return {
 			}
 		},
 		{
+			say = "良かった！今手続きするね～",
 			animation = "clap",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "良かった！今手続きするね～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――助かったよ、ありがとう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "どういたしまして。指揮官の助けになれただけで十分嬉しいから",
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "どういたしまして。指揮官の助けになれただけで十分嬉しいから",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "ラベンダー用の肥料をラコニアに渡そう。",
 			typewriter = {
 				speed = 0.05,

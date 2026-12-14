@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -16,28 +16,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_bianzhihua_3",
+			bgm = "battle-xinnong-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "鳥居、そしてまた鳥居。無数の夢を観て、数え切れないカケラを綴り続けてきた。",
-			bgm = "battle-xinnong-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "どれも悲劇であり、いずれも金色の光を放つ蝶が舞い散る結末で締めくくられる。",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "しかし、信濃はだんだん夢の意義を飲み込んだ。",
@@ -70,10 +70,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妾がいることで金色の蝶が増え、そして金色の蝶で悲しき結末もまた良き方向へ……",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しからば……妾はただ全ての夢を観て、蝶を集めるのみ……",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "一つまた一つと夢を渡り続けていく中で、光る鳥居がだんだんと少なくなる一方で、夢の境界に現れる金色の蝶は増えていく。",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "そしてようやく鳥居は最後の一基のみとなり――",
@@ -117,30 +117,30 @@ return {
 			}
 		},
 		{
-			actor = 307080,
-			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "この先にあるので最後………",
 			bgm = "battle-nightmare-theme",
+			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "この先にあるので最後………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_3",
 			hidePaintObj = true,
 			say = "思わぬ存在が夢境の洞天に現れ、信濃の進む道を阻んだ。",
@@ -188,10 +188,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "汝は……「扶桑」……？",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "汝はなにゆえ妾を阻む……？",
 			typewriter = {
 				speed = 0.05,
@@ -229,10 +229,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ワタツミを敬い、ワタツミを避けるのは正しき道なり",
 			typewriter = {
 				speed = 0.05,
@@ -243,10 +243,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "どうか宝器を遠ざけ、夢の世界を遠ざけてくださいませ。ここにあるものに信濃さんが触れるべきではありません",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官は今、妾の力を必要としている…",
 			typewriter = {
 				speed = 0.05,
@@ -271,10 +271,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どんな理由があろうと…阻むことを望まず…",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……相変わらずですね。信濃さん",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そこまで拘るのでしたら……結局、過去と同じ結末になりましょう",
 			typewriter = {
 				speed = 0.05,
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "恨まれても構いません。扶桑、御身を止めさせていただきます――",
 			typewriter = {
 				speed = 0.05,
@@ -324,9 +324,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_canghongzhiyan_cg2",
+			mode = 1,
+			hidePainting = true,
 			sequence = {
 				{
 					"",
@@ -334,17 +334,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -364,13 +364,13 @@ return {
 			}
 		},
 		{
-			actor = 307080,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg2",
+			dir = 1,
+			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "構造が複雑……理を用いて解くのに時間がかかり申す……",
 			typewriter = {
 				speed = 0.05,
@@ -378,13 +378,13 @@ return {
 			}
 		},
 		{
-			actor = 307080,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg2",
+			dir = 1,
+			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なれば…力ずくで突破するのみ……",
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -416,13 +416,13 @@ return {
 			}
 		},
 		{
-			actor = 307080,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg2",
+			dir = 1,
+			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……一寸光陰、惜しみ申す",
 			typewriter = {
 				speed = 0.05,
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -456,9 +456,9 @@ return {
 		{
 			portrait = 303190,
 			side = 2,
+			dir = 1,
 			hidePainting = true,
 			bgName = "bg_canghongzhiyan_cg2",
-			dir = 1,
 			bgm = "battle-unzen-2",
 			actor = 303190,
 			nameColor = "#A9F548FF",
@@ -469,17 +469,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -487,8 +487,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg2",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -499,13 +499,13 @@ return {
 			}
 		},
 		{
-			actor = 307080,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg2",
+			dir = 1,
+			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……雲仙…？！",
 			typewriter = {
 				speed = 0.05,
@@ -543,9 +543,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_canghongzhiyan_cg3",
+			mode = 1,
+			hidePainting = true,
 			sequence = {
 				{
 					"",
@@ -553,17 +553,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg3",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -598,13 +598,13 @@ return {
 			}
 		},
 		{
-			actor = 307080,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg3",
+			dir = 1,
+			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "汝と大和の気遣いに礼を申す……！",
 			typewriter = {
 				speed = 0.05,
@@ -612,28 +612,28 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg3",
-			hidePaintObj = true,
+			hidePainting = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "結界が破壊され、再び鳥居に集まった金色の蝶々は眩しい光を放つ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg3",
 			hidePaintObj = true,
 			hidePainting = true,

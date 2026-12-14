@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,11 +18,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "夜。屋上。追い詰められた怪盗少女がこっちに振り返り、少しぎこちない笑顔を浮かべた。",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "夜。屋上。追い詰められた怪盗少女がこっちに振り返り、少しぎこちない笑顔を浮かべた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -45,10 +45,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんて嘘よ♪勝負はまだこれからだもん",
 			typewriter = {
 				speed = 0.05,
@@ -59,10 +59,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ名探偵さん、度胸があるならついてきなさいな？",
 			typewriter = {
 				speed = 0.05,
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "怪盗少女がそのまま屋上から飛び降りると、背中から多くの触手がぐっと伸び、濃霧の中で鮮やかに咲いた花のように広がった。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "――そう。彼女は明らかに人間ではなく、「フランケンシュタイン」とも呼べる造られし「怪物」なのだ。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "彼女の出自を知る者は誰もいない。だが、街から次々と消えた宝が、今の彼女は紛れもなく「怪盗」であることを物語っていた。",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "そして、犯行現場で足取りを掴んでから、自分は探偵として彼女との終わりなき「キャッチ・ミー・イフ・ユー・キャン」に嵌ってしまったのだ。",
@@ -130,10 +130,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あはは～、今回も私の勝ちね。つまんなーい。はい、宝石は返すわよ～",
 			typewriter = {
 				speed = 0.05,
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "落ちているにも関わらず、彼女は冗談めかして宝石をこちらに投げ返してきた。",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "赤い影が霧に消えつつある中、からかう声が尚も耳に残り――",
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "宝石をキャッチし、躊躇なく後を追って飛び降りた。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "耳元で風が唸り、決して心地いいとは言えない落下感に包まれていく。",
@@ -207,10 +207,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え～、もう返したのに、どうしてまだ追いかけてくるの？",
 			typewriter = {
 				speed = 0.05,
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "「怖い」と口にしながら、アミティからわずかの動揺も感じられなかった。むしろ口元には微笑みさえ浮かんでいた。",
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "追っかけてきたのは――本当は私を守るためでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "風の音がますます強くなり、二人の落下劇もいよいよ終わりが近付いた。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "咄嗟にグラップリングガンの標的を決め、アミティに手を差し出した。",
@@ -347,10 +347,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あはははは～、あなたにそこまでさせる価値があるのね",
 			typewriter = {
 				speed = 0.05,
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "この世で最も貴重な宝物を見つけたかのように、怪盗少女の目は輝いていた。",
@@ -372,10 +372,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これで本当に「逃げられない」わ～",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "そう言いながら、アミティはこっちの手をしっかりと掴んだ。",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "背中の触手で壁の突起物にしっかりと掴まり、強引に落下を止めた。",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "そして挑発しているかのように、勢いよく身体をこっちに押し付けてきた。",
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなた自ら選んだ道よ？",
 			typewriter = {
 				speed = 0.05,

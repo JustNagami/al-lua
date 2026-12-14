@@ -7,11 +7,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――これが…パサデナたちにデザインを依頼された新しいイベント？",
 			bgm = "story-richang-1",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――これが…パサデナたちにデザインを依頼された新しいイベント？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,9 +21,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "TBから受信したドキュメントを開くと、ついこの間、パサデナから新しいイベントを催したいと言われたことを思い出した。",
@@ -45,10 +45,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "肯定。企画者たちは参加者に「ハッピー・サプライズ・ドキドキ・ハラハラ」なる感情を体験したいと希望していました",
 			typewriter = {
 				speed = 0.05,
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "なんとも言えない気持ちで、ドキュメントの説明ページに目を通した。",
@@ -166,12 +166,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
-			say = "――「特別オークション！」",
 			fontsize = 60,
+			say = "――「特別オークション！」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -181,10 +181,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "イベントはパサデナやアルバコアなどが提案したもので、母港トレンドの分析が取り込まれている設計です",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ですが、「ランダムボックス」を採用していることから、受容度についてはまだ一定のリスクが存在します",
 			typewriter = {
 				speed = 0.05,
@@ -209,10 +209,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "リスクはナカーマ☆",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ランダムボックスとオークションを組み合わせたイベントなんて、響きからして面白いと思わない？",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "窮地に追い込まれたのに、一発で激レアが出て土壇場での大逆転！ドキドキハラハラしそうじゃない？",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えへへ、指揮官がTBにイベントのことを聞く前からもう外にいたよ～",
 			typewriter = {
 				speed = 0.05,

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_490",
+			bgm = "story-amahara-stage2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "荒れる雲海と共に、新しいエリアへやってきた。",
-			bgm = "story-amahara-stage2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -69,10 +69,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_490",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うふふ、ならもう一度よく見てご覧？",
 			typewriter = {
 				speed = 0.05,
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "近江が幻夢石を額に当てた。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
 			say = "すると、幻夢石が泡ぶくのように破裂して消えたと同時に、周囲の景色も一変した。",
@@ -102,28 +102,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_111",
+			bgm = "story-amahara-stage3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "自分は楼閣の中で縁側の外の無限に広がる水面を眺めていた。",
-			bgm = "story-amahara-stage3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -134,10 +134,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今度は何が見えてる？",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天域アマハラの中での移動だから、もちろん景色は雲海仙境だけ…",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "せっかくなら、やっぱり新しい景色を見ないと",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それに、あれは海じゃなくて湖",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "色々あって、1個の幻夢石が創り出せる空間の大きさには上限があるの。ちょうど、今目の前に広がった湖がその限界ね",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だってここは夢のようなものだから。広ければ広いほど不確定要素が多くなって、作ってからの確認や、定着させるための手間も膨らんでいくの",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それについては大丈夫。負の感情は全部アマハラにあるたくさんの法陣によって抑え込んでるから",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "悪夢に出てくる化生が暴れ回る心配はしなくていいわ",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そろそろ「雲海の佳醸」をいただくとしましょう",
 			typewriter = {
 				speed = 0.05,
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "近江が軽くひょうたんを叩くと、中から液体がらせん状に流れ出し、テーブルにある盃を満たした。",
@@ -427,10 +427,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それと、雲海の佳醸にも特性があり、飲んだあとしばらくの間は恩恵を受けられます",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "道を急ぐのも、幻夢石で空間を創り出すのも、全部楽にできるようになりますよ",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（登録、そしてチューニングをするだけね）",
 			typewriter = {
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "「ヘレナ」の通信から声が再び聞こえてきた。",
@@ -494,10 +494,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（技術に対する重桜のパッケージング、そのもう一つの典型例ね）",
 			typewriter = {
@@ -509,10 +509,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（天域アマハラの管理者は、飲酒という行為で登録認証を設定したようね）",
 			typewriter = {
@@ -524,10 +524,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（だから、この後行うであろう、天域アマハラの編集と改変――空間の展延権限を得るためには、まずアカウントを登録する必要がある）",
 			typewriter = {
@@ -539,10 +539,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（そしてアマハラの環境への適応ってのは…一種のチューニングよ）",
 			typewriter = {
@@ -554,10 +554,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（要は「お酒」も、さっき言ってた「飲む行為」も同じで、一種の象徴に過ぎないから）",
 			typewriter = {
@@ -569,10 +569,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（もし私が管理者なら……うーん、コーラにしようかな）",
 			typewriter = {
@@ -584,10 +584,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（この辺の原理は少し複雑だから、説明を省くね。指揮官、ここまで聞いたら色々理解しやすくなったんじゃないの？）",
 			typewriter = {
@@ -612,10 +612,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（まだよ。指揮官のことが心配になって途中で様子を見に来たの）",
 			typewriter = {
@@ -627,10 +627,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（初歩的な調査でわかったことだけど、これは神石に対するある種の高度な使用法みたい）",
 			typewriter = {
@@ -642,10 +642,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（技術そのものには一定のリスクがあるけど、加工者の腕によってそのリスクは減らせるわ）",
 			typewriter = {
@@ -657,10 +657,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（幻夢石を手に入れても、すぐには使わないでね。先に分析させてほしいわ）",
 			typewriter = {
@@ -672,10 +672,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（私、気になってるの。大和はどうやってこんな技術を手に入れたのか……）",
 			typewriter = {
@@ -687,10 +687,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様、まだ何か心配事でも？何なりとお申し付けください。この白鳳が全部答えて差し上げますわ",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（あ、そうそう。今の私たちの時間は完全に現実とリンクしてるわ）",
 			typewriter = {
@@ -716,10 +716,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_111",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（事情を知らない人からしたら、指揮官はずっとボーっとしてるように見えちゃうから）",
 			typewriter = {
@@ -754,8 +754,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "迷わず盃に満ちた美酒を飲み干した。",
@@ -765,8 +765,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "――スッキリした甘さがあり、花と果実の独特な香りも帯びていて……",
@@ -779,10 +779,10 @@ return {
 			portrait = "zhihuiguan",
 			oldPhoto = true,
 			side = 2,
-			nameColor = "#A9F548FF",
+			stopbgm = true,
 			blackBg = true,
 			actor = 0,
-			stopbgm = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――スッキリした甘さがあり、花と果実の独特な香りも帯びていて……",
 			typewriter = {
@@ -794,19 +794,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "（……あれ？）",
 			bgm = "story-amahara-stage3",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（……あれ？）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "一瞬、何やら既視感を覚えた。この酒を飲むのは初めてじゃない、と",

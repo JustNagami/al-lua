@@ -225,8 +225,8 @@ var_0_0.ACTION_REPOSON_TYPE_ALL_FOLLOWER = 3
 var_0_0.ACTION_REPOSON_TYPE_RANDOM_FOLLOWER = 4
 var_0_0.TakePhotoModel = {
 	Third = 3,
-	None = 1,
-	First = 2
+	First = 2,
+	None = 1
 }
 var_0_0.TakePhotoUnitId = 20024
 var_0_0.OnlyShowOwnedFrame = true

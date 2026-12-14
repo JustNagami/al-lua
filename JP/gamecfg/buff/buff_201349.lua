@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025医院活动 探索计数 4层效果 旋涡易伤",
 	init_effect = "",
+	name = "2025医院活动 探索计数 4层效果 旋涡易伤",
+	time = 0,
 	stack = 1,
 	id = 201349,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.5
+				number = 0.5,
+				attr = "injureRatio"
 			}
 		}
 	}

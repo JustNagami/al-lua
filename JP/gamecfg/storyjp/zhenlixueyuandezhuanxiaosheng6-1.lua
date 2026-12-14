@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "校舎の奥へ進んでいくと、低い唸り声が幾度も響いた。",
+			NextIcon = 1,
 			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "校舎の奥へ進んでいくと、低い唸り声が幾度も響いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -45,10 +45,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "今のは……一体……",
 			typewriter = {
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_311",
 			mode = 1,
+			bgName = "star_level_bg_311",
 			sequence = {
 				{
 					"",
@@ -79,8 +79,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "katong_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -97,9 +97,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "katong_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -116,9 +116,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "katong_zhongxun",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -135,9 +135,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "katong_zibao",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -154,8 +154,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "katong_zibao",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -172,9 +172,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "katong_zibao",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -193,12 +193,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			NextIcon = 1,
 			actorName = "富？",
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "毎日金貨の山でスヤスヤ♪",
 			typewriter = {
 				speed = 0.05,
@@ -206,8 +206,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "katong_hangmu",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.3
@@ -226,12 +226,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			NextIcon = 1,
 			actorName = "甘味？",
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "キャンディは泉みたいに流れてきてサラサラ♪",
 			typewriter = {
 				speed = 0.05,
@@ -239,8 +239,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "katong_zibao",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.3
@@ -259,12 +259,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			NextIcon = 1,
 			actorName = "美味いもん？",
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "三食とも美味しい肉でジュルリ♪",
 			typewriter = {
 				speed = 0.05,
@@ -272,8 +272,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "katong_zhongxun",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.3
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "あの怪物たち……キャンディでできてるの？",
 			typewriter = {
@@ -310,10 +310,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "それに金貨と……ローストチキン？",
 			typewriter = {
@@ -325,10 +325,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――こいつらが願いから生まれた怪物ってわけか",
 			typewriter = {
 				speed = 0.05,
@@ -339,10 +339,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "幸せになりたくて願ったはずなのに、どうして誰かを傷つける怪物になってしまうのかしら……",
 			typewriter = {
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -363,13 +363,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_311",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "大丈夫、先生があなたたちを守るわ",
 			typewriter = {
 				speed = 0.05,
@@ -380,10 +380,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "普段はだらけてるように見えるかもだけど……いざ戦えばあたし、結構強いからね……",
 			typewriter = {
@@ -395,10 +395,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_311",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "正確に言うと、あたしに仕える幽霊たち、なんだけどね",
 			typewriter = {

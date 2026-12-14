@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01003",
 	mode = 10,
+	id = "ISLANDSIDE01003",
 	map = {
 		{
 			100300,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "何か私にしてほしいことがあるの？",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "何か私にしてほしいことがあるの？",
 			face2Face = {
 				{
 					0,
@@ -41,84 +41,84 @@ return {
 			}
 		},
 		{
+			say = "……なるほど、そういうこと！",
 			animation = "curious",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "……なるほど、そういうこと！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "パトリックを応援したいなら……もっと依頼を出してあげればいいじゃない！",
 			subName = "物流スタッフ",
 			characterId = 100300,
-			say = "パトリックを応援したいなら……もっと依頼を出してあげればいいじゃない！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "そうすれば、指揮官が彼女の能力を信頼してるって伝わるはず",
 			animation = "clap",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "そうすれば、指揮官が彼女の能力を信頼してるって伝わるはず",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――…本気にしていいの？",
 			animation = "talk",
 			characterId = 0,
-			say = "――…本気にしていいの？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "冗談だってば！",
 			animation = "scare",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "冗談だってば！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "物流スタッフ",
-			characterId = 100300,
 			say = "でも、こういうことは私に聞いても意味ないよ",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "物流スタッフ",
 			characterId = 100300,
-			say = "やっぱりパトリック本人が、自分に何が必要か一番わかってるだろうし",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "やっぱりパトリック本人が、自分に何が必要か一番わかってるだろうし",
+			subName = "物流スタッフ",
+			characterId = 100300,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "――なるほど、一理あるな。ありがとう、ステファン",
 			animation = "nod",
 			characterId = 0,
-			say = "――なるほど、一理あるな。ありがとう、ステファン",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "私は何もしてないよ。いいお知らせを楽しみにしてるからね",
 			subName = "物流スタッフ",
 			characterId = 100300,
-			say = "私は何もしてないよ。いいお知らせを楽しみにしてるからね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

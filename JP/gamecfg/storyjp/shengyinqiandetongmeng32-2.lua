@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			bgName = "bg_hrr_cg8",
+			mode = 1,
 			bgm = "story-hrr-pv",
 			sequence = {
 				{
@@ -14,9 +14,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg8",
 			say = "――――！",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_hrr_cg8",
 			factiontag = "神聖総連帝国",
 			nameColor = "#A9F548FF",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_4",
 			say = "少女たちの突撃により、聖印同盟軍は破竹の勢いで前進し、帝国の防壁から塔までの安全経路を確保できた。",
 			typewriter = {
@@ -153,17 +153,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -176,9 +176,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "よろしい！大儀よ、戦士たち！",
 			typewriter = {
 				speed = 0.05,
@@ -191,9 +191,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "これからは私が活躍する時間よ！",
 			typewriter = {
 				speed = 0.05,
@@ -206,9 +206,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "法聖の名において、ここへ神の眼差しを召喚せん――",
 			typewriter = {
 				speed = 0.05,
@@ -221,9 +221,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "――「神よ、この地の汚濁を浄化したまえ」",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg9",
 			mode = 1,
+			bgName = "bg_hrr_cg9",
 			sequence = {
 				{
 					"",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "空に浮かぶ太陽が、巨大な目に変わった。",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲッツ・フォン・ベルリヒンゲン",
+			side = 2,
 			bgName = "bg_hrr_cg9",
 			factiontag = "神聖総連帝国",
 			nameColor = "#A9F548FF",
@@ -274,9 +274,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "まさしく～！神の眼差しを受ける者よ、誇り高く戦いなさい！",
 			typewriter = {
 				speed = 0.05,
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "巨大な目に注視される中、黒い塔が派手に崩れ始めた。",
 			typewriter = {
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "それだけでなく、黒き領域自体が広範囲で無害な灰に変化していく。",
 			typewriter = {
@@ -309,9 +309,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "指揮官、私の法聖儀式が終わったわ。どう？派手だったかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -337,9 +337,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "おーっほっほっほー！",
 			typewriter = {
 				speed = 0.05,
@@ -352,9 +352,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "ほほほ……あれ、突然力が抜けたような……",
 			typewriter = {
 				speed = 0.05,
@@ -367,9 +367,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「法聖」",
 			dir = 1,
+			actorName = "マルコ·ポーロ",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
 			say = "……どういうこと？",
 			typewriter = {
 				speed = 0.05,

@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "光と影が現れてから、自分の視野が一瞬戦場全体を俯瞰する形になっていた。",
 			bgm = "theme-glorious-meta",
+			say = "光と影が現れてから、自分の視野が一瞬戦場全体を俯瞰する形になっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "だが次の瞬間、意識は作戦指揮室の扉の前へと戻っていた。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "扉は固く閉ざされていたが、向こうでどんな奇跡が引き起こされているかはもう分かっていた。",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "「グロリアス」の邪魔をせず、エリザベスとライオンに薔薇の塔で起きている事象について説明した後、コンパイラーたちとともに戦力の再配置を行った。",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "現在、「エリザベス」は「クイーンズライト号」を引き上げ、コンパイラーのボディも薔薇の塔へと戻っている。",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "相変わらずあちこちに神出鬼没するセイレーンの量産型艦隊がまだあるが、戦いは輝く薔薇の塔に委ねることにした。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "薔薇の塔による攻撃が艦隊と連携できないという技術的理由もあるためだ…",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "それに今、偽相物にまともなダメージを与えられるのは薔薇の塔だけだからだ。",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "今できることは待機と、自らのコンディションを整えることだけだ。",
 			typewriter = {
@@ -115,8 +115,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			actor = 201380,
 			dir = 1,
+			actor = 201380,
 			nameColor = "#A9F548FF",
 			say = "クレオパトラ……トリニダード……ギャラント……",
 			typewriter = {
@@ -128,17 +128,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "薔薇の塔による攻撃は徐々に弱まり、「上がり潮」も次第に沈静化し始めている……いよいよ、最終判断を下す時が来た。",
 			typewriter = {
@@ -444,17 +444,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

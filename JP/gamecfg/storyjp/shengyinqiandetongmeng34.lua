@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_firedust_5",
+			bgm = "theme-thehierophantv",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "黒き太陽が一瞬にして中天に懸かり、またすぐに消えた。",
-			bgm = "theme-thehierophantv",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,16 +25,16 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					interlayer = 1001,
 					name = "yuanzhou_juqing01",
-					interlayer = 1001
+					active = true
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "無限に広がる純白の世界。",
 			typewriter = {
@@ -42,17 +42,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -73,10 +73,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900357,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "まるで彫像のようにハイエロファントがそこに静かに佇んでいる。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "その姿は儚く、触れれば弾けて消えそうなうたかたのように。",
@@ -123,10 +123,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900357,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "返事はない。その目もまた光を宿していない。",
@@ -174,10 +174,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900357,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "返事はない。その目もまた光を宿していない。",
@@ -222,27 +222,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "目の前の彫像の幻影に答えを求めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "すると、程なくして一つの扉が浮かび上がった。",
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "手を伸ばしてドアに触れると、目の前の世界が変形していく――",
@@ -272,9 +272,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-unknown-undefined",
 			sequence = {
 				{
@@ -295,8 +295,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -304,10 +304,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_aostelab_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_aostelab_2",
 			oldPhoto = true,
 			say = "広い実験室の中。見覚えのある人がホワイトボードに何かを書き込んでいる。",
 			typewriter = {
@@ -315,9 +315,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -325,13 +325,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「教皇」のコミュニケーション特性をエックスに向けるには、どうすればいい？",
 			typewriter = {
 				speed = 0.05,
@@ -339,13 +339,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まず、同じ次元に到達する必要がある",
 			typewriter = {
 				speed = 0.05,
@@ -353,13 +353,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それはコミュニケーションの前提条件だ。情報の次元が違うと、コミュニケーションの意味がなくなってしまう",
 			typewriter = {
 				speed = 0.05,
@@ -367,13 +367,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その条件を達成するためには、2つの方法がある――こちらがエックスの次元へ行くか、エックスをこちら側の次元へ引き下ろすか",
 			typewriter = {
 				speed = 0.05,
@@ -381,13 +381,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "残念ながら、2つ目の方法はおそらく無理だ",
 			typewriter = {
 				speed = 0.05,
@@ -395,13 +395,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こちらと同じ次元にいるすべてのエックスは、もれなく理性のない付着物だ",
 			typewriter = {
 				speed = 0.05,
@@ -409,13 +409,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それとコミュニケーションを取れる可能性もないし、意味もない",
 			typewriter = {
 				speed = 0.05,
@@ -423,13 +423,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "つまり、残された道はただ1つ――己の次元を上げること",
 			typewriter = {
 				speed = 0.05,
@@ -437,13 +437,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それを実現するための理論は簡単だ",
 			typewriter = {
 				speed = 0.05,
@@ -451,13 +451,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すべての時間に投影を作れば、より高次元で実体を再現できる",
 			typewriter = {
 				speed = 0.05,
@@ -465,13 +465,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "サンプルのスケーリングが十分なら、エックスがどんな次元にいようと、そこへ必ず辿り着ける",
 			typewriter = {
 				speed = 0.05,
@@ -479,13 +479,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……残念なことに、これは審判者計画を実行した後、彼女たちが自ら検証しなければならない",
 			typewriter = {
 				speed = 0.05,
@@ -493,13 +493,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実験場αだけでなく、無数の実験場を使って……",
 			typewriter = {
 				speed = 0.05,
@@ -507,13 +507,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……フッ、無数の実験場が生み出せるのは、無数の可能性だけではないんだ",
 			typewriter = {
 				speed = 0.05,
@@ -521,13 +521,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -535,13 +535,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次に、コミュニケーションに使用できる情報を見つける必要がある",
 			typewriter = {
 				speed = 0.05,
@@ -549,13 +549,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "視覚、嗅覚、聴覚、触覚……コミュニケーションの本質とは、同じ次元にいる2つの実体が有効な情報交換を行うこと",
 			typewriter = {
 				speed = 0.05,
@@ -563,13 +563,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これまでの研究でも、エックスを一種のあるいは1つの独立した高次元実体として見なせるかは、甚だ疑問だ",
 			typewriter = {
 				speed = 0.05,
@@ -577,13 +577,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれは言うなれば、ある種のルール、あるいはルールによって発生した現象のようなもの……",
 			typewriter = {
 				speed = 0.05,
@@ -591,13 +591,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ、その現象には大量の情報が伴う……",
 			typewriter = {
 				speed = 0.05,
@@ -605,13 +605,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "つまり、コミュニケーションの前提は成立しているが、問題はその主体となる実体の方だ",
 			typewriter = {
 				speed = 0.05,
@@ -619,13 +619,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エックスが情報を含んでいても、エックスが独立した実体として見なされないとなると……",
 			typewriter = {
 				speed = 0.05,
@@ -633,13 +633,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その情報を規則正しく組み換え直して、エックスを変換するか……もしくはエックスの実体を構築するのはどうだろうか？",
 			typewriter = {
 				speed = 0.05,
@@ -647,13 +647,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あるいは、自分自身をベースとして、エックスの情報を再統合し……ひいてはコントロールするのは？",
 			typewriter = {
 				speed = 0.05,
@@ -661,13 +661,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はたまた大量の情報で汚染し、本来安定していた構造を破壊すれば、混乱や矛盾、不具合が発生し……弱点を作ることができるのでは？",
 			typewriter = {
 				speed = 0.05,
@@ -675,13 +675,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……これは「凡人」の体で「神」と肩を並べるようなことだ",
 			typewriter = {
 				speed = 0.05,
@@ -689,13 +689,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ハイエロファント、いつか本当に成功したら新しい称号を与えよう",
 			typewriter = {
 				speed = 0.05,
@@ -703,13 +703,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだな……その時は「登臨者」にしよう",
 			typewriter = {
 				speed = 0.05,
@@ -717,28 +717,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-thehierophantv",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "無限に広がる純白の世界で、彫像の幻影が静かにこちらを見つめている。",
-			bgm = "theme-thehierophantv",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -798,10 +798,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
+			side = 2,
 			say = "彫像の幻影との間に、1枚の切り絵が現れた。",
 			typewriter = {
 				speed = 0.05,
@@ -815,8 +815,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "絵には二人の棒人間が描かれている。一人はホラガイの上に座っていて、もう一人は制帽を被っていて、手を振っているようなポーズだ。",
@@ -839,8 +839,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "返事はない。しかし、切り絵に変化が起きた。",
@@ -850,8 +850,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "制帽を被った棒人間は変わらないが、ホラガイに座った方の棒人間は徐々に「分厚く」なっていった。",
@@ -861,8 +861,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "そして、虚空から大量のシールが現れては、棒人間のところに集まり始めた。",
@@ -872,8 +872,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "ホラガイに座っている棒人間は切り絵をはみ出し、やがて彫像の幻影とそっくりな立体的な姿となった。制帽を被っている棒人間は、変わらず絵の中で手を振っている。",
@@ -883,8 +883,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "立体となった棒人間がガバッと平面にいる棒人間を掴んだところで、絵が丸ごと消えた。",
@@ -933,27 +933,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "彫像の幻影は黙ったまま。しかし、少し離れたところにまたもやドアが現れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -961,8 +961,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "手を伸ばしてドアに触れると、目の前の世界が変形していく――",
@@ -972,21 +972,21 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その通りです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -997,26 +997,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1037,27 +1037,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "離れたところに、再びドアが現れる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1078,8 +1078,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "手を伸ばしてドアに触れると、目の前の世界が変形していく――",
@@ -1092,8 +1092,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			oldPhoto = true,
 			dir = 1,
+			oldPhoto = true,
 			actor = 900474,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -1103,8 +1103,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1115,26 +1115,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……なるほど",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1197,10 +1197,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900357,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -1208,8 +1208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "彫像の幻影は一度明滅した。もしかしたら考え込んでいるのかもしれない。",
@@ -1219,27 +1219,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "離れたところに、再びドアが現れる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1260,8 +1260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "手を伸ばしてドアに触れると、目の前の世界が変形していく――",
@@ -1274,8 +1274,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tower",
-			oldPhoto = true,
 			dir = 1,
+			oldPhoto = true,
 			actor = 900478,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -1285,8 +1285,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1309,13 +1309,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "近道を辿りたいなら、ちょっとした代償を支払う必要がある",
 			typewriter = {
 				speed = 0.05,
@@ -1326,27 +1326,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――……代償？",
 			bgm = "battle-thehierophantv",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――……代償？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1357,10 +1357,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900357,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……▇▅代▇▆▅■価■▅……",
 			typewriter = {
 				speed = 0.05,
@@ -1368,10 +1368,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
+			side = 2,
 			say = "ハイエロファントの彫像が突然動き出し、こちらと額を合わせた。",
 			typewriter = {
 				speed = 0.05,
@@ -1389,8 +1389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "幻影なのに、ひんやりした感触を感じた。",
@@ -1400,8 +1400,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "それからふわっとした感覚と共に、視界が急上昇し始めた――",
@@ -1411,9 +1411,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_hrr_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "無限に広がる純白の空間が消え、神聖総連帝国の上空にいた。自分は今ここから戦場全体を見下ろしている。",
 			typewriter = {
@@ -1421,17 +1421,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1458,8 +1458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_5",
 			hidePaintObj = true,
 			say = "空を覆う黒い蝗害をじっと見ていると、ハイエロファントもそれに注目した。",
@@ -1469,8 +1469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_5",
 			hidePaintObj = true,
 			say = "彼女がこんなにも生き生きとした表情を見せたのは、「完璧な未来」のとき以来、2度目のことだ。",
@@ -1532,8 +1532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_5",
 			hidePaintObj = true,
 			say = "ハイエロファントの視線が触れると、無数にあった黒い敵が無害な灰に変化していく。",
@@ -1543,8 +1543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_5",
 			hidePaintObj = true,
 			say = "そして、もとは黒い塔があった5つの場所に、新たに白い塔が建った。",
@@ -1580,27 +1580,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_548",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_548",
 			say = "ハイエロファントが5つの白い塔と一緒に消えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1608,8 +1608,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_548",
 			hidePaintObj = true,
 			say = "自分は急速に降下し、視野が狭まっていく。",
@@ -1645,27 +1645,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "疲労感が濁流のように押し寄せ、意識が段々朦朧となっていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1673,8 +1673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "理性が完全に消える直前、美しい声が聞こえた――",

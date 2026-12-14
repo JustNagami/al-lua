@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"朱染断章\n\n<size=45>二 夢・再現の挽歌</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
-			say = "ここは「再現」の夢――黒鉄の楽章が奏でられる海で、追撃が繰り広げられている。",
 			bgm = "bsm-3",
+			say = "ここは「再現」の夢――黒鉄の楽章が奏でられる海で、追撃が繰り広げられている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,10 +68,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 207020,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ちっ。だがこのまま見逃すわけにはいかない！",
 			typewriter = {
 				speed = 0.05,
@@ -82,10 +82,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 207020,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "まずはその速力を鈍らせる！",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 207020,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ソードフィッシュ隊、発進！ビスマルクを取っ捕まえるぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -112,28 +112,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_bsmlevel",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -273,10 +273,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900262,
 			nameColor = "#FF9B93",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "抵抗をやめたまえ。陛下の名のもとに、あなたをロイヤルに連行し、アズールレーンを裏切った審判を受けてもらうぞ――",
 			typewriter = {
 				speed = 0.05,
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "手を出すんじゃないわ。これは私たちの問題よ",
 			typewriter = {
 				speed = 0.05,
@@ -337,12 +337,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_bsmlevel",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -417,10 +417,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ビスマルクさん、待たせてしまい申し訳ございません。お怪我は大丈夫ですか？",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "フリードリヒ、そして……あなたは？",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天城です。私のことは覚えていますか？",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「重桜の天城」…「赤城の姉」…？",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それで、あっちにいる黒い艦隊は……？",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたはもう「安全」です。ビスマルク",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「安全」……だと？",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "「安全」。ビスマルクはゆっくりとその言葉を噛み締めた。",
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "ビスマルクの目線はテスターに、「天城」に、フリードリヒに、そして己の艤装の上に鎮座している「黒いキューブ」にいった。",
@@ -576,10 +576,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふふ……",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "援軍を連れてビスマルクを助け、「再現」の運命を覆す――それがあなたの計画か？",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたの行動――ここで起きた事象は私たちの約束とは違う",
 			typewriter = {
 				speed = 0.05,
@@ -670,10 +670,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だからここでの全ては現実ではない。そうだろう？",
 			typewriter = {
 				speed = 0.05,
@@ -697,10 +697,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ビスマルクさん…一体何を…？",
 			typewriter = {
 				speed = 0.05,
@@ -724,10 +724,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「現実」を、このまま続けてもいいのではなくて？",
 			typewriter = {
 				speed = 0.05,
@@ -738,10 +738,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自分の道は自分自身のものよ。例えその過程の中で遺憾、離別、間違いがあろうと…",
 			typewriter = {
 				speed = 0.05,
@@ -752,10 +752,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正しき過去なしでは、未来はありえない",
 			typewriter = {
 				speed = 0.05,
@@ -779,10 +779,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "悔しくても、悲しくても、どんなにやり直したくても、正したくても……",
 			typewriter = {
 				speed = 0.05,
@@ -793,10 +793,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たちはそれを受け入れるしかない。受け入れてこそ、未来へと進める",
 			typewriter = {
 				speed = 0.05,
@@ -804,8 +804,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "己の主砲に集中し、手にした忌むべき「力」を発動する。",
@@ -815,8 +815,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "不詳の黒い光が艤装の砲口に集まり、やがて縮退し一つの「点」となる。",
@@ -855,10 +855,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "過去と同じく――テスター、この力であなたの艦隊を粉砕する！",
 			typewriter = {
 				speed = 0.05,
@@ -869,10 +869,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして「再現」された私の運命を…私の最後を受け入れるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -880,8 +880,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "小さな点から力が迸り、無表情のテスター、困惑する天城、微笑むフリードリヒ、ビスマルク自身をも飲み込み――",
@@ -891,28 +891,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲリュオン",
+			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "▁▂▃▄▅▆▇█████▌",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -934,10 +934,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……これが本当の現実ね",
 			typewriter = {
 				speed = 0.05,
@@ -954,10 +954,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほら、あなたも見たでしょう。…過去を受け入れてこそ、未来へと進める",
 			typewriter = {
 				speed = 0.05,
@@ -968,10 +968,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ。より良き未来へと――",
 			typewriter = {
 				speed = 0.05,

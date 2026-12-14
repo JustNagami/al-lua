@@ -9,10 +9,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_150",
-			hideRecordIco = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			bgm = "bar-soft",
+			hideRecordIco = true,
 			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "マッセナの「甘え」攻勢に根負けして、彼女に引っ張られるまま「甘酔の湯」という名の湯へ連れてこられた。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,10 +67,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "――……入浴用のお湯だから、口にするのはやめたほうが……？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,8 +93,8 @@ return {
 			bgName = "star_level_bg_150",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "澄みきった湯が湯口からとくとくと湧き出て、湯船をゆっくりと満たしていく。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -104,11 +104,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "もう待ちきれないと言わんばかりに、マッセナがざぶんと湯船に入り身をひるがえした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,10 +153,10 @@ return {
 			actor = 804011,
 			actorName = "{playername}",
 			bgName = "star_level_bg_150",
+			say = "――果物でも取ってこようか？",
 			side = 2,
 			portrait = "zhihuiguan",
 			hideRecordIco = true,
-			say = "――果物でも取ってこようか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,28 +189,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "さくらんぼを乗せた皿を持って戻ってくると、マッセナは湯船のふちにピタッと張りついて、こっちをじーっと見つめていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -221,11 +221,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "そして目が合った瞬間、彼女は期待に満ちた顔でぱたぱたと手を振った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,11 +259,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "マッセナはぱちぱちとまばたきしながら口を開けて、「食べさせて」とばかりにおねだりしてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -273,11 +273,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "その期待に応えて、さくらんぼを食べさせてあげた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -300,10 +300,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "――そう思ってジュースも用意した",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -325,11 +325,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "うれしそうにグラスを手に取ったマッセナだが……口付ける直前にふと動きをパタリと止めて何かを考え始めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -340,10 +340,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "――どうかした？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -377,11 +377,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "マッセナはこちらの隙を突いて、抱きついて一気に湯船の中に引きずり込んだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,11 +427,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "そう言って彼女はジュースを手渡し、こっちの腕に絡みついた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -441,11 +441,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "飲み交わすうちに、冷たいジュースが彼女の口元からこぼれ落ちる。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

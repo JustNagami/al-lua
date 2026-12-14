@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -22,28 +22,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_170",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "重桜を離れる時が来た。",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "「ヘレナ」が、理由もなく助言を残すはずがない。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "だからエリザベスに連絡を入れておいた。彼女はすぐさま適当な理由をつけて応援を要請してくれた。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "予定通りにいけば、専用機が到着した時点で、「ロイヤル訪問」の任務を正式に受領することになるだろう。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "旅路の途中、眠気がゆっくりと忍び寄り――",
@@ -94,17 +94,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "誰かが、いつの間にか夢の世界へと足を踏み入れた――",
@@ -126,27 +126,27 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 102059,
-			say = "ここは、戦場……？",
 			bgm = "story-worldα-brokenlight",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ここは、戦場……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "まるで世界全てが燃え盛っているようだ。",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "燃える海水。燃える雲。燃え落ちる稲妻……",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "ヘレナは水を巻き上げて熱波を遮ろうとするが、その場から一歩たりとも動けなかった。",
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "近くの残骸が一時的に熱を遮断してくれたことで、わずかながら呼吸を整えることができた。",
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "その瞬間、彼女の視界に映ったものがあった。",
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "燃え盛る嵐が一瞬で呑み込むと、その小さな艦隊はまばゆい閃光とともに消えていった――",
@@ -326,28 +326,28 @@ return {
 		{
 			portrait = 102059,
 			side = 2,
-			bgName = "star_level_bg_493",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "ヘレナ",
-			say = "……？！！！",
+			bgName = "star_level_bg_493",
 			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……？！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -360,13 +360,13 @@ return {
 			}
 		},
 		{
-			actor = 102059,
 			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "…………！！！",
 			bgm = "story-darkplan",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "…………！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -381,17 +381,17 @@ return {
 				3
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "持っているコンパクトミラーに、汗で濡れた顔が映し出されている。",
@@ -438,11 +438,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_170",
-			paintingNoise = true,
-			dir = 1,
-			actorName = "？？？",
-			actor = 900315,
 			nameColor = "#BDBDBD",
+			dir = 1,
+			paintingNoise = true,
+			actor = 900315,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -451,17 +451,17 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_170",
-			mode = 8,
 			nextBgName = "star_level_bg_170",
+			mode = 8,
+			bgName = "star_level_bg_170",
 			blurTimeFactor = {
 				0.7,
 				1
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "その瞬間、ヘレナの目に映ったのはどこか見覚えのある、けれども明らかに「他人」の顔だった。",
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "だが、次の瞬間には何事もなかったかのように元に戻っていた。",
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_170",
 			hidePaintObj = true,
 			say = "何度見てみても、先ほどの何かは現れなかった。",

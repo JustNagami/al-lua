@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-finalbattle-unity",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "オブザーバーのサポートがあるためか、世界各所との通信は至ってスムーズだった。",
-			bgm = "story-finalbattle-unity",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "特異点「ナラク」が現れてから、NA海域中心の特異点もまたその活動が活発化した。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "エンタープライズたちが「ナラク」の対処をしている時、ニュージャージーやエウロパ大陸の各陣営もまたNA海域の対処にあたっているが…",
@@ -55,27 +55,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "アイリス・聖堂",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -86,10 +86,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ジャンヌ、アルジェリー、二人はアイリス艦隊を率いて、NA海域中心部の支援に当たってください",
 			typewriter = {
 				speed = 0.05,
@@ -100,10 +100,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ニュージャージーがそこで指揮をしています。二人にはみんなと一緒に特異点を抑えつつ、指揮官の作戦行動の時間を稼いでもらいます",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、一つになったアイリスの護教騎士の強さをみんなに見せるわ",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "艦隊集結は現地で問題ありません。二人だけでなく即応できる子は出撃準備次第すぐに駆けつけてください",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まだ出撃準備が終わっていない艦隊はジャン・バールがあとで率いて向かいます",
 			typewriter = {
 				speed = 0.05,
@@ -178,13 +178,13 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
+			actor = 802020,
 			hideOther = true,
 			actorName = "二人",
-			side = 0,
+			hidePaintObj = true,
 			say = "はい！",
 			typewriter = {
 				speed = 0.05,
@@ -194,8 +194,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 903020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1185,
 						y = 0
@@ -209,27 +209,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_red_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_red_n",
 			say = "アイリス・鉄血領事施設",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -266,10 +266,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ。必ずや任務を全うするわ",
 			typewriter = {
 				speed = 0.05,
@@ -277,27 +277,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_501",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_501",
 			say = "アイリス・サディア領事施設",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -385,10 +385,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫だヴェネト、分かっている！今回ばかりは敵も味方も驚かせるとも！",
 			typewriter = {
 				speed = 0.05,
@@ -396,27 +396,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_506",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_506",
 			say = "アイリス・審判廷秘密施設",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -427,10 +427,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アイリス、ユニオン、鉄血、サディア、そして「余燼」まで……あ、ロイヤルは動いていないわね",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの「キーロフ」の話によると全ての特異点が制御不能になる恐れがあるらしいけど、今のところ「アヴァロンの扉」はまだ大丈夫みたいね",
 			typewriter = {
 				speed = 0.05,
@@ -455,10 +455,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陛下もよくやっていらっしゃる。ふふふ",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "とはいえ、このまま陛下だけ蚊帳の外だと可哀想だから…",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ロイヤル艦隊、そして信濃たち重桜艦隊…悪いけど指揮官のために一つ頑張ってもらうわ",
 			typewriter = {
 				speed = 0.05,

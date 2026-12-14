@@ -190,14 +190,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 19940,
 	picture = "",
 	desc = "金狮模拟战斗用全弹技能",
 	stack = 1,
-	id = 19940,
+	color = "blue",
 	icon = 19940,
 	last_effect = ""
 }

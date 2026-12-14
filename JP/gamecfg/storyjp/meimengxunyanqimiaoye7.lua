@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "次の演目の場に足を踏み入れた途端、一本の矢がこちらの頬を掠め、木柱に突き刺さった。",
 			bgm = "theme-magicalnight-mystic",
+			say = "次の演目の場に足を踏み入れた途端、一本の矢がこちらの頬を掠め、木柱に突き刺さった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,9 +43,9 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 806021,
 			actorName = "？？？",
+			actor = 806021,
+			nameColor = "#A9F548FF",
 			say = "わあっ！{playername}！ごめんごめん！当たってないよね？！",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫。かすっただけだよ",
 			typewriter = {
 				speed = 0.05,
@@ -119,12 +119,12 @@ return {
 			}
 		},
 		{
-			actor = 806021,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "アクロバットアーティスト",
+			dir = 1,
+			actor = 806021,
 			nameColor = "#A9F548FF",
 			say = "そうだ！こっちに来て手伝って！昔みたいに！",
 			typewriter = {
@@ -138,10 +138,10 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――昔みたいに？",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ、すごかったよ",
 			typewriter = {
 				speed = 0.05,
@@ -285,14 +285,14 @@ return {
 			}
 		},
 		{
-			actor = 806021,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806021,
 			nameColor = "#A9F548FF",
 			say = "褒められた彼女は笑顔が一層輝き、そして何かを思い出したかのように、ふいに抱きしめてきている腕にも力がこもった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……その人ってもしかして自分？",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "団長",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……ついて来て",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "団長",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――正門のほうへ行こう。みんなも連れて",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "団長",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ。そして……",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "団長",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――全員でここを出よう",
 			typewriter = {
 				speed = 0.05,

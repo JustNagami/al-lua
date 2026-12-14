@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"SPストーリー\n\n<size=45>その手で開封してくださいませ</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
-			say = "夕暮れ時、日常業務をこなしていると、ちょうど大鳳から電話がかかってきた。",
 			bgm = "story-richang-8",
+			say = "夕暮れ時、日常業務をこなしていると、ちょうど大鳳から電話がかかってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -42,10 +42,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "早く戻ってきてくださいませ！でないと贈り物が……",
 			typewriter = {
 				speed = 0.05,
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "大鳳の言葉はそこで途切れ、電話が切れてしまった。少し不審に思い、執務室に戻って扉を開けると――",
@@ -64,27 +64,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_2",
 			say = "目に飛び込んできたのは、赤いリボンで結ばれていて、人が入りそうなほどの大きさの箱があった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "まるでこちらの言葉に返事しているかのように、箱が少し動いた。そしてリボンを解くと、聞き覚えのある声が聞こえた。",
@@ -158,10 +158,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは指揮官様専用の贈り物でして、世界にひとつだけのものですわ～！",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと、でも……",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きゃぁ！？",
 			typewriter = {
 				speed = 0.05,
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "「贈り物」の包装紙をそっと破こうとしたが、どういうわけかテープが大鳳の身体にくっついてしまっていた。",
@@ -341,10 +341,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、ちょっとお待ちくださいませ！その位置のテープは……",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少しきつくて……ひゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "そう言って、彼女は脚を少しだけこちらへ寄せてきた。リボンがきつく結ばれているため、仕方なく片膝をついて慎重に解き始めた。",
@@ -510,10 +510,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？指揮官様の指先はとても器用ですわね",
 			typewriter = {
 				speed = 0.05,
@@ -534,8 +534,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "最後のリボンを丁寧に解くと、大鳳はようやく自由に動けるようになり、ゆっくりと立ち上がった。",
@@ -548,10 +548,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様、大鳳の脚がしびれてしまいまして……もう立っていられませんわ……",
 			typewriter = {
 				speed = 0.05,
@@ -572,8 +572,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "言われた通り、大鳳を抱き上げて箱から出した。すると、想定済みだったかのようにすぐさま腕をこちらの首に回してきた。",
@@ -622,12 +622,12 @@ return {
 			}
 		},
 		{
-			actor = 307070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "開封済みで返品不可、指揮官様だけの大鳳ですわ〜",
 			typewriter = {
 				speed = 0.05,
@@ -645,13 +645,13 @@ return {
 			}
 		},
 		{
-			actor = 307070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では毎日、よくお手入れして可愛がってくださいませ〜",
 			typewriter = {
 				speed = 0.05,
@@ -659,13 +659,13 @@ return {
 			}
 		},
 		{
-			actor = 307070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様ったら欲張りですわ～。なかなか満足されませんわね♪",
 			typewriter = {
 				speed = 0.05,
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "大鳳を椅子に座らせようとしたが、首に回された両腕で抑え込まれ、そのまま彼女の胸に倒れ込んでしまった。",

@@ -6,9 +6,9 @@ return {
 			style = {
 				text = "シリアスをタップすると選択肢が表示されるわ",
 				mode = 4,
-				dir = -1,
 				char = "char",
 				posY = -269,
+				dir = -1,
 				posX = 572,
 				uiset = {}
 			},
@@ -45,15 +45,15 @@ return {
 			style = {
 				text = "会話、タッチなどの選択肢が出ているわね",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -207,
+				dir = 1,
 				posX = -203,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role"
 					}
 				}
 			}
@@ -64,15 +64,15 @@ return {
 			style = {
 				text = "まずは「会話」でおしゃべりしてみて！",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = 107,
+				dir = 1,
 				posX = 530,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Talk",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/Dorm3dMainUI(Clone)/UI/watch/Role/Talk"
 			}
 		}
 	}

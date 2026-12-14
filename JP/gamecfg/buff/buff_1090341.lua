@@ -33,11 +33,11 @@ return {
 	desc_get = "",
 	name = "快速起飞·博格 开火监听机",
 	init_effect = "",
+	id = 1090341,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090341,
+	color = "blue",
 	last_effect = ""
 }

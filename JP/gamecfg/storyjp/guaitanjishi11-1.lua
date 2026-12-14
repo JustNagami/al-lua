@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_583",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "10分前——",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわーん……また無駄骨じゃないの！どうやったらここから出れるの……",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信機",
+			side = 2,
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -195,9 +195,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪談調査局局長",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "こちら怪談調査局の局長・Z13だよ～。どんな超常現象でお困りで？",
 			typewriter = {
@@ -209,10 +209,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やった！声からしてプロっぽい！",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "助けて！白夜ヴィラに閉じ込められてて、至る所に怖い看護師と化物がいるの！早く助けに来て！",
 			typewriter = {
 				speed = 0.05,
@@ -239,9 +239,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪談調査局局長",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "はーい。救援要請を正式に受理したよ〜",
 			typewriter = {
@@ -268,9 +268,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪談調査局局長",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "ヘリコプター……？そ、そりゃもちろん！緊急事態にヘリを出すのは、最低限のソリューションだから！",
 			typewriter = {
@@ -284,9 +284,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪談調査局局長",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "今すぐ隣の入院棟の屋上に向かって！そこで会おう！",
 			typewriter = {
@@ -313,9 +313,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪談調査局局長",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "はいはーい、スタッフ全員、今すぐ衣装部屋に行って着替えて出番に備えて！エンディング前にはスリルある追いかけっこが必要だから……",
 			typewriter = {
@@ -329,11 +329,11 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "現場スタッフ",
 			dir = 1,
-			paintingNoise = true,
-			portrait = 201150,
-			fontsize = 24,
-			actorName = "グリフィン",
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			fontsize = 24,
+			portrait = 201150,
+			actorName = "グリフィン",
 			hidePaintObj = true,
 			say = "ちょっと！まだ通信が繋がってるよ！",
 			typewriter = {
@@ -347,9 +347,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪談調査局局長",
 			dir = 1,
+			actorName = "Z13",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "Z13",
 			hidePaintObj = true,
 			say = "ええ？あ！そ、そうだった………",
 			typewriter = {

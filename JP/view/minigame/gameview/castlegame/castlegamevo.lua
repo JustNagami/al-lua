@@ -605,8 +605,8 @@ var_0_0.round_data = {
 		},
 		score_time = {
 			{
+				num = 18,
 				time = 2,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -614,8 +614,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 12,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -623,8 +623,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 20,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -632,8 +632,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 28,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -641,8 +641,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 36,
-				num = 18,
 				score = {
 					4,
 					6,
@@ -650,8 +650,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 44,
-				num = 18,
 				score = {
 					4,
 					6,
@@ -659,8 +659,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 52,
-				num = 18,
 				score = {
 					4,
 					6,
@@ -668,8 +668,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 60,
-				num = 18,
 				score = {
 					4,
 					6,
@@ -677,8 +677,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 68,
-				num = 18,
 				score = {
 					8,
 					10,
@@ -686,8 +686,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 76,
-				num = 18,
 				score = {
 					8,
 					10,
@@ -695,8 +695,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
-				time = 84,
 				num = 18,
+				time = 84,
 				score = {
 					12,
 					0,
@@ -1115,8 +1115,8 @@ var_0_0.round_data = {
 		},
 		score_time = {
 			{
+				num = 18,
 				time = 2,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1124,8 +1124,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 12,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1133,8 +1133,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 20,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1142,8 +1142,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 28,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1151,8 +1151,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 36,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1160,8 +1160,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 44,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1169,8 +1169,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 52,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1178,8 +1178,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 60,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1187,8 +1187,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 68,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1196,8 +1196,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 76,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1205,8 +1205,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
-				time = 84,
 				num = 18,
+				time = 84,
 				score = {
 					2,
 					4,
@@ -1625,8 +1625,8 @@ var_0_0.round_data = {
 		},
 		score_time = {
 			{
+				num = 18,
 				time = 2,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1634,8 +1634,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 12,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1643,8 +1643,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 20,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1652,8 +1652,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 28,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1661,8 +1661,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 36,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1670,8 +1670,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 44,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1679,8 +1679,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 52,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1688,8 +1688,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 60,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1697,8 +1697,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 68,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1706,8 +1706,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 76,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -1715,8 +1715,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
-				time = 84,
 				num = 18,
+				time = 84,
 				score = {
 					2,
 					4,
@@ -2135,8 +2135,8 @@ var_0_0.round_data = {
 		},
 		score_time = {
 			{
+				num = 18,
 				time = 2,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2144,8 +2144,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 12,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2153,8 +2153,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 20,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2162,8 +2162,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 28,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2171,8 +2171,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 36,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2180,8 +2180,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 44,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2189,8 +2189,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 52,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2198,8 +2198,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 60,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2207,8 +2207,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 68,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2216,8 +2216,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 76,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2225,8 +2225,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
-				time = 84,
 				num = 18,
+				time = 84,
 				score = {
 					2,
 					4,
@@ -2645,8 +2645,8 @@ var_0_0.round_data = {
 		},
 		score_time = {
 			{
+				num = 18,
 				time = 2,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2654,8 +2654,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 12,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2663,8 +2663,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 20,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2672,8 +2672,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 28,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2681,8 +2681,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 36,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2690,8 +2690,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 44,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2699,8 +2699,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 52,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2708,8 +2708,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 60,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2717,8 +2717,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 68,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2726,8 +2726,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 76,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -2735,8 +2735,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
-				time = 84,
 				num = 18,
+				time = 84,
 				score = {
 					2,
 					4,
@@ -3155,8 +3155,8 @@ var_0_0.round_data = {
 		},
 		score_time = {
 			{
+				num = 18,
 				time = 2,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3164,8 +3164,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 12,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3173,8 +3173,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 20,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3182,8 +3182,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 28,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3191,8 +3191,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 36,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3200,8 +3200,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 44,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3209,8 +3209,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 52,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3218,8 +3218,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 60,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3227,8 +3227,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 68,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3236,8 +3236,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 76,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3245,8 +3245,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
-				time = 84,
 				num = 18,
+				time = 84,
 				score = {
 					2,
 					4,
@@ -3665,8 +3665,8 @@ var_0_0.round_data = {
 		},
 		score_time = {
 			{
+				num = 18,
 				time = 2,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3674,8 +3674,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 12,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3683,8 +3683,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 20,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3692,8 +3692,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 28,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3701,8 +3701,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 36,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3710,8 +3710,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 44,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3719,8 +3719,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 52,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3728,8 +3728,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 60,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3737,8 +3737,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 68,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3746,8 +3746,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
+				num = 18,
 				time = 76,
-				num = 18,
 				score = {
 					2,
 					4,
@@ -3755,8 +3755,8 @@ var_0_0.round_data = {
 				}
 			},
 			{
-				time = 84,
 				num = 18,
+				time = 84,
 				score = {
 					2,
 					4,

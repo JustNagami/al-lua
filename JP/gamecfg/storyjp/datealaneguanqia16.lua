@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_dal2",
+			bgm = "dal-az-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「フラクシナスAL」、ユニオン艦隊、ロイヤル艦隊、北方連合艦隊の合同攻撃によって、第4戦闘区域の敵はすべて掃討された。",
-			bgm = "dal-az-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,9 +36,9 @@ return {
 			portrait = "sisinai",
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
-			actorName = "よしのん",
 			nameColor = "#A9F548FF",
+			actorName = "よしのん",
+			hidePaintObj = true,
 			say = "「よしのん、帰還！ そしてぇー？」",
 			typewriter = {
 				speed = 0.05,
@@ -49,17 +49,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -83,10 +83,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よ……四糸乃……帰還しました……",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの…わ、私は…四糸乃……この子は…よしのんです",
 			typewriter = {
 				speed = 0.05,
@@ -163,10 +163,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よ、よろしく…お願いします……",
 			typewriter = {
 				speed = 0.05,

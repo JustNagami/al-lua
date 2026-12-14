@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "battle-nightmare-theme",
 			sequence = {
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			mode = 8,
 			blackBg = true,
+			mode = 8,
 			nextBgName = "star_level_bg_525",
 			blurTimeFactor = {
 				1,
@@ -45,20 +45,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
-			say = "ぽた、ぽた、と水の滴る音が聞こえる。",
 			bgm = "story-temepest-2",
+			say = "ぽた、ぽた、と水の滴る音が聞こえる。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "冷たく、柔らかく、すべすべ何かに頬を撫でられている…気がする。",
@@ -87,9 +87,9 @@ return {
 			bgName = "star_level_bg_525",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600080,
 			nameColor = "#A9F548FF",
+			actor = 9600080,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "――…………",
 			typewriter = {
@@ -98,13 +98,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 9600080,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "おはよう、人間",
 			typewriter = {
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "目の前の「人間の形をしたナニカ」はぎこちない笑顔を見せた。",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「どういたしまして」",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "突然、ファンシーから触手が突き出され、こちらの体に巻き付けてきた。",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "だからあなたも女神の使命を帯びている。私と同じように",
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "一縷の望みに賭けてカバンから「たーみなる」を取り出したが…特に何も変化はなかった。",
@@ -423,8 +423,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "タブレットをカバンにしまおうとしたその時、ファンシーがそっとこちらに近づいてきた。",
@@ -448,11 +448,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――「たーみなる」……ターミナル？接続端末？",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "ファンシーは首を傾げて考え込んだ。",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そう……なら行こうか",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "周りの触手は蠢き始めた。",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「女神主機」の内部、女神の体内そのもの",
@@ -727,8 +727,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "再び首を傾げたファンシー。どうやらこっちの質問の意味を理解していないようだ。",
@@ -752,11 +752,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "海の気候変動をコントロールしつつ、深海の呪いを鎮めている",
@@ -780,11 +780,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「女神主機」の止まらない浄化の中で、「システムエラー」が蓄積し、いつしか呪いの「ウィルス」をその身に受けたわ",
@@ -852,11 +852,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私は「ウィルス」を除去する方法を知らない。私の使命はあなたを「主機」のところまで導くだけ",
@@ -894,8 +894,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "周りの触手がまたも蠢き始めた。",
@@ -949,11 +949,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深淵に蠢く者",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ついてきて",

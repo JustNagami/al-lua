@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_doav3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "潮風に吹かれ、ゆきのはフェリーでバカンス島へとやってきた。",
+			bgName = "bg_doav3_1",
 			bgm = "doa-az-story-1",
+			say = "潮風に吹かれ、ゆきのはフェリーでバカンス島へとやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_doav3_1",
 			hidePaintObj = true,
 			say = "桟橋から上陸するとすぐ、彼女はすぐに活気あふれる商店街に目を奪われた。",
@@ -38,28 +38,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_171",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっばー！まだバカンス本番前だっていうのに、もうこんなに人が集まってるの？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -74,10 +74,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にひひっ♪どれどれーどんなお店があるかなー♪",
 			typewriter = {
 				speed = 0.05,
@@ -88,10 +88,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと……寰昌の占い館、定安のレストラン、海天の本屋、マルコ・ポーロの美術館……",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ファーゴの配達サービス、尾張の物産展、不知火のPX、樫野のミルクスタンド……",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あと……明石のファッションショップに明石の服飾店、明石のゲームセンターに明石のセレクトショップ……",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっちもこっちも明石のお店ばっか！？",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっちには建設中の大きなステージもあるし……後々販促イベントに使うのかな……？",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わっ！？あのショーウィンドウのぬいぐるみ……ちょっと見てこよっと♪",
 			typewriter = {
 				speed = 0.05,
@@ -184,12 +184,12 @@ return {
 		{
 			expression = 4,
 			side = 0,
-			bgName = "star_level_bg_607",
-			actor = 10600150,
 			dir = 1,
-			actorName = "ゆきの&アストリア",
 			hideOther = true,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_607",
+			actor = 10600150,
+			actorName = "ゆきの&アストリア",
 			hidePaintObj = true,
 			say = "わあ……マジこれ、可愛いすぎっしょ！  みんな見て見て、ホリデー限定の饅頭ぬいぐるみがあるよ！",
 			typewriter = {
@@ -200,8 +200,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 103080,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -209,17 +209,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -234,10 +234,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ！はじめまして、あたし「ゆきの」♪ねえ、このふわふわのぬいぐるみってば、饅頭っていうの？",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ショーウィンドウのぬいぐるみがマジ可愛くってつい……。なるほど、ここってば限定ショップだったんだー！",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ、あたしも一つ買っちゃおー♪にひひっ♡",
 			typewriter = {
 				speed = 0.05,
@@ -353,28 +353,28 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_607",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういえば、ここに来る途中実際動いてる饅頭を見かけたような…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -385,10 +385,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "饅頭ってば、もしかしてホントにいる小動物だったり？",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？！あんなにふわふわもちもちしてんのにロボットなの？！マジすごー！",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ゆきのさんこんにちは、あたしはブレマートン。隣にいるのはボルチモア",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっほ～！今ちょーどアストリアたちとレアなぬいぐるみを買ってきたところだよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_607",
 			hidePaintObj = true,
 			say = "ブレマートンが買い物袋から緑の髪をしたぬいぐるみを取り出した。",
@@ -491,10 +491,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "緑髪の猫ぐるみ……これってもしかして……明石？",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大正解～！",
 			typewriter = {
 				speed = 0.05,
@@ -519,10 +519,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "めっちゃ可愛いー！！……あれ？――ってことは、自分をグッズにして売ってるの？",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好きな人はもちろん、鬱憤を晴らしたい人もいるから……",
 			typewriter = {
 				speed = 0.05,
@@ -560,10 +560,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…商売上手すぎっ！",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それな……。でも今回の新作は可愛いし、あたしも一つ買いたいかも！",
 			typewriter = {
 				speed = 0.05,
@@ -588,10 +588,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ、あたしも！",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			portrait = 103080,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
+			actorName = "アストリア",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アストリア",
+			hidePaintObj = true,
 			say = "みんな見て！こっちの棚に運動オフニャのぬいぐるみがいっぱい並んでる！",
 			typewriter = {
 				speed = 0.05,
@@ -616,10 +616,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_607",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "運動オフニャって…？あたしも見たいー！",
 			typewriter = {
 				speed = 0.05,
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_607",
 			hidePaintObj = true,
 			say = "一行は歓談しつつ商品を見て回り、いつしか打ち解けていった。",
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_607",
 			hidePaintObj = true,
 			say = "こうして買い物を終える頃には、ゆきのチームのメンバーも自然と決まることになるのであった。",

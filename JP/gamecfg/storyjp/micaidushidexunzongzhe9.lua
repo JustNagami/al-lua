@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_3",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,30 +73,30 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
-			bgm = "story-nonightcity",
+			actorName = "{playername}",
+			bgName = "star_level_bg_160",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
+			bgm = "story-nonightcity",
 			say = "――（居酒屋で食事シーンか……ようやく来たな）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -118,11 +118,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――店長！唐揚げバーガー、海軍カレー、焼きソーセージ、シュバイネハクセン、ボルシチ、エスカルゴの赤ワイン煮、スターゲイザーパイ、マルゲリータピザ、それと……満漢全席を！",
 			typewriter = {
 				speed = 0.05,
@@ -134,11 +134,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ナレーション",
-			actorName = "ナレーション",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			nameColor = "#A9F548FF",
+			actorName = "ナレーション",
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,
@@ -150,11 +150,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ナレーション",
-			actorName = "ナレーション",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			nameColor = "#A9F548FF",
+			actorName = "ナレーション",
 			say = "入店するや否や、あなたはメニューに載っていない料理を次々と注文し出しました",
 			typewriter = {
 				speed = 0.05,
@@ -166,11 +166,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ナレーション",
-			actorName = "ナレーション",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			nameColor = "#A9F548FF",
+			actorName = "ナレーション",
 			say = "その奇行は店長にスルーされましたが、代わりにとある知り合いの目を惹きました",
 			typewriter = {
 				speed = 0.05,
@@ -263,12 +263,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――捕まっても労働からは逃げられないんじゃ……？",
 			typewriter = {
 				speed = 0.05,
@@ -310,12 +310,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ……今残業が終わったところだ",
 			typewriter = {
 				speed = 0.05,
@@ -327,12 +327,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――最近は仕事がどんどん増えてきて本気でキツいな……",
 			typewriter = {
 				speed = 0.05,
@@ -344,12 +344,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――インペロ本部長は？そっちも同じか？",
 			typewriter = {
 				speed = 0.05,
@@ -683,11 +683,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……インペロ、明石からいくらもらったんだ？",
 			typewriter = {
 				speed = 0.05,
@@ -713,11 +713,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――もういい……先に帰るよ。インペロ本部長",
 			typewriter = {
 				speed = 0.05,
@@ -729,11 +729,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特別顧問",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そっちも飲みすぎないで、帰るときは安全に気をつけてね",
 			typewriter = {
 				speed = 0.05,
@@ -771,28 +771,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_160",
-			factiontag = "監督",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			factiontag = "監督",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_160",
 			say = "にゃにゃ！カットぉー！にゃ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

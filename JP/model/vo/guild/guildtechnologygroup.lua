@@ -9,8 +9,8 @@ function var_0_0.Ctor(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_0:bindConfigTable().get_id_list_by_group[arg_1_0.id][1]
 
 	arg_1_0:update({
-		state = 0,
 		progress = 0,
+		state = 0,
 		id = var_1_0,
 		fake_id = var_1_0
 	})

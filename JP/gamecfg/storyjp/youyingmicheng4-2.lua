@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "――タイガーが手を掲げると、周囲の乱れた電子ノイズがぴたりと止み、代わりに肌が粟立つような低い反響が響き渡った。",
 			bgm = "story-visioncity-1",
+			say = "――タイガーが手を掲げると、周囲の乱れた電子ノイズがぴたりと止み、代わりに肌が粟立つような低い反響が響き渡った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -29,13 +29,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "聴きなさい、星々のオーケストラを！",
 			typewriter = {
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -71,10 +71,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――あそこだ！今だ、ジャベリン！",
 			typewriter = {
 				speed = 0.05,
@@ -87,11 +87,11 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			say = "ちゃんとイカしたセリフを叫ぶのよ！",
+			actor = 900557,
+			NextIcon = 1,
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -107,9 +107,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "新人エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "や、やるんですか！？……じゃ、じゃあ……！",
 			typewriter = {
@@ -118,13 +118,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "新人エージェント",
 			dir = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "「PINKLOVE★HeartLancer」――！！",
 			typewriter = {
@@ -133,8 +133,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -160,9 +160,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 403143,
 			nameColor = "#FF9B93",
+			actor = 403143,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "あら……？",
 			typewriter = {
@@ -176,9 +176,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官さん、敵の本体よ！旋律を取り逃がさないで！",
 			typewriter = {
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -202,10 +202,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――収容、成功",
 			typewriter = {
 				speed = 0.05,

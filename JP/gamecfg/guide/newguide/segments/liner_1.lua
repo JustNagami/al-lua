@@ -10,15 +10,15 @@ return {
 				},
 				fingerPos = {
 					posY = -30,
-					posX = 90,
-					rotateY = 0
+					rotateY = 0,
+					posX = 90
 				}
 			},
 			style = {
 				text = "自由探索では任意の未探索エリアを探索できます",
 				mode = 1,
-				posY = 350,
 				dir = -1,
+				posY = 350,
 				posX = 500
 			}
 		}

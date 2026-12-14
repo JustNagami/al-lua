@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第一階層・喰光のツンドラ",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -78,10 +78,10 @@ return {
 			portrait = 101271,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "ベイリー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ベイリー",
+			hidePaintObj = true,
 			say = "ここだよ！あの子が例の魔物だ！",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -141,12 +141,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -195,10 +195,10 @@ return {
 			portrait = 101161,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "ベンソン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ベンソン",
+			hidePaintObj = true,
 			say = "きゃあ……あの魔物は、ああやって突然攻撃してくるの。お願い！やっつけて！",
 			typewriter = {
 				speed = 0.05,
@@ -219,12 +219,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "し……指揮官？本当に指揮官なの！？",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			actorName = "魔法聖典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "【人物の補足情報】第91期淵層探索隊隊員。調査隊が散り散りになった後、淵層第一階層でずっと一人で戦っていた。",
 			typewriter = {
@@ -260,10 +260,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ル・アルディ、第91期淵層探索隊隊員。調査隊が散り散りになった後、淵層第一階層でずっと一人で戦っていた。",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ル・アルディ",
+			side = 2,
 			bgName = "bg_qiyuan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -365,10 +365,10 @@ return {
 			portrait = 804010,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "マッセナ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マッセナ",
+			hidePaintObj = true,
 			say = "なんだかすごくカオスな状況……でも楽しそう！",
 			typewriter = {
 				speed = 0.05,
@@ -379,10 +379,10 @@ return {
 			portrait = 206080,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "シーシュース",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "シーシュース",
+			hidePaintObj = true,
 			say = "指揮官、この子は知り合い？",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			portrait = 807020,
 			side = 2,
 			bgName = "bg_qiyuan_cg2",
-			hidePaintObj = true,
+			actorName = "パンルヴェ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "パンルヴェ",
+			hidePaintObj = true,
 			say = "え……？……指揮官と同じ隊にいた……隊員？",
 			typewriter = {
 				speed = 0.05,
@@ -419,28 +419,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_581",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ！お、思い出しました！91期生の卒業式の時、指揮官は卒業生の席に座っていましたわ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -451,10 +451,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういえば……確かに……つまりアルディ先輩は指揮官の隣に座ってたってこと？",
 			typewriter = {
 				speed = 0.05,
@@ -465,10 +465,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもどうして今の今まで、それを思い出せなかったの……？",
 			typewriter = {
 				speed = 0.05,
@@ -479,10 +479,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何か特殊な魔法のせいかしら？それとも……",
 			typewriter = {
 				speed = 0.05,
@@ -493,10 +493,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ！指揮官！あの子たちが逃げようとしてるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 101161,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "うぅ…大事な情報を教えるから、い、命だけは……！",
 			typewriter = {
 				speed = 0.05,
@@ -547,10 +547,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実はベンソンたちは「冬将軍」ことボア・ベローの配下で、彼女の予定表の内容を把握しています！安全に寒冬要塞を通り抜けるのに役に立てると思います！",
 			typewriter = {
 				speed = 0.05,
@@ -561,10 +561,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それのどこが大事なの？「冬将軍」の予定表のことなんて、みんな知ってるよ？",
 			typewriter = {
 				speed = 0.05,
@@ -588,10 +588,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、そこまでしか知らないなら、ワタシたちの情報はもっとすごいってこと！",
 			typewriter = {
 				speed = 0.05,
@@ -602,10 +602,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101271,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実は今、「冬将軍」は代休を取ってるの！",
 			typewriter = {
 				speed = 0.05,
@@ -616,10 +616,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「だいきゅう」？",
 			typewriter = {
 				speed = 0.05,
@@ -669,10 +669,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "つまり……もし前の予定表に合わせて要塞に潜入してしまったら、ボア・ベローと確実に遭遇してしまうってこと！？",
 			typewriter = {
 				speed = 0.05,
@@ -683,10 +683,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……狡猾な魔物ね！",
 			typewriter = {
 				speed = 0.05,
@@ -697,10 +697,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうそう、とても狡猾だよー！",
 			typewriter = {
 				speed = 0.05,
@@ -711,10 +711,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101271,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういうわけだから対策を考えておいて。ベイリーたちはもう行くよー",
 			typewriter = {
 				speed = 0.05,
@@ -738,10 +738,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "な……何かな？",
 			typewriter = {
 				speed = 0.05,
@@ -752,10 +752,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ニンジンパイは？まさか約束を破るつもり？",
 			typewriter = {
 				speed = 0.05,
@@ -779,10 +779,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_581",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふっ、ついていけば絶対いいことがあると思ったの…早く作ってね♪",
 			typewriter = {
 				speed = 0.05,

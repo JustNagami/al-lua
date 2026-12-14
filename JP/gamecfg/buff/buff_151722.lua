@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "特殊攻击",
 	time = 1,
+	name = "特殊攻击",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

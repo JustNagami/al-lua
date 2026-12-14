@@ -79,8 +79,8 @@ end
 
 function var_0_0.GetAllPhaseDrops(arg_14_0)
 	return {
-		resIcon = "Props/weekly_pt",
 		type = 1,
+		resIcon = "Props/weekly_pt",
 		dropList = arg_14_0.dropData,
 		targets = arg_14_0.targets,
 		level = arg_14_0.index,

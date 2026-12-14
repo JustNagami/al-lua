@@ -94,7 +94,7 @@ function var_0_0.Prepare()
 	var_0_0.enemyStopTime = nil
 	var_0_0.gameResultData = {
 		mix_count = 0,
-		skill_count = 0,
+		series_count = 0,
 		use_pass_skill = 0,
 		pass_skill_count = 0,
 		double_pass_skill_time = 0,
@@ -102,8 +102,8 @@ function var_0_0.Prepare()
 		round = 0,
 		player = 0,
 		double_skill_time = 0,
+		skill_count = 0,
 		use_skill = 0,
-		series_count = 0,
 		split_count = 0,
 		over_count = 0
 	}

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "story-fogsea-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "前の星軌標識の測位を頼りに、セリミエは二つ目の標識の場所を導き出した。",
-			bgm = "story-fogsea-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "一つ目と同じく、この標識もひどく損傷しているように見えた。",
@@ -40,11 +40,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ひどく損傷しているように見えますけど、被害は前より少ないですね",
@@ -54,11 +54,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私たちの修復もその分、早く終わるのではないでしょうか？",
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "うーん……理論上ではね？",
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "今回もセリミエはリヤラ・ベイの手を借り、星軌標識の修復に取りかかった。",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "二人が作業している間、自分はこの施設に残された記録に目を通した。",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "メインホールの立体投影には獰猛な蛇の魔獣がはっきりと映っており、蛇の魔獣が標識を破壊したという推測を裏づけていた。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "ただ、それ以上の情報はセイレーンの権限認証をもってしても引き出せなかった。",
@@ -140,28 +140,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "結局、修理時間は前の標識とそう変わらなかった。まばゆい星光が天を貫き、二つ目の星軌標識も無事に起動した。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -289,11 +289,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もうだいぶ時間が経ってるのに、第二防衛線が破られたって報せは来てないし……もしかして向こうはこっちに気を取られてるから、第二防衛線の方に手を出してないのかも？",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "口数がそう多くないヤーンバアデンも、休憩の案に声を上げて賛同した。",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "こうして、一行は停泊している偉大なるロイヤル・フォーチュン号へ戻った。",
@@ -340,28 +340,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "danmachi-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "宴会場の一番目立つ場所に立ち、ロイヤル・フォーチュンが大きく手を打ち鳴らした。",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -388,11 +388,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "全員そろっての食事は今日が初めて、だから船長として――",
@@ -402,11 +402,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "フリーダムポリス",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュン船長、長話を始める前に一つ質問があるわ",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "クイーン・アンズ・リベンジは、がらんとした宴会用の長テーブルを横目で見た。",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンが十分な補給を船に積んでいるのは分かっている。が……",
@@ -563,11 +563,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "壁雲の守り手",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "補給なら持っている。全員が何食か食べられる分はある",
@@ -577,8 +577,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_wuaihuilang_cg1",
 			mode = 1,
+			bgName = "bg_wuaihuilang_cg1",
 			sequence = {
 				{
 					"",
@@ -586,17 +586,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "ヤーンバアデンは無表情のまま、濃い赤色の乾パンと、固めて切り分けた白い塊と黒い塊を取り出した。",
@@ -620,8 +620,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "フリーダムポリス",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "クイーン・アンズ・リベンジ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これが……食べ物？",
 			typewriter = {
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヤーンバアデン",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "壁雲の守り手",
 			dir = 1,
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヤーンバアデン",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "壁雲の守り手",
 			dir = 1,
@@ -663,8 +663,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "フリーダムポリス",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "クイーン・アンズ・リベンジ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……ほかに食べ物を持ってきた人は？",
 			typewriter = {
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "セリミエ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -687,8 +687,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "セリミエ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -701,8 +701,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "セリミエはパンとソーセージの袋を持ってきた。",
@@ -712,8 +712,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "ただ、一面に広がった灰色のカビを見て、全員伸ばしかけた手を止めた。",
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "セリミエ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "ステラポリス",
 			dir = 1,
@@ -742,8 +742,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "フリーダムポリス",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "クイーン・アンズ・リベンジ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……ほかに食べ物を持ってきた人は？",
 			typewriter = {
@@ -752,8 +752,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヤーンバアデン",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "壁雲の守り手",
 			dir = 1,
@@ -771,8 +771,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "フリーダムポリス",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "クイーン・アンズ・リベンジ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はぁ……私はいいわ。あんたたちで食べなさい",
 			typewriter = {
@@ -781,8 +781,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "席を立とうとしたクイーン・アンズ・リベンジに、ロイヤル・フォーチュンは赤ワインが入ったグラスを押しつけた。",
@@ -792,8 +792,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "飲み物が一杯、また一杯。料理が一皿、また一皿と並べられていった。",
@@ -803,8 +803,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "まるで手品めいた手捌きで、ロイヤル・フォーチュンは宴会テーブルを料理で埋め尽くした。",
@@ -819,8 +819,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ロイヤル・フォーチュン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "だーかーらー、最後まで聞いてって～",
 			typewriter = {
@@ -834,8 +834,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ロイヤル・フォーチュン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "みんなは客、私は船長！きちんともてなさなきゃでしょ！",
 			typewriter = {
@@ -849,8 +849,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ロイヤル・フォーチュン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どう？この手際の良さ。ずーっと練習してきたんだから！カッコいいでしょ～",
 			typewriter = {
@@ -859,8 +859,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンは腰に手を当て「褒め称えなさい」と言わんばかりのしたり顔を見せた。",
@@ -870,8 +870,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "そして「フネの大切さ、これで分かったでしょ」と言わんばかりの表情で全員を見回した。",
@@ -895,27 +895,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_194",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_194",
 			say = "おなかいっぱい食べて、長らく張り詰めていた一行はようやくリラックスすることができた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "各々が空き部屋で休み、自分も酒の余韻のなかで深く目を閉じた。",

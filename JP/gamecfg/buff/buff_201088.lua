@@ -1,12 +1,12 @@
 return {
-	time = 1,
-	name = "2024天城航母活动 B3 赤城meta 监听召唤物存活情况",
 	init_effect = "",
+	name = "2024天城航母活动 B3 赤城meta 监听召唤物存活情况",
+	time = 1,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201088,
-	picture = "",
 	last_effect = "bossbomb_red",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCleanse",

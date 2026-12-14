@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "NY港に到着してから3日目、自分はレキシントンと飛行機でシアトルへ向かった。",
+			bgName = "star_level_bg_598",
 			bgm = "story-date-light",
+			say = "NY港に到着してから3日目、自分はレキシントンと飛行機でシアトルへ向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "飛行機の窓から見える景色を見て、この世界の繁栄ぶりと技術水準について新たな印象を抱いた。",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "その夜、シアトルの港でフェリー船に乗り、アンカレッジへ向かった。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "旅路の途中、頭を悩ます複雑なことはすべて忘れ、ただお互いに、そしてこの旅に集中するようにしていた。",
@@ -57,27 +57,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_597",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_597",
 			say = "楽しい時間はあっという間に終わるものだ。気づけば3日目の朝日がもう昇り始めていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "かすんだ朝霧の中、目に映ったのは、前印象とは全く異なる繁栄したアンカレッジの姿だった。",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "フェリー船が着岸すると、そこにはレキシントンの連絡を受けて駆けつけた現地の駐留艦隊の姿があった。",
@@ -107,14 +107,14 @@ return {
 			}
 		},
 		{
-			actor = 101100,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "アンカレッジ市へようこそ！理事会第7任務艦隊、ウィリアム・D・ポーター分艦隊のウィリアム・D・ポーターだよ♪",
 			bgm = "story-dailyfuture-soft",
+			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "アンカレッジ市へようこそ！理事会第7任務艦隊、ウィリアム・D・ポーター分艦隊のウィリアム・D・ポーターだよ♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,17 +124,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -171,10 +171,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと、とりあえず……うん、そういうことにしましょうか",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たち以外のVIPは、もう到着してるの？",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それと、観測に最適な期間も一週間後になるわ",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "気をつけるわ、教えてくれてありがとう",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、また一週間の自由時間ができたわね～",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おすすめの観光スポットはある？",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……まとめると、どこも訪れる価値があるって意味かしら？",
 			typewriter = {
 				speed = 0.05,
@@ -513,9 +513,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 102350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだよ～！",
 			typewriter = {
 				speed = 0.05,
@@ -523,8 +523,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,10 +536,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、これから数日は充実した日々になりそうね？指揮官～",
 			typewriter = {
 				speed = 0.05,

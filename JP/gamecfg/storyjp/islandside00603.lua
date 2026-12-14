@@ -4,24 +4,24 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――この辺でもまだ跡が続いてる……しかもかなり密集してるな",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			characterId = 0,
-			say = "――方向が定まってきた、森の奥へ向かってるのか",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
+			say = "――方向が定まってきた、森の奥へ向かってるのか",
+			characterId = 0,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
 			withoutName = true,
+			withoutIcon = true,
 			say = "周囲では風の音や鳥の鳴き声……それにザラザラという音がかすかに聞こえてくる。",
 			typewriter = {
 				speed = 0.05,
@@ -29,17 +29,17 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "――草を食べる音……か？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――音にどんどん近づいてる……羊たちはきっとこの近くだな",
 			animation = "nod",
 			characterId = 0,
-			say = "――音にどんどん近づいてる……羊たちはきっとこの近くだな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

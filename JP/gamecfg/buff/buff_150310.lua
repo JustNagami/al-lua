@@ -6,11 +6,11 @@ return {
 				"onBeHit"
 			},
 			arg_list = {
-				target = "TargetSelf",
+				skill_id = 150310,
 				initialCD = true,
 				time = 20,
 				rant = 1500,
-				skill_id = 150310
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -34,14 +34,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 150310,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150310,
+	color = "blue",
 	icon = 10050,
 	last_effect = ""
 }

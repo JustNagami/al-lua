@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,16 +15,16 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			mode = 1,
 			bgName = "star_level_bg_593",
 			spacing = 30,
-			asideType = 4,
 			bgm = "story-whiterichard-chasing",
+			actor = 900322,
+			mode = 1,
+			asideType = 4,
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -177,28 +177,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-brokenworld-sad",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "静まり返った世界に、一瞬だけかすかな揺らぎが走った。",
-			bgm = "theme-brokenworld-sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -226,11 +226,11 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "ここが、先生がこの前戦ったっていう実験場かぁ～",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -244,10 +244,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん――生き物が何も残ってない。よっぽど激しく戦ったんだね",
 			typewriter = {
 				speed = 0.05,
@@ -255,13 +255,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "アンチエックスの主力がやったのかな……すごい戦いだったんだろうね。見れなかったのは残念",
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "アンチエックスの主力がやったのかな……すごい戦いだったんだろうね。見れなかったのは残念",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああもう、本当に残念だよ～。アンチエックスはここを捨てたのに後始末をちゃんとしてないなんて",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冷たいお墓だって、ちょっと掘り返せば、埋もれたお話がたくさん出てくるのにね～",
 			typewriter = {
 				speed = 0.05,
@@ -300,13 +300,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "ほんと残念～オブザーバーシステムのデータベースが外に漏れるなんて、誰も想像できなかったんだろうね～",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "ほんと残念～オブザーバーシステムのデータベースが外に漏れるなんて、誰も想像できなかったんだろうね～",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -320,10 +320,10 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あはは、面白いもの見つけちゃった",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "3――2――1――",
 			typewriter = {
 				speed = 0.05,
@@ -375,17 +375,17 @@ return {
 			bgName = "star_level_bg_538",
 			bgm = "story-thinking-philosophy",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "黒い竜巻が吹き抜け、巻き上げられた微細な粒子が、組み合わさっていく。",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "またたく間に、海面は残骸で埋め尽くされた。",
@@ -451,12 +451,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "白～い",
 			typewriter = {
 				speed = 0.05,
@@ -473,11 +473,11 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "改造された偽相体～",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -504,10 +504,10 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どう見ても先生の作品じゃないでしょ……",
 			typewriter = {
 				speed = 0.05,
@@ -528,13 +528,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "実験場をもっと面白く、何度でも遊べるようにできる、いいおもちゃだね～",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "実験場をもっと面白く、何度でも遊べるようにできる、いいおもちゃだね～",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -561,11 +561,11 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "ぼくも♪スリーカウントで行く？",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -592,10 +592,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900479,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "えいっ――――",
 			typewriter = {
 				speed = 0.05,
@@ -603,20 +603,20 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_538",
 			mode = 1,
+			bgName = "star_level_bg_538",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -630,8 +630,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -656,8 +656,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "再び黒い竜巻が吹き抜けた。残骸は微細な粒子に戻り、また組み合わさっていく。",
@@ -667,8 +667,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -687,8 +687,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "ほどなくして、アンチエックスのエクセキューターシリーズを取り込んだ新型の偽相体が誕生した。",
@@ -698,8 +698,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -718,14 +718,14 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
-			say = "新しいおもちゃのできあがり♪",
 			bgm = "theme-richard-white",
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
+			say = "新しいおもちゃのできあがり♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -741,11 +741,11 @@ return {
 			expression = 5,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "わあ、かわいいね！",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -772,10 +772,10 @@ return {
 			expression = 5,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから……こんなことも簡単にできちゃうんだよ",
 			typewriter = {
 				speed = 0.05,
@@ -786,10 +786,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "レイのおバカさん♪今頃どんな顔してるかな～？悔しくて泣いちゃってたりして～",
 			typewriter = {
 				speed = 0.05,
@@ -797,13 +797,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "ふふっ。じゃあこの子の名前は――R型偽相体にしよっと",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "ふふっ。じゃあこの子の名前は――R型偽相体にしよっと",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -817,10 +817,10 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "R型偽相体♪",
 			typewriter = {
 				speed = 0.05,
@@ -867,28 +867,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-glorious-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "黒い竜巻が空と海を呑み込み、過去の光景が静かに浮かび上がった。",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -915,13 +915,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "壊された時期もバラバラだし、やり方も違う……うーん――",
 			side = 0,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "壊された時期もバラバラだし、やり方も違う……うーん――",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -945,13 +945,13 @@ return {
 			}
 		},
 		{
-			actor = 900479,
+			say = "アンチエックスの軍団に壊されたんじゃない？……もしかして、先生が特別に「お世話」したところかな？",
 			side = 1,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900479,
 			nameColor = "#A9F548FF",
-			say = "アンチエックスの軍団に壊されたんじゃない？……もしかして、先生が特別に「お世話」したところかな？",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0

@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "ドン————！",
 			bgm = "dal-az-battle",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ドン————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "激しい爆撃により、また一つセイレーンの艦隊が残骸へと化した。",
@@ -104,10 +104,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戦場の状況は、前に偵察した時より遥かに悪化しているかもしれない",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 107099,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "画像から見るに、どうやら……飛行艦のようです",
 			typewriter = {
 				speed = 0.05,
@@ -264,9 +264,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_211",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一方——",
 			typewriter = {
@@ -278,17 +278,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -296,12 +296,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "ドン————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,10 +350,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちっ……ほんとにキリがないわね！",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このフラクシナスにそっくりな艦、見かけ倒しかと思ったけど、防御と動力システムは思いの外しっかりしてる……",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それにこっちの装備も、かなりいい火力ね……",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だっていうのに……",
 			typewriter = {
 				speed = 0.05,
@@ -403,12 +403,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "ドン————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,10 +457,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうしてまだ自分の武器で戦わないといけないわけ？",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はあ……敵はASTの連中とかなり似てるけど、人間じゃなさそうね。どちらかというと、知能を持った一種の生命体のような……",
 			typewriter = {
 				speed = 0.05,
@@ -485,10 +485,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんな無事だといいけど……",
 			typewriter = {
 				speed = 0.05,
@@ -496,13 +496,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艦載通信機器",
+			side = 2,
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "ピ――",
 			soundeffect = "event:/ui/didi",
+			say = "ピ――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

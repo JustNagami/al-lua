@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			bgm = "theme-tulipa",
@@ -37,27 +37,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_546",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_546",
 			say = "メンフィスは手際よくすべての手配を終えてくれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "上層部の作戦指示を受け取った翌日、チュリッパ王国2番目の都市にして最大の港湾都市――ロッテルダムへと向かう列車に乗った。",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "街を抜け、草原を走り、森と丘陵を越え、そして――風車、堤防、色とりどりの花畑の風景が車窓に広がっていった。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "美しい風景に心を奪われながら時間はゆっくりと過ぎていき、気がつけば汽笛が鳴り響き、列車の速度が徐々に落ちていった。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "およそ三時間の旅を終え、今回のチュリッパ王国視察最初の目的地へと到着した。",
@@ -109,27 +109,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_155",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_155",
 			say = "メンフィスと列車を降りた直後、チュリッパ王国の旗を手にした少女がこちらへ歩み寄ってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_155",
 			hidePaintObj = true,
 			say = "彼女の傍らには、北方連合の衣装を身にまとった二人の女性の姿もあった。",
@@ -242,10 +242,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チュリッパ王国艦隊は、必ず指揮官のご期待に応えてみせます",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我々は、サンクトペテルブルクの指示により、チュリッパ王国への支援として来たわ",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "また一緒に戦えるわね、指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ではこれより、車で郊外にある艦隊の泊地へ移動します",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_155",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "道中、チュリッパ王国に関するご質問があれば、何なりとお尋ねください",
 			typewriter = {
 				speed = 0.05,
@@ -386,28 +386,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_188",
+			bgm = "story-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "車は西へと進んでいく。色鮮やかな花畑や風車はもちろんだが、河沿いに築かれた巨大な堤防が、圧倒的な存在感を放っていた。",
-			bgm = "story-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -418,10 +418,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この堤防、今まで見たどこのよりもずっと高くて厚いね……しかも、周りの付属施設まで多いわ",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これがチュリッパ王国が長年かけて築いてきた「堰堤防御システム」なのかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "沿岸部だけじゃなく、内陸の河川の両岸まで要塞化されてるなんて、ちょっと驚いたわ",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのため、他の陣営以上に「堤防」が重視されており、建設技術にも独自の優位性があります",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かつてセイレーンが海から現れた時、艦船戦力に守られていなかったチュリッパ王国はすぐさま深刻な危機に晒されました",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから、私たちは堤防を「武装化」することにしました",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "王国中の堤防の整備を総力を挙げて進め、重要拠点を守るための広大かつ複雑な防御施設群として完成させました",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん、セイレーンの主力に対しては不十分ですが……はぐれ量産型や、通常規模の空襲に対してはある程度の自衛能力を手に入れました",
 			typewriter = {
 				speed = 0.05,
@@ -621,10 +621,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "セイレーンの実験機構はもう壊したし、チュリッパ王国も艦船戦力を手に入れた。きっとこれから良くなっていくわ",
 			typewriter = {
 				speed = 0.05,
@@ -635,10 +635,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_188",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい。私も未来はきっと明るくなると信じています",
 			typewriter = {
 				speed = 0.05,
@@ -646,28 +646,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yujin_1",
+			bgm = "theme-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "日が傾き、黄昏が静かに街を包みはじめた頃、車に揺られながら、チュリッパ王国の艦船および量産型艦隊が配備されている泊地に到着した。",
-			bgm = "theme-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -704,10 +704,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "北方連合の多大な支援のおかげで、早く完成させることができました",
 			typewriter = {
 				speed = 0.05,
@@ -757,10 +757,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チュリッパ王国に限らず、極海の戦いが一段落した今、北方連合としてもようやく他国を支援できる余裕ができたの",
 			typewriter = {
 				speed = 0.05,
@@ -810,10 +810,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			portrait = 1102010,
-			dir = 1,
-			actorName = "デ・ゼーヴェン・プロヴィンシェン",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 1102010,
+			actorName = "デ・ゼーヴェン・プロヴィンシェン",
 			hidePaintObj = true,
 			say = "お待たせしてしまい申し訳ございません。チュリッパ王国所属、軽巡のデ・ゼーヴェン・プロヴィンシェンです",
 			typewriter = {
@@ -825,10 +825,10 @@ return {
 			portrait = 1102010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
+			actorName = "デ・ゼーヴェン・プロヴィンシェン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			hidePaintObj = true,
 			say = "指揮官、メンフィス、カザン、オレグ――ようこそ「新港」海軍基地へ",
 			typewriter = {
 				speed = 0.05,
@@ -838,8 +838,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_yujin_1",
 			dir = 1,
+			bgName = "bg_yujin_1",
 			fontsize = 24,
 			actor = 1101010,
 			nameColor = "#A9F548FF",
@@ -850,17 +850,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -973,42 +973,42 @@ return {
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 1101010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それにほら、港に停泊しているのは？",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_yujin_1",
+			dir = 1,
+			fontsize = 24,
 			actor = 1102010,
-			side = 2,
-			bgName = "bg_yujin_1",
-			hidePaintObj = true,
-			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……量産型の艦隊、ですけど？",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "先頭にいるあの二隻は？",
 			fontsize = 24,
+			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "先頭にいるあの二隻は？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1075,14 +1075,14 @@ return {
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "…………",
 			fontsize = 24,
+			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1164,13 +1164,13 @@ return {
 			}
 		},
 		{
-			actor = 705090,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "bg_yujin_1",
-			actorName = "二人",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 705090,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -1192,10 +1192,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -1219,10 +1219,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yujin_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ……ごめんなさい！歓迎パーティーの準備ができていますから、中へ案内します！",
 			typewriter = {
 				speed = 0.05,

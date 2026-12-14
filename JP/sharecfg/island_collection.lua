@@ -12,14 +12,14 @@ pg.base.island_collection = {}
 
 ;(function()
 	pg.base.island_collection[1] = {
-		desc = "飞行器-港口",
 		name = "飞行器",
-		tech_id = 0,
 		type = 1,
+		story = "这是一个神秘的飞行器，巴拉巴拉巴拉巴拉",
+		ability_id = 16001,
+		desc = "飞行器-港口",
+		tech_id = 0,
 		id = 1,
 		icon = "IslandProps/gold",
-		ability_id = 16001,
-		story = "这是一个神秘的飞行器，巴拉巴拉巴拉巴拉",
 		end_time = {
 			{
 				2125,
@@ -41,14 +41,14 @@ pg.base.island_collection = {}
 		jump_page = {}
 	}
 	pg.base.island_collection[2] = {
-		desc = "飞行器-野外",
 		name = "飞行器",
-		tech_id = 0,
 		type = 1,
+		story = "这是一个神秘的飞行器，巴拉巴拉巴拉巴拉",
+		ability_id = 16002,
+		desc = "飞行器-野外",
+		tech_id = 0,
 		id = 2,
 		icon = "IslandProps/gold",
-		ability_id = 16002,
-		story = "这是一个神秘的飞行器，巴拉巴拉巴拉巴拉",
 		end_time = {
 			{
 				2125,
@@ -71,14 +71,14 @@ pg.base.island_collection = {}
 		jump_page = {}
 	}
 	pg.base.island_collection[3] = {
-		desc = "飞行器-农场",
 		name = "飞行器",
-		tech_id = 0,
 		type = 1,
+		story = "这是一个神秘的飞行器，巴拉巴拉巴拉巴拉",
+		ability_id = 16003,
+		desc = "飞行器-农场",
+		tech_id = 0,
 		id = 3,
 		icon = "IslandProps/gold",
-		ability_id = 16003,
-		story = "这是一个神秘的飞行器，巴拉巴拉巴拉巴拉",
 		end_time = {
 			{
 				2125,

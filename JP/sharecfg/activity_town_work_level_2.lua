@@ -98,15 +98,15 @@ pg.base.activity_town_work_level_2 = {}
 
 ;(function()
 	pg.base.activity_town_work_level_2[1] = {
-		group = 1,
+		town_level = 1,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 0,
-		id = 1,
+		type = 1,
+		group = 1,
 		pic = "jiulou_xiao",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 1,
+		act_id = 50434,
+		id = 1,
 		level = 0,
 		upgrade = {
 			{
@@ -117,15 +117,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[2] = {
-		group = 1,
+		town_level = 2,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 100,
-		id = 2,
+		type = 1,
+		group = 1,
 		pic = "jiulou_xiao",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 2,
+		act_id = 50434,
+		id = 2,
 		level = 1,
 		upgrade = {
 			{
@@ -136,15 +136,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[3] = {
-		group = 1,
+		town_level = 3,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 130,
-		id = 3,
+		type = 1,
+		group = 1,
 		pic = "jiulou_xiao",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 3,
+		act_id = 50434,
+		id = 3,
 		level = 2,
 		upgrade = {
 			{
@@ -155,15 +155,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[4] = {
-		group = 1,
+		town_level = 4,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 170,
-		id = 4,
+		type = 1,
+		group = 1,
 		pic = "jiulou_xiao",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 4,
+		act_id = 50434,
+		id = 4,
 		level = 3,
 		upgrade = {
 			{
@@ -174,15 +174,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[5] = {
-		group = 1,
+		town_level = 5,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 220,
-		id = 5,
+		type = 1,
+		group = 1,
 		pic = "jiulou_xiao",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 5,
+		act_id = 50434,
+		id = 5,
 		level = 4,
 		upgrade = {
 			{
@@ -193,15 +193,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[6] = {
-		group = 1,
+		town_level = 6,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 285,
-		id = 6,
+		type = 1,
+		group = 1,
 		pic = "jiulou_xiao",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 6,
+		act_id = 50434,
+		id = 6,
 		level = 5,
 		upgrade = {
 			{
@@ -217,15 +217,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[7] = {
-		group = 1,
+		town_level = 7,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 355,
-		id = 7,
+		type = 1,
+		group = 1,
 		pic = "jiulou_zhong",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 7,
+		act_id = 50434,
+		id = 7,
 		level = 6,
 		upgrade = {
 			{
@@ -236,15 +236,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[8] = {
-		group = 1,
+		town_level = 8,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 445,
-		id = 8,
+		type = 1,
+		group = 1,
 		pic = "jiulou_zhong",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 8,
+		act_id = 50434,
+		id = 8,
 		level = 7,
 		upgrade = {
 			{
@@ -255,15 +255,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[9] = {
-		group = 1,
+		town_level = 9,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 555,
-		id = 9,
+		type = 1,
+		group = 1,
 		pic = "jiulou_zhong",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 9,
+		act_id = 50434,
+		id = 9,
 		level = 8,
 		upgrade = {
 			{
@@ -274,15 +274,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[10] = {
-		group = 1,
+		town_level = 10,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 695,
-		id = 10,
+		type = 1,
+		group = 1,
 		pic = "jiulou_zhong",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 10,
+		act_id = 50434,
+		id = 10,
 		level = 9,
 		upgrade = {
 			{
@@ -293,15 +293,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[11] = {
-		group = 1,
+		town_level = 11,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 870,
-		id = 11,
+		type = 1,
+		group = 1,
 		pic = "jiulou_zhong",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 11,
+		act_id = 50434,
+		id = 11,
 		level = 10,
 		upgrade = {
 			{
@@ -317,15 +317,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[12] = {
-		group = 1,
+		town_level = 12,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 1040,
-		id = 12,
+		type = 1,
+		group = 1,
 		pic = "jiulou_da",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 12,
+		act_id = 50434,
+		id = 12,
 		level = 11,
 		upgrade = {
 			{
@@ -336,15 +336,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[13] = {
-		group = 1,
+		town_level = 13,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 1250,
-		id = 13,
+		type = 1,
+		group = 1,
 		pic = "jiulou_da",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 13,
+		act_id = 50434,
+		id = 13,
 		level = 12,
 		upgrade = {
 			{
@@ -355,15 +355,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[14] = {
-		group = 1,
+		town_level = 14,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 1500,
-		id = 14,
+		type = 1,
+		group = 1,
 		pic = "jiulou_da",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 14,
+		act_id = 50434,
+		id = 14,
 		level = 13,
 		upgrade = {
 			{
@@ -374,15 +374,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[15] = {
-		group = 1,
+		town_level = 15,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 1750,
-		id = 15,
+		type = 1,
+		group = 1,
 		pic = "jiulou_da",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 15,
+		act_id = 50434,
+		id = 15,
 		level = 14,
 		upgrade = {
 			{
@@ -393,28 +393,28 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[16] = {
-		group = 1,
+		town_level = 0,
 		name = "レストラン",
-		act_id = 50434,
-		type = 1,
 		type_param = 2000,
-		id = 16,
+		type = 1,
+		group = 1,
 		pic = "jiulou_da",
 		desc = "高く掲げられた看板が目を引くレストラン。満足な味を提供する名所であるほか、歓談して節日を祝うのに絶好の場所でもある。 ",
-		town_level = 0,
+		act_id = 50434,
+		id = 16,
 		level = 15,
 		upgrade = {}
 	}
 	pg.base.activity_town_work_level_2[21] = {
-		group = 2,
+		town_level = 1,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 20000,
-		id = 21,
+		type = 2,
+		group = 2,
 		pic = "cangku_xiao",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 1,
+		act_id = 50434,
+		id = 21,
 		level = 1,
 		upgrade = {
 			{
@@ -425,15 +425,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[22] = {
-		group = 2,
+		town_level = 2,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 50000,
-		id = 22,
+		type = 2,
+		group = 2,
 		pic = "cangku_xiao",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 2,
+		act_id = 50434,
+		id = 22,
 		level = 2,
 		upgrade = {
 			{
@@ -444,15 +444,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[23] = {
-		group = 2,
+		town_level = 3,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 150000,
-		id = 23,
+		type = 2,
+		group = 2,
 		pic = "cangku_xiao",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 3,
+		act_id = 50434,
+		id = 23,
 		level = 3,
 		upgrade = {
 			{
@@ -463,15 +463,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[24] = {
-		group = 2,
+		town_level = 4,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 500000,
-		id = 24,
+		type = 2,
+		group = 2,
 		pic = "cangku_xiao",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 4,
+		act_id = 50434,
+		id = 24,
 		level = 4,
 		upgrade = {
 			{
@@ -482,15 +482,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[25] = {
-		group = 2,
+		town_level = 5,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 2000000,
-		id = 25,
+		type = 2,
+		group = 2,
 		pic = "cangku_xiao",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 5,
+		act_id = 50434,
+		id = 25,
 		level = 5,
 		upgrade = {
 			{
@@ -506,15 +506,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[26] = {
-		group = 2,
+		town_level = 6,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 8000000,
-		id = 26,
+		type = 2,
+		group = 2,
 		pic = "cangku_zhong",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 6,
+		act_id = 50434,
+		id = 26,
 		level = 6,
 		upgrade = {
 			{
@@ -525,15 +525,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[27] = {
-		group = 2,
+		town_level = 7,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 20000000,
-		id = 27,
+		type = 2,
+		group = 2,
 		pic = "cangku_zhong",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 7,
+		act_id = 50434,
+		id = 27,
 		level = 7,
 		upgrade = {
 			{
@@ -544,15 +544,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[28] = {
-		group = 2,
+		town_level = 8,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 40000000,
-		id = 28,
+		type = 2,
+		group = 2,
 		pic = "cangku_zhong",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 8,
+		act_id = 50434,
+		id = 28,
 		level = 8,
 		upgrade = {
 			{
@@ -563,15 +563,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[29] = {
-		group = 2,
+		town_level = 9,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 100000000,
-		id = 29,
+		type = 2,
+		group = 2,
 		pic = "cangku_zhong",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 9,
+		act_id = 50434,
+		id = 29,
 		level = 9,
 		upgrade = {
 			{
@@ -582,15 +582,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[30] = {
-		group = 2,
+		town_level = 10,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 200000000,
-		id = 30,
+		type = 2,
+		group = 2,
 		pic = "cangku_zhong",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 10,
+		act_id = 50434,
+		id = 30,
 		level = 10,
 		upgrade = {
 			{
@@ -606,15 +606,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[31] = {
-		group = 2,
+		town_level = 11,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 400000000,
-		id = 31,
+		type = 2,
+		group = 2,
 		pic = "cangku_da",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 11,
+		act_id = 50434,
+		id = 31,
 		level = 11,
 		upgrade = {
 			{
@@ -625,15 +625,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[32] = {
-		group = 2,
+		town_level = 12,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 800000000,
-		id = 32,
+		type = 2,
+		group = 2,
 		pic = "cangku_da",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 12,
+		act_id = 50434,
+		id = 32,
 		level = 12,
 		upgrade = {
 			{
@@ -644,15 +644,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[33] = {
-		group = 2,
+		town_level = 13,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 1000000000,
-		id = 33,
+		type = 2,
+		group = 2,
 		pic = "cangku_da",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 13,
+		act_id = 50434,
+		id = 33,
 		level = 13,
 		upgrade = {
 			{
@@ -663,15 +663,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[34] = {
-		group = 2,
+		town_level = 14,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 2000000000,
-		id = 34,
+		type = 2,
+		group = 2,
 		pic = "cangku_da",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 14,
+		act_id = 50434,
+		id = 34,
 		level = 14,
 		upgrade = {
 			{
@@ -682,28 +682,28 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[35] = {
-		group = 2,
+		town_level = 0,
 		name = "謎の倉庫 ",
-		act_id = 50434,
-		type = 2,
 		type_param = 3000000000,
-		id = 35,
+		type = 2,
+		group = 2,
 		pic = "cangku_da",
 		desc = "物資を保管するための倉庫。重厚な扉は常に固く閉ざされており、その内に別天地が隠されていることを知る者はほとんどいない…… ",
-		town_level = 0,
+		act_id = 50434,
+		id = 35,
 		level = 15,
 		upgrade = {}
 	}
 	pg.base.activity_town_work_level_2[36] = {
-		group = 3,
+		town_level = 1,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 0,
-		id = 36,
+		type = 3,
+		group = 3,
 		pic = "lvshe_xiao",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 1,
+		act_id = 50434,
+		id = 36,
 		level = 0,
 		upgrade = {
 			{
@@ -714,15 +714,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[37] = {
-		group = 3,
+		town_level = 2,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 1,
-		id = 37,
+		type = 3,
+		group = 3,
 		pic = "lvshe_xiao",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 2,
+		act_id = 50434,
+		id = 37,
 		level = 1,
 		upgrade = {
 			{
@@ -733,15 +733,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[38] = {
-		group = 3,
+		town_level = 3,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 2,
-		id = 38,
+		type = 3,
+		group = 3,
 		pic = "lvshe_xiao",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 3,
+		act_id = 50434,
+		id = 38,
 		level = 2,
 		upgrade = {
 			{
@@ -752,15 +752,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[39] = {
-		group = 3,
+		town_level = 4,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 3,
-		id = 39,
+		type = 3,
+		group = 3,
 		pic = "lvshe_xiao",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 4,
+		act_id = 50434,
+		id = 39,
 		level = 3,
 		upgrade = {
 			{
@@ -776,15 +776,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[40] = {
-		group = 3,
+		town_level = 5,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 4,
-		id = 40,
+		type = 3,
+		group = 3,
 		pic = "lvshe_zhong",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 5,
+		act_id = 50434,
+		id = 40,
 		level = 4,
 		upgrade = {
 			{
@@ -795,15 +795,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[41] = {
-		group = 3,
+		town_level = 6,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 5,
-		id = 41,
+		type = 3,
+		group = 3,
 		pic = "lvshe_zhong",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 6,
+		act_id = 50434,
+		id = 41,
 		level = 5,
 		upgrade = {
 			{
@@ -814,15 +814,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[42] = {
-		group = 3,
+		town_level = 7,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 6,
-		id = 42,
+		type = 3,
+		group = 3,
 		pic = "lvshe_zhong",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 7,
+		act_id = 50434,
+		id = 42,
 		level = 6,
 		upgrade = {
 			{
@@ -838,15 +838,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[43] = {
-		group = 3,
+		town_level = 8,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 7,
-		id = 43,
+		type = 3,
+		group = 3,
 		pic = "lvshe_da",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 8,
+		act_id = 50434,
+		id = 43,
 		level = 7,
 		upgrade = {
 			{
@@ -857,15 +857,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[44] = {
-		group = 3,
+		town_level = 9,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 8,
-		id = 44,
+		type = 3,
+		group = 3,
 		pic = "lvshe_da",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 9,
+		act_id = 50434,
+		id = 44,
 		level = 8,
 		upgrade = {
 			{
@@ -876,28 +876,28 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[45] = {
-		group = 3,
+		town_level = 0,
 		name = "客間 ",
-		act_id = 50434,
-		type = 3,
 		type_param = 9,
-		id = 45,
+		type = 3,
+		group = 3,
 		pic = "lvshe_da",
 		desc = "景色の趣に恵まれた憩いの場。客室には素朴な帳が静かに垂れ、灯火のぬくもりとともに安らぎと心地よさをもたらす。 ",
-		town_level = 0,
+		act_id = 50434,
+		id = 45,
 		level = 9,
 		upgrade = {}
 	}
 	pg.base.activity_town_work_level_2[51] = {
-		group = 4,
+		town_level = 1,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 0,
-		id = 51,
+		type = 1,
+		group = 4,
 		pic = "loutai_xiao",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 1,
+		act_id = 50434,
+		id = 51,
 		level = 0,
 		upgrade = {
 			{
@@ -908,15 +908,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[52] = {
-		group = 4,
+		town_level = 2,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 100,
-		id = 52,
+		type = 1,
+		group = 4,
 		pic = "loutai_xiao",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 2,
+		act_id = 50434,
+		id = 52,
 		level = 1,
 		upgrade = {
 			{
@@ -927,15 +927,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[53] = {
-		group = 4,
+		town_level = 3,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 130,
-		id = 53,
+		type = 1,
+		group = 4,
 		pic = "loutai_xiao",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 3,
+		act_id = 50434,
+		id = 53,
 		level = 2,
 		upgrade = {
 			{
@@ -946,15 +946,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[54] = {
-		group = 4,
+		town_level = 4,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 170,
-		id = 54,
+		type = 1,
+		group = 4,
 		pic = "loutai_xiao",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 4,
+		act_id = 50434,
+		id = 54,
 		level = 3,
 		upgrade = {
 			{
@@ -965,15 +965,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[55] = {
-		group = 4,
+		town_level = 5,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 220,
-		id = 55,
+		type = 1,
+		group = 4,
 		pic = "loutai_xiao",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 5,
+		act_id = 50434,
+		id = 55,
 		level = 4,
 		upgrade = {
 			{
@@ -984,15 +984,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[56] = {
-		group = 4,
+		town_level = 6,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 285,
-		id = 56,
+		type = 1,
+		group = 4,
 		pic = "loutai_xiao",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 6,
+		act_id = 50434,
+		id = 56,
 		level = 5,
 		upgrade = {
 			{
@@ -1008,15 +1008,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[57] = {
-		group = 4,
+		town_level = 7,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 355,
-		id = 57,
+		type = 1,
+		group = 4,
 		pic = "loutai_zhong",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 7,
+		act_id = 50434,
+		id = 57,
 		level = 6,
 		upgrade = {
 			{
@@ -1027,15 +1027,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[58] = {
-		group = 4,
+		town_level = 8,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 445,
-		id = 58,
+		type = 1,
+		group = 4,
 		pic = "loutai_zhong",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 8,
+		act_id = 50434,
+		id = 58,
 		level = 7,
 		upgrade = {
 			{
@@ -1046,15 +1046,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[59] = {
-		group = 4,
+		town_level = 9,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 555,
-		id = 59,
+		type = 1,
+		group = 4,
 		pic = "loutai_zhong",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 9,
+		act_id = 50434,
+		id = 59,
 		level = 8,
 		upgrade = {
 			{
@@ -1065,15 +1065,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[60] = {
-		group = 4,
+		town_level = 10,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 695,
-		id = 60,
+		type = 1,
+		group = 4,
 		pic = "loutai_zhong",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 10,
+		act_id = 50434,
+		id = 60,
 		level = 9,
 		upgrade = {
 			{
@@ -1084,15 +1084,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[61] = {
-		group = 4,
+		town_level = 11,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 870,
-		id = 61,
+		type = 1,
+		group = 4,
 		pic = "loutai_zhong",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 11,
+		act_id = 50434,
+		id = 61,
 		level = 10,
 		upgrade = {
 			{
@@ -1108,15 +1108,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[62] = {
-		group = 4,
+		town_level = 12,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1040,
-		id = 62,
+		type = 1,
+		group = 4,
 		pic = "loutai_da",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 12,
+		act_id = 50434,
+		id = 62,
 		level = 11,
 		upgrade = {
 			{
@@ -1127,15 +1127,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[63] = {
-		group = 4,
+		town_level = 13,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1250,
-		id = 63,
+		type = 1,
+		group = 4,
 		pic = "loutai_da",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 13,
+		act_id = 50434,
+		id = 63,
 		level = 12,
 		upgrade = {
 			{
@@ -1146,15 +1146,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[64] = {
-		group = 4,
+		town_level = 14,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1500,
-		id = 64,
+		type = 1,
+		group = 4,
 		pic = "loutai_da",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 14,
+		act_id = 50434,
+		id = 64,
 		level = 13,
 		upgrade = {
 			{
@@ -1165,15 +1165,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[65] = {
-		group = 4,
+		town_level = 15,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1750,
-		id = 65,
+		type = 1,
+		group = 4,
 		pic = "loutai_da",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 15,
+		act_id = 50434,
+		id = 65,
 		level = 14,
 		upgrade = {
 			{
@@ -1184,28 +1184,28 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[66] = {
-		group = 4,
+		town_level = 0,
 		name = "水辺の東屋 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 2000,
-		id = 66,
+		type = 1,
+		group = 4,
 		pic = "loutai_da",
 		desc = "池のほとりに建つ精巧な東屋。暇な折に訪れて四季折々の景色を眺めれば、格別な雅趣を味わえる。 ",
-		town_level = 0,
+		act_id = 50434,
+		id = 66,
 		level = 15,
 		upgrade = {}
 	}
 	pg.base.activity_town_work_level_2[71] = {
-		group = 5,
+		town_level = 1,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 0,
-		id = 71,
+		type = 1,
+		group = 5,
 		pic = "chitang_xiao",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 1,
+		act_id = 50434,
+		id = 71,
 		level = 0,
 		upgrade = {
 			{
@@ -1216,15 +1216,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[72] = {
-		group = 5,
+		town_level = 2,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 100,
-		id = 72,
+		type = 1,
+		group = 5,
 		pic = "chitang_xiao",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 2,
+		act_id = 50434,
+		id = 72,
 		level = 1,
 		upgrade = {
 			{
@@ -1235,15 +1235,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[73] = {
-		group = 5,
+		town_level = 3,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 130,
-		id = 73,
+		type = 1,
+		group = 5,
 		pic = "chitang_xiao",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 3,
+		act_id = 50434,
+		id = 73,
 		level = 2,
 		upgrade = {
 			{
@@ -1254,15 +1254,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[74] = {
-		group = 5,
+		town_level = 4,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 170,
-		id = 74,
+		type = 1,
+		group = 5,
 		pic = "chitang_xiao",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 4,
+		act_id = 50434,
+		id = 74,
 		level = 3,
 		upgrade = {
 			{
@@ -1273,15 +1273,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[75] = {
-		group = 5,
+		town_level = 5,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 220,
-		id = 75,
+		type = 1,
+		group = 5,
 		pic = "chitang_xiao",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 5,
+		act_id = 50434,
+		id = 75,
 		level = 4,
 		upgrade = {
 			{
@@ -1292,15 +1292,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[76] = {
-		group = 5,
+		town_level = 6,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 285,
-		id = 76,
+		type = 1,
+		group = 5,
 		pic = "chitang_xiao",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 6,
+		act_id = 50434,
+		id = 76,
 		level = 5,
 		upgrade = {
 			{
@@ -1316,15 +1316,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[77] = {
-		group = 5,
+		town_level = 7,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 355,
-		id = 77,
+		type = 1,
+		group = 5,
 		pic = "chitang_zhong",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 7,
+		act_id = 50434,
+		id = 77,
 		level = 6,
 		upgrade = {
 			{
@@ -1335,15 +1335,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[78] = {
-		group = 5,
+		town_level = 8,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 445,
-		id = 78,
+		type = 1,
+		group = 5,
 		pic = "chitang_zhong",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 8,
+		act_id = 50434,
+		id = 78,
 		level = 7,
 		upgrade = {
 			{
@@ -1354,15 +1354,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[79] = {
-		group = 5,
+		town_level = 9,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 555,
-		id = 79,
+		type = 1,
+		group = 5,
 		pic = "chitang_zhong",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 9,
+		act_id = 50434,
+		id = 79,
 		level = 8,
 		upgrade = {
 			{
@@ -1373,15 +1373,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[80] = {
-		group = 5,
+		town_level = 10,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 695,
-		id = 80,
+		type = 1,
+		group = 5,
 		pic = "chitang_zhong",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 10,
+		act_id = 50434,
+		id = 80,
 		level = 9,
 		upgrade = {
 			{
@@ -1392,15 +1392,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[81] = {
-		group = 5,
+		town_level = 11,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 870,
-		id = 81,
+		type = 1,
+		group = 5,
 		pic = "chitang_zhong",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 11,
+		act_id = 50434,
+		id = 81,
 		level = 10,
 		upgrade = {
 			{
@@ -1416,15 +1416,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[82] = {
-		group = 5,
+		town_level = 12,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1040,
-		id = 82,
+		type = 1,
+		group = 5,
 		pic = "chitang_da",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 12,
+		act_id = 50434,
+		id = 82,
 		level = 11,
 		upgrade = {
 			{
@@ -1435,15 +1435,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[83] = {
-		group = 5,
+		town_level = 13,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1250,
-		id = 83,
+		type = 1,
+		group = 5,
 		pic = "chitang_da",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 13,
+		act_id = 50434,
+		id = 83,
 		level = 12,
 		upgrade = {
 			{
@@ -1454,15 +1454,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[84] = {
-		group = 5,
+		town_level = 14,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1500,
-		id = 84,
+		type = 1,
+		group = 5,
 		pic = "chitang_da",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 14,
+		act_id = 50434,
+		id = 84,
 		level = 13,
 		upgrade = {
 			{
@@ -1473,15 +1473,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[85] = {
-		group = 5,
+		town_level = 15,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1750,
-		id = 85,
+		type = 1,
+		group = 5,
 		pic = "chitang_da",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 15,
+		act_id = 50434,
+		id = 85,
 		level = 14,
 		upgrade = {
 			{
@@ -1492,28 +1492,28 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[86] = {
-		group = 5,
+		town_level = 0,
 		name = "池 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 2000,
-		id = 86,
+		type = 1,
+		group = 5,
 		pic = "chitang_da",
 		desc = "広々として澄みきった池。風が柳の梢を撫でる季節には錦鯉が水面を跳ね、まるで橋を行き交う人影と戯れているようだ。 ",
-		town_level = 0,
+		act_id = 50434,
+		id = 86,
 		level = 15,
 		upgrade = {}
 	}
 	pg.base.activity_town_work_level_2[91] = {
-		group = 6,
+		town_level = 1,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 0,
-		id = 91,
+		type = 1,
+		group = 6,
 		pic = "shulin_xiao",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 1,
+		act_id = 50434,
+		id = 91,
 		level = 0,
 		upgrade = {
 			{
@@ -1524,15 +1524,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[92] = {
-		group = 6,
+		town_level = 2,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 100,
-		id = 92,
+		type = 1,
+		group = 6,
 		pic = "shulin_xiao",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 2,
+		act_id = 50434,
+		id = 92,
 		level = 1,
 		upgrade = {
 			{
@@ -1543,15 +1543,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[93] = {
-		group = 6,
+		town_level = 3,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 130,
-		id = 93,
+		type = 1,
+		group = 6,
 		pic = "shulin_xiao",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 3,
+		act_id = 50434,
+		id = 93,
 		level = 2,
 		upgrade = {
 			{
@@ -1562,15 +1562,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[94] = {
-		group = 6,
+		town_level = 4,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 170,
-		id = 94,
+		type = 1,
+		group = 6,
 		pic = "shulin_xiao",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 4,
+		act_id = 50434,
+		id = 94,
 		level = 3,
 		upgrade = {
 			{
@@ -1581,15 +1581,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[95] = {
-		group = 6,
+		town_level = 5,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 220,
-		id = 95,
+		type = 1,
+		group = 6,
 		pic = "shulin_xiao",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 5,
+		act_id = 50434,
+		id = 95,
 		level = 4,
 		upgrade = {
 			{
@@ -1600,15 +1600,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[96] = {
-		group = 6,
+		town_level = 6,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 285,
-		id = 96,
+		type = 1,
+		group = 6,
 		pic = "shulin_xiao",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 6,
+		act_id = 50434,
+		id = 96,
 		level = 5,
 		upgrade = {
 			{
@@ -1624,15 +1624,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[97] = {
-		group = 6,
+		town_level = 7,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 355,
-		id = 97,
+		type = 1,
+		group = 6,
 		pic = "shulin_zhong",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 7,
+		act_id = 50434,
+		id = 97,
 		level = 6,
 		upgrade = {
 			{
@@ -1643,15 +1643,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[98] = {
-		group = 6,
+		town_level = 8,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 445,
-		id = 98,
+		type = 1,
+		group = 6,
 		pic = "shulin_zhong",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 8,
+		act_id = 50434,
+		id = 98,
 		level = 7,
 		upgrade = {
 			{
@@ -1662,15 +1662,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[99] = {
-		group = 6,
+		town_level = 9,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 555,
-		id = 99,
+		type = 1,
+		group = 6,
 		pic = "shulin_zhong",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 9,
+		act_id = 50434,
+		id = 99,
 		level = 8,
 		upgrade = {
 			{
@@ -1681,15 +1681,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[100] = {
-		group = 6,
+		town_level = 10,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 695,
-		id = 100,
+		type = 1,
+		group = 6,
 		pic = "shulin_zhong",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 10,
+		act_id = 50434,
+		id = 100,
 		level = 9,
 		upgrade = {
 			{
@@ -1700,15 +1700,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[101] = {
-		group = 6,
+		town_level = 11,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 870,
-		id = 101,
+		type = 1,
+		group = 6,
 		pic = "shulin_zhong",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 11,
+		act_id = 50434,
+		id = 101,
 		level = 10,
 		upgrade = {
 			{
@@ -1724,15 +1724,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[102] = {
-		group = 6,
+		town_level = 12,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1040,
-		id = 102,
+		type = 1,
+		group = 6,
 		pic = "shulin_da",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 12,
+		act_id = 50434,
+		id = 102,
 		level = 11,
 		upgrade = {
 			{
@@ -1743,15 +1743,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[103] = {
-		group = 6,
+		town_level = 13,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1250,
-		id = 103,
+		type = 1,
+		group = 6,
 		pic = "shulin_da",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 13,
+		act_id = 50434,
+		id = 103,
 		level = 12,
 		upgrade = {
 			{
@@ -1762,15 +1762,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[104] = {
-		group = 6,
+		town_level = 14,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1500,
-		id = 104,
+		type = 1,
+		group = 6,
 		pic = "shulin_da",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 14,
+		act_id = 50434,
+		id = 104,
 		level = 13,
 		upgrade = {
 			{
@@ -1781,15 +1781,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[105] = {
-		group = 6,
+		town_level = 15,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 1750,
-		id = 105,
+		type = 1,
+		group = 6,
 		pic = "shulin_da",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 15,
+		act_id = 50434,
+		id = 105,
 		level = 14,
 		upgrade = {
 			{
@@ -1800,15 +1800,15 @@ pg.base.activity_town_work_level_2 = {}
 		}
 	}
 	pg.base.activity_town_work_level_2[106] = {
-		group = 6,
+		town_level = 0,
 		name = "庭園 ",
-		act_id = 50434,
-		type = 1,
 		type_param = 2000,
-		id = 106,
+		type = 1,
+		group = 6,
 		pic = "shulin_da",
 		desc = "丹念に造り込まれた庭園景観。奇岩の庭石と繁った草花が、趣深い情景を織りなしている。 ",
-		town_level = 0,
+		act_id = 50434,
+		id = 106,
 		level = 15,
 		upgrade = {}
 	}

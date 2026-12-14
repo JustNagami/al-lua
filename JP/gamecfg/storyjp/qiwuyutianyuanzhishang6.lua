@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_492",
+			bgm = "story-mayrain",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いつの間にか、酒香漂う庭にたどり着いた。",
-			bgm = "story-mayrain",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,10 +56,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今日のアマハラ展延任務を遂行するために、白鳳たちにはまだ少しばかり準備が必要です",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "近江――近江、指揮官様がいらっしゃいましたわ。「幻夢石」はもう用意できましたか？",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			portrait = 305160,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
+			actorName = "近江",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "近江",
+			hidePaintObj = true,
 			say = "うぅぅ……もうそんな時間なの？みんな、ちょっと待ってちょうだい",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "しばらくして、雅な衣装を身に纏いながらも、だらりとした少女が、奇妙な造形の艦装に乗ってそっと現れた。",
@@ -105,17 +105,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -152,10 +152,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うふふ、もしやこの酒ひょうたんにご興味が？",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然調整を済ませているわ。みんな、どうぞこちらをご覧あれ――",
 			typewriter = {
 				speed = 0.05,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "近江がひらひらと袖を振ると、空中に小さな灰色の玉が現れた。",
@@ -230,10 +230,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天域アマハラと天の扉の違いにお気づきになられたのですから、一度この幻夢石をよく観察されてみてはいかがでしょう。きっと何か気づくはずですわ",
 			typewriter = {
 				speed = 0.05,
@@ -247,9 +247,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_492",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "幻夢石を観察していると、いつの間にかこの灰色の玉が透明な泡になっていた。",
 			typewriter = {
@@ -265,17 +265,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "泡の中には雲が漂っていて、雲の中にはもっと小さな山や建物があった。まるで、その中が小さな天域かのようだ。",
@@ -305,10 +305,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様、今見たものが幻夢石の本質ですわ",
 			typewriter = {
 				speed = 0.05,
@@ -319,10 +319,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "空間を圧縮、純化し、調整を加えてようやく完成する貴重なものです",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "使用者の想像力でその潜在能力を呼び起こし、まるで「夢を織る」かのようにその空間を加工できるんです",
 			typewriter = {
 				speed = 0.05,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（バレないようにシンクロナイズするのに少し時間をかけたから……これなら安定した通信ができるはず）",
 			typewriter = {
@@ -413,10 +413,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（指揮官、今どこにいるの？もう落ち着いた？）",
 			typewriter = {
@@ -454,10 +454,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（天域アマハラね…その空間のことは知ってるわ。こっちの大和がこっそり色々してたから）",
 			typewriter = {
@@ -482,10 +482,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（まだその夢のことを覚えてるのね。心配しないで。実験場βの天域アマハラは本質的には大和が構築した精神防護システムなの）",
 			typewriter = {
@@ -497,10 +497,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（指揮官が夢で聞いたっていうアマハラとも関係があるにはあるけど、技術体系が全然違うの。今はただ名前が似ているだけって思えばいいわ）",
 			typewriter = {
@@ -525,10 +525,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……幻夢石？それは何？）",
 			typewriter = {
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "さっき白鳳から聞いた原理に自分なりの見解を付け加えて「ヘレナ」に伝えた。",
@@ -564,10 +564,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（そうね。ただ、こっちの方がもっとハイレベルみたい）",
 			typewriter = {
@@ -579,10 +579,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（概念を利用しただけでなく、「天域アマハラ」に属する概念集合まで創り出しているわ）",
 			typewriter = {
@@ -607,10 +607,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……ここまでではなかったはずなんだけど）",
 			typewriter = {
@@ -622,10 +622,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（この前私が調べた時は、大和はこんな方法を取っていなかったの）",
 			typewriter = {
@@ -663,10 +663,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……その幻夢石とやらは、隕石サンプルと関係があるのかもしれない）",
 			typewriter = {
@@ -678,10 +678,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（「神通」にもちょっと聞いてみるわ。また後で）",
 			typewriter = {
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "「ヘレナ」は通信を切った。自分もまた白鳳たちと一緒に、天域アマハラを展延する体験の旅を始めることとなった。",
@@ -700,17 +700,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

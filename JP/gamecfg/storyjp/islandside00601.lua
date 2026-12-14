@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00601",
 	mode = 10,
+	id = "ISLANDSIDE00601",
 	map = {
 		{
 			100500,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――何かあったの？",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,82 +33,82 @@ return {
 			}
 		},
 		{
+			say = "指揮官、大変！あたしのメェメーたちがいなくなっちゃった！",
 			animation = "weep",
 			characterId = 100500,
 			subName = "牧場管理人",
-			say = "指揮官、大変！あたしのメェメーたちがいなくなっちゃった！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――いなくなったって……それはいつ？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "つ、ついさっきのこと！いつものようにエサを用意しに行って……",
 			subName = "牧場管理人",
 			characterId = 100500,
-			say = "つ、ついさっきのこと！いつものようにエサを用意しに行って……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "sad",
 			say = "それで戻ってきたら……羊が一匹もいないの！全部いなくなっちゃったの！",
 			characterId = 100500,
 			subName = "牧場管理人",
-			animation = "sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "壊れた柵だけが残ってて……",
 			subName = "牧場管理人",
 			characterId = 100500,
-			say = "壊れた柵だけが残ってて……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――落ち着いて。少し遠くまで行っただけかもしれない",
 			animation = "talk",
 			characterId = 0,
-			say = "――落ち着いて。少し遠くまで行っただけかもしれない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――いつもはどこへ連れて行ってるの？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "牧場横の丘だよ！メェメーたちはそこに行くのが大好きなの！",
 			animation = "think",
 			characterId = 100500,
 			subName = "牧場管理人",
-			say = "牧場横の丘だよ！メェメーたちはそこに行くのが大好きなの！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――わかった、一緒に行ってみよう。何か手がかりが見つかるかもしれない",
 			animation = "nod",
 			characterId = 0,
-			say = "――わかった、一緒に行ってみよう。何か手がかりが見つかるかもしれない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

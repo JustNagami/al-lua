@@ -1,7 +1,7 @@
 return {
-	time = 30,
-	name = "2025约战联动 角色支援 时崎狂三",
 	init_effect = "",
+	name = "2025约战联动 角色支援 时崎狂三",
+	time = 30,
 	stack = 1,
 	id = 201623,
 	picture = "",
@@ -23,9 +23,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201624,
 				time = 20,
-				target = "TargetSelf",
-				skill_id = 201624
+				target = "TargetSelf"
 			}
 		}
 	}

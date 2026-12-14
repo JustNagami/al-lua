@@ -62,8 +62,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801777,
+				target = "TargetSelf",
 				countType = 801770
 			}
 		},
@@ -74,8 +74,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801778,
+				target = "TargetSelf",
 				countType = 801771
 			}
 		},
@@ -86,8 +86,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801772,
+				target = "TargetSelf",
 				countType = 801773
 			}
 		},
@@ -98,8 +98,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801779,
+				target = "TargetSelf",
 				countType = 801774
 			}
 		},
@@ -110,8 +110,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 801771,
+				target = "TargetSelf",
 				countType = 801775
 			}
 		}
@@ -129,12 +129,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801772,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 40,
-	id = 801772,
+	color = "blue",
 	icon = 801770,
 	last_effect = ""
 }

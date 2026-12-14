@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 江风meta 累计命中触发次数",
 	init_effect = "",
+	name = "2025信标BOSS 江风meta 累计命中触发次数",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 99,
 	id = 201424,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCastSkill",

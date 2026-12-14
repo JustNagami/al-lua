@@ -2,16 +2,16 @@ local var_0_0 = class("WorldMap", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	config = "table",
+	valid = "boolean",
+	isDelegated = "boolean",
 	cells = "table",
 	gid = "number",
-	isDelegated = "boolean",
+	active = "boolean",
 	findex = "number",
+	top = "number",
 	phaseDisplayList = "table",
 	isPressing = "boolean",
 	salvageAutoResult = "boolean",
-	id = "number",
-	valid = "boolean",
-	clearFlag = "boolean",
 	visionFlag = "boolean",
 	isLoss = "boolean",
 	bottom = "number",
@@ -23,8 +23,8 @@ var_0_0.Fields = {
 	left = "number",
 	factionBuffs = "table",
 	ports = "table",
-	top = "number",
-	active = "boolean",
+	id = "number",
+	clearFlag = "boolean",
 	right = "number"
 }
 var_0_0.Listeners = {
@@ -827,8 +827,8 @@ function var_0_0.BuildLongMoveInfos(arg_67_0)
 		for iter_67_1 = 0, WorldConst.MaxColumn - 1 do
 			if arg_67_0:IsWalkable(iter_67_0, iter_67_1) and arg_67_0:GetCell(iter_67_0, iter_67_1):GetInFOV() then
 				var_67_0[iter_67_0][iter_67_1] = {
-					isMark = false,
 					isFinish = false,
+					isMark = false,
 					row = iter_67_0,
 					column = iter_67_1,
 					dp = {},

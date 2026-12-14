@@ -5,8 +5,8 @@ var_0_0.Fields = {
 	staminaLastRecoverTime = "number",
 	staminaExtra = "number",
 	transform = "userdata",
-	preSelectIndex = "number",
 	updateTimer = "table",
+	preSelectIndex = "number",
 	stamina = "number",
 	UIMain = "userdata"
 }

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_main_night",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "倉庫の穴をくぐり抜けると砂浜が見え、潮風が正面から吹きつけてきた。遠くには廃灯台の輪郭がうっすらとある。",
+			bgName = "bg_main_night",
 			bgm = "story-richang-3",
+			say = "倉庫の穴をくぐり抜けると砂浜が見え、潮風が正面から吹きつけてきた。遠くには廃灯台の輪郭がうっすらとある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "今にも飛び出しそうなサンタフェの腕を引き留めた。灯台へと続く小道からいくつかの灯りが揺れながらゆっくりと近づいてくる。",
@@ -84,10 +84,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何？あの灯り……もしかして誰か夜間訓練してるの？！",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やばいやばい！見つかったら、あたし絶対明日の母港のトップニュースにされちゃう！",
 			typewriter = {
 				speed = 0.05,
@@ -112,10 +112,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見出しはきっと……衝撃！某艦船、深夜に指揮官を連れ出し野外探検、その真相とは――みたいな",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわぁ、ぜったいダメ！",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――倉庫に戻って隠れる？",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――砂浜に伏せて石のフリする？",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ……こっち！指揮官、あの大きい岩の後ろに隠れよ！",
 			typewriter = {
 				speed = 0.05,
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "サンタフェは慌てた様子で手を引き、砂浜の端に連なる大きな岩礁へと駆け出した。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "海岸の岩に身を寄せ息をひそめる中、懐中電灯の光がすぐそばをかすめていった。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "おぼろげな月明かりの中、サンタフェは周囲の岩を見回し始めた。",
@@ -333,10 +333,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天然の最高の隠れ場所だったね！",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、ここに沿ってちょっとずつ移動すれば、ずっと死角に隠れたまま進めるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃははは～あたしのステルス大作戦、見ててよね！",
 			typewriter = {
 				speed = 0.05,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "サンタフェはこっちの服の裾をつかみ、岩陰に身を隠しながら、カニのように横歩きで先へと進んでいった。",
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "やがて、灯台の真下へたどり着いた。",
@@ -514,10 +514,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でっしょ～！あたしがいればどんな困難だって……うわぁぁ！！！",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			shakeTime = 3,
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "とっさに手を伸ばしたが、落ちるサンタフェの勢いに引き込まれ、バランスを崩した。",
@@ -561,8 +561,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			shakeTime = 3,

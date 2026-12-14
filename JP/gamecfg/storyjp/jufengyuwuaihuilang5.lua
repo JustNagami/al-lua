@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "フネが海霧の深くまで侵入すると、周囲の視界は一気に悪くなった。",
+			bgName = "star_level_bg_504",
 			bgm = "theme-fogsea",
+			say = "フネが海霧の深くまで侵入すると、周囲の視界は一気に悪くなった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "幽霊船と思わしき影が行き交い、ゆっくりと近づいては穏やかに離れていく。",
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "襲撃を警戒していたが、結局何もなかった。それでも薄気味悪いことに変わりはない。",
@@ -50,10 +50,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "助けてーー",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "誰か助けてくださぁーーい",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "誰かいませんかーーあぁーー助けてーー",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "怖いよぉーー",
 			typewriter = {
 				speed = 0.05,
@@ -220,28 +220,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-crownpolis",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "バタバタした後――",
-			bgm = "theme-crownpolis",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -264,11 +264,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今スローンポリスから来た、って言おうとしなかった？",
@@ -313,11 +313,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そ、それは……たぶん違うと思いますけど……",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "でしょうね～。そんな柄にも見えないし",
@@ -429,11 +429,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あの！この話は一旦ここまでにしましょう！よく考えてみると、一つ共有できる手がかりがありました！",
@@ -443,11 +443,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "王宮から出る前に、ステラポリスから来た使節団を見かけたんです",
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ステラポリスからの警告……？それは初耳だね",
@@ -516,12 +516,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -567,8 +567,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "話し込んでいる間に、フネの右舷側の霧が突然切り裂かれた。",
@@ -581,10 +581,10 @@ return {
 			portrait = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "ヤーンバアデン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ヤーンバアデン",
+			hidePaintObj = true,
 			say = "リヤラ・ベイ、一緒に帰ってもらうよ",
 			typewriter = {
 				speed = 0.05,
@@ -595,10 +595,10 @@ return {
 			portrait = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "ヤーンバアデン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ヤーンバアデン",
+			hidePaintObj = true,
 			say = "今の状況は危険だ",
 			typewriter = {
 				speed = 0.05,
@@ -606,8 +606,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "巨大な鎌を振るう少女が霧を切り裂きながら、偉大なるロイヤル・フォーチュン号へと真っ直ぐ突き進んでくる。",
@@ -636,9 +636,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_504",
 			portrait = "zhihuiguan",
-			actorName = "指揮官&ロイヤル・フォーチュン",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "指揮官&ロイヤル・フォーチュン",
 			hidePaintObj = true,
 			say = "――迎えに来た人？ またフネなしの艦船が？",
 			typewriter = {
@@ -680,9 +680,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_504",
 			portrait = "zhihuiguan",
-			actorName = "指揮官&ロイヤル・フォーチュン",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "指揮官&ロイヤル・フォーチュン",
 			hidePaintObj = true,
 			say = "――そんなに大事なのそれ？ 出かけるときにフネを用意するのは当たり前だからね？",
 			typewriter = {
@@ -705,11 +705,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はーい",
@@ -719,28 +719,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-temepest-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もう一回バタバタした後――",
-			bgm = "story-temepest-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "壁雲の守り手",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "テンペスタ船団の団長と指揮官。協力に感謝する",
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "そう言いながら、ヤーンバアデンは抵抗するリヤラ・ベイを引きずって、海に飛び降りようとしていた。",
@@ -878,11 +878,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いやいやいや――そうじゃなくて！補給もない、フネもない、航路も分からない…この状況で本当に行くつもりなの？",
@@ -895,11 +895,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_504",
-			actor = 9600210,
-			dir = 1,
-			actorName = "リヤラ・ベイ&ヤーンバアデン",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 9600210,
+			actorName = "リヤラ・ベイ&ヤーンバアデン",
 			hidePaintObj = true,
 			say = "……\n…………",
 			typewriter = {
@@ -970,8 +970,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンは急に愛想のいい笑顔を見せ、「大切なお客様」に金額を言い渡した。",
@@ -981,11 +981,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それって……乗船料ってことですか？",
@@ -995,11 +995,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そう！この冒険が終わるまで、食事も寝床も全部込みのお値打ち価格だよ！",
@@ -1039,11 +1039,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……？",
@@ -1173,11 +1173,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "スローンポリス",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ええ、構いません！",
@@ -1262,11 +1262,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官と私のコンビは最強なんだよね～",
@@ -1276,11 +1276,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あははは～みんなしっかり掴まってね！それじゃあ、霧の海の奥へ出発進行！",

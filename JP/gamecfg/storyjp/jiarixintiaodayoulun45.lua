@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"トキメク休日大航海\n\n<size=45>ほろ酔いのスネジーンカ</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今日はクルーズ船のゲームコーナーにやってきた。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			hidePaintObj = true,
 			say = "指揮官と仲間たちのイベント「ゲーム☆ナイト」。誰かが気を使ってくれたか、ゲームコーナーは整理整頓されているようだ。",
@@ -57,28 +57,28 @@ return {
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "――アーケードゲーム機よりも、休憩エリアにいるタシュケントに目が行った。",
 			hideRecordIco = true,
+			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――アーケードゲーム機よりも、休憩エリアにいるタシュケントに目が行った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "仮装パーティーの格好そのままで、ソファに気だるげに寄り掛かっている。",
 			hideRecordIco = true,
+			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "仮装パーティーの格好そのままで、ソファに気だるげに寄り掛かっている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,10 +88,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同志ちゃん、ようやく来たわね…",
 			painting = {
 				alpha = 0.3,
@@ -106,10 +106,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "――ん？タシュケントはもしかして自分を待っていた？",
 			typewriter = {
@@ -121,10 +121,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだよ。同志ちゃん",
 			painting = {
 				alpha = 0.3,
@@ -139,10 +139,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "タシュケント、まず同志ちゃんにおっきぃハグを…っぷ",
 			painting = {
 				alpha = 0.3,
@@ -216,11 +216,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "――このままパジャマパーティーにでも参加するのかな？",
 			typewriter = {
@@ -300,10 +300,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…っぷ",
 			painting = {
 				alpha = 0.3,
@@ -315,12 +315,12 @@ return {
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900436,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同志ちゃんも飲んでみる？ソフトドリンク",
 			painting = {
 				alpha = 0.3,
@@ -332,42 +332,42 @@ return {
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 900436,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "タシュケントは傍に来てと言わんばかりにソファをトントンと叩いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 900436,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "促されるままソファに腰掛けると、彼女はさっき空となったグラスを再び満たして、こっちに手渡してきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "その縁には、タシュケントのリップクリームの跡がくっきりと残されていた。",
 			hideRecordIco = true,
+			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "その縁には、タシュケントのリップクリームの跡がくっきりと残されていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -377,10 +377,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同志ちゃんはこれを使っていいよ。タシュケントは気にしないから",
 			painting = {
 				alpha = 0.3,
@@ -410,10 +410,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "――本当にソフトドリンクだ…",
 			typewriter = {
@@ -422,12 +422,12 @@ return {
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900436,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっそ♪タシュケントはウソを言ってなかったでしょ？",
 			painting = {
 				alpha = 0.3,
@@ -442,10 +442,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "元々テラスバーで飲んでいた時、ふと同志ちゃんがこの格好が好きだったことを思い出して、だから着替えたの",
 			painting = {
 				alpha = 0.3,
@@ -460,10 +460,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほら、同志ちゃんは「ゲーム☆ナイト」に参加するでしょ？だから……",
 			painting = {
 				alpha = 0.3,
@@ -478,10 +478,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "――今の今までずっと待っていた？",
 			typewriter = {
@@ -523,10 +523,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "遅れただけでなく、タシュケントが飲み過ぎたって疑って……",
 			painting = {
 				alpha = 0.3,
@@ -541,10 +541,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "――すまない。悪かった",
 			typewriter = {
@@ -556,10 +556,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっそ。謝るのは勝手だけど、別にタシュケントは謝ってほしいわけじゃないから",
 			painting = {
 				alpha = 0.3,
@@ -589,10 +589,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっぱり同志ちゃんにはおしおきが必要ね…っぷ",
 			painting = {
 				alpha = 0.3,
@@ -607,10 +607,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "――おしおき？",
 			typewriter = {
@@ -622,10 +622,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう。タシュケントの太ももに寝て、タシュケントに耳かきさせるおしおき",
 			painting = {
 				alpha = 0.3,
@@ -688,10 +688,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "（いや、よくよく考えると今のタシュケントは耳かきできる状態ではない…）",
 			typewriter = {
@@ -703,10 +703,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "――やっぱり別のお仕置きにしないか？タシュケントがもうちょっと落ち着いてからでも…",
 			typewriter = {
@@ -715,12 +715,12 @@ return {
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900436,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっそ。じゃあ同志ちゃん、アーケードゲームをやるから、同志ちゃんはタシュケントの練習に付き合って",
 			painting = {
 				alpha = 0.3,
@@ -735,10 +735,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いざしゅっぱーつ…っぷ",
 			painting = {
 				alpha = 0.3,
@@ -750,8 +750,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -775,14 +775,14 @@ return {
 			}
 		},
 		{
-			actor = 900436,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "転びそうになった彼女を慌てて受け止めてあげた。",
 			hideRecordIco = true,
+			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "転びそうになった彼女を慌てて受け止めてあげた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -792,10 +792,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900436,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "っぷ…同志ちゃん…大好き…",
 			painting = {
 				alpha = 0.3,
@@ -825,10 +825,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_145",
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 900436,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hidePaintObj = true,
 			say = "（ほら、やっぱり飲みすぎだ…）",
 			typewriter = {

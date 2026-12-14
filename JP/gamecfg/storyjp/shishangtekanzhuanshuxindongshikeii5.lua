@@ -7,54 +7,54 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = "ギシャン",
+			side = 2,
 			bgName = "star_level_bg_136",
 			nameColor = "#A9F548FF",
-			say = "指揮官、ようやく来たのね。……待ってたわ～",
 			bgm = "story-richang-light",
+			say = "指揮官、ようやく来たのね。……待ってたわ～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			say = "眠気に襲われながら休憩室のドアを開き、中で休憩しようとしたところ……",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
-			hideRecordIco = true,
+			side = 2,
 			withoutActorName = true,
-			say = "眠気に襲われながら休憩室のドアを開き、中で休憩しようとしたところ……",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 802032,
 			side = 2,
-			bgName = "star_level_bg_136",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_136",
+			hideRecordIco = true,
+			actor = 802032,
 			nameColor = "#A9F548FF",
 			say = "そこにはソファに横たわって、こちらに微笑むギシャンの姿があった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -70,10 +70,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 802032,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ここは……休憩室だよな？",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			bgName = "star_level_bg_136",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 802032,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――「魔法」メイド？",
 			typewriter = {
 				speed = 0.05,

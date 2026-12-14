@@ -1,12 +1,12 @@
 return {
-	time = 3,
-	name = "2025拉斐尔活动 剧情战触发 无敌护盾且监听到不存在友军时才正式加入战斗",
 	init_effect = "",
+	name = "2025拉斐尔活动 剧情战触发 无敌护盾且监听到不存在友军时才正式加入战斗",
+	time = 3,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201305,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCleanse",

@@ -18,8 +18,8 @@ return {
 			style = {
 				text = "指揮官、ゲームロビーが開放されたわよ！",
 				mode = 1,
-				posY = -238.1,
 				dir = 1,
+				posY = -238.1,
 				posX = 0
 			}
 		},

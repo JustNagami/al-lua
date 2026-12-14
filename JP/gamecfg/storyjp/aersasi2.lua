@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"アルザス、オーバーヒート！\n\n<size=45>二 秘書艦だから大丈夫……？</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "秘書艦になったアルザスに、今日の仕事について簡単に説明した。",
+			side = 2,
 			bgm = "story-richang-5",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "秘書艦になったアルザスに、今日の仕事について簡単に説明した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,40 +74,40 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "オリジナルの鼻歌を口ずさみながら、アルザスは席に座って仕事を始めた。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_task_2",
+			side = 2,
+			fontsize = 39,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しばらくして――",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "アルザスがバラバラだった書類を綺麗にまとめてくれたおかげで、作業効率は大幅に向上した。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,8 +132,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "（アルザスを秘書艦に任命したのは、我ながら見事な采配だったな）",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,37 +145,37 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "（熱が入って頑張り過ぎるのも大変だし…一旦休憩を取らせよう）",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――アルザス、そろそろ休もうか",
+			side = 2,
 			fontsize = 39,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――アルザス、そろそろ休もうか",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -203,8 +203,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "――午前中の仕事は見事にこなしてくれた。ずっと根を詰めているのは疲れちゃうし、メリハリをつけるのも大事だよ？",
 			fontsize = 39,
+			say = "――午前中の仕事は見事にこなしてくれた。ずっと根を詰めているのは疲れちゃうし、メリハリをつけるのも大事だよ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -246,12 +246,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "アルザスの言葉とともに、執務室の室温がなぜか急に上がり始めた！",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -263,8 +263,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "――アルザス…まずは落ち着くんだ！",
 			fontsize = 39,
+			say = "――アルザス…まずは落ち着くんだ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,28 +286,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_task_2",
+			side = 2,
+			fontsize = 39,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アルザスが俯いて言葉を発さなくなると、執務室の温度も下がり始めた。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -315,12 +315,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "しばらくして、彼女が再び顔を上げた時、その声は既に元の落ち着きを取り戻していた。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "言うなり彼女は立ち上がり、そそくさと執務室を後にし、すぐさまソーダを持って戻ってきた。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -374,20 +374,20 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
+			fontsize = 39,
 			say = "――ありがとう",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "アルザスからソーダを受け取ったものの、なぜか期待に満ちた視線が向けられている気がした。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -399,20 +399,20 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "（ん……？仮面越しなのにアルザスの視線を感じた、だと……？）",
 			fontsize = 39,
+			say = "（ん……？仮面越しなのにアルザスの視線を感じた、だと……？）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "妙な感覚が気になってアルザスに向き直ると、思わず彼女に見入ってしまった。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -439,8 +439,8 @@ return {
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			side = 2,
-			say = "――アルザス……？",
 			fontsize = 39,
+			say = "――アルザス……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

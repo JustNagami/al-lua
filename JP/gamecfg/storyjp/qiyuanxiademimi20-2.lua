@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
-			say = "激しい戦いは夜明けと共に終わりを告げた。魔物たちは引いた潮のように消え去り、荒れ果てた痕跡だけがその場に残った。",
 			bgm = "battle-tulipa",
+			say = "激しい戦いは夜明けと共に終わりを告げた。魔物たちは引いた潮のように消え去り、荒れ果てた痕跡だけがその場に残った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,28 +85,28 @@ return {
 			}
 		},
 		{
-			actor = 403041,
-			side = 2,
 			bgName = "star_level_bg_556",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 403041,
+			nameColor = "#A9F548FF",
 			say = "……？壊れた箇所が、自己修復を始めてる！？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -193,10 +193,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
+			say = "【ヒント】騎士団に真実を伝えるかどうかで、異なるクエストが発生します",
 			side = 2,
 			actorName = "魔法聖典",
 			hideRecordIco = true,
-			say = "【ヒント】騎士団に真実を伝えるかどうかで、異なるクエストが発生します",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

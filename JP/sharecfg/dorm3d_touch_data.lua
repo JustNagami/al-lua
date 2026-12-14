@@ -73,10 +73,10 @@ pg.base.dorm3d_touch_data = {}
 ;(function()
 	pg.base.dorm3d_touch_data[101] = {
 		default_favor = 1001,
+		finish_action = "",
 		id = 101,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 1,
-		finish_action = "",
 		heartbeat_favor = {
 			{
 				0,
@@ -97,10 +97,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[102] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 102,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -121,10 +121,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[103] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 103,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 1,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -145,10 +145,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[104] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 104,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -169,10 +169,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[105] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 105,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 1,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -193,10 +193,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[106] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 106,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -217,10 +217,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[201] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 201,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -241,10 +241,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[10100104] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 10100104,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -265,10 +265,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[10100107] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 10100107,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -289,10 +289,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[10100201] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 10100201,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -313,10 +313,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[10100202] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 10100202,
 		heartbeat_enter_anim = "PayGoToSofaStart",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -337,10 +337,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[10100203] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 10100203,
 		heartbeat_enter_anim = "TLX_TD_shafa_idle_03",
 		heartbeat_enable = 1,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -362,10 +362,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[10100303] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 10100303,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -386,10 +386,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[10100401] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 10100401,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -410,10 +410,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2200110] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2200110,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -434,10 +434,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2200210] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2200210,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -458,10 +458,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2200310] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2200310,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -482,10 +482,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2200410] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2200410,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -506,10 +506,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2200510] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2200510,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 1,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -531,10 +531,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2200610] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2200610,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -555,10 +555,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2200710] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2200710,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -579,10 +579,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2210110] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2210110,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -603,10 +603,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990310] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990310,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -627,10 +627,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990320] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990320,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -651,10 +651,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990330] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990330,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -675,10 +675,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990340] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990340,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -699,10 +699,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990350] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990350,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -723,10 +723,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990360] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990360,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -747,10 +747,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990370] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990370,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -771,10 +771,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1990390] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1990390,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -795,10 +795,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051710] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051710,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -819,10 +819,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051720] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051720,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -843,10 +843,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051730] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051730,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -867,10 +867,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051740] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051740,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -891,10 +891,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051750] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051750,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -915,10 +915,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051760] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051760,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -939,10 +939,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051780] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051780,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -963,10 +963,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051790] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051790,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -987,10 +987,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[1051799] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 1051799,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1011,10 +1011,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[3070710] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 3070710,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1035,10 +1035,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[3070720] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 3070720,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1059,10 +1059,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[3070730] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 3070730,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1083,10 +1083,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[3070740] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 3070740,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1107,10 +1107,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[3070750] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 3070750,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1131,10 +1131,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[3070760] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 3070760,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1155,10 +1155,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[3070790] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 3070790,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1179,10 +1179,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990510] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990510,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1203,10 +1203,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990520] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990520,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1227,10 +1227,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990530] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990530,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1251,10 +1251,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990540] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990540,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1275,10 +1275,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990550] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990550,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1299,10 +1299,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990560] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990560,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1323,10 +1323,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990570] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990570,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1347,10 +1347,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[4990590] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 4990590,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1371,10 +1371,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[7990210] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 7990210,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1395,10 +1395,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[7990220] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 7990220,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1419,10 +1419,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[7990230] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 7990230,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1443,10 +1443,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[7990240] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 7990240,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1467,10 +1467,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[7990250] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 7990250,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1491,10 +1491,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2070710] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2070710,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1515,10 +1515,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2070720] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2070720,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1539,10 +1539,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2070730] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2070730,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,
@@ -1563,10 +1563,10 @@ pg.base.dorm3d_touch_data = {}
 	}
 	pg.base.dorm3d_touch_data[2070740] = {
 		default_favor = 1001,
+		finish_action = "Idle",
 		id = 2070740,
 		heartbeat_enter_anim = "",
 		heartbeat_enable = 0,
-		finish_action = "Idle",
 		heartbeat_favor = {
 			{
 				0,

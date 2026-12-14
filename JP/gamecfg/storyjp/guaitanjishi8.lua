@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_138",
 			factiontag = "院長",
 			dir = 1,
+			bgName = "star_level_bg_138",
 			bgm = "theme-hospitalnight-mystic",
 			actor = 202371,
 			nameColor = "#A9F548FF",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "――――！",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "シュパーブが手術器具をゆっくりと近づけてきた時、手術室の扉が突然大きく開いた。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "見覚えのある看護師が病床を押しながら、よろよろと手術室に飛び込んできた。",
@@ -100,8 +100,8 @@ return {
 			bgName = "star_level_bg_138",
 			factiontag = "ナース？",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Z11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "シュ、シュパーブ院長……こ、こんにちは……！",
 			typewriter = {
@@ -123,11 +123,11 @@ return {
 			}
 		},
 		{
-			actor = 401112,
 			side = 2,
 			bgName = "star_level_bg_138",
 			factiontag = "ナース？",
 			dir = 1,
+			actor = 401112,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あ、あの……わ、わたし……もう一人の患者も連れ戻しました……！",
@@ -137,11 +137,11 @@ return {
 			}
 		},
 		{
-			actor = 102341,
 			side = 2,
 			bgName = "star_level_bg_138",
 			factiontag = "患者？",
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もう終わりだぁ～！あたしも改造されちゃうんだ〜！もう逃げられないよぉ〜！",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "言い終えると、シュパーブは身を翻し手術室から出ていった。足音がどんどん遠ざかり、やがて廊下の奥へと消えていった。",
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			hidePaintObj = true,
 			say = "病床に横たわって息も絶え絶えなサンタフェが身を起こし、身軽にこちらに飛びこんでくると、すぐに拘束帯を外してくれた。",
@@ -336,9 +336,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "灯台下暗しということで、小走りで手術室から脱出したあと、すぐ近くの空の診察室に身を隠した。",
 			typewriter = {
@@ -346,17 +346,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "しばらくしてプリマスもやってきて、みんな無事に合流できた。",
@@ -397,10 +397,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これでようやく一息つけますね……",
 			typewriter = {
 				speed = 0.05,
@@ -436,11 +436,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_309",
 			factiontag = "ナース長",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官さまと離れ離れになった後、川辺で怪しい地下壕を見つけたんです。サンタフェさんが中に絶対秘密があるって言って…",
@@ -481,10 +481,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咄嗟に小さな隠し部屋に駆け込んだら……中に変な物がたくさん置いてありました…",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看護師服を見つけて着替えたら……院長を騙せたんです……！",
 			typewriter = {
 				speed = 0.05,
@@ -509,10 +509,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それから、指揮官がシュパーブ院長に連れていかれるのを見たよ！だから後をつけて助けに来たんだ〜",
 			typewriter = {
 				speed = 0.05,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "そう言いながら、プリマスは持っていた大きな袋を机の上に広げた。",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "積み上げられた武器の数々とは別に、折り畳まれた紙があるのに気づいた。",
@@ -598,8 +598,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
 			say = "図面を広げ、構造の注記を注意深く確認した。",
@@ -637,9 +637,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "現場スタッフ",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -649,17 +649,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

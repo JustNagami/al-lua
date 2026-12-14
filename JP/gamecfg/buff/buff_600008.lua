@@ -21,12 +21,12 @@ return {
 	{},
 	{},
 	{},
-	icon = 600008,
 	name = "",
 	time = 6,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 600008,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	icon = 600008,
+	last_effect = ""
 }

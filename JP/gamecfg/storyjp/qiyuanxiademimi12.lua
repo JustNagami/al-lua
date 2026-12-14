@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_177",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第一階層・寒冬要塞",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "古代遺跡を後にすると、一行はマップに記された秘密通路を使い、寒冬要塞に潜入することができた。",
@@ -50,10 +50,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今日は平日……つまり、あの子たちの情報が確かなら、ボア・ベローは要塞にいないはず",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -91,10 +91,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "な、なぜ「冬将軍」がまだ要塞に！？",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うっ、少しまずいかも……？",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そんな……なぜ要塞に？今日は休みじゃないの？",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "まだ終わってない聖務があるの。だから戻ってきたわ",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "本来の聖務時間ではないけれど、このまま通すわけにはいかない",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "【人物】ボア・ベロー。淵層第一階層の魔物たちのリーダー。「冬将軍」という二つ名を持つ寒冬要塞の主。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -200,11 +200,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
 			hidePaintObj = true,
-			actorName = "魔法聖典",
-			nameColor = "#A9F548FF",
 			say = "そして、ウロボロス魔法学園の第1期優秀卒業生の一人でもある。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,10 +214,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "氷のような少女で、何事にも無関心ぽく見えるが、人の世話や後方支援を得意とする細やかな心の持ち主である。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,10 +227,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "仕事とプライベートをはっきりと分けるが、一度仕事モードに入ると、全ての業務を終わらそうとする一面がある。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,10 +240,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法聖典",
-			hideRecordIco = true,
 			say = "どんな状況でも瞬時に眠り、目覚められる特殊な力を持っている。",
+			side = 2,
+			actorName = "魔法聖典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -253,10 +253,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
+			say = "かつては水面を歩く際に眠り、あなたに引き上げられた事もある。",
 			side = 2,
 			actorName = "魔法聖典",
 			hideRecordIco = true,
-			say = "かつては水面を歩く際に眠り、あなたに引き上げられた事もある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "ボア・ベローの体が一瞬ぐっと震え、不気味な気配が漏れ出した。",
 			typewriter = {
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "気配が収まると、ボア・ベローも落ち着きを取り戻した。",
 			typewriter = {

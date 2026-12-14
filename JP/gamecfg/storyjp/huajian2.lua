@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"花と剣の魔術師\n\n<size=45>二 秘密のホーリーシール</size>",
@@ -17,27 +17,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――それで…その「ステージの注目の的になれる手品道具」は、一体どこを探すつもりなんだ？",
 			bgm = "story-richang-2",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――それで…その「ステージの注目の的になれる手品道具」は、一体どこを探すつもりなんだ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "リズミカルで軽やかなステップを踏んでいるフルーレの後ろについていきながら、思わずその疑問を口にした。",
@@ -59,10 +59,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふっ、それはもちろん、あたしの「秘密の聖所」よ！",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "フルーレが扉を開くと、古い木材や生地などが混ざった独特な匂いが鼻に押し寄せてきた。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "薄暗い部屋ではあるものの、立ち並ぶ美しい品々に思わず目を奪われた。",
@@ -121,10 +121,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう♪あたしの手品道具の保管場所なんだ！",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここの道具はみんな、それぞれ特別な機能を持ってるよ〜",
 			typewriter = {
 				speed = 0.05,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "フルーレの話を聞きながら、好奇心に駆られるままに、ごく普通の木製ステッキを手に取った。",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "フルーレが突然近寄ってきて、こっちの手を取って柄の部分に握らせた。",
@@ -210,10 +210,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここを握って、軽く回せば――",
 			typewriter = {
 				speed = 0.05,
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "ポン！と鮮やかな赤いバラが目の前で咲き、フルーレは嬉しそうな表情を見せた。",
@@ -248,10 +248,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん～、もしかして…指揮官もこういうのに興味あるの？",
 			typewriter = {
 				speed = 0.05,
@@ -301,10 +301,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっと……",
 			typewriter = {
 				speed = 0.05,
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "フルーレは真剣な表情で、黒く重厚感のある巨大な箱の前で立ち止まった。",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "箱の表面は摩耗した革が張られており、銅の掛け金と蝶番がはめ込まれている。その側面には呼吸をするためのものだろうか、いくつかの小さな穴が空いている。",
@@ -389,10 +389,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この前のカードと同じだよ。重要なのはカードそのものではなく、カードがもたらす「驚き」と「不思議」だから",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもね、良い道具は確かにマジックをより盛り上げることができるし、マジシャンの「心」もより伝わると思う",
 			typewriter = {
 				speed = 0.05,
@@ -443,10 +443,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このスペースの大きさ！指揮官が2人入っても大丈夫そうね！",
 			typewriter = {
 				speed = 0.05,
@@ -496,10 +496,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふーん？どうやら指揮官はマジシャンの素質を持ってるみたいね♪",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だって、フルーレの思いを感じ取ったみたいだから",
 			typewriter = {
 				speed = 0.05,

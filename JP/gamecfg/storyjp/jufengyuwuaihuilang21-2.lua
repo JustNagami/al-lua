@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuaihuilang_2",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-ganjisawai",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -61,11 +61,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "深海の邪なる者、今すぐ天文台から立ち去りなさい！",
@@ -111,8 +111,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "fengfan_haigu_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -129,9 +129,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -148,9 +148,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 2
@@ -167,9 +167,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -186,8 +186,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "fengfan_haigu_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -204,9 +204,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -223,9 +223,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "fengfan_haigu_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -242,9 +242,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "fengfan_haigu_zhanlie",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -261,9 +261,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -280,9 +280,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -299,9 +299,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -338,8 +338,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "fengfan_haigu_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -356,9 +356,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -375,9 +375,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 2
@@ -394,9 +394,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "fengfan_haigu_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -413,8 +413,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "fengfan_haigu_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -431,9 +431,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "fengfan_haigu_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 2
@@ -450,9 +450,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "fengfan_haigu_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -469,9 +469,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "fengfan_haigu_zhanlie",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -488,9 +488,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 2
@@ -507,9 +507,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 2
@@ -526,9 +526,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "fengfan_haigu_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 2
@@ -547,9 +547,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_2",
+			side = 2,
 			say = "島の周囲を取り巻いていた骸骨獣の群れが向きを変え、津波のごとく押し寄せてくる。水しぶきが跳ね上がり、まるで海が沸騰しているかのようだった。",
 			typewriter = {
 				speed = 0.05,
@@ -576,11 +576,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "心配いらないわ。骸骨獣の群れと対峙することはもう想定済みよ",
@@ -590,11 +590,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "ふふふ……ええ、骸骨獣を操る方法くらい、女神教会もとっくに研究済みだから",
@@ -604,11 +604,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "「嵐よ、不浄に満ちたこの戦場を洗い流し、逆らう者どもをひざまずかせよ――」",
@@ -618,11 +618,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
-			say = "瞬く間に空へ集まった雲が星空を覆い隠し、海面に映るその倒影まで跡形もなく消し去った。",
 			bgm = "story-tempest-freedom",
+			side = 2,
+			say = "瞬く間に空へ集まった雲が星空を覆い隠し、海面に映るその倒影まで跡形もなく消し去った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "豪雨が暴風とともに戦場を叩きつけ、雨に打たれた骸骨獣たちの様子が変わりはじめた。",
 			typewriter = {
@@ -663,11 +663,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "残念…一気に全部操れると思ったのだけど……",
@@ -690,11 +690,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "ふふ～見ての通り、骸骨獣を操っただけよ～",
@@ -723,11 +723,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -773,11 +773,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "獣海戦術破れたり！さあ、真正面から決着をつけるわよ！",

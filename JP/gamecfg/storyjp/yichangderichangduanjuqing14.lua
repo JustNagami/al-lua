@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "指揮官さまはこの子たちのことが怖い？",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "指揮官さまは、本当に肝が据わっていらっしゃるのねぇ～",
 			typewriter = {
 				speed = 0.05,
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "じゃあ、今度は私が…あなたの体温と手触りを、確かめてもいいかしらぁ？",
 			typewriter = {
 				speed = 0.05,
@@ -81,13 +81,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "大丈夫よ～。分かり合うには時間がいるから",
 			typewriter = {
 				speed = 0.05,
@@ -95,13 +95,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "ゆっくりいきましょうねぇ～",
 			typewriter = {
 				speed = 0.05,

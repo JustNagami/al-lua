@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-amahara-core",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "星空と海が逆さになった世界で、メルクーリィは自身の「影」と戦っていた。",
 			typewriter = {
@@ -78,10 +78,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "星空を見つめなさい……倒影に潜りなさい……深く秘された謎を、探りなさい",
 			typewriter = {
 				speed = 0.05,
@@ -117,11 +117,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,10 +171,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "往きし日の秘密はいずれ浮かび上がり、星空の帷はいずれ砕けます",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "それは逆らえない流れ、わたくしはただ流れに従っているだけ",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "「逆潮」に抗えないのでしたら……真っ先に舵を切る者になるべきです",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "あの蛇の仲間が言うことを、そのまま信じるのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "彼女は深淵から来た者です。秘密を知らないはずがありません……あの子はただ、他人に知られたくないだけです",
 			typewriter = {
 				speed = 0.05,
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_589",
 			mode = 1,
+			bgName = "star_level_bg_589",
 			sequence = {
 				{
 					"",
@@ -266,8 +266,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -286,9 +286,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
+			side = 2,
 			shakeTime = 2,
 			say = "―――――！！！",
 			typewriter = {
@@ -303,8 +303,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -347,10 +347,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "また来ました…！",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "わたくしはあなた、あなたはわたくし……二人で彼女を捕まえて、心の奥底に潜む秘密を明かしましょう…！",
 			typewriter = {
 				speed = 0.05,
@@ -405,10 +405,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空の反響",
-			paintingNoise = true,
-			actorName = "メルクーリィ？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "メルクーリィ？",
 			say = "そうでしょうか？ではなぜわたくしは……まだ消えていないのでしょう？",
 			typewriter = {
 				speed = 0.05,

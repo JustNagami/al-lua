@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -32,8 +32,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -48,10 +48,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさか看護師たちが鏡を使って本当の出口を隠してるなんて……ずるい！",
 			typewriter = {
 				speed = 0.05,
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_153",
 			factiontag = "ナース長",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官さまが早めに気づいてくれて良かったです。でなければあのままずっと、みんな廊下をぐるぐるしていたことでしょう",
@@ -91,10 +91,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それにしても……ヴィラのゲートはすごく複雑な仕掛けで施錠されていましたね……指紋認証や暗証番号だけでなく、虹彩認識装置まであるなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんだか、いろんなアイテムを集めないと開けられないような……こうやって横の窓から出てきて、本当によかったんでしょうか……？",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫大丈夫～。ほら、ゲートの横の窓が全然閉まってなかったでしょ？みんながひょいって越えて出てこれたじゃない",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あんなにわかりやすいルート誘導はもう、「ここから進んで」って言ってるようなもの！ゲートは絶対ただの飾りだって♪",
 			typewriter = {
 				speed = 0.05,
@@ -146,11 +146,11 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "現場監督",
 			dir = 1,
 			actor = 401130,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "一体誰ーーー！？窓をちゃんと閉めてなかったのはーーー！",
 			typewriter = {
@@ -158,17 +158,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -190,9 +190,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "ナース",
 			dir = 1,
+			actorName = "ユニコーン",
 			paintingNoise = true,
 			nameColor = "#A9F548FF",
-			actorName = "ユニコーン",
 			hidePaintObj = true,
 			say = "ユニコーン、シュパーブさんから窓は開けるようにって言われたよ…？病院は定期的に換気が必要だって……",
 			typewriter = {
@@ -216,8 +216,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -246,9 +246,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "ナース",
 			dir = 1,
+			actorName = "ユニコーン",
 			paintingNoise = true,
 			nameColor = "#A9F548FF",
-			actorName = "ユニコーン",
 			hidePaintObj = true,
 			say = "え、ええと……お兄ちゃんはもうゲームクリアしたってこと……？",
 			typewriter = {
@@ -272,28 +272,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_584",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ヴィラ周辺にある唯一の道を進むと、すぐに川の前に出た。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_584",
 			hidePaintObj = true,
 			say = "川にかかっていただろう木橋はボロボロで、残った板が何枚か水面でかろうじて浮かんでいるだけだった。",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_584",
 			hidePaintObj = true,
 			say = "対岸へ渡るには、他の方法を考えるしかなかった。",
@@ -330,10 +330,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これって、怖い話によく出てくる展開じゃないですか……",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんなに濃い霧だと、何か変なものが潜んでたりして？！",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_584",
 			hidePaintObj = true,
 			say = "プリマスが指した方向へ向かうと、小舟があった。そしてその上には見覚えがある人影も……",
@@ -422,10 +422,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "サリー？！あ、あなた、化物に連れ去られたんじゃ……？",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			bgName = "star_level_bg_584",
 			factiontag = "現場監督",
 			dir = 1,
-			paintingNoise = true,
-			nameColor = "#A9F548FF",
-			fontsize = 24,
 			actorName = "Z13",
+			paintingNoise = true,
+			fontsize = 24,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "落ち着いて、あたしが言ったことを繰り返して",
 			typewriter = {
@@ -529,10 +529,10 @@ return {
 			bgName = "star_level_bg_584",
 			factiontag = "現場監督",
 			dir = 1,
-			paintingNoise = true,
-			nameColor = "#A9F548FF",
-			fontsize = 24,
 			actorName = "Z13",
+			paintingNoise = true,
+			fontsize = 24,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あたしの名前はリサー",
 			typewriter = {
@@ -545,9 +545,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通の渡し守",
-			actorName = "リサー",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "リサー",
 			hidePaintObj = true,
 			say = "あたしの名前はリサー",
 			typewriter = {
@@ -561,10 +561,10 @@ return {
 			bgName = "star_level_bg_584",
 			factiontag = "現場監督",
 			dir = 1,
-			paintingNoise = true,
-			nameColor = "#A9F548FF",
-			fontsize = 24,
 			actorName = "Z13",
+			paintingNoise = true,
+			fontsize = 24,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あなたたちは多分、長年会っていない妹と勘違いしてるんじゃないかな～",
 			typewriter = {
@@ -577,9 +577,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通の渡し守",
-			actorName = "リサー",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "リサー",
 			hidePaintObj = true,
 			say = "あなたたちは多分、長年会っていない妹と勘違いしてるんじゃないかな～",
 			typewriter = {
@@ -605,9 +605,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通の渡し守",
-			actorName = "リサー",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "リサー",
 			hidePaintObj = true,
 			say = "――それは無理すぎない？",
 			typewriter = {
@@ -633,9 +633,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通の渡し守",
-			actorName = "リサー",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "リサー",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -657,27 +657,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "サリーの小舟に乗り込み、川の流れに沿ってゆっくり対岸へと向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -688,10 +688,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やったー！この調子なら、もうすぐクリアできるはず！",
 			typewriter = {
 				speed = 0.05,
@@ -709,8 +709,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "川面の霧が突然濃くなった。",
@@ -724,9 +724,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "普通の渡し守",
-			actorName = "リサー",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "リサー",
 			hidePaintObj = true,
 			say = "そういえば、以前この川にまつわる怪談を聞いたことがあります……友達の友達から聞いた話ですが……",
 			typewriter = {
@@ -739,9 +739,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "普通の渡し守",
-			actorName = "リサー",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "リサー",
 			hidePaintObj = true,
 			say = "昔、ある患者さんがこの川を泳いで渡り、白夜ヴィラから逃げようとしました。しかし川の途中で水中に沈んで、二度と浮かび上がってきませんでした……",
 			typewriter = {
@@ -778,12 +778,12 @@ return {
 			}
 		},
 		{
-			actor = 102341,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "続きが気になるけど……今ならまだ止められるよ？",
 			typewriter = {
 				speed = 0.05,
@@ -791,8 +791,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -805,9 +805,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "普通の渡し守",
-			actorName = "リサー",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "リサー",
 			hidePaintObj = true,
 			say = "それ以降、この川を渡って逃げようとする者には、霧の奥から彷徨い続ける影が……",
 			typewriter = {
@@ -816,8 +816,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = -2500,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = 0
@@ -825,13 +825,13 @@ return {
 			}
 		},
 		{
-			actor = 408080,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_598",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_598",
+			dir = 1,
+			actor = 408080,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "がおーっ——！",
 			typewriter = {
 				speed = 0.05,
@@ -839,8 +839,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "突然、川の中から黒い影が飛び出し、一瞬にして渡し守のリサーを川の中へ引きずり込んだ。",
@@ -868,10 +868,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わあーっ！溺れた患者の亡霊が復讐しに来た……！",
 			typewriter = {
 				speed = 0.05,
@@ -897,10 +897,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さ、サメ……？",
 			typewriter = {
 				speed = 0.05,
@@ -923,11 +923,11 @@ return {
 			}
 		},
 		{
-			actor = 408080,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "ホホジロザメ",
 			dir = 1,
+			actor = 408080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "いるからいるんだぞー。逃しはしないぞー！",
@@ -937,8 +937,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "U-110は高く頭を振り上げ、船に思い切り頭突きを食らわせた。",
@@ -948,12 +948,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/ui/baozha1",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/ui/baozha1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "木の船は真っ二つに割れ、自分は川に飲み込まれた……",
@@ -1012,9 +1012,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "現場スタッフ",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -1024,17 +1024,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1153,11 +1153,11 @@ return {
 		{
 			portrait = 403170,
 			side = 2,
-			bgName = "star_level_bg_138",
 			factiontag = "監督＆脚本＆プロデューサー",
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_138",
 			actorName = "プリンツ・モーリッツ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "キーヒヒヒ♪前の展開がどうなろうといいよ。指揮官があたしの最高傑作「超超超究極・怪談ホラー」を体験さえしてくれれば……",
 			typewriter = {
@@ -1165,17 +1165,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1192,8 +1192,8 @@ return {
 			bgName = "star_level_bg_138",
 			factiontag = "監督＆脚本＆プロデューサー",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "プリンツ・モーリッツ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それはそうと……どうして指揮官はまだ来ないの？",
 			typewriter = {

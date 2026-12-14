@@ -1,10 +1,10 @@
 local var_0_0 = class("WorldPortLayer", import("..base.BaseUI"))
 
 var_0_0.Listeners = {
-	onUpdateGoods = "OnUpdateGoods",
+	onUpdateNGoods = "OnUpdateNGoods",
 	onUpdateMoneyCount = "OnUpdateMoneyCount",
 	onUpdateTasks = "OnUpdateTasks",
-	onUpdateNGoods = "OnUpdateNGoods"
+	onUpdateGoods = "OnUpdateGoods"
 }
 var_0_0.TitleName = {
 	"text_gangkou",

@@ -25,28 +25,28 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_650",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "スキャンデータの解析が完了しました",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "TBが「コア」と呼ぶその巨大な機械は、本来なら幻像の塔の内部環境を調整するための演算ノードであったはずだった",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "しかし今は……うごめく「何か」にとりつかれ、エラーと共に異形のデータを出力し続けている――",
@@ -135,10 +135,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "解析：コアへとりついている物体ですが、機体構造がセイレーンが使用する量産型ボディと一致してます",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ってことは、この騒動の根幹となってるあの機械を破壊しちゃえば全て解決する～ってことですねー！",
 			typewriter = {
 				speed = 0.05,
@@ -201,8 +201,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -214,10 +214,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "ピュリっち",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "ピュリっち",
 			hidePaintObj = true,
 			say = "……口で言うのは簡単よね。あのテスターの群れをどうやって倒すの？",
 			typewriter = {
@@ -229,10 +229,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ピュリっちがいるじゃないですか？",
 			typewriter = {
 				speed = 0.05,
@@ -240,13 +240,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "ピュリっち",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "ピュリっち",
+			hidePaintObj = true,
 			say = "無理だって！",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "ピュリっち",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "ピュリっち",
 			hidePaintObj = true,
 			say = "前にも言ったけど、このボディってば……原因不明のプログラムエラーのせいで、周囲のガラクタを適当に組み合わせただけのやつなの！",
 			typewriter = {
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "ピュリっち",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "ピュリっち",
 			hidePaintObj = true,
 			say = "盾役くらいならやれなくもないけど……あんな数をどうにかするなんて、できっこないって！",
 			typewriter = {
@@ -287,10 +287,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちっ……",
 			typewriter = {
 				speed = 0.05,
@@ -298,13 +298,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "ピュリっち",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "ピュリっち",
+			hidePaintObj = true,
 			say = "「役立たず」って言うんじゃねえ！ちゃんと手もある。でもその前にそっちのナビゲーターにも聞いときたい",
 			typewriter = {
 				speed = 0.05,
@@ -312,13 +312,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "ピュリっち",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "ピュリっち",
+			hidePaintObj = true,
 			say = "どう？思いついた？",
 			typewriter = {
 				speed = 0.05,
@@ -341,13 +341,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "ピュリっち",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "ピュリっち",
+			hidePaintObj = true,
 			say = "そのとおり〜！こいつぁ独立したちっちゃいマシンだけど、そっちは母港全体のリソースが使えるんでしょ？だったらどうにかしてよ！",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少々お待ちください。指揮官に申請します",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "全員、火力を集中！まずは安全地帯を確保する！",
 			typewriter = {
 				speed = 0.05,

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10061",
 	mode = 9,
+	id = "ISLANDTALK10061",
 	map = {
 		{
 			100600,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			subName = "鉱山管理人",
 			say = "うん、鉄鉱石はこっちでいいよ！銀鉱石はあっちに。混ぜちゃダメだからね。",
 			characterId = 100600,
-			subName = "鉱山管理人",
 			face2Face = {
 				{
 					0,

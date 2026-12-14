@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"徒花咲かす彼岸\n\n<size=45>九 後退</size>",
@@ -14,24 +14,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
-			say = "重桜本島。儀式の進行と共に闇靄の敵もまた町にの近くに現れ始めた。",
 			bgm = "musashi-2",
+			say = "重桜本島。儀式の進行と共に闇靄の敵もまた町にの近くに現れ始めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_521",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "―――――――！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,10 +80,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "落ち着け！持ち場から離れるな！",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵は数にものを言わせて暴れているだけで、統率が取れていない！",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所詮はただの獣。冷静に対応すれば各個撃破できる！",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301790,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我々は大丈夫でも、山城の屋敷とここを守る結界はそう長く持つまい",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301790,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "結界が破られれば……こっちは追い込まれてしまうぞ？",
 			typewriter = {
 				speed = 0.05,
@@ -199,12 +199,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_521",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "―――――――！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -263,10 +263,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…！？誰かがあそこで戦っている…？",
 			effects = {
 				{
@@ -297,28 +297,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_508",
+			bgm = "battle-unzen-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "山城の屋敷。しばらくして――",
-			bgm = "battle-unzen-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -329,10 +329,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三笠大先輩、皆さん。北風と睦月型のみんなと共に支援に馳せ参じました",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見ての通り、侵食の力がますます強まっていて、ここを守る結界は風前の灯だ",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "侵食は儀式が進むにつれ強くなっています。ここを守り続けるのは長久の計になりません",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "霊山の結界は大和さんが設置したもので、出雲の鎮守もあり「天の扉」に勝るとも劣りません",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "霊山か……いずれあそこに行く、と出雲と約束したが…今はまだその時ではないし、ましてやこの状況……",
 			typewriter = {
 				speed = 0.05,
@@ -464,10 +464,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三笠大先輩、今は時勢を見て動くべきだと思います。伊吹たちはまず、目の前の危機を乗り越えませんと",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…そうだな。だが結界から離れて、侵食の影響を受けずに移動できる方法はあるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "睦月型のみんな、法陣を――",
 			typewriter = {
 				speed = 0.05,
@@ -516,10 +516,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
+			side = 2,
 			say = "伊吹の言葉とともに、祭器をそれぞれ持つ睦月型は位置に着き、侵食を防ぐ円形の領域を作り出した。",
 			typewriter = {
 				speed = 0.05,
@@ -537,10 +537,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "すると、領域の中は光に覆われ――そして金色の無数の蝶が領域の中の空を飛び回り始めた。",
 			effects = {
 				{
@@ -574,10 +574,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三笠大先輩、皆を法陣の中に集めてください！すぐ霊山に撤退します！",
 			typewriter = {
 				speed = 0.05,

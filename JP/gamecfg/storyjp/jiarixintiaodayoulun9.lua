@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_136",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "部屋の電話が鳴り止まない…",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "シャツのボタンを留めた後、受話器を手に取った。",
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "電話はそこで切られた。",
@@ -205,27 +205,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_179",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_179",
 			say = "客室を離れて甲板に出ると、案の定北方連合のみんなの姿があった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			say = "アヴローラたちのそばの足元には空になった瓶がたくさん転がっている一方で、離れた場所でクルスクは一人氷原を眺めている。",
@@ -259,10 +259,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夜のイベントに出れなくなるから、あまり飲みすぎないでね",
 			painting = {
 				alpha = 0.3,
@@ -277,10 +277,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "へ、へくちゅん！私にも一杯注いでー",
 			painting = {
 				alpha = 0.3,
@@ -292,8 +292,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -305,10 +305,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぐぬぬぬ、一番厚い毛布に包まったのに…どうしてまだこんなに寒いんだ…へくちゅん！",
 			painting = {
 				alpha = 0.3,
@@ -320,8 +320,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -333,10 +333,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら、スヴィレピィはやっぱり一度客室エリアに戻って暖まったら？",
 			painting = {
 				alpha = 0.3,
@@ -351,10 +351,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やだ！こっちはまだまだいけ――へ、へくちゅん！",
 			painting = {
 				alpha = 0.3,
@@ -366,8 +366,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -379,10 +379,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "参ったわね。同志指揮官から何か言ってあげて？",
 			painting = {
 				alpha = 0.3,
@@ -449,8 +449,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -462,10 +462,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わ、わかった！部屋に戻ればいいんでしょ！",
 			painting = {
 				alpha = 0.3,
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			say = "毛布を被ったヴィレピイが船内に引っ込むと、改めて甲板に集まっている北方連合の仲間たちに振り向いた。",
@@ -503,10 +503,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それもありますが、私としては何かの動物に出会えないかと密かに楽しみにもしています。…こほん。同志指揮官は別にそういうわけではなく？",
 			painting = {
 				alpha = 0.3,
@@ -521,10 +521,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同志指揮官、北方連合も同じ極地にあるとはいえ、この南の極地とはわけが違うから、我々にとっては新鮮な体験なんだ",
 			painting = {
 				alpha = 0.3,
@@ -539,10 +539,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "極寒の地に存在する命…これこそ不屈の精神の表れと言えるな",
 			painting = {
 				alpha = 0.3,
@@ -557,10 +557,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ…それにここにはまん丸で、ふっくらとしている割に足が細いペンギンがいます",
 			painting = {
 				alpha = 0.3,
@@ -575,10 +575,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そんな摩訶不思議で可愛らしい生き物、想像するだけで胸が躍ります…！",
 			painting = {
 				alpha = 0.3,
@@ -593,10 +593,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それと、尺度さえ広げればこうして集まってるのは私たちだけではありません",
 			painting = {
 				alpha = 0.3,
@@ -611,10 +611,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんなと素敵な時間を共有できたのは、ひとえに同志指揮官のおかげですよ",
 			painting = {
 				alpha = 0.3,
@@ -629,10 +629,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう。同志指揮官に感謝～",
 			painting = {
 				alpha = 0.3,
@@ -647,10 +647,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この一杯、同志指揮官に捧げよう！",
 			painting = {
 				alpha = 0.3,
@@ -665,10 +665,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…と、同志指揮官のグラスは？注いであげるからグラスを持って！",
 			painting = {
 				alpha = 0.3,
@@ -695,10 +695,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分かった。では改めてー―みんな、同志指揮官のために祝杯をあげよう！Ура！",
 			painting = {
 				alpha = 0.3,
@@ -710,8 +710,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "みんな",
+			side = 2,
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -737,27 +737,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_179",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_179",
 			say = "賑やかな雰囲気に惹かれた、仲間は次々と集いに参加してくれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -765,8 +765,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			say = "目的地やオーロラに対する期待を語り合い、ありきたりのようで非日常感満載な朝はあっという間に過ぎていった。",

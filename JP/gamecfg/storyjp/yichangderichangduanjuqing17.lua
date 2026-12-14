@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "指揮官様、白鳳と相合傘をして、一緒に雨の中を歩いてくださいませんか？",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "では、さっそく参りましょう",
 			typewriter = {
 				speed = 0.05,
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "もし白鳳がうっかり足を滑らせてしまい、指揮官様の胸に倒れ込んでしまったら……その時はちゃんと、受け止めてくださいませ♥",
 			typewriter = {
 				speed = 0.05,
@@ -81,13 +81,13 @@ return {
 			}
 		},
 		{
-			actor = 307162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "ふふ、それもよいでしょう……せっかくの晴れ着ですもの、濡らしてしまうのは少し勿体ないですわ",
 			typewriter = {
 				speed = 0.05,

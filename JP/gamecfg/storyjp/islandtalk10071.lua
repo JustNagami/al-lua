@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10071",
 	mode = 9,
+	id = "ISLANDTALK10071",
 	map = {
 		{
 			100700,
@@ -19,11 +19,11 @@ return {
 	},
 	scripts = {
 		{
+			subName = "森の管理人",
+			hideType = 0,
+			time = 3,
 			characterId = 100700,
 			say = "こんにちは。木製品をオーダーするなら……丈夫で厳選されたプレミアム木材のものをおすすめします……",
-			time = 3,
-			hideType = 0,
-			subName = "森の管理人",
 			face2Face = {
 				{
 					0,

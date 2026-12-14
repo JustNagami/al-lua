@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_camelot_15",
+			bgm = "theme-camelot-up",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "円環が回転するとともに、周りの風景もまた変化していく。",
-			bgm = "theme-camelot-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_camelot_15",
 			hidePaintObj = true,
 			say = "どうやら「枝」を飛び始めているのだが――キャメロットの中庭ではとてもそのように感じられない。",
@@ -47,10 +47,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "「扉」での移動方法は二通りあるわ。鏡面海域ごと飛ぶか、座標を決めて転送するかよ",
 			painting = {
 				alpha = 0.3,
@@ -65,10 +65,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "座標で移動する場合は、向こうの「枝」からの衝撃――つまり「空間衝壊現象」による衝撃をどうにかしなければならない",
 			painting = {
 				alpha = 0.3,
@@ -83,10 +83,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "どうやらここでは3重の円環でエネルギーによる壁を作ってそれを防いでるみたいね",
 			painting = {
 				alpha = 0.3,
@@ -98,12 +98,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "思ったよりよくできてるじゃない",
 			painting = {
 				alpha = 0.3,
@@ -118,10 +118,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "基礎設計はしっかりしているし、それでいて拡張性もよし、快適さもなかなかね",
 			painting = {
 				alpha = 0.3,
@@ -133,12 +133,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "というわけで、誰かさんにつけられることを防ぐため、移動時は回り道をさせてもらうわ",
 			painting = {
 				alpha = 0.3,
@@ -153,10 +153,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "目標の「枝」まであと3時間はかかるから、その間にお茶会でもどう？",
 			painting = {
 				alpha = 0.3,
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "「エリザベス」のメイド隊たちが出発する前に用意してくれたわ",
 			painting = {
 				alpha = 0.3,
@@ -189,10 +189,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……私はここでいいわ。気にしないで行きなさい",
 			painting = {
 				alpha = 0.3,
@@ -204,28 +204,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
+			bgm = "story-richang-flexible",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "中庭の芝生にて――",
-			bgm = "story-richang-flexible",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -236,10 +236,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "ブレンヌス",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "紅茶とお菓子を揃えた。味見もした。甘くていい舌触り、もちろん毒など入っていない",
 			painting = {
 				alpha = 0.3,
@@ -254,10 +254,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "フルーレ",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ふぅ……ロイヤルのお菓子は相変わらず美味しいね",
 			painting = {
 				alpha = 0.3,
@@ -272,10 +272,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "フルーレ",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "お菓子は美味しいのにどうして料理は……まあ今日はその話はなしで！",
 			painting = {
 				alpha = 0.3,
@@ -290,10 +290,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "フルーレ",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "みんなも早く食べてみて！出来立てだよ！指揮官も遠慮しないで！",
 			painting = {
 				alpha = 0.3,
@@ -308,10 +308,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "アルザス",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "…アルザス、アイスティー…ではなく冷却剤を摂取中――",
 			painting = {
 				alpha = 0.3,
@@ -350,10 +350,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "アルザス",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そ、そうね…！ガスコーニュ、強力な支援型として頼れる味方だと認むっ！",
 			painting = {
 				alpha = 0.3,
@@ -368,10 +368,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "エペ",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "はわわわわわわ……",
 			painting = {
 				alpha = 0.3,
@@ -398,10 +398,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "エペ",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "い、いえ！エペは皿を落とさないか心配で…今までに何度も……はわわわ…",
 			painting = {
 				alpha = 0.3,
@@ -438,10 +438,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			actorName = "エペ",
+			nameColor = "#5CE6FF",
 			dir = 1,
 			optionFlag = 1,
-			nameColor = "#5CE6FF",
+			actorName = "エペ",
 			hidePaintObj = true,
 			say = "し、指揮官……それはさすがにダメなんじゃ……",
 			painting = {
@@ -473,8 +473,8 @@ return {
 			portrait = 900430,
 			dir = 1,
 			optionFlag = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "そうだ！エリザベスはそんなこと気にしない！",
 			painting = {
@@ -495,10 +495,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			actorName = "エペ",
+			nameColor = "#5CE6FF",
 			dir = 1,
 			optionFlag = 2,
-			nameColor = "#5CE6FF",
+			actorName = "エペ",
 			hidePaintObj = true,
 			say = "ほ、ほぇえええ！？し、指揮官そんなのダメだよ…！",
 			painting = {
@@ -514,10 +514,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			actorName = "フルーレ",
+			nameColor = "#5CE6FF",
 			dir = 1,
 			optionFlag = 2,
-			nameColor = "#5CE6FF",
+			actorName = "フルーレ",
 			hidePaintObj = true,
 			say = "ぺーちゃんが嫌ならあたしがしてもらおっかな～。指揮官、ん～",
 			painting = {
@@ -533,10 +533,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg3",
-			actorName = "アルザス",
+			nameColor = "#5CE6FF",
 			dir = 1,
 			optionFlag = 2,
-			nameColor = "#5CE6FF",
+			actorName = "アルザス",
 			hidePaintObj = true,
 			say = "あ、アルザスも……たたた食べたい……！",
 			painting = {
@@ -555,8 +555,8 @@ return {
 			portrait = 900430,
 			dir = 1,
 			optionFlag = 2,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "あたしも食べる！食べさせろ！",
 			painting = {
@@ -574,28 +574,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_camelot_15",
+			bgm = "story-richang-relax",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "ドタバタしたものの、アルザスやエペたちとのんびりお茶会を楽しめたが――",
-			bgm = "story-richang-relax",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -618,10 +618,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "…あの「格好」はそもそもお茶会にふさわしくない……",
 			painting = {
 				alpha = 0.3,
@@ -633,12 +633,12 @@ return {
 			}
 		},
 		{
-			actor = 803020,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 803020,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "モガドールなら今警戒中だ。私はこの中庭、彼女はあちらの塔を担当している",
 			painting = {
 				alpha = 0.3,
@@ -650,8 +650,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_camelot_15",
 			hidePaintObj = true,
 			say = "ブレンヌスが指差している方向を見ると、確かに塔の上に「輪郭がはっきりと見える」人がいた。",
@@ -673,12 +673,12 @@ return {
 			}
 		},
 		{
-			actor = 803020,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 803020,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "あの子の癖と職業柄みたいなものね。こちらではどうにもできない",
 			painting = {
 				alpha = 0.3,
@@ -693,10 +693,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "彼女のお菓子を少し残してあげれば大丈夫",
 			painting = {
 				alpha = 0.3,
@@ -720,28 +720,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg4",
+			bgm = "theme-thedeathxiii",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "あっという間に3時間も経っており、お茶会でアイリスの仲間たちのことを深く知ることができた。",
-			bgm = "theme-thedeathxiii",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_cg4",
 			hidePaintObj = true,
 			say = "みんなで片付けていると、さっきまで騒ぎ疲れて芝生で横たわっていた「ミスD」が急に飛び上がった。",
@@ -765,8 +765,8 @@ return {
 			bgName = "bg_huiguangzhicheng_cg4",
 			portrait = 900430,
 			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "クジラ！クジラの気配がする！",
 			painting = {
@@ -789,8 +789,8 @@ return {
 			bgName = "bg_huiguangzhicheng_cg4",
 			portrait = 900430,
 			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "近い近い近い！",
 			painting = {
@@ -808,8 +808,8 @@ return {
 			bgName = "bg_huiguangzhicheng_cg4",
 			portrait = 900430,
 			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "エリザベス、早く列車を出せ！クジラを捕まえにいく！",
 			painting = {
@@ -830,10 +830,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg4",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "アルザス",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "「クジラ」を捕まえるのは本作戦の目標と認識。でもアルザス、クジラの姿を視認したり座標を捉えていない…",
 			painting = {
 				alpha = 0.3,
@@ -845,12 +845,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ブレンヌス",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ええ。……私も何が起きたかサッパリね",
 			painting = {
 				alpha = 0.3,
@@ -867,8 +867,8 @@ return {
 			bgName = "bg_huiguangzhicheng_cg4",
 			portrait = 900430,
 			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "む。変なの。クジラが出てこない。もしかして体を隠した？！",
 			painting = {
@@ -886,8 +886,8 @@ return {
 			bgName = "bg_huiguangzhicheng_cg4",
 			portrait = 900430,
 			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "なんでクジラがあのデバイスを……自動防衛システムのコール制限を越えている！",
 			painting = {
@@ -910,8 +910,8 @@ return {
 			bgName = "bg_huiguangzhicheng_cg4",
 			portrait = 900430,
 			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "クジラ、おーい！早く出てこい！",
 			painting = {
@@ -929,8 +929,8 @@ return {
 			bgName = "bg_huiguangzhicheng_cg4",
 			portrait = 900430,
 			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#5CE6FF",
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "おーーーーーい！出てこい出てこい出てこい！",
 			painting = {
@@ -948,8 +948,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_cg4",
 			hidePaintObj = true,
 			say = "プンプンしている「ミスD」は何も無い空に向けて何回も叫び続けた。",
@@ -959,8 +959,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_cg4",
 			hidePaintObj = true,
 			say = "すると……そこに本当に「クジラ」が現れた――",
@@ -970,27 +970,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
-			bgName = "bg_huiguangzhicheng_cg5",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
+			bgName = "bg_huiguangzhicheng_cg5",
 			say = "最初、「アヴァロンの扉」の円環の外側で微かに空間震動が観測された。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -998,8 +998,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_cg5",
 			hidePaintObj = true,
 			say = "次の瞬間、最も外側にある円環からそう遠くない空間に「クジラ」が姿を現した。",
@@ -1009,12 +1009,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "フルーレ",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "あれが…あたしたちが捕まえようとしている「クジラ」なの？",
 			painting = {
 				alpha = 0.3,
@@ -1026,12 +1026,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エペ",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "大きい……",
 			painting = {
 				alpha = 0.3,
@@ -1043,12 +1043,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ブレンヌス",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "この距離からでもあのサイズ…全長は恐らくは1100～1300メートル程度だろう",
 			painting = {
 				alpha = 0.3,
@@ -1060,12 +1060,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ブレンヌス",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "これは大きい……",
 			painting = {
 				alpha = 0.3,
@@ -1080,10 +1080,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			hidePaintObj = true,
+			nameColor = "#5CE6FF",
 			dir = 1,
 			actorName = "ミスD",
-			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そう！あれがあたしのクジラだ！おいエリザベス！早く捕まえに行こう！",
 			painting = {
 				alpha = 0.3,
@@ -1098,12 +1098,12 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			portrait = 9705040,
-			dir = 1,
-			paintingNoise = true,
-			actorName = "クイーン・エリザベス(META)",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 9705040,
+			paintingNoise = true,
+			portraitNoise = true,
+			actorName = "クイーン・エリザベス(META)",
 			hidePaintObj = true,
 			say = "………………",
 			painting = {
@@ -1143,12 +1143,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			portrait = 901070,
-			dir = 1,
-			paintingNoise = true,
-			actorName = "モガドール",
-			portraitNoise = true,
 			nameColor = "#5CE6FF",
+			dir = 1,
+			portrait = 901070,
+			paintingNoise = true,
+			portraitNoise = true,
+			actorName = "モガドール",
 			hidePaintObj = true,
 			say = "むぅ、クジラがこっちに振り向いてきてるよ。なんだか嫌な予感がするねぇ……",
 			painting = {
@@ -1176,12 +1176,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_cg5",
-			portrait = 9705040,
-			dir = 1,
-			paintingNoise = true,
-			actorName = "クイーン・エリザベス(META)",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 9705040,
+			paintingNoise = true,
+			portraitNoise = true,
+			actorName = "クイーン・エリザベス(META)",
 			hidePaintObj = true,
 			say = "「第一の円環」、アクティブ防護起動！",
 			painting = {
@@ -1194,10 +1194,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
 			bgName = "bg_camelot_15",
 			hidePaintObj = true,
+			side = 2,
 			say = "「扉」の防壁から金色の光が一瞬ほとばしり、クジラから放たれたエネルギー波が受け止められ、波紋となって広がっていく。",
 			typewriter = {
 				speed = 0.05,
@@ -1236,10 +1236,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そ、そんな！あたしたちは攻撃を仕掛けていないのになんで自動防衛システムが作動するんだ？",
 			painting = {
 				alpha = 0.3,
@@ -1251,8 +1251,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1264,10 +1264,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そもそもなんでクジラがあたしを攻撃してくるんだよー！",
 			painting = {
 				alpha = 0.3,
@@ -1282,10 +1282,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "どうして……分からない分からない分からない！",
 			painting = {
 				alpha = 0.3,
@@ -1297,8 +1297,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1307,8 +1307,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_camelot_15",
 			hidePaintObj = true,
 			say = "攻撃が防がれたことを知ってか、クジラは少し頭を振り、「ミスD」を顧みることなく出現した波紋の中に消えていった。",
@@ -1321,10 +1321,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "クジラ……あたしのクジラ……ひえええええ…なんでだ……",
 			painting = {
 				alpha = 0.3,
@@ -1396,10 +1396,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ウソ言うな！ありえない！",
 			painting = {
 				alpha = 0.3,
@@ -1411,8 +1411,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1424,10 +1424,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "クジラはあたしの言うことしか聞かないよ！あたしだけが操れる！",
 			painting = {
 				alpha = 0.3,
@@ -1439,8 +1439,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

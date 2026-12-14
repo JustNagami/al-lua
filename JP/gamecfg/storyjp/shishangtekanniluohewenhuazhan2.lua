@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
-			say = "誘惑的でエスニックな甘美さ――廊下からそんな香りが漂ってきた。",
 			bgm = "story-richang-4",
+			say = "誘惑的でエスニックな甘美さ――廊下からそんな香りが漂ってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
 			say = "香りを辿っていくと、とある扉の前にやってきた。そっと扉を開けるとそこには予想外の景色が広がっていた。",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "マッジョーレ・バラッカは気だるげにベッドに横たわり、脚をバタバタさせながら、手にある瑞々しい桃を退屈そうにいじくり回している",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -86,42 +86,42 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "バラッカは体をくねらせ、少しアヤシイ笑みをこぼした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "普段とはガラリと印象が違う、ナイル情緒あふれ新鮮さすら覚えさせる格好に、思わず見入ってしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "黙り込んだこっちを見て、バラッカは瞳を悪戯っぽく輝かせた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -156,11 +156,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――見学中に廊下から不思議な香りがしたから",
 			typewriter = {
 				speed = 0.05,
@@ -172,11 +172,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――つい気になって、その香りを辿ってきたら…",
 			typewriter = {
 				speed = 0.05,
@@ -184,12 +184,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "ふふ、なるほど",
 			typewriter = {
@@ -232,11 +232,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ここが広すぎるから、ちょっと道に迷ってしまってね…",
 			typewriter = {
 				speed = 0.05,
@@ -248,11 +248,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――とはいえ、バラッカのいるこのエリアも…見学コースの一部だよな？",
 			typewriter = {
 				speed = 0.05,
@@ -275,12 +275,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "先に辿り着けたということは…指揮官と私は得も言われぬ縁で結び付けられてるようね♪",
 			typewriter = {
@@ -332,14 +332,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "バラッカが揺らしてみせた桃は日差しの中で美味しそうな輝きを放っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,10 +350,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――供物？この果物のこと？",
 			typewriter = {
 				speed = 0.05,
@@ -388,14 +388,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "わざとらしく語尾を伸ばし、悪巧みをしているかのように足をバタバタさせたバラッカ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,14 +429,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "繊細な指で桃の表面をなぞりながら、流し目でこちらに艶やかな顔を見せびらかし――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,14 +457,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "一瞬の間の後、期待に満ちた眼差しをこっちに向けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -485,14 +485,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "漂う香りがより芳醇になり、部屋の中が魅惑的な雰囲気で充満しているように感じた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -513,11 +513,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――面白そうだし…いいだろう。付き合おう",
 			typewriter = {
 				speed = 0.05,
@@ -525,12 +525,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "あら～、二つ返事とは気前のいいこと。指揮官ったら素敵ね♪",
 			typewriter = {
@@ -543,11 +543,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――こっちにメリットはないように思えるな…やっぱりいいや",
 			typewriter = {
 				speed = 0.05,
@@ -555,12 +555,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "あら、まさか指揮官、この状況で断る権利があるとでも思ってるの？",
 			typewriter = {
@@ -588,11 +588,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ふむ…解放条件にしたのか…ならやむを得ないな。いいだろう",
 			typewriter = {
 				speed = 0.05,
@@ -600,12 +600,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "ふふ〜、そうこなくちゃ♪",
 			typewriter = {
@@ -614,14 +614,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "バラッカは伸びをして、余裕たっぷりの態度を見せた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

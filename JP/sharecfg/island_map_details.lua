@@ -63,153 +63,153 @@ pg.base.island_map_details = {}
 	pg.base.island_map_details[100101] = {
 		belong_map = 1001,
 		name = "豊穣の畑",
+		ability_id = 2001,
 		production_place_id = 101,
-		detail_icon = "101",
 		id = 100101,
-		ability_id = 2001
+		detail_icon = "101"
 	}
 	pg.base.island_map_details[100102] = {
 		belong_map = 1001,
 		name = "悠々牧場",
+		ability_id = 2002,
 		production_place_id = 102,
-		detail_icon = "102",
 		id = 100102,
-		ability_id = 2002
+		detail_icon = "102"
 	}
 	pg.base.island_map_details[100103] = {
 		belong_map = 1001,
 		name = "風車製粉所",
+		ability_id = 2002,
 		production_place_id = 0,
-		detail_icon = "103",
 		id = 100103,
-		ability_id = 2002
+		detail_icon = "103"
 	}
 	pg.base.island_map_details[100201] = {
 		belong_map = 1002,
 		name = "饅頭物流",
+		ability_id = 7,
 		production_place_id = 0,
-		detail_icon = "201",
 		id = 100201,
-		ability_id = 7
+		detail_icon = "201"
 	}
 	pg.base.island_map_details[100202] = {
 		belong_map = 1002,
 		name = "貨物船埠頭",
+		ability_id = 32,
 		production_place_id = 0,
-		detail_icon = "202",
 		id = 100202,
-		ability_id = 32
+		detail_icon = "202"
 	}
 	pg.base.island_map_details[100203] = {
 		belong_map = 1002,
 		name = "饅頭カフェ",
+		ability_id = 5009,
 		production_place_id = 901,
-		detail_icon = "203",
 		id = 100203,
-		ability_id = 5009
+		detail_icon = "203"
 	}
 	pg.base.island_map_details[100204] = {
 		belong_map = 1002,
 		name = "離島技術",
+		ability_id = 5007,
 		production_place_id = 702,
-		detail_icon = "204",
 		id = 100204,
-		ability_id = 5007
+		detail_icon = "204"
 	}
 	pg.base.island_map_details[100205] = {
 		belong_map = 1002,
 		name = "基地工場",
+		ability_id = 2012,
 		production_place_id = 0,
-		detail_icon = "205",
 		id = 100205,
-		ability_id = 2012
+		detail_icon = "205"
 	}
 	pg.base.island_map_details[100206] = {
 		belong_map = 1002,
 		name = "饅頭いけす",
+		ability_id = 2017,
 		production_place_id = 201,
-		detail_icon = "206",
 		id = 100206,
-		ability_id = 2017
+		detail_icon = "206"
 	}
 	pg.base.island_map_details[100301] = {
 		belong_map = 1003,
 		name = "自由建設地",
+		ability_id = 5003,
 		production_place_id = 0,
-		detail_icon = "301",
 		id = 100301,
-		ability_id = 5003
+		detail_icon = "301"
 	}
 	pg.base.island_map_details[100302] = {
 		belong_map = 1003,
 		name = "定期補給",
+		ability_id = 5003,
 		production_place_id = 0,
-		detail_icon = "302",
 		id = 100302,
-		ability_id = 5003
+		detail_icon = "302"
 	}
 	pg.base.island_map_details[100401] = {
 		belong_map = 1004,
 		name = "積岩鉱山",
+		ability_id = 2003,
 		production_place_id = 401,
-		detail_icon = "401",
 		id = 100401,
-		ability_id = 2003
+		detail_icon = "401"
 	}
 	pg.base.island_map_details[100402] = {
 		belong_map = 1004,
 		name = "翠緑の森",
+		ability_id = 2004,
 		production_place_id = 402,
-		detail_icon = "402",
 		id = 100402,
-		ability_id = 2004
+		detail_icon = "402"
 	}
 	pg.base.island_map_details[100501] = {
 		belong_map = 1005,
 		name = "薫る果樹園",
+		ability_id = 2005,
 		production_place_id = 501,
-		detail_icon = "501",
 		id = 100501,
-		ability_id = 2005
+		detail_icon = "501"
 	}
 	pg.base.island_map_details[100502] = {
 		belong_map = 1005,
 		name = "青々苗場",
+		ability_id = 2006,
 		production_place_id = 502,
-		detail_icon = "502",
 		id = 100502,
-		ability_id = 2006
+		detail_icon = "502"
 	}
 	pg.base.island_map_details[100601] = {
 		belong_map = 1006,
 		name = "有魚飯店",
+		ability_id = 2008,
 		production_place_id = 601,
-		detail_icon = "601",
 		id = 100601,
-		ability_id = 2008
+		detail_icon = "601"
 	}
 	pg.base.island_map_details[100602] = {
 		belong_map = 1006,
 		name = "白クマ茶房",
+		ability_id = 2009,
 		production_place_id = 602,
-		detail_icon = "602",
 		id = 100602,
-		ability_id = 2009
+		detail_icon = "602"
 	}
 	pg.base.island_map_details[100603] = {
 		belong_map = 1006,
 		name = "饅頭軽食",
+		ability_id = 2010,
 		production_place_id = 603,
-		detail_icon = "603",
 		id = 100603,
-		ability_id = 2010
+		detail_icon = "603"
 	}
 	pg.base.island_map_details[100604] = {
 		belong_map = 1006,
 		name = "烏魚焼肉",
+		ability_id = 2011,
 		production_place_id = 604,
-		detail_icon = "604",
 		id = 100604,
-		ability_id = 2011
+		detail_icon = "604"
 	}
 end)()

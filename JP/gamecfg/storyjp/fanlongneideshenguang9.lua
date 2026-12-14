@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不思議な緊張感に煽られながら、仲間たちと一緒に今回の目的地へまっすぐ向かったマルコ・ポーロ。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "⋯が、フィレンツェの自由で活気に満ちた空気に惹かれ、すぐ街の散策に興じることになった。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "ゆっくりと物見遊山を楽しみつつ教会施設にたどり着き、ラファエロが描いた壁画を目にすると――",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "マルコ・ポーロの脳裏に残っていた最後の不安さえ消え去ってしまった。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "そして今や、庭園の長椅子に横たわり、もう一つの大切なことに思案を巡らせていた。",
@@ -81,11 +81,11 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
-			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
+			bgName = "bg_shenguang_cg_1",
+			hidePainting = true,
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -95,17 +95,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_1",
 			hidePaintObj = true,
 			say = "宝剣を手に、優雅にしてエレガントにポーズを決め、ラファエロに自らの姿を丹念にキャンバスへと描き写させる。",
@@ -124,9 +124,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -139,9 +139,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -154,9 +154,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -169,9 +169,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -184,9 +184,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -199,9 +199,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -214,9 +214,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -229,9 +229,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -244,9 +244,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			fontsize = 24,
@@ -260,9 +260,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -275,9 +275,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -290,9 +290,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -305,27 +305,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_2",
 			say = "しばらくして、マルコ・ポーロは杖を高々と掲げた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -333,9 +333,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -348,9 +348,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -363,9 +363,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -378,9 +378,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -393,9 +393,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -408,9 +408,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -423,9 +423,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -438,9 +438,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -453,9 +453,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -468,27 +468,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_3",
 			say = "しばらくして、マルコ・ポーロは宝珠を高々と掲げた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -496,9 +496,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -511,9 +511,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -526,9 +526,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -541,9 +541,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -556,9 +556,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -571,9 +571,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -586,9 +586,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -601,9 +601,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -616,9 +616,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -631,9 +631,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -646,9 +646,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -661,9 +661,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 608030,
@@ -676,9 +676,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -691,9 +691,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -706,9 +706,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 699010,
@@ -721,9 +721,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -736,9 +736,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "サディア教国",
 			dir = 1,
 			actor = 608030,
@@ -751,27 +751,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_506",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_506",
 			say = "色々ラファエロに絵を描かせてみたが、マルコ・ポーロは描き足された設定から何ら力を得ることはできなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "しかし、のんびりとして楽しい午後を過ごすことができた。",
@@ -790,8 +790,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "夕方になり、別行動を取っていたジョズエ・カルドゥッチから連絡が入った。",
@@ -801,8 +801,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "「聖堂施設の検収が可能」とのことだった。",

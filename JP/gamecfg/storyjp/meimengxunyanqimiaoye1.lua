@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -28,9 +28,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェルブール",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェルブール",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェルブール",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェルブール",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェルブール",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -118,8 +118,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -129,27 +129,27 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			actor = 0,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――夢の中で、久しぶりに「色彩」を見た",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -217,10 +217,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_523",
 			factiontag = "マジシャン",
 			dir = 1,
 			spine = true,
+			bgName = "star_level_bg_523",
 			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "じゃじゃーん！すっごいマジックショーが始まるよー。そこのラッキーなお客さん、あなたにアシスタントをお願いしちゃおうかな～",
@@ -229,9 +229,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = false,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -258,12 +258,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "マジシャン",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "さっきまで仕事のこととか考えてたかもだけどー、今はあたしだけを見ててね？",
 			typewriter = {
@@ -272,14 +272,14 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_523",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "少女はシルクハットを軽く放り投げキャッチした後、帽子を振ると――何羽もの鳩が羽ばたきながら飛び出してきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -301,12 +301,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "マジシャン",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "「あの人」を見つけたって、みんなに教えてきてね",
 			typewriter = {
@@ -345,12 +345,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "マジシャン",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "次はウサギさんの――あれ、なんでカードが出てきたの？",
 			typewriter = {
@@ -389,12 +389,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "マジシャン",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "……ん？なんか硬いものに当たった……",
 			typewriter = {
@@ -484,10 +484,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 403103,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ちょっと待っ……て？",
 			typewriter = {
 				speed = 0.05,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			say = "顔を上げると、少女の姿はどこにもなく、腕の中の白ウサギがこちらの手に頬を擦り寄せていた。",
 			typewriter = {
@@ -504,17 +504,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			factiontag = "普通のサラリーマン",
 			say = "――……これはなにかのドッキリ？",
@@ -533,20 +533,20 @@ return {
 			}
 		},
 		{
-			actorName = "プリンツ・アーダルベルト",
-			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "マジシャン",
+			side = 2,
+			actorName = "プリンツ・アーダルベルト",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
 			say = "……{playername}？起きてー、もう起きる時間だよー？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -569,9 +569,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_193",
 			factiontag = "マジシャン",
 			dir = 1,
+			bgName = "star_level_bg_193",
 			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -581,9 +581,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -604,11 +604,11 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_193",
 			factiontag = "マジシャン",
 			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今はちょっと説明しにくいんだよねー。先にあたしについてきてくれない？",
@@ -633,11 +633,11 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_193",
 			factiontag = "マジシャン",
 			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "さあさあ、月明かりに照らされた草原へ、きらめく天の川の下へ――",
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_193",
 			say = "彼女はこちらに手を差し伸べ、月明かりの下へと案内した。そこで自分が目にしたのは――",
 			typewriter = {
@@ -672,27 +672,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_664",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_664",
 			say = "旗がはためき、彩る灯りが煌めく、まるで夢の中の世界のような……巨大なサーカスのテントだった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

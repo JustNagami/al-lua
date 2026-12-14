@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2025拉斐尔活动 神光之网",
 	cd = 0,
-	painting = 0,
-	id = 201271,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201271,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -32,9 +32,9 @@ return {
 							switchParam = 10
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 0,
+							index = 1,
 							switchParam = 300,
 							addBuff = {
 								200440

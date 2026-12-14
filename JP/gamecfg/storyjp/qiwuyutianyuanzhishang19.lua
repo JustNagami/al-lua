@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "airRaidAlarm",
 			sequence = {
@@ -23,28 +23,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_xiangting_2",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "耳をつんざく警報音、鼻をつく硝煙の匂い、灼熱の爆風――",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "記憶通り、LI防衛線は崩壊しつつある。",
@@ -65,10 +65,10 @@ return {
 		{
 			actor = 900332,
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
+			bgName = "bg_xiangting_2",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "反撃が失敗に終わったの。ここが落ちるのも時間の問題よ",
 			typewriter = {
 				speed = 0.05,
@@ -81,17 +81,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -192,10 +192,10 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			bgName = "bg_xiangting_2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……一緒に逃げよう",
 			typewriter = {
 				speed = 0.05,
@@ -208,17 +208,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "ヘレナの言う通り、ここにある全てが薄くぼんやりした霧がかっているかのようだ。",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "海も、陸も、味方も、敵も――周りに何か存在することは理解できる。そして今何が起きているのかも分かる。",
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "だが具体的に味方が誰なのか、どんな装備なのか、敵がどういう存在で、何体いるのか。詳しく観察しようとしても、そのすべてが靄によって遮断されてしまう。",

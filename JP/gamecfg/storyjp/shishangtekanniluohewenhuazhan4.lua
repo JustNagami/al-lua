@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
-			say = "展示館内の巨大な扉の前に一つの影が佇んでいた。",
 			bgm = "story-egypt-mystic",
+			say = "展示館内の巨大な扉の前に一つの影が佇んでいた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "鎌を手に、風になびく長衣をまとうシラは、優雅で神秘的な気配を放っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "こっちを見るなり首を僅かに上げ、その瞳にある戯れの色を窺わせた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,14 +77,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "突然言葉を切り、謎めいた笑みを浮かべたシラ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -109,10 +109,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ここは…「審判の扉」？",
 			typewriter = {
 				speed = 0.05,
@@ -133,14 +133,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "手の鎌を優しく撫で、シラは言葉を続けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,11 +189,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――やっぱり裁いてもらおうかな",
 			typewriter = {
 				speed = 0.05,
@@ -235,11 +235,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――このまま扉を潜ったら…何があるの？",
 			typewriter = {
 				speed = 0.05,
@@ -311,11 +311,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そうか。やっぱり裁いてもらおうかな",
 			typewriter = {
 				speed = 0.05,
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "言い終わるとシラは目を閉じ、まるで「魂」を感じ取ろうとしているかのように手の鎌を幾度か振り回した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -393,14 +393,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "目を開き、どこか茶目っ気な笑みを見せてくれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,10 +411,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……？",
 			typewriter = {
 				speed = 0.05,
@@ -450,14 +450,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "シラの表情が再び柔らかくなった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -524,10 +524,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――こっちが決めていいの？",
 			typewriter = {
 				speed = 0.05,
@@ -549,14 +549,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "優雅に一礼をし、鎌が空中で金色の弧を描いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -591,14 +591,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "いつの間にか、シラは優しい声色になっていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -618,14 +618,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "体を横に開き、扉へと「どうぞ」と手で示した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

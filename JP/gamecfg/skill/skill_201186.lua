@@ -4,8 +4,8 @@ return {
 			target_choise = "TargetSelf",
 			type = "BattleSkillChangeDiveState",
 			arg_list = {
-				state = "STATE_RAID",
-				expose = true
+				expose = true,
+				state = "STATE_RAID"
 			}
 		}
 	},
@@ -15,8 +15,8 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillChangeDiveState",
 				arg_list = {
-					state = "STATE_RAID",
-					expose = true
+					expose = true,
+					state = "STATE_RAID"
 				}
 			},
 			{
@@ -34,8 +34,8 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillChangeDiveState",
 				arg_list = {
-					state = "STATE_RAID",
-					expose = true
+					expose = true,
+					state = "STATE_RAID"
 				}
 			},
 			{
@@ -53,8 +53,8 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillChangeDiveState",
 				arg_list = {
-					state = "STATE_RAID",
-					expose = true
+					expose = true,
+					state = "STATE_RAID"
 				}
 			},
 			{
@@ -69,9 +69,9 @@ return {
 	uiEffect = "",
 	name = "2024鲁梅活动 潜艇功能",
 	cd = 0,
-	painting = 0,
-	id = 201186,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = 0,
+	id = 201186
 }

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01208",
 	mode = 10,
+	id = "ISLANDSIDE01208",
 	map = {
 		{
 			101200,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "ふぅ……本当に助かったよ…",
 			animation = "rest",
 			characterId = 101200,
 			subName = "カフェ店員",
-			say = "ふぅ……本当に助かったよ…",
 			face2Face = {
 				{
 					0,
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
+			say = "ありがとう、指揮官。ルシタニアにもありがとうって伝えておいてくれる？",
 			subName = "カフェ店員",
 			characterId = 101200,
-			say = "ありがとう、指揮官。ルシタニアにもありがとうって伝えておいてくれる？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "それと…ちゃんとしたお返しではないけど…",
 			animation = "shy",
 			characterId = 101200,
 			subName = "カフェ店員",
-			say = "それと…ちゃんとしたお返しではないけど…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "このシトラスコーヒーを二人にあげる！",
 			subName = "カフェ店員",
 			characterId = 101200,
-			say = "このシトラスコーヒーを二人にあげる！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

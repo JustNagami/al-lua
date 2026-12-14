@@ -13,8 +13,8 @@ return {
 			},
 			arg_list = {
 				rant = 3000,
-				skill_id = 10130,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				skill_id = 10130
 			}
 		}
 	},
@@ -27,8 +27,8 @@ return {
 				},
 				arg_list = {
 					rant = 3000,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -42,8 +42,8 @@ return {
 				},
 				arg_list = {
 					rant = 3330,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -57,8 +57,8 @@ return {
 				},
 				arg_list = {
 					rant = 3660,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -72,8 +72,8 @@ return {
 				},
 				arg_list = {
 					rant = 3990,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -87,8 +87,8 @@ return {
 				},
 				arg_list = {
 					rant = 4320,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -102,8 +102,8 @@ return {
 				},
 				arg_list = {
 					rant = 4650,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -117,8 +117,8 @@ return {
 				},
 				arg_list = {
 					rant = 4980,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -132,8 +132,8 @@ return {
 				},
 				arg_list = {
 					rant = 5310,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -147,8 +147,8 @@ return {
 				},
 				arg_list = {
 					rant = 5640,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
@@ -162,15 +162,15 @@ return {
 				},
 				arg_list = {
 					rant = 6000,
-					skill_id = 10130,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					skill_id = 10130
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "崩姐",
 	time = 4,
+	name = "崩姐",
+	init_effect = "",
 	picture = "",
 	desc = "概率触发",
 	stack = 1,

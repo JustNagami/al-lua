@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#FFC960",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
+			bgm = "theme-glorious-meta",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "エネルギーチャージが進むにつれ、薔薇の塔はより強い輝きを放ち始めた。",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			say = "暗い空にほのかな光が差し込み、大戦前のティータイムに特別な風景を添えている。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グレンヴィル(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -401,8 +401,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -416,10 +416,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "エレバス(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "エレバス(META)",
+			hidePaintObj = true,
 			say = "私の話なんて、大したものじゃない……",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "エレバス(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "エレバス(META)",
+			hidePaintObj = true,
 			say = "激しい戦いで傷つき、絶望の中でMETA化を選んだ……そのあと、陛下に助けられてMETAとしての状態を安定させた",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "エレバス(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "エレバス(META)",
+			hidePaintObj = true,
 			say = "それからは、ずっと陛下と共に戦ってきた",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "エレバス(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "エレバス(META)",
+			hidePaintObj = true,
 			say = "うん……私の世界はまだマシな方だった。セイレーンがリセットを完了する前に倒されたから",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "エレバス(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "エレバス(META)",
+			hidePaintObj = true,
 			say = "でも、「ハンター」はもっと……運がよかったでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "突然のご指名だね……",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "うん…わたしの世界は、ちょっと特殊だった",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "陛下と長く道を歩んできたからこそ……自分の世界がどれだけ特別かを感じるようになった",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "わたしのいた世界は最初、こことよく似て、セイレーンと共存しながら進んでいた場所だった",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "でも、エックスの影響が広がって、世界中に偽相体が現れ始めた",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "本来なら、偽相体との激戦の果てに辛うじて勝つか、滅ぼされて終わるかのどっちかだった",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "けれど、戦いが始まって間もなく、一人のアビータが現れた",
 			typewriter = {
 				speed = 0.05,
@@ -584,10 +584,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "そのアビータは、わたしたちと共に偽相体と戦うことを選び、偽相体が拡散する前に世界から完全に追い出してくれた",
 			typewriter = {
 				speed = 0.05,
@@ -598,10 +598,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "そしてそのアビータは決断を下した。すべての実験を終了し、実験機構を撤退させ、その実験場をアンチエックスシステムから消去すると",
 			typewriter = {
 				speed = 0.05,
@@ -612,10 +612,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "そのため、世界全体に「認識改変」を行って、アンチエックスとエックスの痕跡を完全に消し去る必要があった",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "けれどわたしは、真実を見てしまったから、もう無知を選べなかった",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "だからアビータはわたしを連れ出して――その後のことは、なにも思い出せない",
 			typewriter = {
 				speed = 0.05,
@@ -654,10 +654,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "どんなことがあったか覚えてないし、どのアビータに助けられたのかも……忘れてしまった",
 			typewriter = {
 				speed = 0.05,
@@ -668,10 +668,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "覚えているのは、荒野を一人でさまよっていたら、ミスDと陛下に出会ったこと…",
 			typewriter = {
 				speed = 0.05,
@@ -682,10 +682,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "ハンター(META)",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "ハンター(META)",
+			hidePaintObj = true,
 			say = "その日から、わたしたちは並んで戦い続けてきた",
 			typewriter = {
 				speed = 0.05,
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -705,8 +705,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -729,8 +729,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェフィールド(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -741,8 +741,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェフィールド(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェフィールド(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -765,8 +765,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェフィールド(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "シェフィールド(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -789,8 +789,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -801,8 +801,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -813,8 +813,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -825,8 +825,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -849,8 +849,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クイーン・エリザベス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -861,8 +861,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -873,8 +873,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			say = "グロリアスは少し間を置いて、静かに紅茶を一口含んだ。",
@@ -884,8 +884,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "グロリアス(META)",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -896,27 +896,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
-			bgName = "bg_gaotaqiangwei_5",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
+			bgName = "bg_gaotaqiangwei_5",
 			say = "その瞬間、薔薇の塔から天を貫く光が放たれた。ロイヤル三島の上空を百年覆っていた陰りも消え、初めて完全に晴れ渡った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -924,8 +924,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "それはまるで、この大地の山や川……この地に残されたすべての存在が、薔薇の塔と何らかの繋がりを持っていたかのようだった。",
@@ -935,8 +935,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "薔薇の塔はロイヤルの地に在り、ロイヤルの地もまた、薔薇の塔の中にある。",
@@ -946,8 +946,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "そして「グロリアス」は――その光が放たれた瞬間、光の粒となって消えていった。",
@@ -960,10 +960,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900488,
 			actorName = "グレンヴィル(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "陛下、「グロリアス」さんが……！？",
 			typewriter = {
 				speed = 0.05,
@@ -974,10 +974,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "はぁ……やっぱりそうなるのね",
 			typewriter = {
 				speed = 0.05,
@@ -988,10 +988,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "心配いらないわ。彼女は自分に課せられた役目を果たすために薔薇の塔の中へ赴いただけ",
 			typewriter = {
 				speed = 0.05,
@@ -1002,10 +1002,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……私たちも準備しないと",
 			typewriter = {
 				speed = 0.05,
@@ -1016,10 +1016,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "行くわよ。戦いが始まるわ",
 			typewriter = {
 				speed = 0.05,

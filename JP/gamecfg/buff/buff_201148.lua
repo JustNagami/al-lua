@@ -1,12 +1,12 @@
 return {
-	time = 0,
 	name = "2024风帆二期活动 寂静涡流 群体增伤减伤光环",
 	init_effect = "",
-	color = "blue",
+	id = 201148,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201148,
+	color = "blue",
 	icon = 201148,
 	last_effect = "",
 	blink = {
@@ -24,8 +24,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.03
+				number = 0.03,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -35,8 +35,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.03
+				number = -0.03,
+				attr = "injureRatio"
 			}
 		}
 	}

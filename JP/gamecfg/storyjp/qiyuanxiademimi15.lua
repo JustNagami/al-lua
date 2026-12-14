@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_163",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "翌日――",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			portrait = 9600041,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "メアリー・セレスト",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "メアリー・セレスト",
+			hidePaintObj = true,
 			say = "……再集結……",
 			typewriter = {
 				speed = 0.05,
@@ -66,10 +66,10 @@ return {
 			portrait = 9600090,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "アミティ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アミティ",
+			hidePaintObj = true,
 			say = "……3つの主力部隊が移動した痕跡も確認されている……",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			portrait = 9600060,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "アドヴェンチャー・ギャレー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アドヴェンチャー・ギャレー",
+			hidePaintObj = true,
 			say = "……魔姫の目撃情報もあるわ……",
 			typewriter = {
 				speed = 0.05,
@@ -363,11 +363,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【推奨クエスト】会場に行き、同盟の調印式を見届ける",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【推奨クエスト】会場に行き、同盟の調印式を見届ける",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -438,27 +438,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_163",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_163",
 			say = "深夜――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -547,11 +547,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物の補足情報】クレマンソー。あなたの同級生で、ウロボロス魔法学園の第17期優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物の補足情報】クレマンソー。あなたの同級生で、ウロボロス魔法学園の第17期優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

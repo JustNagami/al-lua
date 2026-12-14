@@ -10,15 +10,15 @@ return {
 			style = {
 				text = "タップして離島依頼を確認しましょう",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = -300,
+				dir = -1,
 				posX = 300,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/map/orderTpl(Clone)",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/map/orderTpl(Clone)"
 					}
 				}
 			}
@@ -32,20 +32,20 @@ return {
 			style = {
 				text = "必要な資源を提出すると、依頼の報酬を入手できます",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -220,
+				dir = 1,
 				posX = 110,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_item",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_item"
 					},
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_reward",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_reward"
 					}
 				}
 			}
@@ -59,15 +59,15 @@ return {
 			style = {
 				text = "依頼が難しい場合、辞退ボタンをタップすると依頼を更新することができます",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -330,
+				dir = 1,
 				posX = 110,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns"
 					}
 				}
 			}
@@ -81,21 +81,21 @@ return {
 			style = {
 				text = "ボタンをタップして依頼を完遂しましょう",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -290,
+				dir = 1,
 				posX = 500,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit"
 			}
 		},
 		{
@@ -120,15 +120,15 @@ return {
 			style = {
 				text = "依頼画面を閉じましょう",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -365,
+				dir = 1,
 				posX = -350,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIOverlay/IslandAwardDisplayConatiner(Clone)",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIOverlay/IslandAwardDisplayConatiner(Clone)",
 				fingerPos = {
 					posY = -360,
 					posX = 100
@@ -144,15 +144,15 @@ return {
 			style = {
 				text = "タップして離島依頼画面を閉じましょう",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back"
 			}
 		},
 		{
@@ -177,9 +177,9 @@ return {
 			style = {
 				text = "資源が足りないため、依頼を完遂できません",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = -300,
+				dir = -1,
 				posX = 300,
 				uiset = {}
 			}
@@ -193,15 +193,15 @@ return {
 			style = {
 				text = "依頼画面を閉じて、風の原野で資源を集めましょう",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back"
 			}
 		}
 	}

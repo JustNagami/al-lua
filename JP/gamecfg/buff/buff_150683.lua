@@ -158,14 +158,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "red",
+	id = 150683,
+	time = 0,
 	picture = "",
 	desc = "增加一门100%效率的防空武器",
 	stack = 1,
-	id = 150683,
+	color = "red",
 	icon = 150680,
 	last_effect = ""
 }

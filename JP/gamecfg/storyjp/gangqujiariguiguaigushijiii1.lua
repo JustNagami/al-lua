@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
-			say = "突如遭遇した暴風雨により、登山を一時的に中断せざるを得なかった。こうして近くにある洋館で雨宿りすることにした。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "突如遭遇した暴風雨により、登山を一時的に中断せざるを得なかった。こうして近くにある洋館で雨宿りすることにした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "しかし、ここは――",
 			typewriter = {
@@ -56,30 +56,30 @@ return {
 			}
 		},
 		{
-			actor = 9600121,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_156",
-			live2d = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			dir = 1,
+			bgName = "star_level_bg_156",
+			actor = 9600121,
+			actorName = "？？？",
+			live2d = true,
 			say = "小さき存在よ……あんたは古の支配者の眠りを邪魔してしまったわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			actor = 9600121,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "暗い池の中では、巨大な触手が蠢いている。その歪な玉座にいる少女が、ゆっくりその目を開いた。",
 			hideRecordIco = true,
+			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "暗い池の中では、巨大な触手が蠢いている。その歪な玉座にいる少女が、ゆっくりその目を開いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -104,10 +104,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "私は名状しがたき至高の存在、クイーン・アンズ・リベンジよ……",
 			typewriter = {
 				speed = 0.05,
@@ -118,10 +118,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "人間、誰の許しを得て、この聖殿に足を踏み入れている？",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "しかし……このまま喰らってしまうのは少しもったいないわね",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "この聖殿の大きさ、掃除の煩雑さを考慮し……",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "今回は特別に……眷属としてここに残り、生涯私に仕えることを許してあげる",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "さあ、選びなさい。このまま喰われるか、それとも眷属になるか",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――……タオルと石鹼？",
 			typewriter = {
@@ -289,10 +289,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "それがあんたの最初の任務よ……この尊き体を清めなさい",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "よく覚えといて、あんたは今から触手の隅々まで清めなければならないわ",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "全ての触手、全ての吸盤、一つ残らず全てね！",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "なにぐずぐずしてるわけ？早くしなさい",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "うっ……あぁ……",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ふぅ……私のような至高な存在でも、喜びを感じてしまうなんて……本当に完璧な手つき",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "勤勉な眷属よ、実に見事な奉仕っぷりね",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "褒美として……神との至高の儀式に参加させてあげるわ",
 			typewriter = {
 				speed = 0.05,
@@ -461,10 +461,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "人間よ、この偉大な瞬間を見届けられること、そしてその一部になれることを光栄に思いなさい……",
 			typewriter = {
 				speed = 0.05,
@@ -475,10 +475,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "俗世の雑念を全て捨て去り、古の支配者の支配に心を委ねなさい……",
 			typewriter = {
 				speed = 0.05,
@@ -504,10 +504,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "はあ……はあ……",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "至高の時は、まもなく降臨するわ……",
 			typewriter = {
 				speed = 0.05,
@@ -532,10 +532,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "眷属よ、私の虚無の深淵へ堕ちる準備は……もうできていて？",
 			typewriter = {
 				speed = 0.05,

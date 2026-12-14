@@ -6,9 +6,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 30411,
-				countTarget = 16,
 				gunnerBonus = true,
+				countTarget = 16,
+				countType = 30411,
 				index = {
 					1
 				}
@@ -29,14 +29,14 @@ return {
 	{
 		desc = "主炮每进行10次攻击，触发全弹发射-鞍山级III"
 	},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 30411,
 	picture = "",
 	desc = "主炮每进行16次攻击，触发全弹发射-鞍山级III",
 	stack = 1,
-	id = 30411,
+	color = "red",
 	icon = 20000,
 	last_effect = ""
 }

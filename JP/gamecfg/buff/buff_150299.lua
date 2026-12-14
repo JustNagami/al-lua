@@ -8,8 +8,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_Indiana",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_FROM_TAG_1_Indiana"
 			}
 		},
 		{
@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 150299,
+				target = "TargetSelf",
 				countType = 150299
 			}
 		}
@@ -45,9 +45,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "受印第安纳TAG炮击伤害上升",
 	stack = 4,

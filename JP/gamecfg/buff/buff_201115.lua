@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 结界 触碰销毁自身",
 	time = 0,
-	color = "yellow",
+	name = "2024天城航母活动 EX 结界 触碰销毁自身",
+	init_effect = "",
+	id = 201115,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201115,
+	color = "yellow",
 	icon = 201115,
 	last_effect = "",
 	effect_list = {

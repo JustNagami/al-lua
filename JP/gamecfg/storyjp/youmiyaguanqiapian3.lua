@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_597",
+			bgm = "story-richang-12",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "とある嵐の予感漂う、重い雲に覆われた昼間、大冒険チームは重要な任務を遂行していた——",
-			bgm = "story-richang-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,10 +75,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まず飛雲に秘書艦担当を回してもらい、そしてこっそり連携を取って、誰にも気づかれないように指揮官が注意を逸らしている隙に、ひょいっと……",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょっと待った！この見回り任務って指揮官からの指示じゃないの！？",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この大冒険チームって……なんか危なっかしい気がする…",
 			typewriter = {
 				speed = 0.05,
@@ -179,14 +179,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "（ピッピー）——いざ幻像の塔へ向け、出発！",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（ピッピー）——いざ幻像の塔へ向け、出発！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

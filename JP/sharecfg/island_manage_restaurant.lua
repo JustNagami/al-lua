@@ -14,13 +14,13 @@ pg.base.island_manage_restaurant = {}
 
 ;(function()
 	pg.base.island_manage_restaurant[601] = {
-		opening_time = 28800,
 		name_en = "Golden Koi Restaurant",
+		opening_time = 28800,
 		aera_group = 1,
-		map_id = 1006,
 		opening_number = 1,
 		performance_param = "island/item/01/10014/prefab/pre_item_01_10014",
 		ability_id = 17003,
+		map_id = 1006,
 		name = "有魚飯店",
 		id = 601,
 		icon = "liaolidian",
@@ -90,13 +90,13 @@ pg.base.island_manage_restaurant = {}
 		}
 	}
 	pg.base.island_manage_restaurant[602] = {
-		opening_time = 28800,
 		name_en = "Polar Bear Teahouse",
+		opening_time = 28800,
 		aera_group = 1,
-		map_id = 1006,
 		opening_number = 1,
 		performance_param = "island/item/01/10014/prefab/pre_item_01_10014",
 		ability_id = 17004,
+		map_id = 1006,
 		name = "白クマ茶房",
 		id = 602,
 		icon = "naichadian",
@@ -154,13 +154,13 @@ pg.base.island_manage_restaurant = {}
 		}
 	}
 	pg.base.island_manage_restaurant[603] = {
-		opening_time = 28800,
 		name_en = "Manjuu Eatery",
+		opening_time = 28800,
 		aera_group = 1,
-		map_id = 1006,
 		opening_number = 1,
 		performance_param = "island/item/01/10014/prefab/pre_item_01_10014",
 		ability_id = 17005,
+		map_id = 1006,
 		name = "饅頭軽食",
 		id = 603,
 		icon = "naichadian",
@@ -230,13 +230,13 @@ pg.base.island_manage_restaurant = {}
 		}
 	}
 	pg.base.island_manage_restaurant[604] = {
-		opening_time = 28800,
 		name_en = "Fin-'n'-Feather Grill",
+		opening_time = 28800,
 		aera_group = 1,
-		map_id = 1006,
 		opening_number = 1,
 		performance_param = "island/item/01/10014/prefab/pre_item_01_10014",
 		ability_id = 17006,
+		map_id = 1006,
 		name = "烏魚焼肉",
 		id = 604,
 		icon = "naichadian",
@@ -294,13 +294,13 @@ pg.base.island_manage_restaurant = {}
 		}
 	}
 	pg.base.island_manage_restaurant[901] = {
-		opening_time = 28800,
 		name_en = "Café Manjuu",
+		opening_time = 28800,
 		aera_group = 2,
-		map_id = 1009,
 		opening_number = 1,
 		performance_param = "island/item/01/10014/prefab/pre_item_01_10014",
 		ability_id = 17002,
+		map_id = 1009,
 		name = "饅頭カフェ",
 		id = 901,
 		icon = "kafeiguan",

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -19,29 +19,29 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "仲間から状況を聞き、「特異点」に覆われた重桜への支援艦隊を編成した後、しばし仮眠を取ることにした。",
+			hidePainting = true,
 			bgm = "bsm-2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "仲間から状況を聞き、「特異点」に覆われた重桜への支援艦隊を編成した後、しばし仮眠を取ることにした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -73,13 +73,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "オブザーバー、指揮官を助けなさい。その代わり、あなたのこの「枝」での存続を保証してあげるわ",
 			typewriter = {
 				speed = 0.05,
@@ -87,13 +87,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "断れば、ここで消えてもらうまでよ",
 			typewriter = {
 				speed = 0.05,
@@ -116,13 +116,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "ふふふ、いきなり突っかかってくるとはね。人に助けを求める態度かしら？",
 			typewriter = {
 				speed = 0.05,
@@ -145,13 +145,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "ええ、でも私と協力するのが一番の選択よ。そうでなければわざわざ会いに来ないものね？",
 			typewriter = {
 				speed = 0.05,
@@ -159,13 +159,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "ああ…一つ訂正するわ。別にこの取引は「あなた」が突きつけてきたわけじゃないみたいね",
 			typewriter = {
 				speed = 0.05,
@@ -173,13 +173,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "そこの指揮官はどう思ってるのかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -293,13 +293,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "あなた、指揮官の代わりにそんな重大な決定をできるの？",
 			typewriter = {
 				speed = 0.05,
@@ -322,13 +322,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "………",
 			typewriter = {
 				speed = 0.05,
@@ -336,13 +336,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………",
 			typewriter = {
 				speed = 0.05,
@@ -378,13 +378,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そもそも、なぜ{playername}を連れてきたのか、あなたはわからないの？",
 			typewriter = {
 				speed = 0.05,
@@ -392,13 +392,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "……指揮官、特殊な「実験場」、特殊な「オブザーバー」………",
 			typewriter = {
 				speed = 0.05,
@@ -406,13 +406,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "さっきあなたが言っていたこと…本当にやれると思う？",
 			typewriter = {
 				speed = 0.05,
@@ -435,13 +435,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "違うわ。「主機」に繋げてしまえば、こちらの異常がすぐにバレて「リカバリー」されてしまうの",
 			typewriter = {
 				speed = 0.05,
@@ -449,13 +449,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "それが終わるまで、自然演算システムのリソースを使えないわ",
 			typewriter = {
 				speed = 0.05,
@@ -463,13 +463,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "もし「主機」にバレなければ？",
 			typewriter = {
 				speed = 0.05,
@@ -477,13 +477,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "ふーん。どうするつもり？",
 			typewriter = {
 				speed = 0.05,
@@ -506,13 +506,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "……なるほど",
 			typewriter = {
 				speed = 0.05,
@@ -520,13 +520,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "なるほど～ふふふ、「タワー」ね",
 			typewriter = {
 				speed = 0.05,
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "ふふふ…はははは……あははははは！",
 			typewriter = {
 				speed = 0.05,
@@ -573,13 +573,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "取引の条件を変更させてもらうわ。「存続」するのは私だけじゃなく、この実験場にいる「すべての上位個体」よ",
 			typewriter = {
 				speed = 0.05,
@@ -587,13 +587,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "いいわよ",
 			typewriter = {
 				speed = 0.05,
@@ -601,13 +601,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "「ナラク」が出た以上、すぐに決めて取り掛からないと準備が終わらないわね",
 			typewriter = {
 				speed = 0.05,
@@ -615,13 +615,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "でもあなた、本当に指揮官が彼女たちの情報をサルベージできると思う？",
 			typewriter = {
 				speed = 0.05,
@@ -629,13 +629,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "それができなければ、あなたの努力なんて何もかも無駄よ",
 			typewriter = {
 				speed = 0.05,
@@ -643,13 +643,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "できるわ",
 			typewriter = {
 				speed = 0.05,
@@ -683,13 +683,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "そう、なら取引成立よ",
 			typewriter = {
 				speed = 0.05,
@@ -751,13 +751,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "それで？再現する「記録」はどれがいい？",
 			typewriter = {
 				speed = 0.05,
@@ -765,13 +765,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あなたが決めていいけど、一番安定しているので頼むわ",
 			typewriter = {
 				speed = 0.05,
@@ -779,13 +779,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "分かったわ。そっちはほかの子を接収する準備をしなさい。「主機」に接続するときにまた連絡するわ",
 			typewriter = {
 				speed = 0.05,
@@ -907,21 +907,21 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			stopbgm = true,
+			blackbg = true,
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

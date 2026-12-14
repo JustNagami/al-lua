@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_5",
-			say = "仲間たちの努力で、鏡面海域の「概念」が再び元々のものに近づいた。",
 			bgm = "story-finalbattle-unity",
+			say = "仲間たちの努力で、鏡面海域の「概念」が再び元々のものに近づいた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,11 +32,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_5",
-			say = "――――！！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,25 +247,25 @@ return {
 		{
 			actor = 0,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_5",
 			nameColor = "#5CE6FF",
+			bgName = "bg_huiguangzhicheng_5",
 			say = "（よし、この様子だと「ロドニー」の弱体化もバッチリだな）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -320,8 +320,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "まだ偉そうにしてるけど、そろそろ解離するかな？",
 			painting = {
@@ -334,8 +334,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -358,8 +358,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "分からない！",
 			painting = {
@@ -372,8 +372,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -393,12 +393,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
 			nameColor = "#5CE6FF",
-			say = "――",
 			soundeffect = "event:/ui/noice",
+			say = "――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -477,8 +477,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "分かったわ。なんでも聞いて",
 			painting = {
@@ -581,8 +581,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "そこで、あなたの影響で「ロドニー」の概念が自ら繭を撃破した",
 			painting = {
@@ -627,8 +627,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "そうよ",
 			painting = {
@@ -742,8 +742,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "分かったわ。「D」、目標に接近するから手伝って。近づいてから作業するわ",
 			painting = {
@@ -759,8 +759,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "だーかーらー！クジラがないとダメだって！",
 			painting = {
@@ -773,8 +773,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -819,27 +819,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
-			say = "通信機から青いモザイクの奔流が迸り、あっという間に「ミスD」を包んだ。",
 			bgm = "theme-thetowerxvi",
+			say = "通信機から青いモザイクの奔流が迸り、あっという間に「ミスD」を包んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -847,8 +847,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "次の瞬間、「ミスD」と「ヘレナ」は「ロドニー」の背中に同時に出現した。",
 			typewriter = {
@@ -878,8 +878,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "え？どういうこと？はわわわわ――",
 			painting = {
@@ -892,8 +892,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -905,8 +905,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "ハッキング開始……完了",
 			painting = {
@@ -922,8 +922,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "オーバーライト……完了",
 			painting = {
@@ -939,8 +939,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "「ロドニー」…指揮官の望み通り、「META」として「再彫刻」しなさい",
 			painting = {
@@ -953,8 +953,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "青い柔らかい光が「ロドニー」を覆い、ボロボロになっていたその体を急速に修復した。",
 			typewriter = {
@@ -962,17 +962,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -980,8 +980,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "空間に漂う侵食の気配も流されたかの如く一瞬にして消え去った。",
 			typewriter = {
@@ -990,8 +990,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "それが落ち着くと――",
 			typewriter = {
@@ -1003,8 +1003,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9705050,
 			dir = 1,
+			actor = 9705050,
 			nameColor = "#C3ABFF",
 			say = "……「私」を、ここに呼びましたね",
 			painting = {
@@ -1020,8 +1020,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "でないとあなたの「個」がそのまま概念に飲まれてしまうわ。感謝するなら指揮官にしなさい",
 			painting = {
@@ -1037,8 +1037,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9705050,
 			dir = 1,
+			actor = 9705050,
 			nameColor = "#C3ABFF",
 			say = "…………",
 			painting = {
@@ -1054,8 +1054,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9705050,
 			dir = 1,
+			actor = 9705050,
 			nameColor = "#C3ABFF",
 			say = "わかりました",
 			painting = {
@@ -1068,8 +1068,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "こうして、マルティリウムの空での戦いは終わりを告げた――",
 			typewriter = {

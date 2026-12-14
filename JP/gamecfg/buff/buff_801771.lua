@@ -23,8 +23,8 @@ return {
 				"onDamageConclude"
 			},
 			arg_list = {
-				reflectRate = 0.05,
 				valve = 0.015,
+				reflectRate = 0.05,
 				reflectTarget = {
 					target_choise = {
 						"TargetAllFoe",
@@ -57,12 +57,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801771,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801771,
+	color = "red",
 	icon = 801770,
 	last_effect = "guangrongmeta1"
 }

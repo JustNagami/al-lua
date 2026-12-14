@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
-			say = "迷路を突破した「フラクシナスAL」は、一気に広大な空間へと飛び出した。",
 			bgm = "battle-dos-onstage",
+			nameColor = "#A9F548FF",
+			say = "迷路を突破した「フラクシナスAL」は、一気に広大な空間へと飛び出した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -18,17 +18,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "先ほどまでの複雑で閉塞した迷宮とは違い、そこは大規模艦隊戦のために用意された戦場のようだった。",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "紅と黒のドレスを纏った少女がセイレーンの軍勢を自在に駆け抜け、爆発を次々と巻き起こしながら、ひらりと手を振ってみせた……挨拶のように",
 			typewriter = {

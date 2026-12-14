@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO2010",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO2010",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "{dorm3d}、いらっしゃい。よければマッサージでもしましょうか？ええ……あなたを待ってる間にちょっとマッサージについて調べてたんだけど、肩や首の疲れを和らげられるものを見つけたわ…ここに座って。ちょっと試させて？",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello10",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "{dorm3d}、いらっしゃい。よければマッサージでもしましょうか？ええ……あなたを待ってる間にちょっとマッサージについて調べてたんだけど、肩や首の疲れを和らげられるものを見つけたわ…ここに座って。ちょっと試させて？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

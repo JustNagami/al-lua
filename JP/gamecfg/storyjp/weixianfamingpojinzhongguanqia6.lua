@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tolove_1",
+			bgm = "story-richang-refreshing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "異常海域・港周辺",
-			bgm = "story-richang-refreshing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "目的地へと急ぎ、蒼い海原をひた走る一行。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "金色の陽光が海面に反射する中、遠くに港の姿がかすかに見えてきた。",
@@ -208,19 +208,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
-			say = "ピッ――ピッ――",
 			soundeffect = "event:/ui/didi",
+			say = "ピッ――ピッ――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "警告！多数の敵が接近中！",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "警告！敵エネルギー反応が増大中！",
@@ -319,13 +319,13 @@ return {
 			}
 		},
 		{
-			actor = 202340,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tolove_1",
-			actorName = "みんな",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 202340,
+			actorName = "みんな",
 			hidePaintObj = true,
 			say = "かしこまりました！",
 			typewriter = {
@@ -336,8 +336,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 202120,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = -600,
 						y = 0
@@ -346,8 +346,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 202330,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 600,
 						y = 0
@@ -373,8 +373,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -408,8 +408,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -418,28 +418,28 @@ return {
 			}
 		},
 		{
-			bgm = "story-richang-refreshing",
 			side = 2,
 			bgName = "bg_tolove_1",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-refreshing",
 			nameColor = "#A9F548FF",
 			say = "――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "海面を砲弾が飛び交う。立ち込める硝煙が辺り一面を覆っていた。",
 			typewriter = {
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "ララたちはロイヤルの艦隊と共に、次々と襲ってくる敵を迎え撃っていった。",
 			typewriter = {
@@ -506,13 +506,13 @@ return {
 			}
 		},
 		{
-			actor = 11100020,
 			nameColor = "#A9F548FF",
-			bgName = "bg_tolove_1",
 			side = 2,
+			bgName = "bg_tolove_1",
 			dir = 1,
-			say = "くらえ！あたしの実力、見せてやるー！",
 			soundeffect = "event:/battle/boom2",
+			actor = 11100020,
+			say = "くらえ！あたしの実力、見せてやるー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -558,8 +558,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "勝利は目前かと思われたその時、再び異変が起こった――",
@@ -618,8 +618,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "さっきまでボロボロだった敵が不思議な光を放ち、その装甲が修復されていく…",
@@ -629,8 +629,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "さらに遠方からの砲撃もその苛烈さを増している。",
@@ -704,8 +704,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "ララは眉をひそめ、「ゲームメーカーグレート」をじっくり確認していった。",
 			typewriter = {

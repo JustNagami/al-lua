@@ -9,8 +9,8 @@ return {
 		{
 			expression = 10,
 			side = 2,
-			bgName = "star_level_bg_538",
 			dir = 1,
+			bgName = "star_level_bg_538",
 			bgm = "story-lion-up",
 			actor = 900430,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 0.5,
 					x = -2500
@@ -51,10 +51,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "翼が生えて光ってる大きなライオン！",
 			typewriter = {
 				speed = 0.05,
@@ -62,8 +62,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 0.5,
 					x = -2500
@@ -74,10 +74,10 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			actorName = "ギャラント",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ギャラント",
+			hidePaintObj = true,
 			say = "あれ……？トリニダード、クジラが下から突っ込んできてない？",
 			typewriter = {
 				speed = 0.05,
@@ -88,10 +88,10 @@ return {
 			portrait = 202360,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			actorName = "トリニダード",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "トリニダード",
+			hidePaintObj = true,
 			say = "……そうみたいね。しかも上に誰か乗ってるみたい？",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			portrait = 202360,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			actorName = "トリニダード",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "トリニダード",
+			hidePaintObj = true,
 			say = "武器が装備されてないように見えるけど、いきなり突っ込んでくるなんて危ないわ！",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			actorName = "ギャラント",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ギャラント",
+			hidePaintObj = true,
 			say = "急いでフォローしなきゃっ！",
 			typewriter = {
 				speed = 0.05,
@@ -129,28 +129,28 @@ return {
 		{
 			portrait = 900430,
 			side = 2,
-			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_gaotaqiangwei_cg4",
 			actorName = "ミスD",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ジャーーーーンプ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 			portrait = 202360,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "トリニダード",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "トリニダード",
+			hidePaintObj = true,
 			say = "気を付けて！",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "ギャラント",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ギャラント",
+			hidePaintObj = true,
 			say = "大丈夫大丈夫～無事キャッチしたよっと！",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "おお～！飛んだ飛んだ〜！",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "ん？ライオンの上に、何か乗ってるじゃん！",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "ギャラント",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ギャラント",
+			hidePaintObj = true,
 			say = "……え？",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			portrait = 202360,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "トリニダード",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "トリニダード",
+			hidePaintObj = true,
 			say = "んん……？",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "べーーー",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "あ、助手を迎えにいかないと！",
 			typewriter = {
 				speed = 0.05,
@@ -278,10 +278,10 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "ギャラント",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ギャラント",
+			hidePaintObj = true,
 			say = "……誰のこと？",
 			typewriter = {
 				speed = 0.05,
@@ -292,10 +292,10 @@ return {
 			portrait = 202360,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg4",
-			hidePaintObj = true,
+			actorName = "トリニダード",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "トリニダード",
+			hidePaintObj = true,
 			say = "……一体、何事？",
 			typewriter = {
 				speed = 0.05,
@@ -303,27 +303,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_538",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_538",
 			say = "ミスDが金色の獅子に乗った後、メセケテットと共にやってきたエリザベスとも無事に連絡が取れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "手短に情報共有してもらったおかげで、この世界の基本情報を一通り把握したが…さすがにしばらく反応に困った。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "ライオンたちはエリザベスのいない世界から来たこと……",
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "そして偶然にもエリザベスたちと同じ世界にやってきたこと……",
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "さらに、三組の異世界人は互いに相手を現地の抵抗勢力だと勘違いしていたこと……",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "勿論、クジラの変化や、コンパイラーと同行していたことを知ったエリザベスの驚きぶりも相当なものだった。",
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "コンパイラーが防衛ラインを再配置した後、仲間たちと共にメセケテットに乗り、LD港の薔薇区域へ向かうことにした。",
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "ミスDはというと……「飛べる獅子に乗ってついていく」らしい。",
@@ -411,26 +411,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――そういえば……その空を飛ぶライオンは一体なんだ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -441,10 +441,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そいつはメセケテットに搭載されている秘密兵器だ。仕組みに関しては教えられないな",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -484,10 +484,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……さてクレオパトラ、フネを発進させろ！",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			actorName = "クレオパトラ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "クレオパトラ",
+			hidePaintObj = true,
 			say = "総督様、トラファルガー様がまだお乗りになっていないようですが……",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「光翼の獅子」を一体送って迎えに行かせればいい。空を飛ぶことにあまり興味がなさそうだったが……",
 			typewriter = {
 				speed = 0.05,
@@ -526,10 +526,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こいつで忘れがたい経験をくれてやろう。さあ、出発だ！",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
+			actorName = "クレオパトラ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "クレオパトラ",
+			hidePaintObj = true,
 			say = "仰せのままに――",
 			typewriter = {
 				speed = 0.05,

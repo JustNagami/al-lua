@@ -2,8 +2,8 @@ local var_0_0 = class("AsyncExcutionRequestLitePackage", import(".RequestPackage
 
 var_0_0.STATUS = {
 	SUSPEND = 2,
-	READY = 1,
-	RUNNING = 3
+	RUNNING = 3,
+	READY = 1
 }
 
 function var_0_0.__call(arg_1_0, ...)

@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026伯利欣根活动 EX 狂暴状态流失生命",
 	init_effect = "",
+	name = "2026伯利欣根活动 EX 狂暴状态流失生命",
+	time = 0,
 	stack = 1,
 	id = 201782,
 	picture = "",

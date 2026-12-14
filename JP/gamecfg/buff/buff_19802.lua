@@ -35,12 +35,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 19802,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "烟雾触发器",
 	stack = 1,
-	id = 19802,
+	color = "red",
 	icon = 19800,
 	last_effect = ""
 }

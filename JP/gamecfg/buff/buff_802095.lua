@@ -37,12 +37,12 @@ return {
 	desc_get = "",
 	name = "次数检测器",
 	init_effect = "",
+	id = 802095,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 802095,
+	color = "red",
 	icon = 802090,
 	last_effect = ""
 }

@@ -17,8 +17,8 @@ end
 
 function var_0_0.generateDummyTrophy(arg_2_0)
 	return (Trophy.New({
-		progress = 0,
 		timestamp = -1,
+		progress = 0,
 		id = arg_2_0
 	}))
 end

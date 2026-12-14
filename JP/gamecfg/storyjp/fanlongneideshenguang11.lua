@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "那不勒斯王国·首都",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "巨大な砂盤の前で、艦船たちは最後の作戦シュミレーションを行っていた。",
-			bgm = "story-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,11 +108,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "さらに、四ヵ国のうち私たちが掌握している3割の下位結節点も合わせれば、「神光の織網」の脅威を最小限に抑えられるはず",
@@ -240,11 +240,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "もし中立を保ってくれなかったら⋯⋯排除して",
@@ -283,11 +283,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "私が両シチリア王国の軍を率いて正面から攻撃するから、サディア教国の軍勢を南部に引きつけたら、あなたたちは北部と東部から一気に侵攻を",
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "「神光の織網」が弱体化してるとはいえ、「神」の力はまだ油断できないわ",
@@ -356,11 +356,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "各部隊は計画を厳守し、結節点の施設設備を勝手に破壊しないように",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "力ずくでどうにかするしかないわ。「永夜の旗」が上手く展開できれば、私たちの勝算は上がるわ",
@@ -429,11 +429,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "あと半日もないわ。みんな、準備に取りかかってちょうだい",

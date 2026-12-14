@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhedie_2",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ヘレナを除く全員が司令部を離れ、各自の防衛エリアへと向かった。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "自分はビルの透明な展望デッキを歩きながら、都市を見渡した。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "アンジュが消えてからというもの、都市全体がぼんやりと霞んでいった。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "市民、警察、そして無人作戦群まで……自ら動けるものはどれも、いつの間にか消え去っていた。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "残されたのは、明かりが煌々と灯った囮――繁華だが空虚な殻だけだ。",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "なぜか、頭の中では思考が絡み合い、どうしても心を落ち着かせることができない。",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "それゆえ、背後から近づいてきた朱い影に――まったく気づかなかった。",
@@ -225,8 +225,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_zhedie_2",
 			dir = 1,
+			bgName = "bg_zhedie_2",
 			bgm = "theme-akagi-inside",
 			actor = 307014,
 			nameColor = "#A9F548FF",
@@ -237,17 +237,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -271,10 +271,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今の指揮官様は冷静さを失い、観察力も判断力も鈍りに鈍っています……",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "赤城が手を出すのにまたとない好機ですわ",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うふふ……",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もし――",
 			typewriter = {
 				speed = 0.05,
@@ -337,30 +337,30 @@ return {
 			}
 		},
 		{
-			actor = 307014,
-			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorScale = 2,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私が赤城ではない、と言ったら？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -375,9 +375,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……！？",
 			typewriter = {
 				speed = 0.05,
@@ -393,9 +393,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――なら何者だ……！ヘレナは？彼女をどうした？！",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あははははは！",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我らが名高い指揮官様が、後ずさりするほどびっくりする時があるとはね♪",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冗談ですわ。私は赤城です",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "門番をやっていたあの小娘は偽の警報で離れさせましたわ。戻ってくるまであと数分はかかるでしょう",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただの冗談…からかってみただけですわ",
 			typewriter = {
 				speed = 0.05,
@@ -494,10 +494,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "暗い顔をしていますけど…私が来る前に何か嫌なことでもあったのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様はお忘れですか？赤城はこの前、全ての役職を解かれましたの",
 			typewriter = {
 				speed = 0.05,
@@ -600,10 +600,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自由の身である赤城はここに残りたいから、残っただけですわ",
 			typewriter = {
 				speed = 0.05,
@@ -679,10 +679,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実はあの時、侵食によって「META」になったわけではありませんの。あれは単なる虚構の影でした",
 			typewriter = {
 				speed = 0.05,
@@ -693,10 +693,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも、奇妙なことと言えば……確かに少しばかり奇妙なことがありましたわね",
 			typewriter = {
 				speed = 0.05,
@@ -707,10 +707,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自らの心魔と会話を交わす…指揮官様はそういう経験はあります？",
 			typewriter = {
 				speed = 0.05,
@@ -721,10 +721,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの子は私の影だというのに、激しく口論する羽目になりました",
 			typewriter = {
 				speed = 0.05,
@@ -748,10 +748,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "結局のところ、私は彼女が一体何だったのか、今にして思うとよく分かりませんね…",
 			typewriter = {
 				speed = 0.05,
@@ -762,10 +762,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これが指揮官様が聞きたい「奇妙なこと」かどうかはわからないけれど……",
 			typewriter = {
 				speed = 0.05,
@@ -776,10 +776,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官様、どうかしましたか？突然そんなことを聞いて……",
 			typewriter = {
 				speed = 0.05,
@@ -803,10 +803,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「高い空」？",
 			typewriter = {
 				speed = 0.05,
@@ -814,8 +814,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "赤城が顔を上げると、見えたのは時と共に厚く膨れ上がっていく暗雲だけだった。",
@@ -958,10 +958,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "シェルターには行かないわ",
 			typewriter = {
 				speed = 0.05,
@@ -972,10 +972,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん、前線にも行かない",
 			typewriter = {
 				speed = 0.05,
@@ -986,10 +986,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この展望台は見晴らしが良いし、景色も上々で…とても気に入りましたの",
 			typewriter = {
 				speed = 0.05,
@@ -1013,10 +1013,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ。指揮官様、行ってらっしゃい",
 			typewriter = {
 				speed = 0.05,

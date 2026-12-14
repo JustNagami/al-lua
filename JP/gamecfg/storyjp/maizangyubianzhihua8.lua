@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"徒花咲かす彼岸\n\n<size=45>八 決戦兵器</size>",
@@ -14,14 +14,14 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "げほげほ……頭がくらくらする……",
 			bgm = "story-nailuo-theme",
+			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "げほげほ……頭がくらくらする……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "――空は赤黒く、地を覆うは無数の彼岸花。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "流れる渓流は伝説に聞く三途の川のごとく、その水面に、空に青い幽火が煌めく。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "中央にある枯れた巨木に流れる力は、肌でも感じられるほどだ。",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "瑞鶴が偵察機を放つと、彼岸花の海ですぐに武蔵の姿を捉えた。",
@@ -116,29 +116,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ…はあ……武蔵さん、お供させていただきます！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -149,10 +149,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……瑞鶴？よもや汝がここにやってくるとは想像もしてなかったわ",
 			typewriter = {
 				speed = 0.05,
@@ -163,10 +163,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一体どんな手を使ったの？",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "重桜の本島にこんなものが残っていたとは…",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして汝が纏っている淡い金気を見るに、大和がかつて瑞鳳にくれてやったものも持っているようね",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "武蔵に言われ、瑞鶴は初めて自分の体がうっすら金色の輝きを纏っていることに気づいた。",
@@ -242,10 +242,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その手形は一度しか使えぬ。来るのに使ってしまった以上、ここから手形を使って帰ることは叶わん",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "儀式を止める方法は二通りある",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "法陣の中心にいる「赤城」を倒して、儀式を止めるか",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "儀式の守護結界を破壊し、外の世界と繋がるひびを作り出すか",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かの儀式は力を相当に集めている。儀式そのものを止めない限り、中心に近づくほど、それを執り行う「赤城」が行使できる力もまた増す",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "故に彼女を倒すどころか、接近するだけでも莫大な力が必要になろう",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一方、守護結界を破壊することは儀式を止められぬものの、我々に新たな活路を開いてくれる",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今頃、儀式の結界は重桜の「大結界」と一つになっている",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "守護結界を破壊することはすなわち、外部との通路を作り出すこと",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "万が一の場合、避難経路としても使えるわ",
 			typewriter = {
 				speed = 0.05,
@@ -538,10 +538,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妾が守護結界を破壊して回れば、彼女はこちらに対処せざるを得ない",
 			typewriter = {
 				speed = 0.05,
@@ -552,10 +552,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その隙を突けば、汝とて赤城に近づけるはず",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ。良き心構えよ",
 			typewriter = {
 				speed = 0.05,
@@ -605,28 +605,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			bgName = "bg_bianzhihua_1",
+			bgm = "theme-musashi-marching",
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "「この一撃を以て、汝が進む道を切り開こうぞ」",
-			bgm = "theme-musashi-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -634,8 +634,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "武蔵の体中から紫電が迸り、空を衝く。",
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "兜、袖、胴――中身がなく、高さ百メートルにも及ぶ巨大な鎧武者の影が空に現れた。",
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			say = "鎧武者は空に向けて斬撃を放ち、結界の天地を文字通り切り裂いた――",
 			typewriter = {
@@ -730,8 +730,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "武蔵の攻撃に反応したのか、無数の妖魔が水平線から現れた。",
@@ -741,8 +741,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.4,
 					name = "chongying_m_zibao",
+					time = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -759,9 +759,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_zhanlie",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -778,9 +778,9 @@ return {
 					}
 				},
 				{
-					delay = 0.6,
 					name = "chongying_m_quzhu",
 					time = 3,
+					delay = 0.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -797,9 +797,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_qianting",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -816,9 +816,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "chongying_m_hangmu",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "海と空から、百鬼夜行の如く魑魅魍魎が群れを成して襲いかかってくる。",
@@ -848,8 +848,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.4,
 					name = "chongying_m_zibao",
+					time = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -866,9 +866,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_zhanlie",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -885,9 +885,9 @@ return {
 					}
 				},
 				{
-					delay = 0.6,
 					name = "chongying_m_quzhu",
 					time = 3,
+					delay = 0.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -904,9 +904,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_qianting",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -923,9 +923,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "chongying_m_hangmu",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -973,8 +973,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "ならば汝が進めるよう、もう一撃を加えるまで――",
 			typewriter = {
@@ -1003,8 +1003,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "「斬り裂け――」",
 			typewriter = {
@@ -1018,8 +1018,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "海を払う一撃で妖魔化生の波が両断され、艦船が通る道が開いた。",
@@ -1058,8 +1058,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "妾のことはいい！汝は早く赤城の元へ！",
 			typewriter = {
@@ -1086,23 +1086,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

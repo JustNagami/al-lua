@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"出航せよ母港クルーズ\n\n<size=45>三 好奇心、刺激されて</size>",
@@ -17,11 +17,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			portrait = 106014,
-			dir = 1,
-			actorName = "ロング・アイランド",
-			bgm = "story-richang-11",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 106014,
+			bgm = "story-richang-11",
+			actorName = "ロング・アイランド",
 			hidePaintObj = true,
 			say = "ふはああああ…早く退勤したい……",
 			painting = {
@@ -37,10 +37,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			portrait = 106014,
-			dir = 1,
-			actorName = "ロング・アイランド",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 106014,
+			actorName = "ロング・アイランド",
 			hidePaintObj = true,
 			say = "うぅ、なんで始業時間がこんなに早いの～",
 			painting = {
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			portrait = 106014,
-			dir = 1,
-			actorName = "ロング・アイランド",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 106014,
+			actorName = "ロング・アイランド",
 			hidePaintObj = true,
 			say = "まあいっかー。マンガでも読んで頭脳体操でもするの～",
 			painting = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "「クルーズ準備会」――ドアの前に今日もやってきてしまった。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ドアの向こうからロング・アイランドの堂々としたサボり宣言が聞こえる。",
@@ -106,29 +106,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "電話",
+			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "プルルルルル――",
 			soundeffect = "event:/ui/bell",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "プルルルルル――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -139,10 +139,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えーちょうど盛り上がってきたところなのにぃ～",
 			painting = {
 				alpha = 0.3,
@@ -157,10 +157,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もうお仕事の電話のタイミングが悪いの～",
 			painting = {
 				alpha = 0.3,
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "電話",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -187,10 +187,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい、こちら総務担当のロング・アイランドだよ～。何か手伝いが必要なの～？",
 			painting = {
 				alpha = 0.3,
@@ -205,10 +205,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うんうん。内装準備委員会の質問、しかと承ったの～",
 			painting = {
 				alpha = 0.3,
@@ -223,10 +223,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えーちょっと待っててね～。統括委員会に聞いてみるね～",
 			painting = {
 				alpha = 0.3,
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "電話",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -253,10 +253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ。んじゃあマンガの続きぃ～",
 			painting = {
 				alpha = 0.3,
@@ -268,27 +268,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_169",
 			say = "しばらくして――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -296,13 +296,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "電話",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "プルルルルル――",
 			soundeffect = "event:/ui/bell",
+			say = "プルルルルル――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -312,10 +312,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい、こちら総務担当のロング・アイランドだよ～。何か手伝いが必要なの～？",
 			painting = {
 				alpha = 0.3,
@@ -330,10 +330,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん……え？内装準備委員会？ええと、質問は……",
 			painting = {
 				alpha = 0.3,
@@ -348,10 +348,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！…うんうん！回答はもうもらったの～",
 			painting = {
 				alpha = 0.3,
@@ -366,10 +366,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えー「クルーズ船内の空間が十分だから、どんな内装も試して大丈夫。統一感がなくてもオッケー」って言われたの～",
 			painting = {
 				alpha = 0.3,
@@ -384,10 +384,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうそう。どんな感じのでも大丈夫～",
 			painting = {
 				alpha = 0.3,
@@ -402,10 +402,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "客室エリアも同じ感じにしなくても大丈夫だよ～",
 			painting = {
 				alpha = 0.3,
@@ -417,12 +417,12 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "宴会ルームは昔ながらのゴージャスに？別に平気なの～",
 			painting = {
 				alpha = 0.3,
@@ -437,10 +437,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その隣のダンスホールはオシャレモダンに…？もちろん大丈夫だよ～",
 			painting = {
 				alpha = 0.3,
@@ -455,10 +455,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "とにかく、どんな感じでも問題ナッシング、なの！",
 			painting = {
 				alpha = 0.3,
@@ -473,10 +473,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "バイバ～イ、聞きたいことがあったらまたいつでも電話して～",
 			painting = {
 				alpha = 0.3,
@@ -488,8 +488,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "電話",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -503,10 +503,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ一件落着～。んじゃあマンガの続きぃ～",
 			painting = {
 				alpha = 0.3,
@@ -518,27 +518,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "……ドアから離れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "クルーズの準備は着々と進んでいるものの、流石にこのままじゃ不安になる。",
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "かといってハルビンと約束した以上、直接見に行ったり聞いたりすることもできない。",
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ただ何かはした方がいいか――",
@@ -631,8 +631,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -643,28 +643,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 1,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しばらくして――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -734,8 +734,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -759,8 +759,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -771,28 +771,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しばらくして――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -902,9 +902,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_169",
 			dir = 1,
 			optionFlag = 3,
+			bgName = "star_level_bg_169",
 			actor = 106014,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -918,17 +918,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

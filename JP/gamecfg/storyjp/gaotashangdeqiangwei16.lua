@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "コンパイラーが言う「修理する価値がある」施設にやってきた。",
-			bgm = "story-antix-past",
 			location = {
 				"ヴェール・オブ・グラモーガン",
 				3
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "見た感じ、ただの破壊された臨海工場の廃墟だが……",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "コンパイラーがスウォームボットを指揮して残骸を解体させ、エリアの整地を行わせたあと、次々と新たな領域が作られていった。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "工場、空港、軍港、レーダーサイト、重厚な防御壁に巨大な砲台、そして無数の用途不明な施設群。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "工場が稼働し始めると、小型のロボットたちが次々と飛び出していく。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "残骸を分解する大群に加わったり、地下深くまで配管を伸ばしたり、治水し始めたり……",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "やがて、制御塔型の構造物が基地の中心部に出来上がった。",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "この推測は概ね間違っていないはずだが、どうやらコンパイラーを侮っていたらしい。",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "一本目の制御塔が完成した後、コンパイラーは二本目の制御塔を建設した。",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "鏡面海域の中に鏡面海域を内包させ、二重の鏡面海域の間に海霧を加え、コンパイラーはようやく作業を止めた。",
@@ -188,12 +188,12 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "短期間では安心",
 			typewriter = {
 				speed = 0.05,
@@ -211,13 +211,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "評価に感謝",
 			typewriter = {
 				speed = 0.05,
@@ -225,13 +225,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "変な質問。時間稼ぎに決まってる",
 			typewriter = {
 				speed = 0.05,
@@ -658,10 +658,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はあ？助手の言うことも聞かないのか？あんたと助手はどっちが頭だ！",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "助手、この白髪建築屋が連れて行かないなら、あたしがクジラで連れていく！",
 			typewriter = {
 				speed = 0.05,
@@ -686,10 +686,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どこにだってあたしが連れてってあげる！",
 			typewriter = {
 				speed = 0.05,
@@ -713,10 +713,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "べ～～っだ",
 			typewriter = {
 				speed = 0.05,

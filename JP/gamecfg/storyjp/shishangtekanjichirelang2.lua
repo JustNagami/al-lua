@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
-			say = "停車させドアを開けると、盛大な歓声が耳に入った。",
 			bgm = "story-richang-5",
+			say = "停車させドアを開けると、盛大な歓声が耳に入った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "表彰台へ向かう途中、最初に目に入ったのは太陽に照らされた彼女の姿――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -81,10 +81,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――応援ももちろん、チューニングしてもらったマシンも素晴らしかったよ。直線もコーナーも安定していた",
 			typewriter = {
 				speed = 0.05,
@@ -119,14 +119,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "彼女はトロフィーをこちらに手渡し、そしてシャンパンを取り出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,10 +165,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――気をつけるよ",
 			typewriter = {
 				speed = 0.05,
@@ -190,28 +190,28 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "自信満々にボトルを揺らすと、「ポン」という音と共に――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "コルクが勢いよく飛び出し、シャンパンが噴水のように迸った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,14 +232,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "ナヒーモフは無意識に唇に付いた甘い香りの液体を舐めた。すると、こちらを見つめる眼差しが次第にぼんやりし始めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -291,10 +291,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ナヒーモフ？大丈夫か？",
 			typewriter = {
 				speed = 0.05,
@@ -302,28 +302,28 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "ナヒーモフの様子を注意深く観察すると、問いかけが余計だったことに気づいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "彼女は今、無意識に頬でこちらの首筋に擦り付けて、さらに尻尾のようなケーブルを脚に絡みつかせてきていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,14 +357,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "彼女は顔を上げたが、声は次第に小さくなっていった。そして二人の体に絡みついたケーブルは、ますますきつく締まり……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -375,10 +375,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……この酒はどこから？",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――今日はご苦労さま",
 			typewriter = {
 				speed = 0.05,
@@ -498,14 +498,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "温かな光の中で、ナヒーモフがケーブルをそっと指に巻きつけてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

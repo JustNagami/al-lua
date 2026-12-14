@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001006_1",
 	mode = 10,
+	id = "ISLAND1001006_1",
 	map = {
 		{
 			100600,
@@ -23,9 +23,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "hi",
 			characterId = 0,
 			say = "――戻ったよ",
-			animation = "hi",
 			face2Face = {
 				{
 					0,
@@ -44,48 +44,48 @@ return {
 			}
 		},
 		{
+			animation = "talk",
 			say = "木材もちゃんと持ってきました",
 			characterId = 100700,
 			subName = "森の管理人",
-			animation = "talk",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "clap",
 			say = "お見事！二人ともお疲れさま！これで材料は揃ったね",
 			characterId = 100600,
 			subName = "鉱山管理人",
-			animation = "clap",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "やっと復旧できる！",
 			subName = "鉱山管理人",
 			characterId = 100600,
-			say = "やっと復旧できる！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "talk",
 			say = "私たちも手伝います……",
 			characterId = 100700,
 			subName = "森の管理人",
-			animation = "talk",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――ああ、力を合わせれば早く直せるはずだ",
 			animation = "nod",
 			characterId = 0,
-			say = "――ああ、力を合わせれば早く直せるはずだ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

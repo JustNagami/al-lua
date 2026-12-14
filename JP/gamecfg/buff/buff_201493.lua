@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025马塞纳活动 EX 黑形态 死亡时唤醒另一形态，并附加增伤BUFF",
 	init_effect = "",
+	name = "2025马塞纳活动 EX 黑形态 死亡时唤醒另一形态，并附加增伤BUFF",
+	time = 0,
 	stack = 1,
 	id = 201493,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 1
+				number = 1,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 1
+				number = 1,
+				attr = "injureRatio"
 			}
 		},
 		{

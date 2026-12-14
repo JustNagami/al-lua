@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "狐の尾で薙ぎ払うようにして襲いかかってきたが、タイガーは真っ向から白い残影をかき消した。そしてその隙に仲間玉を投げ放った。",
 			bgm = "story-visioncity-1",
+			say = "狐の尾で薙ぎ払うようにして襲いかかってきたが、タイガーは真っ向から白い残影をかき消した。そしてその隙に仲間玉を投げ放った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -34,9 +34,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#A9F548FF",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "本当に思いもよりませんでしたわ……あなたが、あの子たちにこれほどの変化をもたらすなんて……",
 			typewriter = {
@@ -50,9 +50,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#A9F548FF",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官さまは面白い御方ですのね",
 			typewriter = {
@@ -61,30 +61,30 @@ return {
 			}
 		},
 		{
-			actor = 317030,
 			NextIcon = 1,
-			bgName = "star_level_bg_523",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "ある普通の後方要員",
+			bgName = "star_level_bg_523",
 			nameColor = "#A9F548FF",
+			actor = 317030,
+			actorName = "ある普通の後方要員",
+			hidePaintObj = true,
 			say = "「今日、新紀元シティNO.4に到着した……」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -99,10 +99,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_523",
-			actorName = "ある普通の後方要員",
-			NextIcon = 1,
-			actor = 317030,
 			nameColor = "#A9F548FF",
+			actorName = "ある普通の後方要員",
+			actor = 317030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "「ここでは……誰もが大人ぶって生きていけて…金で欲しいものを何でも買う。心の隙間が満たされるまで、ずっと」",
 			typewriter = {
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -140,9 +140,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "お眠りなさい……可愛い子どもたち",
 			typewriter = {
 				speed = 0.05,
@@ -150,12 +150,12 @@ return {
 			}
 		},
 		{
-			actor = 900561,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "妖異",
 			dir = 1,
-			side = 2,
+			actor = 900561,
 			NextIcon = 1,
 			say = "イラストリアスの歌声に包まれて、一緒に夢の国へ参りましょう",
 			typewriter = {
@@ -164,13 +164,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "無辜の通行人",
 			dir = 1,
 			actor = 408140,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ころん……",
 			typewriter = {
@@ -179,13 +179,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "無辜の通行人",
 			dir = 1,
 			actor = 101310,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Zzz……",
 			typewriter = {
@@ -199,9 +199,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "新人エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "うわぁ、モールのあちこちで人が眠ってます！",
 			typewriter = {
@@ -210,8 +210,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -225,9 +225,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "今はもう何一つ決めなくていいですわ……",
 			typewriter = {
 				speed = 0.05,
@@ -240,9 +240,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "もっとふさわしい商品を選ぶことも、もっと立派な暮らしを求めることも……",
 			typewriter = {
 				speed = 0.05,
@@ -255,9 +255,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "選び間違える心配も、失う心配もありません",
 			typewriter = {
 				speed = 0.05,
@@ -270,9 +270,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "優しい歌声であなたたちの苦しみを和らげてあげられるかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――気持ちは分かる。あなたはただこの子たちがこのままではいずれ持たなくなるって心配してるんだろう",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――でも、人の感情を他の誰かが奪う権利はない",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

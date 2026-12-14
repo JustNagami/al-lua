@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "一日、二日、三日……",
+			bgName = "star_level_bg_171",
 			bgm = "story-dailyfuture-soft",
+			say = "一日、二日、三日……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "何日も壁にぶつかり続けた末、ジャベリンの就職活動にようやく希望が見えた。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "彼女はチラシに足を止め、そこに書かれた宣伝文句を小さく読み上げた。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "あふれる笑顔のシンボルのサービスセンター。ジャベリンはその建物を見上げ、少しためらってから中へと足を踏み入れた。",
@@ -95,11 +95,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
-			bgName = "star_level_bg_150",
 			factiontag = "レセプション",
 			dir = 1,
+			bgName = "star_level_bg_150",
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "この名前、どこかで聞いたような覚えがあると思ったら……あなたでしたか……",
@@ -108,17 +108,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "レセプション",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……先輩？ええと、職歴の面では確かに先輩ですね。……あまり上手くいってはいませんけど……",
@@ -157,11 +157,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "レセプション",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "こほん、私の話は置いておきましょう。仕事を探しに来たのですよね？テストをするので、まずはこの用紙に記入してください",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "ジャベリンは深く息を吸い込み、テスト用紙を真剣な面持ちで受け取って、回答し始めた……",
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
-			bgName = "star_level_bg_150",
 			factiontag = "レセプション",
 			dir = 1,
+			bgName = "star_level_bg_150",
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "テストの分析結果が出ました",
@@ -286,17 +286,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -304,9 +304,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_150",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_150",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -360,11 +360,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "レセプション",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ちょうど一つ、キッズランドの現場メンテナンススタッフの求人が合いそうですけど…試してみますか？",
@@ -389,9 +389,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_181",
 			factiontag = "こどもランド責任者",
 			dir = 1,
+			bgName = "star_level_bg_181",
 			actor = 407041,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -401,17 +401,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

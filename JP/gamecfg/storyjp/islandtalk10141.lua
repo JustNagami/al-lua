@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10131",
 	mode = 9,
+	id = "ISLANDTALK10131",
 	map = {
 		{
 			101400,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			subName = "農園管理人",
 			say = "ミツバチたちは裏山の森がお気に入りなの、花がたくさんあって、いい香りで……あ。味見してみる？",
 			characterId = 101400,
-			subName = "農園管理人",
 			face2Face = {
 				{
 					0,

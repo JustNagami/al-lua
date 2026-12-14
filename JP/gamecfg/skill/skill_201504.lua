@@ -188,9 +188,9 @@ return {
 	uiEffect = "",
 	name = "2025信标BOSS 夕立meta 向被锁定角色发动攻击",
 	cd = 0,
-	painting = "xili_alter",
-	id = 201504,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = "xili_alter",
+	id = 201504
 }

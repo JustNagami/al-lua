@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30391,
+				target = "TargetSelf",
 				countType = 30391
 			}
 		},
@@ -30,9 +30,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 30393,
-				countTarget = 30,
 				gunnerBonus = true,
+				countTarget = 30,
+				countType = 30393,
 				index = {
 					1
 				}
@@ -44,8 +44,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30393,
+				target = "TargetSelf",
 				countType = 30393
 			}
 		}
@@ -56,12 +56,12 @@ return {
 	desc_get = "主炮每进行15次攻击，触发专属弹幕-Z52I",
 	name = "专属弹幕-Z52I",
 	init_effect = "",
+	id = 30391,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行15次攻击，触发专属弹幕-Z52I",
 	stack = 1,
-	id = 30391,
+	color = "red",
 	icon = 30390,
 	last_effect = ""
 }

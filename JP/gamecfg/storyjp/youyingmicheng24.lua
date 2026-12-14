@@ -7,14 +7,14 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
+			bgm = "battle-visioncity-1",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "安土は静かに扇子を閉じ、その瞳に初めて驚きと賞賛の色を浮かべた。",
-			bgm = "battle-visioncity-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -26,9 +26,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#FF9B93",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……本当に、予想以上ね",
 			typewriter = {
@@ -42,9 +42,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#FF9B93",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "この芝居は一番退屈なところで終わるんじゃないかって心配していたけど",
 			typewriter = {
@@ -58,9 +58,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#FF9B93",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "どうやら「分かり合える」ということに関して……私の見立てが少し間違っていたようね",
 			typewriter = {
@@ -69,13 +69,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 304090,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "あなたのような方には敬意を払うに値するわ。ええ、口先だけの世辞なんかじゃなく",
 			typewriter = {
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 304090,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ついでに一つ手を貸してあげる",
 			typewriter = {
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -128,9 +128,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#A9F548FF",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "私の焔は「再生ノ焔」よ",
 			typewriter = {
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -156,9 +156,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "うっ……実体化が、安定した……？",
 			typewriter = {
@@ -172,9 +172,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "炎に灼かれたところの痛みも、少しずつ引いていって……",
 			typewriter = {
@@ -188,9 +188,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 317031,
 			nameColor = "#A9F548FF",
+			actor = 317031,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "安土さま……",
 			typewriter = {
@@ -204,9 +204,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#A9F548FF",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "はいはい、しんみりとするのは結構よ。あなたたち……私を失望させないでちょうだい",
 			typewriter = {
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -256,9 +256,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官さん……！",
 			typewriter = {
@@ -272,9 +272,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#A9F548FF",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ふふふ、今はゆっくりお眠りなさいな",
 			typewriter = {
@@ -283,13 +283,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 304090,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "目が覚めたら、あなたがみんなを新しい明日へと導いていくのだから",
 			typewriter = {
@@ -303,9 +303,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#A9F548FF",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……くれぐれも油断しないでちょうだい。もしいつか、この世界が再び腐り果て、目も当てられない姿に成り下がったら……",
 			typewriter = {
@@ -319,9 +319,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 304090,
 			nameColor = "#A9F548FF",
+			actor = 304090,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "そのときはまた私のやり方で…燃え盛る焔をもって、すべてを生まれ変わらせてやるわ",
 			typewriter = {
@@ -330,29 +330,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "目を開けると、視界に映り込んだのは見知らぬ天井だった。",
 			bgm = "story-hospital-light",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "目を開けると、視界に映り込んだのは見知らぬ天井だった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -384,13 +384,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "わっ、指揮官、もうお目覚めですか！",
 			typewriter = {
 				speed = 0.05,
@@ -398,13 +398,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "『ロマン覚醒・オトナセット』と『ずっとときめき・お子さまセット』…どっちにしますか？",
 			typewriter = {
 				speed = 0.05,
@@ -415,10 +415,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……オトナセットで",
 			typewriter = {
 				speed = 0.05,
@@ -429,10 +429,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――いや、おまけのおもちゃが付いてくるなら…お子さまも悪くないかな",
 			typewriter = {
 				speed = 0.05,
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			bgm = "story-visioncity-pv",
 			effects = {
 				{
@@ -456,8 +456,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -465,11 +465,11 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
+			spacing = 30,
 			rectMargin = {
 				100,
 				100,
@@ -494,9 +494,9 @@ return {
 			}
 		},
 		{
+			spacing = 40,
 			time = 25,
 			mode = 6,
-			spacing = 40,
 			layout = {
 				{
 					2,
@@ -761,23 +761,23 @@ return {
 			}
 		},
 		{
-			spacing = 30,
-			mode = 1,
 			bgName = "star_level_bg_308",
-			asideType = 4,
+			spacing = 30,
 			bgm = "story-hospital-light",
+			mode = 1,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -797,15 +797,15 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			say = "で……伊14、あなた今まであたしたちの情報をどれだけ記録してたのよ？",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
+			actor = 900557,
+			NextIcon = 1,
 			hidePaintObj = true,
-			say = "で……伊14、あなた今まであたしたちの情報をどれだけ記録してたのよ？",
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -816,13 +816,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 317031,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "そんなにないよ…",
 			typewriter = {
@@ -836,11 +836,11 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			say = "具体的に言いなさい",
+			actor = 900557,
+			NextIcon = 1,
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -851,13 +851,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 317031,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "本当に知りたいの？ぜんぶ……指揮官に関することだよ",
 			typewriter = {
@@ -871,11 +871,11 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "妖異エージェント",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			say = "詳しく聞かせなさいよ！！",
+			actor = 900557,
+			NextIcon = 1,
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -886,8 +886,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -896,22 +896,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_308",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -936,9 +936,9 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "企業連合会臨時代表",
 			dir = 1,
-			NextIcon = 1,
-			actor = 899050,
 			nameColor = "#A9F548FF",
+			actor = 899050,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "みんな、おめでとう！危機は去ったわっ！",
 			typewriter = {
@@ -952,9 +952,9 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "企業連合会臨時代表",
 			dir = 1,
-			NextIcon = 1,
-			actor = 899050,
 			nameColor = "#A9F548FF",
+			actor = 899050,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "では、ここ数日の損害状況の集計と作戦案、それに来四半期の計画を……一緒に片付けていきましょう！",
 			typewriter = {
@@ -963,13 +963,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "とばっちり受付係",
 			dir = 1,
 			actor = 105040,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……あの、この仕事量だと……危機はまだ去っていないような気がしますが？",
 			typewriter = {
@@ -978,22 +978,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_308",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1013,13 +1013,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官指揮官～！ジャベリンのお子様セットのおもちゃですよー！はい、プレゼントです！",
 			typewriter = {
@@ -1031,10 +1031,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……本当にあるんだ…",
 			typewriter = {
 				speed = 0.05,
@@ -1047,9 +1047,9 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307130,
 			nameColor = "#A9F548FF",
+			actor = 307130,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "大鳳のおもちゃのほうがもっといいですわ～。指揮官様、受け取って～♡",
 			typewriter = {
@@ -1058,13 +1058,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
 			actor = 305170,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官——妾もおもちゃを持って遊びに来たよ！",
 			typewriter = {
@@ -1078,9 +1078,9 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 403120,
 			nameColor = "#A9F548FF",
+			actor = 403120,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "私も混ぜて♪一人くらい増えても平気でしょ？",
 			typewriter = {
@@ -1089,13 +1089,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
 			actor = 103290,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "せんせー……！せんせー、アンカレッジも、いっしょ～！",
 			typewriter = {
@@ -1104,13 +1104,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
 			actor = 102190,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ヘレナも。指揮官とかわいいおもちゃで一緒に遊びたい……",
 			typewriter = {
@@ -1124,9 +1124,9 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307140,
 			nameColor = "#A9F548FF",
+			actor = 307140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "信濃は遊ばなくとも宜しゅう……代わりに汝に寄りかかって、少しだけ眠らせて……",
 			typewriter = {
@@ -1140,9 +1140,9 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 204040,
 			nameColor = "#A9F548FF",
+			actor = 204040,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "みんなちゃんと並んで！一列に！",
 			typewriter = {
@@ -1151,13 +1151,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
 			actor = 403130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "人、いっぱいだね……",
 			typewriter = {
@@ -1166,13 +1166,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "うわぁ——なんでみんな一斉に指揮官の部屋に押しかけてくるの！患者には安静が必要なんだから、静かに～！",
 			typewriter = {
 				speed = 0.05,
@@ -1185,9 +1185,9 @@ return {
 			bgName = "star_level_bg_308",
 			factiontag = "役者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 403120,
 			nameColor = "#A9F548FF",
+			actor = 403120,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ディレクターったらまさか、指揮官を独り占めしたいわけ？",
 			typewriter = {
@@ -1196,13 +1196,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "そ、そんなんじゃないってば！",
 			typewriter = {
 				speed = 0.05,
@@ -1210,13 +1210,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "ただ、す～っごくロマンチックなラブロマンスを期待してるだけだよ♪",
 			typewriter = {
 				speed = 0.05,

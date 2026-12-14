@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
-			say = "（コンコン）",
 			bgm = "story-villaisland-night",
+			say = "（コンコン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			say = "フォーミダブルからの連絡を受け、撮影を終えたばかりのスタジオの扉をノックした。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "フォーミダブル",
+			side = 2,
 			bgName = "star_level_bg_570",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -57,30 +57,30 @@ return {
 			}
 		},
 		{
-			actor = 207055,
-			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "home",
+			side = 2,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "スタジオに足を踏み入れた瞬間、思いがけない光景に立ち尽くしてしまった。",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "スタジオに足を踏み入れた瞬間、思いがけない光景に立ち尽くしてしまった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -88,28 +88,28 @@ return {
 			}
 		},
 		{
-			actor = 207055,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "フォーミダブルが額縁に収まるように座り、華奢な鎖骨の上には鮮やかな青いリボンが結ばれていた。",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "フォーミダブルが額縁に収まるように座り、華奢な鎖骨の上には鮮やかな青いリボンが結ばれていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 207055,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "滝のように流れる長髪はスポットライトに照らされ、まるで上質のシルクのように美しく輝いていた。",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "滝のように流れる長髪はスポットライトに照らされ、まるで上質のシルクのように美しく輝いていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -119,10 +119,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_116",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（絵になってるけど……なんだかフォーミダブルの表情は……ちょっとこわばっているような？）",
 			typewriter = {
@@ -149,10 +149,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "main2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "あぁ、指揮官……やっと来てくれまし――",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "mission",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
 			say = "…じゃなくて、ちょっと遅いですわ…！",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "私の指揮官ですから、いつでも駆けつけられるよう気をかけてくれないと困りますっ！",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "そ、その……ひ、紐が……",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――……どうかした？",
 			typewriter = {
@@ -266,10 +266,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "紐ですわ！ドレスの紐がほどけてしまいましたわ……！",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "touch2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "touch2",
 			say = "今動いたら……ドレスが……一気にずり落ちてしまいますわ……",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "額縁もぐらついていて不安定ですから……しっかり支えてないと……",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "そ、そんな目で見ないでくださいませ！ロイヤルレディだって無理なことは無理ですわ！",
 			typewriter = {
 				speed = 0.05,
@@ -352,10 +352,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "真面目にやってくださいませ……",
 			typewriter = {
 				speed = 0.05,
@@ -407,11 +407,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――いや、紐がちょっと長いから、結び目を一つ多くしようとしただけだ",
 			typewriter = {
@@ -468,10 +468,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "あ、ありがとうございますわ",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "……そ、それより！指揮官、さっきの写真を見ました？いい感じに写りました？",
 			typewriter = {
 				speed = 0.05,
@@ -527,10 +527,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――よくできてるよ。ちょっと緊張してたのが伝わったけど",
 			typewriter = {
@@ -542,10 +542,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "……うぅっ！もっと褒めてもいいんじゃなくて？せっかくフォーミダブルが――",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "し、指揮官？！",
 			typewriter = {
 				speed = 0.05,
@@ -615,10 +615,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "うう…ひ、紐が……またほどけましたわ……",
 			typewriter = {
 				speed = 0.05,
@@ -629,10 +629,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "……フォーミダブルのそばで…紐をしっかり結べるまでここを出ちゃだめですからね……",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "……ね？指揮官…？",
 			typewriter = {
 				speed = 0.05,

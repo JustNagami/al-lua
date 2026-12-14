@@ -17,9 +17,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "大繁盛を祝うために宿の全員を誘って、モスクワと鎮海が支配人の祝勝会を開催した。",
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "自分が会場に向かう道中、行く手を阻まれてしまった。",
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "インプラカブル",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヒンデンブルク",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "どこからか透き通った弦楽器の音が響き、心地よい音楽が流れ始めると――",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "ステージの中央の柱のところで、インプラカブルとヒンデンブルクが柔らかくしなやかな動きを披露していた。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "インプラカブル",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "インプラカブル",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヒンデンブルク",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "二人の視線が一斉にこちらに集まり、まるで彼女たちのステージには強大な魔力があるようで、思わず目が奪われてしまった。",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "琵琶の音色の中で、不意に二人の動きが止まった。",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "インプラカブル",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヒンデンブルク",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "インプラカブル",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヒンデンブルク",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "空気中に微かな香りと、余興の余韻が漂っている中、二人は左右にやってきた。",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "祭りは談笑の中でまだまだ続いていく――",
@@ -245,27 +245,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "一方、別のところでは――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -276,10 +276,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502037,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三絲春巻だ……ぐぇ、辛い…",
 			typewriter = {
 				speed = 0.05,
@@ -287,13 +287,13 @@ return {
 			}
 		},
 		{
-			actor = 501050,
+			say = "ラー油を表面に塗りましたからね。……今日は宿の大繁盛を祝う意味も兼ねた宴会ですから、料理も赤くしときましたよ",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501050,
 			nameColor = "#A9F548FF",
-			say = "ラー油を表面に塗りましたからね。……今日は宿の大繁盛を祝う意味も兼ねた宴会ですから、料理も赤くしときましたよ",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -317,13 +317,13 @@ return {
 			}
 		},
 		{
-			actor = 501050,
+			say = "安心してください。ちゃんと辛くないロブスターとローストダックもありますよ。分量もしっかりしてますし、見た目もすごくめでたいですから",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501050,
 			nameColor = "#A9F548FF",
-			say = "安心してください。ちゃんと辛くないロブスターとローストダックもありますよ。分量もしっかりしてますし、見た目もすごくめでたいですから",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -350,10 +350,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここが最初の小さな宿から、一歩一歩大きくなっていくのを見届けられるのって……なんだか感慨深いわね！",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうね。システムの安定性も複数回のチェックをクリアしていて、いいパフォーマンスが出てるわ。素晴らしいね",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これで、今回のテストは円満に終わることができるわ",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかし、もし同志支配人がよければだが――この楽しいゲームの時間を、もう少しだけ延ばせることができる",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どう？答えを聞かせて",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、そうね。最初はテストのためだったけど、しばらくは……ゆっくりリラックスして",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それじゃあ、我が親友――どうかあなたがこの宿で、楽しい時間を過ごせますように",
 			typewriter = {
 				speed = 0.05,

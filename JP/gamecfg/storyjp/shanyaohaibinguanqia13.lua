@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "doa-az-pv-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,21 +28,21 @@ return {
 			}
 		},
 		{
-			actor = 10600100,
-			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 10600100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エリーゼチーム。全て準備完了です",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,10 +53,10 @@ return {
 			actor = 403100,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -66,8 +66,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 403090,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1225,
 						y = 0
@@ -79,10 +79,10 @@ return {
 			actor = 402060,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -92,8 +92,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 402100,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -105,10 +105,10 @@ return {
 			actor = 10600100,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			actor = 799020,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -158,8 +158,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 299030,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -171,10 +171,10 @@ return {
 			actor = 101160,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -184,8 +184,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 101270,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -197,10 +197,10 @@ return {
 			actor = 10600110,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -210,8 +210,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 102340,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふっ、こちらも準備万端です",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			actor = 107160,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 107039,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -263,10 +263,10 @@ return {
 			actor = 107100,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -276,8 +276,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 107120,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -289,10 +289,10 @@ return {
 			actor = 10600120,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -302,8 +302,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 107060,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -327,10 +327,10 @@ return {
 			actor = 605080,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -340,8 +340,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 608020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -353,10 +353,10 @@ return {
 			actor = 601080,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -366,8 +366,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 601090,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -379,10 +379,10 @@ return {
 			actor = 207029,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 10600130,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -418,10 +418,10 @@ return {
 			actor = 501070,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			actor = 201390,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -458,8 +458,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 601070,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -471,10 +471,10 @@ return {
 			actor = 10600140,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -484,8 +484,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 501029,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -497,10 +497,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ゆきのチーム、あたしたちのファッションスタイルを見せていこう！",
 			typewriter = {
 				speed = 0.05,
@@ -511,10 +511,10 @@ return {
 			actor = 103160,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -524,8 +524,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 103240,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -537,10 +537,10 @@ return {
 			actor = 103090,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -550,8 +550,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 103100,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -563,10 +563,10 @@ return {
 			actor = 10600150,
 			side = 0,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hideOther = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			hideDialogFragment = true,
 			typewriter = {
 				speed = 0.05,
@@ -576,8 +576,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 103080,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -586,29 +586,29 @@ return {
 			}
 		},
 		{
-			actor = 102161,
-			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、本大会に参加する6グループ18チームの選手たちは全て準備完了よ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -642,8 +642,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_doav3_1",
 			hidePaintObj = true,
 			say = "遠くを見上げると、地平線の向こうから飛行船が一隻、ゆっくりとバカンス島の会場上空にやってきた。",
@@ -656,10 +656,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102161,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっ！？……どうして飛行船が…？開会式のスケジュールにそんな演出は入っていなかったはず……",
 			typewriter = {
 				speed = 0.05,
@@ -696,10 +696,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "オーダーを受領しました",
 			typewriter = {
 				speed = 0.05,
@@ -707,29 +707,29 @@ return {
 			}
 		},
 		{
-			actor = 10600020,
-			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 10600020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わぁ～、わたし、空飛んでます！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -779,10 +779,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官が今回の大会のために総力を挙げて準備したんだって……しかもわざわざわたしたちをゲストとして招いてくれたし…わたしも早く大会に出たいな～♪",
 			typewriter = {
 				speed = 0.05,
@@ -831,10 +831,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一緒に大会を、もっともっと盛り上げていきましょう！",
 			typewriter = {
 				speed = 0.05,
@@ -842,27 +842,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_doav3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_doav3_1",
 			say = "飛行船、そしてヴィーナス諸島のゲストたちが登場したことで、会場の盛り上がりは最高潮に達した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -873,9 +873,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_doav3_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――そろそろ頃合いだな",
 			typewriter = {
 				speed = 0.05,
@@ -893,22 +893,22 @@ return {
 			}
 		},
 		{
-			spacing = 30,
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			spacing = 30,
 			bgName = "bg_doav3_1",
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -940,21 +940,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

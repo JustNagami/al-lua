@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_villaisland_cg1",
+			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "屋外に新設されたテニスコートに足を運ぶと、そこでは激しい試合が行われていた。",
-			bgm = "story-villaisland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マルコ·ポーロ",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボルチモア",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			say = "ボルチモアは何も言わず、ひたすらスマッシュを決め続け、あっという間にまた一点を奪った。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マルコ·ポーロ",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マルコ·ポーロ",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレマンソー",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マルコ·ポーロ",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マルコ·ポーロ",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			say = "クレマンソーが前に出ると、ボルチモアの隣にいたブレマートンもさりげなくポジションを取り、クレマンソーとラリーを交わし始めた。",
@@ -167,27 +167,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_518",
 			say = "セットが終わり、4人は揃って休憩を取った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -211,10 +211,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、そうよ。さすが指揮官、察しがいいわね",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このルールでは勝者はたった一人。つまり、一番得点を多く決めた人が勝ちよ",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "向こうの攻撃にも気を配らないといけないし、味方の得点にも注意しないと。見た目は2対2でも、実際は味方などいない……面白いでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "せっかくだし、指揮官が観戦しに来てくれたから……",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ねえ指揮官、この試合の勝者に「ちょっとしたご褒美」をお願いしてもいいかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、指揮官の存在こそ、今回の重要なファクターよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -344,27 +344,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_518",
 			say = "ゲームが進むにつれ、マルコ・ポーロもだんだんとペースを掴み、他の三人のスタミナ切れを突いて何点かポイントを稼いだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "しかし、ボルチモアは第1セットからの得点のリードを保ち続け、試合終了まで誰もスコアを超えることはできなかった。",
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "向こうの技量は予想を遥かに超えていたわ……ふふふ、やっぱりちっぽけな判断ミスで全ての作戦が崩れるのね……",
 			typewriter = {
 				speed = 0.05,
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "悔しさを滲ませる3人とは対照的に、実力で勝利を手にしたボルチモアの視線は……さっきからこちらに向けられていた。",
@@ -449,10 +449,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "勝者は私だ",
 			typewriter = {
 				speed = 0.05,
@@ -463,10 +463,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、「ちょっとしたご褒美」をお願いしてもいいかな？",
 			typewriter = {
 				speed = 0.05,
@@ -487,10 +487,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ。ゲームセットが早すぎて、まだ体が熱いままだ",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、もう一試合付き合ってくれないか？",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "こうして、ボルチモアと数百合もラリーを繰り広げることに……",
@@ -536,8 +536,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "…は流石にならなかったが、まあ満足してくれた……だろうか？",

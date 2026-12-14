@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>ランプの願い</size>",
@@ -32,9 +32,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,11 +42,11 @@ return {
 			}
 		},
 		{
-			actor = 501060,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "店主",
 			dir = 1,
+			actor = 501060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "千年の歴史を誇る街をモチーフにしたポストカードやブレスレット、しおりもあるよー！オーダーメイドもできるから、贈り物にも自分用にもおすすめだよ！",
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "な、何この人混み……！",
 			typewriter = {
 				speed = 0.05,
@@ -99,10 +99,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "へぇ、そういうものね",
 			typewriter = {
 				speed = 0.05,
@@ -113,10 +113,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、見て！前の二人が持ってるあれ、ゴールデントレジャーじゃない！？",
 			typewriter = {
 				speed = 0.05,
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "反応するより早く、ギャラントはこちらの手首を掴んで駆け出した。",
@@ -138,10 +138,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "動かないで！宝石を渡しなさい！",
 			typewriter = {
 				speed = 0.05,
@@ -152,10 +152,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ひゃぅ……！",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -176,10 +176,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと……ゴールデントレジャーのレプリカが欲しいなら……あっちでも買えますよ……",
 			typewriter = {
 				speed = 0.05,
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "Z11が指差した先には、「ゴールデントレジャー・卸売」という看板を掲げた小さな店があった。",
@@ -198,11 +198,11 @@ return {
 			}
 		},
 		{
-			actor = 301180,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "店主",
 			dir = 1,
+			actor = 301180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官さま、お土産にいかがですか？本物を完璧に再現した逸品です。今なら一個買ったらもう一個無料でプレゼントしますよ",
@@ -215,10 +215,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ま、まさかのレプリカ！？",
 			typewriter = {
 				speed = 0.05,
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "よく見れば、街にいる皆が「ゴールデントレジャー」を手にしていた。",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "この中から本物を見つけるなんて、砂漠から一粒のゴマを探すようなものだ。",
@@ -251,10 +251,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうしよう……手がかりが途絶えちゃった……",
 			typewriter = {
 				speed = 0.05,
@@ -262,13 +262,13 @@ return {
 			}
 		},
 		{
-			actor = 403171,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_305",
+			dir = 1,
+			actor = 403171,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "キーヒヒヒ、迷える旅人よ",
 			typewriter = {
 				speed = 0.05,
@@ -276,13 +276,13 @@ return {
 			}
 		},
 		{
-			actor = 403171,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_305",
+			dir = 1,
+			actor = 403171,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "もし探し物をしてるなら……魔法のランプが助けになるかもしれないよ？",
 			typewriter = {
 				speed = 0.05,
@@ -290,14 +290,14 @@ return {
 			}
 		},
 		{
-			actor = 403171,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "声がした方角に振り向くと、そこには絨毯に寝そべったプリンツ・モーリッツの姿があった。",
 			hideRecordIco = true,
+			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "声がした方角に振り向くと、そこには絨毯に寝そべったプリンツ・モーリッツの姿があった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -307,10 +307,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今度はランプのおもちゃ屋かな？",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ううん、あたしはランプの魔人よ。指揮官の願いを叶えてあげられるの",
 			typewriter = {
 				speed = 0.05,
@@ -360,10 +360,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ゴールデントレジャーの行方を知りたい",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "キーヒヒヒ、それでは…こほん",
 			typewriter = {
 				speed = 0.05,
@@ -388,10 +388,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ランプよ、どうか力を授け、啓示を与えたまえ",
 			typewriter = {
 				speed = 0.05,
@@ -402,10 +402,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふむふむ、分かった……最初は天穹ホテルのプール……それから埠頭を通って……次は潮風ホテルの近く……",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さっきまで調べてた場所だ！……すごい！全部言い当てるとは",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わたしたちの後をつけてた可能性もあるよ！",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして今――宝石は奇跡の園の方へ向かってるね",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほら指揮官、願いを叶えたよ。どう？ランプの力にひれ伏したくなった？キーヒヒヒ",
 			typewriter = {
 				speed = 0.05,
@@ -485,10 +485,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ランプの精は何でもお見通しよ～。情報収集だってお手の物なんだから～",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だってあたしはランプの魔人だもん、キーヒヒヒ♪",
 			typewriter = {
 				speed = 0.05,
@@ -552,10 +552,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……本当は誰が宝石を持ち去ったかも知ってるけどね。キーヒヒヒ",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん、怪談の裏に隠された真相を明かす時がついに――",
 			typewriter = {
 				speed = 0.05,
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "その時、隣の大きなテントがガサゴソと揺れはじめた。",
@@ -617,10 +617,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ！指揮官、やっと見つけた～",
 			typewriter = {
 				speed = 0.05,
@@ -632,8 +632,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0,
 					dur = 1,
 					x = -2000

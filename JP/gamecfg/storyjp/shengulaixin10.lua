@@ -7,30 +7,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 307014,
-			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = "login",
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "あら、来てくださったのね。なら宴を始めようじゃない",
 			bgm = "theme-room-rosy",
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "あら、来てくださったのね。なら宴を始めようじゃない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,10 +41,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "{playername}の理事長就任をお祝い申し上げますわ",
 			typewriter = {
 				speed = 0.05,
@@ -52,42 +52,42 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "華麗な装飾が施された、明るくて広々としたホールはきらびやかに輝いていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "共にこの病院を手中に収めた赤城は背もたれの高い椅子に優雅にもたれかかり、気だるげながらも上品な雰囲気を漂わせていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ただ、祝宴にしては少し静かすぎるようだ。",
 			hideRecordIco = true,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "ただ、祝宴にしては少し静かすぎるようだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -97,10 +97,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_172",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――自分たちだけなのか？",
 			typewriter = {
@@ -112,10 +112,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ええ、もちろん二人きりですわ～。ふふふ",
 			typewriter = {
 				speed = 0.05,
@@ -136,14 +136,14 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "甘い微笑みを湛えているが、赤城の瞳には隠しきれない独占欲が宿っていた。",
 			hideRecordIco = true,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "甘い微笑みを湛えているが、赤城の瞳には隠しきれない独占欲が宿っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,10 +153,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "さあ、どうぞこちらへ。一緒に飲み明かしましょう～",
 			typewriter = {
 				speed = 0.05,
@@ -164,28 +164,28 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "片手を上げ、その白くしなやかな指を挑発的にくいっと曲げて、手招きの合図をした。",
 			hideRecordIco = true,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "片手を上げ、その白くしなやかな指を挑発的にくいっと曲げて、手招きの合図をした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "招かれるまま赤城の隣に腰を下ろすと、彼女は飲みかけのグラスを差し出してきた。中に澄んだ美酒が半分ほど残されていた。",
 			hideRecordIco = true,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "招かれるまま赤城の隣に腰を下ろすと、彼女は飲みかけのグラスを差し出してきた。中に澄んだ美酒が半分ほど残されていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -195,10 +195,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "口当たりが滑らかくてとても美味しいですわ。いかがです？",
 			typewriter = {
 				speed = 0.05,
@@ -209,10 +209,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "なんせ、お食事の準備はもう少しかかりそうなので",
 			typewriter = {
 				speed = 0.05,
@@ -220,14 +220,14 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "綺麗なグラスの縁には、しっとりと赤城の唇の跡が付いていた。",
 			hideRecordIco = true,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "綺麗なグラスの縁には、しっとりと赤城の唇の跡が付いていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -274,13 +274,13 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "もっと素直な手を使ってもよろしいと……",
 			typewriter = {
 				speed = 0.05,
@@ -318,13 +318,13 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "これ程度では困りますわ。だってこれからは……ふふふ……",
 			typewriter = {
 				speed = 0.05,
@@ -332,84 +332,84 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "赤城の言葉が終わるや否や、誰かが足を触っているように感じた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "見下ろすと、赤城の足首に結ばれている紅い紐が、こっちの足元をそっと撫でるようになびいていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "そして、身につけている小物が鳴らす透明な音色と共に、赤城は立ち上がり――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "軽やかに数歩詰め寄ると、目の前でゆっくりと身を屈め、まっすぐにこちらを見つめた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "後ろに揺れる尻尾がするりと絡みつき、有無を言わさず自分を体ごと引き寄せた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "仄かに薫る酒の香りと赤城の香りが絡み合い、息の熱さと共にくすぐった。",
 			hideRecordIco = true,
+			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "仄かに薫る酒の香りと赤城の香りが絡み合い、息の熱さと共にくすぐった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,10 +419,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = "mission",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
 			say = "目を閉じて……二人だけの宴を、心ゆくまで楽しみましょう♡",
 			typewriter = {
 				speed = 0.05,

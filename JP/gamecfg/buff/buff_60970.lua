@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 60970,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60970,
+	color = "red",
 	icon = 60970,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 3,
-				maxTargetNumber = 0,
 				time = 30,
+				maxTargetNumber = 0,
 				skill_id = 60970,
 				check_target = {
 					"TargetSelf",
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 3,
 				time = 30,
+				quota = 3,
 				skill_id = 60971,
 				check_target = {
 					"TargetSelf",

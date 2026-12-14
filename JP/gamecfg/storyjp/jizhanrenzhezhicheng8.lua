@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
-			say = "澄んだ流れが、数日干上がっていた水堀へ注ぎ込み、城内の水事情は当面の心配がなくなった。",
 			bgm = "sk-az-pv2",
+			say = "澄んだ流れが、数日干上がっていた水堀へ注ぎ込み、城内の水事情は当面の心配がなくなった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "しかし貯水池からの供水は特定の時間帯に極めて不安定になるという話を聞き、その原因を確かめるべく、池のほとりへ向かった。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "ちょうど到着したその時、かすかな助けを求める声が聞こえた……",
 			typewriter = {
@@ -70,11 +70,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "そこには両手を縛られ、奇妙な姿勢で池畔に跪いている少女の姿があった。今にも崩れ落ちそうで、いつ水に落ちてもおかしくない。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,11 +214,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "わずかに顔を上げた少女の湿った長い髪の房が柔らかな唇に張りつき、ひと際いじらしく見えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,11 +240,11 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――正直、なかなかいい演技だったよ",
 			typewriter = {
 				speed = 0.05,
@@ -255,11 +255,11 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――でも見て分かったよ。腕の紐は自分で縛り付けたんでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -282,11 +282,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――城主指揮官だからな。紐の結び方ぐらいは見れば分かるよ",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "嘘が露見したと悟ったのか、少女は手の動きをゆっくり止め、隠しきれない狡猾な笑みを浮かべた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,11 +347,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "腹這いでこちらに近づいてきた近江。そして、腕を縛り付けていた紐を突如ほどいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,11 +361,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "ためらいなくこちらへ飛びかかってきたものの、次の瞬間パタリと動きが止まり、まるで見えない力に縫いとめられたかのようだった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -387,11 +387,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――何もしていないって言えば信じてくれる？",
 			typewriter = {
 				speed = 0.05,
@@ -438,11 +438,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――貯水池の水量が異常になってる原因もお前のせいだな？",
 			typewriter = {
 				speed = 0.05,

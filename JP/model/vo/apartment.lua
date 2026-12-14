@@ -194,8 +194,8 @@ function var_0_0.getForceEnterTalking(arg_26_0, arg_26_1)
 	end
 
 	return arg_26_0:getTalkingList({
-		unlock = true,
 		unplay = true,
+		unlock = true,
 		typeDic = {
 			[100] = true
 		},
@@ -262,8 +262,8 @@ end
 
 function var_0_0.getZoneTalking(arg_36_0, arg_36_1, arg_36_2)
 	return underscore.filter(arg_36_0:getTalkingList({
-		unlock = true,
 		unplay = true,
+		unlock = true,
 		typeDic = {
 			[300] = true
 		},
@@ -275,8 +275,8 @@ end
 
 function var_0_0.getDistanceTalking(arg_38_0, arg_38_1, arg_38_2)
 	return underscore.filter(arg_38_0:getTalkingList({
-		unlock = true,
 		unplay = true,
+		unlock = true,
 		typeDic = {
 			[550] = true
 		},
@@ -288,8 +288,8 @@ end
 
 function var_0_0.getSpecialTalking(arg_40_0, arg_40_1)
 	return arg_40_0:getTalkingList({
-		unlock = true,
 		unplay = true,
+		unlock = true,
 		typeDic = {
 			[700] = true
 		},

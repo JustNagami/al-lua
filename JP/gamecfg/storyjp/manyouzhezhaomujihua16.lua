@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "一日、また一日と時は過ぎていったが、好機はついぞ訪れなかった。",
+			bgName = "star_level_bg_148",
 			bgm = "story-wanderingcity-future",
+			say = "一日、また一日と時は過ぎていったが、好機はついぞ訪れなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "それどころか、数日前まで空っぽだった戦術パネルは、いまや追跡してきたプレイヤーの信号でびっしり埋め尽くされている。",
@@ -42,10 +42,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうして急にプレイヤーがこんなに増えたんだ？",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官……東と西の区画で大規模なプレイヤー群の移動を確認しました。おまけに北側の高速道路も封鎖されましたわ",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "捜索というより……包囲を狭めているように見えますね",
 			typewriter = {
 				speed = 0.05,
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "その言葉を裏付けるように、セーフハウスの外から無数の足音と共に扉が開けられた。",
@@ -105,14 +105,14 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_148",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_148",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "システムのお知らせがリリースされると、窓の外からさらにどよめきが湧き上がった。",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -253,20 +253,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "意識が現実へと引き戻され、システム音の名残ではない、澄んだ通知音が耳に入った。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-1",
+			say = "意識が現実へと引き戻され、システム音の名残ではない、澄んだ通知音が耳に入った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -290,10 +290,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見てた見てた～。新しく出品したゲームデジタルコレクションなんて3秒で完売したの～",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "にゃ？！し、指揮官、起きてたのにゃ？……じゃなくて、テストお疲れさまにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さ、最初からってわけじゃないにゃ―",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろんにゃ！指揮官、明石は信用ある商売人にゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			bgm = "story-wanderingcity-future",
 			side = 2,
 			spine = true,
 			withoutActorName = true,
 			blackBg = true,
-			bgm = "story-wanderingcity-future",
+			hideRecordIco = true,
 			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "雲龍は仰向けに身を投げ出した。街のネオンが水流を透かし、万華鏡のような光彩を放っている。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "巨大な透明の花が夜空に咲き誇り、やがて幾重もの夜色へと溶け込んでいった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,10 +53,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――雲龍、状況を報告してくれ",
 			typewriter = {
 				speed = 0.05,
@@ -64,14 +64,14 @@ return {
 			}
 		},
 		{
-			actor = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "水と化した雲龍は扉の隙間や通気口をすり抜けていった。彼女を阻めるものなど何一つなく……目当ての部屋に一瞬で辿り着いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -95,10 +95,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――警戒を怠らず、データを回収したらすぐに撤退すること",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――罠だろうか？",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――脱出してくれ！今すぐだ！",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
-			soundeffect = "event:/battle/boom2",
 			hideRecordIco = true,
 			actor = 307171,
 			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			say = "――――――！！！",
 			typewriter = {
 				speed = 0.05,
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "下の階から火の手が上がる中、通信機から聞こえるのは耳障りなノイズだけだった。",
@@ -291,9 +291,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "真っ赤なシステムアラートが視界を埋め尽くす。状況を整理しようとしたその時、何者かの声が聞こえた。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "目の前の世界が激しく明滅し、ネオンの深淵から不気味な赤が灯った。",
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -400,8 +400,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -413,9 +413,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -443,9 +443,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			rectMargin = {
 				100,

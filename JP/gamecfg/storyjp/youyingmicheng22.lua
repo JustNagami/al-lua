@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "天津風とジャベリンは、八人議会の子どもたちと共に議会の防衛に配置し、自分はタイガーとともに研究塔のリセット装置の制御室がある上層フロアへと急いだ。",
+			NextIcon = 1,
 			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "天津風とジャベリンは、八人議会の子どもたちと共に議会の防衛に配置し、自分はタイガーとともに研究塔のリセット装置の制御室がある上層フロアへと急いだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -26,8 +26,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -43,9 +43,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "まだ持ちこたえられそう？",
 			typewriter = {
@@ -57,10 +57,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――当然だ",
 			typewriter = {
 				speed = 0.05,
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -85,9 +85,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官さん……？",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――少しめまいが…",
 			typewriter = {
 				speed = 0.05,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,9 +139,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官さんも……子どもになり始めてるのね",
 			typewriter = {
@@ -155,9 +155,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "コアに近づくほど、影響がはっきり出てくるみたいね",
 			typewriter = {
@@ -169,10 +169,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――もうすぐだ。このまま進み続けよう",
 			typewriter = {
 				speed = 0.05,
@@ -180,13 +180,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ええ、付き合うわ",
 			typewriter = {
@@ -195,28 +195,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "階段の一段一段が反り立つ壁のように高く感じ、普段より余計に体力が奪われていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -236,13 +236,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官さん、あれを見て……装置の台座のそばに機械式レバーがあるわ。多分あれがメインスイッチよ",
 			typewriter = {
@@ -254,10 +254,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――手動で止められる装置か。それなら楽勝だな",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……！",
 			typewriter = {
 				speed = 0.05,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -368,9 +368,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "聞いてはダメよ",
 			typewriter = {
@@ -384,9 +384,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官、惑わされちゃダメ",
 			typewriter = {
@@ -395,13 +395,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官ならできるわ",
 			typewriter = {
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_youyingmicheng_cg4",
 			mode = 1,
+			bgName = "bg_youyingmicheng_cg4",
 			sequence = {
 				{
 					"",
@@ -461,17 +461,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -479,13 +479,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これ以上は一人の頑張りでどうにかなるような問題じゃないわ",
 			typewriter = {
@@ -494,13 +494,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官、あなたはもう限界まで頑張ったの",
 			typewriter = {
@@ -509,13 +509,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これ以上は一人の頑張りでどうにかなるような問題じゃないわ",
 			typewriter = {
@@ -524,13 +524,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……分かってるわ。あなたはここで立ち止まることが許せないって人だもの",
 			typewriter = {
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官、私に手伝わせて",
 			typewriter = {
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -569,10 +569,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――タイガー、実体化は……！",
 			typewriter = {
 				speed = 0.05,
@@ -580,13 +580,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ええ、完全な実体化は「消滅」を意味するわ",
 			typewriter = {
@@ -595,13 +595,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "でも、あなたも私も覚悟を決めたんだもの",
 			typewriter = {
@@ -610,13 +610,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "だからためらわないで。私も一緒に立ち向かわせて",
 			typewriter = {
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_youyingmicheng_cg5",
 			mode = 1,
+			bgName = "bg_youyingmicheng_cg5",
 			sequence = {
 				{
 					"",
@@ -658,17 +658,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -688,13 +688,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……成功、したわね……指揮官",
 			typewriter = {
@@ -703,13 +703,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "うっ……やっぱり、思ってたより痛いわ…",
 			typewriter = {
@@ -718,13 +718,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "でもね、こんな痛み……本当に、大したことないの……",
 			typewriter = {
@@ -733,13 +733,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今この瞬間、あなたと心から通じ合えたことは……",
 			typewriter = {
@@ -748,13 +748,13 @@ return {
 			}
 		},
 		{
-			actorName = "タイガー",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "妖異",
 			dir = 1,
+			actorName = "タイガー",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私にとって……命よりも……大事、なの……",
 			typewriter = {
@@ -763,13 +763,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
-			hidePaintObj = true,
+			actorName = "タイガー",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "タイガー",
+			hidePaintObj = true,
 			say = "私がずっと待ち焦がれていた……完全な……共鳴…よ…",
 			typewriter = {
 				speed = 0.05,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_664",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "サーカスの固く閉ざされた正門の前の、両脇に立つ騎士の像と巨大なライオンの近くまで来た。",
+			bgName = "star_level_bg_664",
 			bgm = "theme-magicalnight-mystic",
+			say = "サーカスの固く閉ざされた正門の前の、両脇に立つ騎士の像と巨大なライオンの近くまで来た。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,11 +39,11 @@ return {
 			}
 		},
 		{
-			actor = 801061,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "テイマー",
 			dir = 1,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "来ましたよー！指揮官、みんな揃いましたー！",
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 608022,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "天才発明家",
 			dir = 1,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "えへへ、こうでなくっちゃ♪みんなで難関を突破するなんて、めちゃくちゃ実験精神あるじゃない♪",
@@ -81,11 +81,11 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "画家",
 			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "みんなで立ち向かおうよぉ！どのみちあたし、もう団長と離れ離れなんてゴメンだからね♡",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "こちらの気配を感じ取ったのか、ゲートのそばのライオンは耳をぴくりと動かし、騎士の像の目も微かに輝いた。",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "騎士の像と巨大なライオンが落とす影の中から、二つの人影がゆっくりと歩み出てきた。",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "マジシャン",
 			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "おー、ずいぶん大所帯だね～",
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "最後の選択をしたようね。みんなを連れて出ていくつもりかしら？",
@@ -188,11 +188,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "見事な勇気ね。でも、目の前の障害はどうするつもりかしら？",
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "彼女の言葉に呼応するかのように、ライオンと騎士の像が同時に動き出し、ゲートの前に立ち塞がった。",
@@ -242,11 +242,11 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "画家",
 			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あたしに任せて！絵が現実になることだってあるんだから！",
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "彼女が筆を振るうと、小さな人影がたちまち描き出された。",
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "……なんとそれは、牛乳瓶を持った小さな女の子だった。",
@@ -281,10 +281,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_664",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え……えぇっ？！もうアルディの出番？！んんっ",
 			typewriter = {
 				speed = 0.05,
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "女の子は慌てて口元を拭いて牛乳瓶を背中に隠すと、威厳たっぷりに軽く咳払いをした。",
@@ -306,10 +306,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_664",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "プルーズ、アルディの武装！あなたのお役目はもう終わったわ！さっさと退場なさーい♪",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "巨大な騎士の像は一瞬動きを止め、女の子とともに消えていった。",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 801061,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "テイマー",
 			dir = 1,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "じゃあこの大きなライオンさんは、私にお任せください！",
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "焼いたお肉をちらつかせると、ライオンはすぐさま引き寄せられ、頭を揺らしながらついていった。",
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 608022,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "天才発明家",
 			dir = 1,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうそう！ちょうどすっごい爆破装置があるんだよね♪",
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "なるほどね……では、おめでとう{playername}、ようやく夢と現実の境界にたどり着いたわ",
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "だが、彼女の言葉を聞いても、すぐには足を踏み出さなかった。そのまま立ち止まって、まっすぐ彼女を見つめた。",
@@ -655,11 +655,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "副団長",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もぉ……あなたの選択にはいつも、思いもしなかった可能性を見せてくれるわね。ふふふふ♪",
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "彼女たちは歩み寄り、そっと手を握ってきた。",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "副団長",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今度こそ……私たちのこと、忘れたりしないわよね？ふふ♪",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "みんなを照らす日差しの中、サーカスのゲートがゆっくりと開いた。",
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "物語の中だけの存在だったみんなが……今、新しい日々へと歩み出した。",

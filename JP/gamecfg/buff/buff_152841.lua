@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.035
+				number = -0.035,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_shaojin",
-				number = 0.045
+				number = 0.045,
+				attr = "DMG_TAG_EHC_shaojin"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.035
+					number = -0.035,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -43,34 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.045
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.052
+					number = 0.045,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -84,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.045
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -95,8 +69,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.06
+					number = 0.052,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -110,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.045,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -121,8 +95,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.07
+					number = 0.06,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -136,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.055
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -147,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.077
+					number = 0.07,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -162,8 +136,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.055,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -173,8 +147,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.085
+					number = 0.077,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -188,8 +162,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.065
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -199,8 +173,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.095
+					number = 0.085,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -214,8 +188,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.07
+					number = -0.065,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -225,8 +199,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.102
+					number = 0.095,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -240,8 +214,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.075
+					number = -0.07,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -251,8 +225,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.11
+					number = 0.102,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -266,8 +240,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.08
+					number = -0.075,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -277,8 +251,34 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_shaojin",
-					number = 0.12
+					number = 0.11,
+					attr = "DMG_TAG_EHC_shaojin"
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.08,
+					attr = "injureRatio"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.12,
+					attr = "DMG_TAG_EHC_shaojin"
 				}
 			}
 		}
@@ -286,12 +286,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152841,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "炽焰坚城",
 	stack = 1,
-	id = 152841,
+	color = "blue",
 	icon = 152840,
 	last_effect = ""
 }

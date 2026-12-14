@@ -11,8 +11,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -308.7,
 				posX = 199.3,
 				text = var_0_0[1]
@@ -29,19 +29,19 @@ return {
 					1
 				},
 				fingerPos = {
-					posX = 98.8,
+					rotateY = 0,
 					posY = -32.1,
 					rotateX = 0,
 					rotateZ = 0,
-					rotateY = 0
+					posX = 98.8
 				}
 			}
 		},
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = 0,
 				posX = 286.9,
 				text = var_0_0[2]
@@ -52,11 +52,11 @@ return {
 					1
 				},
 				fingerPos = {
-					posX = 93.07,
+					rotateY = 0,
 					posY = -50.43,
 					rotateX = 0,
 					rotateZ = 0,
-					rotateY = 0
+					posX = 93.07
 				}
 			}
 		},
@@ -64,8 +64,8 @@ return {
 			alpha = 0.4,
 			waitScene = "MetaCharacterScene",
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = -236.99,
 				posX = -419.8,
 				text = var_0_0[3]
@@ -74,8 +74,8 @@ return {
 		{
 			alpha = 0.4,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = -236.99,
 				posX = -419.8,
 				text = var_0_0[4],

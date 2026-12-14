@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 剧情战 比叡meta弹幕",
 	time = 3,
-	color = "yellow",
+	name = "2024天城航母活动 剧情战 比叡meta弹幕",
+	init_effect = "",
+	id = 201132,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201132,
+	color = "yellow",
 	icon = 201132,
 	last_effect = "",
 	effect_list = {

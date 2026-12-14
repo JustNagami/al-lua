@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025列克星敦II活动 EX 与变形BOSS生命共享",
 	init_effect = "",
+	name = "2025列克星敦II活动 EX 与变形BOSS生命共享",
+	time = 0,
 	stack = 1,
 	id = 201664,
 	picture = "",

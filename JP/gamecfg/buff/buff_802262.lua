@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.01
+				number = 0.01,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.01
+					number = 0.01,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -43,34 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.01
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.02
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.02
+					number = -0.01,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -84,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.03
+					number = 0.02,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -95,8 +69,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.03
+					number = -0.02,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -110,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.04
+					number = 0.03,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -121,8 +95,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
+					number = -0.03,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -136,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
+					number = 0.04,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -147,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -162,8 +136,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.06
+					number = 0.05,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -173,8 +147,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -188,8 +162,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.07
+					number = 0.06,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -199,8 +173,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.07
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -214,8 +188,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.08
+					number = 0.07,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -225,8 +199,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.08
+					number = -0.07,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -240,8 +214,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.09
+					number = 0.08,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -251,8 +225,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.09
+					number = -0.08,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -266,8 +240,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.1
+					number = 0.09,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -277,20 +251,46 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.1
+					number = -0.09,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.1,
+					attr = "damageRatioBullet"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.1,
+					attr = "injureRatio"
+				}
+			}
+		}
+	},
 	time = 1,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 802262,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802262,
+	color = "yellow",
 	icon = 802262,
 	last_effect = ""
 }

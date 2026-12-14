@@ -16,14 +16,14 @@ pg.base.activity_event_chequer = {}
 
 ;(function()
 	pg.base.activity_event_chequer[1] = {
-		chequer_normal = 24,
 		drop_normal = 93803,
+		chequer_normal = 24,
+		difficult = 1,
+		drop_box = 93804,
 		chequer_boss = 2,
 		drop_boss = 93805,
 		id = 1,
-		difficult = 1,
 		chequer_box = 5,
-		drop_box = 93804,
 		list_boss = {
 			1450016,
 			1450017
@@ -52,14 +52,14 @@ pg.base.activity_event_chequer = {}
 		}
 	}
 	pg.base.activity_event_chequer[2] = {
-		chequer_normal = 24,
 		drop_normal = 93803,
+		chequer_normal = 24,
+		difficult = 1,
+		drop_box = 93804,
 		chequer_boss = 2,
 		drop_boss = 93805,
 		id = 2,
-		difficult = 1,
 		chequer_box = 5,
-		drop_box = 93804,
 		list_boss = {
 			1450018,
 			1450019
@@ -88,14 +88,14 @@ pg.base.activity_event_chequer = {}
 		}
 	}
 	pg.base.activity_event_chequer[3] = {
-		chequer_normal = 24,
 		drop_normal = 93803,
+		chequer_normal = 24,
+		difficult = 1,
+		drop_box = 93804,
 		chequer_boss = 2,
 		drop_boss = 93805,
 		id = 3,
-		difficult = 1,
 		chequer_box = 5,
-		drop_box = 93804,
 		list_boss = {
 			1450020,
 			1450021
@@ -124,14 +124,14 @@ pg.base.activity_event_chequer = {}
 		}
 	}
 	pg.base.activity_event_chequer[4] = {
-		chequer_normal = 24,
 		drop_normal = 93803,
+		chequer_normal = 24,
+		difficult = 2,
+		drop_box = 93804,
 		chequer_boss = 2,
 		drop_boss = 93805,
 		id = 4,
-		difficult = 2,
 		chequer_box = 5,
-		drop_box = 93804,
 		list_boss = {
 			1450022,
 			1450023
@@ -160,14 +160,14 @@ pg.base.activity_event_chequer = {}
 		}
 	}
 	pg.base.activity_event_chequer[5] = {
-		chequer_normal = 24,
 		drop_normal = 93803,
+		chequer_normal = 24,
+		difficult = 2,
+		drop_box = 93804,
 		chequer_boss = 2,
 		drop_boss = 93805,
 		id = 5,
-		difficult = 2,
 		chequer_box = 5,
-		drop_box = 93804,
 		list_boss = {
 			1450024,
 			1450025
@@ -196,14 +196,14 @@ pg.base.activity_event_chequer = {}
 		}
 	}
 	pg.base.activity_event_chequer[6] = {
-		chequer_normal = 24,
 		drop_normal = 93803,
+		chequer_normal = 24,
+		difficult = 3,
+		drop_box = 93804,
 		chequer_boss = 2,
 		drop_boss = 93805,
 		id = 6,
-		difficult = 3,
 		chequer_box = 5,
-		drop_box = 93804,
 		list_boss = {
 			1450026,
 			1450027
@@ -232,14 +232,14 @@ pg.base.activity_event_chequer = {}
 		}
 	}
 	pg.base.activity_event_chequer[7] = {
-		chequer_normal = 23,
 		drop_normal = 93803,
+		chequer_normal = 23,
+		difficult = 3,
+		drop_box = 93804,
 		chequer_boss = 3,
 		drop_boss = 93805,
 		id = 7,
-		difficult = 3,
 		chequer_box = 5,
-		drop_box = 93804,
 		list_boss = {
 			1450028,
 			1450029,

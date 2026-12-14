@@ -15,51 +15,51 @@ pg.base.navalacademy_data_template = {}
 
 ;(function()
 	pg.base.navalacademy_data_template[1] = {
-		name = "大講堂",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "大講堂",
 		id = 1,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[2] = {
-		name = "体育館",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "体育館",
 		id = 2,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[3] = {
-		name = "海軍売店",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "海軍売店",
 		id = 3,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[4] = {
-		name = "海軍食堂",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "海軍食堂",
 		id = 4,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[5] = {
-		name = "購買部",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "購買部",
 		id = 5,
+		information = "",
 		schedule = {}
 	}
 	pg.base.navalacademy_data_template[6] = {
-		name = "戦術教室",
 		slot = 0,
 		painting = 0,
-		information = "",
+		name = "戦術教室",
 		id = 6,
+		information = "",
 		schedule = {}
 	}
 end)()

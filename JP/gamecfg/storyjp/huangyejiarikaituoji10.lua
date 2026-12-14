@@ -6,12 +6,12 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_176",
-			portrait = 901042,
 			dir = 1,
-			actorName = "ケルサン",
-			bgm = "story-richang-westdaily",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_176",
+			bgm = "story-richang-westdaily",
+			portrait = 901042,
+			actorName = "ケルサン",
 			hidePaintObj = true,
 			say = "きゃぁあああ！と、止まってぇぇええ！",
 			typewriter = {
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "急いで声の方向に向かうと、そこには臨時で作られた柵と――",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "言われた通りにケルサンが頑張っていると、次第に暴れる牛も大人しくなっていった。",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "機に乗じて、こちらも柵の隅にある干し草の束を持ち上げ、ゆっくりと牛に近づいてみた。",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "無言で頷き、暴れ牛にもっと接近して、干し草を目の前の地面に置いた。",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "少し後ずさりながら、ゆっくりと手を伸ばすと――",
@@ -257,27 +257,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_176",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_176",
 			say = "対峙して数分経ち、牛は目の前にある干し草を食べ始めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "少しずつ暴れ牛の隣に移動して、今度は驚きが収まったばかりで脱力しているケルサンに手を伸ばした。",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "握った手はまだ震えていて、彼女もまたすぐには降りれそうになかった。",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 901042,
 			side = 2,
 			bgName = "star_level_bg_176",
 			spine = true,
 			dir = 1,
+			actor = 901042,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "し、指揮官さま、私まだ怖くて……またこの子をびっくりさせちゃわないかと……",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "大きく息を吐いて、ケルサンは動こうとした。",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "しかし彼女が体を傾けた瞬間――",
@@ -471,9 +471,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_176",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_176",
 			actor = 901042,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -483,17 +483,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "牛の背中から滑り落ちて、とっさに体を受け止めた。",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "驚きのあまり体は震えていて、そしてその両手はぎゅっとこちらの服を握りしめていた。",

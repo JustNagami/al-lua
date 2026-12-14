@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK7",
 	mode = 10,
+	id = "ISLANDDAILYTASK7",
 	map = {
 		{
 			100200,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "ん？指揮官、もうお願いしたものを揃えてくれたの？",
 			animation = "doubt",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "ん？指揮官、もうお願いしたものを揃えてくれたの？",
 			face2Face = {
 				{
 					0,
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			subName = "依頼管理人",
-			characterId = 100200,
 			say = "ちょっと確認するね……数も問題なし！仕事が早～い",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "指揮官がいてくれて助かったよ。私一人ではどうにもならなかったから",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "指揮官がいてくれて助かったよ。私一人ではどうにもならなかったから",
+			subName = "依頼管理人",
+			characterId = 100200,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "本当にお疲れさま〜",
 			animation = "talk",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "本当にお疲れさま〜",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01212",
 	mode = 10,
+	id = "ISLANDSIDE01212",
 	map = {
 		{
 			101100,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――これで、一段落ついたようだね？",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,55 +33,55 @@ return {
 			}
 		},
 		{
+			say = "はい！これで、少しやりたい事ができそうです！",
 			subName = "果樹園管理人",
 			characterId = 101100,
-			say = "はい！これで、少しやりたい事ができそうです！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "例えば…これ！",
 			animation = "elation",
 			characterId = 101100,
 			subName = "果樹園管理人",
-			say = "例えば…これ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――これは、ブレーメンがくれたシトラスコーヒー？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "その通りです！指揮官！",
 			subName = "果樹園管理人",
 			characterId = 101100,
-			say = "その通りです！指揮官！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "仕事が落ち着いたら、一緒に飲もうって約束したじゃないですか",
 			animation = "clap",
 			characterId = 101100,
 			subName = "果樹園管理人",
-			say = "仕事が落ち着いたら、一緒に飲もうって約束したじゃないですか",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "それでは……ゆっくりしましょう",
 			subName = "果樹園管理人",
 			characterId = 101100,
-			say = "それでは……ゆっくりしましょう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

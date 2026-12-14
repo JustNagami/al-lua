@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DTOUCH1706",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH1706",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "ふふふ、シリアスはもちろん誇らしき{dorm3d}へのクリスマスプレゼントを用意してあります……",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone1/drom3d_sirus_ik_gift1_tone2",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "ふふふ、シリアスはもちろん誇らしき{dorm3d}へのクリスマスプレゼントを用意してあります……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

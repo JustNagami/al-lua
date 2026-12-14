@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "幽霊の呪い、もう一人の「ブリストル」、物価高騰、頻繁に起きるようになった砂嵐。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "いくつかの重要なキーワードが絡み合い、何となく筋道が見えてきたかと思えば、また混沌と化してしまう。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "U-556が来るのを待っている間、ベルに少し散歩してくると言って酒場から出た。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "街中の壁に貼られている呪いに関する懸賞の告知を一枚剥がし、価値のある情報がないか見てみた。",
@@ -123,9 +123,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "慌てる少女",
 			dir = 1,
-			actorName = "？？？",
-			actor = 901042,
 			nameColor = "#A9F548FF",
+			actor = 901042,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "あ、危ない！！早く避けて――！",
 			typewriter = {
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "慌てた少女の声が聞こえ、考え事が中断させられた。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "ふと自分が牧場近くまで歩いていたことに気づく。周りの乳牛たちはのんびりと草を食べており、そして――",
@@ -161,9 +161,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "慌てる少女",
 			dir = 1,
-			actorName = "？？？",
-			actor = 901042,
 			nameColor = "#A9F548FF",
+			actor = 901042,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "うぇええええ…ケルサンを助けてください……",
 			typewriter = {
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "雌牛に乗っている少女は落ちないように必死にバランスを取っている。",
@@ -193,12 +193,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "指揮官",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "(――ギロッ！！！)",
 			typewriter = {
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -251,8 +251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "危機から脱し、ケルサンは雌牛の背の上から自分に礼を述べた。",
@@ -361,27 +361,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "ケルサンに案内され、近くにある牛小屋にやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -553,8 +553,8 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "賞金稼ぎ",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "インディアナ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官、どうしてここにいるんだ？",
 			typewriter = {
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "背中から聞き覚えのある声が聞こえた。",
@@ -587,11 +587,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "賞金稼ぎ",
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "なんでピッツバーグたちから急に人探しを頼まれたのかと思ったら……ファーゴに引き止められてたか",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "フレンドリーモードが期間終了したのか、ファーゴの声が無機質なものに戻った。",
@@ -670,27 +670,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "酒場近くまで戻ると、早速ホーネットたちが話に花を咲かせている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -711,13 +711,13 @@ return {
 			}
 		},
 		{
-			actorName = "ホーネット",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "ライバルだよ！うん！",
 			typewriter = {
@@ -741,11 +741,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうよ。ここは指揮官が思ってるよりも意外にゆるいのよ",
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "みんなと雑談に興じていると、馬が近づいてくる音が聞こえた。",
@@ -780,8 +780,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "町の人たちが貨物を荷馬車を下ろしているのを見て、機を逃さずU-556に近づいた。",
@@ -985,8 +985,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "U-556が不意に教えてくれたことで、頭にとあるアイデアが浮かんだ。",

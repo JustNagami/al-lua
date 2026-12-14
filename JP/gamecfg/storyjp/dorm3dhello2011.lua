@@ -1,22 +1,22 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DHELLO2011",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO2011",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
-			actorName = 30221,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
-			say = "{dorm3d}、今日はどう過ごしたいです？読書でもお茶でも、なんでも付き合いますよ。ただ…あなたをもてなす準備で忙しくて、部屋がまだ片付いていなくて…",
 			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_hello11",
+			actorName = 30221,
+			hidePaintObj = true,
+			side = 2,
+			nameColor = "#FFFFFF",
+			say = "{dorm3d}、今日はどう過ごしたいです？読書でもお茶でも、なんでも付き合いますよ。ただ…あなたをもてなす準備で忙しくて、部屋がまだ片付いていなくて…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

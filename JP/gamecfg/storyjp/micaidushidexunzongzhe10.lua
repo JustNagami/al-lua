@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_1",
-			asideType = 4,
 			bgm = "story-nonightcity",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,11 +73,11 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
+			actorName = "ナレーション",
 			bgName = "star_level_bg_169",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
 			bgm = "story-spycity-fashion",
-			actorName = "ナレーション",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "会議室に足を踏み入れた瞬間、あなたは7つの視線を浴びました",
 			typewriter = {
@@ -85,17 +85,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -173,11 +173,11 @@ return {
 			}
 		},
 		{
-			actor = 408140,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "ゼロ課 警部補",
 			dir = 1,
+			actor = 408140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "また朝っぱらからみんなを集めて……アドバイザー、結論は出たの？",
@@ -217,11 +217,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "捜査一課 警部",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "犯人は好き勝手なことを……さあアドバイザー、いったい誰が潜伏者です？",
@@ -246,11 +246,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "警察学校教官",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "昨晩の先生の言葉……忘れないでくださいね。自分自身を一番に考えて",
@@ -275,11 +275,11 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "刑事部 本部長",
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "さて……どんな結論を出すのか？偉いインペロ本部長は興味津々だよ",
@@ -375,12 +375,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
-			bgm = "story-nonightcity",
 			actorName = "ナレーション",
+			optionFlag = 1,
+			factiontag = "ナレーション",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「潜伏者なんかいない」――あなたは自身の調査結果をそう発表した。",
 			typewriter = {
@@ -388,17 +388,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -628,9 +628,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "ナレーション",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "こうして、潜伏者という憂いは晴れ、あなたは報告のために本部に戻ることにしました",
 			typewriter = {
@@ -670,11 +670,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 1,
+			blackBg = true,
 			bgm = "story-darkplan",
 			sequence = {
 				{
@@ -696,8 +696,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 1,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -714,12 +714,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "監督",
 			dir = 1,
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "カットぉー！にゃ！",
 			typewriter = {
@@ -727,17 +727,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -758,12 +758,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
-			bgm = "story-nonightcity",
 			actorName = "ナレーション",
+			optionFlag = 2,
+			factiontag = "ナレーション",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "全員が潜伏者だ。あなたは自身の調査結果をそう告げた。",
 			typewriter = {
@@ -771,17 +771,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1131,11 +1131,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 2,
+			blackBg = true,
 			bgm = "story-battle-16bit-sfc",
 			sequence = {
 				{
@@ -1165,8 +1165,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 2,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1183,12 +1183,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "監督",
 			dir = 1,
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "カットぉー！にゃ！",
 			typewriter = {
@@ -1196,17 +1196,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1227,12 +1227,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
-			bgm = "story-nonightcity",
 			actorName = "ナレーション",
+			optionFlag = 3,
+			factiontag = "ナレーション",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「潜伏者は…自分だ！」――あなたは自らの調査結果として、そう宣言した。",
 			typewriter = {
@@ -1240,17 +1240,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1262,9 +1262,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "ナレーション",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "その瞬間、部屋にいた全員が凍りついたように沈黙した。",
 			typewriter = {
@@ -1523,9 +1523,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "ナレーション",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "こうして、あなたはある意味前代未聞の方法で捜査を終え、本部へ戻るべく、車に乗り込んだ――",
 			typewriter = {
@@ -1565,11 +1565,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 3,
+			blackBg = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -1603,8 +1603,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 3,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1621,12 +1621,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "監督",
 			dir = 1,
 			optionFlag = 3,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "カットぉー！にゃ！",
 			typewriter = {
@@ -1634,17 +1634,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1665,12 +1665,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 4,
-			bgm = "story-nonightcity",
 			actorName = "ナレーション",
+			optionFlag = 4,
+			factiontag = "ナレーション",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「潜伏者は…総監だ！」――あなたは自らの調査結果として、そう宣言した。",
 			typewriter = {
@@ -1678,17 +1678,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1822,9 +1822,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 4,
 			actorName = "ナレーション",
+			optionFlag = 4,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "総監は青葉です",
 			typewriter = {
@@ -1940,11 +1940,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 4,
+			blackBg = true,
 			bgm = "story-dazy-style",
 			sequence = {
 				{
@@ -1982,8 +1982,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 4,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -2000,12 +2000,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "監督",
 			dir = 1,
 			optionFlag = 4,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "カットぉー！にゃ！",
 			typewriter = {
@@ -2013,17 +2013,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2044,12 +2044,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
-			bgm = "login-2022401us",
 			actorName = "ナレーション",
+			optionFlag = 5,
+			factiontag = "ナレーション",
+			bgm = "login-2022401us",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「潜伏者は…監督だ！」――あなたは自らの調査結果として、そう宣言した。",
 			typewriter = {
@@ -2057,17 +2057,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2079,9 +2079,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
 			actorName = "ナレーション",
+			optionFlag = 5,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -2094,9 +2094,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "ナレーション",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
 			actorName = "ナレーション",
+			optionFlag = 5,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "監督が潜伏者？本気でそう言ってるのですか？",
 			typewriter = {
@@ -2186,8 +2186,8 @@ return {
 			factiontag = "監督",
 			dir = 1,
 			optionFlag = 5,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "にゃ～！",
 			typewriter = {
@@ -2208,8 +2208,8 @@ return {
 			dir = 1,
 			optionFlag = 5,
 			portrait = 312013,
-			actorName = "明石",
 			nameColor = "#A9F548FF",
+			actorName = "明石",
 			hidePaintObj = true,
 			say = "NGにゃ！NGだにゃああ！！",
 			typewriter = {
@@ -2260,8 +2260,8 @@ return {
 			dir = 1,
 			optionFlag = 5,
 			portrait = 312013,
-			actorName = "明石",
 			nameColor = "#A9F548FF",
+			actorName = "明石",
 			hidePaintObj = true,
 			say = "……にゃ？指揮官、それどういう意味にゃ？",
 			typewriter = {
@@ -2271,10 +2271,10 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_158",
 			factiontag = "宇宙人かもしれない",
 			dir = 1,
 			optionFlag = 5,
+			bgName = "star_level_bg_158",
 			bgm = "qe-ova-12",
 			actor = 301113,
 			nameColor = "#A9F548FF",
@@ -2285,17 +2285,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2581,28 +2581,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_526",
+			bgm = "story-richang-9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そして――映画の撮影がすべて終了した。",
-			bgm = "story-richang-9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2619,10 +2619,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、オールアップにゃ！みんなお疲れ様だにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -2646,10 +2646,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "撮影中ずっと緊張してました……やっぱりもっと予備プランを準備しないと……",
 			typewriter = {
 				speed = 0.05,
@@ -2683,12 +2683,12 @@ return {
 			}
 		},
 		{
-			actor = 102161,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん？なに？",
 			typewriter = {
 				speed = 0.05,
@@ -2705,9 +2705,9 @@ return {
 			portrait = 102161,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええええええええええ————っ！？！？",
 			typewriter = {
 				speed = 0.05,
@@ -2726,8 +2726,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			bgm = "story-spycity-fashion",
 			effects = {
 				{
@@ -2746,17 +2746,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

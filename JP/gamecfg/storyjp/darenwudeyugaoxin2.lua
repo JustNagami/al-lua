@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_148",
+			bgm = "story-richang-3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "天津風に連れられ、手紙に書かれていた海沿いの倉庫へとたどり着いた。",
-			bgm = "story-richang-3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "本来寂れていたはずの入口には、今や風鈴がいくつも吊るされ、海風に揺られてちりんちりんと鳴っていた。",
@@ -62,10 +62,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見たところ……「センスのいい偉いやつ」は中にもいろいろ仕掛けを施してるみたいね",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この先しっかりついてくること。はぐれるんじゃないよ",
 			typewriter = {
 				speed = 0.05,
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "天津風は大きく息を吸うと、重い鉄の扉をゆっくりと開けた。",
@@ -100,28 +100,28 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_148",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こほん！天津風と指揮官は決意を固めて旧倉庫の扉を開けた！心地よい風鈴の音の中、待ちわびていた第一の門番が華々しく登場した！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -142,10 +142,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふっ、ふふん！ようやく来ましたな！仲間を見捨てるつもりかと思いましたぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "「誘拐」されたはずの島風は、前方の高い場所に立ち、懸命にしかめっ面を作って、少しでも威厳があるように頑張っていた。",
@@ -167,10 +167,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたは……「センスのいい偉いやつ」の部下にして、第一の門番ね！",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「センスのいい偉いやつ」の第一の門番め！島風をどこへ連れて行ったの！",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それがしはただ、お二方とゲームがしたいだけでありまして……",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さて！ここには彫像と、それがしの背後の扉、この組み合わせが全部で三組あります！……あとは――",
 			typewriter = {
 				speed = 0.05,
@@ -249,12 +249,12 @@ return {
 			expression = 10,
 			side = 0,
 			bgName = "star_level_bg_148",
-			actor = 301190,
-			dir = 1,
-			actorName = "天津風&第一の門番",
-			hideRecordIco = true,
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actor = 301190,
+			actorName = "天津風&第一の門番",
 			hidePaintObj = true,
 			say = "えっ？！  ……はい？",
 			typewriter = {
@@ -265,8 +265,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 301292,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -291,10 +291,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ……その通りです",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さっすが指揮官殿ですな！その通りです！",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だってそれはあたしが徹夜で考えた……じゃなくて！",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そんなことしたら「センスのいい偉いやつ」が機嫌を損ねて、島風の身が危なくなっちゃう！",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "そう言いながら、天津風は第一の門番に目配せをした。",
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "声には出さなかったが、その口の動きから「予備問題」と言っている？ようだった。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "天津風もまた声を出さず、「高いから壊しちゃダメ」と返したようだ。",
@@ -484,10 +484,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "コホン……では問題です！",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「秋来ぬと目にはさやかに見えねども風の音にぞ――」、続きの部分は何でしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -564,10 +564,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ずばり――「天津風様のどんなところが可愛いでしょう？」",
 			typewriter = {
 				speed = 0.05,
@@ -591,10 +591,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ～指揮官、早く答えて！",
 			typewriter = {
 				speed = 0.05,
@@ -615,10 +615,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――問題1を選ぶ",
 			typewriter = {
 				speed = 0.05,
@@ -629,10 +629,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――秋来ぬと目にはさやかに見えねども、風の音にぞおどろかれぬる",
 			typewriter = {
 				speed = 0.05,
@@ -643,13 +643,13 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_148",
-			actor = 301190,
+			hideOther = true,
 			dir = 1,
 			optionFlag = 1,
-			actorName = "天津風&第一の門番",
-			hideRecordIco = true,
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actor = 301190,
+			actorName = "天津風&第一の門番",
 			hidePaintObj = true,
 			say = "えぇ…… おお……",
 			typewriter = {
@@ -660,8 +660,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 301292,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -688,10 +688,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――問題2を選ぶ",
 			typewriter = {
 				speed = 0.05,
@@ -702,10 +702,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――天津風の可愛いところで真っ先に思い浮かぶのは、押しが強く活力あふれる性格だな。それから……",
 			typewriter = {
 				speed = 0.05,
@@ -713,28 +713,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			optionFlag = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "5分後――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -745,13 +745,13 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_148",
-			actor = 301190,
+			hideOther = true,
 			dir = 1,
 			optionFlag = 2,
-			actorName = "天津風&第一の門番",
-			hideRecordIco = true,
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actor = 301190,
+			actorName = "天津風&第一の門番",
 			hidePaintObj = true,
 			say = "し、指揮官…… わぉ……",
 			typewriter = {
@@ -762,8 +762,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 301292,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -787,8 +787,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "重々しい大扉がゆっくりと開き、さらに奥へと続く一本の道が姿を現した。",
@@ -801,10 +801,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301292,
 			actorName = "第一の門番",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お二方、第一の関門突破です！",
 			typewriter = {
 				speed = 0.05,

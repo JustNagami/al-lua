@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "theme-richard-white",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "結果として、本当にそんな味のアイスが売っていた。",
-			bgm = "theme-richard-white",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "そんなアイスを美味しそうに頬張ってるリシャールも異変かもしれない。",
@@ -56,10 +56,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ～生き返ったよ＾～",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先生も一つ注文したら？",
 			typewriter = {
 				speed = 0.05,
@@ -110,8 +110,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -155,28 +155,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_313",
+			bgm = "story-whiterichard-chasing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "プレジデンシャルスイートのリシャールの部屋に入ると、荒れ果てた光景がそこに広がっていた。",
-			bgm = "story-whiterichard-chasing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -191,10 +191,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "昨日はちゃんと見てなかったけど……ここまで荒らされてたなんて！",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ……ぼくの服とマンガ……",
 			typewriter = {
 				speed = 0.05,
@@ -216,8 +216,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "現場は嵐が去った後のような惨状が広がっていた。机や戸棚まであらゆる箇所がぐちゃぐちゃになっていた。",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "3つの巨大なスーツケースが重なり合って、奇妙なオブジェを作り上げている。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "思い出せない。",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "おかしい。荷物が多ければキャリーケースも増えて当然なのに、なんで今変なことが思い浮かんだんだろう。",
@@ -348,27 +348,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_313",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_313",
 			say = "散乱した部屋の中心に開いた金庫が横たわっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -379,10 +379,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "新曲のマスターテープの暗号化ディスクもここに入れてたんだよね",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "金庫に入れても盗まれちゃうなんて……うぅ……",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、先生、これを見て！",
 			typewriter = {
 				speed = 0.05,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "リシャールは破壊された金庫の扉の下で、何かを見つけたようだった。",
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "「願いは頂戴した」――名刺サイズのカードの上に、新聞から切り抜いた文字を組み合わせた一文があった。",
@@ -474,10 +474,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これって泥棒が残したものだよね？",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どう、名探偵先生、泥棒が誰だか分かりそう！？",
 			typewriter = {
 				speed = 0.05,
@@ -538,8 +538,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "名探偵なら、カードの材質・切り貼りされた新聞の紙質・インクの跡などから泥棒の身元や生活背景を読み取れるのかもしれないが…",
@@ -549,8 +549,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "自分は現代に生きてる一般人だ。まずは現代的な方法を使おう。",
@@ -573,28 +573,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "story-thinking-philosophy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ホテルの警備センターでは一人もとい一つの小さな炎が当直していた。",
-			bgm = "story-thinking-philosophy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "黄色い小さな「炎」が、ぶるぶると震えている。",
@@ -613,8 +613,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "emotion_quzhu",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -636,11 +636,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "か……監視カメラの映像？故障してるから何も記録されてないよ！",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "か……監視カメラの映像？故障してるから何も記録されてないよ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -663,11 +663,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "怖かったから……！昨日ホテルに来たあの泥棒、すっごく怖くて！",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "怖かったから……！昨日ホテルに来たあの泥棒、すっごく怖くて！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -677,11 +677,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "証拠なんて残したら……口封じされちゃう！",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "証拠なんて残したら……口封じされちゃう！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -704,10 +704,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん、映像を消したってことはすでに目を通してるってことだよね？じゃあ泥棒の顔も見てるよね？",
 			typewriter = {
 				speed = 0.05,
@@ -718,10 +718,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "考えてみて。凶悪な泥棒が映像を消したくらいで見逃してくれると思う？",
 			typewriter = {
 				speed = 0.05,
@@ -732,10 +732,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "というわけで、ここは大人しく――",
 			typewriter = {
 				speed = 0.05,
@@ -746,19 +746,19 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目撃者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "ひぃい――も、もうダメだぁ！おしまいだ――",
 			hideRecordIco = true,
+			actorName = "目撃者YELLOW",
+			hidePaintObj = true,
+			say = "ひぃい――も、もうダメだぁ！おしまいだ――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "黄色い小さな炎は気絶した。",
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "炎が「気絶する」という表現は少し変だが、でも確かに色を失い、床の上にぐったりと崩れ落ちているように見える。",
@@ -782,10 +782,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ごめん、先生……ついからかいたくなっちゃって……",
 			typewriter = {
 				speed = 0.05,
@@ -796,10 +796,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ちょっとやりすぎちゃったみたい",
 			typewriter = {
 				speed = 0.05,
@@ -810,10 +810,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "テヘッ☆",
 			typewriter = {
 				speed = 0.05,
@@ -821,8 +821,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "リシャールは気まずそうに笑った",

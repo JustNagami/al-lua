@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"アルザス、オーバーヒート！\n\n<size=45>七 最終…手段？</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "ブレンヌスに見事に誤解されたドタバタ展開はあったものの、それからアルザスとさらに色々な特訓を行った。",
+			side = 2,
 			bgm = "story-richang-10",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "ブレンヌスに見事に誤解されたドタバタ展開はあったものの、それからアルザスとさらに色々な特訓を行った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,24 +44,24 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "空が暗くなりかけた頃、アルザスから「感情モジュールの耐性向上を実証したい」と提案された。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "その提案に協力し、簡単な「テスト」を終えた後――",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,8 +88,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "（確かに今までのことを考えると5秒の延長はなかなかな成果だ。…とはいえ、このペースだとさすがに効率が悪すぎるな……）",
 			fontsize = 39,
+			say = "（確かに今までのことを考えると5秒の延長はなかなかな成果だ。…とはいえ、このペースだとさすがに効率が悪すぎるな……）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -131,8 +131,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "――そんなことない。アルザスはよくやった",
 			fontsize = 39,
+			say = "――そんなことない。アルザスはよくやった",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,8 +144,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "――そもそも制御が暴走してしまう原因はこっちにあるから、こっちこそ謝るべきなんだよ",
 			fontsize = 39,
+			say = "――そもそも制御が暴走してしまう原因はこっちにあるから、こっちこそ謝るべきなんだよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -182,24 +182,24 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "さっきと同じく真っ赤になったアルザスだったが、感情モジュールの暴走はなかった。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "軽く唇を噛み、ぐっとこぶしを握り締め、己の決意を固めているかのように――",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -271,8 +271,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "――アルザス…ひょっとして制御できてるんじゃ…？",
 			fontsize = 39,
+			say = "――アルザス…ひょっとして制御できてるんじゃ…？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -314,8 +314,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "――教えてくれ。どんなことでも協力するよ",
 			fontsize = 39,
+			say = "――教えてくれ。どんなことでも協力するよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -367,12 +367,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "アルザスはガントレットを外し、そのまま乱暴に机の上に放り出した―",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -409,12 +409,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "少女の頬は赤く、火照った体からも燃え上がっているかのような「温度」が感じられる。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -436,12 +436,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "ドアに鍵をかけ、そしてこちらに振り返った彼女の顔には、もはや迷いも狼狽も存在しない。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

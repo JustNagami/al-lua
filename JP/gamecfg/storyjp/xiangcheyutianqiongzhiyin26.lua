@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
-			say = "外から押し寄せる巨大な衝撃と共に、一つの艦隊が「エリザベス」の前に現れた。",
 			bgm = "battle-boss-ucnf",
+			say = "外から押し寄せる巨大な衝撃と共に、一つの艦隊が「エリザベス」の前に現れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "「エリザベス」はそう感想を抱いた。",
 			typewriter = {
@@ -99,8 +99,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 101100,
 			dir = 1,
+			actor = 101100,
 			nameColor = "#A9F548FF",
 			say = "え！！！？私たちの艦隊が、いきなり現れた！？",
 			typewriter = {
@@ -109,8 +109,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -184,8 +184,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "あんたは一体何を知って……って、違うわ…！",
 			typewriter = {
@@ -240,8 +240,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "なんと……！？",
 			typewriter = {
@@ -280,11 +280,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
-			say = "青の奔流が消えると、空の一角に小さな庭園が姿を表した。",
 			bgm = "beverly_short_inst",
+			side = 2,
+			say = "青の奔流が消えると、空の一角に小さな庭園が姿を表した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,8 +398,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "「エセックス」が…意識を失ったの？ついさっきまで元気そうだったのに……",
 			typewriter = {
@@ -441,8 +441,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "また！？",
 			typewriter = {
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
-			say = "眩い光が消えると、三つの円環に包まれた城塞庭園が空に出現した。",
 			bgm = "theme-camelot-up",
+			side = 2,
+			say = "眩い光が消えると、三つの円環に包まれた城塞庭園が空に出現した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -515,8 +515,8 @@ return {
 			expression = 12,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 101100,
 			dir = 1,
+			actor = 101100,
 			nameColor = "#A9F548FF",
 			say = "うっ……もう何がなんだか全然わからないよ！",
 			typewriter = {
@@ -525,8 +525,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -535,27 +535,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
-			say = "キャメロット・中庭",
 			bgm = "theme-camelot",
+			say = "キャメロット・中庭",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "「アヴァロンの扉」に到着した時、エリザベスはすでに出発の準備を整えていた。",
 			typewriter = {
@@ -573,8 +573,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "「レナウン」、「レパルス」、「グロリアス」、「シェフィールド」。",
 			typewriter = {
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "さらに北方連合と鉄血から「キーロフ」と「グナイゼナウ」も駆けつけていた。",
 			typewriter = {
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "予想外だったのは、ビスマルクも来ていたことだ。",
 			typewriter = {
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "曰く、「ゲリュオン」もMETAであるため、加勢するのは当然だとのことだった。",
 			typewriter = {
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "この展開に何も言えることはなかった。",
 			typewriter = {
@@ -623,8 +623,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "編成の確認を終えると、エリザベスはすぐにキャメロットを起動し、全員を「エリザベス」のいる、実験場θと思わしき世界に連れて行ってくれた。",
 			typewriter = {
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "出発する前、いくつかの異なる状況への対応策を立てたものの……",
 			typewriter = {
@@ -643,8 +643,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "目の前の状況の複雑さは、想像を完全に超えていた……",
 			typewriter = {
@@ -656,26 +656,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_596",
+			bgm = "story-commander-up",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "――「エリザベス」、「エンタープライズ」……「メンフィス」たち……それに、理事会艦隊が二つも？",
-			bgm = "story-commander-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

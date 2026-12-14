@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "時間通りにバーにやってきて、中に入ると、すでにピッツバーグはテーブルの上に腰をかけて待っていた。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,11 +36,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "home",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "home",
 			say = "ふふふ。遅いじゃない。「賞金稼ぎ」",
 			typewriter = {
 				speed = 0.05,
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "シナリオ通りにセリフを言いながら、ピッツバーグに近づいた。",
@@ -95,11 +95,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そう？じゃあ……",
@@ -112,11 +112,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "main1",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main1",
 			say = "待っている間、なにか暇つぶし、してみない？",
 			typewriter = {
 				speed = 0.05,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "こっちの袖を掴んで、ピッツバーグは体を傾けてきた。",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "首筋に彼女の息が当たり、周りの空気も熱くなっているように感じた。",
@@ -161,11 +161,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ねえ「賞金稼ぎ」、どうして何も言わないの？どうすればいいかわからなくなっちゃった？",
 			typewriter = {
 				speed = 0.05,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "小道具の銃――その銃口が襟から胸板まで撫で下ろした。",
@@ -199,11 +199,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "touch",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch",
 			say = "じゃあ教えてあげるわ。ひ・ま・つ・ぶ・し♡",
 			typewriter = {
 				speed = 0.05,
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "火照った顔に、情熱が燃え上がっている瞳。",
@@ -237,11 +237,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ふふふ♡ドクンドクンと響いているじゃない",
 			typewriter = {
 				speed = 0.05,
@@ -252,11 +252,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "窓が開いてて、仲間が通りかかりそうだから……かえって興奮しちゃった？",
 			typewriter = {
 				speed = 0.05,
@@ -279,11 +279,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ええ、聞いているわ。どんなことをしてくる気？なんでも応えてあげるわ♡",
 			typewriter = {
 				speed = 0.05,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "銃口が危ない所に当たらないように、拳銃の銃身をぐっと握りしめた。",
@@ -315,11 +315,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "もう指揮官ちゃん、これはリハーサルよ？さあ指揮官ちゃん、早く役に入って～",
 			typewriter = {
 				speed = 0.05,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "少し不満そうにピッツバーグは鼻を鳴らした。",
@@ -353,11 +353,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "酔ってないもん～",
 			typewriter = {
 				speed = 0.05,
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "ピッツバーグと銃の争奪戦をしていると、足元にある樽が倒れてしまった。",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "そして樽の中からオレンジ色の液体が外に流れ出した。",
@@ -402,11 +402,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "そうよ～。暑いから、撮影の合間にちょっと飲んじゃって……",
 			typewriter = {
 				speed = 0.05,
@@ -417,11 +417,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "main3",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main3",
 			say = "まだリハーサルだしぃ…指揮官ものどが渇いたら飲んだら～？",
 			typewriter = {
 				speed = 0.05,
@@ -432,11 +432,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "…あら……全部私が飲んじゃったかしら…？",
 			typewriter = {
 				speed = 0.05,
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "樽の様子を確かめようとしたピッツバーグだが、次の瞬間こちらに倒れ込んできた。",
@@ -458,11 +458,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "甘くてすっきりなオレンジジュース……飲めなくて残念ね～",
 			typewriter = {
 				speed = 0.05,
@@ -473,11 +473,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "唇にはほんの少しだけ残ってるかもしれないけど……ねえ、確かめてみる？",
 			typewriter = {
 				speed = 0.05,
@@ -488,11 +488,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "あらぁ～賞金稼ぎ……じゃなくて指揮官ちゃん？体が熱いわよ…？",
 			typewriter = {
 				speed = 0.05,
@@ -527,11 +527,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "どこかしら？それならこの上の階にも部屋があるわ。でも……",
 			typewriter = {
 				speed = 0.05,
@@ -542,11 +542,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "部屋に戻って寝るだけなら…つまらないからパスよ？",
 			typewriter = {
 				speed = 0.05,
@@ -557,11 +557,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ただ………",
 			typewriter = {
 				speed = 0.05,
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "上目遣いの彼女の緋色の瞳には、酔い以外の「何か」が輝いていた。",
@@ -583,11 +583,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_160",
-			live2d = "touch2",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 103281,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch2",
 			say = "一緒に楽しいことをシてくれたら…話は別よ♡",
 			typewriter = {
 				speed = 0.05,

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_581",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "bgm-cccp",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "少しして、救援に来た「ガングート」とオゾルノイが到着した。",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "自分が操っている「フスプィーシカ」と「カミエータ」の型式が実験場の同志より格段に優れているため、「キーロフ」は二人にそのまま実情を話した。",
 			typewriter = {
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "「自分は別の実験場から来た者であり、救難ビーコンの信号を受信して支援に駆けつけた」こと――",
 			typewriter = {
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "オゾルノイたちは救難ビーコンに何の心当たりもないらしく、ひとまずここを離れてから調べるよう提案してきた。",
 			typewriter = {
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_581",
 			say = "こうして、颯爽と登場した二人は、「キーロフ」を連れて即座にその場を離れた。",
 			typewriter = {
@@ -114,27 +114,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_544",
-			say = "黒靄の包囲を突破すると、氷雪に閉ざされた白い世界が「キーロフ」の前に広がった。",
 			bgm = "theme-antarctica",
+			nameColor = "#A9F548FF",
+			say = "黒靄の包囲を突破すると、氷雪に閉ざされた白い世界が「キーロフ」の前に広がった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_544",
 			say = "戦火の跡こそあれど、見慣れた輪郭がはっきりと視認できた。",
 			typewriter = {

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-starsea-core",
 			sequence = {
@@ -22,8 +22,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,18 +31,18 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "連絡通路に入ると、事前に連絡を受けていたサラトガやメンフィスたちがすぐに迎えに来てくれた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "もし皆が「美しい世界」の存在を覚えているなら――",
@@ -96,10 +96,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これをもとにして、理論上実現可能な……お姉ちゃんに使えて、多分お姉ちゃんを目覚めさせられる、レキシントン級の「Ⅱ」型の艤装技術を手に入れたの",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "とにかく、資料は全て転送したよ。もし指揮官が引き継ぐなら、サラトガちゃんがすぐ権限を調整するから――",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指揮官は、今の案を直接お姉ちゃんに適用させるの？",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			portrait = 102160,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			actorName = "メンフィス",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "メンフィス",
+			hidePaintObj = true,
 			say = "うん！指揮官、こっちよ",
 			typewriter = {
 				speed = 0.05,
@@ -279,28 +279,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
+			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「星の海」基地-メドベイ「ドルフィン座」-U1Mエリア",
-			bgm = "story-memory-grief",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "レキシントンのいる特別治療室に入ると、すぐさま冷たい空気が押し寄せてきた。",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "部屋の中心には、彼女が眠っている医療カプセルが鎮座している。",
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "無数の医療機器がそれぞれの役割を果たし、医療カプセルの稼働を維持していて――",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "そして部屋の寒い温度もまた、医療機器の稼働を維持している。",
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "すべてが記憶の中のままなのに、なぜかその思い出とはまったく違う感じがした。",
@@ -363,20 +363,20 @@ return {
 			}
 		},
 		{
-			actor = 107020,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ただいま、{playername}……私の指揮官",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -393,17 +393,17 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					1,
 					0
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "首を振り、「美しい世界」のことを必死に振り払った。",
@@ -457,10 +457,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			portrait = 9705040,
-			dir = 1,
-			nameColor = "#FFC960",
 			actorName = "クイーン・エリザベス(META)",
+			dir = 1,
+			portrait = 9705040,
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（こちらは準備完了よ。安心してテストを始めなさい）",
 			typewriter = {
@@ -485,10 +485,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			portrait = 9705040,
-			dir = 1,
-			nameColor = "#FFC960",
 			actorName = "クイーン・エリザベス(META)",
+			dir = 1,
+			portrait = 9705040,
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（任せて）",
 			typewriter = {
@@ -526,10 +526,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "オーダーを受領しました",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "確認：指揮官、次の「Ⅱ」型艤装のデータオーバーライトシミュレーションに参加しますか？",
 			typewriter = {
 				speed = 0.05,
@@ -564,28 +564,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_1",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「星の海」基地-「ギャラクシーコア」-Xエリア",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "「星の海」の主機であるTBにとって、施設での各種調整はお手の物だ。",
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "自分がギャラクシーコアに到着すると、テストに必要な準備は全て完了していた。",
@@ -618,10 +618,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ギャラクシーコア起動中、カウントダウン：3――",
 			typewriter = {
 				speed = 0.05,
@@ -629,8 +629,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "医療カプセルを見下ろし、レキシントンの顔を視界に収めた。",
@@ -643,10 +643,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "2――",
 			typewriter = {
 				speed = 0.05,
@@ -693,28 +693,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一瞬の閃光が走った後、世界は突然静寂に包まれた。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -763,28 +763,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -831,8 +831,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "空間が急激に歪み、雑音まみれになっていたTBの声も聞こえなくなった。それと同時に、医療カプセルの数値も異常を示し始めた。",
@@ -842,8 +842,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "タワーが口にしていた「次のエピソード」が始まろうとしている――そんな予感がますます強まっていった。",
@@ -855,12 +855,12 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_starsea_core_4",
-			soundeffect = "event:/battle/boom2",
 			dir = 1,
+			bgName = "bg_starsea_core_4",
 			bgm = "theme-shallowoftheworld",
 			actor = 9705040,
 			nameColor = "#FFC960",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "落ち着いて、私がいるわ",
 			typewriter = {
@@ -868,17 +868,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -925,8 +925,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "視界が激しく歪み、「エリザベス」が空間に現れた。",
@@ -939,10 +939,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_starsea_core_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "面白い…… ここは「ギャラクシーコア」なんかじゃないわ。あんたたちは転送されたのよ",
 			typewriter = {
 				speed = 0.05,
@@ -953,10 +953,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_starsea_core_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "この空間の歪みは、特異点を通過した時に生まれた圧力……心配しないで。私が通路を安定させるから、あんたは医療カプセルを見ていなさい",
 			typewriter = {
 				speed = 0.05,
@@ -977,8 +977,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "戸惑いながら視線を医療カプセルに戻すと、カプセルの中にいる彼女もまた、こちらを見つめていた。",
@@ -1001,28 +1001,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1155,8 +1155,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1185,28 +1185,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1253,8 +1253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "急ぎながら次々と安全認証に対応すると、無数の光点が空間の歪みと共に虚空に現れ、医療カプセルの周囲に集まってきた。",
@@ -1264,8 +1264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "眩しい光の輝きが溢れかえったその時、医療カプセルが開き――",
@@ -1275,8 +1275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "やがて光が一つの繭を形成すると――",
@@ -1285,8 +1285,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -1294,8 +1294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "医療カプセルを、「星の海」のコアを、そして世界全体を包み込んだ。",
@@ -1311,8 +1311,8 @@ return {
 			asideType = 4,
 			spacing = 30,
 			flashin = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					1,
 					0

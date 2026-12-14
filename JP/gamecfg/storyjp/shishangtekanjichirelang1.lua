@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
-			say = "サーキットのボルテージが高まっており、エンジンの轟音と風を切り裂く音が響いていた。",
 			bgm = "story-richang-4",
+			say = "サーキットのボルテージが高まっており、エンジンの轟音と風を切り裂く音が響いていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "レーサーである自分がマシンのもとへ向かったところ、ニュージャージーの陽気な笑い声に引き止められた。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "レーサーである自分がマシンのもとへ向かったところ、ニュージャージーの陽気な笑い声に引き止められた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -62,14 +62,14 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ニュージャージーはマシンの開いたトランクの縁にゆったりと腰かけ、長い脚をだらりと揺らしていた。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "ニュージャージーはマシンの開いたトランクの縁にゆったりと腰かけ、長い脚をだらりと揺らしていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -79,10 +79,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_186",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105174,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ニュージャージー？どうしてピットエリアに？",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = "expedition",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "ふふっ、もちろんハニーを応援するために決まってるじゃない♪",
 			typewriter = {
 				speed = 0.05,
@@ -108,10 +108,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ハニーのレースまでまだ時間はあるし、こっちに来てよ～",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_186",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105174,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――いつも一番いい場所を見つけてるね",
 			typewriter = {
@@ -150,10 +150,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "もちろ～ん。今のサーキットの熱気は、日差しよりずっと熱いよ！",
 			typewriter = {
 				speed = 0.05,
@@ -161,12 +161,12 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
+			actor = 105174,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "どう？ハニー？もしかしてちょっと緊張してる？",
 			typewriter = {
 				speed = 0.05,
@@ -187,11 +187,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_186",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 105174,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――全然緊張してないよ。ニュージャージーが応援してくれてるし、負けるはずがない",
 			typewriter = {
@@ -233,11 +233,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_186",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 105174,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ま、多少はね。やっぱり緊張感はあるよ",
 			typewriter = {
@@ -279,10 +279,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "というわけで…ハニーだけのチアリーダーが必勝祈願してあげる！",
 			typewriter = {
 				speed = 0.05,
@@ -290,14 +290,14 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "返事を待たずに、彼女はつま先立ちして、両手でこちらの頬を包み込んだ。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "返事を待たずに、彼女はつま先立ちして、両手でこちらの頬を包み込んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -307,10 +307,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "目を閉じて、ハニー。ブラックドラゴンの特別な祝福を贈るわ！",
 			typewriter = {
 				speed = 0.05,
@@ -318,14 +318,14 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "――目を閉じると、甘い香りを帯びた柔らかな唇が口元に触れた。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "――目を閉じると、甘い香りを帯びた柔らかな唇が口元に触れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -334,28 +334,28 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_186",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ふふ～、甘くて幸せな超スピードの祝福よ♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -363,14 +363,14 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "幾秒か続いた後、ニュージャージーは離れて、得意げにしていた。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "幾秒か続いた後、ニュージャージーは離れて、得意げにしていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -380,10 +380,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "どう？パワーが満タンになったでしょ？これにはあたしの――あっ――！",
 			typewriter = {
 				speed = 0.05,
@@ -391,28 +391,28 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "後ずさりした時、ニュージャージーの靴のヒールが地面の溝に引っかかってしまった。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "後ずさりした時、ニュージャージーの靴のヒールが地面の溝に引っかかってしまった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = "touch2",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "彼女の腰を抱き寄せたが、トランクに倒れ込んでしまった。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = "touch2",
+			say = "彼女の腰を抱き寄せたが、トランクに倒れ込んでしまった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,10 +422,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ハニーったら……",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "……これは不意打ちよ〜？",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_186",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105174,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――さっきニュージャージーも不意打ちしてきたのに？",
 			typewriter = {
@@ -465,10 +465,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "あれは出発前の祝福！祈りみたいなものだよ〜",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_186",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105174,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――雰囲気？",
 			typewriter = {
@@ -504,14 +504,14 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "こっちの言葉を聞いたニュージャージーは目を閉じ、こちらの唇に顔を寄せてきてそっと囁いた。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "こっちの言葉を聞いたニュージャージーは目を閉じ、こちらの唇に顔を寄せてきてそっと囁いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -521,10 +521,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = "touch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = "touch",
 			say = "そう。こういう雰囲気よ",
 			typewriter = {
 				speed = 0.05,
@@ -535,10 +535,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "さあハニー……勝利を約束するキスをちょーだい",
 			typewriter = {
 				speed = 0.05,
@@ -546,14 +546,14 @@ return {
 			}
 		},
 		{
-			actor = 105174,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "互いの息が絡み合う中、アナウンスが流れた。ニュージャージーは自分の肩を軽くつまみ、頬には恥じらいの色が残っていた。",
 			hideRecordIco = true,
+			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "互いの息が絡み合う中、アナウンスが流れた。ニュージャージーは自分の肩を軽くつまみ、頬には恥じらいの色が残っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -563,10 +563,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105174,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "頑張って～！あたしのチャンピオン！あたしのハニー！",
 			typewriter = {
 				speed = 0.05,

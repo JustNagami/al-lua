@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_164",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "プールを訪れると、休憩中のフリードリヒ・デア・グローセと会った。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,11 +36,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "login",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "login",
 			say = "この時間にボウヤと会えたのは「縁」かしら？",
 			typewriter = {
 				speed = 0.05,
@@ -51,11 +51,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "それともボウヤは、最初から私に会いに来たの？",
 			typewriter = {
 				speed = 0.05,
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "エアベッドに体を預けたフリードリヒは少し気怠げに水をかき回していた。",
@@ -87,12 +87,12 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ふふふ。確かに疲れてるように見えるわね。こちらに来て休みなさい",
 			typewriter = {
 				speed = 0.05,
@@ -103,12 +103,12 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "素直でよろしいわ。ボウヤ",
 			typewriter = {
 				speed = 0.05,
@@ -119,12 +119,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "touch",
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch",
 			say = "ご褒美に…こちらに来て頂戴",
 			typewriter = {
 				speed = 0.05,
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 499022,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
 			dir = 1,
+			actor = 499022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "サクランボを食べて、飲み物でも飲んで、楽にしなさい",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "グラスの中で赤い液体が揺れる。そこに映るフリードリヒの金色の瞳は潤んでいるように見えた。",
@@ -196,11 +196,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "あら、ボウヤは私を心配してくれてるのかしら…？ふふふ……",
 			typewriter = {
 				speed = 0.05,
@@ -211,11 +211,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "main1",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main1",
 			say = "大丈夫よ。酔ってなどいないわ",
 			typewriter = {
 				speed = 0.05,
@@ -226,11 +226,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "それより花火が始まったわね。さあボウヤ、そばに来て一緒に楽しもうじゃない",
 			typewriter = {
 				speed = 0.05,
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "言われるままに彼女のそばに歩いた。",
@@ -252,11 +252,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "突っ立ったままで……まだ不安かしら？",
 			typewriter = {
 				speed = 0.05,
@@ -267,11 +267,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "なら試しに飲みなさい。そこまで度数は高くないわ",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "フリードリヒの唇の跡がはっきりと見えるゴブレットを渡された。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -315,12 +315,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ボウヤの欲望をもっと簡単に満たす方法だってあるわ。ふふふ",
 			typewriter = {
 				speed = 0.05,
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -343,12 +343,12 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "恥ずかしがっているのかしら？ふふふ",
 			typewriter = {
 				speed = 0.05,
@@ -371,11 +371,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "日中は太陽がまぶしくて、そして四六時中砂嵐が吹き荒れる……おそらくはこの気候のせいで敏感になっちゃってるのかもね",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "姿勢を変えたフリードリヒ。羽織っているヴェール生地のスカーフから素肌を覗かせた。",
@@ -397,11 +397,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "そんなに見つめて…もう一つサクランボがほしくなった？",
 			typewriter = {
 				speed = 0.05,
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "答えるよりも早く、フリードリヒの手で口元にサクランボを届けられた",
@@ -435,11 +435,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "甘いでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "口を開き、赤い果実の鮮やかな甘みを受け入れた。",
@@ -473,11 +473,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ふふふ。ボウヤに言われたら、本当にひんやりしてきたわね",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "服を整えるのではなく、フリードリヒはすぐ隣に空いた場所を軽く叩いた。",
@@ -499,11 +499,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "ここで横になって。ボウヤの温かさを分けて頂戴",
 			typewriter = {
 				speed = 0.05,
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "夜空に花火が咲き、水面に燦燦とした輝きが映った。",
@@ -525,11 +525,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "さあ、ボウヤ。夏の夜が終わるまで……",
 			typewriter = {
 				speed = 0.05,
@@ -540,11 +540,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "touch2",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch2",
 			say = "私の胸の中で思いっきり甘えなさい――",
 			typewriter = {
 				speed = 0.05,

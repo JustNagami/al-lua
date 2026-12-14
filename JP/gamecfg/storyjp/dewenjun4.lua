@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"真実と虚飾のカノジョ\n\n<size=45>四 謎。錯乱するタロット</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
-			say = "母港・公園",
 			bgm = "story-richang-7",
+			say = "母港・公園",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "地図のマークを頼りに、大樹のそばにある占い屋にやってきた。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "宵闇の中、暖かな黄色い光がのれんの奥から漏れている。わざと低く抑えたような声が聞こえてきた。",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "のれんをかき分けた「占い師」が自分を中へと招き入れた。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "そう言うと、彼女は袖の中からタロットカードを取り出し、黒いベルベットのクロスの上に並べた。",
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "彼女に手を導かれ、自分の手をカードの山の上に重ねた。",
@@ -217,10 +217,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最初のカードは「過去」を示す",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "デヴォンシャーは少し俯きながら、自分の手を取り一緒に最初のカードをめくった。",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "カードの意味を説明するその口調は、解説というより感想を述べているようだ。",
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "デヴォンシャーに手の甲を触れられ、促されるまま2枚目のカードをめくった。",
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "フードの影から、こちらをじっと見つめるデヴォンシャーの視線を感じた。",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "「占い師」はクスッとした笑みを浮かべ、心無しかミステリアスさが薄まった気がした。",
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "デヴォンシャーが手を伸ばした瞬間、その手を掴んで動きを止めた。",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "それでも彼女の手を離さず、最後のカードをめくった。",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "そのカードには、星の光が輝いていた。",
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占い師",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いえ……でも、もしそうだとしたら……",
@@ -532,11 +532,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占い師",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あなたはその「誰か」と……まだまだ長い道のりを辿らなければならないことになるわ……",
@@ -574,11 +574,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占い師",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しき……お客様……何を言って……これは私の計画にない――",
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "言い間違いに気づいたのか、デヴォンシャーは珍しく慌てふためいた。",
@@ -599,11 +599,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占い師",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いや……これは占い師モードで言うべきことじゃないわね……",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "デヴォンシャーは顔を俯け、そのまま公園の宵闇の中へ消えていった。",

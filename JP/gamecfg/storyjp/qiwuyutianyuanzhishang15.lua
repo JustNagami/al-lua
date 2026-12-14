@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_3",
+			bgm = "musashi-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "伊404たちが殿を務めてくれたおかげで、一行の前進速度は一気に速まった。",
-			bgm = "musashi-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "雲仙が混乱の中で使える近道を探し続けたおかげで、やっと漆黒の潮流を突破でき、天域アマハラの中心部――アマハラ城に到達した。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "ただ、期待した安全は訪れなかった。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "アマハラ城の中には様々な法陣が輝きを放っているものの、その外周はすでに突破され、無数の建物が黒く朽ち果てていた。",
@@ -76,10 +76,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……アマハラ城の外周が突破された！？",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ありえませんわ……道中の敵はそこまで強くありませんでしたし、いくら数が多くてもここの防御は突破できないはずですわ！？",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アマハラが…凋落しています。どうしてこんなことに……",
 			typewriter = {
 				speed = 0.05,
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_amahara_3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "―――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -169,10 +169,10 @@ return {
 			portrait = 399020,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
+			actorName = "出雲",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "出雲",
+			hidePaintObj = true,
 			say = "雲仙。やっときてくれたな。こっちだ。",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……出雲。これは一体どういうことですか？",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……アマハラ城の結界まで抜けられたのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「お三方」……こんなに経ったのに、まだ問題が解決していないのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「深層」ですか？天域アマハラにそんなところは……",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻夢石……",
 			typewriter = {
 				speed = 0.05,
@@ -370,11 +370,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "ヘレナ(META)",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "ヘレナ(META)",
 			hidePaintObj = true,
 			say = "（まだよ。今回の襲撃はさすがに……謎が多いわ）",
 			typewriter = {
@@ -386,10 +386,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "bg_amahara_3",
-			nameColor = "#FFC960",
+			actorName = "ヘレナ(META)",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "ヘレナ(META)",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（でも、彼女たちの判断は間違ってない。根源はここの深層にあるわ）",
 			typewriter = {
@@ -401,11 +401,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "ヘレナ(META)",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "ヘレナ(META)",
 			hidePaintObj = true,
 			say = "（大丈夫、救援する用意はできているわ。どうしても状況が制御不能になった時は、指揮官とヘレナだけでも救出してみせるから）",
 			typewriter = {
@@ -430,11 +430,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "ヘレナ(META)",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "ヘレナ(META)",
 			hidePaintObj = true,
 			say = "（もちろんよ）",
 			typewriter = {
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "しばらくして、自分たちは出雲に案内され、まだ無事な城内に入った。",
@@ -453,17 +453,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "外では黒い波が結界を打ちつけているが、それ以上は進めなかった。",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "少し気を緩め、これから来るであろう耐久戦のために、英気を養うことにした。",
@@ -493,8 +493,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "ふと、宮殿の頂上にある日輪のような雲を見つめた。",
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "ぼんやりと、さらに広い空間が見えた気がした――",
@@ -525,17 +525,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "虚無の中、華やかな服の女性が目の前に広げられた絵巻を見つめている。",
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "絵巻の軸は彼女の手元に浮かび、そして果てしない遠方へと続いていた。",
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鳳翔(META)",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -578,8 +578,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鳳翔(META)",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "女性は一枚の絵巻を見据えると、虚無の中にある無数の視線もまた同じ絵巻に注がれた。",
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鳳翔(META)",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_amahara_cg8",
 			mode = 1,
+			bgName = "bg_amahara_cg8",
 			sequence = {
 				{
 					"",
@@ -624,17 +624,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -642,8 +642,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "手は絵巻に触れていないが、絵巻の位置は彼女の視線に合わせて動いた。",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鳳翔(META)",
+			side = 2,
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "ただ視線を動かしただけで、危機が去った。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "三色の蝶が絵巻の間を舞い、虚無が徐々に光に覆われていった――",
@@ -688,28 +688,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_4",
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "雲の上に立ち、宮殿の頂上にある日輪のような雲を見上げた。",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "金色の光の中で、アマハラ城は無傷に見えた。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "まるでさっきまでの激戦がなかったかのような光景だ。",
@@ -817,8 +817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "音が伸びて、歪み、目の前の景色もまた歪んだ。",
@@ -828,8 +828,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "世界が一瞬にして溶け、無限の虚無に包まれた。",

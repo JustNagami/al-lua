@@ -15,9 +15,9 @@ pg.base.activity_ins_redpackage = {}
 
 ;(function()
 	pg.base.activity_ins_redpackage[1000] = {
+		type = 2,
 		id = 1000,
 		desc = "新年快楽・金運招来",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -45,9 +45,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1001] = {
+		type = 2,
 		id = 1001,
 		desc = "新しい一年はいいもの食べよう！",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -81,9 +81,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1002] = {
+		type = 2,
 		id = 1002,
 		desc = "新しい一年は毎日ハッピー！",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -111,10 +111,10 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1003] = {
-		id = 1003,
-		type = 1,
-		desc = "指揮官あけおめ",
 		group_receive = "",
+		type = 1,
+		id = 1003,
+		desc = "指揮官あけおめ",
 		content = {
 			1,
 			1,
@@ -122,9 +122,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1004] = {
+		type = 2,
 		id = 1004,
 		desc = "新春のお年玉だよー！",
-		type = 2,
 		content = {
 			1,
 			1,
@@ -158,9 +158,9 @@ pg.base.activity_ins_redpackage = {}
 		}
 	}
 	pg.base.activity_ins_redpackage[1005] = {
+		type = 2,
 		id = 1005,
 		desc = "指揮官もみんなも、何もかもが上手くいきますように！",
-		type = 2,
 		content = {
 			1,
 			1,

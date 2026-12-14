@@ -15,27 +15,27 @@ pg.base.lover_badge = {}
 
 ;(function()
 	pg.base.lover_badge[1] = {
-		level = 1,
-		resource = "ABC"
+		resource = "ABC",
+		level = 1
 	}
 	pg.base.lover_badge[2] = {
-		level = 2,
-		resource = "ABC"
+		resource = "ABC",
+		level = 2
 	}
 	pg.base.lover_badge[3] = {
-		level = 3,
-		resource = "ABC"
+		resource = "ABC",
+		level = 3
 	}
 	pg.base.lover_badge[4] = {
-		level = 4,
-		resource = "ABC"
+		resource = "ABC",
+		level = 4
 	}
 	pg.base.lover_badge[5] = {
-		level = 5,
-		resource = "ABC"
+		resource = "ABC",
+		level = 5
 	}
 	pg.base.lover_badge[6] = {
-		level = 6,
-		resource = "ABC"
+		resource = "ABC",
+		level = 6
 	}
 end)()

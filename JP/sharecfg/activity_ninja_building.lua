@@ -63,8 +63,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[1] = {
 		time = 0,
 		type = 1,
-		id = 1,
 		need_level = 0,
+		id = 1,
 		default_state = 1,
 		name = {
 			"長屋<color=#d57676>(破壊)</color>",
@@ -117,8 +117,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[2] = {
 		time = 0,
 		type = 1,
-		id = 2,
 		need_level = 0,
+		id = 2,
 		default_state = 1,
 		name = {
 			"米蔵<color=#d57677>(破壊)</color>",
@@ -171,8 +171,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[3] = {
 		time = 0,
 		type = 1,
-		id = 3,
 		need_level = 0,
+		id = 3,
 		default_state = 1,
 		name = {
 			"水堀<color=#d57678>(破壊)</color>",
@@ -223,12 +223,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[4] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 4,
 		need_level = 0,
 		story = "",
+		id = 4,
+		default_state = 1,
 		name = {
 			"大手門<color=#d57679>(破壊)</color>",
 			"大手門"
@@ -267,12 +267,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[5] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 5,
 		need_level = 0,
 		story = "",
+		id = 5,
+		default_state = 1,
 		name = {
 			"二の丸門<color=#d57680>(破壊)</color>",
 			"二の丸門"
@@ -311,12 +311,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[6] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 6,
 		need_level = 0,
 		story = "",
+		id = 6,
+		default_state = 1,
 		name = {
 			"下屋敷<color=#d57681>(破壊)</color>",
 			"下屋敷"
@@ -357,8 +357,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[7] = {
 		time = 0,
 		type = 1,
-		id = 7,
 		need_level = 0,
+		id = 7,
 		default_state = 1,
 		name = {
 			"副天守<color=#d57682>(破壊)</color>",
@@ -411,8 +411,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[8] = {
 		time = 0,
 		type = 1,
-		id = 8,
 		need_level = 0,
+		id = 8,
 		default_state = 1,
 		name = {
 			"本丸橋<color=#d57683>(破壊)</color>",
@@ -465,8 +465,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[9] = {
 		time = 0,
 		type = 1,
-		id = 9,
 		need_level = 0,
+		id = 9,
 		default_state = 1,
 		name = {
 			"修行地<color=#d57684>(破壊)</color>",
@@ -517,12 +517,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[10] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 10,
 		need_level = 0,
 		story = "",
+		id = 10,
+		default_state = 1,
 		name = {
 			"庭園<color=#d57685>(破壊)</color>",
 			"庭園"
@@ -561,12 +561,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[11] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 11,
 		need_level = 0,
 		story = "",
+		id = 11,
+		default_state = 1,
 		name = {
 			"三重櫓<color=#d57686>(破壊)</color>",
 			"三重櫓"
@@ -605,12 +605,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[12] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 12,
 		need_level = 0,
 		story = "",
+		id = 12,
+		default_state = 1,
 		name = {
 			"曲輪門<color=#d57687>(破壊)</color>",
 			"曲輪門"
@@ -651,8 +651,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[13] = {
 		time = 0,
 		type = 1,
-		id = 13,
 		need_level = 0,
+		id = 13,
 		default_state = 1,
 		name = {
 			"武家屋敷<color=#d57688>(破壊)</color>",
@@ -705,8 +705,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[14] = {
 		time = 0,
 		type = 1,
-		id = 14,
 		need_level = 0,
+		id = 14,
 		default_state = 1,
 		name = {
 			"武器庫<color=#d57689>(破壊)</color>",
@@ -757,12 +757,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[15] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 15,
 		need_level = 0,
 		story = "",
+		id = 15,
+		default_state = 1,
 		name = {
 			"馬屋<color=#d57690>(破壊)</color>",
 			"馬屋"
@@ -803,8 +803,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[16] = {
 		time = 0,
 		type = 1,
-		id = 16,
 		need_level = 0,
+		id = 16,
 		default_state = 1,
 		name = {
 			"天守<color=#d57691>(破壊)</color>",
@@ -857,8 +857,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[17] = {
 		time = 0,
 		type = 1,
-		id = 17,
 		need_level = 0,
+		id = 17,
 		default_state = 1,
 		name = {
 			"御殿<color=#d57692>(破壊)</color>",
@@ -909,12 +909,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[18] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 18,
 		need_level = 0,
 		story = "",
+		id = 18,
+		default_state = 1,
 		name = {
 			"四重櫓<color=#d57693>(破壊)</color>",
 			"四重櫓"
@@ -953,12 +953,12 @@ pg.base.activity_ninja_building = {}
 		}
 	}
 	pg.base.activity_ninja_building[19] = {
-		default_state = 1,
 		time = 0,
 		type = 1,
-		id = 19,
 		need_level = 0,
 		story = "",
+		id = 19,
+		default_state = 1,
 		name = {
 			"本丸門<color=#d57694>(破壊)</color>",
 			"本丸門"
@@ -999,8 +999,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[20] = {
 		time = 0,
 		type = 1,
-		id = 20,
 		need_level = 0,
+		id = 20,
 		default_state = 1,
 		name = {
 			"茶室<color=#d57695>(破壊)</color>",
@@ -1053,8 +1053,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[101] = {
 		time = 60,
 		type = 2,
-		id = 101,
 		need_level = 0,
+		id = 101,
 		default_state = 1,
 		name = {
 			"要請可能：ウォースパイト",
@@ -1107,8 +1107,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[102] = {
 		time = 60,
 		type = 2,
-		id = 102,
 		need_level = 0,
+		id = 102,
 		default_state = 1,
 		name = {
 			"要請可能：ブレンヌス",
@@ -1161,8 +1161,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[103] = {
 		time = 60,
 		type = 2,
-		id = 103,
 		need_level = 0,
+		id = 103,
 		default_state = 1,
 		name = {
 			"要請可能：ラフィーⅡ",
@@ -1215,8 +1215,8 @@ pg.base.activity_ninja_building = {}
 	pg.base.activity_ninja_building[104] = {
 		time = 60,
 		type = 2,
-		id = 104,
 		need_level = 0,
+		id = 104,
 		default_state = 1,
 		name = {
 			"要請可能：ガスコーニュ",

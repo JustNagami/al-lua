@@ -11,9 +11,9 @@ function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0.frontRoadList = arg_1_2:GetRoadList(CrossRoadGameConst.FRONT_ROAD_NAME)
 	arg_1_0.joyData = {
 		go = false,
-		right = false,
+		stop = false,
 		left = false,
-		stop = false
+		right = false
 	}
 	arg_1_0.state = CrossRoadGameConst.PLAYER_STATE.normal
 	arg_1_0.roleList = arg_1_2:GetRoleList()

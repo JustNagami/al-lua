@@ -15,8 +15,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 150
+				number = 150,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 150
+				number = 150,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 150
+				number = 150,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -65,8 +65,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 150
+					number = 150,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -77,8 +77,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 150
+					number = 150,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -89,8 +89,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 150
+					number = 150,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -116,8 +116,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 180
+					number = 180,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -128,8 +128,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 180
+					number = 180,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -140,8 +140,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 180
+					number = 180,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -167,8 +167,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 210
+					number = 210,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -179,8 +179,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 210
+					number = 210,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -191,8 +191,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 210
+					number = 210,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -218,8 +218,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 250
+					number = 250,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -230,8 +230,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 250
+					number = 250,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -242,8 +242,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 250
+					number = 250,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -269,8 +269,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 280
+					number = 280,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -281,8 +281,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 280
+					number = 280,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -293,8 +293,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 280
+					number = 280,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -320,8 +320,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 310
+					number = 310,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -332,8 +332,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 310
+					number = 310,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -344,8 +344,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 310
+					number = 310,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -371,8 +371,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 350
+					number = 350,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -383,8 +383,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 350
+					number = 350,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -395,8 +395,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 350
+					number = 350,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -422,8 +422,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 390
+					number = 390,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -434,8 +434,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 390
+					number = 390,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -446,8 +446,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 390
+					number = 390,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -473,8 +473,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 430
+					number = 430,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -485,8 +485,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 430
+					number = 430,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -497,8 +497,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 430
+					number = 430,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -524,8 +524,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -536,8 +536,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 500
+					number = 500,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -548,8 +548,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 500
+					number = 500,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -565,14 +565,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "海与新的旅程",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 151423,
+	time = 0,
 	picture = "",
 	desc = "提高属性",
 	stack = 3,
-	id = 151423,
+	color = "red",
 	icon = 151420,
 	last_effect = ""
 }

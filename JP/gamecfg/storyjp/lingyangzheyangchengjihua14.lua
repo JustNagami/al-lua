@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room2",
+			bgm = "qe-ova-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ゲームセンターでナビィとばったり会ってからしばらく経った。",
-			bgm = "qe-ova-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "一緒に過ごす時間を作ると約束したが、当のナビィは珍しく部屋にこもってぼんやりしている。",
@@ -90,10 +90,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "え…？急にどうしたの？",
 			typewriter = {
@@ -131,10 +131,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "はあ？{tb}さあ、あたしを見下してるわけ？",
 			typewriter = {
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "ナビィは両手を腰に当て、不服な表情だ。",
@@ -157,10 +157,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "自分だって運動神経悪いくせに！それに泳ぐよりダンスゲームの方がずーっと楽しいし！",
 			typewriter = {
@@ -198,10 +198,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "ナビィ",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "なぁんだ、大口叩いて結局1週間だけ？最低でも2週間でしょう？",
 			typewriter = {
@@ -223,41 +223,41 @@ return {
 			}
 		},
 		{
-			actor = 2201,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_oceana_room2",
-			hidePaintObj = true,
-			actorName = "ナビィ",
 			side = 2,
-			say = "そんなの楽勝だけど？絶対に負かしてやるんだから♪",
+			bgName = "bg_project_oceana_room2",
 			tbActor = true,
+			actor = 2201,
+			actorName = "ナビィ",
+			hidePaintObj = true,
+			say = "そんなの楽勝だけど？絶対に負かしてやるんだから♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_133",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_133",
 			say = "こうして、ナビィをプールに連れて行った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "ナビィの泳ぎ方はフォームが驚くほど整っていて、動きも滑らかだが、結局こっちが勝利する結果になった。",
@@ -276,27 +276,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg8",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg8",
 			say = "プールから上がると、ナビィはすぐさまその場にぺたんと倒れ込んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			say = "どう見ても散々な様子だが、ナビィはどこか誇らしげに顔を上げ、まるで勝者のような笑みを浮かべた。",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			say = "見上げた彼女は、「すべてあたしの思った通り」と言わんばかりのドヤ顔を見せた。",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ナビィ",
+			side = 2,
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			say = "強気な態度は一瞬で崩れ去り、今度は可哀想な顔になったナビィ。",
@@ -399,27 +399,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_607",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_607",
 			say = "その後着替えを済ませ、結局ナビィの希望通り、ゲームセンターでたっぷりと遊ぶことになった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_526",
+			bgm = "story-richang-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港 トレーニングスペース",
-			bgm = "story-richang-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "ある晴れた日の昼下がり。母港の外れの広場にて、異郷よりの来訪者にまとわりつく明石の姿が見られた。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "それも――かなりしつこく。",
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょ、ちょっとだけでいいにゃ！ちょびっと見せてくれるだけでいいにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ホントに見るだけだにゃ！ねっとりじっくり見るだけで我慢するにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そそそ、そんな速攻意地悪言わないでほしいにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -242,10 +242,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よしっ！なら代わりに、明石のスペシャルコレクションを見せてあげるにゃ！それと交換条件でどうにゃ？",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どれもとんでもなく貴重だから、感謝しながらむせび泣くにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぬぬぬ…ではン十年前に発売されたパソコンはどうにゃ！すっごくプレミアムついてるにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぐぬぬぬぬ！ならばこれはどうにゃ！88ミリ高射砲、そっこらじゅうの映画で大人気！当然、完動品にゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "巨大な高射砲まで持ち出されてもなお、ブラック★ロックシューターは特に動揺する素振りを見せなかった。",
@@ -379,10 +379,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明石がその武器を調べる、すると明石が新たな知見を得られる、すると母港のみんなの戦力が底上げされる――",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これはものすごく意義のある、皆の役立つこと…そうは思わないかにゃ？",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "余計なことを言うにゃー！",
 			typewriter = {
 				speed = 0.05,
@@ -456,8 +456,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "よほど都合が悪かったのか、母港中に響き渡る大声で否定の言葉を叫びながら、まるで逃げ出すかのように走り去る明石であった。",
@@ -479,28 +479,28 @@ return {
 		{
 			portrait = 312010,
 			side = 2,
-			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_526",
 			actorName = "明石",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この明石がそう簡単に諦めると思わないでほしいにゃ…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -511,10 +511,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
+			actorName = "明石",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "明石",
+			hidePaintObj = true,
 			say = "あの武器、絶対に調べるにゃ",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "star_level_bg_526",
-			nameColor = "#A9F548FF",
+			actorName = "明石",
 			dir = 1,
 			soundeffect = "event:/battle/plane",
-			actorName = "明石",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "特製ドローン部隊！発進にゃ！",
 			typewriter = {
@@ -540,26 +540,26 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 11200010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ん？何か違和感のある気配が…空？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -570,10 +570,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夕張、またラジコンでも作った？",
 			typewriter = {
 				speed = 0.05,
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "鋭敏な感覚を持つKAN-SENたちが集う母港内ではたとえステルス機でもすぐ発見されるに違いない。",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "…が、みんながドローンに気を取られたその時ーー",
@@ -619,10 +619,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くくくく…ドローンは囮、本命は明石による空挺アタックにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -633,10 +633,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあその武器、見せるにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -660,10 +660,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ……",
 			typewriter = {
 				speed = 0.05,
@@ -671,8 +671,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "あっさり避けられた明石は、そのままの勢いで地面へとめり込んだ。",
@@ -695,8 +695,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_526",
 			hidePaintObj = true,
 			say = "しばらくして……",

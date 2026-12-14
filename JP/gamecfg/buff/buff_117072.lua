@@ -65,8 +65,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 1000
+				number = 1000,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -76,8 +76,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -86,9 +86,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 117072,
 				time = 2,
-				target = "TargetSelf",
-				skill_id = 117072
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -99,8 +99,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 117073
+				skill_id = 117073,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -182,8 +182,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 1000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -193,8 +193,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -203,9 +203,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -216,8 +216,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -300,8 +300,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1110
+					number = 1110,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -311,8 +311,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.111
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -321,9 +321,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -334,8 +334,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -418,8 +418,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1220
+					number = 1220,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -429,8 +429,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -439,9 +439,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -452,8 +452,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -536,8 +536,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1330
+					number = 1330,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -547,8 +547,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -557,9 +557,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -570,8 +570,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -654,8 +654,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1440
+					number = 1440,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -665,8 +665,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -675,9 +675,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -688,8 +688,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -772,8 +772,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1550
+					number = 1550,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -783,8 +783,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -793,9 +793,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -806,8 +806,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -890,8 +890,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1660
+					number = 1660,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -901,8 +901,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -911,9 +911,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -924,8 +924,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -1008,8 +1008,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1770
+					number = 1770,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -1019,8 +1019,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -1029,9 +1029,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -1042,8 +1042,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -1126,8 +1126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1880
+					number = 1880,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -1137,8 +1137,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -1147,9 +1147,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -1160,8 +1160,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -1244,8 +1244,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2000
+					number = 2000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -1255,8 +1255,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.2,
+					attr = "cri"
 				}
 			},
 			{
@@ -1265,9 +1265,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 117072,
 					time = 2,
-					target = "TargetSelf",
-					skill_id = 117072
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -1278,8 +1278,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
-					skill_id = 117073
+					skill_id = 117073,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -1305,12 +1305,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 117072,
 	time = 40,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 117072,
+	color = "red",
 	icon = 117070,
 	last_effect = ""
 }

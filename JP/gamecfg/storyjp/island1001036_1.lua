@@ -1,6 +1,6 @@
 return {
-	id = "ISLAND1001036_1",
 	mode = 10,
+	id = "ISLAND1001036_1",
 	map = {
 		{
 			100800,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "指揮官、見てください！店舗が完成しました！あとは一番大事な……",
 			animation = "hi",
 			characterId = 100800,
 			subName = "商店街管理人",
-			say = "指揮官、見てください！店舗が完成しました！あとは一番大事な……",
 			face2Face = {
 				{
 					0,
@@ -35,44 +35,44 @@ return {
 			}
 		},
 		{
+			say = "みんなを呼び寄せる料理…それだけです！",
 			subName = "商店街管理人",
 			characterId = 100800,
-			say = "みんなを呼び寄せる料理…それだけです！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――そうだな。いくらお店が綺麗でも腹は膨れないからな",
 			animation = "nod",
 			characterId = 0,
-			say = "――そうだな。いくらお店が綺麗でも腹は膨れないからな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――そこで、思わず舌鼓を打つような料理をたっぷり用意してきた",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "clap",
 			say = "さすがです！それじゃあ販売ラインナップに追加すれば完成です！",
 			characterId = 100800,
 			subName = "商店街管理人",
-			animation = "clap",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――ああ、任せておけ",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

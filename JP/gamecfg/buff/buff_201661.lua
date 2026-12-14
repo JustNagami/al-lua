@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025列克星敦II活动 SP BOSS阶段计数",
 	init_effect = "",
+	name = "2025列克星敦II活动 SP BOSS阶段计数",
+	time = 0,
 	stack = 10,
 	id = 201661,
 	picture = "",

@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "塔什干专武",
 	cd = 0,
+	picture = "0",
+	desc = "阵营中北联驱逐炮武器效率提高",
 	painting = 1,
 	id = 1012990,
-	picture = "0",
 	castCV = "",
-	desc = "阵营中北联驱逐炮武器效率提高",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -17,9 +17,9 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetNationalityFriendly",

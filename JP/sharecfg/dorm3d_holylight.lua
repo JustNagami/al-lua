@@ -62,11 +62,11 @@ pg.base.dorm3d_holylight = {}
 ;(function()
 	pg.base.dorm3d_holylight[49905101] = {
 		texture = "dorm3dholylight/Eff_smoke_114",
+		id = 49905101,
+		invert = 1,
 		default_threshold = -0.01,
 		skin_id = 499051,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 49905101,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -90,11 +90,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[49905301] = {
 		texture = "dorm3dholylight/Eff_smoke_114",
+		id = 49905301,
+		invert = 1,
 		default_threshold = -0.1,
 		skin_id = 499053,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 49905301,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -118,11 +118,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[49905102] = {
 		texture = "dorm3dholylight/Eff_smoke_114",
+		id = 49905102,
+		invert = 1,
 		default_threshold = -1,
 		skin_id = 499051,
 		target_bone = "all/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2",
-		id = 49905102,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -146,11 +146,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[20220301] = {
 		texture = "dorm3dholylight/Eff_smoke_114",
+		id = 20220301,
+		invert = 1,
 		default_threshold = -0.1,
 		skin_id = 202203,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 20220301,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -174,11 +174,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[19903101] = {
 		texture = "dorm3dholylight/Eff_smoke_114",
+		id = 19903101,
+		invert = 1,
 		default_threshold = -0.1,
 		skin_id = 199031,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 19903101,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -202,11 +202,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[79902101] = {
 		texture = "dorm3dholylight/Eff_smoke_116",
+		id = 79902101,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 799021,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 79902101,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -230,11 +230,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[79902102] = {
 		texture = "dorm3dholylight/Eff_smoke_116",
+		id = 79902102,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 799022,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 79902102,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -258,11 +258,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[79902103] = {
 		texture = "dorm3dholylight/Eff_smoke_116",
+		id = 79902103,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 799023,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 79902103,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -286,11 +286,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[79902104] = {
 		texture = "dorm3dholylight/Eff_smoke_116",
+		id = 79902104,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 799024,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 79902104,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -314,11 +314,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[20707101] = {
 		texture = "dorm3dholylight/Eff_smoke_117",
+		id = 20707101,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 207071,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 20707101,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -342,11 +342,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[20707102] = {
 		texture = "dorm3dholylight/Eff_smoke_117",
+		id = 20707102,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 207072,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 20707102,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -370,11 +370,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[20707103] = {
 		texture = "dorm3dholylight/Eff_smoke_117",
+		id = 20707103,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 207073,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 20707103,
-		invert = 1,
 		color = {
 			1,
 			1,
@@ -398,11 +398,11 @@ pg.base.dorm3d_holylight = {}
 	}
 	pg.base.dorm3d_holylight[20707104] = {
 		texture = "dorm3dholylight/Eff_smoke_117",
+		id = 20707104,
+		invert = 1,
 		default_threshold = 0.75,
 		skin_id = 207074,
 		target_bone = "all/Bip001/Bip001 Pelvis",
-		id = 20707104,
-		invert = 1,
 		color = {
 			1,
 			1,

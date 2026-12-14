@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-underheaven",
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "―――――！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "―――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "makeboluo_wangzuo",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -108,10 +108,10 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "一斉射撃の後、脆くなったメカアービトレイターのバリアが突如消えてなくなり、仲間たちの砲撃がその装甲に激しく爆ぜた。",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "一斉射撃の後、脆くなったメカアービトレイターのバリアが突如消えてなくなり、仲間たちの砲撃がその装甲に激しく爆ぜた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -157,8 +157,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "makeboluo_wangzuo",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -219,28 +219,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしない純白の中で、像の目を通して、バリアが砕け散る様が如実に伝わってきた。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "像の瞳に怪しげな光が走った。",
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "次の瞬間、突如現れた渦の中へと飲み込まれてしまった――",

@@ -1,12 +1,12 @@
 return {
-	time = 0.5,
-	name = "",
 	init_effect = "",
+	name = "",
+	time = 0.5,
+	picture = "",
+	desc = "",
 	stack = 6,
 	id = 1090364,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddBuff",

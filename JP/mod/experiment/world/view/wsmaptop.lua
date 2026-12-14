@@ -9,13 +9,13 @@ var_0_0.Fields = {
 	rtTime = "userdata",
 	cmdSkills = "table",
 	rtFleetBuffs = "userdata",
+	flashTimer = "table",
+	entrance = "table",
 	rtCmdSkills = "userdata",
 	fleet = "table",
+	rtPoisonRate = "userdata",
 	rtMapName = "userdata",
 	rtFlashTipWord = "userdata",
-	rtPoisonRate = "userdata",
-	entrance = "table",
-	rtMoveLimit = "userdata",
 	cmdSkillFunc = "function",
 	fleetBuffItemList = "table",
 	world = "table",
@@ -25,14 +25,14 @@ var_0_0.Fields = {
 	globalBuffs = "table",
 	poisonFunc = "function",
 	fleetBuffs = "table",
-	flashTimer = "table"
+	rtMoveLimit = "userdata"
 }
 var_0_0.Listeners = {
 	onUpdateFleetBuff = "OnUpdateFleetBuff",
 	onUpdateGlobalBuff = "OnUpdateGlobalBuff",
-	onUpdateSelectedFleet = "OnUpdateSelectedFleet",
+	onUpdateFlashTips = "OnUpdateFlashTips",
 	onUpdateCmdSkill = "OnUpdateCmdSkill",
-	onUpdateFlashTips = "OnUpdateFlashTips"
+	onUpdateSelectedFleet = "OnUpdateSelectedFleet"
 }
 
 function var_0_0.Setup(arg_1_0)
@@ -75,9 +75,9 @@ local function var_0_1(arg_3_0, arg_3_1)
 	setActive(arg_3_0:Find("lost"), var_3_0)
 	onButton(self, arg_3_0, function()
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
+			yesText = "text_confirm",
 			hideNo = true,
 			content = "",
-			yesText = "text_confirm",
 			type = MSGBOX_TYPE_SINGLE_ITEM,
 			drop = Drop.New({
 				isWorldBuff = true,

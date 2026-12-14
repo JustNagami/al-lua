@@ -767,14 +767,14 @@ pg.base.dorm3d_ik = {}
 
 ;(function()
 	pg.base.dorm3d_ik[1001] = {
-		controller = "ChairRightHandIK",
-		head_track = "SubTargets/RightHand/Target",
 		action_back_time = 0.2,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.2,
+		head_track = "SubTargets/RightHand/Target",
+		timeline_action = "",
+		controller = "ChairRightHandIK",
 		action_emote = "Face_haixiu",
 		id = 1001,
 		trigger_param = {
@@ -818,14 +818,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[1002] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 1002,
 		trigger_param = {
@@ -883,14 +883,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[1011] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "",
 		id = 1011,
 		trigger_param = {
@@ -948,14 +948,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[1012] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 1012,
 		trigger_param = {
@@ -1013,14 +1013,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[1021] = {
-		controller = "StoolHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolHeadIK",
 		action_emote = "Face_weixiao",
 		id = 1021,
 		trigger_param = {
@@ -1092,14 +1092,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[1022] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 1022,
 		trigger_param = {
@@ -1157,16 +1157,16 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[1031] = {
-		controller = "Tianlangxing02_Zoulangdengddai",
-		head_track = "",
 		action_back_time = 0,
-		plane_scale = "",
 		tip_offset = "",
 		tip_text = "",
 		plane_rotation = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0,
+		head_track = "",
+		plane_scale = "",
+		timeline_action = "",
+		controller = "Tianlangxing02_Zoulangdengddai",
 		action_emote = "",
 		id = 1031,
 		trigger_param = {
@@ -1195,14 +1195,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10011000] = {
-		controller = "StoolHeadIK",
-		head_track = "",
 		action_back_time = 0.2,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolHeadIK",
 		action_emote = "",
 		id = 10011000,
 		trigger_param = {
@@ -1274,14 +1274,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10011001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 10011001,
 		trigger_param = {
@@ -1339,14 +1339,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10012000] = {
-		controller = "StoolHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolHeadIK",
 		action_emote = "",
 		id = 10012000,
 		trigger_param = {
@@ -1418,14 +1418,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10012001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 10012001,
 		trigger_param = {
@@ -1483,14 +1483,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10013000] = {
-		controller = "StoolRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolRightFootIK",
 		action_emote = "",
 		id = 10013000,
 		trigger_param = {
@@ -1534,14 +1534,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10013001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 10013001,
 		trigger_param = {
@@ -1599,14 +1599,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10021000] = {
-		controller = "PayChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairHeadIK",
 		action_emote = "",
 		id = 10021000,
 		trigger_param = {
@@ -1678,14 +1678,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10021001] = {
-		controller = "PayChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIK",
 		action_emote = "",
 		id = 10021001,
 		trigger_param = {
@@ -1757,14 +1757,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10022000] = {
-		controller = "PayChairLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftFootIK",
 		action_emote = "",
 		id = 10022000,
 		trigger_param = {
@@ -1822,14 +1822,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10023000] = {
-		controller = "PayChairLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftThighIK",
 		action_emote = "",
 		id = 10023000,
 		trigger_param = {
@@ -1887,14 +1887,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10021100] = {
-		controller = "PayChairHeadIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairHeadIdleIK",
 		action_emote = "",
 		id = 10021100,
 		trigger_param = {
@@ -1938,14 +1938,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10022100] = {
-		controller = "PayChairChestIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIdleIK",
 		action_emote = "",
 		id = 10022100,
 		trigger_param = {
@@ -2017,14 +2017,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10023100] = {
-		controller = "PayChairLeftFootIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftFootIdleIK",
 		action_emote = "",
 		id = 10023100,
 		trigger_param = {
@@ -2082,14 +2082,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10025000] = {
-		controller = "TDChairLeftfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairLeftfootIK",
 		action_emote = "",
 		id = 10025000,
 		trigger_param = {
@@ -2147,14 +2147,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10025001] = {
-		controller = "TDChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairChestIK",
 		action_emote = "",
 		id = 10025001,
 		trigger_param = {
@@ -2226,14 +2226,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10026000] = {
-		controller = "TDChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairChestIK",
 		action_emote = "",
 		id = 10026000,
 		trigger_param = {
@@ -2305,14 +2305,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10026001] = {
-		controller = "TDChairRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairRightThighIK",
 		action_emote = "",
 		id = 10026001,
 		trigger_param = {
@@ -2370,14 +2370,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10027000] = {
-		controller = "TDChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairRightfootIK",
 		action_emote = "",
 		id = 10027000,
 		trigger_param = {
@@ -2435,14 +2435,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10027001] = {
-		controller = "TDChairLeftfootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairLeftfootIK1",
 		action_emote = "",
 		id = 10027001,
 		trigger_param = {
@@ -2500,14 +2500,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10028000] = {
-		controller = "TDChairidle3RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle3RightHandIK",
 		action_emote = "",
 		id = 10028000,
 		trigger_param = {
@@ -2551,14 +2551,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10028001] = {
-		controller = "TDChairidle3ButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle3ButtIK",
 		action_emote = "",
 		id = 10028001,
 		trigger_param = {
@@ -2630,14 +2630,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10025100] = {
-		controller = "TDChairidle2RightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle2RightThighIK",
 		action_emote = "",
 		id = 10025100,
 		trigger_param = {
@@ -2695,14 +2695,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10025101] = {
-		controller = "TDChairidle2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle2LeftFootIK",
 		action_emote = "",
 		id = 10025101,
 		trigger_param = {
@@ -2760,14 +2760,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10031000] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 10031000,
 		trigger_param = {
@@ -2825,13 +2825,13 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10031001] = {
-		controller = "ChairRightHandIK",
-		head_track = "",
 		action_back_time = 0.2,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		controller = "ChairRightHandIK",
 		action_emote = "",
 		id = 10031001,
 		trigger_param = {
@@ -2879,13 +2879,13 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10032000] = {
-		controller = "ChairHeadIK",
-		head_track = "",
 		action_back_time = 0.2,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		controller = "ChairHeadIK",
 		action_emote = "",
 		id = 10032000,
 		trigger_param = {
@@ -2961,14 +2961,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10032001] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 10032001,
 		trigger_param = {
@@ -3026,14 +3026,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10033000] = {
-		controller = "ChairLeftfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairLeftfootIK",
 		action_emote = "",
 		id = 10033000,
 		trigger_param = {
@@ -3077,14 +3077,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10033001] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 10033001,
 		trigger_param = {
@@ -3142,14 +3142,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10041000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "",
 		id = 10041000,
 		trigger_param = {
@@ -3207,14 +3207,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10041001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 10041001,
 		trigger_param = {
@@ -3272,14 +3272,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10042000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "",
 		id = 10042000,
 		trigger_param = {
@@ -3337,14 +3337,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10042001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 10042001,
 		trigger_param = {
@@ -3402,14 +3402,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10043000] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "",
 		id = 10043000,
 		trigger_param = {
@@ -3467,14 +3467,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10043001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 10043001,
 		trigger_param = {
@@ -3532,14 +3532,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10071000] = {
-		controller = "PayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedHeadIK",
 		action_emote = "",
 		id = 10071000,
 		trigger_param = {
@@ -3625,14 +3625,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10071001] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "",
 		id = 10071001,
 		trigger_param = {
@@ -3704,14 +3704,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10071002] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 10071002,
 		trigger_param = {
@@ -3789,14 +3789,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10072000] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "",
 		id = 10072000,
 		trigger_param = {
@@ -3868,14 +3868,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10072001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 10072001,
 		trigger_param = {
@@ -3933,14 +3933,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10073000] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 10073000,
 		trigger_param = {
@@ -4040,14 +4040,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10071100] = {
-		controller = "Pay711RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711RightFootIK",
 		action_emote = "",
 		id = 10071100,
 		trigger_param = {
@@ -4105,14 +4105,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10071101] = {
-		controller = "Pay711LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711LeftFootIK",
 		action_emote = "",
 		id = 10071101,
 		trigger_param = {
@@ -4170,14 +4170,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10072100] = {
-		controller = "Pay721ButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay721ButtIK",
 		action_emote = "",
 		id = 10072100,
 		trigger_param = {
@@ -4249,14 +4249,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10073100] = {
-		controller = "Pay731LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay731LeftFootIK",
 		action_emote = "",
 		id = 10073100,
 		trigger_param = {
@@ -4314,14 +4314,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[10073101] = {
-		controller = "Pay711RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711RightFootIK",
 		action_emote = "",
 		id = 10073101,
 		trigger_param = {
@@ -4379,14 +4379,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11501001] = {
-		controller = "Beach01LeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Beach01LeftHandIK",
 		action_emote = "",
 		id = 11501001,
 		trigger_param = {
@@ -4444,14 +4444,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11501002] = {
-		controller = "Beach01RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Beach01RightFootIK",
 		action_emote = "",
 		id = 11501002,
 		trigger_param = {
@@ -4509,14 +4509,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11502001] = {
-		controller = "BeachLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftHandIK",
 		action_emote = "",
 		id = 11502001,
 		trigger_param = {
@@ -4574,14 +4574,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11502002] = {
-		controller = "BeachLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftThighIK",
 		action_emote = "",
 		id = 11502002,
 		trigger_param = {
@@ -4639,14 +4639,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11503001] = {
-		controller = "BeachLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftHandIK",
 		action_emote = "",
 		id = 11503001,
 		trigger_param = {
@@ -4704,14 +4704,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11503002] = {
-		controller = "BeachLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftThighIK",
 		action_emote = "",
 		id = 11503002,
 		trigger_param = {
@@ -4769,14 +4769,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11504001] = {
-		controller = "BeachLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftHandIK",
 		action_emote = "",
 		id = 11504001,
 		trigger_param = {
@@ -4834,14 +4834,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11504002] = {
-		controller = "BeachLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftThighIK",
 		action_emote = "",
 		id = 11504002,
 		trigger_param = {
@@ -4899,14 +4899,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11505001] = {
-		controller = "Beach02HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Beach02HeadIK",
 		action_emote = "",
 		id = 11505001,
 		trigger_param = {
@@ -4964,14 +4964,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11505002] = {
-		controller = "Beach02RightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Beach02RightThighIK",
 		action_emote = "",
 		id = 11505002,
 		trigger_param = {
@@ -5029,14 +5029,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11506001] = {
-		controller = "BeachLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftHandIK",
 		action_emote = "",
 		id = 11506001,
 		trigger_param = {
@@ -5094,14 +5094,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11506002] = {
-		controller = "BeachLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftThighIK",
 		action_emote = "",
 		id = 11506002,
 		trigger_param = {
@@ -5159,14 +5159,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11507001] = {
-		controller = "BeachLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftHandIK",
 		action_emote = "",
 		id = 11507001,
 		trigger_param = {
@@ -5224,14 +5224,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11507002] = {
-		controller = "BeachLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftThighIK",
 		action_emote = "",
 		id = 11507002,
 		trigger_param = {
@@ -5289,14 +5289,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11508001] = {
-		controller = "BeachLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftHandIK",
 		action_emote = "",
 		id = 11508001,
 		trigger_param = {
@@ -5354,14 +5354,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11508002] = {
-		controller = "BeachLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftThighIK",
 		action_emote = "",
 		id = 11508002,
 		trigger_param = {
@@ -5419,14 +5419,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11011000] = {
-		controller = "StoolHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolHeadIK",
 		action_emote = "",
 		id = 11011000,
 		trigger_param = {
@@ -5498,14 +5498,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11011001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 11011001,
 		trigger_param = {
@@ -5563,14 +5563,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11012000] = {
-		controller = "StoolHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolHeadIK",
 		action_emote = "",
 		id = 11012000,
 		trigger_param = {
@@ -5642,14 +5642,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11012001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 11012001,
 		trigger_param = {
@@ -5707,14 +5707,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11013000] = {
-		controller = "StoolRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolRightFootIK",
 		action_emote = "",
 		id = 11013000,
 		trigger_param = {
@@ -5758,14 +5758,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11013001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 11013001,
 		trigger_param = {
@@ -5823,14 +5823,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11031000] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 11031000,
 		trigger_param = {
@@ -5888,14 +5888,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11031001] = {
-		controller = "ChairRightHandIK",
-		head_track = "SubTargets/RightFoot/Target",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "SubTargets/RightFoot/Target",
+		timeline_action = "",
+		controller = "ChairRightHandIK",
 		action_emote = "",
 		id = 11031001,
 		trigger_param = {
@@ -5953,14 +5953,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11032000] = {
-		controller = "ChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairHeadIK",
 		action_emote = "",
 		id = 11032000,
 		trigger_param = {
@@ -6018,14 +6018,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11032001] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 11032001,
 		trigger_param = {
@@ -6083,14 +6083,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11033000] = {
-		controller = "ChairLeftfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairLeftfootIK",
 		action_emote = "",
 		id = 11033000,
 		trigger_param = {
@@ -6134,14 +6134,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11033001] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 11033001,
 		trigger_param = {
@@ -6199,14 +6199,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11041000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "",
 		id = 11041000,
 		trigger_param = {
@@ -6264,14 +6264,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11041001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 11041001,
 		trigger_param = {
@@ -6329,14 +6329,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11042000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "",
 		id = 11042000,
 		trigger_param = {
@@ -6394,14 +6394,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11042001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 11042001,
 		trigger_param = {
@@ -6459,14 +6459,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11043000] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "",
 		id = 11043000,
 		trigger_param = {
@@ -6524,14 +6524,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11043001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 11043001,
 		trigger_param = {
@@ -6589,14 +6589,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11071000] = {
-		controller = "PayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedHeadIK",
 		action_emote = "",
 		id = 11071000,
 		trigger_param = {
@@ -6668,14 +6668,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11071001] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "",
 		id = 11071001,
 		trigger_param = {
@@ -6747,14 +6747,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11072000] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "",
 		id = 11072000,
 		trigger_param = {
@@ -6826,14 +6826,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11072001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 11072001,
 		trigger_param = {
@@ -6891,14 +6891,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11073000] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 11073000,
 		trigger_param = {
@@ -6998,14 +6998,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11071100] = {
-		controller = "Pay711RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711RightFootIK",
 		action_emote = "",
 		id = 11071100,
 		trigger_param = {
@@ -7063,14 +7063,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11071101] = {
-		controller = "Pay711LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711LeftFootIK",
 		action_emote = "",
 		id = 11071101,
 		trigger_param = {
@@ -7128,14 +7128,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11072100] = {
-		controller = "Pay721ButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay721ButtIK",
 		action_emote = "",
 		id = 11072100,
 		trigger_param = {
@@ -7207,14 +7207,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11073100] = {
-		controller = "Pay731LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay731LeftFootIK",
 		action_emote = "",
 		id = 11073100,
 		trigger_param = {
@@ -7272,14 +7272,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11073101] = {
-		controller = "Pay711RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711RightFootIK",
 		action_emote = "",
 		id = 11073101,
 		trigger_param = {
@@ -7337,14 +7337,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11021000] = {
-		controller = "PayChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairHeadIK",
 		action_emote = "",
 		id = 11021000,
 		trigger_param = {
@@ -7416,14 +7416,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11021001] = {
-		controller = "PayChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIK",
 		action_emote = "",
 		id = 11021001,
 		trigger_param = {
@@ -7495,14 +7495,14 @@ pg.base.dorm3d_ik = {}
 		}
 	}
 	pg.base.dorm3d_ik[11022000] = {
-		controller = "PayChairLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftFootIK",
 		action_emote = "",
 		id = 11022000,
 		trigger_param = {
@@ -7562,14 +7562,14 @@ pg.base.dorm3d_ik = {}
 end)()
 ;(function()
 	pg.base.dorm3d_ik[11023000] = {
-		controller = "PayChairLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftThighIK",
 		action_emote = "",
 		id = 11023000,
 		trigger_param = {
@@ -7627,14 +7627,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11021100] = {
-		controller = "PayChairHeadIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairHeadIdleIK",
 		action_emote = "",
 		id = 11021100,
 		trigger_param = {
@@ -7678,14 +7678,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11022100] = {
-		controller = "PayChairChestIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIdleIK",
 		action_emote = "",
 		id = 11022100,
 		trigger_param = {
@@ -7757,14 +7757,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11023100] = {
-		controller = "PayChairLeftFootIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftFootIdleIK",
 		action_emote = "",
 		id = 11023100,
 		trigger_param = {
@@ -7822,14 +7822,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12011000] = {
-		controller = "StoolHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolHeadIK",
 		action_emote = "",
 		id = 12011000,
 		trigger_param = {
@@ -7901,14 +7901,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12011001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 12011001,
 		trigger_param = {
@@ -7966,14 +7966,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12012000] = {
-		controller = "StoolHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolHeadIK",
 		action_emote = "",
 		id = 12012000,
 		trigger_param = {
@@ -8045,14 +8045,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12012001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 12012001,
 		trigger_param = {
@@ -8110,14 +8110,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12013000] = {
-		controller = "StoolRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolRightFootIK",
 		action_emote = "",
 		id = 12013000,
 		trigger_param = {
@@ -8161,14 +8161,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12013001] = {
-		controller = "StoolLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "StoolLeftFootIK",
 		action_emote = "",
 		id = 12013001,
 		trigger_param = {
@@ -8226,14 +8226,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12031000] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 12031000,
 		trigger_param = {
@@ -8291,14 +8291,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12031001] = {
-		controller = "ChairRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightHandIK",
 		action_emote = "",
 		id = 12031001,
 		trigger_param = {
@@ -8342,14 +8342,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12032000] = {
-		controller = "ChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairHeadIK",
 		action_emote = "",
 		id = 12032000,
 		trigger_param = {
@@ -8421,14 +8421,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12032001] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 12032001,
 		trigger_param = {
@@ -8486,14 +8486,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12033000] = {
-		controller = "ChairLeftfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairLeftfootIK",
 		action_emote = "",
 		id = 12033000,
 		trigger_param = {
@@ -8537,14 +8537,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12033001] = {
-		controller = "ChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightfootIK",
 		action_emote = "",
 		id = 12033001,
 		trigger_param = {
@@ -8602,14 +8602,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12041000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "",
 		id = 12041000,
 		trigger_param = {
@@ -8667,14 +8667,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12041001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 12041001,
 		trigger_param = {
@@ -8732,14 +8732,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12042000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "",
 		id = 12042000,
 		trigger_param = {
@@ -8797,14 +8797,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12042001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 12042001,
 		trigger_param = {
@@ -8862,14 +8862,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12043000] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "",
 		id = 12043000,
 		trigger_param = {
@@ -8927,14 +8927,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12043001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 12043001,
 		trigger_param = {
@@ -8992,14 +8992,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12071000] = {
-		controller = "PayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedHeadIK",
 		action_emote = "",
 		id = 12071000,
 		trigger_param = {
@@ -9085,14 +9085,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12071001] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "",
 		id = 12071001,
 		trigger_param = {
@@ -9164,14 +9164,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12071002] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 12071002,
 		trigger_param = {
@@ -9249,14 +9249,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12072000] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "",
 		id = 12072000,
 		trigger_param = {
@@ -9328,14 +9328,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12072001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 12072001,
 		trigger_param = {
@@ -9393,14 +9393,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12073000] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 12073000,
 		trigger_param = {
@@ -9500,14 +9500,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12071100] = {
-		controller = "Pay711RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711RightFootIK",
 		action_emote = "",
 		id = 12071100,
 		trigger_param = {
@@ -9565,14 +9565,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12071101] = {
-		controller = "Pay711LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711LeftFootIK",
 		action_emote = "",
 		id = 12071101,
 		trigger_param = {
@@ -9630,14 +9630,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12072100] = {
-		controller = "Pay721ButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay721ButtIK",
 		action_emote = "",
 		id = 12072100,
 		trigger_param = {
@@ -9709,14 +9709,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12073100] = {
-		controller = "Pay731LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay731LeftFootIK",
 		action_emote = "",
 		id = 12073100,
 		trigger_param = {
@@ -9774,14 +9774,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12073101] = {
-		controller = "Pay711RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Pay711RightFootIK",
 		action_emote = "",
 		id = 12073101,
 		trigger_param = {
@@ -9839,14 +9839,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12021000] = {
-		controller = "PayChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairHeadIK",
 		action_emote = "",
 		id = 12021000,
 		trigger_param = {
@@ -9918,14 +9918,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12021001] = {
-		controller = "PayChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIK",
 		action_emote = "",
 		id = 12021001,
 		trigger_param = {
@@ -9997,14 +9997,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12022000] = {
-		controller = "PayChairLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftFootIK",
 		action_emote = "",
 		id = 12022000,
 		trigger_param = {
@@ -10062,14 +10062,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12023000] = {
-		controller = "PayChairLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftThighIK",
 		action_emote = "",
 		id = 12023000,
 		trigger_param = {
@@ -10127,14 +10127,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12021100] = {
-		controller = "PayChairHeadIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairHeadIdleIK",
 		action_emote = "",
 		id = 12021100,
 		trigger_param = {
@@ -10178,14 +10178,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12022100] = {
-		controller = "PayChairChestIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIdleIK",
 		action_emote = "",
 		id = 12022100,
 		trigger_param = {
@@ -10257,14 +10257,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12023100] = {
-		controller = "PayChairLeftFootIdleIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftFootIdleIK",
 		action_emote = "",
 		id = 12023100,
 		trigger_param = {
@@ -10322,14 +10322,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12025000] = {
-		controller = "TDChairLeftfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairLeftfootIK",
 		action_emote = "",
 		id = 12025000,
 		trigger_param = {
@@ -10387,14 +10387,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12025001] = {
-		controller = "TDChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairChestIK",
 		action_emote = "",
 		id = 12025001,
 		trigger_param = {
@@ -10466,14 +10466,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12026000] = {
-		controller = "TDChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairChestIK",
 		action_emote = "",
 		id = 12026000,
 		trigger_param = {
@@ -10545,14 +10545,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12026001] = {
-		controller = "TDChairRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairRightThighIK",
 		action_emote = "",
 		id = 12026001,
 		trigger_param = {
@@ -10610,14 +10610,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12027000] = {
-		controller = "TDChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairRightfootIK",
 		action_emote = "",
 		id = 12027000,
 		trigger_param = {
@@ -10675,14 +10675,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12027001] = {
-		controller = "TDChairLeftfootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairLeftfootIK1",
 		action_emote = "",
 		id = 12027001,
 		trigger_param = {
@@ -10740,14 +10740,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12028000] = {
-		controller = "TDChairidle3RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle3RightHandIK",
 		action_emote = "",
 		id = 12028000,
 		trigger_param = {
@@ -10791,14 +10791,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12028001] = {
-		controller = "TDChairidle3ButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle3ButtIK",
 		action_emote = "",
 		id = 12028001,
 		trigger_param = {
@@ -10870,14 +10870,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12025100] = {
-		controller = "TDChairidle2RightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle2RightThighIK",
 		action_emote = "",
 		id = 12025100,
 		trigger_param = {
@@ -10935,14 +10935,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12025101] = {
-		controller = "TDChairidle2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle2LeftFootIK",
 		action_emote = "",
 		id = 12025101,
 		trigger_param = {
@@ -11000,14 +11000,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12081000] = {
-		controller = "CafeLeftfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeLeftfootIK",
 		action_emote = "",
 		id = 12081000,
 		trigger_param = {
@@ -11065,14 +11065,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12081001] = {
-		controller = "CafeHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeHeadIK",
 		action_emote = "",
 		id = 12081001,
 		trigger_param = {
@@ -11144,14 +11144,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12082000] = {
-		controller = "CafeChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeChestIK",
 		action_emote = "",
 		id = 12082000,
 		trigger_param = {
@@ -11223,14 +11223,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[12082001] = {
-		controller = "CafeLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeLeftThighIK",
 		action_emote = "",
 		id = 12082001,
 		trigger_param = {
@@ -11288,14 +11288,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20011000] = {
-		controller = "SofaLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftThighIK",
 		action_emote = "",
 		id = 20011000,
 		trigger_param = {
@@ -11353,14 +11353,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20011001] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 20011001,
 		trigger_param = {
@@ -11446,14 +11446,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20012000] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "",
 		id = 20012000,
 		trigger_param = {
@@ -11525,14 +11525,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20012001] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 20012001,
 		trigger_param = {
@@ -11618,14 +11618,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20013000] = {
-		controller = "SofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightFootIK",
 		action_emote = "",
 		id = 20013000,
 		trigger_param = {
@@ -11683,14 +11683,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20013001] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 20013001,
 		trigger_param = {
@@ -11748,14 +11748,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20021000] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "",
 		id = 20021000,
 		trigger_param = {
@@ -11827,14 +11827,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20021001] = {
-		controller = "BedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedHeadIK",
 		action_emote = "",
 		id = 20021001,
 		trigger_param = {
@@ -11906,14 +11906,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20022000] = {
-		controller = "BedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightHandIK",
 		action_emote = "",
 		id = 20022000,
 		trigger_param = {
@@ -11971,14 +11971,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20023000] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "",
 		id = 20023000,
 		trigger_param = {
@@ -12050,14 +12050,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20023001] = {
-		controller = "BedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightFootIK",
 		action_emote = "",
 		id = 20023001,
 		trigger_param = {
@@ -12115,14 +12115,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20023002] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "",
 		id = 20023002,
 		trigger_param = {
@@ -12180,14 +12180,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20031000] = {
-		controller = "TableRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightHandIK",
 		action_emote = "",
 		id = 20031000,
 		trigger_param = {
@@ -12259,14 +12259,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20031001] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "",
 		id = 20031001,
 		trigger_param = {
@@ -12338,14 +12338,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20032000] = {
-		controller = "TableRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightThighIK",
 		action_emote = "",
 		id = 20032000,
 		trigger_param = {
@@ -12403,14 +12403,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20032001] = {
-		controller = "TableRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightFootIK",
 		action_emote = "",
 		id = 20032001,
 		trigger_param = {
@@ -12468,14 +12468,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20033000] = {
-		controller = "TableRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightHandIK",
 		action_emote = "",
 		id = 20033000,
 		trigger_param = {
@@ -12533,14 +12533,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20033001] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "",
 		id = 20033001,
 		trigger_param = {
@@ -12612,14 +12612,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20041000] = {
-		controller = "PayBedIdle1Chest",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1Chest",
 		action_emote = "",
 		id = 20041000,
 		trigger_param = {
@@ -12691,14 +12691,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20041001] = {
-		controller = "PayBedIdle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1LeftFootIK",
 		action_emote = "",
 		id = 20041001,
 		trigger_param = {
@@ -12756,14 +12756,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20042000] = {
-		controller = "PayBedIdle1LeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1LeftHand",
 		action_emote = "",
 		id = 20042000,
 		trigger_param = {
@@ -12835,14 +12835,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20042001] = {
-		controller = "PayBedIdle1RightHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1RightHand",
 		action_emote = "",
 		id = 20042001,
 		trigger_param = {
@@ -12900,14 +12900,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20043000] = {
-		controller = "PayBedIdle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1LeftFootIK",
 		action_emote = "",
 		id = 20043000,
 		trigger_param = {
@@ -12965,14 +12965,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20041100] = {
-		controller = "PayBedIdle2HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2HeadIK",
 		action_emote = "",
 		id = 20041100,
 		trigger_param = {
@@ -13044,14 +13044,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20041101] = {
-		controller = "PayBedIdle2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2LeftFootIK",
 		action_emote = "",
 		id = 20041101,
 		trigger_param = {
@@ -13109,14 +13109,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20041102] = {
-		controller = "PayBedIdle2RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2RightFootIK",
 		action_emote = "",
 		id = 20041102,
 		trigger_param = {
@@ -13174,14 +13174,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20043001] = {
-		controller = "PayBedIdle2RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2RightFootIK",
 		action_emote = "",
 		id = 20043001,
 		trigger_param = {
@@ -13239,14 +13239,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20051000] = {
-		controller = "Td1Idle1HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1HeadIK",
 		action_emote = "",
 		id = 20051000,
 		trigger_param = {
@@ -13318,14 +13318,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20051001] = {
-		controller = "Td1Idle1RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1RightHandIK",
 		action_emote = "",
 		id = 20051001,
 		trigger_param = {
@@ -13397,14 +13397,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20052000] = {
-		controller = "Td1Idle1HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1HeadIK",
 		action_emote = "",
 		id = 20052000,
 		trigger_param = {
@@ -13476,14 +13476,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20053000] = {
-		controller = "Td1Idle1RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1RightFootIK",
 		action_emote = "",
 		id = 20053000,
 		trigger_param = {
@@ -13541,14 +13541,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20053001] = {
-		controller = "Td1Idle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1LeftFootIK",
 		action_emote = "",
 		id = 20053001,
 		trigger_param = {
@@ -13606,14 +13606,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20051100] = {
-		controller = "Td1Idle2LeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle2LeftHandIK",
 		action_emote = "",
 		id = 20051100,
 		trigger_param = {
@@ -13685,14 +13685,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20051101] = {
-		controller = "Td1Idle2HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle2HeadIK",
 		action_emote = "",
 		id = 20051101,
 		trigger_param = {
@@ -13764,14 +13764,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20051200] = {
-		controller = "Td1Idle3RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle3RightHandIK",
 		action_emote = "",
 		id = 20051200,
 		trigger_param = {
@@ -13829,14 +13829,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20052200] = {
-		controller = "Td1Idle4RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle4RightHandIK",
 		action_emote = "",
 		id = 20052200,
 		trigger_param = {
@@ -13894,14 +13894,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20054000] = {
-		controller = "Td1Idle5RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle5RightHandIK",
 		action_emote = "",
 		id = 20054000,
 		trigger_param = {
@@ -13959,14 +13959,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20054001] = {
-		controller = "Td1Idle5ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle5ChestIK",
 		action_emote = "",
 		id = 20054001,
 		trigger_param = {
@@ -14038,14 +14038,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20061000] = {
-		controller = "PayTableIdle1RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1RightFootIK",
 		action_emote = "",
 		id = 20061000,
 		trigger_param = {
@@ -14103,14 +14103,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20062000] = {
-		controller = "PayTableIdle2ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2ChestIK",
 		action_emote = "",
 		id = 20062000,
 		trigger_param = {
@@ -14182,14 +14182,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20062001] = {
-		controller = "PayTableIdle2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2LeftFootIK",
 		action_emote = "",
 		id = 20062001,
 		trigger_param = {
@@ -14247,14 +14247,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20062002] = {
-		controller = "PayTableIdle2RightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2RightThighIK",
 		action_emote = "",
 		id = 20062002,
 		trigger_param = {
@@ -14326,14 +14326,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20063000] = {
-		controller = "PayTableIdle1LeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1LeftHandIK",
 		action_emote = "",
 		id = 20063000,
 		trigger_param = {
@@ -14402,14 +14402,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20063001] = {
-		controller = "PayTableIdle1HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1HeadIK",
 		action_emote = "",
 		id = 20063001,
 		trigger_param = {
@@ -14481,14 +14481,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20063002] = {
-		controller = "PayTableIdle2ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2ChestIK",
 		action_emote = "",
 		id = 20063002,
 		trigger_param = {
@@ -14560,14 +14560,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20061100] = {
-		controller = "PayTableIdle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1LeftFootIK",
 		action_emote = "",
 		id = 20061100,
 		trigger_param = {
@@ -14627,14 +14627,14 @@ end)()
 end)()
 ;(function()
 	pg.base.dorm3d_ik[20061101] = {
-		controller = "PayTableIdle1RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1RightFootIK",
 		action_emote = "",
 		id = 20061101,
 		trigger_param = {
@@ -14692,14 +14692,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20062100] = {
-		controller = "PayTableIdle3ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle3ChestIK",
 		action_emote = "",
 		id = 20062100,
 		trigger_param = {
@@ -14771,14 +14771,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20063100] = {
-		controller = "PayTableIdle4LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle4LeftFootIK",
 		action_emote = "",
 		id = 20063100,
 		trigger_param = {
@@ -14836,14 +14836,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20071000] = {
-		controller = "PaySofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK",
 		action_emote = "Face_haixiu",
 		id = 20071000,
 		trigger_param = {
@@ -14901,14 +14901,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20071001] = {
-		controller = "PaySofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaHeadIK",
 		action_emote = "",
 		id = 20071001,
 		trigger_param = {
@@ -14994,14 +14994,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20072000] = {
-		controller = "PaySofaRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightThighIK",
 		action_emote = "Face_weixiao",
 		id = 20072000,
 		trigger_param = {
@@ -15059,14 +15059,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20072001] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "",
 		id = 20072001,
 		trigger_param = {
@@ -15110,14 +15110,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20073000] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 20,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "Face_weixiao",
 		id = 20073000,
 		trigger_param = {
@@ -15175,14 +15175,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20073001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 20073001,
 		trigger_param = {
@@ -15254,14 +15254,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20074000] = {
-		controller = "PaySofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK",
 		action_emote = "Face_haixiu",
 		id = 20074000,
 		trigger_param = {
@@ -15305,14 +15305,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[20074001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 20074001,
 		trigger_param = {
@@ -15384,14 +15384,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21011000] = {
-		controller = "SofaLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftThighIK",
 		action_emote = "",
 		id = 21011000,
 		trigger_param = {
@@ -15449,14 +15449,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21011001] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 21011001,
 		trigger_param = {
@@ -15542,14 +15542,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21012000] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "",
 		id = 21012000,
 		trigger_param = {
@@ -15621,14 +15621,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21012001] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 21012001,
 		trigger_param = {
@@ -15714,14 +15714,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21013000] = {
-		controller = "SofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightFootIK",
 		action_emote = "",
 		id = 21013000,
 		trigger_param = {
@@ -15779,14 +15779,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21013001] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 21013001,
 		trigger_param = {
@@ -15844,14 +15844,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21021000] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "",
 		id = 21021000,
 		trigger_param = {
@@ -15923,14 +15923,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21021001] = {
-		controller = "BedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedHeadIK",
 		action_emote = "",
 		id = 21021001,
 		trigger_param = {
@@ -16002,14 +16002,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21022000] = {
-		controller = "BedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightHandIK",
 		action_emote = "",
 		id = 21022000,
 		trigger_param = {
@@ -16067,14 +16067,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21023000] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "",
 		id = 21023000,
 		trigger_param = {
@@ -16146,14 +16146,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21023001] = {
-		controller = "BedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightFootIK",
 		action_emote = "",
 		id = 21023001,
 		trigger_param = {
@@ -16211,14 +16211,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21023002] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "",
 		id = 21023002,
 		trigger_param = {
@@ -16276,14 +16276,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21031000] = {
-		controller = "TableRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightHandIK",
 		action_emote = "",
 		id = 21031000,
 		trigger_param = {
@@ -16355,14 +16355,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21031001] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "",
 		id = 21031001,
 		trigger_param = {
@@ -16434,14 +16434,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21032000] = {
-		controller = "TableRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightThighIK",
 		action_emote = "",
 		id = 21032000,
 		trigger_param = {
@@ -16499,14 +16499,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21032001] = {
-		controller = "TableRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightFootIK",
 		action_emote = "",
 		id = 21032001,
 		trigger_param = {
@@ -16564,14 +16564,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21033000] = {
-		controller = "TableRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightHandIK",
 		action_emote = "",
 		id = 21033000,
 		trigger_param = {
@@ -16629,14 +16629,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21033001] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "",
 		id = 21033001,
 		trigger_param = {
@@ -16708,14 +16708,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21041000] = {
-		controller = "PayBedIdle1Chest",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1Chest",
 		action_emote = "",
 		id = 21041000,
 		trigger_param = {
@@ -16787,14 +16787,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21041001] = {
-		controller = "PayBedIdle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1LeftFootIK",
 		action_emote = "",
 		id = 21041001,
 		trigger_param = {
@@ -16852,14 +16852,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21042000] = {
-		controller = "PayBedIdle1LeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1LeftHand",
 		action_emote = "",
 		id = 21042000,
 		trigger_param = {
@@ -16931,14 +16931,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21042001] = {
-		controller = "PayBedIdle1RightHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1RightHand",
 		action_emote = "",
 		id = 21042001,
 		trigger_param = {
@@ -16996,14 +16996,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21043000] = {
-		controller = "PayBedIdle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle1LeftFootIK",
 		action_emote = "",
 		id = 21043000,
 		trigger_param = {
@@ -17061,14 +17061,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21041100] = {
-		controller = "PayBedIdle2HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2HeadIK",
 		action_emote = "",
 		id = 21041100,
 		trigger_param = {
@@ -17140,14 +17140,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21041101] = {
-		controller = "PayBedIdle2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2LeftFootIK",
 		action_emote = "",
 		id = 21041101,
 		trigger_param = {
@@ -17205,14 +17205,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21041102] = {
-		controller = "PayBedIdle2RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2RightFootIK",
 		action_emote = "",
 		id = 21041102,
 		trigger_param = {
@@ -17270,14 +17270,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21043001] = {
-		controller = "PayBedIdle2RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedIdle2RightFootIK",
 		action_emote = "",
 		id = 21043001,
 		trigger_param = {
@@ -17335,14 +17335,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21061000] = {
-		controller = "PayTableIdle1RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1RightFootIK",
 		action_emote = "",
 		id = 21061000,
 		trigger_param = {
@@ -17400,14 +17400,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21062000] = {
-		controller = "PayTableIdle2ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2ChestIK",
 		action_emote = "",
 		id = 21062000,
 		trigger_param = {
@@ -17479,14 +17479,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21062001] = {
-		controller = "PayTableIdle2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2LeftFootIK",
 		action_emote = "",
 		id = 21062001,
 		trigger_param = {
@@ -17544,14 +17544,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21062002] = {
-		controller = "PayTableIdle2RightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2RightThighIK",
 		action_emote = "",
 		id = 21062002,
 		trigger_param = {
@@ -17623,14 +17623,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21063000] = {
-		controller = "PayTableIdle1LeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1LeftHandIK",
 		action_emote = "",
 		id = 21063000,
 		trigger_param = {
@@ -17688,14 +17688,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21063001] = {
-		controller = "PayTableIdle1HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1HeadIK",
 		action_emote = "",
 		id = 21063001,
 		trigger_param = {
@@ -17767,14 +17767,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21063002] = {
-		controller = "PayTableIdle2ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle2ChestIK",
 		action_emote = "",
 		id = 21063002,
 		trigger_param = {
@@ -17846,14 +17846,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21061100] = {
-		controller = "PayTableIdle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1LeftFootIK",
 		action_emote = "",
 		id = 21061100,
 		trigger_param = {
@@ -17911,14 +17911,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21061101] = {
-		controller = "PayTableIdle1RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle1RightFootIK",
 		action_emote = "",
 		id = 21061101,
 		trigger_param = {
@@ -17976,14 +17976,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21062100] = {
-		controller = "PayTableIdle3ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle3ChestIK",
 		action_emote = "",
 		id = 21062100,
 		trigger_param = {
@@ -18055,14 +18055,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21063100] = {
-		controller = "PayTableIdle4LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableIdle4LeftFootIK",
 		action_emote = "",
 		id = 21063100,
 		trigger_param = {
@@ -18120,14 +18120,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21071000] = {
-		controller = "PaySofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK",
 		action_emote = "Face_haixiu",
 		id = 21071000,
 		trigger_param = {
@@ -18185,14 +18185,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21071001] = {
-		controller = "PaySofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaHeadIK",
 		action_emote = "",
 		id = 21071001,
 		trigger_param = {
@@ -18278,14 +18278,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21072000] = {
-		controller = "PaySofaRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightThighIK",
 		action_emote = "Face_weixiao",
 		id = 21072000,
 		trigger_param = {
@@ -18343,14 +18343,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21072001] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "",
 		id = 21072001,
 		trigger_param = {
@@ -18394,14 +18394,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21073000] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 20,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "Face_weixiao",
 		id = 21073000,
 		trigger_param = {
@@ -18459,14 +18459,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21073001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 21073001,
 		trigger_param = {
@@ -18538,14 +18538,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21074000] = {
-		controller = "PaySofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK",
 		action_emote = "Face_haixiu",
 		id = 21074000,
 		trigger_param = {
@@ -18589,14 +18589,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21074001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 21074001,
 		trigger_param = {
@@ -18668,14 +18668,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21511000] = {
-		controller = "BeachRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachRightHandIK",
 		action_emote = "",
 		id = 21511000,
 		trigger_param = {
@@ -18719,14 +18719,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21511001] = {
-		controller = "BeachLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftThighIK",
 		action_emote = "",
 		id = 21511001,
 		trigger_param = {
@@ -18798,14 +18798,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21512000] = {
-		controller = "BeachButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachButtIK",
 		action_emote = "",
 		id = 21512000,
 		trigger_param = {
@@ -18877,14 +18877,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21513000] = {
-		controller = "Beachidle2ButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Beachidle2ButtIK",
 		action_emote = "",
 		id = 21513000,
 		trigger_param = {
@@ -18956,14 +18956,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11025000] = {
-		controller = "TDChairLeftfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairLeftfootIK",
 		action_emote = "",
 		id = 11025000,
 		trigger_param = {
@@ -19021,14 +19021,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11025001] = {
-		controller = "TDChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairChestIK",
 		action_emote = "",
 		id = 11025001,
 		trigger_param = {
@@ -19100,14 +19100,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11026000] = {
-		controller = "TDChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairChestIK",
 		action_emote = "",
 		id = 11026000,
 		trigger_param = {
@@ -19179,14 +19179,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11026001] = {
-		controller = "TDChairRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairRightThighIK",
 		action_emote = "",
 		id = 11026001,
 		trigger_param = {
@@ -19244,14 +19244,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11027000] = {
-		controller = "TDChairRightfootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairRightfootIK",
 		action_emote = "",
 		id = 11027000,
 		trigger_param = {
@@ -19309,14 +19309,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11027001] = {
-		controller = "TDChairLeftfootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairLeftfootIK1",
 		action_emote = "",
 		id = 11027001,
 		trigger_param = {
@@ -19374,14 +19374,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11028000] = {
-		controller = "TDChairidle3RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle3RightHandIK",
 		action_emote = "",
 		id = 11028000,
 		trigger_param = {
@@ -19425,14 +19425,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11028001] = {
-		controller = "TDChairidle3ButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle3ButtIK",
 		action_emote = "",
 		id = 11028001,
 		trigger_param = {
@@ -19504,14 +19504,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11025100] = {
-		controller = "TDChairidle2RightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle2RightThighIK",
 		action_emote = "",
 		id = 11025100,
 		trigger_param = {
@@ -19569,14 +19569,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[11025101] = {
-		controller = "TDChairidle2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20220,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDChairidle2LeftFootIK",
 		action_emote = "",
 		id = 11025101,
 		trigger_param = {
@@ -19634,13 +19634,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[29999100] = {
-		controller = "IK1RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "rightfoot",
 		char_id = 30221,
 		back_time = 0.5,
+		head_track = "",
+		controller = "IK1RightFootIK",
 		action_emote = "",
 		id = 29999100,
 		trigger_param = {
@@ -19702,13 +19702,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[29999101] = {
-		controller = "IK1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30221,
 		back_time = 0.5,
+		head_track = "",
+		controller = "IK1LeftFootIK",
 		action_emote = "",
 		id = 29999101,
 		trigger_param = {
@@ -19770,13 +19770,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[29999200] = {
-		controller = "IK2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "ankle",
 		char_id = 30221,
 		back_time = 0.5,
+		head_track = "",
+		controller = "IK2LeftFootIK",
 		action_emote = "",
 		id = 29999200,
 		trigger_param = {
@@ -19838,13 +19838,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[29999300] = {
-		controller = "Gift2LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30221,
 		back_time = 0.5,
+		head_track = "",
+		controller = "Gift2LeftFootIK",
 		action_emote = "",
 		id = 29999300,
 		trigger_param = {
@@ -19906,13 +19906,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[29999301] = {
-		controller = "Gift2RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30221,
 		back_time = 0.5,
+		head_track = "",
+		controller = "Gift2RightFootIK",
 		action_emote = "",
 		id = 29999301,
 		trigger_param = {
@@ -19974,14 +19974,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21051000] = {
-		controller = "Td1Idle1HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1HeadIK",
 		action_emote = "",
 		id = 21051000,
 		trigger_param = {
@@ -20053,14 +20053,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21051001] = {
-		controller = "Td1Idle1RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1RightHandIK",
 		action_emote = "",
 		id = 21051001,
 		trigger_param = {
@@ -20132,14 +20132,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21052000] = {
-		controller = "Td1Idle1HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1HeadIK",
 		action_emote = "",
 		id = 21052000,
 		trigger_param = {
@@ -20211,14 +20211,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21053000] = {
-		controller = "Td1Idle1RightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1RightFootIK",
 		action_emote = "",
 		id = 21053000,
 		trigger_param = {
@@ -20276,14 +20276,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21053001] = {
-		controller = "Td1Idle1LeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle1LeftFootIK",
 		action_emote = "",
 		id = 21053001,
 		trigger_param = {
@@ -20341,14 +20341,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21051100] = {
-		controller = "Td1Idle2LeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle2LeftHandIK",
 		action_emote = "",
 		id = 21051100,
 		trigger_param = {
@@ -20420,14 +20420,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21051101] = {
-		controller = "Td1Idle2HeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle2HeadIK",
 		action_emote = "",
 		id = 21051101,
 		trigger_param = {
@@ -20499,14 +20499,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21051200] = {
-		controller = "Td1Idle3RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle3RightHandIK",
 		action_emote = "",
 		id = 21051200,
 		trigger_param = {
@@ -20564,14 +20564,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21052200] = {
-		controller = "Td1Idle4RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle4RightHandIK",
 		action_emote = "",
 		id = 21052200,
 		trigger_param = {
@@ -20629,14 +20629,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21054000] = {
-		controller = "Td1Idle5RightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle5RightHandIK",
 		action_emote = "",
 		id = 21054000,
 		trigger_param = {
@@ -20694,14 +20694,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[21054001] = {
-		controller = "Td1Idle5ChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30221,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "Td1Idle5ChestIK",
 		action_emote = "",
 		id = 21054001,
 		trigger_param = {
@@ -20773,14 +20773,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30011000] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 30011000,
 		trigger_param = {
@@ -20838,14 +20838,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30011001] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 30011001,
 		trigger_param = {
@@ -20917,14 +20917,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30011100] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 30011100,
 		trigger_param = {
@@ -20982,14 +20982,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30011200] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 30011200,
 		trigger_param = {
@@ -21061,14 +21061,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30011201] = {
-		controller = "BedLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHand",
 		action_emote = "",
 		id = 30011201,
 		trigger_param = {
@@ -21126,14 +21126,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30021000] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 30021000,
 		trigger_param = {
@@ -21205,14 +21205,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30021001] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 30021001,
 		trigger_param = {
@@ -21284,14 +21284,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30021100] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 30021100,
 		trigger_param = {
@@ -21363,14 +21363,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30021101] = {
-		controller = "SofaLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftHand",
 		action_emote = "",
 		id = 30021101,
 		trigger_param = {
@@ -21428,14 +21428,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30021200] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 30021200,
 		trigger_param = {
@@ -21507,14 +21507,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30031000] = {
-		controller = "ChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairChestIK",
 		action_emote = "",
 		id = 30031000,
 		trigger_param = {
@@ -21586,14 +21586,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30031001] = {
-		controller = "ChairLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairLeftHandIK",
 		action_emote = "",
 		id = 30031001,
 		trigger_param = {
@@ -21651,14 +21651,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30031100] = {
-		controller = "ChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairHeadIK",
 		action_emote = "",
 		id = 30031100,
 		trigger_param = {
@@ -21732,14 +21732,14 @@ end)()
 end)()
 ;(function()
 	pg.base.dorm3d_ik[30031101] = {
-		controller = "ChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightFootIK",
 		action_emote = "",
 		id = 30031101,
 		trigger_param = {
@@ -21797,14 +21797,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30031200] = {
-		controller = "ChairButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairButtIK",
 		action_emote = "",
 		id = 30031200,
 		trigger_param = {
@@ -21876,14 +21876,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30031201] = {
-		controller = "ChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightFootIK",
 		action_emote = "",
 		id = 30031201,
 		trigger_param = {
@@ -21941,14 +21941,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30041000] = {
-		controller = "PayChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftHand",
 		action_emote = "",
 		id = 30041000,
 		trigger_param = {
@@ -22006,14 +22006,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30041001] = {
-		controller = "ChairRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightHandIK",
 		action_emote = "",
 		id = 30041001,
 		trigger_param = {
@@ -22071,14 +22071,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30041100] = {
-		controller = "PayChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftHand",
 		action_emote = "",
 		id = 30041100,
 		trigger_param = {
@@ -22136,14 +22136,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30041101] = {
-		controller = "PayChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairRightFootIK",
 		action_emote = "",
 		id = 30041101,
 		trigger_param = {
@@ -22212,14 +22212,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30041200] = {
-		controller = "PayChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIK",
 		action_emote = "",
 		id = 30041200,
 		trigger_param = {
@@ -22291,14 +22291,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30041201] = {
-		controller = "PayChairLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftThighIK",
 		action_emote = "",
 		id = 30041201,
 		trigger_param = {
@@ -22356,14 +22356,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051000] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "",
 		id = 30051000,
 		trigger_param = {
@@ -22421,14 +22421,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051001] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "",
 		id = 30051001,
 		trigger_param = {
@@ -22500,14 +22500,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051100] = {
-		controller = "PayBedButtIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK1",
 		action_emote = "",
 		id = 30051100,
 		trigger_param = {
@@ -22579,14 +22579,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051200] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "",
 		id = 30051200,
 		trigger_param = {
@@ -22658,14 +22658,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051201] = {
-		controller = "PayBedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightThighIK",
 		action_emote = "",
 		id = 30051201,
 		trigger_param = {
@@ -22737,14 +22737,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051202] = {
-		controller = "PayBedRightFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightFootIK1",
 		action_emote = "",
 		id = 30051202,
 		trigger_param = {
@@ -22802,14 +22802,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051300] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 30051300,
 		trigger_param = {
@@ -22881,14 +22881,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30051301] = {
-		controller = "PayBedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightFootIK",
 		action_emote = "",
 		id = 30051301,
 		trigger_param = {
@@ -22946,14 +22946,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30061000] = {
-		controller = "PaySofaLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftThighIK",
 		action_emote = "",
 		id = 30061000,
 		trigger_param = {
@@ -23011,14 +23011,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30061001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 30061001,
 		trigger_param = {
@@ -23090,14 +23090,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30062000] = {
-		controller = "PaySofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaHeadIK",
 		action_emote = "",
 		id = 30062000,
 		trigger_param = {
@@ -23169,14 +23169,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30062001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 30062001,
 		trigger_param = {
@@ -23248,14 +23248,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30063000] = {
-		controller = "PaySofaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaButtIK",
 		action_emote = "",
 		id = 30063000,
 		trigger_param = {
@@ -23327,14 +23327,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30063001] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "",
 		id = 30063001,
 		trigger_param = {
@@ -23392,14 +23392,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30064000] = {
-		controller = "PaySofaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftHandIK",
 		action_emote = "",
 		id = 30064000,
 		trigger_param = {
@@ -23457,14 +23457,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30071000] = {
-		controller = "TDBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedLeftFootIK",
 		action_emote = "",
 		id = 30071000,
 		trigger_param = {
@@ -23536,14 +23536,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30071001] = {
-		controller = "TDBedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightHandIK",
 		action_emote = "",
 		id = 30071001,
 		trigger_param = {
@@ -23601,14 +23601,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30072000] = {
-		controller = "TDBedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightFootIK",
 		action_emote = "",
 		id = 30072000,
 		trigger_param = {
@@ -23666,14 +23666,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30072001] = {
-		controller = "TDBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedChestIK",
 		action_emote = "",
 		id = 30072001,
 		trigger_param = {
@@ -23745,14 +23745,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30072002] = {
-		controller = "TDBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedHeadIK",
 		action_emote = "",
 		id = 30072002,
 		trigger_param = {
@@ -23824,14 +23824,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30073000] = {
-		controller = "TDBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedButtIK",
 		action_emote = "",
 		id = 30073000,
 		trigger_param = {
@@ -23903,14 +23903,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30074000] = {
-		controller = "TDBedChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedChestIK2",
 		action_emote = "",
 		id = 30074000,
 		trigger_param = {
@@ -23982,14 +23982,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30074001] = {
-		controller = "TDBedRightFootIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightFootIK2",
 		action_emote = "",
 		id = 30074001,
 		trigger_param = {
@@ -24047,14 +24047,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31011000] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 31011000,
 		trigger_param = {
@@ -24112,14 +24112,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31011001] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 31011001,
 		trigger_param = {
@@ -24191,14 +24191,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31011100] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 31011100,
 		trigger_param = {
@@ -24256,14 +24256,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31011200] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 31011200,
 		trigger_param = {
@@ -24335,14 +24335,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31011201] = {
-		controller = "BedLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHand",
 		action_emote = "",
 		id = 31011201,
 		trigger_param = {
@@ -24400,14 +24400,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31021000] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 31021000,
 		trigger_param = {
@@ -24479,14 +24479,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31021001] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 31021001,
 		trigger_param = {
@@ -24558,14 +24558,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31021100] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 31021100,
 		trigger_param = {
@@ -24637,14 +24637,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31021101] = {
-		controller = "SofaLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftHand",
 		action_emote = "",
 		id = 31021101,
 		trigger_param = {
@@ -24702,14 +24702,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31021200] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 31021200,
 		trigger_param = {
@@ -24781,14 +24781,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31031000] = {
-		controller = "ChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairChestIK",
 		action_emote = "",
 		id = 31031000,
 		trigger_param = {
@@ -24860,14 +24860,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31031001] = {
-		controller = "ChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairLeftHand",
 		action_emote = "",
 		id = 31031001,
 		trigger_param = {
@@ -24925,14 +24925,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31031100] = {
-		controller = "ChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairHeadIK",
 		action_emote = "",
 		id = 31031100,
 		trigger_param = {
@@ -25004,14 +25004,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31031101] = {
-		controller = "ChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightFootIK",
 		action_emote = "",
 		id = 31031101,
 		trigger_param = {
@@ -25069,14 +25069,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31031200] = {
-		controller = "ChairButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairButtIK",
 		action_emote = "",
 		id = 31031200,
 		trigger_param = {
@@ -25148,14 +25148,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31031201] = {
-		controller = "ChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightFootIK",
 		action_emote = "",
 		id = 31031201,
 		trigger_param = {
@@ -25213,14 +25213,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31041000] = {
-		controller = "PayChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftHand",
 		action_emote = "",
 		id = 31041000,
 		trigger_param = {
@@ -25278,14 +25278,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31041001] = {
-		controller = "ChairRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightHandIK",
 		action_emote = "",
 		id = 31041001,
 		trigger_param = {
@@ -25343,14 +25343,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31041100] = {
-		controller = "PayChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftHand",
 		action_emote = "",
 		id = 31041100,
 		trigger_param = {
@@ -25408,14 +25408,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31041101] = {
-		controller = "PayChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairRightFootIK",
 		action_emote = "",
 		id = 31041101,
 		trigger_param = {
@@ -25473,14 +25473,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31041200] = {
-		controller = "PayChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIK",
 		action_emote = "",
 		id = 31041200,
 		trigger_param = {
@@ -25552,14 +25552,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31041201] = {
-		controller = "PayChairLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftThighIK",
 		action_emote = "",
 		id = 31041201,
 		trigger_param = {
@@ -25617,14 +25617,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051000] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "",
 		id = 31051000,
 		trigger_param = {
@@ -25682,14 +25682,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051001] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "",
 		id = 31051001,
 		trigger_param = {
@@ -25761,14 +25761,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051100] = {
-		controller = "PayBedButtIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK1",
 		action_emote = "",
 		id = 31051100,
 		trigger_param = {
@@ -25840,14 +25840,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051200] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "",
 		id = 31051200,
 		trigger_param = {
@@ -25919,14 +25919,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051201] = {
-		controller = "PayBedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightThighIK",
 		action_emote = "",
 		id = 31051201,
 		trigger_param = {
@@ -25998,14 +25998,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051202] = {
-		controller = "PayBedRightFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightFootIK1",
 		action_emote = "",
 		id = 31051202,
 		trigger_param = {
@@ -26063,14 +26063,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051300] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 31051300,
 		trigger_param = {
@@ -26142,14 +26142,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31051301] = {
-		controller = "PayBedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightFootIK",
 		action_emote = "",
 		id = 31051301,
 		trigger_param = {
@@ -26207,14 +26207,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31061000] = {
-		controller = "PaySofaLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftThighIK",
 		action_emote = "",
 		id = 31061000,
 		trigger_param = {
@@ -26272,14 +26272,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31061001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 31061001,
 		trigger_param = {
@@ -26351,14 +26351,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31062000] = {
-		controller = "PaySofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaHeadIK",
 		action_emote = "",
 		id = 31062000,
 		trigger_param = {
@@ -26430,14 +26430,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31062001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 31062001,
 		trigger_param = {
@@ -26509,14 +26509,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31063000] = {
-		controller = "PaySofaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaButtIK",
 		action_emote = "",
 		id = 31063000,
 		trigger_param = {
@@ -26588,14 +26588,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31063001] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "",
 		id = 31063001,
 		trigger_param = {
@@ -26653,14 +26653,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31064000] = {
-		controller = "PaySofaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftHandIK",
 		action_emote = "",
 		id = 31064000,
 		trigger_param = {
@@ -26718,14 +26718,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31071000] = {
-		controller = "TDBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedLeftFootIK",
 		action_emote = "",
 		id = 31071000,
 		trigger_param = {
@@ -26797,14 +26797,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31071001] = {
-		controller = "TDBedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightHandIK",
 		action_emote = "",
 		id = 31071001,
 		trigger_param = {
@@ -26862,14 +26862,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31072000] = {
-		controller = "TDBedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightFootIK",
 		action_emote = "",
 		id = 31072000,
 		trigger_param = {
@@ -26927,14 +26927,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31072001] = {
-		controller = "TDBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedChestIK",
 		action_emote = "",
 		id = 31072001,
 		trigger_param = {
@@ -27006,14 +27006,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31072002] = {
-		controller = "TDBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedHeadIK",
 		action_emote = "",
 		id = 31072002,
 		trigger_param = {
@@ -27085,14 +27085,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31073000] = {
-		controller = "TDBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedButtIK",
 		action_emote = "",
 		id = 31073000,
 		trigger_param = {
@@ -27164,14 +27164,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31074000] = {
-		controller = "TDBedChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedChestIK2",
 		action_emote = "",
 		id = 31074000,
 		trigger_param = {
@@ -27243,14 +27243,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31074001] = {
-		controller = "TDBedRightFootIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightFootIK2",
 		action_emote = "",
 		id = 31074001,
 		trigger_param = {
@@ -27308,14 +27308,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32011000] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 32011000,
 		trigger_param = {
@@ -27373,14 +27373,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32011001] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 32011001,
 		trigger_param = {
@@ -27452,14 +27452,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32011100] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 32011100,
 		trigger_param = {
@@ -27517,14 +27517,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32011200] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 32011200,
 		trigger_param = {
@@ -27596,14 +27596,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32011201] = {
-		controller = "BedLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHand",
 		action_emote = "",
 		id = 32011201,
 		trigger_param = {
@@ -27661,14 +27661,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32021000] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 32021000,
 		trigger_param = {
@@ -27740,14 +27740,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32021001] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 32021001,
 		trigger_param = {
@@ -27819,14 +27819,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32021100] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "",
 		id = 32021100,
 		trigger_param = {
@@ -27898,14 +27898,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32021101] = {
-		controller = "SofaLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftHand",
 		action_emote = "",
 		id = 32021101,
 		trigger_param = {
@@ -27963,14 +27963,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32021200] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "",
 		id = 32021200,
 		trigger_param = {
@@ -28042,14 +28042,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32031000] = {
-		controller = "ChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairChestIK",
 		action_emote = "",
 		id = 32031000,
 		trigger_param = {
@@ -28121,14 +28121,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32031001] = {
-		controller = "ChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairLeftHand",
 		action_emote = "",
 		id = 32031001,
 		trigger_param = {
@@ -28186,14 +28186,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32031100] = {
-		controller = "ChairHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairHeadIK",
 		action_emote = "",
 		id = 32031100,
 		trigger_param = {
@@ -28265,14 +28265,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32031101] = {
-		controller = "ChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightFootIK",
 		action_emote = "",
 		id = 32031101,
 		trigger_param = {
@@ -28330,14 +28330,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32031200] = {
-		controller = "ChairButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairButtIK",
 		action_emote = "",
 		id = 32031200,
 		trigger_param = {
@@ -28409,14 +28409,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32031201] = {
-		controller = "ChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightFootIK",
 		action_emote = "",
 		id = 32031201,
 		trigger_param = {
@@ -28474,14 +28474,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32041000] = {
-		controller = "PayChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftHand",
 		action_emote = "",
 		id = 32041000,
 		trigger_param = {
@@ -28539,14 +28539,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32041001] = {
-		controller = "ChairRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "ChairRightHandIK",
 		action_emote = "",
 		id = 32041001,
 		trigger_param = {
@@ -28604,14 +28604,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32041100] = {
-		controller = "PayChairLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftHand",
 		action_emote = "",
 		id = 32041100,
 		trigger_param = {
@@ -28669,14 +28669,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32041101] = {
-		controller = "PayChairRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairRightFootIK",
 		action_emote = "",
 		id = 32041101,
 		trigger_param = {
@@ -28734,14 +28734,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32041200] = {
-		controller = "PayChairChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairChestIK",
 		action_emote = "",
 		id = 32041200,
 		trigger_param = {
@@ -28813,14 +28813,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32041201] = {
-		controller = "PayChairLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayChairLeftThighIK",
 		action_emote = "",
 		id = 32041201,
 		trigger_param = {
@@ -28878,14 +28878,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32051000] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "",
 		id = 32051000,
 		trigger_param = {
@@ -28945,14 +28945,14 @@ end)()
 end)()
 ;(function()
 	pg.base.dorm3d_ik[32051001] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "",
 		id = 32051001,
 		trigger_param = {
@@ -29024,14 +29024,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32051100] = {
-		controller = "PayBedButtIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK1",
 		action_emote = "",
 		id = 32051100,
 		trigger_param = {
@@ -29103,14 +29103,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32051200] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "",
 		id = 32051200,
 		trigger_param = {
@@ -29182,14 +29182,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32051201] = {
-		controller = "PayBedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightThighIK",
 		action_emote = "",
 		id = 32051201,
 		trigger_param = {
@@ -29261,14 +29261,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32051202] = {
-		controller = "PayBedRightFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightFootIK1",
 		action_emote = "",
 		id = 32051202,
 		trigger_param = {
@@ -29326,14 +29326,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32051300] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "",
 		id = 32051300,
 		trigger_param = {
@@ -29405,14 +29405,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32051301] = {
-		controller = "PayBedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightFootIK",
 		action_emote = "",
 		id = 32051301,
 		trigger_param = {
@@ -29470,14 +29470,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32061000] = {
-		controller = "PaySofaLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftThighIK",
 		action_emote = "",
 		id = 32061000,
 		trigger_param = {
@@ -29535,14 +29535,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32061001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 32061001,
 		trigger_param = {
@@ -29614,14 +29614,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32062000] = {
-		controller = "PaySofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaHeadIK",
 		action_emote = "",
 		id = 32062000,
 		trigger_param = {
@@ -29693,14 +29693,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32062001] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 32062001,
 		trigger_param = {
@@ -29772,14 +29772,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32063000] = {
-		controller = "PaySofaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaButtIK",
 		action_emote = "",
 		id = 32063000,
 		trigger_param = {
@@ -29851,14 +29851,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32063001] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "",
 		id = 32063001,
 		trigger_param = {
@@ -29916,14 +29916,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32064000] = {
-		controller = "PaySofaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftHandIK",
 		action_emote = "",
 		id = 32064000,
 		trigger_param = {
@@ -29981,14 +29981,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32071000] = {
-		controller = "TDBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedLeftFootIK",
 		action_emote = "",
 		id = 32071000,
 		trigger_param = {
@@ -30060,14 +30060,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32071001] = {
-		controller = "TDBedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightHandIK",
 		action_emote = "",
 		id = 32071001,
 		trigger_param = {
@@ -30125,14 +30125,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32072000] = {
-		controller = "TDBedRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightFootIK",
 		action_emote = "",
 		id = 32072000,
 		trigger_param = {
@@ -30190,14 +30190,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32072001] = {
-		controller = "TDBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedChestIK",
 		action_emote = "",
 		id = 32072001,
 		trigger_param = {
@@ -30269,14 +30269,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32072002] = {
-		controller = "TDBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedHeadIK",
 		action_emote = "",
 		id = 32072002,
 		trigger_param = {
@@ -30348,14 +30348,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32073000] = {
-		controller = "TDBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedButtIK",
 		action_emote = "",
 		id = 32073000,
 		trigger_param = {
@@ -30427,14 +30427,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32074000] = {
-		controller = "TDBedChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedChestIK2",
 		action_emote = "",
 		id = 32074000,
 		trigger_param = {
@@ -30506,14 +30506,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[32074001] = {
-		controller = "TDBedRightFootIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "TDBedRightFootIK2",
 		action_emote = "",
 		id = 32074001,
 		trigger_param = {
@@ -30571,13 +30571,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30091000] = {
-		controller = "GiftButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		controller = "GiftButtIK",
 		action_emote = "",
 		id = 30091000,
 		trigger_param = {
@@ -30653,13 +30653,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[30091001] = {
-		controller = "BedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 19903,
 		back_time = 2,
+		head_track = "",
+		controller = "BedLeftThighIK",
 		action_emote = "",
 		id = 30091001,
 		trigger_param = {
@@ -30721,14 +30721,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31091000] = {
-		controller = "BeachLeftHand",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachLeftHand",
 		action_emote = "",
 		id = 31091000,
 		trigger_param = {
@@ -30786,14 +30786,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31091001] = {
-		controller = "BeachRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachRightThighIK",
 		action_emote = "",
 		id = 31091001,
 		trigger_param = {
@@ -30865,14 +30865,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31091100] = {
-		controller = "BeachHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachHeadIK",
 		action_emote = "",
 		id = 31091100,
 		trigger_param = {
@@ -30944,14 +30944,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[31091101] = {
-		controller = "BeachButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 19903,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BeachButtIK",
 		action_emote = "",
 		id = 31091101,
 		trigger_param = {
@@ -31023,14 +31023,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40011000] = {
-		controller = "RefrigeratorChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorChestIK",
 		action_emote = "",
 		id = 40011000,
 		trigger_param = {
@@ -31102,14 +31102,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40011001] = {
-		controller = "RefrigeratorRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorRightHandIK",
 		action_emote = "",
 		id = 40011001,
 		trigger_param = {
@@ -31167,14 +31167,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40011100] = {
-		controller = "RefrigeratorRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorRightThighIK",
 		action_emote = "",
 		id = 40011100,
 		trigger_param = {
@@ -31246,14 +31246,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40011200] = {
-		controller = "RefrigeratorRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorRightHandIK",
 		action_emote = "",
 		id = 40011200,
 		trigger_param = {
@@ -31322,14 +31322,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40011201] = {
-		controller = "RefrigeratorChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorChestIK",
 		action_emote = "",
 		id = 40011201,
 		trigger_param = {
@@ -31401,14 +31401,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40021000] = {
-		controller = "SofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightFootIK",
 		action_emote = "",
 		id = 40021000,
 		trigger_param = {
@@ -31466,14 +31466,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40021001] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "",
 		id = 40021001,
 		trigger_param = {
@@ -31545,14 +31545,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40021100] = {
-		controller = "SofaRightFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightFootIK1",
 		action_emote = "",
 		id = 40021100,
 		trigger_param = {
@@ -31610,14 +31610,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40021200] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "",
 		id = 40021200,
 		trigger_param = {
@@ -31689,14 +31689,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40031000] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 40031000,
 		trigger_param = {
@@ -31768,14 +31768,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40031001] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "",
 		id = 40031001,
 		trigger_param = {
@@ -31847,14 +31847,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40031100] = {
-		controller = "BedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightHandIK",
 		action_emote = "",
 		id = 40031100,
 		trigger_param = {
@@ -31923,14 +31923,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40031200] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 40031200,
 		trigger_param = {
@@ -32002,14 +32002,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041000] = {
-		controller = "PaySofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightHandIK",
 		action_emote = "",
 		id = 40041000,
 		trigger_param = {
@@ -32067,14 +32067,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041001] = {
-		controller = "PaySofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaHeadIK",
 		action_emote = "",
 		id = 40041001,
 		trigger_param = {
@@ -32146,14 +32146,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041100] = {
-		controller = "PaySofaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaButtIK",
 		action_emote = "",
 		id = 40041100,
 		trigger_param = {
@@ -32225,14 +32225,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041101] = {
-		controller = "PaySofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK",
 		action_emote = "",
 		id = 40041101,
 		trigger_param = {
@@ -32290,14 +32290,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041200] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 40041200,
 		trigger_param = {
@@ -32369,14 +32369,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041201] = {
-		controller = "PaySofaButtIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaButtIK1",
 		action_emote = "",
 		id = 40041201,
 		trigger_param = {
@@ -32448,14 +32448,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041202] = {
-		controller = "PaySofaLeftFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK1",
 		action_emote = "",
 		id = 40041202,
 		trigger_param = {
@@ -32513,14 +32513,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40041203] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "",
 		id = 40041203,
 		trigger_param = {
@@ -32578,14 +32578,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40051000] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "face_helpless_start",
 		id = 40051000,
 		trigger_param = {
@@ -32657,14 +32657,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40051001] = {
-		controller = "PayBedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightThighIK",
 		action_emote = "face_helpless_start",
 		id = 40051001,
 		trigger_param = {
@@ -32736,14 +32736,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40052000] = {
-		controller = "PayBedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftThighIK",
 		action_emote = "face_shy_start",
 		id = 40052000,
 		trigger_param = {
@@ -32801,14 +32801,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40052001] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "face_shy_start",
 		id = 40052001,
 		trigger_param = {
@@ -32866,14 +32866,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40053000] = {
-		controller = "PayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedHeadIK",
 		action_emote = "face_shy_start",
 		id = 40053000,
 		trigger_param = {
@@ -32945,14 +32945,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40053001] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_shy_start",
 		id = 40053001,
 		trigger_param = {
@@ -33024,14 +33024,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40054000] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "face_helpless_start",
 		id = 40054000,
 		trigger_param = {
@@ -33103,14 +33103,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40071000] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_shy_start",
 		id = 40071000,
 		trigger_param = {
@@ -33182,14 +33182,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40071001] = {
-		controller = "PayBikeRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeRightFootIK",
 		action_emote = "face_amazed_start",
 		id = 40071001,
 		trigger_param = {
@@ -33247,14 +33247,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40072000] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_shy_start",
 		id = 40072000,
 		trigger_param = {
@@ -33326,14 +33326,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40072001] = {
-		controller = "PayBikeRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeRightFootIK",
 		action_emote = "face_smile_start",
 		id = 40072001,
 		trigger_param = {
@@ -33391,14 +33391,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40073000] = {
-		controller = "PayBikeChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeChestIK",
 		action_emote = "face_shy_start",
 		id = 40073000,
 		trigger_param = {
@@ -33470,14 +33470,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40073001] = {
-		controller = "PayBikeLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeLeftThighIK",
 		action_emote = "face_smile_start",
 		id = 40073001,
 		trigger_param = {
@@ -33535,14 +33535,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40074000] = {
-		controller = "PayBikeChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeChestIK",
 		action_emote = "face_shy_start",
 		id = 40074000,
 		trigger_param = {
@@ -33614,14 +33614,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40074001] = {
-		controller = "PayBikeRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeRightHandIK",
 		action_emote = "face_smile_start",
 		id = 40074001,
 		trigger_param = {
@@ -33679,14 +33679,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40075000] = {
-		controller = "PayBikeHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeHeadIK",
 		action_emote = "face_shy_start",
 		id = 40075000,
 		trigger_param = {
@@ -33758,14 +33758,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40075001] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_smile_start",
 		id = 40075001,
 		trigger_param = {
@@ -33837,14 +33837,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40082000] = {
-		controller = "PayRefrigeratorLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorLeftHandIK",
 		action_emote = "face_think_start",
 		id = 40082000,
 		trigger_param = {
@@ -33902,14 +33902,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40081000] = {
-		controller = "PayRefrigeratorButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorButtIK",
 		action_emote = "face_amazed_start",
 		id = 40081000,
 		trigger_param = {
@@ -33981,14 +33981,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40083000] = {
-		controller = "PayRefrigeratorChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorChestIK",
 		action_emote = "face_smile_start",
 		id = 40083000,
 		trigger_param = {
@@ -34060,14 +34060,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40083001] = {
-		controller = "PayRefrigeratorRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorRightThighIK",
 		action_emote = "face_happy_start",
 		id = 40083001,
 		trigger_param = {
@@ -34139,14 +34139,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40084000] = {
-		controller = "PayRefrigeratorLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorLeftFootIK",
 		action_emote = "",
 		id = 40084000,
 		trigger_param = {
@@ -34204,14 +34204,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40084001] = {
-		controller = "PayRefrigeratorChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorChestIK2",
 		action_emote = "face_smile_start",
 		id = 40084001,
 		trigger_param = {
@@ -34283,14 +34283,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41011000] = {
-		controller = "RefrigeratorChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorChestIK",
 		action_emote = "",
 		id = 41011000,
 		trigger_param = {
@@ -34362,14 +34362,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41011001] = {
-		controller = "RefrigeratorRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorRightHandIK",
 		action_emote = "",
 		id = 41011001,
 		trigger_param = {
@@ -34427,14 +34427,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41011100] = {
-		controller = "RefrigeratorRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorRightThighIK",
 		action_emote = "",
 		id = 41011100,
 		trigger_param = {
@@ -34506,14 +34506,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41011200] = {
-		controller = "RefrigeratorRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorRightHandIK",
 		action_emote = "",
 		id = 41011200,
 		trigger_param = {
@@ -34571,14 +34571,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41011201] = {
-		controller = "RefrigeratorChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "RefrigeratorChestIK",
 		action_emote = "",
 		id = 41011201,
 		trigger_param = {
@@ -34650,14 +34650,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41021000] = {
-		controller = "SofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightFootIK",
 		action_emote = "",
 		id = 41021000,
 		trigger_param = {
@@ -34715,14 +34715,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41021001] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "",
 		id = 41021001,
 		trigger_param = {
@@ -34794,14 +34794,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41021100] = {
-		controller = "SofaRightFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightFootIK1",
 		action_emote = "",
 		id = 41021100,
 		trigger_param = {
@@ -34859,14 +34859,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41021200] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "",
 		id = 41021200,
 		trigger_param = {
@@ -34938,14 +34938,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41031000] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 41031000,
 		trigger_param = {
@@ -35017,14 +35017,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41031001] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "",
 		id = 41031001,
 		trigger_param = {
@@ -35096,14 +35096,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41031100] = {
-		controller = "BedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightHandIK",
 		action_emote = "",
 		id = 41031100,
 		trigger_param = {
@@ -35172,14 +35172,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41031200] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "",
 		id = 41031200,
 		trigger_param = {
@@ -35251,14 +35251,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041000] = {
-		controller = "PaySofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightHandIK",
 		action_emote = "",
 		id = 41041000,
 		trigger_param = {
@@ -35316,14 +35316,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041001] = {
-		controller = "PaySofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaHeadIK",
 		action_emote = "",
 		id = 41041001,
 		trigger_param = {
@@ -35395,14 +35395,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041100] = {
-		controller = "PaySofaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaButtIK",
 		action_emote = "",
 		id = 41041100,
 		trigger_param = {
@@ -35474,14 +35474,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041101] = {
-		controller = "PaySofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK",
 		action_emote = "",
 		id = 41041101,
 		trigger_param = {
@@ -35539,14 +35539,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041200] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 41041200,
 		trigger_param = {
@@ -35618,14 +35618,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041201] = {
-		controller = "PaySofaButtIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaButtIK1",
 		action_emote = "",
 		id = 41041201,
 		trigger_param = {
@@ -35697,14 +35697,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041202] = {
-		controller = "PaySofaLeftFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaLeftFootIK1",
 		action_emote = "",
 		id = 41041202,
 		trigger_param = {
@@ -35762,14 +35762,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41041203] = {
-		controller = "PaySofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 999,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySofaRightFootIK",
 		action_emote = "",
 		id = 41041203,
 		trigger_param = {
@@ -35827,14 +35827,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41051000] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "face_helpless_start",
 		id = 41051000,
 		trigger_param = {
@@ -35906,14 +35906,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41051001] = {
-		controller = "PayBedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightThighIK",
 		action_emote = "face_helpless_start",
 		id = 41051001,
 		trigger_param = {
@@ -35985,14 +35985,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41052000] = {
-		controller = "PayBedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftThighIK",
 		action_emote = "face_shy_start",
 		id = 41052000,
 		trigger_param = {
@@ -36050,14 +36050,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41052001] = {
-		controller = "PayBedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftHandIK",
 		action_emote = "face_shy_start",
 		id = 41052001,
 		trigger_param = {
@@ -36115,14 +36115,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41053000] = {
-		controller = "PayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedHeadIK",
 		action_emote = "face_shy_start",
 		id = 41053000,
 		trigger_param = {
@@ -36194,14 +36194,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41053001] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_shy_start",
 		id = 41053001,
 		trigger_param = {
@@ -36273,14 +36273,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41054000] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "face_helpless_start",
 		id = 41054000,
 		trigger_param = {
@@ -36354,14 +36354,14 @@ end)()
 end)()
 ;(function()
 	pg.base.dorm3d_ik[41091000] = {
-		controller = "CafeRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeRightHandIK",
 		action_emote = "",
 		id = 41091000,
 		trigger_param = {
@@ -36433,14 +36433,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41091001] = {
-		controller = "CafeChestIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeChestIK1",
 		action_emote = "",
 		id = 41091001,
 		trigger_param = {
@@ -36512,14 +36512,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41091100] = {
-		controller = "CafeLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeLeftThighIK",
 		action_emote = "",
 		id = 41091100,
 		trigger_param = {
@@ -36577,14 +36577,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41091101] = {
-		controller = "CafeChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeChestIK2",
 		action_emote = "",
 		id = 41091101,
 		trigger_param = {
@@ -36656,13 +36656,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40099000] = {
-		controller = "PaySofaButtIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PaySofaButtIK1",
 		action_emote = "",
 		id = 40099000,
 		trigger_param = {
@@ -36738,13 +36738,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40099001] = {
-		controller = "PaySofaLeftFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PaySofaLeftFootIK1",
 		action_emote = "",
 		id = 40099001,
 		trigger_param = {
@@ -36806,13 +36806,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40099002] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 40099002,
 		trigger_param = {
@@ -36888,13 +36888,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40099010] = {
-		controller = "PayBikeRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 10517,
 		back_time = 0.6,
+		head_track = "",
+		controller = "PayBikeRightFootIK",
 		action_emote = "face_smile_start",
 		id = 40099010,
 		trigger_param = {
@@ -36956,13 +36956,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40099011] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 40099011,
 		trigger_param = {
@@ -37038,13 +37038,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[40099012] = {
-		controller = "PaySofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PaySofaChestIK",
 		action_emote = "",
 		id = 40099012,
 		trigger_param = {
@@ -37120,14 +37120,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41071000] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_shy_start",
 		id = 41071000,
 		trigger_param = {
@@ -37199,14 +37199,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41071001] = {
-		controller = "PayBikeRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeRightFootIK",
 		action_emote = "face_amazed_start",
 		id = 41071001,
 		trigger_param = {
@@ -37264,14 +37264,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41072000] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_shy_start",
 		id = 41072000,
 		trigger_param = {
@@ -37343,14 +37343,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41072001] = {
-		controller = "PayBikeRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeRightFootIK",
 		action_emote = "face_smile_start",
 		id = 41072001,
 		trigger_param = {
@@ -37408,14 +37408,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41073000] = {
-		controller = "PayBikeChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeChestIK",
 		action_emote = "face_shy_start",
 		id = 41073000,
 		trigger_param = {
@@ -37487,14 +37487,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41073001] = {
-		controller = "PayBikeLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeLeftThighIK",
 		action_emote = "face_smile_start",
 		id = 41073001,
 		trigger_param = {
@@ -37552,14 +37552,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41074000] = {
-		controller = "PayBikeChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeChestIK",
 		action_emote = "face_shy_start",
 		id = 41074000,
 		trigger_param = {
@@ -37631,14 +37631,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41074001] = {
-		controller = "PayBikeRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeRightHandIK",
 		action_emote = "face_smile_start",
 		id = 41074001,
 		trigger_param = {
@@ -37696,14 +37696,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41075000] = {
-		controller = "PayBikeHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeHeadIK",
 		action_emote = "face_shy_start",
 		id = 41075000,
 		trigger_param = {
@@ -37775,14 +37775,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41075001] = {
-		controller = "PayBikeButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBikeButtIK",
 		action_emote = "face_smile_start",
 		id = 41075001,
 		trigger_param = {
@@ -37854,14 +37854,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41082000] = {
-		controller = "PayRefrigeratorLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorLeftHandIK",
 		action_emote = "face_think_start",
 		id = 41082000,
 		trigger_param = {
@@ -37919,14 +37919,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41081000] = {
-		controller = "PayRefrigeratorButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorButtIK",
 		action_emote = "face_amazed_start",
 		id = 41081000,
 		trigger_param = {
@@ -37998,14 +37998,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41083000] = {
-		controller = "PayRefrigeratorChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorChestIK",
 		action_emote = "face_smile_start",
 		id = 41083000,
 		trigger_param = {
@@ -38077,14 +38077,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41083001] = {
-		controller = "PayRefrigeratorRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorRightThighIK",
 		action_emote = "face_happy_start",
 		id = 41083001,
 		trigger_param = {
@@ -38156,14 +38156,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41084000] = {
-		controller = "PayRefrigeratorLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorLeftFootIK",
 		action_emote = "",
 		id = 41084000,
 		trigger_param = {
@@ -38221,14 +38221,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[41084001] = {
-		controller = "PayRefrigeratorChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 10517,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayRefrigeratorChestIK2",
 		action_emote = "face_smile_start",
 		id = 41084001,
 		trigger_param = {
@@ -38300,14 +38300,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50011000] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 50011000,
 		trigger_param = {
@@ -38379,14 +38379,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50011001] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 50011001,
 		trigger_param = {
@@ -38444,14 +38444,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50012000] = {
-		controller = "BedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedHeadIK",
 		action_emote = "Face_smile_start",
 		id = 50012000,
 		trigger_param = {
@@ -38523,14 +38523,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50013000] = {
-		controller = "BedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedButtIK",
 		action_emote = "Face_shy_start",
 		id = 50013000,
 		trigger_param = {
@@ -38602,14 +38602,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50021000] = {
-		controller = "TableRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 50021000,
 		trigger_param = {
@@ -38667,14 +38667,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50022000] = {
-		controller = "TableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableButtIK",
 		action_emote = "Face_smile_start",
 		id = 50022000,
 		trigger_param = {
@@ -38746,14 +38746,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50023000] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "Face_smile_start",
 		id = 50023000,
 		trigger_param = {
@@ -38825,14 +38825,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50023001] = {
-		controller = "TableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 50023001,
 		trigger_param = {
@@ -38890,14 +38890,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50031000] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 50031000,
 		trigger_param = {
@@ -38955,14 +38955,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50032000] = {
-		controller = "SofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 50032000,
 		trigger_param = {
@@ -39020,14 +39020,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50033000] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "Face_amazed_start",
 		id = 50033000,
 		trigger_param = {
@@ -39099,14 +39099,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50033001] = {
-		controller = "SofaLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 50033001,
 		trigger_param = {
@@ -39164,14 +39164,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50041000] = {
-		controller = "PayBedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 50041000,
 		trigger_param = {
@@ -39229,14 +39229,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50041001] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 50041001,
 		trigger_param = {
@@ -39294,14 +39294,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50042000] = {
-		controller = "PayBedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 50042000,
 		trigger_param = {
@@ -39359,14 +39359,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50042001] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 50042001,
 		trigger_param = {
@@ -39438,14 +39438,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50043000] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "Face_shy_start",
 		id = 50043000,
 		trigger_param = {
@@ -39517,14 +39517,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50051000] = {
-		controller = "PayPipaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaChestIK",
 		action_emote = "Face_think_start",
 		id = 50051000,
 		trigger_param = {
@@ -39596,14 +39596,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50051001] = {
-		controller = "PayPipaThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaThighIK",
 		action_emote = "Face_smile_start",
 		id = 50051001,
 		trigger_param = {
@@ -39661,14 +39661,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50051002] = {
-		controller = "PayPipaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaLeftHandIK",
 		action_emote = "Face_think_start",
 		id = 50051002,
 		trigger_param = {
@@ -39726,14 +39726,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50052000] = {
-		controller = "PayPipaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaHeadIK",
 		action_emote = "Face_amazed_start",
 		id = 50052000,
 		trigger_param = {
@@ -39805,14 +39805,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50052001] = {
-		controller = "PayPipaChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaChestIK2",
 		action_emote = "Face_think_start",
 		id = 50052001,
 		trigger_param = {
@@ -39884,14 +39884,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50053000] = {
-		controller = "PayPipaChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaChestIK2",
 		action_emote = "Face_amazed_start",
 		id = 50053000,
 		trigger_param = {
@@ -39963,14 +39963,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50053001] = {
-		controller = "PayPipaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaRightFootIK",
 		action_emote = "Face_smile_start",
 		id = 50053001,
 		trigger_param = {
@@ -40028,14 +40028,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50054000] = {
-		controller = "PayPipaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaButtIK",
 		action_emote = "Face_think_start",
 		id = 50054000,
 		trigger_param = {
@@ -40107,14 +40107,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50061000] = {
-		controller = "PayTableLeftFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableLeftFootIK1",
 		action_emote = "Face_smile_start",
 		id = 50061000,
 		trigger_param = {
@@ -40172,14 +40172,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50062000] = {
-		controller = "PayTableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableChestIK",
 		action_emote = "Face_think_start",
 		id = 50062000,
 		trigger_param = {
@@ -40251,14 +40251,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50062001] = {
-		controller = "PayTableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableButtIK",
 		action_emote = "Face_think_start",
 		id = 50062001,
 		trigger_param = {
@@ -40330,14 +40330,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50063000] = {
-		controller = "PayTableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableHeadIK",
 		action_emote = "Face_amazed_start",
 		id = 50063000,
 		trigger_param = {
@@ -40409,14 +40409,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50063001] = {
-		controller = "PayTableLeftFootIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableLeftFootIK2",
 		action_emote = "Face_smile_start",
 		id = 50063001,
 		trigger_param = {
@@ -40474,14 +40474,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[50063002] = {
-		controller = "PayTableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableChestIK",
 		action_emote = "Face_think_start",
 		id = 50063002,
 		trigger_param = {
@@ -40553,14 +40553,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51011000] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 51011000,
 		trigger_param = {
@@ -40632,14 +40632,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51011001] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 51011001,
 		trigger_param = {
@@ -40697,14 +40697,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51012000] = {
-		controller = "BedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedHeadIK",
 		action_emote = "Face_smile_start",
 		id = 51012000,
 		trigger_param = {
@@ -40776,14 +40776,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51013000] = {
-		controller = "BedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedButtIK",
 		action_emote = "Face_shy_start",
 		id = 51013000,
 		trigger_param = {
@@ -40855,14 +40855,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51021000] = {
-		controller = "TableRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 51021000,
 		trigger_param = {
@@ -40920,14 +40920,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51022000] = {
-		controller = "TableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableButtIK",
 		action_emote = "Face_smile_start",
 		id = 51022000,
 		trigger_param = {
@@ -40999,14 +40999,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51023000] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "Face_smile_start",
 		id = 51023000,
 		trigger_param = {
@@ -41078,14 +41078,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51023001] = {
-		controller = "TableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 51023001,
 		trigger_param = {
@@ -41143,14 +41143,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51031000] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 51031000,
 		trigger_param = {
@@ -41208,14 +41208,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51032000] = {
-		controller = "SofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 51032000,
 		trigger_param = {
@@ -41273,14 +41273,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51033000] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "Face_amazed_start",
 		id = 51033000,
 		trigger_param = {
@@ -41352,14 +41352,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51033001] = {
-		controller = "SofaLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 51033001,
 		trigger_param = {
@@ -41417,14 +41417,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51041000] = {
-		controller = "PayBedRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 51041000,
 		trigger_param = {
@@ -41482,14 +41482,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51041001] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 51041001,
 		trigger_param = {
@@ -41547,14 +41547,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51042000] = {
-		controller = "PayBedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 51042000,
 		trigger_param = {
@@ -41612,14 +41612,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51042001] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 51042001,
 		trigger_param = {
@@ -41691,14 +41691,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51043000] = {
-		controller = "PayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedButtIK",
 		action_emote = "Face_shy_start",
 		id = 51043000,
 		trigger_param = {
@@ -41770,14 +41770,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51091000] = {
-		controller = "SofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 51091000,
 		trigger_param = {
@@ -41835,14 +41835,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51091001] = {
-		controller = "CafeHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeHeadIK",
 		action_emote = "Face_smile_start",
 		id = 51091001,
 		trigger_param = {
@@ -41914,14 +41914,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51092000] = {
-		controller = "SofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 51092000,
 		trigger_param = {
@@ -41979,14 +41979,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51092001] = {
-		controller = "CafeChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "CafeChestIK2",
 		action_emote = "Face_amazed_start",
 		id = 51092001,
 		trigger_param = {
@@ -42058,13 +42058,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[59999900] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 59999900,
 		trigger_param = {
@@ -42140,13 +42140,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[59999901] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_smile_start",
 		id = 59999901,
 		trigger_param = {
@@ -42222,13 +42222,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[59999902] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 59999902,
 		trigger_param = {
@@ -42304,13 +42304,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[59999910] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		controller = "SofaChestIK",
 		action_emote = "Face_amazed_start",
 		id = 59999910,
 		trigger_param = {
@@ -42386,13 +42386,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[59999911] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		controller = "BedRightThighIK",
 		action_emote = "Face_smile_start",
 		id = 59999911,
 		trigger_param = {
@@ -42454,13 +42454,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[59999912] = {
-		controller = "PayPipaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 30707,
 		back_time = 1,
+		head_track = "",
+		controller = "PayPipaLeftHandIK",
 		action_emote = "Face_smile_start",
 		id = 59999912,
 		trigger_param = {
@@ -42522,14 +42522,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51051000] = {
-		controller = "PayPipaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaChestIK",
 		action_emote = "Face_think_start",
 		id = 51051000,
 		trigger_param = {
@@ -42601,14 +42601,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51051001] = {
-		controller = "PayPipaThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaThighIK",
 		action_emote = "Face_smile_start",
 		id = 51051001,
 		trigger_param = {
@@ -42666,14 +42666,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51051002] = {
-		controller = "PayPipaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaLeftHandIK",
 		action_emote = "Face_think_start",
 		id = 51051002,
 		trigger_param = {
@@ -42731,14 +42731,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51052000] = {
-		controller = "PayPipaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaHeadIK",
 		action_emote = "Face_amazed_start",
 		id = 51052000,
 		trigger_param = {
@@ -42810,14 +42810,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51052001] = {
-		controller = "PayPipaChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaChestIK2",
 		action_emote = "Face_think_start",
 		id = 51052001,
 		trigger_param = {
@@ -42889,14 +42889,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51053000] = {
-		controller = "PayPipaChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaChestIK2",
 		action_emote = "Face_amazed_start",
 		id = 51053000,
 		trigger_param = {
@@ -42968,14 +42968,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51053001] = {
-		controller = "PayPipaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaRightFootIK",
 		action_emote = "Face_smile_start",
 		id = 51053001,
 		trigger_param = {
@@ -43033,14 +43033,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51054000] = {
-		controller = "PayPipaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayPipaButtIK",
 		action_emote = "Face_think_start",
 		id = 51054000,
 		trigger_param = {
@@ -43112,14 +43112,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51061000] = {
-		controller = "PayTableLeftFootIK1",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableLeftFootIK1",
 		action_emote = "Face_smile_start",
 		id = 51061000,
 		trigger_param = {
@@ -43177,14 +43177,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51062000] = {
-		controller = "PayTableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableChestIK",
 		action_emote = "Face_think_start",
 		id = 51062000,
 		trigger_param = {
@@ -43256,14 +43256,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51062001] = {
-		controller = "PayTableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableButtIK",
 		action_emote = "Face_think_start",
 		id = 51062001,
 		trigger_param = {
@@ -43335,14 +43335,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51063000] = {
-		controller = "PayTableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableHeadIK",
 		action_emote = "Face_amazed_start",
 		id = 51063000,
 		trigger_param = {
@@ -43414,14 +43414,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51063001] = {
-		controller = "PayTableLeftFootIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableLeftFootIK2",
 		action_emote = "Face_smile_start",
 		id = 51063001,
 		trigger_param = {
@@ -43479,14 +43479,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[51063002] = {
-		controller = "PayTableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 30707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayTableChestIK",
 		action_emote = "Face_think_start",
 		id = 51063002,
 		trigger_param = {
@@ -43558,14 +43558,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60011000] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 60011000,
 		trigger_param = {
@@ -43623,14 +43623,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60012000] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 60012000,
 		trigger_param = {
@@ -43704,14 +43704,14 @@ end)()
 end)()
 ;(function()
 	pg.base.dorm3d_ik[60013000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "Face_shy_start",
 		id = 60013000,
 		trigger_param = {
@@ -43769,14 +43769,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60021000] = {
-		controller = "TableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableChestIK",
 		action_emote = "Face_amazed_start",
 		id = 60021000,
 		trigger_param = {
@@ -43848,14 +43848,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60022000] = {
-		controller = "TableLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableLeftHandIK",
 		action_emote = "Face_shy_start",
 		id = 60022000,
 		trigger_param = {
@@ -43913,14 +43913,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60023000] = {
-		controller = "TableRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightFootIK",
 		action_emote = "Face_smile_start",
 		id = 60023000,
 		trigger_param = {
@@ -43978,14 +43978,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60023001] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "Face_smile_start",
 		id = 60023001,
 		trigger_param = {
@@ -44057,14 +44057,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60031000] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "Face_amazed_start",
 		id = 60031000,
 		trigger_param = {
@@ -44136,14 +44136,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60032000] = {
-		controller = "SofaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 60032000,
 		trigger_param = {
@@ -44201,14 +44201,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60032001] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 60032001,
 		trigger_param = {
@@ -44266,14 +44266,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60033000] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "Face_shy_start",
 		id = 60033000,
 		trigger_param = {
@@ -44345,14 +44345,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60041000] = {
-		controller = "PayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedHeadIK",
 		action_emote = "Face_smile_start",
 		id = 60041000,
 		trigger_param = {
@@ -44424,14 +44424,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60042000] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 60042000,
 		trigger_param = {
@@ -44503,14 +44503,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60043000] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 60043000,
 		trigger_param = {
@@ -44568,14 +44568,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60043001] = {
-		controller = "PayBedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 60043001,
 		trigger_param = {
@@ -44633,14 +44633,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60043002] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 60043002,
 		trigger_param = {
@@ -44712,14 +44712,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60051000] = {
-		controller = "PayDeskLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskLeftFootIK",
 		action_emote = "Face_amazed_start",
 		id = 60051000,
 		trigger_param = {
@@ -44777,14 +44777,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60051001] = {
-		controller = "PayDeskChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK",
 		action_emote = "Face_shy_start",
 		id = 60051001,
 		trigger_param = {
@@ -44856,14 +44856,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60052000] = {
-		controller = "PayDeskRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 1.2,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskRightFootIK",
 		action_emote = "Face_amazed_start",
 		id = 60052000,
 		trigger_param = {
@@ -44921,14 +44921,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60052002] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 60052002,
 		trigger_param = {
@@ -45000,14 +45000,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60053000] = {
-		controller = "PayDeskLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskLeftHandIK",
 		action_emote = "Face_smile_start",
 		id = 60053000,
 		trigger_param = {
@@ -45065,14 +45065,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60053001] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 60053001,
 		trigger_param = {
@@ -45144,14 +45144,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60053002] = {
-		controller = "PayDeskLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskLeftThighIK",
 		action_emote = "Face_amazed_start",
 		id = 60053002,
 		trigger_param = {
@@ -45209,14 +45209,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60053003] = {
-		controller = "PayDeskButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskButtIK",
 		action_emote = "Face_think_start",
 		id = 60053003,
 		trigger_param = {
@@ -45288,14 +45288,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60061000] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "Face_amazed_start",
 		id = 60061000,
 		trigger_param = {
@@ -45353,14 +45353,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60061001] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 60061001,
 		trigger_param = {
@@ -45432,14 +45432,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60062000] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 60062000,
 		trigger_param = {
@@ -45511,14 +45511,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60063000] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 60063000,
 		trigger_param = {
@@ -45590,14 +45590,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60063001] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 60063001,
 		trigger_param = {
@@ -45655,14 +45655,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60071000] = {
-		controller = "PaySpChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpChestIK",
 		action_emote = "Face_angry_start",
 		id = 60071000,
 		trigger_param = {
@@ -45734,14 +45734,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60072000] = {
-		controller = "PaySpChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpChestIK2",
 		action_emote = "Face_shy_start",
 		id = 60072000,
 		trigger_param = {
@@ -45813,14 +45813,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60072001] = {
-		controller = "PaySpHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpHeadIK",
 		action_emote = "Face_helpless_start",
 		id = 60072001,
 		trigger_param = {
@@ -45892,14 +45892,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60073000] = {
-		controller = "PaySpChestIK3",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpChestIK3",
 		action_emote = "Face_shy_start",
 		id = 60073000,
 		trigger_param = {
@@ -45971,14 +45971,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60073001] = {
-		controller = "PaySPLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySPLeftThighIK",
 		action_emote = "Face_shame_start",
 		id = 60073001,
 		trigger_param = {
@@ -46036,14 +46036,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60073002] = {
-		controller = "PaySpHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpHandIK",
 		action_emote = "Face_smile_start",
 		id = 60073002,
 		trigger_param = {
@@ -46101,14 +46101,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[60074000] = {
-		controller = "PaySpHeadIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpHeadIK2",
 		action_emote = "Face_helpless_start",
 		id = 60074000,
 		trigger_param = {
@@ -46180,14 +46180,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61011000] = {
-		controller = "BedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 61011000,
 		trigger_param = {
@@ -46245,14 +46245,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61012000] = {
-		controller = "BedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 61012000,
 		trigger_param = {
@@ -46324,14 +46324,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61013000] = {
-		controller = "BedLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 61013000,
 		trigger_param = {
@@ -46389,14 +46389,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61021000] = {
-		controller = "TableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableChestIK",
 		action_emote = "Face_amazed_start",
 		id = 61021000,
 		trigger_param = {
@@ -46468,14 +46468,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61022000] = {
-		controller = "TableLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 61022000,
 		trigger_param = {
@@ -46533,14 +46533,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61023000] = {
-		controller = "TableRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableRightFootIK",
 		action_emote = "Face_smile_start",
 		id = 61023000,
 		trigger_param = {
@@ -46598,14 +46598,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61023001] = {
-		controller = "TableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "TableHeadIK",
 		action_emote = "Face_shy_start",
 		id = 61023001,
 		trigger_param = {
@@ -46677,14 +46677,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61031000] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaChestIK",
 		action_emote = "Face_amazed_start",
 		id = 61031000,
 		trigger_param = {
@@ -46756,14 +46756,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61032000] = {
-		controller = "SofaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftHandIK",
 		action_emote = "Face_amazed_start",
 		id = 61032000,
 		trigger_param = {
@@ -46821,14 +46821,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61032001] = {
-		controller = "SofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 61032001,
 		trigger_param = {
@@ -46886,14 +46886,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61033000] = {
-		controller = "SofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "SofaHeadIK",
 		action_emote = "Face_shy_start",
 		id = 61033000,
 		trigger_param = {
@@ -46965,14 +46965,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61041000] = {
-		controller = "PayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedHeadIK",
 		action_emote = "Face_smile_start",
 		id = 61041000,
 		trigger_param = {
@@ -47044,14 +47044,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61042000] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 61042000,
 		trigger_param = {
@@ -47123,14 +47123,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61043000] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 61043000,
 		trigger_param = {
@@ -47188,14 +47188,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61043001] = {
-		controller = "PayBedLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftThighIK",
 		action_emote = "Face_shy_start",
 		id = 61043001,
 		trigger_param = {
@@ -47253,14 +47253,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61043002] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 61043002,
 		trigger_param = {
@@ -47332,14 +47332,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61051000] = {
-		controller = "PayDeskLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskLeftFootIK",
 		action_emote = "Face_amazed_start",
 		id = 61051000,
 		trigger_param = {
@@ -47397,14 +47397,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61051001] = {
-		controller = "PayDeskChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK",
 		action_emote = "Face_shy_start",
 		id = 61051001,
 		trigger_param = {
@@ -47476,14 +47476,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61052000] = {
-		controller = "PayDeskRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 1.2,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskRightFootIK",
 		action_emote = "Face_amazed_start",
 		id = 61052000,
 		trigger_param = {
@@ -47541,14 +47541,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61052002] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 61052002,
 		trigger_param = {
@@ -47620,14 +47620,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61053000] = {
-		controller = "PayDeskLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskLeftHandIK",
 		action_emote = "Face_smile_start",
 		id = 61053000,
 		trigger_param = {
@@ -47685,14 +47685,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61053001] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 61053001,
 		trigger_param = {
@@ -47764,14 +47764,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61053002] = {
-		controller = "PayDeskLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskLeftThighIK",
 		action_emote = "Face_amazed_start",
 		id = 61053002,
 		trigger_param = {
@@ -47829,14 +47829,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61053003] = {
-		controller = "PayDeskButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskButtIK",
 		action_emote = "Face_think_start",
 		id = 61053003,
 		trigger_param = {
@@ -47908,14 +47908,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61061000] = {
-		controller = "BedRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "BedRightThighIK",
 		action_emote = "Face_amazed_start",
 		id = 61061000,
 		trigger_param = {
@@ -47973,14 +47973,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61061001] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 61061001,
 		trigger_param = {
@@ -48052,14 +48052,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61062000] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 61062000,
 		trigger_param = {
@@ -48131,14 +48131,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61063000] = {
-		controller = "PayDeskChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayDeskChestIK2",
 		action_emote = "Face_shy_start",
 		id = 61063000,
 		trigger_param = {
@@ -48210,14 +48210,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61063001] = {
-		controller = "PayBedLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.8,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedLeftFootIK",
 		action_emote = "Face_smile_start",
 		id = 61063001,
 		trigger_param = {
@@ -48275,14 +48275,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61071000] = {
-		controller = "PaySpChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpChestIK",
 		action_emote = "Face_angry_start",
 		id = 61071000,
 		trigger_param = {
@@ -48354,14 +48354,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61072000] = {
-		controller = "PaySpChestIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpChestIK2",
 		action_emote = "Face_shy_start",
 		id = 61072000,
 		trigger_param = {
@@ -48433,14 +48433,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61072001] = {
-		controller = "PaySpHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpHeadIK",
 		action_emote = "Face_helpless_start",
 		id = 61072001,
 		trigger_param = {
@@ -48512,14 +48512,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61073000] = {
-		controller = "PaySpChestIK3",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.3,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpChestIK3",
 		action_emote = "Face_shy_start",
 		id = 61073000,
 		trigger_param = {
@@ -48591,14 +48591,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61073001] = {
-		controller = "PaySPLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySPLeftThighIK",
 		action_emote = "Face_shame_start",
 		id = 61073001,
 		trigger_param = {
@@ -48656,14 +48656,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61073002] = {
-		controller = "PaySpHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpHandIK",
 		action_emote = "Face_smile_start",
 		id = 61073002,
 		trigger_param = {
@@ -48721,14 +48721,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61074000] = {
-		controller = "PaySpHeadIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "PaySpHeadIK2",
 		action_emote = "Face_helpless_start",
 		id = 61074000,
 		trigger_param = {
@@ -48800,14 +48800,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61091000] = {
-		controller = "CofeChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "CofeChestIK",
 		action_emote = "Face_amazed_start",
 		id = 61091000,
 		trigger_param = {
@@ -48879,14 +48879,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61091001] = {
-		controller = "CofeHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.7,
+		head_track = "",
+		timeline_action = "",
+		controller = "CofeHeadIK",
 		action_emote = "Face_shy_start",
 		id = 61091001,
 		trigger_param = {
@@ -48958,14 +48958,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61092000] = {
-		controller = "CofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "CofaRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 61092000,
 		trigger_param = {
@@ -49023,14 +49023,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[61092001] = {
-		controller = "PayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "PayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 61092001,
 		trigger_param = {
@@ -49102,13 +49102,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[69999901] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		controller = "SofaChestIK",
 		action_emote = "Face_smile_start",
 		id = 69999901,
 		trigger_param = {
@@ -49184,13 +49184,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[69999902] = {
-		controller = "PayPipaLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		controller = "PayPipaLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 69999902,
 		trigger_param = {
@@ -49252,13 +49252,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[69999903] = {
-		controller = "SofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 49905,
 		back_time = 0.4,
+		head_track = "",
+		controller = "SofaChestIK",
 		action_emote = "Face_smile_start",
 		id = 69999903,
 		trigger_param = {
@@ -49334,14 +49334,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70011000] = {
-		controller = "NxBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxBedButtIK",
 		action_emote = "Face_shy_start",
 		id = 70011000,
 		trigger_param = {
@@ -49413,14 +49413,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70012000] = {
-		controller = "NxBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxBedHeadIK",
 		action_emote = "Face_smile_start",
 		id = 70012000,
 		trigger_param = {
@@ -49492,14 +49492,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70013000] = {
-		controller = "NxBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxBedChestIK",
 		action_emote = "Face_shy_start",
 		id = 70013000,
 		trigger_param = {
@@ -49571,14 +49571,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70021000] = {
-		controller = "NxFrameRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameRightThighIK",
 		action_emote = "Face_smile_start",
 		id = 70021000,
 		trigger_param = {
@@ -49636,14 +49636,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70022000] = {
-		controller = "NxFrameButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameButtIK",
 		action_emote = "Face_smile_start",
 		id = 70022000,
 		trigger_param = {
@@ -49715,14 +49715,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70023000] = {
-		controller = "NxFrameLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 70023000,
 		trigger_param = {
@@ -49780,14 +49780,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70023001] = {
-		controller = "NxFrameChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameChestIK",
 		action_emote = "Face_shy_start",
 		id = 70023001,
 		trigger_param = {
@@ -49859,14 +49859,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70031000] = {
-		controller = "NxSofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaChestIK",
 		action_emote = "Face_shy_start",
 		id = 70031000,
 		trigger_param = {
@@ -49938,14 +49938,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70032000] = {
-		controller = "NxSofaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaButtIK",
 		action_emote = "Face_smile_start",
 		id = 70032000,
 		trigger_param = {
@@ -50017,14 +50017,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70032001] = {
-		controller = "NxSofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 70032001,
 		trigger_param = {
@@ -50082,14 +50082,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70033000] = {
-		controller = "NxSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaHeadIK",
 		action_emote = "Face_happy_start",
 		id = 70033000,
 		trigger_param = {
@@ -50161,14 +50161,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70041000] = {
-		controller = "NxPayFrameHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameHeadIK",
 		action_emote = "Face_shy_start",
 		id = 70041000,
 		trigger_param = {
@@ -50240,14 +50240,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70041001] = {
-		controller = "NxPayFrameChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameChestIK",
 		action_emote = "Face_smile_start",
 		id = 70041001,
 		trigger_param = {
@@ -50319,14 +50319,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70042000] = {
-		controller = "NxPayFrameLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 3,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameLeftFootIK",
 		action_emote = "Face_think_start",
 		id = 70042000,
 		trigger_param = {
@@ -50384,14 +50384,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70042001] = {
-		controller = "NxPayFrameButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameButtIK",
 		action_emote = "Face_think_start",
 		id = 70042001,
 		trigger_param = {
@@ -50463,14 +50463,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70043000] = {
-		controller = "NxPayFrameRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameRightThighIK",
 		action_emote = "Face_happy_start",
 		id = 70043000,
 		trigger_param = {
@@ -50528,14 +50528,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70044001] = {
-		controller = "NxPayFrameLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameLeftHandIK",
 		action_emote = "Face_shy_start",
 		id = 70044001,
 		trigger_param = {
@@ -50593,14 +50593,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70044002] = {
-		controller = "NxPayFrameButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameButtIK",
 		action_emote = "Face_amazed_start",
 		id = 70044002,
 		trigger_param = {
@@ -50672,14 +50672,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70051000] = {
-		controller = "NxPayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedHeadIK",
 		action_emote = "Face_shy_start",
 		id = 70051000,
 		trigger_param = {
@@ -50751,14 +50751,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70053000] = {
-		controller = "NxPayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 70053000,
 		trigger_param = {
@@ -50830,14 +50830,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70053001] = {
-		controller = "NxPayBedHeadIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedHeadIK2",
 		action_emote = "Face_shy_start",
 		id = 70053001,
 		trigger_param = {
@@ -50909,14 +50909,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70054000] = {
-		controller = "NxPayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedButtIK",
 		action_emote = "Face_amazed_start",
 		id = 70054000,
 		trigger_param = {
@@ -50988,13 +50988,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[79999901] = {
-		controller = "NxPayFrameHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		controller = "NxPayFrameHeadIK",
 		action_emote = "Face_smile_start",
 		id = 79999901,
 		trigger_param = {
@@ -51072,13 +51072,13 @@ end)()
 end)()
 ;(function()
 	pg.base.dorm3d_ik[79999902] = {
-		controller = "NxPayFrameChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		controller = "NxPayFrameChestIK",
 		action_emote = "Face_happy_start",
 		id = 79999902,
 		trigger_param = {
@@ -51154,13 +51154,13 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[79999903] = {
-		controller = "NxPayFrameHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		controller = "NxPayFrameHeadIK",
 		action_emote = "Face_smile_start",
 		id = 79999903,
 		trigger_param = {
@@ -51236,14 +51236,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70111000] = {
-		controller = "NxBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxBedButtIK",
 		action_emote = "Face_shy_start",
 		id = 70111000,
 		trigger_param = {
@@ -51315,14 +51315,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70112000] = {
-		controller = "NxBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxBedHeadIK",
 		action_emote = "Face_smile_start",
 		id = 70112000,
 		trigger_param = {
@@ -51394,14 +51394,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70113000] = {
-		controller = "NxBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxBedChestIK",
 		action_emote = "Face_shy_start",
 		id = 70113000,
 		trigger_param = {
@@ -51473,14 +51473,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70121000] = {
-		controller = "NxFrameRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameRightThighIK",
 		action_emote = "Face_smile_start",
 		id = 70121000,
 		trigger_param = {
@@ -51538,14 +51538,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70122000] = {
-		controller = "NxFrameButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameButtIK",
 		action_emote = "Face_smile_start",
 		id = 70122000,
 		trigger_param = {
@@ -51617,14 +51617,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70123000] = {
-		controller = "NxFrameLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameLeftHandIK",
 		action_emote = "Face_happy_start",
 		id = 70123000,
 		trigger_param = {
@@ -51682,14 +51682,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70123001] = {
-		controller = "NxFrameChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxFrameChestIK",
 		action_emote = "Face_shy_start",
 		id = 70123001,
 		trigger_param = {
@@ -51761,14 +51761,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70131000] = {
-		controller = "NxSofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaChestIK",
 		action_emote = "Face_shy_start",
 		id = 70131000,
 		trigger_param = {
@@ -51840,14 +51840,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70132000] = {
-		controller = "NxSofaButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaButtIK",
 		action_emote = "Face_smile_start",
 		id = 70132000,
 		trigger_param = {
@@ -51919,14 +51919,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70132001] = {
-		controller = "NxSofaRightHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 1,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaRightHandIK",
 		action_emote = "Face_smile_start",
 		id = 70132001,
 		trigger_param = {
@@ -51984,14 +51984,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[70133000] = {
-		controller = "NxSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxSofaHeadIK",
 		action_emote = "Face_happy_start",
 		id = 70133000,
 		trigger_param = {
@@ -52063,14 +52063,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71041000] = {
-		controller = "NxPayFrameHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameHeadIK",
 		action_emote = "Face_shy_start",
 		id = 71041000,
 		trigger_param = {
@@ -52142,14 +52142,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71041001] = {
-		controller = "NxPayFrameChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameChestIK",
 		action_emote = "Face_smile_start",
 		id = 71041001,
 		trigger_param = {
@@ -52221,14 +52221,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71042000] = {
-		controller = "NxPayFrameLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 3,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameLeftFootIK",
 		action_emote = "Face_think_start",
 		id = 71042000,
 		trigger_param = {
@@ -52286,14 +52286,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71042001] = {
-		controller = "NxPayFrameButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameButtIK",
 		action_emote = "Face_think_start",
 		id = 71042001,
 		trigger_param = {
@@ -52365,14 +52365,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71043000] = {
-		controller = "NxPayFrameRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameRightThighIK",
 		action_emote = "Face_happy_start",
 		id = 71043000,
 		trigger_param = {
@@ -52430,14 +52430,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71044001] = {
-		controller = "NxPayFrameLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameLeftHandIK",
 		action_emote = "Face_shy_start",
 		id = 71044001,
 		trigger_param = {
@@ -52495,14 +52495,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71044002] = {
-		controller = "NxPayFrameButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayFrameButtIK",
 		action_emote = "Face_amazed_start",
 		id = 71044002,
 		trigger_param = {
@@ -52574,14 +52574,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71051000] = {
-		controller = "NxPayBedHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedHeadIK",
 		action_emote = "Face_shy_start",
 		id = 71051000,
 		trigger_param = {
@@ -52653,14 +52653,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71053000] = {
-		controller = "NxPayBedChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedChestIK",
 		action_emote = "Face_amazed_start",
 		id = 71053000,
 		trigger_param = {
@@ -52732,14 +52732,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71053001] = {
-		controller = "NxPayBedHeadIK2",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedHeadIK2",
 		action_emote = "Face_shy_start",
 		id = 71053001,
 		trigger_param = {
@@ -52811,14 +52811,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[71054000] = {
-		controller = "NxPayBedButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 79902,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "NxPayBedButtIK",
 		action_emote = "Face_amazed_start",
 		id = 71054000,
 		trigger_param = {
@@ -52890,14 +52890,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80011000] = {
-		controller = "YcFreeTableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeTableLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 80011000,
 		trigger_param = {
@@ -52955,14 +52955,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80012000] = {
-		controller = "YcFreeSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaHeadIK",
 		action_emote = "Face_shy_start",
 		id = 80012000,
 		trigger_param = {
@@ -53034,14 +53034,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80013000] = {
-		controller = "YcFreeSofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "`",
 		char_id = 20707,
 		back_time = 3,
+		head_track = "",
+		timeline_action = "`",
+		controller = "YcFreeSofaLeftFootIK",
 		action_emote = "Face_shy_start",
 		id = 80013000,
 		trigger_param = {
@@ -53099,14 +53099,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80021000] = {
-		controller = "YcFreeTableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeTableButtIK",
 		action_emote = "Face_shy_start",
 		id = 80021000,
 		trigger_param = {
@@ -53178,14 +53178,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80022000] = {
-		controller = "YcFreeSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaHeadIK",
 		action_emote = "Face_smile_start",
 		id = 80022000,
 		trigger_param = {
@@ -53257,14 +53257,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80023000] = {
-		controller = "YcFreeTableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeTableLeftThighIK",
 		action_emote = "Face_shy_start",
 		id = 80023000,
 		trigger_param = {
@@ -53322,14 +53322,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80031000] = {
-		controller = "YcFreeSofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaRightFootIK",
 		action_emote = "Face_smile_start",
 		id = 80031000,
 		trigger_param = {
@@ -53387,14 +53387,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80032000] = {
-		controller = "YcFreeSofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaChestIK",
 		action_emote = "Face_shy_start",
 		id = 80032000,
 		trigger_param = {
@@ -53466,14 +53466,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80033000] = {
-		controller = "YcFreeSofaRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaRightThighIK",
 		action_emote = "Face_shy_start",
 		id = 80033000,
 		trigger_param = {
@@ -53531,14 +53531,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80041000] = {
-		controller = "YcPayTableRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableRightThighIK",
 		action_emote = "Face_shy_start",
 		id = 80041000,
 		trigger_param = {
@@ -53596,14 +53596,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80041001] = {
-		controller = "YcPayTableLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 3,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableLeftFootIK",
 		action_emote = "Face_think_start",
 		id = 80041001,
 		trigger_param = {
@@ -53661,14 +53661,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80042000] = {
-		controller = "YcFreeSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaHeadIK",
 		action_emote = "Face_smile_start",
 		id = 80042000,
 		trigger_param = {
@@ -53740,14 +53740,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80042001] = {
-		controller = "YcPayTableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 80042001,
 		trigger_param = {
@@ -53805,14 +53805,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80043000] = {
-		controller = "YcPayTableLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableLeftHandIK",
 		action_emote = "Face_smile_start",
 		id = 80043000,
 		trigger_param = {
@@ -53870,14 +53870,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80044000] = {
-		controller = "YcPayTableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableChestIK",
 		action_emote = "Face_shy_start",
 		id = 80044000,
 		trigger_param = {
@@ -53949,14 +53949,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80044001] = {
-		controller = "YcPayTableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableHeadIK",
 		action_emote = "Face_smile_start",
 		id = 80044001,
 		trigger_param = {
@@ -54028,14 +54028,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[80044002] = {
-		controller = "YcPayTableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableButtIK",
 		action_emote = "Face_think_start",
 		id = 80044002,
 		trigger_param = {
@@ -54107,14 +54107,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81011000] = {
-		controller = "YcFreeTableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeTableLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 81011000,
 		trigger_param = {
@@ -54172,14 +54172,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81012000] = {
-		controller = "YcFreeSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaHeadIK",
 		action_emote = "Face_shy_start",
 		id = 81012000,
 		trigger_param = {
@@ -54251,14 +54251,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81013000] = {
-		controller = "YcFreeSofaLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "`",
 		char_id = 20707,
 		back_time = 3,
+		head_track = "",
+		timeline_action = "`",
+		controller = "YcFreeSofaLeftFootIK",
 		action_emote = "Face_shy_start",
 		id = 81013000,
 		trigger_param = {
@@ -54316,14 +54316,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81021000] = {
-		controller = "YcFreeTableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeTableButtIK",
 		action_emote = "Face_shy_start",
 		id = 81021000,
 		trigger_param = {
@@ -54395,14 +54395,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81022000] = {
-		controller = "YcFreeSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaHeadIK",
 		action_emote = "Face_smile_start",
 		id = 81022000,
 		trigger_param = {
@@ -54474,14 +54474,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81023000] = {
-		controller = "YcFreeTableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeTableLeftThighIK",
 		action_emote = "Face_shy_start",
 		id = 81023000,
 		trigger_param = {
@@ -54539,14 +54539,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81031000] = {
-		controller = "YcFreeSofaRightFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaRightFootIK",
 		action_emote = "Face_smile_start",
 		id = 81031000,
 		trigger_param = {
@@ -54604,14 +54604,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81032000] = {
-		controller = "YcFreeSofaChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaChestIK",
 		action_emote = "Face_shy_start",
 		id = 81032000,
 		trigger_param = {
@@ -54683,14 +54683,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81033000] = {
-		controller = "YcFreeSofaRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaRightThighIK",
 		action_emote = "Face_shy_start",
 		id = 81033000,
 		trigger_param = {
@@ -54748,14 +54748,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81041000] = {
-		controller = "YcPayTableRightThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableRightThighIK",
 		action_emote = "Face_shy_start",
 		id = 81041000,
 		trigger_param = {
@@ -54813,14 +54813,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81041001] = {
-		controller = "YcPayTableLeftFootIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 3,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableLeftFootIK",
 		action_emote = "Face_think_start",
 		id = 81041001,
 		trigger_param = {
@@ -54878,14 +54878,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81042000] = {
-		controller = "YcFreeSofaHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcFreeSofaHeadIK",
 		action_emote = "Face_smile_start",
 		id = 81042000,
 		trigger_param = {
@@ -54957,14 +54957,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81042001] = {
-		controller = "YcPayTableLeftThighIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableLeftThighIK",
 		action_emote = "Face_smile_start",
 		id = 81042001,
 		trigger_param = {
@@ -55022,14 +55022,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81043000] = {
-		controller = "YcPayTableLeftHandIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableLeftHandIK",
 		action_emote = "Face_smile_start",
 		id = 81043000,
 		trigger_param = {
@@ -55087,14 +55087,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81044000] = {
-		controller = "YcPayTableChestIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableChestIK",
 		action_emote = "Face_shy_start",
 		id = 81044000,
 		trigger_param = {
@@ -55166,14 +55166,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81044001] = {
-		controller = "YcPayTableHeadIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableHeadIK",
 		action_emote = "Face_smile_start",
 		id = 81044001,
 		trigger_param = {
@@ -55245,14 +55245,14 @@ end)()
 		}
 	}
 	pg.base.dorm3d_ik[81044002] = {
-		controller = "YcPayTableButtIK",
-		head_track = "",
 		action_back_time = 0,
 		tip_offset = "",
 		tip_text = "",
-		timeline_action = "",
 		char_id = 20707,
 		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YcPayTableButtIK",
 		action_emote = "Face_think_start",
 		id = 81044002,
 		trigger_param = {

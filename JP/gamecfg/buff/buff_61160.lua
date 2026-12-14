@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "双发实心弹",
 	time = 0,
-	color = "yellow",
+	name = "双发实心弹",
+	init_effect = "",
+	id = 61160,
 	picture = "",
 	desc = "主炮炮击的暴击伤害提升20%",
 	stack = 1,
-	id = 61160,
+	color = "yellow",
 	icon = 61160,
 	last_effect = "",
 	effect_list = {

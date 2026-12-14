@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-suihuoproject",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "果てしない宇宙の中、とある灼熱の恒星が燃え続けている。",
 			typewriter = {
@@ -37,9 +37,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "灼熱の恒星の周辺、本来なら何も存在しない空間に、いくつかの未完成の半円形の骨格があった。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "無数の飛行船が骨格の周囲で忙しなく動き回っている。",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_324",
 			say = "太陽風が生み出した特異点を利用し、目的地とここの間を往来しながら、少しずつ骨格を充実させながら伸ばしていく。",
 			typewriter = {
@@ -243,30 +243,30 @@ return {
 			}
 		},
 		{
-			actor = 900530,
+			bgm = "theme-unknown-undefined",
 			side = 2,
 			bgName = "star_level_bg_493",
-			hideRecordIco = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 900530,
 			nameColor = "#A9F548FF",
 			say = "？？？·？？？",
-			bgm = "theme-unknown-undefined",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -277,24 +277,24 @@ return {
 			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_493",
-			nameColor = "#A9F548FF",
-			withoutActorName = true,
-			say = "蒼穹の彼方に、太陽よりも眩い光の塊が漂っている。",
 			hideRecordIco = true,
+			withoutActorName = true,
+			nameColor = "#A9F548FF",
+			say = "蒼穹の彼方に、太陽よりも眩い光の塊が漂っている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "？？",
 			say = "……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,8 +303,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900467,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -313,14 +313,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "？？",
 			say = "……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -329,8 +329,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900481,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -339,14 +339,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "？",
 			say = "もうみないで",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -355,8 +355,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 900284,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -365,14 +365,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "？",
 			say = "そろそろいこう",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -392,14 +392,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "？",
 			say = "こううんをいのるから",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,14 +419,14 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_493",
 			side = 2,
+			bgName = "star_level_bg_493",
 			dir = 1,
+			hideRecordIco = true,
+			actor = 900530,
 			actorName = "？",
 			say = "……タワー",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

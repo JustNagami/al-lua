@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
-			say = "蠢く純白の中で、玉座の少女が手を振った。",
 			bgm = "theme-underheaven",
+			say = "蠢く純白の中で、玉座の少女が手を振った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "霧の外からメトロスターライトへ侵入してきたと思わしきハイエロファントがいた。",
 			typewriter = {
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "ハイエロファントは蠢く純白の糸を手に取ると一瞬で白い冠に編み上げ、こちらの頭に乗せた。",
 			typewriter = {
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "ハイエロファントはそのまま複数個、編み上げた。",
 			typewriter = {
@@ -245,29 +245,29 @@ return {
 			}
 		},
 		{
-			actor = 900357,
-			side = 2,
 			bgName = "bg_underheaven_0",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
-			say = "▅全▊▇部▇▅▆喰らう▇▆▅",
 			bgm = "battle-thehierophantv",
+			actor = 900357,
+			nameColor = "#BDBDBD",
+			say = "▅全▊▇部▇▅▆喰らう▇▆▅",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

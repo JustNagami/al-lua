@@ -31,8 +31,8 @@ local function var_0_2(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4)
 	local var_1_4 = {
 		[arg_1_3.row] = {
 			[arg_1_3.column] = {
-				enemyCount = 0,
 				priority = 0,
+				enemyCount = 0,
 				path = {}
 			}
 		}

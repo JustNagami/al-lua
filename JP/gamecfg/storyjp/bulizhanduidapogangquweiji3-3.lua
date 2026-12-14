@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "story-battle-16bit-sfc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ブリ戦隊の最後の一人、特装型ブリMKIIIは目的地である――スーパーAI-TCのマシンルームへとたどり着いた。",
-			bgm = "story-battle-16bit-sfc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,10 +62,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900480,
 			actorName = "スーパーAI-TC",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "警告、マシンルームへの侵入を検知",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900480,
 			actorName = "スーパーAI-TC",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "誰？私のマシンルームに何しに来たの？",
 			typewriter = {
 				speed = 0.05,
@@ -100,12 +100,12 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お願い、「アセンション・ボックス」！スーパーAI-TCを元に戻してあげてプリン！",
 			typewriter = {
 				speed = 0.05,
@@ -113,8 +113,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

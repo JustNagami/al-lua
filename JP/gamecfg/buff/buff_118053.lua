@@ -1,7 +1,7 @@
 return {
-	init_effect = "jumeihuali_jianshi01",
-	name = "",
 	time = 3,
+	name = "",
+	init_effect = "jumeihuali_jianshi01",
 	picture = "",
 	desc = "",
 	stack = 1,

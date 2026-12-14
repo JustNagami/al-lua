@@ -1,12 +1,12 @@
 return {
-	time = 3,
-	name = "2026风帆四期 剧情战 我方风帆蛋船",
 	init_effect = "",
+	name = "2026风帆四期 剧情战 我方风帆蛋船",
+	time = 3,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201948,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCastSkill",

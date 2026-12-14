@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025约战联动 飞船组件升级 北联LV3",
 	init_effect = "",
+	name = "2025约战联动 飞船组件升级 北联LV3",
+	time = 0,
 	stack = 1,
 	id = 201579,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.03
+				number = 0.03,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

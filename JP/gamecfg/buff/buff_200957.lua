@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024威奇塔meta 狂战士之血",
 	time = 0,
+	name = "2024威奇塔meta 狂战士之血",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 99,
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.05
+				number = 0.05,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

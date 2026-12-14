@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_lingminmeta",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_TAG_EHC_lingminmeta"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.061
+					number = 0.061,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.072
+					number = 0.072,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.083
+					number = 0.083,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.094
+					number = 0.094,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.105
+					number = 0.105,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.116
+					number = 0.116,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.127
+					number = 0.127,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.138
+					number = 0.138,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
@@ -156,19 +156,19 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lingminmeta",
-					number = 0.15
+					number = 0.15,
+					attr = "DMG_TAG_EHC_lingminmeta"
 				}
 			}
 		}
 	},
-	color = "yellow",
+	id = 802343,
 	name = "",
 	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802343,
+	color = "yellow",
 	icon = 802343,
 	last_effect = ""
 }

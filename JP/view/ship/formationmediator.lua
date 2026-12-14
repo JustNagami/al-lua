@@ -111,9 +111,9 @@ function var_0_0.register(arg_1_0)
 		local var_13_5 = arg_1_0.commitEdit
 
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
+			useBlackBlock = true,
 			selectedMax = 1,
 			energyDisplay = true,
-			useBlackBlock = true,
 			selectedMin = var_13_0,
 			leastLimitMsg = i18n("ship_formationMediator_leastLimit"),
 			quitTeam = arg_13_1 ~= nil,

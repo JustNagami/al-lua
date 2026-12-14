@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 115260,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115260,
+	color = "red",
 	icon = 115260,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "dodgeRate",
+				number = 1500,
 				target = "TargetSelf",
-				number = 1500
+				attr = "dodgeRate"
 			}
 		},
 		{

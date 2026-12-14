@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "受到伤害降低，依据战术属性",
 	time = 0,
-	color = "yellow",
+	name = "受到伤害降低，依据战术属性",
+	init_effect = "",
+	id = 40631,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 40631,
+	color = "yellow",
 	icon = 40630,
 	last_effect = "",
 	effect_list = {

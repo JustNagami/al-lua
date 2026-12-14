@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "方針が決まると、インディアナの提案で酒場に戻って計画を練ることにした。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,9 +38,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "って、何しれっと混ざってるの？",
 			typewriter = {
@@ -178,11 +178,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "残念だけど、別に指揮官ちゃんより知ってるわけじゃないわ。ただうっすらと怪しいって気がしただけよ",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "声を潜めたピッツバーグ。ルビー色の瞳には読み取れない艶やかな色が宿っている。",
@@ -280,9 +280,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_160",
 			factiontag = "賞金稼ぎ",
 			dir = 1,
+			bgName = "star_level_bg_160",
 			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -292,17 +292,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,11 +325,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "ミステリー・レディ",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まあいいわ。今夜の行動がうまくいくことを願って♪",
@@ -339,27 +339,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_521",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_521",
 			say = "空が暗くなると、自分はへリング、ホーネットと共に行動を開始した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -372,9 +372,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "おかしいね。鉱山の場所を調べるなんて簡単なのに、どうして今までちっともそうしようとしなかったの？",
 			typewriter = {
@@ -403,9 +403,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "そうだ！なんでこんな大事なことまで忘れてたの！",
 			typewriter = {
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "そうこうしているうちに、鉱山の近くまでやってきた。",
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "所かまわず生い茂る野草が辺りを覆い尽くしているが、それでも鎌で刈られた跡がはっきり見て取れた。",
@@ -449,10 +449,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "指揮官",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（ファーゴは嘘を言ってなかった。問題はここの野草は一体何が違うんだろう…）",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -480,12 +480,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "指揮官",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（この黒い跡が呪いと関係あるのか…？）",
 			typewriter = {
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "指揮官",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（どうやら中に入るしかないようだ）",
 			typewriter = {
@@ -543,9 +543,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "へリング、落ち着けって！指揮官は呪いなんてないと分かってるから、ここまで来たんでしょ？",
 			typewriter = {
@@ -574,9 +574,9 @@ return {
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "ほらね！指揮官の答えにはケツイがみなぎっている！",
 			typewriter = {
@@ -591,9 +591,9 @@ return {
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
 			optionFlag = 2,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "えぇ…そこで言葉を濁すの…？",
 			typewriter = {
@@ -608,9 +608,9 @@ return {
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
 			optionFlag = 3,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "？？指揮官、本気なの？",
 			typewriter = {
@@ -673,28 +673,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "狭くて薄暗く、湿っぽい廃鉱の坑道がくねくねと続いている。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -702,8 +702,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ホーネットは小さな灯油ランプを手に先頭を進んでいく。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "へリングが小言をこぼすと、前方のある坑道からかすかな話し声が聞こえてきた。",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ホーネットはすかさずランプを消し、みんなで慎重に声がする方角へと近づいていった。",
@@ -783,8 +783,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "輝く町長",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "サンディエゴ",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "でもラフィーが…明石、ほんとに、ほんとに大丈夫なのー？",
 			typewriter = {
@@ -798,8 +798,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "がめつい商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "明石",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "明石を信じてほしいにゃ～。ラフィーは自分の意思でウサギになったし、それに町の景気も良くなってきてるにゃ",
 			typewriter = {
@@ -813,8 +813,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "輝く町長",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "サンディエゴ",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "だね！ヒトもいっぱい増えた！いつかきっと昔みたいにキラキラになるよー！",
 			typewriter = {
@@ -828,8 +828,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "がめつい商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "明石",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "むふふふ…そうだにゃ！明石もがっぽり儲けるにゃ！",
 			typewriter = {
@@ -843,8 +843,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "がめつい商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "明石",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "そうと決まればもっと出力をあげるにゃ～。砂塵嵐の幻の発生頻度をもっと上げて、誰一人町から出ないようするにゃ～",
 			typewriter = {
@@ -858,8 +858,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "輝く町長",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "サンディエゴ",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "ところで明石～、砂塵嵐はいいけど、水と食べ物に入れたあの薬に変な副作用とかは出ないよね？",
 			typewriter = {
@@ -873,8 +873,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "がめつい商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "明石",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "もちろん平気にゃ～。信頼と実績の明石製にゃ～",
 			typewriter = {
@@ -888,8 +888,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "がめつい商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "明石",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "暗示と組み合わせるだけで皆に夢を見させられる無害なものにゃ～。呪いとか噂がうまく広まったのはそいつのおかげにゃ～",
 			typewriter = {
@@ -903,8 +903,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "がめつい商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "明石",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "サンディエゴは大船に乗ったつもりでいればいいにゃ。ここにいてくれれば、明石は町長の名を借りて町をさらに盛り上げていけるにゃ！",
 			typewriter = {
@@ -918,8 +918,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "輝く町長",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "サンディエゴ",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "サンキュー明石！ビジネスを許可したサンディエゴ、最高に頭がいい～♪",
 			typewriter = {
@@ -933,8 +933,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "がめつい商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "明石",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "むふふふふ…サンディエゴがこんなに騙されやす…明石を信じてくれるとは思わなかったにゃ！",
 			typewriter = {
@@ -943,8 +943,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "近くの坑道は工房のような施設に改造されているようだ。",
@@ -954,8 +954,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "用途不明の機械がびっしりと並び、そして緑の猫がそれらを手慣れた様子で操作していた。",
@@ -965,8 +965,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "そして、謎の機械のほかに檻も一つ混ざっていた。",
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "赤い髪の町長ことサンディエゴは檻の中で上機嫌に歌を口ずさんでいる。",
@@ -1013,11 +1013,11 @@ return {
 			}
 		},
 		{
-			actor = 102080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "輝く町長",
 			dir = 1,
+			actor = 102080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "んー？なんだか見られて気がする……じ――！",
@@ -1027,8 +1027,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "檻の中にいるサンディエゴが急に立ち上がってこちらに振り向き、自分と目が合った。",
@@ -1038,11 +1038,11 @@ return {
 			}
 		},
 		{
-			actor = 102080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "輝く町長",
 			dir = 1,
+			actor = 102080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "明石ー！お客さんだよー！",

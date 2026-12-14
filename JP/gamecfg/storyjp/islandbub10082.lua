@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "まだ数店舗分の日報の確認ができていません。",
-			characterId = 100800,
-			hideType = 2
+			characterId = 100800
 		}
 	}
 }

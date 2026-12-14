@@ -16,10 +16,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				maxWeaponNumber = 0,
-				skill_id = 19862,
 				target = "TargetSelf",
+				maxWeaponNumber = 0,
 				check_weapon = true,
+				skill_id = 19862,
 				label = {
 					"IJN",
 					"AA"
@@ -32,10 +32,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				skill_id = 19863,
 				target = "TargetSelf",
+				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 19863,
 				label = {
 					"IJN",
 					"AA"
@@ -68,12 +68,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 19860,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19860,
+	color = "red",
 	icon = 19860,
 	last_effect = ""
 }

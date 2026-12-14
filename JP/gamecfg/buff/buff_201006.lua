@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动 EX BOSS本体监听",
 	time = 3,
-	color = "yellow",
+	name = "2024匹兹堡活动 EX BOSS本体监听",
+	init_effect = "",
+	id = 201006,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201006,
+	color = "yellow",
 	icon = 201006,
 	last_effect = "",
 	effect_list = {

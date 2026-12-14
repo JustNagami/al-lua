@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 17940,
 				time = 12,
-				target = "TargetSelf",
-				skill_id = 17940
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -17,9 +17,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "GCT",
+				number = 1,
 				bulletID = 164472,
-				number = 1
+				attr = "GCT"
 			}
 		}
 	},
@@ -33,14 +33,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 17940,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 17940,
+	color = "red",
 	icon = 17940,
 	last_effect = ""
 }

@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 802261,
 				time = 1,
+				skill_id = 802261,
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -42,12 +42,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 802260,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802260,
+	color = "red",
 	icon = 802260,
 	last_effect = ""
 }

@@ -32,12 +32,12 @@ return {
 	desc_get = "",
 	name = "雷击",
 	init_effect = "",
+	id = 152132,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152132,
+	color = "yellow",
 	icon = 152130,
 	last_effect = ""
 }

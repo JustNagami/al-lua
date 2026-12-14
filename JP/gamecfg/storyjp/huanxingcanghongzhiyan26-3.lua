@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-amagi-up",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-amagi-up",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "己の損傷をものともせず、「赤城」は力を振るい続けた。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "だが、天城たちが徐々に戦闘の主導権を握り始めた。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "激戦が進み、やがて「赤城」は力尽きた。",
@@ -109,10 +109,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ふふふ……これが指揮官様から授けられた力……かしら…",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "罪を浄化する炎で灰にされても…本望…ですわ……",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "「赤城」にまとわりつく黒い気配が一瞬膨れ上がるが、それよりも早く天城の炎がそれを包みこんだ。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "闇靄の気配が消えていき、さっきまで傲慢不遜だった「赤城」は倒れた。",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "こちらに軽く頷き、天城は倒れた「赤城」のところに急いだ。",
@@ -179,29 +179,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天城さん……？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,10 +251,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（あら、そんなことまで分かるの？）",
@@ -267,10 +267,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（そうよ、赤城はあえてそれを身につけて、外見を変えたわ）",
@@ -283,10 +283,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（やり方は「ヘレナ」から‥…）",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "特殊通信",
+			side = 2,
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,9 +326,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（ごめんなさい。脱出にはオブザーバーの力が必要だから、先に通信を切らせたわ）",
@@ -369,9 +369,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（あなたがそう望めば、彼女はきっと大丈夫のはずよ）",
@@ -399,9 +399,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（天城？）",
@@ -429,9 +429,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……まだ分析中だけど、至って正常ね。あなたの作戦は想定以上にうまく行ったみたい）",
@@ -446,9 +446,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（脱出ルートの確保に集中するわ。通信を切るわね）",
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "そう言いながら「ヘレナ」は通信を切った。",

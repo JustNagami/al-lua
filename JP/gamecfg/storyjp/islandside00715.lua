@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00715",
 	mode = 10,
+	id = "ISLANDSIDE00715",
 	map = {
 		{
 			101500,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――これ、君にあげるから飲んでみてくれ",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -45,17 +45,17 @@ return {
 			}
 		},
 		{
+			say = "――ああ、こんな美味しいはちみつ水が飲めるのは君のおかげだからな",
 			animation = "nod",
 			characterId = 0,
-			say = "――ああ、こんな美味しいはちみつ水が飲めるのは君のおかげだからな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――だから、この成果をお裾分けしようと思って",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,17 +71,17 @@ return {
 			}
 		},
 		{
+			say = "――にしても……これをどう渡せば…？",
 			animation = "talk",
 			characterId = 0,
-			say = "――にしても……これをどう渡せば…？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――そのまま石の上にかける…とか？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "後ろから焦った声が聞こえてきた。",
 			typewriter = {
 				speed = 0.05,
@@ -106,16 +106,16 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "――キャティン？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "少し間を置いてから、木陰からそっと現れた。",
 			typewriter = {
 				speed = 0.05,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "――ブレーメンの秘蔵レシピに詳しい人ってそうそういないからな",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

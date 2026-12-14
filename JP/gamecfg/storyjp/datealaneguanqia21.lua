@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_dal3",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "この戦いにおいて、母港の艦隊は言うまでもなく、精霊たちも目覚ましい活躍を見せた。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal3",
 			hidePaintObj = true,
 			say = "世界を越えた影響か、本来の力を十全には振るえていない彼女たちであるが……",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal3",
 			hidePaintObj = true,
 			say = "それでも艤装による強化もあってか、誰にも阻まれることなく、戦場を縦横無尽に立ち回っていた。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal3",
 			hidePaintObj = true,
 			say = "こうして一同は力を合わせ、海域の敵をすべて掃討したのであった。",
@@ -69,10 +69,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……敵の一掃に成功。みんなとも合流できた。無事に済んでよかったわ",
 			typewriter = {
 				speed = 0.05,
@@ -83,17 +83,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -169,10 +169,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ということで……ん？十香に指揮官、どうかした？そんな深刻そうな顔をして",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "むむ……なんだか嫌な予感がするぞ……",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうなのだ。まるで何か危ないものを溜め込んでいるかのような……",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "警告：海域中心部に高エネルギー反応を検知しました。衝撃に備えてください",
 			typewriter = {
 				speed = 0.05,
@@ -261,10 +261,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……なんですって！？ みんな、しっかり掴まって！",
 			typewriter = {
 				speed = 0.05,
@@ -272,12 +272,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "空っぽだった海域の中心から、澱んだ緑色をした衝撃波が突如として放たれた。",
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "「フラクシナスAL」のシールドが辛うじてそれを受け止めたが、ぞっとする衝突音が響き渡った。",
@@ -345,8 +345,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			say = "その直後、衝撃波は外側へ外側へと広がり、行く先々を不気味な暗い緑に染め上げていった。",
@@ -359,10 +359,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれは……一体何なの？",
 			typewriter = {
 				speed = 0.05,
@@ -370,28 +370,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_dal4",
+			bgm = "theme-dos",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不気味な緑に覆われた世界に、新たな区域が出現した。",
-			bgm = "theme-dos",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal4",
 			hidePaintObj = true,
 			say = "そこでは、何もかもが物理法則を無視しているかのような光景が広がっている。",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_dal4",
 			hidePaintObj = true,
 			say = "本来なら幻像の塔が存在するはずの場所だが……今や悪夢のような姿をしていた。",
@@ -460,10 +460,10 @@ return {
 			portrait = 102160,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
+			actorName = "メンフィス",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "メンフィス",
+			hidePaintObj = true,
 			say = "はい！",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、「フラクシナスAL」が衝撃を防げたということは、あの区域に進入できるかもしれないわ",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "主力艦隊が動く前に、まずは外縁部で情報を集めるのはどう？",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_dal4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なら決まり！「フラクシナスAL」——出撃！",
 			typewriter = {
 				speed = 0.05,

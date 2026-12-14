@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "スタンドライトが温かな光を落とし、ゆったりとした内装の部屋を照らした。",
+			bgName = "bg_project_explorer_room3",
 			bgm = "qe-ova-3",
+			say = "スタンドライトが温かな光を落とし、ゆったりとした内装の部屋を照らした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "ローラーは「執筆モード」に入った。人気ウェブ小説家として、こんな夜は珍しいことではない。",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg23",
 			mode = 1,
+			bgName = "bg_project_explorer_cg23",
 			sequence = {
 				{
 					"",
@@ -48,17 +48,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			say = "ふかふかのパジャマを着込んでカーペットにうつ伏せになりながら、素早くキーボードで入力している。",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			say = "タイピングに集中していたため、声をかけられるまで、こちらに気づかなかったようだ。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg23",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

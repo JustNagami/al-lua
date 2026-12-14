@@ -4,15 +4,15 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 502030,
 			side = 2,
-			bgName = "star_level_bg_570",
-			actorName = "三人",
 			dir = 1,
-			bgm = "story-villaisland-light",
 			hideOther = true,
 			nameColor = "#A9F548FF",
+			bgm = "story-villaisland-light",
+			actor = 502030,
+			actorName = "三人",
 			hidePaintObj = true,
+			bgName = "star_level_bg_570",
 			say = "リサイクルチーム、登場――！！",
 			actorPosition = {
 				x = -555,
@@ -26,8 +26,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 502020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 555,
 						y = 0
@@ -36,8 +36,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 408090,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -45,17 +45,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だから改めて…リサイクルチームのプロモーターになってくれないか？ついでにアタシたちの決めポーズにもアドバイスしてくれたら助かるぜ",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん？ダメなのか？",
 			typewriter = {
 				speed = 0.05,
@@ -208,29 +208,29 @@ return {
 			}
 		},
 		{
-			actor = 401230,
-			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……これは……なんですか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "平海と寧海が装置を動かすと、巨大パンダのお腹から「ディンドン！」という音が響いて――",
@@ -447,10 +447,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん、見た目がかっこいいなだけじゃねえぜ。レーゲンスブルクに大迫力のエフェクトもつけてもらった",
 			typewriter = {
 				speed = 0.05,
@@ -487,10 +487,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう、こいつは――ドリンクをシェイクしてくれるぜ！",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "U-96の大改造――これぞエースの中のエースって感じだろ？",
 			typewriter = {
 				speed = 0.05,
@@ -577,27 +577,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_570",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_570",
 			say = "しばらくして……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -647,10 +647,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "悪魔の力でその闇を浄化してみせよー！あ、私にも一杯おねがーい！",
 			typewriter = {
 				speed = 0.05,

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
+			bgm = "story-temepest-2",
 			side = 2,
 			bgName = "bg_jufengv3_cg2",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
 			say = "――――！",
-			bgm = "story-temepest-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg2",
 			say = "骸骨獣の群れが成す波の中で、ライムとサン・マルチーニョは勇猛に駆け抜けていた。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライム",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライム",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライム",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライム",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -132,9 +132,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_504",
 			actor = 9600010,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "おーい、ライム、サン・マルチーニョ！",
 			typewriter = {
@@ -142,17 +142,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

@@ -56,16 +56,16 @@ pg.base.ship_data_blueprint = {}
 
 ;(function()
 	pg.base.ship_data_blueprint[29901] = {
-		blueprint_version = 1,
-		name = "ネプチューン ",
-		simulate_dungeon = 0,
-		luck_story = "LUCK29901",
-		strengthen_item = 42001,
-		id = 29901,
 		unlock_word = "図鑑のロイヤル前衛艦登録数が<color=#92fc63>20</color>以上",
+		name = "ネプチューン ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 0,
+		luck_story = "LUCK29901",
+		strengthen_item = 42001,
+		blueprint_version = 1,
+		id = 29901,
 		unlock_task_open_condition = {
 			60011
 		},
@@ -161,16 +161,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[29902] = {
-		blueprint_version = 1,
-		name = "モナーク ",
-		simulate_dungeon = 0,
-		luck_story = "LUCK29902",
-		strengthen_item = 42002,
-		id = 29902,
 		unlock_word = "図鑑のロイヤル主力艦登録数が<color=#92fc63>10</color>以上",
+		name = "モナーク ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 0,
+		luck_story = "LUCK29902",
+		strengthen_item = 42002,
+		blueprint_version = 1,
+		id = 29902,
 		unlock_task_open_condition = {
 			60021
 		},
@@ -266,16 +266,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[39901] = {
-		blueprint_version = 1,
-		name = "伊吹 ",
-		simulate_dungeon = 0,
-		luck_story = "LUCK39901",
-		strengthen_item = 42003,
-		id = 39901,
 		unlock_word = "図鑑の重桜前衛艦登録数が<color=#92fc63>20</color>以上 ",
+		name = "伊吹 ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 0,
+		luck_story = "LUCK39901",
+		strengthen_item = 42003,
+		blueprint_version = 1,
+		id = 39901,
 		unlock_task_open_condition = {
 			60031
 		},
@@ -371,16 +371,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[39902] = {
-		blueprint_version = 1,
-		name = "出雲 ",
-		simulate_dungeon = 0,
-		luck_story = "LUCK39902",
-		strengthen_item = 42004,
-		id = 39902,
 		unlock_word = "図鑑の重桜主力艦登録数が<color=#92fc63>10</color>以上 ",
+		name = "出雲 ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 0,
+		luck_story = "LUCK39902",
+		strengthen_item = 42004,
+		blueprint_version = 1,
+		id = 39902,
 		unlock_task_open_condition = {
 			60041
 		},
@@ -476,16 +476,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[49901] = {
-		blueprint_version = 1,
-		name = "ローン ",
-		simulate_dungeon = 0,
-		luck_story = "LUCK49901",
-		strengthen_item = 42005,
-		id = 49901,
 		unlock_word = "図鑑の鉄血前衛艦登録数が<color=#92fc63>7</color>以上 ",
+		name = "ローン ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 0,
+		luck_story = "LUCK49901",
+		strengthen_item = 42005,
+		blueprint_version = 1,
+		id = 49901,
 		unlock_task_open_condition = {
 			60051
 		},
@@ -581,16 +581,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[89901] = {
-		blueprint_version = 1,
-		name = "サン・ルイ ",
-		simulate_dungeon = 0,
-		luck_story = "LUCK89901",
-		strengthen_item = 42006,
-		id = 89901,
 		unlock_word = "図鑑のユニオン前衛艦登録数が<color=#92fc63>20</color>以上 ",
+		name = "サン・ルイ ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 0,
+		luck_story = "LUCK89901",
+		strengthen_item = 42006,
+		blueprint_version = 1,
+		id = 89901,
 		unlock_task_open_condition = {
 			60061
 		},
@@ -686,16 +686,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[19901] = {
-		blueprint_version = 2,
-		name = "シアトル ",
-		simulate_dungeon = 9907,
-		luck_story = "LUCK19901",
-		strengthen_item = 42011,
-		id = 19901,
 		unlock_word = "ユニオン陣営技術Pt<color=#92fc63>760</color>以上",
+		name = "シアトル ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9907,
+		luck_story = "LUCK19901",
+		strengthen_item = 42011,
+		blueprint_version = 2,
+		id = 19901,
 		unlock_task_open_condition = {
 			60071
 		},
@@ -791,16 +791,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[19902] = {
-		blueprint_version = 2,
-		name = "ジョージア ",
-		simulate_dungeon = 9908,
-		luck_story = "LUCK19902",
-		strengthen_item = 42012,
-		id = 19902,
 		unlock_word = "ユニオン陣営技術Pt<color=#92fc63>810</color>以上",
+		name = "ジョージア ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9908,
+		luck_story = "LUCK19902",
+		strengthen_item = 42012,
+		blueprint_version = 2,
+		id = 19902,
 		unlock_task_open_condition = {
 			60081
 		},
@@ -896,16 +896,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[39903] = {
-		blueprint_version = 2,
-		name = "北風 ",
-		simulate_dungeon = 9909,
-		luck_story = "LUCK39903",
-		strengthen_item = 42013,
-		id = 39903,
 		unlock_word = "重桜陣営技術Pt<color=#92fc63>780</color>以上",
+		name = "北風 ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9909,
+		luck_story = "LUCK39903",
+		strengthen_item = 42013,
+		blueprint_version = 2,
+		id = 39903,
 		unlock_task_open_condition = {
 			60091
 		},
@@ -1001,16 +1001,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[39904] = {
-		blueprint_version = 2,
-		name = "吾妻 ",
-		simulate_dungeon = 9910,
-		luck_story = "LUCK39904",
-		strengthen_item = 42014,
-		id = 39904,
 		unlock_word = "重桜陣営技術Pt<color=#92fc63>900</color>以上",
+		name = "吾妻 ",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 1,
+		simulate_dungeon = 9910,
+		luck_story = "LUCK39904",
+		strengthen_item = 42014,
+		blueprint_version = 2,
+		id = 39904,
 		unlock_task_open_condition = {
 			60101
 		},
@@ -1107,16 +1107,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[49902] = {
-		blueprint_version = 2,
-		name = "フリードリヒ・デア・グローセ ",
-		simulate_dungeon = 9911,
-		luck_story = "LUCK49902",
-		strengthen_item = 42015,
-		id = 49902,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>630</color>以上",
+		name = "フリードリヒ・デア・グローセ ",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 1,
+		simulate_dungeon = 9911,
+		luck_story = "LUCK49902",
+		strengthen_item = 42015,
+		blueprint_version = 2,
+		id = 49902,
 		unlock_task_open_condition = {
 			60111
 		},
@@ -1213,16 +1213,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[99901] = {
-		blueprint_version = 2,
-		name = "ガスコーニュ ",
-		simulate_dungeon = 9912,
-		luck_story = "LUCK99901",
-		strengthen_item = 42016,
-		id = 99901,
 		unlock_word = "ユニオン陣営技術Pt<color=#92fc63>760</color>・鉄血陣営技術Pt<color=#92fc63>420</color>以上",
+		name = "ガスコーニュ ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9912,
+		luck_story = "LUCK99901",
+		strengthen_item = 42016,
+		blueprint_version = 2,
+		id = 99901,
 		unlock_task_open_condition = {
 			60120,
 			60121
@@ -1319,16 +1319,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[29903] = {
-		blueprint_version = 3,
-		name = "チェシャー",
-		simulate_dungeon = 9913,
-		luck_story = "LUCK29903",
-		strengthen_item = 42021,
-		id = 29903,
 		unlock_word = "ロイヤル陣営技術Pt<color=#92fc63>700</color>以上",
+		name = "チェシャー",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9913,
+		luck_story = "LUCK29903",
+		strengthen_item = 42021,
+		blueprint_version = 3,
+		id = 29903,
 		unlock_task_open_condition = {
 			60131
 		},
@@ -1424,16 +1424,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[29904] = {
-		blueprint_version = 3,
-		name = "ドレイク",
-		simulate_dungeon = 9914,
-		luck_story = "LUCK29904",
-		strengthen_item = 42022,
-		id = 29904,
 		unlock_word = "ロイヤル陣営技術Pt<color=#92fc63>820</color>以上",
+		name = "ドレイク",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 1,
+		simulate_dungeon = 9914,
+		luck_story = "LUCK29904",
+		strengthen_item = 42022,
+		blueprint_version = 3,
+		id = 29904,
 		unlock_task_open_condition = {
 			60141
 		},
@@ -1530,16 +1530,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[49903] = {
-		blueprint_version = 3,
-		name = "マインツ",
-		simulate_dungeon = 9915,
-		luck_story = "LUCK49903",
-		strengthen_item = 42023,
-		id = 49903,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>550</color>以上",
+		name = "マインツ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9915,
+		luck_story = "LUCK49903",
+		strengthen_item = 42023,
+		blueprint_version = 3,
+		id = 49903,
 		unlock_task_open_condition = {
 			60151
 		},
@@ -1635,16 +1635,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[49904] = {
-		blueprint_version = 3,
-		name = "オーディン",
-		simulate_dungeon = 9916,
-		luck_story = "LUCK49904",
-		strengthen_item = 42024,
-		id = 49904,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>600</color>以上",
+		name = "オーディン",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9916,
+		luck_story = "LUCK49904",
+		strengthen_item = 42024,
+		blueprint_version = 3,
+		id = 49904,
 		unlock_task_open_condition = {
 			60161
 		},
@@ -1740,16 +1740,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[89902] = {
-		blueprint_version = 3,
-		name = "シャンパーニュ",
-		simulate_dungeon = 9917,
-		luck_story = "LUCK89902",
-		strengthen_item = 42025,
-		id = 89902,
 		unlock_word = "ユニオン陣営技術Pt<color=#92fc63>760</color>・ロイヤル陣営技術Pt<color=#92fc63>700</color>以上",
+		name = "シャンパーニュ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9917,
+		luck_story = "LUCK89902",
+		strengthen_item = 42025,
+		blueprint_version = 3,
+		id = 89902,
 		unlock_task_open_condition = {
 			60170,
 			60171
@@ -1846,16 +1846,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[19903] = {
-		blueprint_version = 4,
-		name = "アンカレッジ",
-		simulate_dungeon = 9918,
-		luck_story = "LUCK19903",
-		strengthen_item = 42031,
-		id = 19903,
 		unlock_word = "ユニオン陣営技術Pt<color=#92fc63>850</color>以上",
+		name = "アンカレッジ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9918,
+		luck_story = "LUCK19903",
+		strengthen_item = 42031,
+		blueprint_version = 4,
+		id = 19903,
 		unlock_task_open_condition = {
 			60181
 		},
@@ -1951,16 +1951,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[39905] = {
-		blueprint_version = 4,
-		name = "白龍",
-		simulate_dungeon = 9919,
-		luck_story = "LUCK39905",
-		strengthen_item = 42032,
-		id = 39905,
 		unlock_word = "重桜陣営技術Pt<color=#92fc63>950</color>以上",
+		name = "白龍",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 1,
+		simulate_dungeon = 9919,
+		luck_story = "LUCK39905",
+		strengthen_item = 42032,
+		blueprint_version = 4,
+		id = 39905,
 		unlock_task_open_condition = {
 			60191
 		},
@@ -2057,16 +2057,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[49905] = {
-		blueprint_version = 4,
-		name = "エーギル",
-		simulate_dungeon = 9920,
-		luck_story = "LUCK49905",
-		strengthen_item = 42033,
-		id = 49905,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>700</color>以上",
+		name = "エーギル",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 1,
+		simulate_dungeon = 9920,
+		luck_story = "LUCK49905",
+		strengthen_item = 42033,
+		blueprint_version = 4,
+		id = 49905,
 		unlock_task_open_condition = {
 			60201
 		},
@@ -2163,16 +2163,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[49906] = {
-		blueprint_version = 4,
-		name = "アウグスト・フォン・パーセヴァル",
-		simulate_dungeon = 9921,
-		luck_story = "LUCK49906",
-		strengthen_item = 42034,
-		id = 49906,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>600</color>以上",
+		name = "アウグスト・フォン・パーセヴァル",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9921,
+		luck_story = "LUCK49906",
+		strengthen_item = 42034,
+		blueprint_version = 4,
+		id = 49906,
 		unlock_task_open_condition = {
 			60211
 		},
@@ -2268,16 +2268,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[69901] = {
-		blueprint_version = 4,
-		name = "マルコ・ポーロ",
-		simulate_dungeon = 9922,
-		luck_story = "LUCK69901",
-		strengthen_item = 42035,
-		id = 69901,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>600</color>・ロイヤル陣営技術Pt<color=#92fc63>700</color>以上",
+		name = "マルコ・ポーロ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9922,
+		luck_story = "LUCK69901",
+		strengthen_item = 42035,
+		blueprint_version = 4,
+		id = 69901,
 		unlock_task_open_condition = {
 			60220,
 			60221
@@ -2374,16 +2374,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[29905] = {
-		blueprint_version = 5,
-		name = "プリマス",
-		simulate_dungeon = 9923,
-		luck_story = "",
-		strengthen_item = 42041,
-		id = 29905,
 		unlock_word = "ロイヤル陣営技術Pt<color=#92fc63>900</color>以上",
+		name = "プリマス",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 1,
+		simulate_dungeon = 9923,
+		luck_story = "",
+		strengthen_item = 42041,
+		blueprint_version = 5,
+		id = 29905,
 		unlock_task_open_condition = {
 			60231
 		},
@@ -2465,16 +2465,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[49907] = {
-		blueprint_version = 5,
-		name = "プリンツ・ループレヒト",
-		simulate_dungeon = 9924,
-		luck_story = "LUCK49907",
-		strengthen_item = 42042,
-		id = 49907,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>700</color>以上",
+		name = "プリンツ・ループレヒト",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9924,
+		luck_story = "LUCK49907",
+		strengthen_item = 42042,
+		blueprint_version = 5,
+		id = 49907,
 		unlock_task_open_condition = {
 			60241
 		},
@@ -2569,16 +2569,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[59901] = {
-		blueprint_version = 5,
-		name = "ハルビン",
-		simulate_dungeon = 9925,
-		luck_story = "LUCK59901",
-		strengthen_item = 42043,
-		id = 59901,
 		unlock_word = "東煌陣営技術Pt<color=#92fc63>160</color>以上",
+		name = "ハルビン",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9925,
+		luck_story = "LUCK59901",
+		strengthen_item = 42043,
+		blueprint_version = 5,
+		id = 59901,
 		unlock_task_open_condition = {
 			60251
 		},
@@ -2673,16 +2673,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[79901] = {
-		blueprint_version = 5,
-		name = "チカロフ",
-		simulate_dungeon = 9926,
-		luck_story = "LUCK79901",
-		strengthen_item = 42044,
-		id = 79901,
 		unlock_word = "ユニオン陣営技術Pt<color=#92fc63>760</color>以上、サディア陣営技術Pt<color=#92fc63>300</color>以上",
+		name = "チカロフ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9926,
+		luck_story = "LUCK79901",
+		strengthen_item = 42044,
+		blueprint_version = 5,
+		id = 79901,
 		unlock_task_open_condition = {
 			60260,
 			60261
@@ -2778,16 +2778,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[89903] = {
-		blueprint_version = 5,
-		name = "ブレスト",
-		simulate_dungeon = 9927,
-		luck_story = "",
-		strengthen_item = 42045,
-		id = 89903,
 		unlock_word = "アイリス陣営技術Pt<color=#92fc63>250</color>以上",
+		name = "ブレスト",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 1,
+		simulate_dungeon = 9927,
+		luck_story = "",
+		strengthen_item = 42045,
+		blueprint_version = 5,
+		id = 89903,
 		unlock_task_open_condition = {
 			60271
 		},
@@ -2869,16 +2869,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[19904] = {
-		blueprint_version = 6,
-		name = "キアサージ",
-		simulate_dungeon = 9928,
-		luck_story = "",
-		strengthen_item = 42051,
-		id = 19904,
 		unlock_word = "ユニオン陣営技術Pt<color=#92fc63>1000</color>以上",
+		name = "キアサージ",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 0,
+		simulate_dungeon = 9928,
+		luck_story = "",
+		strengthen_item = 42051,
+		blueprint_version = 6,
+		id = 19904,
 		unlock_task_open_condition = {
 			60281
 		},
@@ -2960,16 +2960,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[39906] = {
-		blueprint_version = 6,
-		name = "四万十",
-		simulate_dungeon = 9929,
-		luck_story = "LUCK39906",
-		strengthen_item = 42052,
-		id = 39906,
 		unlock_word = "重桜陣営技術Pt<color=#92fc63>900</color>以上",
+		name = "四万十",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9929,
+		luck_story = "LUCK39906",
+		strengthen_item = 42052,
+		blueprint_version = 6,
+		id = 39906,
 		unlock_task_open_condition = {
 			60291
 		},
@@ -3064,16 +3064,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[49908] = {
-		blueprint_version = 6,
-		name = "フィリックス・シュルツ",
-		simulate_dungeon = 9930,
-		luck_story = "LUCK49908",
-		strengthen_item = 42053,
-		id = 49908,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>850</color>以上",
+		name = "フィリックス・シュルツ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9930,
+		luck_story = "LUCK49908",
+		strengthen_item = 42053,
+		blueprint_version = 6,
+		id = 49908,
 		unlock_task_open_condition = {
 			60301
 		},
@@ -3168,16 +3168,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[49909] = {
-		blueprint_version = 6,
-		name = "ヒンデンブルク",
-		simulate_dungeon = 9931,
-		luck_story = "",
-		strengthen_item = 42054,
-		id = 49909,
 		unlock_word = "鉄血陣営技術Pt<color=#92fc63>950</color>以上",
+		name = "ヒンデンブルク",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 0,
+		simulate_dungeon = 9931,
+		luck_story = "",
+		strengthen_item = 42054,
+		blueprint_version = 6,
+		id = 49909,
 		unlock_task_open_condition = {
 			60311
 		},
@@ -3259,16 +3259,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[99902] = {
-		blueprint_version = 6,
-		name = "フランドル",
-		simulate_dungeon = 9932,
-		luck_story = "LUCK99902",
-		strengthen_item = 42055,
-		id = 99902,
 		unlock_word = "ヴィシア陣営技術Pt<color=#92fc63>180</color>以上、鉄血陣営技術Pt<color=#92fc63>800</color>以上",
+		name = "フランドル",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 1,
+		simulate_dungeon = 9932,
+		luck_story = "LUCK99902",
+		strengthen_item = 42055,
+		blueprint_version = 6,
+		id = 99902,
 		unlock_task_open_condition = {
 			60320,
 			60321
@@ -3364,16 +3364,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[19905] = {
-		blueprint_version = 7,
-		name = "ハルフォード",
-		simulate_dungeon = 9933,
-		luck_story = "LUCK19905",
-		strengthen_item = 42061,
-		id = 19905,
 		unlock_word = "ユニオン技術Pt<color=#92fc63>950</color>以上",
+		name = "ハルフォード",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9933,
+		luck_story = "LUCK19905",
+		strengthen_item = 42061,
+		blueprint_version = 7,
+		id = 19905,
 		unlock_task_open_condition = {
 			60331
 		},
@@ -3466,16 +3466,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[39907] = {
-		blueprint_version = 7,
-		name = "大山",
-		simulate_dungeon = 9934,
-		luck_story = "LUCK39907",
-		strengthen_item = 42062,
-		id = 39907,
 		unlock_word = "重桜技術Pt<color=#92fc63>950</color>以上",
+		name = "大山",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9934,
+		luck_story = "LUCK39907",
+		strengthen_item = 42062,
+		blueprint_version = 7,
+		id = 39907,
 		unlock_task_open_condition = {
 			60341
 		},
@@ -3568,16 +3568,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[69902] = {
-		blueprint_version = 7,
-		name = "ナポリ",
-		simulate_dungeon = 9935,
-		luck_story = "",
-		strengthen_item = 42063,
-		id = 69902,
 		unlock_word = "サディア技術Pt<color=#92fc63>300</color>以上、北方連合技術Pt<color=#92fc63>200</color>以上",
+		name = "ナポリ",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 0,
+		simulate_dungeon = 9935,
+		luck_story = "",
+		strengthen_item = 42063,
+		blueprint_version = 7,
+		id = 69902,
 		unlock_task_open_condition = {
 			60350,
 			60351
@@ -3660,16 +3660,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[79902] = {
-		blueprint_version = 7,
-		name = "アドミラル・ナヒーモフ",
-		simulate_dungeon = 9936,
-		luck_story = "",
-		strengthen_item = 42064,
-		id = 79902,
 		unlock_word = "北方連合技術Pt<color=#92fc63>300</color>以上、サディア技術Pt<color=#92fc63>200</color>以上",
+		name = "アドミラル・ナヒーモフ",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 0,
+		simulate_dungeon = 9936,
+		luck_story = "",
+		strengthen_item = 42064,
+		blueprint_version = 7,
+		id = 79902,
 		unlock_task_open_condition = {
 			60360,
 			60361
@@ -3752,16 +3752,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[89904] = {
-		blueprint_version = 7,
-		name = "バヤール",
-		simulate_dungeon = 9937,
-		luck_story = "LUCK89904",
-		strengthen_item = 42065,
-		id = 89904,
 		unlock_word = "アイリス技術Pt<color=#92fc63>230</color>以上",
+		name = "バヤール",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9937,
+		luck_story = "LUCK89904",
+		strengthen_item = 42065,
+		blueprint_version = 7,
+		id = 89904,
 		unlock_task_open_condition = {
 			60371
 		},
@@ -3854,15 +3854,15 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[19906] = {
-		blueprint_version = 8,
+		unlock_word = "ユニオン技術Pt<color=#92fc63>950</color>以上",
 		name = "カンザス",
+		price = 1500,
+		is_pursuing = 0,
 		simulate_dungeon = 9938,
 		luck_story = "LUCK19906",
 		strengthen_item = 42071,
-		unlock_word = "ユニオン技術Pt<color=#92fc63>950</color>以上",
+		blueprint_version = 8,
 		id = 19906,
-		price = 1500,
-		is_pursuing = 0,
 		unlock_task_open_condition = {
 			60381
 		},
@@ -3958,16 +3958,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[49910] = {
-		blueprint_version = 8,
-		name = "メークレンブルク",
-		simulate_dungeon = 9939,
-		luck_story = "",
-		strengthen_item = 42072,
-		id = 49910,
 		unlock_word = "鉄血技術Pt<color=#92fc63>950</color>以上",
+		name = "メークレンブルク",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 0,
+		simulate_dungeon = 9939,
+		luck_story = "",
+		strengthen_item = 42072,
+		blueprint_version = 8,
+		id = 49910,
 		unlock_task_open_condition = {
 			60391
 		},
@@ -4049,16 +4049,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[69903] = {
-		blueprint_version = 8,
-		name = "ヴィットリオ・クニベルティ",
-		simulate_dungeon = 9940,
-		luck_story = "LUCK69903",
-		strengthen_item = 42073,
-		id = 69903,
 		unlock_word = "サディア技術Pt<color=#92fc63>300</color>以上",
+		name = "ヴィットリオ・クニベルティ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9940,
+		luck_story = "LUCK69903",
+		strengthen_item = 42073,
+		blueprint_version = 8,
+		id = 69903,
 		unlock_task_open_condition = {
 			60401
 		},
@@ -4151,16 +4151,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[79903] = {
-		blueprint_version = 8,
-		name = "ドミートリィ・ドンスコイ",
-		simulate_dungeon = 9941,
-		luck_story = "LUCK79903",
-		strengthen_item = 42074,
-		id = 79903,
 		unlock_word = "北方連合技術Pt<color=#92fc63>300</color>以上",
+		name = "ドミートリィ・ドンスコイ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9941,
+		luck_story = "LUCK79903",
+		strengthen_item = 42074,
+		blueprint_version = 8,
+		id = 79903,
 		unlock_task_open_condition = {
 			60411
 		},
@@ -4253,15 +4253,15 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[119901] = {
-		blueprint_version = 8,
+		unlock_word = "鉄血技術Pt<color=#92fc63>800</color>以上、サディア技術Pt<color=#92fc63>200</color>以上",
 		name = "ハウデン・リーウ",
+		price = 6000,
+		is_pursuing = 0,
 		simulate_dungeon = 9942,
 		luck_story = "",
 		strengthen_item = 42075,
-		unlock_word = "鉄血技術Pt<color=#92fc63>800</color>以上、サディア技術Pt<color=#92fc63>200</color>以上",
+		blueprint_version = 8,
 		id = 119901,
-		price = 6000,
-		is_pursuing = 0,
 		unlock_task_open_condition = {
 			60420,
 			60421
@@ -4347,16 +4347,16 @@ pg.base.ship_data_blueprint = {}
 		}
 	}
 	pg.base.ship_data_blueprint[29906] = {
-		blueprint_version = 9,
-		name = "ダンカン",
-		simulate_dungeon = 9943,
-		luck_story = "",
-		strengthen_item = 42081,
-		id = 29906,
 		unlock_word = "ロイヤル技術Pt<color=#92fc63>700</color>以上",
+		name = "ダンカン",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9943,
+		luck_story = "",
+		strengthen_item = 42081,
+		blueprint_version = 9,
+		id = 29906,
 		unlock_task_open_condition = {
 			60431
 		},
@@ -4438,16 +4438,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[39908] = {
-		blueprint_version = 9,
-		name = "高梁",
-		simulate_dungeon = 9944,
-		luck_story = "",
-		strengthen_item = 42082,
-		id = 39908,
 		unlock_word = "重桜技術Pt<color=#92fc63>1000</color>以上",
+		name = "高梁",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9944,
+		luck_story = "",
+		strengthen_item = 42082,
+		blueprint_version = 9,
+		id = 39908,
 		unlock_task_open_condition = {
 			60441
 		},
@@ -4529,16 +4529,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[49911] = {
-		blueprint_version = 9,
-		name = "マックス・インメルマン",
-		simulate_dungeon = 9945,
-		luck_story = "",
-		strengthen_item = 42083,
-		id = 49911,
 		unlock_word = "鉄血技術Pt<color=#92fc63>1050</color>以上",
+		name = "マックス・インメルマン",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 0,
+		simulate_dungeon = 9945,
+		luck_story = "",
+		strengthen_item = 42083,
+		blueprint_version = 9,
+		id = 49911,
 		unlock_task_open_condition = {
 			60451
 		},
@@ -4620,16 +4620,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[89905] = {
-		blueprint_version = 9,
-		name = "オラージュ",
-		simulate_dungeon = 9946,
-		luck_story = "",
-		strengthen_item = 42084,
-		id = 89905,
 		unlock_word = "アイリス技術Pt<color=#92fc63>280</color>以上",
+		name = "オラージュ",
 		normal_display = "",
 		price = 1500,
 		is_pursuing = 0,
+		simulate_dungeon = 9946,
+		luck_story = "",
+		strengthen_item = 42084,
+		blueprint_version = 9,
+		id = 89905,
 		unlock_task_open_condition = {
 			60461
 		},
@@ -4711,16 +4711,16 @@ pg.base.ship_data_blueprint = {}
 		gain_item_id = {}
 	}
 	pg.base.ship_data_blueprint[129901] = {
-		blueprint_version = 9,
-		name = "バルパライソ",
-		simulate_dungeon = 9947,
-		luck_story = "",
-		strengthen_item = 42085,
-		id = 129901,
 		unlock_word = "ユニオン技術Pt<color=#92fc63>950</color>以上、ロイヤル技術Pt<color=#92fc63>1000</color>以上",
+		name = "バルパライソ",
 		normal_display = "",
 		price = 6000,
 		is_pursuing = 0,
+		simulate_dungeon = 9947,
+		luck_story = "",
+		strengthen_item = 42085,
+		blueprint_version = 9,
+		id = 129901,
 		unlock_task_open_condition = {
 			60470,
 			60471

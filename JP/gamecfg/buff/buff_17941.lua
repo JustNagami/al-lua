@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageReduceFromAmmoType_4",
-				number = -0.015
+				number = -0.015,
+				attr = "damageReduceFromAmmoType_4"
 			}
 		},
 		{
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.015
+					number = -0.015,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -86,8 +86,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.02
+					number = -0.02,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -121,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.025
+					number = -0.025,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -156,8 +156,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.03
+					number = -0.03,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -191,8 +191,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.035
+					number = -0.035,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -226,8 +226,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.04
+					number = -0.04,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -261,8 +261,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.045
+					number = -0.045,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -296,8 +296,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.05
+					number = -0.05,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -331,8 +331,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.055
+					number = -0.055,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -366,8 +366,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_4",
-					number = -0.06
+					number = -0.06,
+					attr = "damageReduceFromAmmoType_4"
 				}
 			},
 			{
@@ -382,9 +382,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "裂口",
 	time = 12,
+	name = "裂口",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

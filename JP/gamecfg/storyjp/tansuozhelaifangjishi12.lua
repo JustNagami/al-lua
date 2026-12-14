@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 302210,
-			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指揮官とローラーさん",
 			bgm = "qe-ova-13",
+			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指揮官とローラーさん",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ローラー",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能代が羨ましいです……何をするにも段取りがよくて、テキパキとできて！",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "合理的に時間を配分できれば、限定的な状況だったとしても、多くのことを成し遂げられます",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ローラーさんも一度試してみてはどうですか？",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ローラー",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わ……私がですか？でも……",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "落ち着いてゆっくりと思考を巡らせましょう。そうすれば、思いがけない実力を発揮できるかもしれませんよ",
 			typewriter = {
 				speed = 0.05,
@@ -167,12 +167,12 @@ return {
 			}
 		},
 		{
-			actor = 302210,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少々退屈に見えるかもしれませんが、明確な計画は不要な混乱を防げます。そうでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――よく考えられている計画だな",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――確かに効率的だな",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたがそうおっしゃるなら、このやり方は正しいことが証明されましたね",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あとは計画通りに進めるだけで良さそうです",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "能代はスケジュール表を丁寧にファイルに保管した。",
@@ -260,10 +260,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ローラー",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "複雑なことを、一つ一つの簡単なことに分解する……",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ローラー",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "困難に直面した時、無理に自分を変えようとしなくてもいいんだ……",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "ローラー",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感情を理性で整理することができれば、余裕になれるのかも…？",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もし何かで悩んでいたら、まずはそれを書き出してみるといいですよ",
 			typewriter = {
 				speed = 0.05,
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "テキパキと仕事をこなしていく能代の背中を見届けた後、ローラーと一緒にそっとその場を離れた。",

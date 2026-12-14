@@ -4,9 +4,9 @@ return {
 	uiEffect = "",
 	effect_list = {
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -21,9 +21,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -38,9 +38,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -55,9 +55,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -72,9 +72,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -89,9 +89,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -106,9 +106,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -123,9 +123,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -140,9 +140,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -157,9 +157,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -174,9 +174,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",
@@ -191,9 +191,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetSelf",

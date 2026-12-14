@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "",
+	name = "",
+	init_effect = "",
+	id = 60899,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60899,
+	color = "",
 	icon = 60890,
 	last_effect = "Darkness",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = -0.08
+				number = -0.08,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

@@ -6,10 +6,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 17950,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				label = {
 					"FFNF"
 				}
@@ -53,14 +53,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 17950,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 17950,
+	color = "red",
 	icon = 17950,
 	last_effect = ""
 }

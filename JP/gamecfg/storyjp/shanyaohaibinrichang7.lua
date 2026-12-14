@@ -9,23 +9,23 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_598",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
-			spineOrderIndex = true,
+			bgName = "star_level_bg_598",
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600042,
 			nameColor = "#A9F548FF",
+			spineOrderIndex = true,
 			say = "夜風がそよぐ母港の海沿い、みさきと肩を並べ、波に濡れた砂浜を歩いていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -81,10 +81,10 @@ return {
 			bgName = "star_level_bg_598",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫か？",
 			typewriter = {
 				speed = 0.05,
@@ -181,9 +181,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_598",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_598",
 			actor = 10600042,
 			nameColor = "#A9F548FF",
 			say = "あっ！始まったよ！指揮官、見て見て！",
@@ -192,17 +192,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -316,10 +316,10 @@ return {
 			bgName = "star_level_bg_598",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――今のがいい",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			bgName = "star_level_bg_598",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――一番よく見える、これのこと",
 			typewriter = {
 				speed = 0.05,
@@ -391,10 +391,10 @@ return {
 			bgName = "star_level_bg_598",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ、約束だ",
 			typewriter = {
 				speed = 0.05,

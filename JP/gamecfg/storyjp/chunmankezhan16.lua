@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_197",
+			side = 2,
+			bgm = "story-kezhan-china",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "正午。酒楼――レストランの中は客でいっぱいになっていた。時折メニューの豊富さと、料理の美味しさを絶賛する声が聞こえてくる。",
-			bgm = "story-kezhan-china",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,10 +35,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "支配人はいるか？…そうか！いるならちょうどいい〜",
 			typewriter = {
 				speed = 0.05,
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "馴染みの声が聞こえ、みんなが入口に振り向くと——",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "とんでもない発言で客は一様に目を見開き、ホールの中にどよめきが広がっていく。",
@@ -97,10 +97,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "簡単に言うと「道場破り」だ！",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうせ暇だし、私も隣で新しい宿を開くことにした",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今回の料理対決でもし私が勝ったら、うちの軒先に「隣の店より美味しい！」と書いた看板を掲げさせてもらおう！",
 			typewriter = {
 				speed = 0.05,
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "ホールの中央には既に料理台が用意され、二人の料理人の登場を静かに待っている。",
@@ -185,17 +185,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -206,11 +206,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 501050,
 			say = "キッチンは戦場だというように言われますけど……今回臨むのは、どうやら本物の「戦場」のようですね……",
+			dir = 1,
+			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -224,10 +224,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう覚悟ができているみたいだな。それじゃあ、そろそろ出番だぞ、筆頭料理人よ！",
 			typewriter = {
 				speed = 0.05,
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "ハルビンの言葉とともに、済安がみんなの前に現れた。",
@@ -249,10 +249,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "は～い、私ですよ〜！",
 			typewriter = {
 				speed = 0.05,
@@ -263,11 +263,11 @@ return {
 			expression = 16,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 501050,
 			say = "……は？",
+			dir = 1,
+			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -294,10 +294,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうだ？もう一度聞いてやろう。怖いか？負けを認めるなら今のうちだぞ！",
 			typewriter = {
 				speed = 0.05,
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "龍武に目線で合図を送った。そして彼女は頷いてくれた。",
@@ -371,10 +371,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いい提案だ。誰を選ぼうか……よし、あんたに決めた！",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "済安がまだ目の前の食材を興味津々に眺めているうちに、龍武は早速動き出した。",
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "まるで青色の稲妻が走ったと思いきや、二人の卓上にあった食材はいつの間にか全部下ごしらえが終わっていた！",
@@ -433,10 +433,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今……何が起きたんだ？済安も一瞬のうちに食材を下ごしらえしたのか……？",
 			typewriter = {
 				speed = 0.05,
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "試合が白熱していく中、済安の顔には何やら困惑した表情が見え始めた。",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "塩をすくったと思ったら、入れる時には油になっていたり、カゴの中に野菜を入れていたはずなのに、鍋に入れる時にはニンニクのみじん切りになっていたり……",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "さらには、コンロの火を最大にしたはずなのに、いつの間にか弱くなっていた。",
@@ -493,10 +493,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさか……私の料理はもう、無我夢中の境地へ至ったのですか……！？",
 			typewriter = {
 				speed = 0.05,
@@ -507,11 +507,11 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 501050,
 			say = "はぁ、はぁ、疲れました……って、野菜炒めを作ろうとしてるんじゃなかったんですか？どうしてそれを入れようとして……っ！？",
+			dir = 1,
+			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "龍武からの目の合図で、全てを察した。",
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "もうすぐ時間切れと告げられ、済安はその奇想天外な拘りを諦めることにした。終了を告げる銅鑼が鳴ると、審判の前に料理が二品並べられた。",
@@ -612,10 +612,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "龍武の料理はいつも通り最高だが、済安の料理も悪くないな！食感が若干ふにゃっとしてるのは、もしや火加減を微妙に外したからか？",
 			typewriter = {
 				speed = 0.05,
@@ -652,10 +652,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "負けちゃいましたけど、珍しく台所に立たせてもらいました～。嬉しかったです～",
 			typewriter = {
 				speed = 0.05,
@@ -666,10 +666,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれ、龍武？なんだかとてつもなく疲れてる…？",
 			typewriter = {
 				speed = 0.05,
@@ -680,11 +680,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 501050,
 			say = "……今回だけですよ",
+			dir = 1,
+			actor = 501050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -698,10 +698,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あははは！今回の試合でいろいろと学ばせてもらった。色々よく考えてからまた来るよ！",
 			typewriter = {
 				speed = 0.05,
@@ -712,10 +712,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "約束通り、今日のお代は全部私が払う！会計を頼もう！それではさらばだ！",
 			typewriter = {
 				speed = 0.05,

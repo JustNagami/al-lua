@@ -13,8 +13,8 @@ function var_0_0.register(arg_1_0)
 			content = i18n("202406_wenquan_unlock", var_2_2),
 			contextSprites = {
 				{
-					name = "wenquanbi",
-					path = "props/wenquanbi"
+					path = "props/wenquanbi",
+					name = "wenquanbi"
 				}
 			},
 			onYes = function()

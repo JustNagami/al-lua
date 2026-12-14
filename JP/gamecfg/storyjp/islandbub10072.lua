@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100700,
-			animation = "slack",
+			say = "さっき茂みが動いたような？い、いえ…見間違いだと思います…",
 			hideType = 2,
-			say = "さっき茂みが動いたような？い、いえ…見間違いだと思います…"
+			characterId = 100700,
+			animation = "slack"
 		}
 	}
 }

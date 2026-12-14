@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"領域外からの帰還\n\n<size=45>七 尽きぬ炎</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			bgm = "theme-akagi-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ナラクの塵の中、赤黒い人影が指揮官一行の消えた場所をじっと見つめていた。",
-			bgm = "theme-akagi-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -73,28 +73,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_595",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "炎に包まれる記憶の戦場。夜の海に映し出された何人かの人影が弱々しく揺れていた。",
@@ -155,10 +155,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……もう少しだ…もう少しでスコールの中に戻れる…！",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……くっ！",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天城さん、今はこんな話をしている場合じゃないぞ",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵が待ち伏せしていた以上、こっちの計画は恐らくもうバレている",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なら私たちだけでなく、ほかの陣営の艦船たちもきっと襲われてるはず…",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "創られた私たちをただの兵器として見立てて……勝手に期待して……勝手に恐れて……",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今度は勝手に沈めるというの…？",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ……",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "世界を受け入れようとしたのに…こんな結末にされるというの？",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それなら……こうするまでよ…！！！",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
+			side = 2,
 			say = "炎が燃え上がり、血色のヒガンバナが咲き誇る。",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ふふふ…ふふふふ……あはははははは！！",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "死になさい……",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "全部灰になりなさい……",
 			typewriter = {
 				speed = 0.05,
@@ -484,10 +484,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "みんな道連れにしてやりますわ！！",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あははははははは！！！",
 			typewriter = {
 				speed = 0.05,
@@ -511,28 +511,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			nameColor = "#BDBDBD",
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "あなたのことはもう覚えてませんが",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -556,10 +556,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "あなたはただ……それを止められなかっただけですわ",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "滅ぶべき者が多くいようが…その中にあなたは入っていません",
 			typewriter = {
 				speed = 0.05,
@@ -584,10 +584,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……「悲しみのない世界になるまで変え続ける」",
 			typewriter = {
 				speed = 0.05,
@@ -611,10 +611,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "その果てに何があるのか、共に見て参りましょう",
 			typewriter = {
 				speed = 0.05,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "「赤城」の手のひらに一つの風鈴が現れた。",
@@ -633,39 +633,39 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
-			say = "チリンと、風鈴の声がさざ波と共に広がっていく――",
 			soundeffect = "event:/ui/fengling",
+			say = "チリンと、風鈴の声がさざ波と共に広がっていく――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_canghongzhiyan_1",
 			say = "しばらくして、「赤城」の姿と共に音もさざ波も消えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "観測者をすべて失ったナラクは歪み、折り畳まれ、そして完全に消滅した。",

@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_doav3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "大規模なスポーツイベントにおいて、撮影チームの重要性は言うまでもない。",
+			bgName = "bg_doav3_1",
 			bgm = "doa-az-story-1",
+			say = "大規模なスポーツイベントにおいて、撮影チームの重要性は言うまでもない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_doav3_1",
 			hidePaintObj = true,
 			say = "そのため、本日、ゆきの、シャンディ、つくしの三人は、正式に完成したカメラ管制センターを訪れた。",
@@ -58,28 +58,28 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_306",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "カメラNo.1-No.17、No.19-No.30の接続が完了しました",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -94,10 +94,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No.18に不具合が発生しました。トラブルシューティングが必要です",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "No.31-No.50のドローンも準備完了よ。いつでも出発できるわ",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "状況を受信しました。これより誘導を開始します",
 			typewriter = {
 				speed = 0.05,
@@ -146,27 +146,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_306",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_306",
 			say = "カメラ管制センターに足を踏み入れたゆきのたち一行は、飛び回る無数のドローンに圧倒されていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -177,10 +177,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっばー……シャンディさん、つくしさん、あたしらドローンに包囲されちゃってるよー！",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふっ、母港のやり方がだんだんと分かってきた気がしますね♪",
 			typewriter = {
 				speed = 0.05,
@@ -227,13 +227,13 @@ return {
 			}
 		},
 		{
-			actor = 101100,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_306",
-			actorName = "ウィリアム・D・ポーター&ル・テメレール",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 101100,
+			actorName = "ウィリアム・D・ポーター&ル・テメレール",
 			hidePaintObj = true,
 			say = "ようこそー！ ようこそ管制センターへ！",
 			typewriter = {
@@ -244,8 +244,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 801030,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -257,10 +257,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おつかれー♪仕事大変でしょー？",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もう一人が……TBさん？",
 			typewriter = {
 				speed = 0.05,
@@ -311,10 +311,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その通りよ！あの子こそTB、すなわち我ら母港専属のスーパーAIなんだ！",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "というかあたしたちの方が……お手伝いに来たのに、いざ来てみたら出番が全然なくて！",
 			typewriter = {
 				speed = 0.05,
@@ -377,10 +377,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも——せっかく来たんだから、何かの力にならないと！",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "試合が盛り上がったタイミングで、空のドローンが一斉に花火を打ち上げれば、きっとすごい演出になると思うよ！",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "続いてはあたしの案――ドローンによる空中観戦プラン！",
 			typewriter = {
 				speed = 0.05,
@@ -522,10 +522,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "高いところなら見晴らしもいいし、地上の観客席スペースもぐっと節約できるって算段よ！",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "スーパーAIがついてるんだし、きっと大丈夫でしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -576,10 +576,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だからあたしは賛成！",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次はルーちゃんの番！",
 			typewriter = {
 				speed = 0.05,
@@ -617,10 +617,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こちらもまたなかなか面白そうな案ですね",
 			typewriter = {
 				speed = 0.05,
@@ -644,10 +644,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん……あたしには分からないけど……でもスーパーAIがついてるんだし、多分大丈夫じゃない…？",
 			typewriter = {
 				speed = 0.05,
@@ -658,10 +658,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だからあたしは賛成！",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -686,10 +686,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 10600150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、TBさんおつー！もしかして、TBさんも何か案があるの？",
 			typewriter = {
 				speed = 0.05,
@@ -700,10 +700,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "否定。今までの案をレポートにまとめ、執務室に送信しました",
 			typewriter = {
 				speed = 0.05,
@@ -740,10 +740,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい",
 			typewriter = {
 				speed = 0.05,
@@ -754,10 +754,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官から返信が来ました。「すべて不採用」です",
 			typewriter = {
 				speed = 0.05,
@@ -768,11 +768,11 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_306",
-			actor = 101100,
-			dir = 1,
-			actorName = "ウィリアム・D・ポーター&ル・テメレール&Z13",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 101100,
+			actorName = "ウィリアム・D・ポーター&ル・テメレール&Z13",
 			hidePaintObj = true,
 			say = "ええーー！！！ そんな！ じゃあ、もう３案考えよう！",
 			typewriter = {

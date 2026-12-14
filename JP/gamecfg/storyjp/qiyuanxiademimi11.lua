@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第一階層・謎の古代遺跡",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官のおかげでなんとか仕掛けを解除できたけど、今度は予想外の出来事が起きて……",
 			typewriter = {
 				speed = 0.05,
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "ル・アルディが指した方向を見ると、精巧に作られた金色の矢が地面に刺さっていた。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "よく見ると、その矢には繊細な鳥獣の紋様が彫られている。",
@@ -127,9 +127,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（矢が自身の秘密と何か関わりがあるなら、何かしないといけないのかも？）",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――マッセナ、矢を頼むよ",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 		{
 			portrait = "story_tablet",
 			side = 2,
-			bgName = "star_level_bg_500",
-			actorName = "魔法聖典",
-			optionFlag = 1,
-			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			optionFlag = 1,
+			bgName = "star_level_bg_500",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "【獲得アイテム】エルダーエルフの矢×1",
 			typewriter = {
@@ -220,17 +220,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -256,10 +256,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_500",
-			actorName = "魔法聖典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "【アイテム】エルダーエルフの矢。古代エルフの職人が作った矢、どんな闇の存在をも撃破できる力を秘めている。",
 			typewriter = {
@@ -271,10 +271,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_500",
-			actorName = "魔法聖典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "今は休眠状態であり、呼び起こすには下記の呪文が必要：「長き眠りは傷を癒し、それは厄災を討ち滅ぼさんとするがため」",
 			typewriter = {
@@ -286,10 +286,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――「長き眠りは傷を癒し、それは厄災を討ち滅ぼさんとするがため」",
 			typewriter = {
 				speed = 0.05,
@@ -299,11 +299,11 @@ return {
 		{
 			portrait = "story_tablet",
 			side = 2,
-			bgName = "star_level_bg_500",
-			actorName = "魔法聖典",
-			optionFlag = 2,
-			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			bgName = "star_level_bg_500",
+			hideRecordIco = true,
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "【獲得アイテム】エルダーエルフの矢×1",
 			typewriter = {
@@ -311,17 +311,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,10 +332,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（攻略ガイドブックがあると本当に便利だな）",
 			typewriter = {
 				speed = 0.05,

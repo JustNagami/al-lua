@@ -29,9 +29,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 1019092,
 				time = 20,
-				target = "TargetSelf",
-				skill_id = 1019092
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -58,12 +58,12 @@ return {
 	desc_get = "",
 	name = "专业装填手",
 	init_effect = "",
+	id = 1019090,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1019090,
+	color = "red",
 	icon = 19090,
 	last_effect = ""
 }

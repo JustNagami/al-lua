@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "ここの扉は出入りする度に屈まないといけなくて……もっと楽に潜る方法はないかしらぁ…",
 			typewriter = {
 				speed = 0.05,
@@ -40,13 +40,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "いい考えねぇ～",
 			typewriter = {
 				speed = 0.05,
@@ -54,13 +54,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "じゃああなたの手で、取ってちょうだぁい？ふふふ～",
 			typewriter = {
 				speed = 0.05,
@@ -68,13 +68,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "そうは言ってもね……残念だわぁ～",
 			typewriter = {
 				speed = 0.05,
@@ -82,13 +82,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "市庁舎の予算にも限りがあるのよぉ",
 			typewriter = {
 				speed = 0.05,

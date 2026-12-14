@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025白凤UR活动 EX 精神同步 发射器",
 	init_effect = "",
+	name = "2025白凤UR活动 EX 精神同步 发射器",
+	time = 0,
 	stack = 1,
 	id = 201517,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_player",
-				number = -0.5
+				number = -0.5,
+				attr = "DMG_TAG_EHC_player"
 			}
 		},
 		{

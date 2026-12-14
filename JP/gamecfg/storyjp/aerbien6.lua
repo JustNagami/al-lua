@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_558",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "裏山・森の奥",
+			bgName = "star_level_bg_558",
 			bgm = "story-richang-light",
+			say = "裏山・森の奥",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "ホタルはまるで街路灯のように道を案内してくれた。せせらぎの音が段々はっきり聞こえるようになり、やがて開けた場所に出ると――",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "川は月の光を反射し、まるで銀の帯のように輝いていた。",
@@ -61,10 +61,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっと……着きました……",
 			typewriter = {
 				speed = 0.05,
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "そう優しく言っている中、ホタルの光は近くの草むらで一本の光の帯を作っていた。",
@@ -99,10 +99,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いえ……これは指揮官が信じてくれたからです",
 			typewriter = {
 				speed = 0.05,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "言い終わるや否や、アルビオンはこちらに飛びつき、強く抱きしめてきた。",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -158,10 +158,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅぅ……指揮官……",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本当によかったです……指揮官のおかげで、ちゃんと風の音に耳を傾けることができました",
 			typewriter = {
 				speed = 0.05,
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "アルビオンは首を横に振り、何かを言おうとしたが言葉を呑み込んだ。",
@@ -210,10 +210,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……あ",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "聞こえますか？向こう岸の森のほうから……",
 			typewriter = {
 				speed = 0.05,
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "意識を集中させてみたところ、川と風の音しか聞こえなかったが、徐々に向こう岸の森のざわめきに気づいた。",
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "鳥は一斉に飛び立ち、夜空へ向かう群れは、まるで墨で線を書いているような光景だった。",
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まだまだ、これからですよ……",
 			typewriter = {
 				speed = 0.05,
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "森の中に隠れていた鳥の羽ばたきが、盛大に音を立てており、森全体が呼吸しているかのようだ。",
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "風の音、川の音、翼が風を切る音が静かな自然のシンフォニーを織りなしている。",
@@ -335,10 +335,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい……ほかにも「風の囁き」が教えてくれる音も共存しています……",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幹の中で休むリス、巣の中で鳴くひな鳥、泥の中で芽吹く種……",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大丈夫ですよ……「風の囁き」で聞こえたことを、私がじっくり指揮官に教えますから",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夜の帳が下りる音、川が山から流れてくる音、そして星の光が岩に降り注ぐ音も……",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "たとえ「風の囁き」が聞こえなかったとしても……",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官にはもっと特別なものが聞こえるはずです",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_558",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それは、指揮官への……「アルビオンの囁き」です",
 			typewriter = {
 				speed = 0.05,

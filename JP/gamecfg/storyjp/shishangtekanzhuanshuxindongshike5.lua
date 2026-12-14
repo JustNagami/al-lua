@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
+			say = "コンコン――",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
-			bgm = "story-nonightcity",
+			side = 2,
 			withoutActorName = true,
+			bgm = "story-nonightcity",
 			hideRecordIco = true,
-			say = "コンコン――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "ヨークタウンⅡ",
+			side = 2,
 			bgName = "star_level_bg_145",
 			nameColor = "#A9F548FF",
 			say = "指揮官様？どうぞお入りください",
@@ -31,30 +31,30 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
-			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_145",
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "バーの扉を押し開けると、カウンターに腰掛けていたヨークタウンがこちらに振り向いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -62,14 +62,14 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "柔らかな琥珀色の灯りの下で、彼女のバニースーツは、その穏やかな気配にほんのりとした艶やかさを添えていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -202,10 +202,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107103,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――これほど贅沢なもてなしをしてもらって、どう返せばいい？",
 			typewriter = {
 				speed = 0.05,
@@ -237,28 +237,28 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "グラスがぶつかり合い、澄んだ音が静かな空間に心地よく響いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "そのまま、長い脚が自然と寄り添ってくる――まるで無言の誘いのように。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,14 +278,14 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "彼女のつま先が、ゆっくりと上げられていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -374,44 +374,44 @@ return {
 			}
 		},
 		{
-			actor = 107103,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107103,
 			nameColor = "#A9F548FF",
 			say = "彼女はカウンターの向こうへ回ることなく、軽やかに身を翻し――そのままカウンターに膝ついた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107102,
-			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "mission",
+			side = 2,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "バニースーツが、しなやかに曲線を描きながら彼女の身体を包み込む。",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
+			say = "バニースーツが、しなやかに曲線を描きながら彼女の身体を包み込む。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -419,14 +419,14 @@ return {
 			}
 		},
 		{
-			actor = 107102,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "わずかな動きでさえ、レザーが擦れる音が静寂の中で艶やかに響く。",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "わずかな動きでさえ、レザーが擦れる音が静寂の中で艶やかに響く。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -436,10 +436,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_145",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107102,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ヨークタウン？どうしたんだ急に……？",
 			typewriter = {
@@ -460,14 +460,14 @@ return {
 			}
 		},
 		{
-			actor = 107102,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "カウンターの中央にいる彼女は、上体をゆるやかに起こしながら、両手を使って優雅に体を支えた。",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "カウンターの中央にいる彼女は、上体をゆるやかに起こしながら、両手を使って優雅に体を支えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -513,14 +513,14 @@ return {
 			}
 		},
 		{
-			actor = 107102,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "main3",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "短い間を置き、彼女はようやくシェイカーを手に取り、軽く振ってみせた。",
 			hideRecordIco = true,
+			actor = 107102,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
+			say = "短い間を置き、彼女はようやくシェイカーを手に取り、軽く振ってみせた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -555,10 +555,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_145",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107102,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――例えば？",
 			typewriter = {
@@ -629,10 +629,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_145",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107102,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――これも……計画のうち？",
 			typewriter = {

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしなく広がる純白に佇む像は、相も変わらず沈黙を貫いているが、その瞳に映る光景は刻々と移り変わっていく。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "石像は何も答えなかった。",
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "石像は何も答えなかった。",
@@ -215,27 +215,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "石像に「願い」をした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "すると、程なくして一つの扉が浮かび上がった。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "扉に触れた瞬間、目の前の世界が一変した――",
@@ -265,25 +265,25 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			mode = 1,
-			asideType = 3,
-			stopbgm = true,
-			say = "记录00000000-3",
+			oldPhoto = true,
 			blackBg = true,
 			bgm = "story-shenguang-holy",
+			stopbgm = true,
+			asideType = 3,
+			say = "记录00000000-3",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -297,30 +297,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――実験機構展開順調。各「主機」正常に設置中",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -328,13 +328,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――コア実験項目「心象」の生成と応用、確立成功",
 			typewriter = {
 				speed = 0.05,
@@ -342,13 +342,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――信仰体系への干渉を開始",
 			typewriter = {
 				speed = 0.05,
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04000101-7",
@@ -369,30 +369,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――信仰体系の構築完了。志向誘導、第二フェーズへと移行",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -400,13 +400,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――心象による効果を確認。ただし発生メカニズムに不明点あり",
 			typewriter = {
 				speed = 0.05,
@@ -414,13 +414,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――実験エリアへの隕石サンプル導入準備に着手",
 			typewriter = {
 				speed = 0.05,
@@ -428,13 +428,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――メンタルキューブ実験は引き続き延期。志向誘導が第三フェーズに移行次第投入予定",
 			typewriter = {
 				speed = 0.05,
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04760101-1",
@@ -455,30 +455,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――心象効果の初歩的再現に成功。ただし生成メカニズムは依然として不明",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,13 +486,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――志向誘導、間もなく第三フェーズに移行",
 			typewriter = {
 				speed = 0.05,
@@ -500,13 +500,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――メンタルキューブの実験場への導入を実施",
 			typewriter = {
 				speed = 0.05,
@@ -514,13 +514,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――テスター・ピュリファイアー・コンパイラーシステムのタスク振り分け済み",
 			typewriter = {
 				speed = 0.05,
@@ -528,13 +528,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――行動コード「神光の聖裁」",
 			typewriter = {
 				speed = 0.05,
@@ -542,8 +542,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04770330-14",
@@ -555,30 +555,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――心象効果の安定的な再現に成功。ただし、生成メカニズムは解明に至らず",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -586,13 +586,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――単一志向における心象の不安定性を確認",
 			typewriter = {
 				speed = 0.05,
@@ -600,13 +600,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――隕石サンプルによる心象効果の安定した増幅を確認",
 			typewriter = {
 				speed = 0.05,
@@ -614,13 +614,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――特定環境において、隕石サンプルで増幅された心象効果がメンタルキューブの構造を変化させたものと確認",
 			typewriter = {
 				speed = 0.05,
@@ -628,13 +628,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――実験区域へのオリジンキューブ導入準備に着手",
 			typewriter = {
 				speed = 0.05,
@@ -642,13 +642,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――志向誘導、間もなく第四フェーズに移行",
 			typewriter = {
 				speed = 0.05,
@@ -656,8 +656,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791201-17",
@@ -669,30 +669,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――信仰から生まれた心象が、相反する性質への二極化を確認",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -700,13 +700,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――拡大化実験を実施中",
 			typewriter = {
 				speed = 0.05,
@@ -714,8 +714,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791202-4",
@@ -727,30 +727,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ピュアサンプルが志向伝播の形で、隕石サンプルによる同化を拡大できることを確認",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -758,13 +758,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――拡大化実験を実施中",
 			typewriter = {
 				speed = 0.05,
@@ -772,8 +772,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791207-8",
@@ -785,30 +785,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――ピュアサンプルが志向伝播の形で、オリジンキューブの侵食を拡大できることを確認",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -816,13 +816,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――拡大化実験を実施中",
 			typewriter = {
 				speed = 0.05,
@@ -830,8 +830,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791210-44",
@@ -843,30 +843,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――互いが反対側のサンプルの間で中和現象を発生させることを確認",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -874,13 +874,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――拡大化実験を実施中",
 			typewriter = {
 				speed = 0.05,
@@ -888,8 +888,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791210-176454",
@@ -901,30 +901,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――警告：ピュアサンプルの暴走率が30%に迫る",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -932,8 +932,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791210-333762",
@@ -945,30 +945,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――警告：ピュアサンプルの暴走率が50%に迫る",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791210-778690",
@@ -989,30 +989,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――警告：ピュアサンプルの暴走率が70%に迫る",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1020,13 +1020,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――心象中和性実験研究所の稼働中止を予定",
 			typewriter = {
 				speed = 0.05,
@@ -1034,8 +1034,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791211-145876",
@@ -1047,30 +1047,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――警告：ピュアサンプルの暴走率が90%に迫る",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1078,13 +1078,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――心象・META双方向干渉実験研究所の稼働中止を予定",
 			typewriter = {
 				speed = 0.05,
@@ -1092,8 +1092,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791211-6708655",
@@ -1105,30 +1105,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――局所的浄化プログラムの実行を準備",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1136,8 +1136,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			oldPhoto = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "记录04791211-16946671",
@@ -1149,30 +1149,30 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――緊急命令を確認。局所的浄化プログラムを中止",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1180,13 +1180,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――命令に基づき、実験場ES-131618（7.728,55.597,17.334,-62167144220）の制御権移譲プログラムを実行",
 			typewriter = {
 				speed = 0.05,
@@ -1194,13 +1194,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			oldPhoto = true,
-			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_134",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――移譲先：アービタシステム、アービタV・ハイエロファント",
 			typewriter = {
 				speed = 0.05,
@@ -1208,28 +1208,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしなく広がる純白に佇む像は、相も変わらず沈黙を貫いている。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1237,8 +1237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "疑問は一部解けたものの、またすぐ新たな謎が次々と浮かび上がってきた。",
@@ -1300,8 +1300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "石像は相変わらず沈黙を保っている。果てしない純白の中で、自分の声だけが虚ろに響いていた。",

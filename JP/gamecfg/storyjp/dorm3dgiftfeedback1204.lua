@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1204",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1204",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 30707,
-			say = "ふふ、この贈り物は……とっても素敵ですわ～",
 			voice = "event:/dorm/drom3d_Taiho_gift1_voice1/drom3d_Taiho_gift1_voice1",
+			actorName = 30707,
+			nameColor = "#FFFFFF",
+			say = "ふふ、この贈り物は……とっても素敵ですわ～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 30707,
-			say = "大鳳、ありがたく頂戴いたしますわ～",
 			voice = "event:/dorm/drom3d_Taiho_gift1_voice2/drom3d_Taiho_gift1_voice2",
+			actorName = 30707,
+			nameColor = "#FFFFFF",
+			say = "大鳳、ありがたく頂戴いたしますわ～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

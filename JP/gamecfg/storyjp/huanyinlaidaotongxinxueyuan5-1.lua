@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "カメラ越しの揺れと地響きはまだ収まっていない。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "運動場のほうが揺れがもっと激しいみたい！指揮官、どうすればいい？",
 			painting = {
 				alpha = 0.3,
@@ -67,10 +67,10 @@ return {
 			portrait = 401471,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "Z47",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわあああー！助けてー！！",
 			painting = {
 				alpha = 0.3,
@@ -82,12 +82,12 @@ return {
 			}
 		},
 		{
-			actor = 403130,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403130,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そこにいるのは…Z47？",
 			painting = {
 				alpha = 0.3,
@@ -102,10 +102,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それにレナウン、ツェッペリン、クリーブランドも…？",
 			painting = {
 				alpha = 0.3,
@@ -133,10 +133,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はいはーい！",
 			painting = {
 				alpha = 0.3,
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "運動場の向こう側で、ランニングマシンみたいに「動いているトラック」の上で必死に走っているZ47の姿が見えた。",
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "そしてトラックの内側にいるリトル・レナウン、ツェッペリンちゃん、リトル・クリーブランドの姿も――仲間たちを目にした途端、みんな驚きと安堵の表情を見せた。",
@@ -197,10 +197,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "悪を裏切りし者は決して窮地に陥りし仲間を見捨てたりしない！今そっちに向かう！",
 			painting = {
 				alpha = 0.3,
@@ -215,10 +215,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、待って！",
 			painting = {
 				alpha = 0.3,
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "U-31は止めようとしたが間に合わず、Z43は向こう見ずにトラックに踏み込み――そのまま、Z47と一緒に走らされる羽目となった。",
@@ -244,10 +244,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…うわああー！助けてー！！",
 			painting = {
 				alpha = 0.3,
@@ -259,8 +259,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ…ますますひどくなった…",
 			painting = {
 				alpha = 0.3,
@@ -290,10 +290,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だが海上の騎士になる者が、たかが動くトラックに怖気づいたりしない！ここは私が――",
 			painting = {
 				alpha = 0.3,
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "同じく突っ込もうとしたリトル・クリーブランドだが、Z43の窮状を見たツェッペリンちゃんとリトル・レナウンに引き止められてなんとか事なきを得た。",
@@ -319,10 +319,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ばか！卿が行ったところで走らされるやつが三人になるだけだ！",
 			painting = {
 				alpha = 0.3,
@@ -337,10 +337,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だ、だからといって黙って見ているわけにはいかないだろう…？",
 			painting = {
 				alpha = 0.3,
@@ -355,10 +355,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こうなったら、いっそのこと艦砲でドカンとやっちゃおうよ！",
 			painting = {
 				alpha = 0.3,
@@ -392,10 +392,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "口径の小さいものにすればいいじゃない！",
 			painting = {
 				alpha = 0.3,
@@ -429,10 +429,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その手なんてありません！",
 			painting = {
 				alpha = 0.3,
@@ -447,10 +447,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…思い付いたぞ！",
 			painting = {
 				alpha = 0.3,
@@ -465,10 +465,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なになに――",
 			painting = {
 				alpha = 0.3,
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "ツェッペリンちゃんはリトル・クリーブランドの腰を掴み、ひょいと彼女を高く持ち上げた。",
@@ -491,12 +491,12 @@ return {
 			}
 		},
 		{
-			actor = 102200,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102200,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うわ！な、なに！？いきなり！",
 			painting = {
 				alpha = 0.3,
@@ -508,8 +508,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -521,10 +521,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それで…",
 			painting = {
 				alpha = 0.3,
@@ -536,8 +536,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "ツェッペリンちゃんはリトル・クリーブランドと一緒にものすごい勢いで回転し始めた！",
@@ -550,10 +550,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えぇ？ま、まさか――",
 			painting = {
 				alpha = 0.3,
@@ -568,10 +568,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これでもくらえー！",
 			painting = {
 				alpha = 0.3,
@@ -594,9 +594,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "―――！",
 			typewriter = {
@@ -604,17 +604,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -655,8 +655,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "放たれた砲弾のごとく投擲？されたクリーブランドがZ47とZ43に命中し、そのまま勢いで三人一緒にトラックから転がり落ちた。",
@@ -669,10 +669,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ…一件落着！",
 			painting = {
 				alpha = 0.3,
@@ -687,10 +687,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふむ…なかなか斬新だ",
 			painting = {
 				alpha = 0.3,
@@ -705,10 +705,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先に一言だけでも断っておいてよ…いたたた…",
 			painting = {
 				alpha = 0.3,
@@ -720,8 +720,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -730,12 +730,12 @@ return {
 			}
 		},
 		{
-			actor = 102200,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102200,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ところで、みんなは学園の状況を調べに来たの？このカメラで外と連絡を取りながら？",
 			painting = {
 				alpha = 0.3,
@@ -750,10 +750,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官ー！聞こえるかー？",
 			painting = {
 				alpha = 0.3,
@@ -781,10 +781,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それが…私たちにもよくわからなくて",
 			painting = {
 				alpha = 0.3,
@@ -796,12 +796,12 @@ return {
 			}
 		},
 		{
-			actor = 102200,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102200,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "急に教室の扉が開かなくなったと思ったら、廊下に変なオフニャたちが走ってて…",
 			painting = {
 				alpha = 0.3,
@@ -816,10 +816,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっと扉が開いて運動場に様子を見にきたら、今度はトラックがいきなり動き出して…",
 			painting = {
 				alpha = 0.3,
@@ -834,10 +834,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その後はもう見ての通りさ",
 			painting = {
 				alpha = 0.3,
@@ -849,12 +849,12 @@ return {
 			}
 		},
 		{
-			actor = 202180,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202180,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このトラックを何とかしないと、きっとこのまま震動で学園を廃墟にしてしまいます…",
 			painting = {
 				alpha = 0.3,
@@ -882,10 +882,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、今なら誰もいないし、艦ほ――",
 			painting = {
 				alpha = 0.3,
@@ -900,10 +900,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぶーじゅーん！",
 			painting = {
 				alpha = 0.3,
@@ -918,10 +918,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "悪かった…姉さん、悪かったって！いたたた！み、耳は勘弁してー！",
 			painting = {
 				alpha = 0.3,
@@ -933,8 +933,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "学園放送",
+			side = 2,
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -945,11 +945,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "健康運動・石膏オフニャ",
+			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "――――――！にゃん！",
 			typewriter = {
 				speed = 0.05,
@@ -973,10 +973,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ははーん。今度は陸上競技で勝負するってことね",
 			painting = {
 				alpha = 0.3,
@@ -991,10 +991,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ身体能力でも競ってやろうじゃない！",
 			painting = {
 				alpha = 0.3,

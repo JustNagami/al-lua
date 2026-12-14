@@ -17,8 +17,8 @@ pg.base.island_shop_banner = {}
 	pg.base.island_shop_banner[6] = {
 		param = 50124,
 		shop_page_id = 90001,
-		pic = "island_shop_temp1",
 		id = 6,
+		pic = "island_shop_temp1",
 		time = {
 			{
 				{

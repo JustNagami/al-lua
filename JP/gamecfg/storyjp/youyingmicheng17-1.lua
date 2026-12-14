@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgName = "bg_youyingmicheng_4",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_youyingmicheng_4",
 			spacing = 30,
 			bgm = "battle-visioncity-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -55,13 +55,13 @@ return {
 			}
 		},
 		{
-			actor = 317030,
 			actorName = "ある普通の後方要員",
-			bgName = "star_level_bg_495",
-			hidePaintObj = true,
 			side = 2,
-			NextIcon = 1,
+			bgName = "star_level_bg_495",
 			nameColor = "#A9F548FF",
+			actor = 317030,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "「今日、新紀元シティNO.5に到着した……」",
 			typewriter = {
 				speed = 0.05,
@@ -72,17 +72,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -93,10 +93,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_495",
-			actorName = "ある普通の後方要員",
-			NextIcon = 1,
-			actor = 317030,
 			nameColor = "#A9F548FF",
+			actorName = "ある普通の後方要員",
+			actor = 317030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "「かつて、この街の人々は、目標、計画、ビジョンに満ち足りていた……資本さえ美しく膨らんでいれば……人生は失敗とは呼ばれなかった」",
 			typewriter = {
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -122,9 +122,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#FF9B93",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ふふ……なんとも面白いことですわ",
 			typewriter = {
@@ -133,13 +133,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 307162,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "あの頼りない柱さえ引っこ抜いてしまえば、この街はしばらく荒れるものと思っておりましたのに",
 			typewriter = {
@@ -153,9 +153,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#FF9B93",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "もう新しい骨組みを組み上げてしまうなんて手際がいいですこと",
 			typewriter = {
@@ -169,9 +169,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "抵抗勢力をまとめようとしてる者がいるというのに、あなたはちっとも焦ってないみたいね……",
 			typewriter = {
@@ -180,13 +180,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
 			actor = 307162,
-			nameColor = "#FF9B93",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ええ、もちろんですわ♪だって興味がありますもの。ほんの一時の強がりなのか、それとも本当にこの局面を打開する力があるのか",
 			typewriter = {
@@ -200,9 +200,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "妖異",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#FF9B93",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "でも一時的に状況を安定させるのと、長く守り続けることはまったくの別物ですわ",
 			typewriter = {

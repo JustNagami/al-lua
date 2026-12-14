@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 5000,
-				target = "TargetSelf",
-				skill_id = 17370
+				skill_id = 17370,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					rant = 5000,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 				},
 				arg_list = {
 					rant = 5330,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 				},
 				arg_list = {
 					rant = 5660,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 				},
 				arg_list = {
 					rant = 5990,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					rant = 6320,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 				},
 				arg_list = {
 					rant = 6650,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 				},
 				arg_list = {
 					rant = 6980,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					rant = 7310,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					rant = 7640,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 				},
 				arg_list = {
 					rant = 8000,
-					target = "TargetSelf",
-					skill_id = 17370
+					skill_id = 17370,
+					target = "TargetSelf"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "星座",
 	time = 3,
-	color = "blue",
+	name = "星座",
+	init_effect = "",
+	id = 17371,
 	picture = "",
 	desc = "概率触发器",
 	stack = 1,
-	id = 17371,
+	color = "blue",
 	icon = 17370,
 	last_effect = ""
 }

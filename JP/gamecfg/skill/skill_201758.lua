@@ -66,8 +66,8 @@ return {
 			}
 		}
 	},
-	id = 201758,
-	name = "2026伯利欣根活动 黑日凌空 召唤支援单位",
 	cd = 0,
-	painting = "kelaimengsuo"
+	name = "2026伯利欣根活动 黑日凌空 召唤支援单位",
+	painting = "kelaimengsuo",
+	id = 201758
 }

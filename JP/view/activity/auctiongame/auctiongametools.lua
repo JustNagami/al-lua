@@ -594,18 +594,18 @@ function var_0_0.GuideBided(arg_41_0)
 				price = arg_41_0
 			},
 			{
-				user_id = "1",
 				state = 0,
+				user_id = "1",
 				price = arg_41_0
 			},
 			{
-				user_id = "2",
 				state = 0,
+				user_id = "2",
 				price = AuctionGameConst.GUIDE_NPC_BID_VALUE[2][1]
 			},
 			{
-				user_id = "3",
 				state = 0,
+				user_id = "3",
 				price = AuctionGameConst.GUIDE_NPC_BID_VALUE[3][1]
 			}
 		}
@@ -650,23 +650,23 @@ end
 function var_0_0.GuideSkipToRound2()
 	local var_43_0 = {
 		{
-			price = 0,
 			state = 0,
+			price = 0,
 			user_id = getProxy(PlayerProxy):getPlayerId()
 		},
 		{
-			user_id = "1",
+			state = 0,
 			price = 0,
-			state = 0
+			user_id = "1"
 		},
 		{
-			user_id = "2",
 			state = 0,
+			user_id = "2",
 			price = AuctionGameConst.GUIDE_NPC_BID_VALUE[2][1]
 		},
 		{
-			user_id = "3",
 			state = 0,
+			user_id = "3",
 			price = AuctionGameConst.GUIDE_NPC_BID_VALUE[3][1]
 		}
 	}
@@ -722,18 +722,18 @@ function var_0_0.GuideBided2(arg_44_0)
 				price = arg_44_0
 			},
 			{
-				user_id = "1",
 				state = 0,
+				user_id = "1",
 				price = AuctionGameConst.GUIDE_NPC_BID_VALUE[1][2]
 			},
 			{
-				user_id = "2",
 				state = 0,
+				user_id = "2",
 				price = AuctionGameConst.GUIDE_NPC_BID_VALUE[2][2]
 			},
 			{
-				user_id = "3",
 				state = 0,
+				user_id = "3",
 				price = AuctionGameConst.GUIDE_NPC_BID_VALUE[3][2]
 			}
 		}

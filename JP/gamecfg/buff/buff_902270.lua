@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 902270,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 902270,
+	color = "blue",
 	icon = 902270,
 	last_effect = "",
 	effect_list = {
@@ -25,8 +25,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 2000
+				number = 2000,
+				attr = "antiAirPower"
 			}
 		}
 	}

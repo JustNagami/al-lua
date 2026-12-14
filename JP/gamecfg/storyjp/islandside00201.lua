@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00201",
 	mode = 10,
+	id = "ISLANDSIDE00201",
 	map = {
 		{
 			100200,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――パトリック、装飾画を集めたりしてる？",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,127 +33,127 @@ return {
 			}
 		},
 		{
+			say = "あれ、指揮官？急に装飾画に興味が？……なんからしくないね",
 			animation = "curious",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "あれ、指揮官？急に装飾画に興味が？……なんからしくないね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "依頼管理人",
-			characterId = 100200,
 			say = "もしかして……スケッチをやってることが指揮官にバレちゃった？",
+			subName = "依頼管理人",
+			characterId = 100200,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――いや……港に少し芸術の雰囲気を加えたくてな。それで聞いてみたんだ",
 			animation = "shakehead",
 			characterId = 0,
-			say = "――いや……港に少し芸術の雰囲気を加えたくてな。それで聞いてみたんだ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――それより……さっきスケッチをやってるって言わなかった？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "いやいや！暇なときに落書きする程度で、スケッチなんて大したものじゃないよ",
 			animation = "shakehead",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "いやいや！暇なときに落書きする程度で、スケッチなんて大したものじゃないよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――自分で描いてるんだ…それならなおさらいいな",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――パトリックが描いてるところを見てみたいな。一枚描いてくれないか？",
 			animation = "talk",
 			characterId = 0,
-			say = "――パトリックが描いてるところを見てみたいな。一枚描いてくれないか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "えっ、そう？……そこまで指揮官が言ってくれるなら……特別に一枚描いてあげるよ",
 			animation = "clap",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "えっ、そう？……そこまで指揮官が言ってくれるなら……特別に一枚描いてあげるよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "で、何を描いてほしいの？",
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "で、何を描いてほしいの？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――うーん……迷うな……風景にするか、肖像画にするか……",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "ふふ、指揮官は少しインスピレーションが足りないみたいね",
 			animation = "idea",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "ふふ、指揮官は少しインスピレーションが足りないみたいね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "港まで一度足を運んでみたらどう？あそこは見晴らしがいいし、色々見れるし",
 			subName = "依頼管理人",
 			characterId = 100200,
-			say = "港まで一度足を運んでみたらどう？あそこは見晴らしがいいし、色々見れるし",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "歩いてるうちに、「この瞬間を切り取りたい」という景色が見つかるかもしれないよ。案内してあげよっか？",
 			animation = "talk",
 			characterId = 100200,
 			subName = "依頼管理人",
-			say = "歩いてるうちに、「この瞬間を切り取りたい」という景色が見つかるかもしれないよ。案内してあげよっか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――ああ、一緒に見に行こう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

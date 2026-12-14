@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = -100
+				number = -100,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -31,8 +31,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -100
+					number = -100,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -46,8 +46,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -140
+					number = -140,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -180
+					number = -180,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -76,8 +76,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -220
+					number = -220,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -91,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -260
+					number = -260,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -106,8 +106,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -300
+					number = -300,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -121,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -350
+					number = -350,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -136,8 +136,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -400
+					number = -400,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -151,8 +151,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -450
+					number = -450,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -166,20 +166,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = -500
+					number = -500,
+					attr = "cannonPower"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 8,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801853,
 	picture = "",
 	desc = "降低炮击属性",
 	stack = 1,
-	id = 801853,
+	color = "red",
 	icon = 801850,
 	last_effect = "Darkness"
 }

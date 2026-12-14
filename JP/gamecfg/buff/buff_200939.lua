@@ -16,14 +16,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 死神之影精英 定期刷新浮游炮",
 	time = 2,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 死神之影精英 定期刷新浮游炮",
+	init_effect = "",
+	id = 200939,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200939,
+	color = "yellow",
 	icon = 200939,
 	last_effect = ""
 }

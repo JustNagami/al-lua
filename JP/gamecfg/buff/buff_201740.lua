@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026DOA三期活动 EX 先锋舰队额外增伤",
 	init_effect = "",
+	name = "2026DOA三期活动 EX 先锋舰队额外增伤",
+	time = 0,
 	stack = 1,
 	id = 201740,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioByCannon",
-				number = 1
+				number = 1,
+				attr = "damageRatioByCannon"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onTorpedoWeaponBulletCreate"
 			},
 			arg_list = {
-				attr = "damageRatioByBulletTorpedo",
-				number = 0.5
+				number = 0.5,
+				attr = "damageRatioByBulletTorpedo"
 			}
 		}
 	}

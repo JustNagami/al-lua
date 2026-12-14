@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-vanguard",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-vanguard",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "ロジックエラーに陥ったスーパーAI-TCの隙を突き、ブリ三姉妹と小さな騎士は軍団を討ち滅ぼした。",
@@ -76,11 +76,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "待って……",
@@ -90,11 +90,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……ん？何か言い残したいことでもあるのですか？",
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "42……",
@@ -118,11 +118,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "分かったの……わたしが本当に求めていた答えは……42だったんだ……",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "スーパーAI-TCは満足そうな笑みを浮かべ、風と共に消えていった。",

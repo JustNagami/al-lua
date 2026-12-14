@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024春节共斗 牵引标记",
 	time = 11,
+	name = "2024春节共斗 牵引标记",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

@@ -1,7 +1,7 @@
 return {
-	time = 0.2,
-	name = "2025风帆三期EX 莱姆号 无敌护盾",
 	init_effect = "",
+	name = "2025风帆三期EX 莱姆号 无敌护盾",
+	time = 0.2,
 	stack = 1,
 	id = 201539,
 	picture = "",
@@ -24,8 +24,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "igniteReduce",
-				number = 10000
+				number = 10000,
+				attr = "igniteReduce"
 			}
 		}
 	}

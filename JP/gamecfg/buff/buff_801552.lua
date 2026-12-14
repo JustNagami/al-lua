@@ -180,14 +180,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 801552,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801552,
+	color = "blue",
 	icon = 801550,
 	last_effect = ""
 }

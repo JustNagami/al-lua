@@ -135,16 +135,16 @@ function var_0_0.OnInit(arg_1_0)
 	end, SFX_PANEL)
 	onButton(arg_1_0, arg_1_0.taskBtnGet, function()
 		pg.m02:sendNotification(GAME.SUBMIT_TASK, {
-			virtual = false,
 			normal_submit = true,
+			virtual = false,
 			taskId = arg_1_0.taskVO.id
 		})
 		arg_1_0:showTips(i18n(var_0_15), true)
 	end, SFX_PANEL)
 
 	local var_1_2 = Ship.New({
-		configId = 502011,
-		skin_id = 502010
+		skin_id = 502010,
+		configId = 502011
 	}):getPrefab()
 
 	PoolMgr.GetInstance():GetSpineChar(var_1_2, true, function(arg_10_0)

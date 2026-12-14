@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "battle-donghuang-static",
-			say = "――",
 			soundeffect = "event:/ui/didi",
+			bgm = "battle-donghuang-static",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -83,10 +83,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵の殲滅を完了し、予定通り再補給を行っています",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こっちはBP基地に近いのもあって、戦力の低下は3％未満でしたね",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぅ…華甲たちのほうは9％くらいだという推定が出ていますね…ちょっと痛いです…",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "上がっている情報によると、マリアナ要塞にセイレーンの戦力がかなり集まってきてるけど…ほかの海域に援軍を派遣する様子はないわ",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "BP基地からは特にありません。作戦の第2段階に進んでよろしいかと",
 			typewriter = {
 				speed = 0.05,

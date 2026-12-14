@@ -1,7 +1,7 @@
 return {
-	time = 20,
-	name = "2025约战联动 飞船组件升级 撒丁LV3",
 	init_effect = "",
+	name = "2025约战联动 飞船组件升级 撒丁LV3",
+	time = 20,
 	stack = 1,
 	id = 201576,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 1500
+				number = 1500,
+				attr = "loadSpeed"
 			}
 		}
 	}

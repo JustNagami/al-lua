@@ -4,22 +4,22 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "battle-inthememory",
-			say = "――――",
+			NextIcon = 1,
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-inthememory",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -66,13 +66,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_130",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "はぁ……先生ってば、転校生のために体を張りすぎ",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_130",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "戦闘だけならあたし、多分一生かかっても先生に勝てなさそう……",
 			typewriter = {
@@ -95,13 +95,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_130",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_130",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "でも別に戦闘だけが勝負じゃないよ。あたしは時間を稼げれば勝ちだから",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-1",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -124,8 +124,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-2",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -152,8 +152,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-3",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -180,8 +180,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

@@ -6,13 +6,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "airPower",
-				exposeGroup = 1,
 				time = 0.5,
 				cloakExpose = 36,
-				number = 140,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0
+				number = 140
 			}
 		},
 		{
@@ -49,12 +49,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151554,
 	time = 15.1,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151554,
+	color = "red",
 	icon = 151550,
 	last_effect = "zhuoshao"
 }

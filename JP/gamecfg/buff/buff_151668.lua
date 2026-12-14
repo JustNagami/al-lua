@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -1000
+				number = -1000,
+				attr = "dodgeRate"
 			}
 		}
 	},
@@ -32,12 +32,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151668,
 	time = 3,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151668,
+	color = "yellow",
 	icon = 151660,
 	last_effect = ""
 }

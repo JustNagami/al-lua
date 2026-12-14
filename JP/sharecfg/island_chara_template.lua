@@ -50,15 +50,15 @@ pg.base.island_chara_template = {}
 
 ;(function()
 	pg.base.island_chara_template[1] = {
-		skill_unlock = 0,
 		name = "作業饅頭",
-		unit_id = 300200,
-		id = 1,
+		power = 999,
 		invite_item = 0,
 		chara_pic = "aabbcc",
 		power_recover = 5,
-		power = 999,
+		unit_id = 300200,
 		skill_id = 99999,
+		skill_unlock = 0,
+		id = 1,
 		base_att = {
 			{
 				1,
@@ -264,15 +264,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[10517] = {
-		skill_unlock = 2,
 		name = "ニュージャージー",
-		unit_id = 1051700,
-		id = 10517,
+		power = 100,
 		invite_item = 200005,
 		chara_pic = "1051700",
 		power_recover = 300,
-		power = 100,
+		unit_id = 1051700,
 		skill_id = 1004,
+		skill_unlock = 2,
+		id = 10517,
 		base_att = {
 			{
 				1,
@@ -478,15 +478,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[10703] = {
-		skill_unlock = 2,
 		name = "サラトガ",
-		unit_id = 1070300,
-		id = 10703,
+		power = 100,
 		invite_item = 200002,
 		chara_pic = "1070300",
 		power_recover = 300,
-		power = 100,
+		unit_id = 1070300,
 		skill_id = 1009,
+		skill_unlock = 2,
+		id = 10703,
 		base_att = {
 			{
 				1,
@@ -692,15 +692,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[20403] = {
-		skill_unlock = 2,
 		name = "フッド",
-		unit_id = 2040300,
-		id = 20403,
+		power = 100,
 		invite_item = 200011,
 		chara_pic = "2040300",
 		power_recover = 300,
-		power = 100,
+		unit_id = 2040300,
 		skill_id = 1011,
+		skill_unlock = 2,
+		id = 20403,
 		base_att = {
 			{
 				1,
@@ -906,15 +906,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[20603] = {
-		skill_unlock = 2,
 		name = "ユニコーン",
-		unit_id = 2060300,
-		id = 20603,
+		power = 100,
 		invite_item = 200009,
 		chara_pic = "2060300",
 		power_recover = 300,
-		power = 100,
+		unit_id = 2060300,
 		skill_id = 1008,
+		skill_unlock = 2,
+		id = 20603,
 		base_att = {
 			{
 				1,
@@ -1120,15 +1120,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[29903] = {
-		skill_unlock = 2,
 		name = "チェシャー",
-		unit_id = 2990300,
-		id = 29903,
+		power = 100,
 		invite_item = 200001,
 		chara_pic = "2990300",
 		power_recover = 300,
-		power = 100,
+		unit_id = 2990300,
 		skill_id = 1002,
+		skill_unlock = 2,
+		id = 29903,
 		base_att = {
 			{
 				1,
@@ -1334,15 +1334,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[30129] = {
-		skill_unlock = 2,
 		name = "島風",
-		unit_id = 3012900,
-		id = 30129,
+		power = 100,
 		invite_item = 200006,
 		chara_pic = "3012900",
 		power_recover = 300,
-		power = 100,
+		unit_id = 3012900,
 		skill_id = 1005,
+		skill_unlock = 2,
+		id = 30129,
 		base_att = {
 			{
 				1,
@@ -1548,15 +1548,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[30407] = {
-		skill_unlock = 2,
 		name = "天城ちゃん",
-		unit_id = 3040700,
-		id = 30407,
+		power = 100,
 		invite_item = 200012,
 		chara_pic = "3040700",
 		power_recover = 300,
-		power = 100,
+		unit_id = 3040700,
 		skill_id = 1013,
+		skill_unlock = 2,
+		id = 30407,
 		base_att = {
 			{
 				1,
@@ -1762,15 +1762,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[31201] = {
-		skill_unlock = 2,
 		name = "明石",
-		unit_id = 3120100,
-		id = 31201,
+		power = 100,
 		invite_item = 200003,
 		chara_pic = "3120100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 3120100,
 		skill_id = 1007,
+		skill_unlock = 2,
+		id = 31201,
 		base_att = {
 			{
 				1,
@@ -1981,15 +1981,15 @@ pg.base.island_chara_template = {}
 		}
 	}
 	pg.base.island_chara_template[50204] = {
-		skill_unlock = 2,
 		name = "応瑞",
-		unit_id = 5020400,
-		id = 50204,
+		power = 100,
 		invite_item = 200007,
 		chara_pic = "5020400",
 		power_recover = 300,
-		power = 100,
+		unit_id = 5020400,
 		skill_id = 1006,
+		skill_unlock = 2,
+		id = 50204,
 		base_att = {
 			{
 				1,
@@ -2195,15 +2195,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[50205] = {
-		skill_unlock = 2,
 		name = "肇和",
-		unit_id = 5020500,
-		id = 50205,
+		power = 100,
 		invite_item = 200014,
 		chara_pic = "5020500",
 		power_recover = 300,
-		power = 100,
+		unit_id = 5020500,
 		skill_id = 1012,
+		skill_unlock = 2,
+		id = 50205,
 		base_att = {
 			{
 				1,
@@ -2409,15 +2409,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[60802] = {
-		skill_unlock = 2,
 		name = "レオナルド・ダ・ヴィンチ",
-		unit_id = 6080200,
-		id = 60802,
+		power = 100,
 		invite_item = 200015,
 		chara_pic = "6080200",
 		power_recover = 300,
-		power = 100,
+		unit_id = 6080200,
 		skill_id = 1014,
+		skill_unlock = 2,
+		id = 60802,
 		base_att = {
 			{
 				1,
@@ -2623,15 +2623,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[70104] = {
-		skill_unlock = 2,
 		name = "タシュケント",
-		unit_id = 7010400,
-		id = 70104,
+		power = 100,
 		invite_item = 200010,
 		chara_pic = "7010400",
 		power_recover = 300,
-		power = 100,
+		unit_id = 7010400,
 		skill_id = 1000,
+		skill_unlock = 2,
+		id = 70104,
 		base_att = {
 			{
 				1,
@@ -2837,15 +2837,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[90111] = {
-		skill_unlock = 2,
 		name = "ル·マラン",
-		unit_id = 9011100,
-		id = 90111,
+		power = 100,
 		invite_item = 200008,
 		chara_pic = "9011100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 9011100,
 		skill_id = 1010,
+		skill_unlock = 2,
+		id = 90111,
 		base_att = {
 			{
 				1,
@@ -3051,15 +3051,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[10110] = {
-		skill_unlock = 2,
 		name = "ウィリアム・D・ポーター",
-		unit_id = 1011000,
-		id = 10110,
+		power = 100,
 		invite_item = 200016,
 		chara_pic = "1011000",
 		power_recover = 300,
-		power = 100,
+		unit_id = 1011000,
 		skill_id = 1015,
+		skill_unlock = 2,
+		id = 10110,
 		base_att = {
 			{
 				1,
@@ -3265,15 +3265,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[50601] = {
-		skill_unlock = 2,
 		name = "鎮海",
-		unit_id = 5060100,
-		id = 50601,
+		power = 100,
 		invite_item = 200017,
 		chara_pic = "5060100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 5060100,
 		skill_id = 1016,
+		skill_unlock = 2,
+		id = 50601,
 		base_att = {
 			{
 				1,
@@ -3479,15 +3479,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[30312] = {
-		skill_unlock = 2,
 		name = "愛宕",
-		unit_id = 3031200,
-		id = 30312,
+		power = 100,
 		invite_item = 200018,
 		chara_pic = "3031200",
 		power_recover = 300,
-		power = 100,
+		unit_id = 3031200,
 		skill_id = 1017,
+		skill_unlock = 2,
+		id = 30312,
 		base_att = {
 			{
 				1,
@@ -3693,15 +3693,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[10205] = {
-		skill_unlock = 2,
 		name = "ヘレナ",
-		unit_id = 1020500,
-		id = 10205,
+		power = 100,
 		invite_item = 200019,
 		chara_pic = "1020500",
 		power_recover = 300,
-		power = 100,
+		unit_id = 1020500,
 		skill_id = 1018,
+		skill_unlock = 2,
+		id = 10205,
 		base_att = {
 			{
 				1,
@@ -3907,15 +3907,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[49902] = {
-		skill_unlock = 2,
 		name = "フリードリヒ·デア·グローセ",
-		unit_id = 4990200,
-		id = 49902,
+		power = 100,
 		invite_item = 200020,
 		chara_pic = "4990200",
 		power_recover = 300,
-		power = 100,
+		unit_id = 4990200,
 		skill_id = 1019,
+		skill_unlock = 2,
+		id = 49902,
 		base_att = {
 			{
 				1,
@@ -4121,15 +4121,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[40303] = {
-		skill_unlock = 2,
 		name = "プリンツ·オイゲン",
-		unit_id = 4030300,
-		id = 40303,
+		power = 100,
 		invite_item = 200013,
 		chara_pic = "4030300",
 		power_recover = 300,
-		power = 100,
+		unit_id = 4030300,
 		skill_id = 1001,
+		skill_unlock = 2,
+		id = 40303,
 		base_att = {
 			{
 				1,
@@ -4335,15 +4335,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[990001] = {
-		skill_unlock = 2,
 		name = "ナビゲーター",
-		unit_id = 99000100,
-		id = 990001,
+		power = 100,
 		invite_item = 200021,
 		chara_pic = "99000100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 99000100,
 		skill_id = 1020,
+		skill_unlock = 2,
+		id = 990001,
 		base_att = {
 			{
 				1,
@@ -4549,15 +4549,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[990002] = {
-		skill_unlock = 2,
 		name = "TB",
-		unit_id = 99000200,
-		id = 990002,
+		power = 100,
 		invite_item = 200022,
 		chara_pic = "99000200",
 		power_recover = 300,
-		power = 100,
+		unit_id = 99000200,
 		skill_id = 1021,
+		skill_unlock = 2,
+		id = 990002,
 		base_att = {
 			{
 				1,
@@ -4763,15 +4763,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[990003] = {
-		skill_unlock = 2,
 		name = "スカベンジャー",
-		unit_id = 99000300,
-		id = 990003,
+		power = 100,
 		invite_item = 200023,
 		chara_pic = "99000300",
 		power_recover = 300,
-		power = 100,
+		unit_id = 99000300,
 		skill_id = 1022,
+		skill_unlock = 2,
+		id = 990003,
 		base_att = {
 			{
 				1,
@@ -4977,15 +4977,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[20121] = {
-		skill_unlock = 2,
 		name = "ジャベリン",
-		unit_id = 2012100,
-		id = 20121,
+		power = 100,
 		invite_item = 200024,
 		chara_pic = "2012100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 2012100,
 		skill_id = 1010,
+		skill_unlock = 2,
+		id = 20121,
 		base_att = {
 			{
 				1,
@@ -5191,15 +5191,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[10117] = {
-		skill_unlock = 2,
 		name = "ラフィー",
-		unit_id = 1011700,
-		id = 10117,
+		power = 100,
 		invite_item = 200025,
 		chara_pic = "1011700",
 		power_recover = 300,
-		power = 100,
+		unit_id = 1011700,
 		skill_id = 1023,
+		skill_unlock = 2,
+		id = 10117,
 		base_att = {
 			{
 				1,
@@ -5405,15 +5405,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[50201] = {
-		skill_unlock = 2,
 		name = "逸仙",
-		unit_id = 5020100,
-		id = 50201,
+		power = 100,
 		invite_item = 200026,
 		chara_pic = "5020100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 5020100,
 		skill_id = 1024,
+		skill_unlock = 2,
+		id = 50201,
 		base_att = {
 			{
 				1,
@@ -5619,15 +5619,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[50107] = {
-		skill_unlock = 2,
 		name = "飛雲",
-		unit_id = 5010700,
-		id = 50107,
+		power = 100,
 		invite_item = 200027,
 		chara_pic = "5010700",
 		power_recover = 300,
-		power = 100,
+		unit_id = 5010700,
 		skill_id = 1025,
+		skill_unlock = 2,
+		id = 50107,
 		base_att = {
 			{
 				1,
@@ -5833,15 +5833,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[49906] = {
-		skill_unlock = 2,
 		name = "アウグスト·フォン·パーセヴァル",
-		unit_id = 4990600,
-		id = 49906,
+		power = 100,
 		invite_item = 200028,
 		chara_pic = "4990600",
 		power_recover = 300,
-		power = 100,
+		unit_id = 4990600,
 		skill_id = 1026,
+		skill_unlock = 2,
+		id = 49906,
 		base_att = {
 			{
 				1,
@@ -6047,15 +6047,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[30311] = {
-		skill_unlock = 2,
 		name = "高雄",
-		unit_id = 3031100,
-		id = 30311,
+		power = 100,
 		invite_item = 200029,
 		chara_pic = "3031100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 3031100,
 		skill_id = 1027,
+		skill_unlock = 2,
+		id = 30311,
 		base_att = {
 			{
 				1,
@@ -6261,15 +6261,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[19903] = {
-		skill_unlock = 2,
 		name = "アンカレッジ",
-		unit_id = 1990300,
-		id = 19903,
+		power = 100,
 		invite_item = 200030,
 		chara_pic = "1990300",
 		power_recover = 300,
-		power = 100,
+		unit_id = 1990300,
 		skill_id = 1028,
+		skill_unlock = 2,
+		id = 19903,
 		base_att = {
 			{
 				1,
@@ -6475,15 +6475,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[90107] = {
-		skill_unlock = 2,
 		name = "モガドール",
-		unit_id = 9010700,
-		id = 90107,
+		power = 100,
 		invite_item = 200031,
 		chara_pic = "9010700",
 		power_recover = 300,
-		power = 100,
+		unit_id = 9010700,
 		skill_id = 1029,
+		skill_unlock = 2,
+		id = 90107,
 		base_att = {
 			{
 				1,
@@ -6689,15 +6689,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[50108] = {
-		skill_unlock = 2,
 		name = "長風",
-		unit_id = 5010800,
-		id = 50108,
+		power = 100,
 		invite_item = 200032,
 		chara_pic = "5010800",
 		power_recover = 300,
-		power = 100,
+		unit_id = 5010800,
 		skill_id = 1030,
+		skill_unlock = 2,
+		id = 50108,
 		base_att = {
 			{
 				1,
@@ -6903,15 +6903,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[960001] = {
-		skill_unlock = 2,
 		name = "ロイヤル・フォーチュン",
-		unit_id = 96000100,
-		id = 960001,
+		power = 100,
 		invite_item = 200033,
 		chara_pic = "96000100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 96000100,
 		skill_id = 1031,
+		skill_unlock = 2,
+		id = 960001,
 		base_att = {
 			{
 				1,
@@ -7117,15 +7117,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[20212] = {
-		skill_unlock = 2,
 		name = "ベルファスト",
-		unit_id = 2021200,
-		id = 20212,
+		power = 100,
 		invite_item = 200034,
 		chara_pic = "2021200",
 		power_recover = 300,
-		power = 100,
+		unit_id = 2021200,
 		skill_id = 1032,
+		skill_unlock = 2,
+		id = 20212,
 		base_att = {
 			{
 				1,
@@ -7331,15 +7331,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[30707] = {
-		skill_unlock = 2,
 		name = "大鳳",
-		unit_id = 3070700,
-		id = 30707,
+		power = 100,
 		invite_item = 200004,
 		chara_pic = "3070700",
 		power_recover = 300,
-		power = 100,
+		unit_id = 3070700,
 		skill_id = 1003,
+		skill_unlock = 2,
+		id = 30707,
 		base_att = {
 			{
 				1,
@@ -7545,15 +7545,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[70111] = {
-		skill_unlock = 2,
 		name = "オグネヴォイ",
-		unit_id = 7011100,
-		id = 70111,
+		power = 100,
 		invite_item = 200035,
 		chara_pic = "7011100",
 		power_recover = 300,
-		power = 100,
+		unit_id = 7011100,
 		skill_id = 1033,
+		skill_unlock = 2,
+		id = 70111,
 		base_att = {
 			{
 				1,
@@ -7759,15 +7759,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[49905] = {
-		skill_unlock = 2,
 		name = "エーギル",
-		unit_id = 4990500,
-		id = 49905,
+		power = 100,
 		invite_item = 200036,
 		chara_pic = "4990500",
 		power_recover = 300,
-		power = 100,
+		unit_id = 4990500,
 		skill_id = 1034,
+		skill_unlock = 2,
+		id = 49905,
 		base_att = {
 			{
 				1,
@@ -7973,15 +7973,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[20602] = {
-		skill_unlock = 2,
 		name = "アーガス",
-		unit_id = 2060200,
-		id = 20602,
+		power = 100,
 		invite_item = 200037,
 		chara_pic = "2060200",
 		power_recover = 300,
-		power = 100,
+		unit_id = 2060200,
 		skill_id = 1035,
+		skill_unlock = 2,
+		id = 20602,
 		base_att = {
 			{
 				1,
@@ -8187,15 +8187,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[30505] = {
-		skill_unlock = 2,
 		name = "長門",
-		unit_id = 3050500,
-		id = 30505,
+		power = 100,
 		invite_item = 200038,
 		chara_pic = "3050500",
 		power_recover = 300,
-		power = 100,
+		unit_id = 3050500,
 		skill_id = 1005,
+		skill_unlock = 2,
+		id = 30505,
 		base_att = {
 			{
 				1,
@@ -8401,15 +8401,15 @@ pg.base.island_chara_template = {}
 		in_task = {}
 	}
 	pg.base.island_chara_template[50602] = {
-		skill_unlock = 2,
 		name = "華甲",
-		unit_id = 5060200,
-		id = 50602,
+		power = 100,
 		invite_item = 200039,
 		chara_pic = "5060200",
 		power_recover = 300,
-		power = 100,
+		unit_id = 5060200,
 		skill_id = 1022,
+		skill_unlock = 2,
+		id = 50602,
 		base_att = {
 			{
 				1,

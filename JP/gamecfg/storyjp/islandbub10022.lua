@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "本当に活気のある港だね",
-			characterId = 100200,
-			hideType = 2
+			characterId = 100200
 		}
 	}
 }

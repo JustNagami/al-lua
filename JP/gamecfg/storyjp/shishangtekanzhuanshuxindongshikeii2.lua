@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 199061,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199061,
 			nameColor = "#A9F548FF",
 			say = "磨かれたカウンターの上で、給仕服姿のカンザスはゆっくりと体を伸ばしていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199061,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199061,
 			nameColor = "#A9F548FF",
 			say = "まるで浅い眠りから覚めたばかりのように、眠たげな瞳で、ゆっくりとこちらへと焦点を合わせてくる。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

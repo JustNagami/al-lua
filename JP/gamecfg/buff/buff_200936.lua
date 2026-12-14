@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024阿尔萨斯活动SP 死神之影召唤浮游炮1",
 	time = 5,
-	color = "yellow",
+	name = "2024阿尔萨斯活动SP 死神之影召唤浮游炮1",
+	init_effect = "",
+	id = 200936,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200936,
+	color = "yellow",
 	icon = 200936,
 	last_effect = "",
 	effect_list = {

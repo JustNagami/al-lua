@@ -1,7 +1,7 @@
 return {
-	time = 15,
-	name = "2026虎UR活动 EX 转阶段",
 	init_effect = "bossbomb_red",
+	name = "2026虎UR活动 EX 转阶段",
+	time = 15,
 	stack = 1,
 	id = 201918,
 	picture = "",

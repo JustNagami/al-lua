@@ -2,10 +2,10 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
-	painting = 1,
-	id = 60884,
 	picture = "0",
 	desc = "最终陨石-强化",
+	painting = 1,
+	id = 60884,
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -24,10 +24,10 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandom",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetHarmRandom",
 			arg_list = {
 				weapon_id = 180011
 			}

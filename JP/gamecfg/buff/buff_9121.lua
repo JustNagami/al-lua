@@ -44,12 +44,12 @@ return {
 	desc_get = "大山模拟战斗用-直接指向带重樱AA的模式",
 	name = "",
 	init_effect = "",
+	id = 19860,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19860,
+	color = "red",
 	icon = 19860,
 	last_effect = ""
 }

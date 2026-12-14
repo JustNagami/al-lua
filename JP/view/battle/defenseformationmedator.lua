@@ -74,8 +74,8 @@ function var_0_0.register(arg_1_0)
 		end)
 
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
 			callbackQuit = true,
+			selectedMax = 1,
 			quitTeam = arg_6_1 ~= nil,
 			teamFilter = arg_6_2,
 			ignoredIds = var_6_4,

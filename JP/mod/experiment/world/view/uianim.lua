@@ -1,10 +1,10 @@
 local var_0_0 = class("UIAnim", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	transform = "userdata",
+	playing = "boolean",
 	aniEvent = "userdata",
 	onEnd = "function",
-	playing = "boolean",
+	transform = "userdata",
 	prefab = "string",
 	onTrigger = "function",
 	onStart = "function"

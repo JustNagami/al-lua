@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_519",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "母港・図書館",
+			bgName = "star_level_bg_519",
 			bgm = "story-richang-10",
+			say = "母港・図書館",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,28 +44,28 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "本棚に囲まれた図書室の奥で、見慣れた人影が隅の席に静かに腰かけていた。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "本棚に囲まれた図書室の奥で、見慣れた人影が隅の席に静かに腰かけていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "そこではシャンパーニュが詩集を繰っていた。紙面をそっと撫でるその横顔は真剣で、こちらが近づいたことにも気づいていない。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "そこではシャンパーニュが詩集を繰っていた。紙面をそっと撫でるその横顔は真剣で、こちらが近づいたことにも気づいていない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -116,10 +116,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官……",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "シャンパーニュは思案す。指揮官が通りかかるならば、一句の詩に解を請わんと",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……月影の如き虚ろなるもの、真に在ること叶わぬや？",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――月光は本物だから、水面に映った月もまた本物の月影だろう",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――「存在」が感じ取れることを意味するなら、こうして見えていること自体がその存在の証明だ",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官の物事の捉え方、いつもかくも直截なり。されど……安らぎを覚える",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "シャンパーニュ、水鏡に道を見失いたるにはあらず",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ……温もりを与えるヒトと、その形を共に確かめんとす",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しばし執務を止め、書物に眠りし言葉を…共に読まんと欲す",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官に感謝を。かくも虚ろに見える句に付き合い給うこと",
 			typewriter = {
 				speed = 0.05,
@@ -443,10 +443,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "故にシャンパーニュより、ひとつの願いを",
 			typewriter = {
 				speed = 0.05,
@@ -457,10 +457,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今日この後の時も、指揮官の時間をシャンパーニュに暫し貸し与えられよ",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "詩の水鏡を読み終えし今、真の光を見せに参らん……「創造」に連なる地へ",
 			typewriter = {
 				speed = 0.05,
@@ -495,14 +495,14 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "シャンパーニュは窓辺に舞い落ちたばかりの葉を一枚拾い上げ、そっとページの間に挟むと、詩集を閉じた。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "シャンパーニュは窓辺に舞い落ちたばかりの葉を一枚拾い上げ、そっとページの間に挟むと、詩集を閉じた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -512,10 +512,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この葉を栞と為さん。戻りし折にはまたこのページより始めん",
 			typewriter = {
 				speed = 0.05,

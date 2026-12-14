@@ -45,8 +45,8 @@ pg.base.activity_event_building = {}
 
 ;(function()
 	pg.base.activity_event_building[1] = {
-		id = 1,
 		name = "饅頭カフェ",
+		id = 1,
 		desc = "「指揮官様、いらっしゃいませですわ！」",
 		buff = {
 			13,
@@ -71,8 +71,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[2] = {
-		id = 2,
 		name = "饅頭中華",
+		id = 2,
 		desc = "「フフフ、ご注文はいかがでございましょうか？」",
 		buff = {
 			16,
@@ -97,8 +97,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[3] = {
-		id = 3,
 		name = "饅頭バーガー",
+		id = 3,
 		desc = "「す、スマイルは有料だぞこのヤロウ！」",
 		buff = {
 			19,
@@ -123,8 +123,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[4] = {
-		id = 4,
 		name = "饅頭茶屋",
+		id = 4,
 		desc = "「はいバオズお待ち！」",
 		buff = {
 			22,
@@ -149,8 +149,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[5] = {
-		id = 5,
 		name = "饅頭薄本屋",
+		id = 5,
 		desc = "「せ、先生はたまたま入っただけよ！別にわざわざこのような本を…」",
 		buff = {
 			13,
@@ -175,8 +175,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[6] = {
-		id = 6,
 		name = "饅頭据置屋",
+		id = 6,
 		desc = "「今月のラインナップはスゴイのー！幽霊さん、お財布が寒いの…」",
 		buff = {
 			16,
@@ -201,8 +201,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[7] = {
-		id = 7,
 		name = "饅頭遊具屋",
+		id = 7,
 		desc = "「殿！今度こそ絶対シークレット枠を当てて見せます！！！」",
 		buff = {
 			19,
@@ -227,8 +227,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[8] = {
-		id = 8,
 		name = "饅頭絵喫茶",
+		id = 8,
 		desc = "「あら、ダンケルクよりあなたが先に着いたの？ふふふ」",
 		buff = {
 			22,
@@ -253,8 +253,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[9] = {
-		id = 9,
 		name = "回転木饅頭",
+		id = 9,
 		desc = "最高スピードが第一宇宙速度……ピョ！？",
 		buff = {
 			13,
@@ -279,8 +279,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[10] = {
-		id = 10,
 		name = "ジェット饅頭",
+		id = 10,
 		desc = "スピードアンドマンジュウだピョ！",
 		buff = {
 			16,
@@ -305,8 +305,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[11] = {
-		id = 11,
 		name = "バンシー饅頭",
+		id = 11,
 		desc = "高所恐怖症は無理しないでピョ！",
 		buff = {
 			19,
@@ -331,8 +331,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[12] = {
-		id = 12,
 		name = "饅頭海賊船",
+		id = 12,
 		desc = "海賊となって海を征服するピョ！",
 		buff = {
 			22,
@@ -357,8 +357,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[13] = {
-		id = 13,
 		name = "波乗饅頭",
+		id = 13,
 		desc = "波とダンスだピョ！",
 		buff = {
 			13,
@@ -383,8 +383,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[14] = {
-		id = 14,
 		name = "飛込饅頭",
+		id = 14,
 		desc = "水しぶきが少ないほうが得点が高いピョ！",
 		buff = {
 			16,
@@ -409,8 +409,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[15] = {
-		id = 15,
 		name = "滑降饅頭",
+		id = 15,
 		desc = "スリリングなウォータースライドだピョ！",
 		buff = {
 			19,
@@ -435,8 +435,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[16] = {
-		id = 16,
 		name = "滝行饅頭",
+		id = 16,
 		desc = "スリリングなウォーターフォールだピョ！",
 		buff = {
 			22,
@@ -461,8 +461,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[17] = {
-		id = 17,
 		name = "ロイヤルカフェ",
+		id = 17,
 		desc = "ロイヤルカフェの模擬店。増築するといいことがあるかも…？",
 		buff = {
 			49,
@@ -503,8 +503,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[18] = {
-		id = 18,
 		name = "鉄血カフェ",
+		id = 18,
 		desc = "鉄血カフェの模擬店。増築するといいことがあるかも…？",
 		buff = {
 			54,
@@ -545,8 +545,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[19] = {
-		id = 19,
 		name = "饅頭教育棟",
+		id = 19,
 		desc = "「妙高姉さん、廊下は走っちゃダメってくらい分かってるっすよ…」――増築するとキャンペーン期間中、強化効果を入手可能！",
 		buff = {
 			13,
@@ -571,8 +571,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[20] = {
-		id = 20,
 		name = "饅頭占い館",
+		id = 20,
 		desc = "「ホラー、カードを勝手にめくってはダメよ」――増築するとキャンペーン期間中、強化効果を入手可能！",
 		buff = {
 			16,
@@ -597,8 +597,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[21] = {
-		id = 21,
 		name = "饅頭大舞台",
+		id = 21,
 		desc = "「シグニットったら！屋台はライブの後で行くわよ！」――増築するとキャンペーン期間中、強化効果を入手可能！",
 		buff = {
 			19,
@@ -623,8 +623,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[22] = {
-		id = 22,
 		name = "饅頭購買部",
+		id = 22,
 		desc = "「出張販売所でございます。ふふふ」――増築するとキャンペーン期間中、強化効果を入手可能！",
 		buff = {
 			22,
@@ -649,8 +649,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[23] = {
-		id = 23,
 		name = "饅頭補給隊",
+		id = 23,
 		desc = "国服六周年后山建筑",
 		buff = {
 			126,
@@ -683,8 +683,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[24] = {
-		id = 24,
 		name = "クラフト",
+		id = 24,
 		desc = "国服六周年后山建筑",
 		buff = {
 			130,
@@ -717,8 +717,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[25] = {
-		id = 25,
 		name = "饅頭探検隊",
+		id = 25,
 		desc = "国服六周年后山建筑",
 		buff = {
 			134,
@@ -751,8 +751,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[26] = {
-		id = 26,
 		name = "饅頭給食隊",
+		id = 26,
 		desc = "国服六周年后山建筑",
 		buff = {
 			138,
@@ -785,8 +785,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[27] = {
-		id = 27,
 		name = "冒険拠点",
+		id = 27,
 		desc = "国服六周年后山据点",
 		buff = {
 			110,
@@ -814,8 +814,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[31] = {
-		id = 31,
 		name = "ユニオン技術モジュール",
+		id = 31,
 		buff = {
 			300300,
 			300301,
@@ -852,8 +852,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[32] = {
-		id = 32,
 		name = "ロイヤル技術モジュール",
+		id = 32,
 		buff = {
 			300300,
 			300304,
@@ -890,8 +890,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[33] = {
-		id = 33,
 		name = "アイリス技術モジュール",
+		id = 33,
 		buff = {
 			300300,
 			300307,
@@ -928,8 +928,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[34] = {
-		id = 34,
 		name = "鉄血技術モジュール",
+		id = 34,
 		buff = {
 			300300,
 			300310,
@@ -966,8 +966,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[35] = {
-		id = 35,
 		name = "東煌技術モジュール",
+		id = 35,
 		buff = {
 			300300,
 			300313,
@@ -1004,8 +1004,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[36] = {
-		id = 36,
 		name = "サディア技術モジュール",
+		id = 36,
 		buff = {
 			300300,
 			300316,
@@ -1042,8 +1042,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[37] = {
-		id = 37,
 		name = "チュリッパ技術モジュール",
+		id = 37,
 		buff = {
 			300300,
 			300319,
@@ -1080,8 +1080,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[38] = {
-		id = 38,
 		name = "北方連合技術モジュール",
+		id = 38,
 		buff = {
 			300300,
 			300322,
@@ -1118,8 +1118,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[39] = {
-		id = 39,
 		name = "重桜技術モジュール",
+		id = 39,
 		buff = {
 			300300,
 			300325,

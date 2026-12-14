@@ -2,10 +2,10 @@ local var_0_0 = class("WorldGoods", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	config = "table",
-	item = "table",
 	count = "number",
-	id = "number",
-	moneyItem = "table"
+	item = "table",
+	moneyItem = "table",
+	id = "number"
 }
 var_0_0.EventUpdateCount = "WorldGoods.EventUpdateCount"
 

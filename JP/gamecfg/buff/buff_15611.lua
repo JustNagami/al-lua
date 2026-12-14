@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = 16,
-				number = -0.2
+				number = -0.2,
+				type = 16
 			}
 		},
 		{
@@ -37,8 +37,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.2
+					number = -0.2,
+					type = 16
 				}
 			},
 			{
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.222
+					number = -0.222,
+					type = 16
 				}
 			},
 			{
@@ -85,8 +85,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.244
+					number = -0.244,
+					type = 16
 				}
 			},
 			{
@@ -109,8 +109,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.266
+					number = -0.266,
+					type = 16
 				}
 			},
 			{
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.288
+					number = -0.288,
+					type = 16
 				}
 			},
 			{
@@ -157,8 +157,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.31
+					number = -0.31,
+					type = 16
 				}
 			},
 			{
@@ -181,8 +181,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.332
+					number = -0.332,
+					type = 16
 				}
 			},
 			{
@@ -205,8 +205,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.354
+					number = -0.354,
+					type = 16
 				}
 			},
 			{
@@ -229,8 +229,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.376
+					number = -0.376,
+					type = 16
 				}
 			},
 			{
@@ -253,8 +253,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 16,
-					number = -0.4
+					number = -0.4,
+					type = 16
 				}
 			},
 			{
@@ -268,9 +268,9 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

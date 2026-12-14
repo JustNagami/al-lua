@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01206",
 	mode = 10,
+	id = "ISLANDSIDE01206",
 	map = {
 		{
 			101100,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "さすがです！肥料が均等に撒かれていますね",
 			animation = "curious",
 			characterId = 101100,
 			subName = "果樹園管理人",
-			say = "さすがです！肥料が均等に撒かれていますね",
 			face2Face = {
 				{
 					0,
@@ -35,36 +35,36 @@ return {
 			}
 		},
 		{
+			say = "植物の育て方に心得えがあるようですね！",
 			subName = "果樹園管理人",
 			characterId = 101100,
-			say = "植物の育て方に心得えがあるようですね！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "次は、えっと……",
 			animation = "think",
 			characterId = 101100,
 			subName = "果樹園管理人",
-			say = "次は、えっと……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "土に肥料を撒いたので、みかんの種を少し持ってきてくれませんか？ちょうどここに植えますので！",
 			subName = "果樹園管理人",
 			characterId = 101100,
-			say = "土に肥料を撒いたので、みかんの種を少し持ってきてくれませんか？ちょうどここに植えますので！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――分かった",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

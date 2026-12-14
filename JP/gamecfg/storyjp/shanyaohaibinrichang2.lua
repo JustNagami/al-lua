@@ -9,11 +9,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_539",
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "とある午後、しずくに案内され、いくつもの岩礁に囲まれた秘密の入り江へとやってきた。",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -87,11 +87,11 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
-			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_539",
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "あ、こっちも！岩の下を銀色の小魚たちがすり抜けて……",
 			typewriter = {
@@ -99,17 +99,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -117,14 +117,14 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "彼女は目を輝かせながら苔のついた岩の隙間を指差した。その動きに合わせてか、彼女の尻尾が水面をそっと払う。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -148,10 +148,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――しずくのことを覚えてたからかな",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――じっとしてて、何とかするから",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――安心して、母港にはお手入れ専用の設備がある。後で連れて行ってあげるから、すぐに元通りになるよ",
 			typewriter = {
 				speed = 0.05,
@@ -347,14 +347,14 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "日差しでほんのり温まり乾いた岩に、しずくと一緒に腰を下ろす。聞こえるのは、寄せては返す潮騒の調べだけ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

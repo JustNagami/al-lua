@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_558",
+			bgm = "story-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ストラスブール市での諸事務を終えると、陽はもう地平線に沈んでいた。",
-			bgm = "story-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "ここの城と大聖堂にのみ「神の機械」による電灯があるが、他の区域の照明はまばらな松明とオイルランプがあるのみだった。",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "そのため、夜になると都市のほとんどが闇に包まれていた。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "世界博覧会の時の水中装置が気になってクレマンソーに会いに行くと、そこで意外な人物と出会った。",
@@ -67,9 +67,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_311",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "star_level_bg_311",
 			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -138,11 +138,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_311",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "今となっては……その問題も瑣事になってしまったようですの",
@@ -167,11 +167,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_311",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "実はここへ来る途中で急報を受け取りまして……黒き領域からの攻勢が強まったそうですの",
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前線がピンチってことかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……七大選挙侯がまた一人欠けるとは、重大な損失ね",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもこれで……マインツの問題も確かに問題ではなくなったわ",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うちのマインツの身分に関することよ",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "選挙侯とは、その名の通り投票によって帝国皇帝を選出できる強力な諸侯のこと",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "帝国が重大な危機に直面した時、艦船の優先順位に沿って選出されるようになっているわね",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さっきのトリーア大司教は選挙侯の一人で、艦船マインツは選挙侯の継承条件に合致する存在…",
 			typewriter = {
 				speed = 0.05,

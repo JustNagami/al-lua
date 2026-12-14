@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00804",
 	mode = 10,
+	id = "ISLANDSIDE00804",
 	map = {
 		{
 			100300,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――ステファン、石炭も持ってきた。これで足りるか見てくれ",
+			characterId = 0,
 			face2Face = {
 				{
 					0,
@@ -33,56 +33,56 @@ return {
 			}
 		},
 		{
+			say = "おお！さすが指揮官、仕事が早い！",
 			animation = "nod",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "おお！さすが指揮官、仕事が早い！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "どれどれ……うんうん！問題なし、これだけあれば十分！",
 			subName = "物流スタッフ",
 			characterId = 100300,
-			say = "どれどれ……うんうん！問題なし、これだけあれば十分！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "これでオーダーに対応できる…！",
 			animation = "talk",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "これでオーダーに対応できる…！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "本当に指揮官のおかげだよ！ありがと～！",
 			subName = "物流スタッフ",
 			characterId = 100300,
-			say = "本当に指揮官のおかげだよ！ありがと～！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――他に問題がないならもう行っていいか？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "あっ、あとはパトリックに依頼完了って伝えておいてね！",
 			animation = "nod",
 			characterId = 100300,
 			subName = "物流スタッフ",
-			say = "あっ、あとはパトリックに依頼完了って伝えておいてね！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

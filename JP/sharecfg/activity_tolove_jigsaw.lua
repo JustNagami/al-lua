@@ -16,14 +16,14 @@ pg.base.activity_tolove_jigsaw = {}
 
 ;(function()
 	pg.base.activity_tolove_jigsaw[1] = {
+		desc_demand = "シリアスが作る料理をもっと美味しく出来たら……",
+		portrait_up = "tianlangxing",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO2",
-		item_icon = "liaolijun",
-		portrait_up = "tianlangxing",
-		id = 1,
-		desc_demand = "シリアスが作る料理をもっと美味しく出来たら……",
-		desc_bubble = "美味しく作るコツは…きっと丁寧に正確に作ることなんだよね！あ、いいアイデア思いついた～！",
 		ship_id = 202201,
+		id = 1,
+		item_icon = "liaolijun",
+		desc_bubble = "美味しく作るコツは…きっと丁寧に正確に作ることなんだよね！あ、いいアイデア思いついた～！",
 		need = {
 			1,
 			441,
@@ -49,14 +49,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[2] = {
+		desc_demand = "売上を伸ばすためにゃら、どんな手を使ってでもかまわないにゃ！",
+		portrait_up = "mingshi",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO3",
-		item_icon = "wengwengjun",
-		portrait_up = "mingshi",
-		id = 2,
-		desc_demand = "売上を伸ばすためにゃら、どんな手を使ってでもかまわないにゃ！",
-		desc_bubble = "わぁ～！今回の依頼、ちょっと手強そうね～！",
 		ship_id = 312013,
+		id = 2,
+		item_icon = "wengwengjun",
+		desc_bubble = "わぁ～！今回の依頼、ちょっと手強そうね～！",
 		need = {
 			1,
 			441,
@@ -82,14 +82,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[3] = {
+		desc_demand = "ずっとサボってられたらいいのにね～えへへ…こんなとんでもない願いも叶えてくれるの～？",
+		portrait_up = "changdao",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO4",
-		item_icon = "yinshenpenwu",
-		portrait_up = "changdao",
-		id = 3,
-		desc_demand = "ずっとサボってられたらいいのにね～えへへ…こんなとんでもない願いも叶えてくれるの～？",
-		desc_bubble = "うーん…つまり人に見つからなければいいってこと？",
 		ship_id = 106013,
+		id = 3,
+		item_icon = "yinshenpenwu",
+		desc_bubble = "うーん…つまり人に見つからなければいいってこと？",
 		need = {
 			1,
 			441,
@@ -115,14 +115,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[4] = {
+		desc_demand = "予め言っておくけど、残業は好きじゃないわ。ただ、どうせ残業するのなら……",
+		portrait_up = "dipulaikesi",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO5",
-		item_icon = "yinshenerhuan",
-		portrait_up = "dipulaikesi",
-		id = 4,
-		desc_demand = "予め言っておくけど、残業は好きじゃないわ。ただ、どうせ残業するのなら……",
-		desc_bubble = "「感情コントロール」して楽しい気持ちになれればいいんだよね？多分できるよ～！",
 		ship_id = 903031,
+		id = 4,
+		item_icon = "yinshenerhuan",
+		desc_bubble = "「感情コントロール」して楽しい気持ちになれればいいんだよね？多分できるよ～！",
 		need = {
 			1,
 			441,
@@ -148,14 +148,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[5] = {
+		desc_demand = "指揮官の好きな野菜をいっぱい育ててるんだけど～どうしても成長はゆっくりでさ～何かいい方法はないかな？",
+		portrait_up = "weizhang",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO6",
-		item_icon = "jiguangqiang",
-		portrait_up = "weizhang",
-		id = 5,
-		desc_demand = "指揮官の好きな野菜をいっぱい育ててるんだけど～どうしても成長はゆっくりでさ～何かいい方法はないかな？",
-		desc_bubble = "こんなの楽勝だよ～！",
 		ship_id = 305131,
+		id = 5,
+		item_icon = "jiguangqiang",
+		desc_bubble = "こんなの楽勝だよ～！",
 		need = {
 			1,
 			441,
@@ -181,14 +181,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[6] = {
+		desc_demand = "ぐへへ、不思議事件を調査する探索者としては、常にドキドキワクワクな臨場感がほしいよね～！",
+		portrait_up = "bulisituoer",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO7",
-		item_icon = "fenweijun",
-		portrait_up = "bulisituoer",
-		id = 6,
-		desc_demand = "ぐへへ、不思議事件を調査する探索者としては、常にドキドキワクワクな臨場感がほしいよね～！",
-		desc_bubble = "面白そう〜！気合入っちゃうね！",
 		ship_id = 101491,
+		id = 6,
+		item_icon = "fenweijun",
+		desc_bubble = "面白そう〜！気合入っちゃうね！",
 		need = {
 			1,
 			441,
@@ -214,14 +214,14 @@ pg.base.activity_tolove_jigsaw = {}
 		}
 	}
 	pg.base.activity_tolove_jigsaw[7] = {
+		desc_demand = "ロイヤルの女王さまとして、ロイヤルオーラを極めたいわ！",
+		portrait_up = "yilishabai",
 		portrait_down = "lala_tolove",
 		after_story = "WEIXIANFAMINGPOJINZHONGWEITUO8",
-		item_icon = "hualitoushi",
-		portrait_up = "yilishabai",
-		id = 7,
-		desc_demand = "ロイヤルの女王さまとして、ロイヤルオーラを極めたいわ！",
-		desc_bubble = "うん！この程度なら任せて～！",
 		ship_id = 205011,
+		id = 7,
+		item_icon = "hualitoushi",
+		desc_bubble = "うん！この程度なら任せて～！",
 		need = {
 			1,
 			441,

@@ -6,14 +6,14 @@ return {
 			style = {
 				text = "ここの<color=#ff7d36>限定</color>では<color=#ff7d36>新指揮官キャンペーン</color>の報酬が受け取れるわ！",
 				mode = 2,
+				lineMode = true,
+				posY = -102.33,
 				dir = -1,
 				posX = -29.1,
-				posY = -102.33,
-				lineMode = true,
 				uiset = {
 					{
-						path = "/OverlayCamera/Overlay/UIMain/NewMainMellowTheme(Clone)/frame/left/list/MainUINewServerBtn4Mellow(Clone)",
-						lineMode = 1
+						lineMode = 1,
+						path = "/OverlayCamera/Overlay/UIMain/NewMainMellowTheme(Clone)/frame/left/list/MainUINewServerBtn4Mellow(Clone)"
 					}
 				}
 			}
@@ -39,8 +39,8 @@ return {
 			style = {
 				text = "早速<color=#ff7d36>新指揮官キャンペーン</color>を確認するわよ！",
 				mode = 2,
-				posY = 204.69,
 				dir = -1,
+				posY = 204.69,
 				posX = -329.7
 			}
 		},
@@ -49,8 +49,8 @@ return {
 			style = {
 				text = "報酬がこんなに…！\nタップして<color=#ff7d36>全部受け取る</color>のよ！",
 				mode = 2,
-				posY = -102.33,
 				dir = -1,
+				posY = -102.33,
 				posX = -29.1
 			},
 			ui = {

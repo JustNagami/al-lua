@@ -9,8 +9,8 @@ function var_0_0.register(arg_1_0)
 			content = i18n("eighth_spring_cost", var_2_1),
 			contextSprites = {
 				{
-					name = "eighthwenquanshoupai",
-					path = "props/eighthwenquanshoupai"
+					path = "props/eighthwenquanshoupai",
+					name = "eighthwenquanshoupai"
 				}
 			},
 			onYes = function()

@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00707",
 	mode = 10,
+	id = "ISLANDSIDE00707",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "――呼んだ？",
 			animation = "talk",
 			characterId = 0,
-			say = "――呼んだ？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,9 +41,9 @@ return {
 			}
 		},
 		{
+			say = "――そうだな、あまりよく眠れてない",
 			animation = "nod",
 			characterId = 0,
-			say = "――そうだな、あまりよく眠れてない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,9 +77,9 @@ return {
 			}
 		},
 		{
+			say = "――ありがとう、ブレーメンに聞いてみるよ",
 			animation = "nod",
 			characterId = 0,
-			say = "――ありがとう、ブレーメンに聞いてみるよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

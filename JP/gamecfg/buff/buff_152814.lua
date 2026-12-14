@@ -21,8 +21,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 200
+				number = 200,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 			},
 			arg_list = {
 				quota = 5,
-				target = "TargetSelf",
-				skill_id = 152810
+				skill_id = 152810,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -48,13 +48,13 @@ return {
 	{},
 	{},
 	{},
-	id = 152814,
 	name = "雷击属性提升",
 	time = 0,
+	color = "red",
 	picture = "",
 	desc = "雷击提高",
 	stack = 5,
-	color = "red",
+	id = 152814,
 	icon = 152810,
 	last_effect = ""
 }

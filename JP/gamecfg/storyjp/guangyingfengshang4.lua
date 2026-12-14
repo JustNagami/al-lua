@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_319",
-			say = "ウゴリーノのために用意された、温かい雰囲気のセットにやってきた。",
 			bgm = "story-richang-sooth",
+			say = "ウゴリーノのために用意された、温かい雰囲気のセットにやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_319",
 			say = "セットの中央には、目を引くクレーンゲームが数台設置されており、中には様々なぬいぐるみが置かれている。",
 			typewriter = {
@@ -40,11 +40,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "その1台の前で、ウゴリーノはガラスに両手を当てながら、じっと中を見つめていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,11 +54,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――どれが欲しいの？取ってあげるよ",
 			typewriter = {
 				speed = 0.05,
@@ -93,11 +93,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "そう言いながらも、その視線はピンクのうさぎのぬいぐるみに釘付けだった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -107,11 +107,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――いやいや、こっちも取れるかどうか、腕試しをしてみたくなってな",
 			typewriter = {
 				speed = 0.05,
@@ -134,11 +134,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――故障しやすいってことかな……大丈夫。自分に任せて",
 			typewriter = {
 				speed = 0.05,
@@ -149,11 +149,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "コインを入れて狙いどおりに操作したが、アームが弱く、持ち上げる途中でポロリと落としてしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -175,11 +175,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫、もう一回やってみるよ",
 			typewriter = {
 				speed = 0.05,
@@ -190,11 +190,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "二回目、三回目……そして十回目。どれもあと一歩というところでうまくいかない。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,11 +204,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "ウゴリーノの表情が次第に真剣になり、眉間にも小さな皺が寄った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -230,11 +230,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "ウゴリーノは聴診器を取り出し、鍵のかかっていないガラス窓を器用に開けると、ぬいぐるみの山の中にそっと潜り込んだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -244,11 +244,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……そ、そんな手が……",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			bgName = "star_level_bg_319",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "もう一度ボタンを押した。アームがゆっくり降りて――ぬいぐるみではなく、ウゴリーノの左手を引っかけた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -332,11 +332,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "アームがゆっくり上がり、彼女の手首も一緒に持ち上がっていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,11 +346,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "しかも今度は、アームが離れることなくしっかりと掴んだままだった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -384,11 +384,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ……どうやら治療がちゃんと効いたみたいだな",
 			typewriter = {
 				speed = 0.05,
@@ -399,11 +399,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "まるで奇跡のようにクレーンに吊り上げられた乙女が、戸惑いの表情を浮かべ、頬をほのかに染めている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -413,11 +413,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "その一瞬を抑えるべくカメラを構え、彼女が状況を飲み込めないうちにシャッターを切った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,14 +435,14 @@ return {
 			}
 		},
 		{
-			actor = 601121,
+			soundeffect = "event:/ui/kuaimen",
 			side = 2,
 			bgName = "star_level_bg_319",
-			hideRecordIco = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "シャッター音が鳴った直後、アームはぱっと力を緩め彼女を解放した。",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -460,8 +460,8 @@ return {
 			bgName = "star_level_bg_319",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "慌てて彼女の元に駆けつけ、抱えられたウゴリーノは揺れるアームを不思議そうに見上げていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

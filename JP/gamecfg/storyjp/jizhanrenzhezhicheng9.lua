@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "疾駆する島風が遠方からの伝書をもたらした。こちらの招きに応じたのは武に秀でた浪人だという。",
 			bgm = "sk-az-pv2",
+			say = "疾駆する島風が遠方からの伝書をもたらした。こちらの招きに応じたのは武に秀でた浪人だという。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "返信に記された所在を頼りに、人里離れた竹林へ向かった。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "奥へ進むほど、周囲には折れた竹が増えていく。己が武技の鍛錬を怠らない者のようだ。",
 			typewriter = {
@@ -98,8 +98,8 @@ return {
 			bgName = "star_level_bg_520",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "竹刀を手にした少女が一連の打ち込みを終えると、汗が額を伝い落ちた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,8 +111,8 @@ return {
 			bgName = "star_level_bg_520",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "そうして、軽く頷いて合図を送ってきた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -161,11 +161,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――この竹林の斬られた竹…全部ウォースパイトがやったのか？",
 			typewriter = {
 				speed = 0.05,
@@ -189,11 +189,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――その木刀でやったのか？",
 			typewriter = {
 				speed = 0.05,
@@ -243,11 +243,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			actor = 205023,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 205023,
 			nameColor = "#A9F548FF",
 			say = "そう言うや否や、どこから飛んできたのか、スイカが目の前でたちまち見事に二つへ割れた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,11 +270,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……甘い。いいスイカだ",
 			typewriter = {
 				speed = 0.05,
@@ -298,11 +298,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ。なかなかのものだ。ぜひ雇わせてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -313,11 +313,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――三食に屋敷、武器鎧はこちらで用意する。あと城内の訓練場は好きなだけ使って構わない",
 			typewriter = {
 				speed = 0.05,
@@ -328,11 +328,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――だがその代わり、城内の秩序維持に協力してほしい",
 			typewriter = {
 				speed = 0.05,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
-			say = "結果は予想通りだった。「メンフィス」、「ヴェスタル」、オブザーバー、コンパイラーであれ……",
 			bgm = "story-commander-up",
+			say = "結果は予想通りだった。「メンフィス」、「ヴェスタル」、オブザーバー、コンパイラーであれ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "オブザーバー「零」がTBと似ていると思った者は一人もいなかった。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "――皆がシミュレーションで「レイ」の姿を構築していたにも関わらず、だ。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "よく考えてみれば当然のことだ。もし簡単に気付けるものなら、TBを見た瞬間にみんな気づくはずだ。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "でも、コンパイルフィールドのメンバーや実験機構でさえ、何の疑問も抱かなかったようだ。",
@@ -184,27 +184,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_chongdong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_chongdong",
 			say = "思索にふけっているうちに、いつの間にか目の前が、空や花の海が広がる風景になっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "同時に「ヨークタウン」が目の前に現れた。まるで最初からそこに存在していたかのようだ。",
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "今日の彼女も、朧げな雰囲気を漂わせている。",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "まるで自分の視界にしか現れない、自分の視線にしか存在していないかのような、名状しがたい雰囲気だ。",
@@ -274,10 +274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……いえ、ただ指揮官さまの到着の知らせを聞き、一時的に手を止めてるだけ",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "でもちょうど良かった…指揮官さまの助けが必要なの",
 			typewriter = {
 				speed = 0.05,
@@ -315,10 +315,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "実は、マルコ・ポーロに関する事で……",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……指揮官さま、こちらへ",
 			typewriter = {
 				speed = 0.05,
@@ -366,28 +366,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_493",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「ヨークタウン」に導かれ、変化し続ける空間を通り抜けると、ようやく隔離エリアらしき場所へたどり着いた。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "薄い透明な障壁一枚に隔たれたそこには、全く様子の異なる二つの世界が存在していた。",
@@ -423,8 +423,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "障壁の向こうにある灰色の空間を見つめた。",
@@ -437,10 +437,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……ご覧の通りよ",
 			typewriter = {
 				speed = 0.05,
@@ -464,10 +464,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "でも、昨夜突然マルコ・ポーロが周囲を変質させ始めたから、隔離せざるを得なくて……",
 			typewriter = {
 				speed = 0.05,
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "「ヨークタウン」の説明を聞きながら、障壁の向こうの空間を注意深く観察した。",
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "障壁の向こうの空も大地も、すべてが色あせた灰色に包まれている。",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "灰色の空間にも濃淡があり、純白に近い部分も存在している。",
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "そして当のマルコ・ポーロは、純白の中心で静かに浮かんでいる。",
@@ -535,10 +535,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ただ……重要なのはあの「声」……聞こえますか？",
 			typewriter = {
 				speed = 0.05,
@@ -546,8 +546,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "「ヨークタウン」が障壁の設定を調整したのか、かすかに斉唱の音が聞こえてきた。",
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "耳を澄ませ、斉唱された言葉を繰り返した。",
@@ -581,12 +581,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -619,18 +619,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――şÚžłŇŃĎÖŁŹÖŐŃÉ˝ŤÖÁ/*黒き領域が現れ、やがて終焉が迫る*/",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -641,10 +641,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……やっぱり、指揮官さまはこの斉唱を理解できるのね",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ハイエロファントの性格を考慮すると、これは何らかの予兆を指揮官さまに伝えているのかもしれない……",
 			typewriter = {
 				speed = 0.05,
@@ -734,10 +734,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "すぐにでも調査を開始するわ",
 			typewriter = {
 				speed = 0.05,
@@ -761,10 +761,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ええ、また会いましょう、指揮官さま",
 			typewriter = {
 				speed = 0.05,
@@ -772,9 +772,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光が消えると、ヴィラの会議室に戻っていた。",
 			typewriter = {
@@ -782,17 +782,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -817,8 +817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "その時、ふと気づいたことがあった。",
@@ -828,8 +828,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "せっかく「ヨークタウン」に会ったのに……聞き忘れてたな……",

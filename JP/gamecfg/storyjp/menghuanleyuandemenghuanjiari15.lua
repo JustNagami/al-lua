@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_117",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ウォーターパークエリアから離れ、休憩エリアに戻ってきた。",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "完璧で瀟洒なるメイド長がすでにそこで待ってくれていた。",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "優雅に髪をかきあげ、ベルファストが冷えた飲み物を取り出したその時。",
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "いつどんなことが起きても余裕のあるベルファストには珍しく、顔に悩みの色を覗かせた。",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 202127,
 			side = 2,
 			bgName = "star_level_bg_117",
 			spine = true,
 			dir = 1,
+			actor = 202127,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ではご主人様、少し後ろに下がっていただいてもよろしいでしょうか？",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "言われた通りベルファストと距離を取った。",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "メイド長が電光石火のダイナミックな動きをすると――",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "バキ。シュワシュワ～",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "と、瓶のキャップが跳ね上がり、辺りの空気に甘い香りが漂った。",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "メイド長の透き通るような白い肌に飛沫がかかり、水滴を通してほんのりと赤みを帯びているように見えた。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "ベルファストに歩み寄り、瓶を受け取る時、彼女の顔が微かに赤くなっていることに気づいた。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "透明な天井から射し込んでくる夏の日差しで、肌に滲む汗の一滴一滴もはっきりと見える。",
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "回答を待たず、すかさず手元にあるグラスに飲み物を注ぎ、そして彼女に差し出した。",
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "ベルファストはグラスを手に持ち、こちらの乾杯の合図に合わせて瓶に軽く当ててきた。",
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "完璧で瀟洒なるメイド長は突然言葉を濁し、少しいたずらっぽい笑顔を見せた。",

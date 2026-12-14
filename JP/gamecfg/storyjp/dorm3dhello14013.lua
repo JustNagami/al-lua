@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO14013",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO14013",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_hello13/drom3d_aegir_hello13",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "ひゃぅ！……だ、誰が驚かしていいなんて言った！？次からは先に声をかけなさい、バカ……",
-			voice = "event:/dorm/drom3d_aegir_hello13/drom3d_aegir_hello13",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

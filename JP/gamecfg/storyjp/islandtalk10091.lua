@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10091",
 	mode = 9,
+	id = "ISLANDTALK10091",
 	map = {
 		{
 			100900,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "工場管理人",
 			animation = "note",
 			characterId = 100900,
 			say = "進捗？あ！そうだ！進捗！全体的には……多分……なんとか……ギリギリ計画に間に合いそう…？",
-			subName = "工場管理人",
 			face2Face = {
 				{
 					0,

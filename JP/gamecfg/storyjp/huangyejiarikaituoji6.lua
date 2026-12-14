@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 118020,
-			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "どうだった！？映画の感想を早く早く！",
 			bgm = "story-richang-westdaily",
+			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "どうだった！？映画の感想を早く早く！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_604",
 			hidePaintObj = true,
 			say = "タウンの映画館で映画上映が終わると、監督のグアムはすぐさまみんなに感想を尋ねた。",
@@ -49,10 +49,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "完成版は思ったよりいい出来だったな！",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん！これが美少女マルチタレントグアムの編集力よ！",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういえば指揮官、戻ったら母港で映画アワードとか作らない？",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "映画を撮っても賞がもらえなかったら、作り手のやる気がなくなっちゃうよー",
 			typewriter = {
 				speed = 0.05,
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_604",
 			hidePaintObj = true,
 			say = "――――",
@@ -142,10 +142,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "グアム、もしかして何も食べずに作業してたのか？",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "し、しまった！部屋に引きこもって編集をやってたらご飯食べるの忘れてた……",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お腹を鳴らしてしまうなんてグアム、美少女タレントのイメージに大ダメージ！",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_604",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あははは。指揮官は別にそれぐらい気にしないって",
 			typewriter = {
 				speed = 0.05,
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			sequence = {
 				{
 					"しばらくしてーー",
@@ -217,12 +217,12 @@ return {
 			}
 		},
 		{
-			mode = 5,
-			cpkPath = "story_huangyejiarikaituoji"
+			cpkPath = "story_huangyejiarikaituoji",
+			mode = 5
 		},
 		{
-			side = 2,
 			actorName = "エンタープライズ",
+			side = 2,
 			bgName = "bg_westdaily_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エンタープライズ",
+			side = 2,
 			bgName = "bg_westdaily_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "インディアナ",
+			side = 2,
 			bgName = "bg_westdaily_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ホーネット",
+			side = 2,
 			bgName = "bg_westdaily_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ビスマルク",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ビスマルク",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "リシュリュー",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			say = "リシュリューは膝に乗っているオフニャに目を配った。",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			say = "そしてその後ろでは――島風はトレーを両手にこちらに向かって駆けてきている。",
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "島風",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ソビエツキー・ソユーズ",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ソビエツキー・ソユーズ",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ハルビン",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "イラストリアス",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "アッティリオ・レゴロ",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -412,8 +412,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ハルビン",
+			side = 2,
 			bgName = "bg_westdaily_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -425,27 +425,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_176",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_176",
 			say = "ハルビンの声とパカパカと馬の歩く音が遠ざかっていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -465,8 +465,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "感慨に耽っていると、グアムが何かを思い出したように急に隣を通り過ぎた。",
@@ -476,8 +476,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "そして同じく隣に座っているファーゴとこそこそ何かを話すと、改めてこちらに向けて微笑んだ。",
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "グアムは人差し指を唇に当てて、声を出さないように注意してきた。",
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "そしてファーゴのドローンが飛び上がり、仲間たちの頭上で旋回し始めた。",
@@ -537,10 +537,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "半分当たりー",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「撮っている」までは当たってるけど、「何故撮ってるか」はまだ誰も気づいてないでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -577,10 +577,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほら、美しい瞬間は保存するのが大事でしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -591,10 +591,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "記憶に残すだけじゃ足りないからね～",
 			typewriter = {
 				speed = 0.05,
@@ -605,10 +605,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "フフフ。グアムの言う通りよ",
 			typewriter = {
 				speed = 0.05,
@@ -619,10 +619,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "記憶は色褪せるけど、映像に残しておけばいつだってその時の情緒を味わえるわ",
 			typewriter = {
 				speed = 0.05,
@@ -633,10 +633,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おお！美少女タレントの閃きを分かってくれる人がいるんだ♪",
 			typewriter = {
 				speed = 0.05,
@@ -647,10 +647,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだ指揮官、ほら！顔を上げてスマイル！",
 			typewriter = {
 				speed = 0.05,
@@ -698,10 +698,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Emmm…じゃあやっぱり普段から素材を多めに撮っといたほうがいいかな",
 			typewriter = {
 				speed = 0.05,
@@ -712,10 +712,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官もグアムに撮られることに早く慣れたほういいよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -726,10 +726,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だって、保存する瞬間はこれからどんどん増えていくんだから――",
 			typewriter = {
 				speed = 0.05,

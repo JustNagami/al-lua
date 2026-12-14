@@ -28,26 +28,26 @@ pg.base.dorm3d_graphic_setting = {}
 
 ;(function()
 	pg.base.dorm3d_graphic_setting[1] = {
-		settingName = "GPGPU許可",
+		parentSetting = 0,
 		displayType = 1,
 		id = 1,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "GPGPU許可",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[2] = {
-		settingName = "高解像度レンダリング",
+		parentSetting = 0,
 		displayType = 1,
 		id = 2,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "高解像度レンダリング",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[3] = {
-		settingName = "描画深度",
+		parentSetting = 0,
 		displayType = 2,
 		id = 3,
-		parentSetting = 0,
+		settingName = "描画深度",
 		isShow = 1,
 		dispaySelectName = {
 			"自動",
@@ -55,10 +55,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[4] = {
-		settingName = "シェーダー精度",
+		parentSetting = 0,
 		displayType = 2,
 		id = 4,
-		parentSetting = 0,
+		settingName = "シェーダー精度",
 		isShow = 1,
 		dispaySelectName = {
 			"低",
@@ -67,10 +67,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[5] = {
-		settingName = "ハードウェアアンチエイリアス",
+		parentSetting = 0,
 		displayType = 2,
 		id = 5,
-		parentSetting = 0,
+		settingName = "ハードウェアアンチエイリアス",
 		isShow = 1,
 		dispaySelectName = {
 			"None",
@@ -80,10 +80,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[6] = {
-		settingName = "最大解像度",
+		parentSetting = 0,
 		displayType = 2,
 		id = 6,
-		parentSetting = 0,
+		settingName = "最大解像度",
 		isShow = 1,
 		dispaySelectName = {
 			"720P",
@@ -93,10 +93,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[7] = {
-		settingName = "フィールド解像度",
+		parentSetting = 0,
 		displayType = 2,
 		id = 7,
-		parentSetting = 0,
+		settingName = "フィールド解像度",
 		isShow = 0,
 		dispaySelectName = {
 			"Full",
@@ -112,10 +112,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[8] = {
-		settingName = "フィールド最低解像度",
+		parentSetting = 0,
 		displayType = 2,
 		id = 8,
-		parentSetting = 0,
+		settingName = "フィールド最低解像度",
 		isShow = 0,
 		dispaySelectName = {
 			"360P",
@@ -124,10 +124,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[9] = {
-		settingName = "テクスチャ解像度",
+		parentSetting = 0,
 		displayType = 2,
 		id = 9,
-		parentSetting = 0,
+		settingName = "テクスチャ解像度",
 		isShow = 0,
 		dispaySelectName = {
 			"低",
@@ -137,10 +137,10 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[10] = {
-		settingName = "シャドウ描画",
+		parentSetting = 0,
 		displayType = 2,
 		id = 10,
-		parentSetting = 0,
+		settingName = "シャドウ描画",
 		isShow = 0,
 		dispaySelectName = {
 			"なし",
@@ -149,42 +149,42 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[11] = {
-		settingName = "リアルタイムシャドウ",
+		parentSetting = 0,
 		displayType = 1,
 		id = 11,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "リアルタイムシャドウ",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[12] = {
-		settingName = "リフレクション",
+		parentSetting = 0,
 		displayType = 1,
 		id = 12,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "リフレクション",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[13] = {
-		settingName = "マルチライト",
+		parentSetting = 0,
 		displayType = 1,
 		id = 13,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "マルチライト",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[14] = {
-		settingName = "キャラアウトライン",
+		parentSetting = 0,
 		displayType = 1,
 		id = 14,
 		dispaySelectName = "",
-		parentSetting = 0,
+		settingName = "キャラアウトライン",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[15] = {
-		settingName = "ポストプロセス",
+		parentSetting = 0,
 		displayType = 2,
 		id = 15,
-		parentSetting = 0,
+		settingName = "ポストプロセス",
 		isShow = 1,
 		dispaySelectName = {
 			"OFF",
@@ -193,35 +193,35 @@ pg.base.dorm3d_graphic_setting = {}
 		}
 	}
 	pg.base.dorm3d_graphic_setting[16] = {
-		settingName = "アンチエイリアス",
+		parentSetting = 15,
 		displayType = 1,
 		id = 16,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "アンチエイリアス",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[17] = {
-		settingName = "HDR",
+		parentSetting = 15,
 		displayType = 1,
 		id = 17,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "HDR",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[18] = {
-		settingName = "DOF",
+		parentSetting = 15,
 		displayType = 1,
 		id = 18,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "DOF",
 		isShow = 1
 	}
 	pg.base.dorm3d_graphic_setting[19] = {
-		settingName = "ディストーション",
+		parentSetting = 15,
 		displayType = 1,
 		id = 19,
 		dispaySelectName = "",
-		parentSetting = 15,
+		settingName = "ディストーション",
 		isShow = 1
 	}
 end)()

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ソフィアの言う「住処」はホテルではなく、軍港に停泊している理事会第5任務艦隊の旗艦「カラブリア・プライド」のことだった。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "その船室にてヘレナと対面した。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "少しあたふたしていたものの、ヘレナは比較的冷静さを保っていた。",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "立て続けに起きた奇妙な出来事のおかげで、彼女もある程度慣れていたのだろう。",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "ソフィアの調査によると、この世界におけるヘレナは、まさに目の前にいるこのヘレナの事だという。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "この事が意味するものは言うまでもなかった。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "この完璧な未来では、全てを創り出した「METAのヘレナ」は存在していないのだと。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "彼女はより高次元の視点から全てを見下ろしている。そしてこの美しい未来は、彼女とは全く無関係なのだ。",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "おそらくそれが、彼女がもう一人の自分を巻き込まざるを得なかった理由なのだろう。",
@@ -144,27 +144,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_306",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_306",
 			say = "明日は異常天象が現れる時間であり、理事会が計画を実行する時間でもある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "自分とソフィアは、このタイミングには必ず何らかの意味があると睨んでいる。",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "各勢力が一度に集まるこのイベント自体、「ヘレナ」が意図的に仕組んだものかもしれない。",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "彼女の真意はわからないが……直接連絡できるチャンスでもある。",
@@ -208,10 +208,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "ソフィア",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "二手に分かれて行動しましょう。あなたはアンジュのところへ、私はオースタのところに行きます",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "ソフィア",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いずれにせよ、全員が真実を知る必要があり……そして選択をしなければなりませんから",
 			typewriter = {
 				speed = 0.05,
@@ -233,12 +233,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_580",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アンジュの別荘へ向かう道中、「エンタープライズ」と「エセックス」に会った。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,17 +248,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "どうやら長い間ここで待っていたらしい。",
@@ -618,11 +618,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			actor = 900406,
 			dir = 1,
+			bgm = "battle-ashes-theme",
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "……ふふ、ははっ……",
-			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -639,17 +639,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -660,8 +660,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_580",
-			actor = 900406,
 			dir = 1,
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "どうしていつも……自分のことばかり考えるのですか！",
 			typewriter = {
@@ -701,8 +701,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "「META」のエセックスの様子が急変し、彼女の周囲に黒いオーラが現れ始めた。",
@@ -715,9 +715,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――これは……META化侵食！？",
 			typewriter = {
 				speed = 0.05,
@@ -759,9 +759,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――……なんだって！？",
 			typewriter = {
 				speed = 0.05,
@@ -774,12 +774,12 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			actorName = "エンタープライズ(META)",
 			side = 2,
+			bgName = "star_level_bg_580",
+			actor = 900072,
+			actorName = "エンタープライズ(META)",
+			hidePaintObj = true,
 			say = "とにかく、落ち着け！",
 			typewriter = {
 				speed = 0.05,
@@ -792,12 +792,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_580",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「エンタープライズ」が何らかの装置を起動すると、周囲のMETA化侵食は一瞬にして消え去り、「エセックス」は昏睡状態に陥った。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -809,17 +809,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -827,8 +827,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "あまりにも衝撃的な展開に、自分と「エンタープライズ」はしばらく言葉を失った。",
@@ -916,27 +916,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_580",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_580",
 			say = "「エンタープライズ」は「エセックス」を連れてその場から去っていった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -944,8 +944,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "最初から最後までそばに寄り添い、「エンタープライズ」の威圧にもひるまなかったレキシントンだけが残った。",
@@ -955,8 +955,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "「エンタープライズ」の問いには立ち向かえる。だがしかし、もし彼女がこれで新しい命を手に入れたとなれば……",
@@ -982,10 +982,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しーっ、そんなこと言わなくていいのよ",
 			typewriter = {
 				speed = 0.05,
@@ -996,10 +996,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたがどんな決断をしても、私は応援するわ",
 			typewriter = {
 				speed = 0.05,
@@ -1010,10 +1010,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ行きましょ〜。ここはまだ山の中腹よ",
 			typewriter = {
 				speed = 0.05,

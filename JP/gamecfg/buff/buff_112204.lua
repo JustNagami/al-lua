@@ -39,8 +39,8 @@ return {
 			},
 			arg_list = {
 				quota = 5,
-				target = "TargetSelf",
 				killer = "self",
+				target = "TargetSelf",
 				skill_id = 112203
 			}
 		}
@@ -55,9 +55,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 15,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

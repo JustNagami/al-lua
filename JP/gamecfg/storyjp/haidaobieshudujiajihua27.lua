@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
-			say = "四万十の案内で起伏の激しい山道を通り、森の奥に辿り着いた。",
 			bgm = "story-villaisland-night",
+			say = "四万十の案内で起伏の激しい山道を通り、森の奥に辿り着いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "山頂から滝が勢いよく流れており、澄み切った小川となっていた。",
 			hideRecordIco = true,
+			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "山頂から滝が勢いよく流れており、澄み切った小川となっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ここで修行したら効果も抜群なんだから♪",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――……修行？",
 			typewriter = {
@@ -108,10 +108,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "龍神様がどんな修行を授けようとしてるか、当ててみる？",
 			typewriter = {
 				speed = 0.05,
@@ -133,11 +133,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――滝行で意志を鍛えるのか？",
 			typewriter = {
@@ -180,11 +180,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――水切りで体の協調性を鍛えるのか？",
 			typewriter = {
@@ -208,13 +208,13 @@ return {
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "と、とにかく！私についてきて！",
 			typewriter = {
 				speed = 0.05,
@@ -237,56 +237,56 @@ return {
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "長い脚が光きらめく渓流を優しくかき分け、龍の尾が跳ね上がった水しぶきで輝いていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "しなやかな首には細くて赤い紐が巻かれていて、惜しみなくその艶やかな肌を引き立て――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "身にまとった雪白の薄絹と相まって、俗世離れした雰囲気を醸し出していた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399062,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "一緒に趺坐（ふざ）の姿勢で渓岸に腰を降ろした。",
 			hideRecordIco = true,
+			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "一緒に趺坐（ふざ）の姿勢で渓岸に腰を降ろした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "渓流の音に耳を傾けよ。かの音こそ山川の囁きと知り給え",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "流るる水に身を任せよ。かの清流こそ汚れを払うと敬え給え",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "身も心も癒やす霊薬と、承り給え――",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――不思議と気持ちいいな……",
 			typewriter = {
@@ -413,10 +413,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_559",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――でもこれって、修行というよりただの自然療法なんじゃ……",
 			typewriter = {
@@ -428,10 +428,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "え？そ、そう言われたらそうだけど……",
 			typewriter = {
 				speed = 0.05,
@@ -455,10 +455,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "体と心を洗練し、己が健康を促進させるところにあり！",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "言わば世に伝わる修行法の数々こそが、龍神さまがもたらした恵みと思って…",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399062,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "感謝しながら真面目に修行を続けるといいわ！",
 			typewriter = {
 				speed = 0.05,
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "「修行」と称した自然療法を終えた後、四万十と共に部屋に戻った。",
 			typewriter = {
@@ -518,17 +518,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -536,28 +536,28 @@ return {
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "中に入るなり、龍神さまは柔らかいふとんに横になって休憩し始めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "先ほどまでの俗世離れした雰囲気は消えていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -621,10 +621,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――それはもうなかなか大変だ",
 			typewriter = {
 				speed = 0.05,
@@ -668,10 +668,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――別に知らなくても大丈夫だ",
 			typewriter = {
 				speed = 0.05,
@@ -728,10 +728,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――じゃあ一度やってみたらどう？",
 			typewriter = {
 				speed = 0.05,
@@ -743,10 +743,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――言葉で説明するよりはずっと分かりやすいと思うよ",
 			typewriter = {
 				speed = 0.05,
@@ -830,10 +830,10 @@ return {
 			bgName = "star_level_bg_190",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399063,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――とりあえずご飯にするか",
 			typewriter = {
 				speed = 0.05,
@@ -896,28 +896,28 @@ return {
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "気づかないうちに、四万十は徐々に普段の様子に戻っていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399063,
 			side = 2,
 			bgName = "star_level_bg_190",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399063,
 			nameColor = "#A9F548FF",
 			say = "そして何かを思い出したように、自分の隣の場所をぽんぽんと軽く叩いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

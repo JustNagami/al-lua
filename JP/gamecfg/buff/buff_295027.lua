@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "航母开局预装填",
 	init_effect = "",
+	name = "航母开局预装填",
+	time = 0,
 	stack = 1,
 	id = 295027,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = "airAssist",
-				number = -0.99
+				number = -0.99,
+				type = "airAssist"
 			}
 		},
 		{

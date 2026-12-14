@@ -1,11 +1,11 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DTOUCH2022",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH2022",
 	placeholder = {
 		"dorm3d"
 	},
@@ -14,13 +14,13 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_ik_tone19",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "{dorm3d}……こう…ですか？",
-			voice = "event:/dorm/drom3d_noshiro_other/drom3d_Noshiro_ik_tone19",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

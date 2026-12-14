@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-6",
 			side = 2,
 			bgName = "bg_tolove_2",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-6",
 			nameColor = "#A9F548FF",
 			say = "ーーーーーー！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "ララたちだけではなく、コピー体の艦隊も総力を挙げて攻撃を仕掛けてくる…戦闘はますます激化していった",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "激しく降り注ぐ砲弾の雨に追い打ちをかけるように、こちらの攻撃を受け傷ついたはずのコピー体が自己修復モードを発動する。",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "取り巻きの敵艦からエネルギーを吸収、吸い上げた赤い光がまとわりつくその姿は、ますます迫力を増していった。",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "取り込んだエネルギーが増えれば増えるほど――その攻撃もまた激しさを増していくのであった。",
 			typewriter = {
@@ -187,11 +187,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "そう言うが早いか、モモはコピー隊に向かって動き出し、その一瞬の隙を突いて絶妙な角度から攻撃を仕掛けた。",
 			typewriter = {
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "一方ララは、ゲームメーカーグレートのモニターに表示される文字を頼りに、コピー体の動きを注意深く観察し――",
 			typewriter = {
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "ララの指示に従い、一行は即座に攻撃のテンポを調整し、コピー体の隙が生まれるその瞬間を待ち構える。",
 			typewriter = {
@@ -381,8 +381,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "かくしてララが予測した通り、コピー体は攻撃を終えた直後にその手を上げ、無防備の弱点を晒した。",
 			typewriter = {
@@ -403,11 +403,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -453,8 +453,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "コピー体の装甲が破壊され、中からエナジーストーンに似たような輝きが点滅しているように見えた。",
 			typewriter = {
@@ -476,11 +476,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_tolove_2",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#A9F548FF",
 			say = "トドメを刺すわよ！全艦、一斉攻撃！！",
 			typewriter = {
 				speed = 0.05,
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tolove_2",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -555,8 +555,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "耳をつんざく砲声とともに、集中攻撃を受けたコアは跡形もなく打ち砕かれ、それと共にコピー体の命運が尽きる。同時に周囲の敵艦も次々と崩壊し、海の底へと沈んでいった。",
 			typewriter = {
@@ -564,17 +564,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -2,9 +2,9 @@ local var_0_0 = class("FormationSuggestionScene", import("view.base.BaseUI"))
 
 var_0_0.OPEN_SHIP_INFO = "FormationSuggestionScene::OPEN_SHIP_INFO"
 var_0_0.SUGGESTION_TYPE = {
-	PRO = 2,
+	NORMAL = 1,
 	SUBMARINE = 3,
-	NORMAL = 1
+	PRO = 2
 }
 
 function var_0_0.getUIName(arg_1_0)

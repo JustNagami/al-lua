@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00705",
 	mode = 10,
+	id = "ISLANDSIDE00705",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "――今度はどこから音が？",
 			animation = "hi",
 			characterId = 0,
-			say = "――今度はどこから音が？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,9 +41,9 @@ return {
 			}
 		},
 		{
+			say = "――また手伝おうか？",
 			animation = "talk",
 			characterId = 0,
-			say = "――また手伝おうか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

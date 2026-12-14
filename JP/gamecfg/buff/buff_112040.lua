@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112040,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112040,
+	color = "red",
 	icon = 112040,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onWeaponSteday"
 			},
 			arg_list = {
-				quota = 1,
-				target = "TargetSelf",
 				skill_id = 112040,
+				target = "TargetSelf",
+				quota = 1,
 				index = {
 					1
 				}

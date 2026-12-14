@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "damageRatioByAmmoType_2",
 				number = 0.01,
+				attr = "damageRatioByAmmoType_2",
 				index = {
 					1
 				}
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.05
+				number = -0.05,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -40,8 +40,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.01,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -54,8 +54,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.02,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -82,8 +82,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.061
+					number = -0.061,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.03,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -110,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.072
+					number = -0.072,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.04,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -138,8 +138,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.083
+					number = -0.083,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -152,8 +152,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.05,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -166,8 +166,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.094
+					number = -0.094,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -180,8 +180,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.06,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -194,8 +194,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.105
+					number = -0.105,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -208,8 +208,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.07,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -222,8 +222,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.116
+					number = -0.116,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -236,8 +236,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.08,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -250,8 +250,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.127
+					number = -0.127,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -264,8 +264,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.09,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -278,8 +278,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.138
+					number = -0.138,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -292,8 +292,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByAmmoType_2",
 					number = 0.1,
+					attr = "damageRatioByAmmoType_2",
 					index = {
 						1
 					}
@@ -306,20 +306,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.15
+					number = -0.15,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "blue",
+	id = 150661,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150661,
+	color = "blue",
 	icon = 150660,
 	last_effect = ""
 }

@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2026风帆四期 EX困难 BOSS本体死亡处理",
 	init_effect = "",
+	name = "2026风帆四期 EX困难 BOSS本体死亡处理",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201945,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddBuff",

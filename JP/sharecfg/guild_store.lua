@@ -30,119 +30,119 @@ pg.base.guild_store = {}
 
 ;(function()
 	pg.base.guild_store[1] = {
-		goods_rarity = 4,
+		goods_icon = "Props/15008",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 200,
+		goods_rarity = 4,
 		num = 50,
-		weight = 100,
+		price = 200,
 		goods_name = "メンタルユニット",
 		goods_type = 1,
 		id = 1,
-		goods_icon = "Props/15008",
+		weight = 100,
 		order = 0,
 		goods = {
 			15008
 		}
 	}
 	pg.base.guild_store[2] = {
-		goods_rarity = 2,
+		goods_icon = "Props/20011",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 20,
+		goods_rarity = 2,
 		num = 1,
-		weight = 800,
+		price = 20,
 		goods_name = "ネコハコR",
 		goods_type = 1,
 		id = 2,
-		goods_icon = "Props/20011",
+		weight = 800,
 		order = 0,
 		goods = {
 			20011
 		}
 	}
 	pg.base.guild_store[3] = {
-		goods_rarity = 3,
+		goods_icon = "Props/20012",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 80,
+		goods_rarity = 3,
 		num = 1,
-		weight = 400,
+		price = 80,
 		goods_name = "ネコハコSR",
 		goods_type = 1,
 		id = 3,
-		goods_icon = "Props/20012",
+		weight = 400,
 		order = 0,
 		goods = {
 			20012
 		}
 	}
 	pg.base.guild_store[4] = {
-		goods_rarity = 4,
+		goods_icon = "Props/20013",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 400,
+		goods_rarity = 4,
 		num = 1,
-		weight = 200,
+		price = 400,
 		goods_name = "ネコハコSSR",
 		goods_type = 1,
 		id = 4,
-		goods_icon = "Props/20013",
+		weight = 200,
 		order = 0,
 		goods = {
 			20013
 		}
 	}
 	pg.base.guild_store[5] = {
-		goods_rarity = 3,
+		goods_icon = "Props/huangjialiaoli",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 20,
+		goods_rarity = 3,
 		num = 1,
-		weight = 800,
+		price = 20,
 		goods_name = "王家グルメ",
 		goods_type = 1,
 		id = 5,
-		goods_icon = "Props/huangjialiaoli",
+		weight = 800,
 		order = 0,
 		goods = {
 			50005
 		}
 	}
 	pg.base.guild_store[6] = {
-		goods_rarity = 3,
+		goods_icon = "Props/manhanquanxi",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 40,
+		goods_rarity = 3,
 		num = 1,
-		weight = 400,
+		price = 40,
 		goods_name = "フルコース",
 		goods_type = 1,
 		id = 6,
-		goods_icon = "Props/manhanquanxi",
+		weight = 400,
 		order = 0,
 		goods = {
 			50006
 		}
 	}
 	pg.base.guild_store[101] = {
-		goods_rarity = 3,
+		goods_icon = "Props/54002",
 		goods_purchase_limit = 3,
 		ensure = 0,
 		type = 2,
-		price = 40,
+		goods_rarity = 3,
 		num = 1,
-		weight = 1500,
+		price = 40,
 		goods_name = "教科書T2",
 		goods_type = 2,
 		id = 101,
-		goods_icon = "Props/54002",
+		weight = 1500,
 		order = 0,
 		goods = {
 			16002,
@@ -151,17 +151,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[102] = {
-		goods_rarity = 4,
+		goods_icon = "Props/54003",
 		goods_purchase_limit = 3,
 		ensure = 0,
 		type = 2,
-		price = 80,
+		goods_rarity = 4,
 		num = 1,
-		weight = 500,
+		price = 80,
 		goods_name = "教科書T3",
 		goods_type = 2,
 		id = 102,
-		goods_icon = "Props/54003",
+		weight = 500,
 		order = 0,
 		goods = {
 			16003,
@@ -170,17 +170,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[111] = {
-		goods_rarity = 2,
+		goods_icon = "Props/54012",
 		goods_purchase_limit = 5,
 		ensure = 0,
 		type = 2,
-		price = 10,
+		goods_rarity = 2,
 		num = 1,
-		weight = 1500,
+		price = 10,
 		goods_name = "強化パーツT2",
 		goods_type = 2,
 		id = 111,
-		goods_icon = "Props/54012",
+		weight = 1500,
 		order = 0,
 		goods = {
 			17002,
@@ -191,17 +191,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[112] = {
-		goods_rarity = 3,
+		goods_icon = "Props/54013",
 		goods_purchase_limit = 5,
 		ensure = 0,
 		type = 2,
-		price = 20,
+		goods_rarity = 3,
 		num = 1,
-		weight = 500,
+		price = 20,
 		goods_name = "強化パーツT3",
 		goods_type = 2,
 		id = 112,
-		goods_icon = "Props/54013",
+		weight = 500,
 		order = 0,
 		goods = {
 			17003,
@@ -212,17 +212,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[113] = {
-		goods_rarity = 4,
+		goods_icon = "Props/54014",
 		goods_purchase_limit = 5,
 		ensure = 1,
 		type = 2,
-		price = 60,
+		goods_rarity = 4,
 		num = 1,
-		weight = 0,
+		price = 60,
 		goods_name = "強化パーツT4",
 		goods_type = 2,
 		id = 113,
-		goods_icon = "Props/54014",
+		weight = 0,
 		order = 1,
 		goods = {
 			17004,
@@ -233,17 +233,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[121] = {
-		goods_rarity = 3,
+		goods_icon = "Props/54032",
 		goods_purchase_limit = 2,
 		ensure = 0,
 		type = 2,
-		price = 50,
+		goods_rarity = 3,
 		num = 1,
-		weight = 750,
+		price = 50,
 		goods_name = "改造図T2",
 		goods_type = 2,
 		id = 121,
-		goods_icon = "Props/54032",
+		weight = 750,
 		order = 0,
 		goods = {
 			18002,
@@ -253,17 +253,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[122] = {
-		goods_rarity = 4,
+		goods_icon = "Props/54033",
 		goods_purchase_limit = 2,
 		ensure = 0,
 		type = 2,
-		price = 100,
+		goods_rarity = 4,
 		num = 1,
-		weight = 250,
+		price = 100,
 		goods_name = "改造図T3",
 		goods_type = 2,
 		id = 122,
-		goods_icon = "Props/54033",
+		weight = 250,
 		order = 0,
 		goods = {
 			18003,
@@ -273,17 +273,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[131] = {
-		goods_rarity = 3,
+		goods_icon = "Props/30003",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 70,
+		goods_rarity = 3,
 		num = 1,
-		weight = 1500,
+		price = 70,
 		goods_name = "装備箱T3",
 		goods_type = 2,
 		id = 131,
-		goods_icon = "Props/30003",
+		weight = 1500,
 		order = 0,
 		goods = {
 			30013,
@@ -293,17 +293,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[132] = {
-		goods_rarity = 4,
+		goods_icon = "Props/30004",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 180,
+		goods_rarity = 4,
 		num = 1,
-		weight = 500,
+		price = 180,
 		goods_name = "装備箱T4",
 		goods_type = 2,
 		id = 132,
-		goods_icon = "Props/30004",
+		weight = 500,
 		order = 0,
 		goods = {
 			30014,
@@ -313,17 +313,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[201] = {
-		goods_rarity = 3,
+		goods_icon = "Props/54000",
 		goods_purchase_limit = 1,
 		ensure = 1,
 		type = 4,
-		price = 800,
+		goods_rarity = 3,
 		num = 1,
-		weight = 0,
+		price = 800,
 		goods_name = "SR艦船",
 		goods_type = 2,
 		id = 201,
-		goods_icon = "Props/54000",
+		weight = 0,
 		order = 4,
 		goods = {
 			102051,
@@ -379,17 +379,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[202] = {
-		goods_rarity = 2,
+		goods_icon = "Props/54000",
 		goods_purchase_limit = 1,
 		ensure = 1,
 		type = 4,
-		price = 300,
+		goods_rarity = 2,
 		num = 1,
-		weight = 0,
+		price = 300,
 		goods_name = "R艦船",
 		goods_type = 2,
 		id = 202,
-		goods_icon = "Props/54000",
+		weight = 0,
 		order = 3,
 		goods = {
 			101091,
@@ -404,17 +404,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[203] = {
-		goods_rarity = 2,
+		goods_icon = "Props/54000",
 		goods_purchase_limit = 1,
 		ensure = 1,
 		type = 4,
-		price = 2000,
+		goods_rarity = 2,
 		num = 1,
-		weight = 0,
+		price = 2000,
 		goods_name = "特別艦船",
 		goods_type = 2,
 		id = 203,
-		goods_icon = "Props/54000",
+		weight = 0,
 		order = 2,
 		goods = {
 			101161,
@@ -439,17 +439,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[301] = {
-		goods_rarity = 4,
+		goods_icon = "Props/52001",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 50,
+		goods_rarity = 4,
 		num = 1,
-		weight = 100,
+		price = 50,
 		goods_name = "強化ユニット・1期",
 		goods_type = 2,
 		id = 301,
-		goods_icon = "Props/52001",
+		weight = 100,
 		order = 0,
 		goods = {
 			42001,
@@ -461,17 +461,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[302] = {
-		goods_rarity = 4,
+		goods_icon = "Props/52001",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 50,
+		goods_rarity = 4,
 		num = 1,
-		weight = 100,
+		price = 50,
 		goods_name = "強化ユニット・2期",
 		goods_type = 2,
 		id = 302,
-		goods_icon = "Props/52001",
+		weight = 100,
 		order = 0,
 		goods = {
 			42011,
@@ -481,17 +481,17 @@ pg.base.guild_store = {}
 		}
 	}
 	pg.base.guild_store[303] = {
-		goods_rarity = 4,
+		goods_icon = "Props/52001",
 		goods_purchase_limit = 1,
 		ensure = 0,
 		type = 2,
-		price = 50,
+		goods_rarity = 4,
 		num = 1,
-		weight = 100,
+		price = 50,
 		goods_name = "強化ユニット・3期",
 		goods_type = 2,
 		id = 303,
-		goods_icon = "Props/52001",
+		weight = 100,
 		order = 0,
 		goods = {
 			42021,

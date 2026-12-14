@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-dailyfuture",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光が消えると、目の前に広がったのは明るい教室の光景だった。",
-			bgm = "theme-dailyfuture",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "教室の外を見ると天気は至って穏やかで、優しい風が吹き、晴れやかな日差しが中に差し込んできている。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "けれど教室の中は――",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "教室の中をひととおり歩き回り、机や椅子を動かしたり、講台をコンコンと叩いてみたが、マダムMは一向に姿を現さない。",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "意を決し、教室を出て外の様子を探ろうとドアに手をかけた、その時――",
@@ -142,25 +142,25 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
-			say = "（コンコンコン）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "（コンコンコン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900479,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_147",
+			dir = 1,
+			actor = 900479,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "あの、すみません⋯⋯",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900479,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "⋯⋯今日はここで授業をすると聞いて⋯⋯",
 			typewriter = {
@@ -186,11 +186,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "……？！！！",
 			fontsize = 60,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……？！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -208,10 +208,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
+			side = 2,
 			say = "ドアの先にいる人物の姿が、記憶にある「姿」と重なった。",
 			typewriter = {
 				speed = 0.05,
@@ -225,25 +225,25 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhedie_1",
-			hidePaintObj = true,
-			actorName = "ボノム・リシャールの映像",
-			say = "ユニオン空母、ボノム・リシャールが主演！映画『ラスト・カウントダウン』大ヒット上映中！",
 			bgm = "battle-starsea-elec",
+			actorName = "ボノム・リシャールの映像",
+			hidePaintObj = true,
+			say = "ユニオン空母、ボノム・リシャールが主演！映画『ラスト・カウントダウン』大ヒット上映中！",
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ボノム・リシャールの映像",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ビルの広告",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ビルの広告",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -297,30 +297,30 @@ return {
 			}
 		},
 		{
-			actor = 900327,
-			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#FFC960",
-			say = "あの竜巻⋯いや、あの声⋯ボノム・リシャール！？",
 			bgm = "theme-camelot",
+			actor = 900327,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "あの竜巻⋯いや、あの声⋯ボノム・リシャール！？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -331,10 +331,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "間違いありません！でもなぜあの子が⋯⋯",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "私たちのいた「枝」の艦船の一人――アンチエックスの管理端末「零」が唯一素体に接続できない存在です",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "どんなに過去の情報にアクセスしても、「ボノム・リシャール」だけは絶対に「再現」できません",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そして私たちの知っている限り、どの「枝」にも「ボノム・リシャール」は出現したことはありません⋯",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "私たちも⋯あの子が「事件」を起こしてから初めて見ました",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "彼女はなぜ貴方たちを追っているのですか⋯？",
 			typewriter = {
 				speed = 0.05,
@@ -428,8 +428,8 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			bgm = "theme-dailyfuture",
 			fontsize = 60,
+			bgm = "theme-dailyfuture",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -439,17 +439,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,10 +486,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "目の前の光景が急速に崩れ去っていく。",
 			effects = {
 				{
@@ -502,17 +502,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "意識が完全に闇に沈む直前、「ボノム・リシャール」の目に一瞬だけ戸惑いがあったように見えた。",
@@ -531,22 +531,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 8,
+			blackBg = true,
 			nextBgName = "star_level_bg_542",
 			close = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -558,12 +558,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
-			say = "静寂な夜。ベッド。見知った天井。",
 			bgm = "story-richang-light",
+			say = "静寂な夜。ベッド。見知った天井。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

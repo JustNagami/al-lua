@@ -106,15 +106,15 @@ local var_0_44 = {
 	n_Skill_2 = "n_Skill_2",
 	n_MoveL = "n_MoveL",
 	n_Atk = "n_Atk",
-	c_Neutral = "c_Neutral",
+	c_MoveR = "c_MoveR",
 	n_MoveR = "n_MoveR",
-	c_Atk = "c_Atk",
+	c_Neutral = "c_Neutral",
 	n_Skill_1 = "n_Skill_1",
 	c_MoveL = "c_MoveL",
 	c_Dmg = "c_Dmg",
 	n_Skill_3 = "n_Skill_3",
 	n_DMG = "n_DMG",
-	c_MoveR = "c_MoveR"
+	c_Atk = "c_Atk"
 }
 local var_0_45 = {
 	n_Move_R = {
@@ -127,8 +127,8 @@ local var_0_45 = {
 		}
 	},
 	n_Atk = {
-		time = 0,
 		sound_trigger = "taosheng",
+		time = 0,
 		anim_name = var_0_44.n_Atk,
 		move = {
 			time = 0.3,
@@ -147,13 +147,13 @@ local var_0_45 = {
 		}
 	},
 	n_Skill_1 = {
-		time = 0,
 		sound_trigger = "jiguang",
+		time = 0,
 		anim_name = var_0_44.n_Skill_1
 	},
 	n_Skill_2 = {
-		time = 0,
 		sound_trigger = "guangjian",
+		time = 0,
 		anim_name = var_0_44.n_Skill_2,
 		over_offset = Vector3(0, 0),
 		move = {
@@ -164,14 +164,14 @@ local var_0_45 = {
 		}
 	},
 	n_Skill_3 = {
-		time = 0,
 		sound_trigger = "baozha1",
+		time = 0,
 		anim_name = var_0_44.n_Skill_3
 	},
 	n_Combine = {
+		camera = true,
 		sound_start = "bianshen",
 		time = 0,
-		camera = true,
 		anim_name = var_0_44.n_Combine
 	},
 	n_DMG = {
@@ -202,8 +202,8 @@ local var_0_45 = {
 		anim_name = var_0_44.n_Neutral
 	},
 	c_Atk = {
-		time = 0,
 		sound_trigger = "taosheng",
+		time = 0,
 		anim_name = var_0_44.c_Atk,
 		move = {
 			time = 0.2,
@@ -213,9 +213,9 @@ local var_0_45 = {
 		}
 	},
 	c_Skill_1 = {
+		camera = true,
 		sound_trigger = "baozha2",
 		time = 0,
-		camera = true,
 		anim_name = var_0_44.c_Skill_1
 	},
 	c_Dmg = {
@@ -266,9 +266,9 @@ local var_0_45 = {
 }
 local var_0_46 = {
 	{
-		special_time = false,
 		name = "normalAtk",
 		power_index = 0,
+		special_time = false,
 		atk_index = 1,
 		score = {
 			100,
@@ -285,9 +285,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill1",
 		power_index = 1,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -301,9 +301,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill2",
 		power_index = 2,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -318,9 +318,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill3",
 		power_index = 3,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -377,9 +377,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		power_index = 0,
-		name = "Combine",
 		special_trigger = true,
+		name = "Combine",
+		power_index = 0,
 		anim_bool = "special",
 		special_time = true,
 		grid_index = {
@@ -392,9 +392,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "AtkS",
 		power_index = 0,
+		special_time = true,
 		atk_index = 1,
 		score = {
 			300,
@@ -411,9 +411,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "Skill1S",
 		power_index = 1,
+		special_time = true,
 		atk_index = 2,
 		score = {
 			1000,
@@ -427,9 +427,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "Skill1S",
 		power_index = 2,
+		special_time = true,
 		atk_index = 2,
 		score = {
 			1000,
@@ -443,9 +443,9 @@ local var_0_46 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "Skill1S",
 		power_index = 3,
+		special_time = true,
 		atk_index = 2,
 		score = {
 			1000,
@@ -495,15 +495,15 @@ local var_0_47 = {
 	n_Skill_2 = "n_Skill_2",
 	n_MoveL = "n_MoveL",
 	n_Atk = "n_Atk",
-	c_Neutral = "c_Neutral",
+	c_MoveR = "c_MoveR",
 	n_MoveR = "n_MoveR",
-	c_Atk = "c_ATK",
+	c_Neutral = "c_Neutral",
 	n_Skill_1 = "n_Skill_1",
 	c_MoveL = "c_MoveL",
 	c_Dmg = "c_DMG",
 	n_Skill_3 = "n_Skill_3",
 	n_DMG = "n_DMG",
-	c_MoveR = "c_MoveR"
+	c_Atk = "c_ATK"
 }
 local var_0_48 = {
 	n_Move_R = {
@@ -516,8 +516,8 @@ local var_0_48 = {
 		}
 	},
 	n_Atk = {
-		time = 0,
 		sound_trigger = "taosheng",
+		time = 0,
 		anim_name = var_0_47.n_Atk,
 		move = {
 			time = 0.3,
@@ -537,8 +537,8 @@ local var_0_48 = {
 		}
 	},
 	n_Skill_1 = {
-		time = 0,
 		sound_trigger = "baozha1",
+		time = 0,
 		anim_name = var_0_47.n_Skill_1,
 		move = {
 			time = 0.2,
@@ -547,13 +547,13 @@ local var_0_48 = {
 		}
 	},
 	n_Skill_2 = {
-		time = 0,
 		sound_trigger = "baozha2",
+		time = 0,
 		anim_name = var_0_47.n_Skill_2
 	},
 	n_Skill_3 = {
-		time = 0,
 		sound_trigger = "baozha2",
+		time = 0,
 		anim_name = var_0_47.n_Skill_3,
 		over_offset = Vector3(247, 2),
 		move = {
@@ -564,9 +564,9 @@ local var_0_48 = {
 		}
 	},
 	n_Combine = {
+		camera = true,
 		sound_start = "bianshen",
 		time = 0,
-		camera = true,
 		anim_name = var_0_47.n_Combine
 	},
 	n_DMG = {
@@ -597,8 +597,8 @@ local var_0_48 = {
 		anim_name = var_0_47.n_Neutral
 	},
 	c_Atk = {
-		time = 0,
 		sound_trigger = "taosheng",
+		time = 0,
 		anim_name = var_0_47.c_Atk,
 		move = {
 			time = 0.4,
@@ -608,9 +608,9 @@ local var_0_48 = {
 		}
 	},
 	c_Skill_1 = {
+		camera = true,
 		sound_trigger = "baozha2",
 		time = 0,
-		camera = true,
 		anim_name = var_0_47.c_Skill_1
 	},
 	c_Dmg = {
@@ -664,9 +664,9 @@ local var_0_48 = {
 }
 local var_0_49 = {
 	{
-		special_time = false,
 		name = "normalAtk",
 		power_index = 0,
+		special_time = false,
 		atk_index = 1,
 		score = {
 			100,
@@ -683,9 +683,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill1",
 		power_index = 1,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -701,9 +701,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill2",
 		power_index = 2,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -717,9 +717,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill3",
 		power_index = 3,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -777,9 +777,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		power_index = 0,
-		name = "Combine",
 		special_trigger = true,
+		name = "Combine",
+		power_index = 0,
 		anim_bool = "special",
 		special_time = true,
 		grid_index = {
@@ -792,9 +792,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "AtkS",
 		power_index = 0,
+		special_time = true,
 		atk_index = 1,
 		score = {
 			200,
@@ -811,9 +811,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "Skill1S",
 		power_index = 1,
+		special_time = true,
 		atk_index = 2,
 		score = {
 			1000,
@@ -827,9 +827,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "Skill1S",
 		power_index = 2,
+		special_time = true,
 		atk_index = 2,
 		score = {
 			1000,
@@ -843,9 +843,9 @@ local var_0_49 = {
 		}
 	},
 	{
-		special_time = true,
 		name = "Skill1S",
 		power_index = 3,
+		special_time = true,
 		atk_index = 2,
 		score = {
 			1000,
@@ -890,10 +890,10 @@ local var_0_49 = {
 }
 local var_0_50 = {
 	Neutral = "Neutral",
-	Skill_1 = "skill_1",
+	MoveL = "MoveL",
 	Skill_2 = "skill_2",
 	Atk = "ATK",
-	MoveL = "MoveL",
+	Skill_1 = "skill_1",
 	DMG = "DMG",
 	MoveR = "MoveR"
 }
@@ -909,8 +909,8 @@ local var_0_51 = {
 		}
 	},
 	Atk = {
-		time = 0,
 		sound_trigger = "taosheng",
+		time = 0,
 		anim_name = var_0_50.Atk,
 		move = {
 			time = 0.3,
@@ -929,13 +929,13 @@ local var_0_51 = {
 		}
 	},
 	Skill_1 = {
-		time = 0,
 		sound_trigger = "jiguang",
+		time = 0,
 		anim_name = var_0_50.Skill_1
 	},
 	Skill_2 = {
-		time = 0,
 		sound_trigger = "baozha2",
+		time = 0,
 		anim_name = var_0_50.Skill_2,
 		over_offset = Vector2(115, 0)
 	},
@@ -970,9 +970,9 @@ local var_0_51 = {
 }
 local var_0_52 = {
 	{
-		special_time = false,
 		name = "normalAtk",
 		power_index = 0,
+		special_time = false,
 		atk_index = 1,
 		score = {
 			100,
@@ -989,9 +989,9 @@ local var_0_52 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill1",
 		power_index = 1,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -1005,9 +1005,9 @@ local var_0_52 = {
 		}
 	},
 	{
-		special_time = false,
 		name = "skill2",
 		power_index = 2,
+		special_time = false,
 		atk_index = 2,
 		score = {
 			500,
@@ -1445,8 +1445,8 @@ local function var_0_54(arg_1_0, arg_1_1)
 		local var_18_2 = var_18_0.name
 
 		return {
-			eventAble = false,
 			checkAble = false,
+			eventAble = false,
 			speed = var_1_5,
 			index = var_18_1,
 			name = var_18_2

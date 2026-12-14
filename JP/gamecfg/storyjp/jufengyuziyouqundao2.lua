@@ -6,9 +6,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			bgName = "star_level_bg_163",
 			bgm = "theme-seaandsun-image",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,11 +37,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……自由群島だって？",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
 			hidePaintObj = true,
 			say = "夕方、テンペスタ船団の大別荘の中で、一行は豪勢な夕食を楽しみながら、互いに噂話などをシェアしていた。",
@@ -62,11 +62,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ああ。少し前、復讐の女王船団は魔群の海で所有者不明の島々を見つけたらしい",
@@ -76,11 +76,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "彼女たちはそれを自由群島と名付け、そのまま占領したのだが…そのあと何をしたと思う？",
@@ -90,11 +90,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "島の開墾でも始めたのかしらぁ？",
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "すごい宝物を見つけたとか？",
@@ -193,11 +193,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これがきっかけで全世界で冒険航海が流行るかもしれない！",
@@ -207,12 +207,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
 			hidePaintObj = true,
-			say = "（トントントン）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "（トントントン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -224,8 +224,8 @@ return {
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ドルフィン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "わぁ、いい匂い～。いいところに来たみたいね！",
 			typewriter = {
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我がテンペスタのキュートなメッセンジャーじゃない！確かにいいところに来てくれたよ！一緒に食べて！",
@@ -278,11 +278,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "団長がどうしてもやりたいってねぇ……",
@@ -292,11 +292,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大事なのはクジラ肉じゃなくて、スローンポリスの香辛料で作ったカレーを使ってるところなの！これを手に入れるのは、もーう大変だったんだから！",
@@ -336,11 +336,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうだ。今回はなんかあるの？もしかしてウィダーに何か伝言を頼まれたとか？",
@@ -350,11 +350,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ううん、そうじゃないよ。今日は復讐の女王船団の招待状を届けに来たんだ～",
@@ -379,11 +379,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ちょっと見せて！",
@@ -395,9 +395,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			bgName = "star_level_bg_163",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -407,17 +407,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -440,11 +440,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "さっきメアリーが言ってたことと同じよ。復讐の女王船団が私たちを自由群島の宝探しに招待するって話！",
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そりゃよかった。それで、いつ出発する？",
@@ -483,11 +483,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まずウィダーたちを呼び戻さないと",
@@ -497,11 +497,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あっ、それなら大丈夫だと思うよ！ウィダーは「遠いし疲れるし面倒だから行かない」って言ってたから！",
@@ -541,11 +541,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "魔群の海に向かう前の最後の補給地点は「灰岩の島」にあるから、そこで合流するようにっと。伝え終わったらドルフィンもそこに来て",

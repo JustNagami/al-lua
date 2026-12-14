@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "アンカレッジの都市防衛司令部へ向かう途中、突然「メンフィス」から連絡が入った。",
+			bgName = "bg_tianqiong_1",
 			bgm = "story-weimu-link",
+			say = "アンカレッジの都市防衛司令部へ向かう途中、突然「メンフィス」から連絡が入った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "位置情報によると、今はあなたのところに来ているみたい……？",
 			typewriter = {
 				speed = 0.05,
@@ -69,8 +69,8 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "bg_tianqiong_1",
 			dir = 1,
+			bgName = "bg_tianqiong_1",
 			bgm = "theme-marcopolo",
 			actor = 107250,
 			nameColor = "#A9F548FF",
@@ -81,17 +81,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -106,10 +106,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……本当だ……なんであんなところに立ってるんだろう？",
 			typewriter = {
 				speed = 0.05,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg4",
 			mode = 1,
+			bgName = "bg_tianqiong_cg4",
 			sequence = {
 				{
 					"",
@@ -139,17 +139,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -160,10 +160,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "おーっほっほっほ！……この法聖が戻ってきたわ！",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "ちっぽけな凡人どもよ、この絶対的な力の前で震えなさい！",
 			typewriter = {
 				speed = 0.05,
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			say = "少し離れた街灯の上で、マントをまとった人影が悪役のようなセリフを叫んでいた。",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			say = "もはや何も語るまい",
@@ -225,10 +225,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			nameColor = "#A9F548FF",
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "マルコ·ポーロ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まさしくマルコ・ポーロよ！",
 			typewriter = {
@@ -240,10 +240,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			nameColor = "#A9F548FF",
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			optionFlag = 2,
-			actorName = "マルコ·ポーロ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "この法聖が自ら考え出たものよ。どうかしら？覇気はあったかしら？",
 			typewriter = {
@@ -255,10 +255,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "クラレンス・K・ブロンソン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "クラレンス・K・ブロンソン",
+			hidePaintObj = true,
 			say = "指揮官、もしかしてこの変人と知り合い……？",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "クラレンス・K・ブロンソン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "クラレンス・K・ブロンソン",
+			hidePaintObj = true,
 			say = "……彼女も私たちの援軍なの？",
 			typewriter = {
 				speed = 0.05,
@@ -306,12 +306,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ウィリアム・D・ポーター",
+			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おおお！か、かっこいい！ぼくもやってみたい！",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "パサデナ",
+			side = 2,
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -344,10 +344,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "ほら指揮官！この良さを理解できる子もちゃんといるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "心配しなくてよろしいっ！この法聖マルコ・ポーロはあなたたちの援軍よ！",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "さあ、照覧あれ——",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg5",
 			mode = 1,
+			bgName = "bg_tianqiong_cg5",
 			sequence = {
 				{
 					"",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			say = "空間の揺れと共に、巨大な銀白の虚影がマルコ・ポーロの背後からゆっくりと現れた。",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			say = "それと同時に現れたのは、半透明の銀白のワンドだった。",
@@ -421,12 +421,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ウィリアム・D・ポーター",
+			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わあぁ——何なの！？",
 			typewriter = {
 				speed = 0.05,
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クラレンス・K・ブロンソン",
+			side = 2,
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			dir = 1,
@@ -455,10 +455,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "違——う！",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "これこそが力！！",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "今の！私の！力の象徴よ！",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "ふふん、これだけじゃないわ！",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg6",
 			mode = 1,
+			bgName = "bg_tianqiong_cg6",
 			sequence = {
 				{
 					"",
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "空間の揺れがさらに広範囲に広がると、次々と獰猛な見た目の艦載機が現れた。",
@@ -543,10 +543,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "おーっほっほっほ！！……この私の力を存分に仰ぎ見よ！",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "あはは！",
 			typewriter = {
 				speed = 0.05,
@@ -581,10 +581,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "あははは！！",
 			typewriter = {
 				speed = 0.05,
@@ -606,10 +606,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "あははは……はは……？",
 			typewriter = {
 				speed = 0.05,
@@ -631,10 +631,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "マルコ·ポーロ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "マルコ·ポーロ",
+			hidePaintObj = true,
 			say = "えっと……どうやって街灯から降りればいいかしら……？",
 			typewriter = {
 				speed = 0.05,
@@ -655,8 +655,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "マルコ・ポーロのそばにハイエロファントの「影」とDevilの艦載機が現れた。",
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "以前からハイエロファントは何やら不審に思っていたが……彼女も「完璧な未来」の一端を覗き見たのだろうか？",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "まあいい、今は人数が多いほど、その分勝算も増える。",
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "加勢に来てくれたのがマルコ・ポーロだけだったとしても、誰も来ないよりかはマシだろう。",

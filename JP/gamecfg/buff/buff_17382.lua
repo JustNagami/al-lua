@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_SlowerThanConstellation",
-				number = 0.01
+				number = 0.01,
+				attr = "DMG_TAG_EHC_SlowerThanConstellation"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.01
+					number = 0.01,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.07
+					number = 0.07,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.08
+					number = 0.08,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.09
+					number = 0.09,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -152,8 +152,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_SlowerThanConstellation",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_SlowerThanConstellation"
 				}
 			}
 		}
@@ -161,12 +161,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 106081,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106081,
+	color = "red",
 	icon = 106080,
 	last_effect = ""
 }

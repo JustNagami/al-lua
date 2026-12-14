@@ -6,8 +6,8 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_504",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
 			actor = 506020,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "北海「嵐」解析艦隊、同じく飽和攻撃第一波遂行完了しました。目標の消滅は確認できていません",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "東海「嵐」解析艦隊、飽和攻撃第一波遂行完了。手応えはなかったわ",
 			typewriter = {
 				speed = 0.05,
@@ -126,15 +126,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "2回目の飽和攻撃の後、「嵐」は変わらず健在してたが、周辺海域の異常気象が明らかに弱くなった。",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -156,17 +156,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -174,15 +174,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "3回目の飽和攻撃の後、比較的勢いが弱かった壱号嵐と四号嵐は存在が消えかけており、弐号嵐と参号嵐もやっと弱まり始めた。",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -204,17 +204,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -222,15 +222,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "4回目の飽和攻撃の後――海が静まった。",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -252,17 +252,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "攻撃目標だった嵐は消えてなくなり、そして東煌海域周辺の異常気象も連鎖的に崩壊していった。",

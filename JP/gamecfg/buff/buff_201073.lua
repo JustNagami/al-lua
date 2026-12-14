@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "黑长门 海域状态 特效",
 	time = 15,
+	name = "黑长门 海域状态 特效",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

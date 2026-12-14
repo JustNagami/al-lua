@@ -28,8 +28,8 @@ return {
 				attr = "damageRatioBullet",
 				displacement_convert = {
 					rate = 0.00287,
-					base = 35,
-					max = 0.2
+					max = 0.2,
+					base = 35
 				},
 				index = {
 					1
@@ -60,8 +60,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00287,
-						base = 35,
-						max = 0.2
+						max = 0.2,
+						base = 35
 					},
 					index = {
 						1
@@ -93,8 +93,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00323,
-						base = 35,
-						max = 0.233
+						max = 0.233,
+						base = 35
 					},
 					index = {
 						1
@@ -126,8 +126,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00359,
-						base = 35,
-						max = 0.266
+						max = 0.266,
+						base = 35
 					},
 					index = {
 						1
@@ -159,8 +159,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00393,
-						base = 35,
-						max = 0.299
+						max = 0.299,
+						base = 35
 					},
 					index = {
 						1
@@ -192,8 +192,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00427,
-						base = 35,
-						max = 0.332
+						max = 0.332,
+						base = 35
 					},
 					index = {
 						1
@@ -225,8 +225,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00461,
-						base = 35,
-						max = 0.365
+						max = 0.365,
+						base = 35
 					},
 					index = {
 						1
@@ -258,8 +258,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00494,
-						base = 35,
-						max = 0.398
+						max = 0.398,
+						base = 35
 					},
 					index = {
 						1
@@ -291,8 +291,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00523,
-						base = 35,
-						max = 0.431
+						max = 0.431,
+						base = 35
 					},
 					index = {
 						1
@@ -324,8 +324,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00552,
-						base = 35,
-						max = 0.464
+						max = 0.464,
+						base = 35
 					},
 					index = {
 						1
@@ -357,8 +357,8 @@ return {
 					attr = "damageRatioBullet",
 					displacement_convert = {
 						rate = 0.00584,
-						base = 35,
-						max = 0.5
+						max = 0.5,
+						base = 35
 					},
 					index = {
 						1
@@ -367,14 +367,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "2700磅的正义+",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 1011561,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011561,
+	color = "red",
 	icon = 11560,
 	last_effect = ""
 }

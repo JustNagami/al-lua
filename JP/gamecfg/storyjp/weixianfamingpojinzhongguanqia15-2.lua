@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "激戦を切り抜け、一行はようやく目的の座標まで辿り着いた。",
 			bgm = "story-richang-7",
+			say = "激戦を切り抜け、一行はようやく目的の座標まで辿り着いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "ララの呼びかけにすぐ誰かの声が返る。——コピー体に捕らえられた唯と春菜だった。",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ウェーブガーディアン・ナナ",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "……",
@@ -80,8 +80,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing03",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ウィンドセンチネル・モモ",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "……",
@@ -111,8 +111,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信機",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#A9F548FF",
 			say = "――！",

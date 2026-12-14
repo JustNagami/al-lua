@@ -702,8 +702,8 @@ function var_0_0.UpdateMailContent(arg_62_0, arg_62_1)
 
 	if arg_62_0.mailToggle ~= "collection" and not arg_62_1.readFlag then
 		arg_62_0:emit(MailMediator.ON_OPERATION, {
-			cmd = "read",
 			ignoreTips = true,
+			cmd = "read",
 			filter = {
 				type = "ids",
 				list = {

@@ -51,53 +51,53 @@ pg.base.music_album = {}
 
 ;(function()
 	pg.base.music_album[1] = {
-		album_name = "黒鉄の楽章、誓の海",
+		order = 5,
 		cover = "MusicCover1",
-		order = 5
+		album_name = "黒鉄の楽章、誓の海"
 	}
 	pg.base.music_album[2] = {
-		album_name = "悲歎せし焔海の詩",
+		order = 4,
 		cover = "MusicCover2",
-		order = 4
+		album_name = "悲歎せし焔海の詩"
 	}
 	pg.base.music_album[3] = {
-		album_name = "覆天せし万象の塵",
+		order = 3,
 		cover = "MusicCover3",
-		order = 3
+		album_name = "覆天せし万象の塵"
 	}
 	pg.base.music_album[4] = {
-		album_name = "潮風と夏の無人島",
+		order = 2,
 		cover = "MusicCover4",
-		order = 2
+		album_name = "潮風と夏の無人島"
 	}
 	pg.base.music_album[5] = {
-		album_name = "出航の時",
+		order = 1,
 		cover = "MusicCover5",
-		order = 1
+		album_name = "出航の時"
 	}
 	pg.base.music_album[6] = {
-		album_name = "清茶馥郁",
+		order = 6,
 		cover = "MusicCover6",
-		order = 6
+		album_name = "清茶馥郁"
 	}
 	pg.base.music_album[7] = {
-		album_name = "天女の如く",
+		order = 7,
 		cover = "MusicCover7",
-		order = 7
+		album_name = "天女の如く"
 	}
 	pg.base.music_album[8] = {
-		album_name = "黙示の遺構",
+		order = 8,
 		cover = "MusicCover8",
-		order = 8
+		album_name = "黙示の遺構"
 	}
 	pg.base.music_album[9] = {
-		album_name = "弧光",
+		order = 9,
 		cover = "MusicCover9",
-		order = 9
+		album_name = "弧光"
 	}
 	pg.base.music_album[10] = {
-		album_name = "燃ゆる聖都の回想曲",
+		order = 10,
 		cover = "MusicCover10",
-		order = 10
+		album_name = "燃ゆる聖都の回想曲"
 	}
 end)()

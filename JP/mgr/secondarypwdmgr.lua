@@ -160,8 +160,8 @@ end
 
 function var_0_1.ShowWarningWindow(arg_7_0)
 	local var_7_0 = {
-		title = "warning",
 		mode = "showresttime",
+		title = "warning",
 		hideNo = true,
 		type = MSGBOX_TYPE_SECONDPWD
 	}

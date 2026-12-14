@@ -24,11 +24,11 @@ return {
 	desc_get = "",
 	name = "快速起飞·博格 当前选择的敌人tag",
 	init_effect = "",
+	id = 1090349,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 1090349,
+	color = "blue",
 	last_effect = ""
 }

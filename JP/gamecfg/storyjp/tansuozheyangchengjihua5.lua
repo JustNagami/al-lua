@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_542",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "夜風が窓の隙間から忍び込み、この季節ならではのひんやりとした感触をもたらした。",
+			bgName = "star_level_bg_542",
 			bgm = "qe-ova-13",
+			say = "夜風が窓の隙間から忍び込み、この季節ならではのひんやりとした感触をもたらした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -45,10 +45,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_542",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "ぷ……プレゼント？",
 			typewriter = {
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "ローラーはおそるおそる箱を開けると、瞬く間に目を輝かせた。",
@@ -71,10 +71,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_542",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "これは…マフラー？",
 			typewriter = {
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "ローラーは赤いマフラーをそっと撫で、大切に首に巻いた。",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg37",
 			mode = 1,
+			bgName = "bg_project_explorer_cg37",
 			sequence = {
 				{
 					"",
@@ -116,17 +116,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			say = "マフラーが首元を優しく包み込むと、ローラーは自然と口元をほころばせた。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			say = "マフラー越しからも嬉しそうな声が聞こえた。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			say = "再び顔を上げた時、彼女の瞳には明らかな喜びの輝きが宿り、頬には淡い紅色が差していた。",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			say = "そう言うと、ローラーはマフラーで口元を隠すように引っ込め、こちらに輝いた眼差しを向けている。",
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg37",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

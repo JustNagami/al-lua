@@ -1,24 +1,24 @@
 local var_0_0 = class("WSAtlas", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	transform = "userdata",
-	atlas = "table",
-	tfMapSelect = "userdata",
 	tfCamera = "userdata",
+	atlas = "table",
+	staticEntranceDic = "table",
+	transform = "userdata",
+	onClickColor = "function",
+	tfMapSelect = "userdata",
 	defaultSprite = "userdata",
 	tfEntity = "userdata",
 	cmPointer = "userdata",
-	staticEntranceDic = "table",
-	onClickColor = "function",
-	tfSpriteScene = "userdata",
 	addSprite = "userdata",
+	tfSpriteScene = "userdata",
 	tfMapScene = "userdata",
 	tfActiveMark = "userdata",
 	selectEntrance = "table"
 }
 var_0_0.Listeners = {
-	onUpdateActiveEntrance = "OnUpdateActiveEntrance",
 	onUpdatePressingAward = "OnUpdatePressingAward",
+	onUpdateActiveEntrance = "OnUpdateActiveEntrance",
 	onUpdateProgress = "OnUpdateProgress"
 }
 var_0_0.spriteBaseSize = Vector2(2048, 1347)

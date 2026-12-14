@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025约战联动 角色支援 夜刀神十香",
 	init_effect = "",
+	name = "2025约战联动 角色支援 夜刀神十香",
+	time = 0,
 	stack = 1,
 	id = 201607,
 	picture = "",

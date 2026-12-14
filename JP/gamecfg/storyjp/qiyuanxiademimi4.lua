@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_507",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "重たい木製の扉を開けると、満員の講堂では次々と歓声が上がっていた。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -104,10 +104,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見つけた。やっぱり、今回も最初に気づいたのは私みたいね",
 			typewriter = {
 				speed = 0.05,
@@ -118,11 +118,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】マッセナ。あなたの同級生。ウロボロス魔法学院第92期の優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】マッセナ。あなたの同級生。ウロボロス魔法学院第92期の優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -158,10 +158,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "早く行こ？もうそろそろ……",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "え？なんで私の言いたいことが分かったの？",
 			typewriter = {
 				speed = 0.05,
@@ -198,28 +198,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_507",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあ、別にいいけど…さあ、みんな待ってるし急いで",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "マッセナの後を追い、賑やかな生徒の間を抜けて歩く。",
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "周囲の飾りつけは、第91期の卒業式とほとんど違いがなかった。",
@@ -252,10 +252,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こっちよ～。あら…なんだか元気なさそうね？",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もしかして昨日よく眠れなかったでしょうか？……安神の術でもかけましょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -280,11 +280,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】シーシュース。あなたの同級生。ウロボロス魔法学院第92期の優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】シーシュース。あなたの同級生。ウロボロス魔法学院第92期の優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,11 +294,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】パンルヴェ。あなたの同級生。ウロボロス魔法学院第92期の優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】パンルヴェ。あなたの同級生。ウロボロス魔法学院第92期の優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,12 +318,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
-			say = "――！！",
 			soundeffect = "event:/battle/firework",
+			side = 2,
+			say = "――！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "お約束通り花火が打ち上がり、黒衣を纏ったクレマンソーが講壇に上った。",
@@ -347,12 +347,12 @@ return {
 			}
 		},
 		{
-			actor = 905020,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔法学園第92期の優秀な卒業生たち、名もなき若き野心家たちよ――",
 			typewriter = {
 				speed = 0.05,
@@ -381,27 +381,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "そして、盛大な拍手の中で卒業式は幕を下ろした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「失礼しますわ」",
@@ -436,11 +436,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「第92期の優秀な卒業生たち――そして、あなた」",
@@ -450,11 +450,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「お伝えしたい大切なことがあります。ついてきてくださいませ」",
@@ -480,11 +480,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】エムデン。ウロボロス魔法学院の校長の養女。降霊学部の学部長も兼任している。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】エムデン。ウロボロス魔法学院の校長の養女。降霊学部の学部長も兼任している。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -494,11 +494,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【特記事項】彼女にこの聖典の存在を知られてはならない。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【特記事項】彼女にこの聖典の存在を知られてはならない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「皆さんの学園での活躍は、校長もエムデンもよく知っていますわ」",
@@ -532,11 +532,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「本日より皆さんには第92期淵層探索隊としての任務に就いてもらいます。そしてあなたには指揮官を担当してもらいます」",
@@ -546,11 +546,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「任務は淵層第三階層へ向かい、可能な限りの地形図を作成すること」",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「今年の任務は特に厳しいものになってますが、皆さんならその意味を理解してくれると信じていますわ」",
@@ -600,11 +600,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「無理は禁物ですよ。必ず無事に戻ってきてください」",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「それと、これを渡しておきます」",
@@ -631,10 +631,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは……お守り、ですか？",
 			typewriter = {
 				speed = 0.05,
@@ -642,11 +642,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「第三階層は過酷ですから、全員分用意してありますわ」",
@@ -669,11 +669,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「いえ……エムデンにできるのはこれくらいですから」",
@@ -683,11 +683,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_507",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「では……出発は明日ですから、戻って各々出準備をしておいてください」",

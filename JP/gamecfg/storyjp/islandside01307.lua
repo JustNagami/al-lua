@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01307",
 	mode = 10,
+	id = "ISLANDSIDE01307",
 	map = {
 		{
 			101400,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "これで種まきは終わりっと…肥料のことは私がやるね",
 			animation = "clap",
 			characterId = 101400,
 			subName = "農園管理人",
-			say = "これで種まきは終わりっと…肥料のことは私がやるね",
 			face2Face = {
 				{
 					0,
@@ -35,9 +35,9 @@ return {
 			}
 		},
 		{
+			say = "あとは、ラベンダーが成長するのを待つだけ……",
 			subName = "農園管理人",
 			characterId = 101400,
-			say = "あとは、ラベンダーが成長するのを待つだけ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

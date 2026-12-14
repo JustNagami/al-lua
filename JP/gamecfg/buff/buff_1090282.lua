@@ -6,10 +6,10 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				maxWeaponNumber = 0,
-				skill_id = 1090284,
 				target = "TargetSelf",
+				maxWeaponNumber = 0,
 				check_weapon = true,
+				skill_id = 1090284,
 				label = {
 					"USS"
 				}
@@ -21,10 +21,10 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				skill_id = 1090283,
 				target = "TargetSelf",
+				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 1090283,
 				label = {
 					"USS"
 				}
@@ -41,14 +41,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 1090282,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090282,
+	color = "red",
 	icon = 3000,
 	last_effect = ""
 }

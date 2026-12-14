@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_596",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "全てのスイーツを狩り尽くすと誓った「No.5 アイアン★クロ―」が敗れた後、AIで世界を支配しようとする「No.6 ザ★コンティンジェンシー」が姿を現した。",
+			bgName = "star_level_bg_596",
 			bgm = "theme-vanguard",
+			say = "全てのスイーツを狩り尽くすと誓った「No.5 アイアン★クロ―」が敗れた後、AIで世界を支配しようとする「No.6 ザ★コンティンジェンシー」が姿を現した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,11 +25,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "そこまでよ",
@@ -39,11 +39,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……セリフまで同じですね……",
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "わたしが……本当に欲しいもの……",
@@ -127,11 +127,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "チャンスだプリン！気が逸れた隙に一斉攻撃プリン！",

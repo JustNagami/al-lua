@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "部屋の中に入った途端、優雅な香りがして連日の疲れが一瞬でふっ飛んだ。",
 			bgm = "china-party",
+			say = "部屋の中に入った途端、優雅な香りがして連日の疲れが一瞬でふっ飛んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "温かい照明、洗練されたデザインの家具、穏やかで落ち着いた空間を作り出す全体のレイアウト――",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "プロポーションを引き立てる、麗しい東煌ドレスの姿のムルマンスクがそこに佇んでいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,10 +77,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――すぅー……",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――いい香りだ。なんだか心が和らぐような……",
 			typewriter = {
 				speed = 0.05,
@@ -103,14 +103,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "テーブルの上に置かれた古風な香炉からは、ゆっくりと煙が立ち上っている。控えめながらも心地よい香りで自然と身体の力が抜けていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,10 +135,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ありがとう、気を遣ってくれて",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――東煌衣装もいい感じだ",
 			typewriter = {
 				speed = 0.05,
@@ -161,14 +161,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "自分に衣装を見せようとムルマンスクはぐるっと回り、東煌ドレスの裾がふわっと優雅に舞い上がった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -231,11 +231,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――肩に羽織ってみたらどうかな？なんとなくゆるい感じがムルマンスクにぴったりだと思うよ",
 			typewriter = {
 				speed = 0.05,
@@ -277,11 +277,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――背中に固定してみたらどうかな？そのほうが東煌ドレスのデザインを引き立たせられるし、なんとなくすっきりした感じになるよ？",
 			typewriter = {
 				speed = 0.05,
@@ -319,14 +319,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "色々試してみたものの、ムルマンスクはしっぽをどうするか決めかねていた。…が、自分と一緒に試行錯誤することを楽しんでいるようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,14 +347,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "ムルマンスクは歌を口ずさみながら、ふと首を傾げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -375,42 +375,42 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "どこかで耳にした歌謡なのだろう。彼女が楽しそうに歌うその声には、不思議な異国の情緒が漂っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "……香りがますます濃くなり、ゆったりと眠気を感じてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "ムルマンスクは小さくあくびをして、だらーんとテーブルに寄りかかった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -431,14 +431,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "ショールが床に滑り落ちたのを見て、一歩前に出て拾おうとすると――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -473,14 +473,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "どこかいたずらっぽい目を向けられた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -491,10 +491,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ええと、一緒にしたいことって……？",
 			typewriter = {
 				speed = 0.05,
@@ -516,28 +516,28 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "お香の香りで既にウトウトし始めていることもあり、自分は頷いてムルマンスクの提案に同意した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "嬉しそうに微笑んで、彼女はこっちの側に歩いてきて腕を絡ませてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -558,14 +558,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "期待を込めているようなムルマンスクの声は、彼女と同じくどこかふんわりしていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

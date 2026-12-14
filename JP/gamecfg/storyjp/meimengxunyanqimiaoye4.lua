@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "色鮮やかなサーカスのテントに足を踏み入れると、ステージの中央にある巨大なマジックボックスが目立った。",
 			bgm = "theme-magicalnight-mystic",
+			say = "色鮮やかなサーカスのテントに足を踏み入れると、ステージの中央にある巨大なマジックボックスが目立った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			factiontag = "普通のサラリーマン",
 			say = "――ああ、やってみるよ",
 			typewriter = {
@@ -199,10 +199,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			factiontag = "普通のサラリーマン",
 			say = "何だか罠がありそうな……",
 			typewriter = {
@@ -256,28 +256,28 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "カチッ――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "視界が暗闇に包まれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,18 +290,18 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
 			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			say = "――これがマジック？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -329,10 +329,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――どちらかと言うと、二人まとめて閉じ込められたような……",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――でも、いつかは戻らなきゃ",
 			typewriter = {
 				speed = 0.05,
@@ -417,9 +417,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_665",
 			hideRecordIco = true,
 			actor = 699012,
 			nameColor = "#A9F548FF",
@@ -429,9 +429,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = false,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -473,10 +473,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（こういう状況に慣れてるかのような……？）",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そろそろいい時間だし、明日も仕事があるからそろそろ帰らせてくれ。サーカスの出口はどこ？",
 			typewriter = {
 				speed = 0.05,
@@ -514,28 +514,28 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "彼女に手を引かれて、テントの入口までやってきた。さっきまで開いていたはずのゲートは、いつの間にか固く閉ざされていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "閉ざされたゲートの両脇には、甲冑に身を包んだ騎士の半身像と、眠りについた巨大なライオンが佇んでいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -562,10 +562,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――待ってくれ……つまり、自分はこのサーカスに閉じ込められてるというのか？",
 			typewriter = {
 				speed = 0.05,
@@ -621,10 +621,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――でも世界征服って、デスマーチより大変そうなんだが…",
 			typewriter = {
 				speed = 0.05,
@@ -638,10 +638,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通のサラリーマン",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――やっぱり今この瞬間のほうが楽しいだろう？",
 			typewriter = {
 				speed = 0.05,
@@ -692,14 +692,14 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "顔を背けて彼女は小さく呟いたが、しかしすぐに背筋を伸ばし、堂々とした態度を取り戻した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

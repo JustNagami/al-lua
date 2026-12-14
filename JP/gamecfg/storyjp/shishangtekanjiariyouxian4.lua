@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "仕事の合間を縫って、温泉施設へと足を運んだ。",
 			bgm = "bar-soft",
+			say = "仕事の合間を縫って、温泉施設へと足を運んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "しかし、何やら様子がおかしい。いつもなら賑わっているはずなのに今日は不気味なほど静まり返っている。",
 			typewriter = {
@@ -73,8 +73,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "湯気を帯びた黒い薄絹を身に纏い、デュゲイ・トルーアンが姿を現した。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,10 +84,10 @@ return {
 			actor = 802041,
 			actorName = "{playername}",
 			bgName = "star_level_bg_157",
+			say = "――ちょっと湯に浸かって一息つきたいだけだったんだが……先客がいたとはな",
 			side = 2,
 			portrait = "zhihuiguan",
 			hideRecordIco = true,
-			say = "――ちょっと湯に浸かって一息つきたいだけだったんだが……先客がいたとはな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -180,11 +180,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_157",
-			actor = 802041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 802041,
 			nameColor = "#A9F548FF",
 			say = "デュゲイ・トルーアンは一度言葉を止め、じっくりとこちらの体に視線を上下させた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -219,10 +219,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "――浄化って…自分は何をすれば？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,11 +278,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			actor = 802041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 802041,
 			nameColor = "#A9F548FF",
 			say = "そう言いながら、彼女は艶やかに湯船の端に下がってこちらに向かって「誘って」みせた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,8 +294,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "いたずらっぽくちょっぴり舌を出し、これからの展開を楽しみにしているかのように。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -330,10 +330,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "――なるほど……浄化ってやつの意味が分かったよ",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,10 +344,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "――要するに自分を誘い込むための方便だろう…？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

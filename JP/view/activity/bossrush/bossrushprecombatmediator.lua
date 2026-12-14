@@ -85,9 +85,9 @@ function var_0_0.bindEvent(arg_2_0)
 		local var_10_2, var_10_3, var_10_4 = BossRushFleetSelectMediator.getDockCallbackFuncs(arg_10_1, arg_10_2, arg_10_3, var_10_1, arg_2_0.contextData.actId)
 
 		arg_2_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			energyDisplay = true,
 			leastLimitMsg = i18n("battle_preCombatMediator_leastLimit"),
 			quitTeam = arg_10_1 ~= nil,

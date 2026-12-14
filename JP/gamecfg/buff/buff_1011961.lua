@@ -180,14 +180,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "",
-	color = "yellow",
+	id = 1011961,
+	time = 0,
 	picture = "",
 	desc = "装备效率调整",
 	stack = 1,
-	id = 1011961,
+	color = "yellow",
 	icon = 11960,
 	last_effect = ""
 }

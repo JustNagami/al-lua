@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,12 +24,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "カタンカタンと揺れていた列車が少しずつ速度を落とし、やがて入構を知らせる汽笛の音が聞こえた。",
+			nameColor = "#A9F548FF",
+			bgm = "story-richang-light",
 			hidePaintObj = true,
 			blackBg = true,
-			bgm = "story-richang-light",
+			say = "カタンカタンと揺れていた列車が少しずつ速度を落とし、やがて入構を知らせる汽笛の音が聞こえた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "目を開けてみると――目の前は真っ暗なままだ。",
@@ -59,17 +59,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -89,9 +89,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "体を起こし、アイマスクを取る。車窓から外を眺めると、雄大な聖堂施設が目に入った。",
 			typewriter = {
@@ -99,17 +99,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -126,10 +126,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ。私がつけたわ",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だってあなた、列車の中でも仕事するぞって偉そうに言ってた割に、結局秒で寝ちゃったじゃない",
 			typewriter = {
 				speed = 0.05,
@@ -154,10 +154,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だからアイマスクをつけてもっとぐっすり寝かせようと思って♪",
 			typewriter = {
 				speed = 0.05,
@@ -235,13 +235,13 @@ return {
 			}
 		},
 		{
-			actor = 102050,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 102050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "メンフィス、それってもう二言目だから…",
 			typewriter = {
 				speed = 0.05,
@@ -279,13 +279,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -307,20 +307,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
-			say = "演習海域に展開している無人機から、戦いの様子が絶え間なくこちらに送られてきている。",
 			bgm = "votefes-up",
+			say = "演習海域に展開している無人機から、戦いの様子が絶え間なくこちらに送られてきている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "そして、戦術分析システムでその情報が解析され、モニターに戦況がリアルタイムで反映されている。",
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "今はアイリス艦隊と鉄血艦隊が五分五分で戦っている模様だ。",
@@ -344,10 +344,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さすがは近代化改修ね。ちょっと旧式の巡洋艦でも、近代化改修されたら巡洋戦艦に肉薄できるなんて",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ユニオンにもそういった集中運用された艦隊があるといいわね",
 			typewriter = {
 				speed = 0.05,
@@ -369,12 +369,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
-			say = "（トントン）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "（トントン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -384,10 +384,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どちら様？",
 			typewriter = {
 				speed = 0.05,
@@ -408,28 +408,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_red",
+			bgm = "bsm-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "聖堂施設　ビスマルク用控室",
-			bgm = "bsm-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -440,10 +440,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ。指揮官、気を楽にしてくれ",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうだな。鉄血の指導者と「アズールレーン」の指揮官という立場は置いておくとしよう",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "別に大丈夫よ、「Zwei」艤装もゲリュオンも問題ないわ",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この姿は融和的な態度を示すためよ。イメージ戦略だと思ってくれて構わない",
 			typewriter = {
 				speed = 0.05,
@@ -496,10 +496,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここはあくまでアイリスの領域だから",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "違うわ",
 			typewriter = {
 				speed = 0.05,
@@ -524,10 +524,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陣営間の理解を深める演習だから、こっちも手の内をある程度見せないと変な憶測を引き起こしてしまうでしょ？",
 			typewriter = {
 				speed = 0.05,
@@ -538,10 +538,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうでなければわざわざこっちに出向かわない。それに同盟の話もあるわ",
 			typewriter = {
 				speed = 0.05,
@@ -565,10 +565,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "セイレーンとの戦い、少なくともオブザーバーを始めとした「実験」機関との戦いは終盤よ。その後のことを考慮しなければならないわ",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もし再結成だけですべてが上手くいくなら、そもそも「レッドアクシズ」はいらなかったはずよ",
 			typewriter = {
 				speed = 0.05,
@@ -606,10 +606,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "昔にもね",
 			typewriter = {
 				speed = 0.05,
@@ -620,10 +620,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アイリスの会議だけでは再結成が叶わないと思ったからこそ、あなたは私に会いに来たんでしょう？",
 			typewriter = {
 				speed = 0.05,
@@ -634,10 +634,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ。言わなくても、あなたが考えていることは分かるわ",
 			typewriter = {
 				speed = 0.05,
@@ -648,10 +648,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_red",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたの願いは鉄血が全力で叶える。どんな手を使ってでも、どんな結果になろうとも――",
 			typewriter = {
 				speed = 0.05,
@@ -659,13 +659,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -687,12 +687,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
-			say = "ゆったりとした音楽の中で、各陣営の仲間たちが参加しているパーティーがバンケットホールで開かれている。",
 			bgm = "story-musicanniversary-gorgeous",
+			say = "ゆったりとした音楽の中で、各陣営の仲間たちが参加しているパーティーがバンケットホールで開かれている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "いつの間にか、演奏を終えたストラスブールがこちらに近づいてきた",
@@ -764,10 +764,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ♥ようこそモンサンミッシェル聖堂施設へ、指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -778,10 +778,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "リシュリューさまから指揮官が私を褒めてくれたって聞いたわ",
 			typewriter = {
 				speed = 0.05,
@@ -802,13 +802,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -830,20 +830,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_2",
 			hidePaintObj = true,
-			say = "今日もいい一日が終わった。",
 			bgm = "story-richang-sooth",
+			say = "今日もいい一日が終わった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_2",
 			hidePaintObj = true,
 			say = "明日もいい一日………なのか？",

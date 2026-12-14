@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 10.1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "五河琴里特殊点燃",
 	stack = 1,
@@ -15,11 +15,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0.1,
 				attr = "cannonPower",
-				number = 0,
 				time = 1,
 				dotType = 1,
-				k = 0.1
+				number = 0
 			}
 		},
 		{

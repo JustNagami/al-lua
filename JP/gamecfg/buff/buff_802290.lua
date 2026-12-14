@@ -17,9 +17,9 @@ return {
 				"onAntiAirWeaponFireNear"
 			},
 			arg_list = {
-				time = 12,
+				skill_id = 802290,
 				initialCD = true,
-				skill_id = 802290
+				time = 12
 			}
 		}
 	},
@@ -33,14 +33,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 802290,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802290,
+	color = "red",
 	icon = 802290,
 	last_effect = ""
 }

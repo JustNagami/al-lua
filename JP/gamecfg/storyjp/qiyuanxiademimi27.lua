@@ -10,27 +10,27 @@ return {
 			portrait = 402071,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "「魔法聖典」",
-			say = "……約束ですよ、指揮官",
 			bgm = "story-mirrorheart-mystic",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……約束ですよ、指揮官",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -51,27 +51,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "…………",
@@ -93,10 +93,10 @@ return {
 			portrait = 403041,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "ドイッチュラント",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ドイッチュラント",
+			hidePaintObj = true,
 			say = "……淵層の各階層の魔法塔が……破壊された……",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "……アズィル城が、再び陥落してしまう……",
 			typewriter = {
 				speed = 0.05,
@@ -131,30 +131,30 @@ return {
 			}
 		},
 		{
-			actor = 807020,
-			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "状況の分析はほどほどにしましょう。指揮官はまだ休まれていますから、あとで……",
 			bgm = "battle-tulipa",
+			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "状況の分析はほどほどにしましょう。指揮官はまだ休まれていますから、あとで……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -165,10 +165,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……え？し、指揮官、目を覚ましたのですね！",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "気を失ってから丸一日経ったわ！",
 			typewriter = {
 				speed = 0.05,
@@ -271,10 +271,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "淵層から出られたとしても、アズィル城に戻れませんね",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "彼女の言葉から推測するに、恐らくクレマンソー校長は厄災の子と繋がっているんでしょう……",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん。マッセナも感じるの……今のアズィル城は危険に包まれてる……",
 			typewriter = {
 				speed = 0.05,
@@ -397,13 +397,13 @@ return {
 			}
 		},
 		{
-			actor = 804010,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "転送魔法はどうかな？",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_584",
-			actorName = "魔法聖典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法聖典",
 			hidePaintObj = true,
 			say = "【人物の補足情報】雷と電。エルフの双子の神。次元を超越した空間転送トンネルを開くことができる。",
 			typewriter = {
@@ -442,10 +442,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの召喚術ですね……",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1101010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同じことを考えてるかもしれませんね……",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もしかして……！",
 			typewriter = {
 				speed = 0.05,
@@ -484,10 +484,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1199010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、私は一族を代表して、あなたたちのご尽力に心から感謝を申し上げます",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1199010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私達が双子神を召喚する魔法陣を展開しますので、反撃の狼煙を上げましょう！",
 			typewriter = {
 				speed = 0.05,
@@ -509,29 +509,29 @@ return {
 			}
 		},
 		{
-			actor = 206072,
-			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 206072,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「空を駆ける雷電を見よ。あれこそが神々の中で最も輝く双子の神である」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -578,30 +578,30 @@ return {
 			}
 		},
 		{
-			actor = 301113,
 			side = 2,
 			bgName = "bg_qiyuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "なるほどね……汝らが雷たちを呼んでいるのか",
 			bgm = "theme-ganjisawai",
+			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "なるほどね……汝らが雷たちを呼んでいるのか",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -644,10 +644,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiyuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雷たちが双子の神として、あなたたちにしてあげられる最後の手助けだよ",
 			typewriter = {
 				speed = 0.05,
@@ -658,10 +658,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiyuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "定命の存在たちよ、思う存分この戦に身を投じるといいわ！",
 			typewriter = {
 				speed = 0.05,
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_1",
 			hidePaintObj = true,
 			say = "雨が止み、雷電が落ち着くと、アズィル城へと繋がる虹の橋が出現した――",

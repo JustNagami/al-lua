@@ -9,8 +9,8 @@ function var_0_0.register(arg_1_0)
 			content = i18n("jp6th_spring_tip1", var_2_1),
 			contextSprites = {
 				{
-					name = "wenquanshoupai",
-					path = "props/wenquanshoupai"
+					path = "props/wenquanshoupai",
+					name = "wenquanshoupai"
 				}
 			},
 			onYes = function()

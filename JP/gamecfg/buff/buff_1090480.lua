@@ -103,12 +103,12 @@ return {
 	desc_get = "提高对驱逐舰和轻巡洋舰的伤害15.0%(满级35.0%)",
 	name = "",
 	init_effect = "",
+	id = 1090480,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "提高对驱逐舰和轻巡洋舰的伤害$1",
 	stack = 1,
-	id = 1090480,
+	color = "red",
 	icon = 10650,
 	last_effect = ""
 }

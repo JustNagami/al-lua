@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-shenguang-holy",
 			sequence = {
 				{
@@ -35,19 +35,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "ブランデンブルク市。神聖総連帝国の首都であり、その心臓部でもある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "かつてこの議事堂は常に人で溢れ、数々の政令がここから発せられ、帝国の隅々にまで届いていた。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "しかし今日、広大な議事堂の席はわずか三分の一しか埋まっておらず、最上段の玉座さえも空席だった。",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "沈黙で刃が降り注ぐのではないかというような、殺伐とした雰囲気に包まれている。",
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "しばらくして、玉座に最も近い七つの席の一つから声が上がった。",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "孤独な声が広間に響き渡った。",
@@ -140,11 +140,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_507",
 			factiontag = "神聖総連帝国大司教",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "「聖印盟約書」の規定により、帝国が存亡の危機に瀕した場合、選帝侯の継承制度は艦船の優先順位に従います",
@@ -154,11 +154,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_507",
 			factiontag = "神聖総連帝国大司教",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "よって、現レーゲンスブルク大司教が、次期マインツ大司教の後任として選帝侯の権限を行使することを提案いたします",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "広間は沈黙に包まれたが、やがて少しずつ議論が湧き起こり、賛成と反対の声で入り混じっていた。",
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "この件は特に波乱もなく可決され、やがてある一人が下から歩み寄ると、「ケルン」の隣の空いた椅子に座った。",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "沈黙していた場が騒然となった。",
@@ -246,9 +246,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_507",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_507",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -280,9 +280,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_507",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_507",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -306,9 +306,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_507",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_507",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "澄んだ声が響き渡った。七つの椅子から発せられたものではないが、それでも喧騒とする広間を制した。",
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "反論する者は誰一人いなかった。",
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "「ケーニヒスベルク」は背を向け、扉の方へと向かった。",
@@ -586,11 +586,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_507",
 			factiontag = "神聖総連帝国大司教",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "皆さんは「聖印盟約書」に記された古の儀式を覚えていますか？",
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "議論は再び激しさを増した。「ケーニヒスベルク」が再び席に着くと、「ケルン」に向けて全てが計画通りといったような笑みを浮かべた。",
@@ -641,22 +641,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-darkplan",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "プリンツ・オイゲンの案内で、一行は無事にレーゲンスブルク郊外の城塞遺跡に到着した。",
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "廃墟を見つめていると、いつの間にか目の前の景色が変わり始めた。",
@@ -716,10 +716,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えっ！？みんな見て、雑草がどんどん減っていってるよ？",
 			typewriter = {
 				speed = 0.05,
@@ -740,8 +740,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "全員がすぐに異変に気づいた。",
@@ -754,10 +754,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここでずっと調査してたのに……指揮官が来たら手がかりが勝手に現れるなんて…ふふ",
 			typewriter = {
 				speed = 0.05,
@@ -778,8 +778,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_450",
 			hidePaintObj = true,
 			say = "古い石塊から次々と光が噴出し、遺跡の明るさは異常としか言えないほどになった。",
@@ -792,10 +792,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……まずいわ、全員ついて来て！",
 			typewriter = {
 				speed = 0.05,
@@ -806,10 +806,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_450",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――アルジェリー、ガリソニエール、二人は指揮官を護衛しながら飛行機へ向かって！",
 			typewriter = {
 				speed = 0.05,
@@ -817,27 +817,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "ハッチが閉まる瞬間、世界は真っ白な光に包まれた――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -845,9 +845,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			spacing = 30,
 			rectAlpha = 0,
 			bgm = "battle-shenguang-holy",
@@ -881,9 +881,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			spacing = 30,
 			rectAlpha = 0,
 			rectMargin = {
@@ -912,14 +912,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

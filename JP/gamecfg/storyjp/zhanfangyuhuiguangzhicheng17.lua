@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_zhedie_7",
+			bgm = "theme-aostelab",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "記憶を頼りに、海洋魚類研究所を歩いていく。",
-			bgm = "theme-aostelab",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "同じ場所のはずなのに、周りの景色は「リアリティレンズ」の時とも、クロンシュタットたちの記録ともかけ離れている。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "レジャー施設や観光客をもてなす店舗は存在せず、代わりに無数の防壁と防御兵器が設置されている。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "平和の偽装が切り捨てられ、島全体が文字通り「軍事要地」となったのだ。",
@@ -66,28 +66,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_zhedie_7",
+			bgm = "airRaidAlarm",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "――――",
-			bgm = "airRaidAlarm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,10 +98,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "警報音か……誰かが迂闊にセキュリティでも起動させたのか？",
 			painting = {
 				alpha = 0.3,
@@ -116,10 +116,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "アルザスのセンサーに反応なし…こちらの感度に故障はない…！",
 			painting = {
 				alpha = 0.3,
@@ -131,8 +131,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -144,10 +144,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "モガドールたちじゃないと思うよぉ。さっきモガドールが全部解除したからぁ…",
 			painting = {
 				alpha = 0.3,
@@ -162,10 +162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "わぁ…いつやったの？全然気付かなかった！",
 			painting = {
 				alpha = 0.3,
@@ -180,10 +180,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "審判廷……こわい………",
 			painting = {
 				alpha = 0.3,
@@ -195,8 +195,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -220,10 +220,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "じゃあ…どういうこと？アルザス、状況理解不能……",
 			painting = {
 				alpha = 0.3,
@@ -338,10 +338,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そしてあんたの言う通り、たとえ近くで観察しても情報をはっきりと認識できないの",
 			painting = {
 				alpha = 0.3,
@@ -517,29 +517,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "「こちら『戦線』AO海域艦隊。サモス島に最後通牒を行う」",
 			bgm = "battle-hightech",
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "「こちら『戦線』AO海域艦隊。サモス島に最後通牒を行う」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -595,8 +595,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -619,8 +619,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -631,8 +631,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -643,28 +643,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "（「戦線」からの連絡…武力で島を占拠する気か？）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -735,10 +735,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "知らない！思い出せない！でも悪いことのはず！しかも嫌で嫌でしょうがないやつ！",
 			painting = {
 				alpha = 0.3,
@@ -750,8 +750,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -782,10 +782,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ここで一体何があったんだろうねぇ…",
 			painting = {
 				alpha = 0.3,
@@ -800,10 +800,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "それにしてもぉ、たったの3時間で関係者を引き渡すだけでなく、武装解除と実験室の稼動中止までこなせるのかな…",
 			painting = {
 				alpha = 0.3,
@@ -818,10 +818,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そんな急に言われてもできないよねぇ……",
 			painting = {
 				alpha = 0.3,
@@ -836,10 +836,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "結局武力で侵攻するつもりだったんじゃない？",
 			painting = {
 				alpha = 0.3,
@@ -851,13 +851,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
-			say = "――",
 			soundeffect = "event:/ui/noice",
+			say = "――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -867,10 +867,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ちょっと指揮官、監視カメラで見たわよ！なんでサモス島にいるの！？",
 			painting = {
 				alpha = 0.3,
@@ -885,10 +885,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "これは……？！",
 			painting = {
 				alpha = 0.3,
@@ -912,28 +912,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "――アンジュ博士？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -944,10 +944,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "オースタも離れたっていうのに、なんであんたがまだここにいるのよ？",
 			painting = {
 				alpha = 0.3,
@@ -974,10 +974,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "なんでそんな当たり前のことを聞くのか知らないけど、知ってるに決まってるでしょ！最近はどこもそれで持ち切りだから！",
 			painting = {
 				alpha = 0.3,
@@ -992,10 +992,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "もしかしてあんたはあれを信じてるの？アンチエックスが暴走して、通りかかった民間の船を襲ったって…",
 			painting = {
 				alpha = 0.3,
@@ -1034,10 +1034,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "はあ……報復も何も、単なる言いがかりに過ぎないわね",
 			painting = {
 				alpha = 0.3,
@@ -1052,10 +1052,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "全部「戦線」の自作自演で、本当はサモス島に戦力を派遣させて、目当てのものを奪うつもりよ",
 			painting = {
 				alpha = 0.3,
@@ -1070,10 +1070,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "完成間近の時間跳躍装置――「ラプラスの悪魔」をね",
 			painting = {
 				alpha = 0.3,
@@ -1097,12 +1097,12 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hideRecordIco = true,
+			side = 2,
 			dir = 1,
 			bgm = "battle-executor-type1",
+			oldPhoto = true,
+			hideRecordIco = true,
 			actor = 900307,
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
@@ -1116,17 +1116,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1134,8 +1134,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1153,8 +1153,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1172,22 +1172,22 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			nameColor = "#FEF15E",
 			oldPhoto = true,
-			say = "わしらは承知の上で提案したのだ。「審判者」、いやオースタ博士",
 			hideRecordIco = true,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
+			say = "わしらは承知の上で提案したのだ。「審判者」、いやオースタ博士",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1205,8 +1205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1224,8 +1224,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1243,8 +1243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1262,8 +1262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1281,8 +1281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1300,8 +1300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1319,8 +1319,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1338,8 +1338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1357,8 +1357,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1376,8 +1376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1395,8 +1395,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1414,8 +1414,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1433,8 +1433,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1452,8 +1452,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1471,8 +1471,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1490,29 +1490,29 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "（ベラルーシアたちと北極海の遺跡を探索した時に見た光景は…この時の話だったのか）",
+			side = 2,
 			bgm = "story-commander-up",
+			actor = 0,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "（ベラルーシアたちと北極海の遺跡を探索した時に見た光景は…この時の話だったのか）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1535,10 +1535,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "当たり前よ。「戦線」がここまですんなり来れてるのは「連邦」の黙認以外ほかになにかあるとでも？",
 			painting = {
 				alpha = 0.3,
@@ -1553,10 +1553,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "「戦線」が先にサモスに手を出して事態を拡大できれば、「連邦」は開戦の責任を負わなくて済む",
 			painting = {
 				alpha = 0.3,
@@ -1583,10 +1583,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ええ。開戦して、時間から「抹消」したいみたいね",
 			painting = {
 				alpha = 0.3,
@@ -1601,10 +1601,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "時間をも手中に収めればできないことはないって、誰かさんは思っているからね",
 			painting = {
 				alpha = 0.3,
@@ -1633,10 +1633,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "大丈夫よ。オースタと私で計画は立ててあるから",
 			painting = {
 				alpha = 0.3,
@@ -1651,10 +1651,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "エンタープライズたちの「炬火（きょか）」が「ラプラスの悪魔」を横から奪って、全員の頭を冷やさせてやろうってね",
 			painting = {
 				alpha = 0.3,
@@ -1681,10 +1681,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "とにかくサモスはもうすぐ嵐の中心になるから早くそこから逃げて！",
 			painting = {
 				alpha = 0.3,
@@ -1696,21 +1696,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
-			say = "……………",
 			soundeffect = "event:/ui/noice",
+			say = "……………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "通信が切られた。",
@@ -1759,10 +1759,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "しきかぁーん、ねえねえ～、さっき通信してきたのは知り合いなのぉ？",
 			painting = {
 				alpha = 0.3,
@@ -1789,10 +1789,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "その人はなんで審判廷の通信チャンネルを知ってたの？",
 			painting = {
 				alpha = 0.3,
@@ -1807,10 +1807,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "「エリザベス」がバックアップしてくれてるとはいえ、みんなが今使っているのはリシュリュー様から提供された審判廷の専用回線よねぇ？",
 			painting = {
 				alpha = 0.3,
@@ -1825,10 +1825,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "この回線は記録の中にあるはずないのに、さっきの人はどうして知ってて、しかも普通にかけてきたの？",
 			painting = {
 				alpha = 0.3,
@@ -1855,10 +1855,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "そんなのどうでもいいって！",
 			painting = {
 				alpha = 0.3,
@@ -1873,10 +1873,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "謎の助手、アンジュの話を聞いたでしょ？早く安全な場所に避難して！",
 			painting = {
 				alpha = 0.3,
@@ -1888,8 +1888,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1913,10 +1913,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "ん？どうしてそう言えるの？",
 			painting = {
 				alpha = 0.3,
@@ -1928,8 +1928,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

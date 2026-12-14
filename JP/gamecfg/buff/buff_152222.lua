@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				time = 20,
-				initialCD = true,
 				skill_id = 152220,
+				initialCD = true,
+				time = 20,
 				target = "TargetSelf"
 			}
 		}
@@ -26,12 +26,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152222,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152222,
+	color = "red",
 	icon = 152220,
 	last_effect = ""
 }

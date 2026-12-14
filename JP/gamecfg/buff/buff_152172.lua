@@ -1,12 +1,12 @@
 return {
-	time = 3,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 152172,
+	time = 3,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152172,
+	color = "red",
 	icon = 152170,
 	last_effect = "",
 	blink = {
@@ -23,8 +23,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
 				number = 1,
+				attr = "damageRatioBullet",
 				index = {
 					1
 				}

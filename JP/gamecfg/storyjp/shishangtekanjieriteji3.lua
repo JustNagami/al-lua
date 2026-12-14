@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "（コンコンコン）",
 			bgm = "bar-soft",
+			say = "（コンコンコン）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "デュイスブルクがいる控室の扉を叩くと……",
 			typewriter = {
@@ -50,10 +50,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			withoutPainting = true,
+			actor = 402111,
+			nameColor = "#A9F548FF",
 			say = "指揮官？約束の時間はまだなのに…あら、もしかして私に会いたくなったの？ふふふ",
-			actor = 402111,
-			nameColor = "#A9F548FF",
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			withoutPainting = true,
+			actor = 402111,
+			nameColor = "#A9F548FF",
 			say = "…………",
-			actor = 402111,
-			nameColor = "#A9F548FF",
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,10 +80,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
-			say = "ま、待って……もしかして……？！",
+			withoutPainting = true,
 			actor = 402111,
 			nameColor = "#A9F548FF",
-			withoutPainting = true,
+			say = "ま、待って……もしかして……？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -94,10 +94,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――？？",
 			typewriter = {
 				speed = 0.05,
@@ -120,9 +120,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_136",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_136",
 			actor = 402111,
 			nameColor = "#A9F548FF",
 			say = "し、指揮官？！どうして……？！",
@@ -131,17 +131,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫か？何かあった？",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（まあ、ここはそっとしておこう……）",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――特訓に付き合うのはいいけど、具体的に何をするんだ…？",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ふむ、そういうことなら……",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			bgName = "star_level_bg_136",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（格好…？確かにデュイスブルクが着ている衣装は模擬店の衣装とは違うような……）",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（まさか……）",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――この衣装は模擬店のものじゃないよね…？もしかして服を間違えた…？",
 			typewriter = {
 				speed = 0.05,
@@ -561,11 +561,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――似合ってるというか、今のデュイスブルク、すごく可愛いよ？",
 			typewriter = {
 				speed = 0.05,
@@ -577,11 +577,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――別にそんなに緊張しなくてもいいんじゃない？",
 			typewriter = {
 				speed = 0.05,
@@ -593,11 +593,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――今のデュイスブルク、すごく可愛いよ？",
 			typewriter = {
 				speed = 0.05,
@@ -624,11 +624,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――本当だよ",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――どうしても心配なら、特訓をやめて元の衣装に着替えようか？",
 			typewriter = {
 				speed = 0.05,

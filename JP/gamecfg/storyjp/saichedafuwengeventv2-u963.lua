@@ -1,12 +1,12 @@
 return {
-	hideRecord = true,
 	mode = 2,
-	dialogbox = 3,
 	once = true,
-	id = "U96V2-U963",
-	skipTip = false,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	dialogbox = 3,
+	id = "U96V2-U963",
+	skipTip = false,
 	scripts = {
 		{
 			portrait = "event_icon_3",

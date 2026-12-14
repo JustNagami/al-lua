@@ -1,12 +1,12 @@
 return {
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 19782,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19782,
+	color = "red",
 	icon = 19780,
 	last_effect = "",
 	blink = {

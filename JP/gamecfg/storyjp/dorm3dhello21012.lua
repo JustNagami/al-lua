@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO21012",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO21012",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_nakhimov_hello12/drom3d_nakhimov_hello12",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "もう仕事したくない……今日はずっと指揮官に寄り掛かって、ゴロゴロしててもいい？……にゃ〜",
-			voice = "event:/dorm/drom3d_nakhimov_hello12/drom3d_nakhimov_hello12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

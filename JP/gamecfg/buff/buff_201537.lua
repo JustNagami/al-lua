@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025风帆三期EX 莱姆号 无敌监听",
 	init_effect = "",
+	name = "2025风帆三期EX 莱姆号 无敌监听",
+	time = 0,
 	stack = 1,
 	id = 201537,
 	picture = "",

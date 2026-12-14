@@ -173,14 +173,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 16262,
 	picture = "",
 	desc = "战斗机效率提高",
 	stack = 1,
-	id = 16262,
+	color = "red",
 	icon = 16260,
 	last_effect = ""
 }

@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			say = "这是空行，请仔细确认文档中备注内容 行数:861",
+			bgm = "battle-shenguang-freely",
 			side = 0,
 			bgName = "物件：基础地形",
 			hidePaintObj = true,
-			bgm = "battle-shenguang-freely"
+			say = "这是空行，请仔细确认文档中备注内容 行数:861"
 		}
 	}
 }

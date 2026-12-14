@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2024tolove联动 EX BOSS随时间流逝受到伤害增加",
 	init_effect = "",
+	name = "2024tolove联动 EX BOSS随时间流逝受到伤害增加",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 99,
 	id = 201166,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddAttr",
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatio"
 			}
 		}
 	}

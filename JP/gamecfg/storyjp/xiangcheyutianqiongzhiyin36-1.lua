@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 9707010,
 			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#FFC960",
 			dir = 1,
-			say = "お久しぶりです。「メンフィス」",
 			bgm = "story-dailyfuture-soft",
+			actor = 9707010,
+			nameColor = "#FFC960",
+			say = "お久しぶりです。「メンフィス」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -218,28 +218,28 @@ return {
 			}
 		},
 		{
-			actor = 9702080,
-			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#C3ABFF",
+			side = 2,
 			dir = 1,
+			actor = 9702080,
+			nameColor = "#C3ABFF",
 			say = "ふぅ……「ボイシ」、頑張って……絶対に「ヘレナ」を助け出そう……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,8 +325,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9702090,
 			dir = 1,
+			actor = 9702090,
 			nameColor = "#FFC960",
 			say = "ああ！海上の騎士、出撃だ！",
 			typewriter = {

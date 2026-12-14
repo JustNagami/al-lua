@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 900562,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900562,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "どうすればいいかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -42,11 +42,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 900562,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "ええ。中で待ってるわ～",
 			typewriter = {
@@ -57,11 +57,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 900562,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指揮官がそう言ってくれると安心するわ。必ず来てちょうだいね～♥",
 			typewriter = {
@@ -70,13 +70,13 @@ return {
 			}
 		},
 		{
-			actor = 900562,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900562,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "管理会社なんて、多分もう十年以上前に廃れてしまってるはず……",
 			typewriter = {
 				speed = 0.05,
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			actor = 900562,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900562,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "他の手を考えることにするわ",
 			typewriter = {
 				speed = 0.05,

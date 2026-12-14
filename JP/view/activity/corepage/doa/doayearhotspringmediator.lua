@@ -13,8 +13,8 @@ function var_0_0.register(arg_1_0)
 			content = i18n("hotspring_expand", var_2_1),
 			contextSprites = {
 				{
-					name = "wenquanshoupai",
-					path = "props/wenquanshoupai"
+					path = "props/wenquanshoupai",
+					name = "wenquanshoupai"
 				}
 			},
 			onYes = function()

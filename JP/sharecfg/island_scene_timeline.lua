@@ -28,8 +28,8 @@ pg.base.island_scene_timeline = {}
 
 ;(function()
 	pg.base.island_scene_timeline[3] = {
-		id = 3,
 		name = "Island/Timeline_scene/prologue_sc02_1",
+		id = 3,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -76,8 +76,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[4] = {
-		id = 4,
 		name = "Island/Timeline_scene/prologue_sc02_2",
+		id = 4,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -124,8 +124,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[5] = {
-		id = 5,
 		name = "Island/Timeline_scene/prologue_sc03",
+		id = 5,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -187,8 +187,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[6] = {
-		id = 6,
 		name = "Island/Timeline_scene/prologue_sc04",
+		id = 6,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -270,15 +270,15 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[15] = {
-		id = 15,
 		name = "Island/Timeline_scene/prologue_sc05",
+		id = 15,
 		sequence = "[sequence]",
 		obj = {},
 		tracks = {}
 	}
 	pg.base.island_scene_timeline[7] = {
-		id = 7,
 		name = "Island/Timeline_scene/prologue_sc06_1",
+		id = 7,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -340,8 +340,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[9] = {
-		id = 9,
 		name = "Island/Timeline_scene/prologue_sc06_3",
+		id = 9,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -442,8 +442,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[10] = {
-		id = 10,
 		name = "Island/Timeline_scene/prologue_sc07_1",
+		id = 10,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -550,8 +550,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[13] = {
-		id = 13,
 		name = "Island/Timeline_scene/sceneview_jhs_autumn",
+		id = 13,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -593,8 +593,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[11] = {
-		id = 11,
 		name = "Island/Timeline_scene/sceneview_commercial",
+		id = 11,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -641,8 +641,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[12] = {
-		id = 12,
 		name = "Island/Timeline_scene/sceneview_factory_01",
+		id = 12,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -684,8 +684,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[16] = {
-		id = 16,
 		name = "Island/Timeline_scene/func_signin",
+		id = 16,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -772,8 +772,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[14] = {
-		id = 14,
 		name = "Island/Timeline_scene/sceneview_ranch",
+		id = 14,
 		sequence = "Sequence",
 		obj = {
 			{
@@ -820,8 +820,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[2] = {
-		id = 2,
 		name = "Island/Timeline_scene/prologue_sc07_2",
+		id = 2,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -868,8 +868,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[1] = {
-		id = 1,
 		name = "Island/Timeline_scene/prologue_sc01",
+		id = 1,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -946,8 +946,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[19] = {
-		id = 19,
 		name = "Island/Timeline_scene/sceneview_orchard",
+		id = 19,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -973,8 +973,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[17] = {
-		id = 17,
 		name = "Island/Timeline_scene/prologue_sc09_1",
+		id = 17,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -1031,8 +1031,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[8] = {
-		id = 8,
 		name = "Island/Timeline_scene/prologue_sc06_2",
+		id = 8,
 		sequence = "[sequence]",
 		obj = {
 			{
@@ -1099,8 +1099,8 @@ pg.base.island_scene_timeline = {}
 		}
 	}
 	pg.base.island_scene_timeline[18] = {
-		id = 18,
 		name = "Island/Timeline_scene/prologue_sc08_1",
+		id = 18,
 		sequence = "[sequence]",
 		obj = {
 			{

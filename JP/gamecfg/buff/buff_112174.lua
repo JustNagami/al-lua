@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "优米雅近距离语音管理",
 	stack = 1,

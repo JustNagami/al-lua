@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actorName = "？？",
 			side = 2,
 			bgName = "star_level_bg_197",
-			nameColor = "#A9F548FF",
+			actorName = "？？",
 			dir = 1,
-			say = "支配人、早く温かい酒と、たっぷりの肉を持ってきてくれぇ！",
 			bgm = "story-kezhan-china",
+			nameColor = "#A9F548FF",
+			say = "支配人、早く温かい酒と、たっぷりの肉を持ってきてくれぇ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "わざとらしく上擦った声が頭の上から聞こえてきて見やってみると、なんと屋根の上にオゾルノイが立っていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -49,9 +49,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_197",
 			actor = 701131,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "支配人、随分と時間かかったじゃないの！",
 			typewriter = {
@@ -59,17 +59,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -85,11 +85,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "両腕を胸の前で抱きかかえるオゾルノイが、棟木の近くで顔をしかめている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,8 +99,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "本当にガラの悪い客だったら、こんなに時間がかかってたら暴れ出してるわよ！",
 			typewriter = {
@@ -130,11 +130,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "宿の護衛であるオゾルノイは今、無銭飲食をした悪役として、想定外の状況が起きた時の対応を実演訓練してくれている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,11 +144,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "彼女いわく、こういう再現をしておくと実践的だという。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -158,11 +158,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 701131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――いくらガラの悪い客でも、わざわざ屋根の上まで登ったりしないし、ましてやここから注文なんかしないんじゃ……？",
 			typewriter = {
 				speed = 0.05,
@@ -199,11 +199,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "こちらの返事も待たずに、オゾルノイは前へ一歩踏み出したが、足がもつれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -213,11 +213,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "そしてこちらもオゾルノイに咄嗟に腕を捕まれ、バランスを崩し――そのまま彼女の下敷きになって倒れ込んだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,8 +227,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "あ！い……今のはどういう表情なの！",
 			typewriter = {
@@ -245,11 +245,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "一瞬顔を赤らめるも、オゾルノイはすぐに調子を取り戻した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -297,11 +297,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 701131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――これだと厄介な客じゃなくて、人さらいの山賊じゃないか？",
 			typewriter = {
 				speed = 0.05,
@@ -351,11 +351,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "そう言うと、オゾルノイはこっちの手を引いて力を入れさせた――今度は二人がぐるぐると2周ほど転がった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -378,11 +378,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "大の字で倒れ込んだオゾルノイは少し息が上がっていて、頬も微かに赤くなっていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -405,11 +405,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "そう話しながら、オゾルノイはこちらの腰に回し、グッと力を入れた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,11 +419,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "彼女の瞳に、こちらの姿がはっきりと映し出されている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -446,11 +446,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "オゾルノイが小声で何やらつぶやき、急に目を逸らした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -512,11 +512,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "体をよじろうとしたオゾルノイだが、全然抜け出せないことに気付いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -526,8 +526,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "ま、待って……これはダメ……ダメだってばー……！",
 			typewriter = {
@@ -544,8 +544,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			dir = 1,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "教えたのと違う——！",
 			typewriter = {
@@ -562,11 +562,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 701131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 701131,
 			nameColor = "#A9F548FF",
 			say = "オゾルノイのマンツーマン護身術訓練は、まだまだ続く……？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -8,9 +8,9 @@ return {
 	desc = "",
 	effect_list = {
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
 			target_choise = {
 				"TargetAllHarm",
 				"TargetShipTag"

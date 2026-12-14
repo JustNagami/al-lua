@@ -1,13 +1,13 @@
 return {
-	time = 0.5,
-	name = "",
 	init_effect = "",
-	last_effect = "bulunnusi_jianqi",
+	name = "",
+	time = 0.5,
+	last_effect_cld_scale = true,
 	picture = "",
 	desc = "",
 	stack = 6,
 	id = 150016,
-	last_effect_cld_scale = true,
+	last_effect = "bulunnusi_jianqi",
 	effect_list = {
 		{
 			type = "BattleBuffAura",

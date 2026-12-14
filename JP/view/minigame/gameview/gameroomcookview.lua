@@ -7,11 +7,11 @@ local var_0_5 = "cookgameui_atlas"
 local var_0_6 = 0.1
 local var_0_7 = 8
 local var_0_8 = {
+	speed_num = 3,
+	char_path = "ui/minigameui/",
+	extend_time = 10,
 	time_up = 0.5,
 	cake_num = 5,
-	extend_time = 10,
-	char_path = "ui/minigameui/",
-	speed_num = 3,
 	path = "ui/minigameui/" .. var_0_5
 }
 

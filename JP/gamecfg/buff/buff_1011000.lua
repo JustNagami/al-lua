@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 10,
+				target = "TargetSelf",
 				skill_id = 1011000
 			}
 		},
@@ -30,8 +30,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1011003,
-				target = "TargetSelf",
 				time = 10,
+				target = "TargetSelf",
 				quota = 1
 			}
 		},
@@ -42,8 +42,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1011005,
-				target = "TargetSelf",
-				time = 20
+				time = 20,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -82,12 +82,12 @@ return {
 	desc_get = "每20秒，有40.0%(满级70.0%)概率发射发射强力弹幕(威力随技能等级提升)",
 	name = "英勇炮击",
 	init_effect = "",
+	id = 1011000,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "每20秒，有40.0%(满级70.0%)概率发射发射强力弹幕(威力随技能等级提升)",
 	stack = 1,
-	id = 1011000,
+	color = "red",
 	icon = 11000,
 	last_effect = ""
 }

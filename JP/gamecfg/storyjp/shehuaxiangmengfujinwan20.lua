@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>カモメの行方</size>",
@@ -32,9 +32,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -45,10 +45,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "羽根、鳥のフン、チョコの包み紙、ガラス玉、食べかけのポテトならあるが……",
 			typewriter = {
 				speed = 0.05,
@@ -59,10 +59,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "肝心の「ゴールデントレジャー」は影も形もないぞ……！本当に鳥の巣にあるのか……？",
 			typewriter = {
 				speed = 0.05,
@@ -73,10 +73,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぐぬぬ……ギャラントの提案なんて聞くんじゃなかった！羽根だらけで、宝石の欠片も見当たらぬ！",
 			typewriter = {
 				speed = 0.05,
@@ -100,10 +100,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あんな高いところから急に消えたわけだし……鳥に取られたに決まってる！",
 			typewriter = {
 				speed = 0.05,
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "三人に近づき、彼女たちの髪に付いた羽根を払ってやった。",
@@ -177,10 +177,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっちで何かあったのかな？早く行ってみよう！",
 			typewriter = {
 				speed = 0.05,
@@ -188,27 +188,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_660",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
+			bgName = "star_level_bg_660",
 			say = "カモメたちの群れを追って、屋外プールへとやってきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -219,10 +219,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = false,
 			say = "うぅ……フライドポテトはもう全部あげちゃって……もうないよぉ……",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = false,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
 			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = false,
 			say = "Z14が大量のカモメに囲まれて、今にも泣き出しそうに震え上がっていた。",
 			typewriter = {
 				speed = 0.05,
@@ -249,9 +249,9 @@ return {
 			bgName = "star_level_bg_660",
 			portrait = 201390,
 			dir = 1,
-			actorName = "ギャラント",
-			actor = 401141,
 			nameColor = "#A9F548FF",
+			actor = 401141,
+			actorName = "ギャラント",
 			hidePaintObj = false,
 			say = "Z14がピンチ！みんな、早く助けに行こう！",
 			typewriter = {
@@ -265,10 +265,10 @@ return {
 			bgName = "star_level_bg_660",
 			portrait = 201390,
 			dir = 1,
-			actorName = "ギャラント",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/ui/koushao",
 			actor = 401141,
-			nameColor = "#A9F548FF",
+			actorName = "ギャラント",
 			hidePaintObj = false,
 			say = "（ピッピー）警告警告ー！",
 			typewriter = {
@@ -282,9 +282,9 @@ return {
 			bgName = "star_level_bg_660",
 			portrait = 201390,
 			dir = 1,
-			actorName = "ギャラント",
-			actor = 401141,
 			nameColor = "#A9F548FF",
+			actor = 401141,
+			actorName = "ギャラント",
 			hidePaintObj = false,
 			say = "秩序を乱すのは禁止だよー！",
 			typewriter = {
@@ -296,10 +296,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = false,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
 			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = false,
 			say = "警笛を吹きながらギャラントは両手をぶんぶん振り回すと、その勢いに驚いたカモメたちは一斉に飛び去っていった。",
 			typewriter = {
 				speed = 0.05,
@@ -310,9 +310,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			actor = 401141,
 			dir = 1,
 			hideOther = true,
+			actor = 401141,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あ、ありがとう……助かったぁ……",
@@ -321,17 +321,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -355,10 +355,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも……宝石がここにないなら、一体どこにあるんだろうね……",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やっぱり鳥の巣の捜査を続けるしかないよ！",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ、あの……宝石を探してるの？",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さっきカモメたちがフライドポテトを奪い合ってた時……何羽か近寄ってこないカモメがいて……",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その子たちは大きな……宝石？……の周りに集まってた……",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大きな宝石……きっとゴールデントレジャーに違いない！",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その子たちがどこに行ったか分かる？",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401141,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと……海辺ホテルのほうへ飛んでいったよ",
 			typewriter = {
 				speed = 0.05,

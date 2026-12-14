@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "鱼雷连射失败计数buff",
 	init_effect = "",
+	name = "鱼雷连射失败计数buff",
+	time = 0,
 	stack = 3,
 	id = 151979,
 	picture = "",

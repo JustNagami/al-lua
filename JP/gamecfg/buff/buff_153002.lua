@@ -158,9 +158,9 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "承受先锋领舰伤害",
 	stack = 1,

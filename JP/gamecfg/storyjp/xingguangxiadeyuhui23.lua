@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "theme-akagi-meta",
@@ -28,27 +28,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_5",
 			say = "追跡法陣の中はまるで別世界のような風景を呈していた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,27 +56,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_niuyue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_niuyue",
 			say = "港の中で、貨物船が行き来している。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -114,11 +114,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いいえ。陣法を通じて見える景色に過ぎないわ",
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どう、何か感じるものは？",
@@ -157,11 +157,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "導引標識",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "何も感じないけど……",
@@ -186,10 +186,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "天から金色の光が降り注ぎ、赤城を中心に四方へと広がっていく。",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "あっという間に、NYシティの港は泡のように消え去った。",
 			typewriter = {
 				speed = 0.05,
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "捜索が終わったから、このエリアを排除しただけ",
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "導引標識",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……",
@@ -301,27 +301,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_xiangting_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_xiangting_3",
 			say = "混沌とした海。海域の中の至る所で異常気象が起きている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -359,11 +359,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_xiangting_3",
 			factiontag = "導引標識",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……全然",
@@ -373,12 +373,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "次よ",
 			typewriter = {
 				speed = 0.05,
@@ -396,9 +396,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_luoxuan_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "夕暮れの島。点々とした灯りが輝いている。",
 			typewriter = {
@@ -406,17 +406,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -449,11 +449,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_luoxuan_2",
 			factiontag = "導引標識",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今後軍事行動があっても……",
@@ -543,11 +543,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふん……探すペースを上げるに決まっているじゃない",
@@ -572,27 +572,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tieyiqingfeng_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tieyiqingfeng_2",
 			say = "大洋の真上。点在する島々を一望できる高さ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -615,8 +615,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -640,11 +640,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "導引標識",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……顔色が悪いわよ！赤城、大丈夫！？",
@@ -669,8 +669,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -739,11 +739,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どこ！？早く教えなさい！",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "次⋯！",
@@ -807,9 +807,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_map_northsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "氷の絶海。霜を巻き込みながら嵐が吹き荒れている。",
 			typewriter = {
@@ -817,17 +817,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -875,11 +875,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_map_northsea",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "範囲を絞るわ！次⋯！！",
@@ -899,28 +899,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_cccpv2_2",
+			bgm = "deepblue-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "深き青の世界。氷塊にも見える巨大な立方体が海底に静かに佇んでいる。",
-			bgm = "deepblue-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -938,11 +938,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "導引標識",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……ここは？",
@@ -967,11 +967,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まさか、海中に鏡面海域が……？",
@@ -1006,11 +1006,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…どうやらここで間違いないようね⋯⋯次っ⋯！",
@@ -1030,11 +1030,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
-			bgName = "bg_cccpv2_10",
 			factiontag = "導引標識",
 			dir = 1,
+			bgName = "bg_cccpv2_10",
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "周りの景色が……変わってない？",
@@ -1043,17 +1043,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1091,11 +1091,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_10",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふっ……下に何があるか見てやろうじゃない⋯！！",
@@ -1135,11 +1135,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_10",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "開きなさい！！",
@@ -1194,28 +1194,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_4",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星が輝く戦場。炎が激しく燃え上がっている。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1248,11 +1248,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_yuhui_4",
 			factiontag = "追跡遊標",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官様⋯⋯！！",
@@ -1262,28 +1262,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "教室。明るくて温かい日差しが机と椅子に降り注いでいる。",
-			bgm = "theme-themagiciani",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

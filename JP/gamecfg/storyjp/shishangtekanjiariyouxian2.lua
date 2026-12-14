@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
-			say = "エンタープライズからの連絡を受け、どうにも心配になり、様子を見に行くことにした。",
 			bgm = "bar-soft",
+			say = "エンタープライズからの連絡を受け、どうにも心配になり、様子を見に行くことにした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			bgName = "star_level_bg_502",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "雨の中、森の奥にある露天風呂に着くと、湯船の中の彼女はすぐにこっちの来訪に気づいた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_502",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 137061,
 			actorName = "{playername}",
 			say = "――さっき送ってきたメッセージには「温泉って長く浸かるものじゃないな」とあったが…",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -79,10 +79,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_502",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 137061,
 			actorName = "{playername}",
 			say = "――それから何の返信もなかったから、少し気になって",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,11 +92,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "エンタープライズの頬には、のぼせた火照りがほんのり残っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,11 +106,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "視線に気づいたのか、彼女は湯船の縁にもたれたまま、ふっと目を細めて肩をすくめた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -148,8 +148,8 @@ return {
 			bgName = "star_level_bg_502",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "濡れた長い髪をかき上げたエンタープライズの指先で、絡まった髪が銀色に輝いた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -161,8 +161,8 @@ return {
 			bgName = "star_level_bg_502",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "うっすらと霞んだ瞳は、まるで朝靄の中で眠っている湖のようだった。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -198,11 +198,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "そう言われ、横に置いてあったシャワーヘッドを手に取った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -225,11 +225,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "言い終わる前に、シャワーヘッドから噴き出した水が容赦なく降り注いだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,10 +240,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_502",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 137061,
 			actorName = "{playername}",
 			say = "――……あれ…エンタープライズ、さっき何を言おうと…？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,11 +279,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "こちらがシャワーを止めると、エンタープライズは湯船の縁にかけてあったタオルを手に取り、顔についた水を拭ってくれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -293,11 +293,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "一心不乱なその手つきは丁寧で優しかった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -307,11 +307,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "そしてこちらのびしょ濡れの服を目にすると、彼女はわずかに眉を寄せて、小さくため息をつく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -360,11 +360,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "そう言った彼女が、ふと何かに気づいたように窓の外へと目をやった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -374,11 +374,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "つられて振り返ると、雨がまだ止みきってない空に、うっすらと虹がかかっていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,11 +427,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			actor = 137061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 137061,
 			nameColor = "#A9F548FF",
 			say = "エンタープライズはそっとこちらの胸元に体を預けてきた――ほんのりとした熱を帯びたその体温が確かに伝わってきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

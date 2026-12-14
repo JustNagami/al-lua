@@ -61,8 +61,8 @@ pg.base.dorm3d_shop_template = {}
 
 ;(function()
 	pg.base.dorm3d_shop_template[1] = {
-		name = "スイートシークレット",
 		rarity = 4,
+		name = "スイートシークレット",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -83,8 +83,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[2] = {
-		name = "午後の夢郷",
 		rarity = 4,
+		name = "午後の夢郷",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -105,8 +105,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[3] = {
-		name = "タヌクッション",
 		rarity = 4,
+		name = "タヌクッション",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -128,8 +128,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[4] = {
-		name = "逢瀬の机",
 		rarity = 4,
+		name = "逢瀬の机",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -151,8 +151,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[5] = {
-		name = "聖夜のソリソファ",
 		rarity = 5,
+		name = "聖夜のソリソファ",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -171,8 +171,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[6] = {
-		name = "ぬくぬくこたつ",
 		rarity = 5,
+		name = "ぬくぬくこたつ",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -191,8 +191,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[7] = {
-		name = "ピュアティータイム",
 		rarity = 4,
+		name = "ピュアティータイム",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -214,8 +214,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[8] = {
-		name = "星々の遊船",
 		rarity = 4,
+		name = "星々の遊船",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -237,8 +237,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[9] = {
-		name = "清掃ツールボックス",
 		rarity = 4,
+		name = "清掃ツールボックス",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -259,8 +259,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[10] = {
-		name = "ロイヤルティーセット",
 		rarity = 4,
+		name = "ロイヤルティーセット",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -281,8 +281,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[11] = {
-		name = "素直ローファー",
 		rarity = 4,
+		name = "素直ローファー",
 		type = 2,
 		room_id = 30221,
 		unlock = "",
@@ -303,8 +303,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[12] = {
-		name = "なないろ気持ち",
 		rarity = 4,
+		name = "なないろ気持ち",
 		type = 2,
 		room_id = 19903,
 		unlock = "",
@@ -325,8 +325,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[13] = {
-		name = "満点のロマンチック",
 		rarity = 3,
+		name = "満点のロマンチック",
 		type = 2,
 		room_id = 0,
 		unlock = "",
@@ -349,8 +349,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[14] = {
-		name = "ケーキギフトボックス",
 		rarity = 3,
+		name = "ケーキギフトボックス",
 		type = 2,
 		room_id = 0,
 		unlock = "",
@@ -370,8 +370,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[15] = {
-		name = "シリアス・砂浜開放",
 		rarity = 4,
+		name = "シリアス・砂浜開放",
 		type = 3,
 		room_id = 20220,
 		unlock = "",
@@ -391,8 +391,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[16] = {
-		name = "能代・砂浜開放",
 		rarity = 4,
+		name = "能代・砂浜開放",
 		type = 3,
 		room_id = 30221,
 		unlock = "",
@@ -411,8 +411,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[17] = {
-		name = "アンカレッジ・砂浜開放",
 		rarity = 4,
+		name = "アンカレッジ・砂浜開放",
 		type = 3,
 		room_id = 19903,
 		unlock = "",
@@ -431,8 +431,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[18] = {
-		name = "フットマッサージャー",
 		rarity = 4,
+		name = "フットマッサージャー",
 		type = 2,
 		room_id = 30221,
 		unlock = "",
@@ -453,8 +453,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[19] = {
-		name = "星空のコーナー",
 		rarity = 4,
+		name = "星空のコーナー",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -476,8 +476,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[20] = {
-		name = "水晶キャンディ",
 		rarity = 4,
+		name = "水晶キャンディ",
 		type = 2,
 		room_id = 10517,
 		unlock = "",
@@ -498,8 +498,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[21] = {
-		name = "カフェ招待状NJ",
 		rarity = 4,
+		name = "カフェ招待状NJ",
 		type = 3,
 		room_id = 10517,
 		unlock = "",
@@ -518,8 +518,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[22] = {
-		name = "安らぎの時間",
 		rarity = 4,
+		name = "安らぎの時間",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -541,8 +541,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[23] = {
-		name = "ダイナミックホイール",
 		rarity = 4,
+		name = "ダイナミックホイール",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -564,8 +564,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[24] = {
-		name = "精緻な額縁",
 		rarity = 4,
+		name = "精緻な額縁",
 		type = 2,
 		room_id = 19903,
 		unlock = "",
@@ -586,8 +586,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[25] = {
-		name = "シーサイドレジャー",
 		rarity = 5,
+		name = "シーサイドレジャー",
 		type = 1,
 		room_id = 0,
 		unlock = "",
@@ -606,8 +606,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[26] = {
-		name = "クラウドドリーム",
 		rarity = 4,
+		name = "クラウドドリーム",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -629,8 +629,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[27] = {
-		name = "愛の巣",
 		rarity = 4,
+		name = "愛の巣",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -652,8 +652,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[28] = {
-		name = "繋げられた愛",
 		rarity = 4,
+		name = "繋げられた愛",
 		type = 2,
 		room_id = 30707,
 		unlock = "",
@@ -674,8 +674,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[29] = {
-		name = "カフェ招待状・大鳳",
 		rarity = 4,
+		name = "カフェ招待状・大鳳",
 		type = 3,
 		room_id = 30707,
 		unlock = "",
@@ -694,8 +694,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[30] = {
-		name = "星外の隠れ家",
 		rarity = 4,
+		name = "星外の隠れ家",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -717,8 +717,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[31] = {
-		name = "花楽の韻律",
 		rarity = 5,
+		name = "花楽の韻律",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -740,8 +740,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[32] = {
-		name = "『完璧なメイド心得』",
 		rarity = 4,
+		name = "『完璧なメイド心得』",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -762,8 +762,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[33] = {
-		name = "真紅の寧謐",
 		rarity = 4,
+		name = "真紅の寧謐",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -785,8 +785,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[34] = {
-		name = "チューリップグラス",
 		rarity = 4,
+		name = "チューリップグラス",
 		type = 2,
 		room_id = 49905,
 		unlock = "",
@@ -807,8 +807,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[35] = {
-		name = "カフェ招待状・エーギル",
 		rarity = 4,
+		name = "カフェ招待状・エーギル",
 		type = 3,
 		room_id = 49905,
 		unlock = "",
@@ -827,8 +827,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[36] = {
-		name = "カフェ招待状・シリアス",
 		rarity = 4,
+		name = "カフェ招待状・シリアス",
 		type = 3,
 		room_id = 20220,
 		unlock = "",
@@ -847,8 +847,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[37] = {
-		name = "スマート冷蔵庫IB-7",
 		rarity = 4,
+		name = "スマート冷蔵庫IB-7",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -870,8 +870,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[38] = {
-		name = "桜の雅席",
 		rarity = 4,
+		name = "桜の雅席",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -893,8 +893,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[39] = {
-		name = "ピュアランド",
 		rarity = 4,
+		name = "ピュアランド",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -916,8 +916,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[40] = {
-		name = "知的な思案",
 		rarity = 4,
+		name = "知的な思案",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -939,8 +939,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[41] = {
-		name = "ゲーミングパッド",
 		rarity = 4,
+		name = "ゲーミングパッド",
 		type = 2,
 		room_id = 10517,
 		unlock = "",
@@ -961,8 +961,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[42] = {
-		name = "緋色の誘い",
 		rarity = 4,
+		name = "緋色の誘い",
 		type = 2,
 		room_id = 30707,
 		unlock = "",
@@ -983,8 +983,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[43] = {
-		name = "回転式検測器",
 		rarity = 4,
+		name = "回転式検測器",
 		type = 1,
 		room_id = 79902,
 		unlock = "",
@@ -1006,8 +1006,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[44] = {
-		name = "本能トレーナー",
 		rarity = 4,
+		name = "本能トレーナー",
 		type = 2,
 		room_id = 79902,
 		unlock = "",
@@ -1028,8 +1028,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[45] = {
-		name = "ガレージ招待状：アドミラル・ナヒーモフ",
 		rarity = 4,
+		name = "ガレージ招待状：アドミラル・ナヒーモフ",
 		type = 3,
 		room_id = 79902,
 		unlock = "",
@@ -1048,8 +1048,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[46] = {
-		name = "深紅の趣",
 		rarity = 4,
+		name = "深紅の趣",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -1071,8 +1071,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[47] = {
-		name = "トキメキの瞬間",
 		rarity = 5,
+		name = "トキメキの瞬間",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -1094,8 +1094,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[48] = {
-		name = "研鑽のワークテーブル",
 		rarity = 4,
+		name = "研鑽のワークテーブル",
 		type = 1,
 		room_id = 20707,
 		unlock = "",
@@ -1117,8 +1117,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[49] = {
-		name = "愛恋のノート",
 		rarity = 4,
+		name = "愛恋のノート",
 		type = 2,
 		room_id = 20707,
 		unlock = "",
@@ -1139,8 +1139,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[50] = {
-		name = "ガレージ招待状：インプラカブル",
 		rarity = 4,
+		name = "ガレージ招待状：インプラカブル",
 		type = 3,
 		room_id = 20707,
 		unlock = "",
@@ -1159,8 +1159,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[51] = {
-		name = "ネコ毛ふわふわ丸巣",
 		rarity = 4,
+		name = "ネコ毛ふわふわ丸巣",
 		type = 1,
 		room_id = 79902,
 		unlock = "",

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_main_twilight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "母港・海岸",
+			bgName = "bg_main_twilight",
 			bgm = "story-richang-1",
+			say = "母港・海岸",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "日が沈んでいく中、黄昏時の風が海霧を払い、遠い水平線に淡い緋色の薄霞がふわりと広がっていた。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "今日の仕事を終え、執務室を出ると――独特でリズミカルな足音が近づいてきた。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "ふわりと揺れるスカートの裾に青々とした葉を数枚ぶら下げながら、メークレンブルクが薄暮の中からやってきた。",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "軽やかに一歩踏み出し、メークレンブルクはこちらを見下ろすかのような目を見せた。それぞれに異なる色の瞳が興奮で輝いていた。",
@@ -121,10 +121,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よく聞きなさい、指揮官！今この瞬間、魔女の名において宣言するわ――",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "心血を注いで鍛え上げた「究極飛行装置」が、紅月の降臨よりも先に、最後の創造の門を越えたの！",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そう！重力の枷を引きちぎり、孤高の星海と永夜の境界を巡る――この私の夢幻の愛機よ！",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だーーがーー！",
 			typewriter = {
 				speed = 0.05,
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "わざとらしく語尾を引き伸ばしつつ、メークレンブルクは人差し指を立てて、唇の前で指を振った。",
@@ -201,10 +201,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "かくも偉大なるものを、そう易々とお披露目できると思って？",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ～ん指揮官、この儀式は魔力の源泉！そしてお前は儀式に欠かせない絶対的な存在よ",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん！力、永遠の軌跡を私と共有する「永夜契約の魔王」に任命するわ！",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大いにあるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -345,8 +345,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "拒絶を許されないほどの期待と、ほんの少しの緊張を瞳に滲ませながら、メークレンブルクはこちらに手を差し伸べてきた。",
@@ -369,10 +369,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――なんだか楽しそうだな。ぜひ参加せてもらうよ",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――魔女に選ばれるなんて、光栄だよ",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よ、よかったわ…！",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_twilight",
 			hidePaintObj = true,
 			say = "メークレンブルクはこちらの手を勢いよく掴んだが、力加減を誤ってないか危惧し、すぐさま離した。",
@@ -422,10 +422,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さすがは私が選んだ魔王！その決断力は驚嘆に値するわ！",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_twilight",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "暗闇に隠れた道ではぐれないようにね。私だけの魔王よ！",
 			typewriter = {
 				speed = 0.05,

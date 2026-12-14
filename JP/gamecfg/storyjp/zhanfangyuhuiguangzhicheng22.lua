@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			soundeffect = "event:/battle/boom2",
-			say = "――――！！！",
 			bgm = "theme-objectx-spread",
+			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "――――！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "仲間たちが集めてくれた情報を手に、戦場の盤面を動かす。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "支援役の浮遊艦隊は火力を全開させ、押し寄せる敵の波の砕け続けている。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "コンステレーションからの報告書で理事会艦隊の力の片鱗を知ったつもりだが、正直ここまで強力なものだったとは予想外だ。",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "この手でいざ指揮すると、報告書で誇張ではないかと思っていたが、実際は報告以上の強力なポテンシャルだ。",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "量産艦同士の比較で、例えこちらが主力艦クラスの艦隊で対抗したとしても、あっという間に圧倒されるだろう。",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "そして艦船たちも自分がいる「枝」と比べて出力が大きく上回っている。",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "この艦隊の「アルザス」は中破していて、艤装の主砲も一基しか使えないのだが…",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "その状態を相手にこちらのアルザスが勝てるかというと、正直自信がない。",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "なぜこのような出力差があるのかはまだ観察が必要だ――",
@@ -196,29 +196,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "――――",
 			soundeffect = "event:/ui/noice",
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -300,27 +300,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "こちらの指揮と援軍の攻撃による成果なのか、残りの「エックス」は大きな球体に融合し、溶けるかのように海に消えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "――ひとまずピンチを切り抜けたってところか。",
@@ -342,10 +342,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "うわあああーん！助手！ようやく見つけたああ！",
 			painting = {
 				alpha = 0.3,
@@ -357,8 +357,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -370,10 +370,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "なんでこんなところにいるんだー！",
 			painting = {
 				alpha = 0.3,
@@ -388,10 +388,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "エックスだああ！エックスがくるぞ！早く逃げろ逃げろ逃げろ！",
 			painting = {
 				alpha = 0.3,
@@ -403,8 +403,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -416,10 +416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "はあ…「エックス」ならもう全部砕いたぞ",
 			painting = {
 				alpha = 0.3,
@@ -434,10 +434,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "まさか見てなかったのか？",
 			painting = {
 				alpha = 0.3,
@@ -452,10 +452,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "砕いてもそのうちまた復元して戻ってくる！今度は痛い目に遭うぞ！",
 			painting = {
 				alpha = 0.3,
@@ -467,8 +467,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -480,10 +480,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "お前、どっちの味方だ？！",
 			painting = {
 				alpha = 0.3,
@@ -498,10 +498,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "助手の味方だ！",
 			painting = {
 				alpha = 0.3,
@@ -513,8 +513,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -526,10 +526,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "はいはい……その助手はそっちだ。早く会いに行け",
 			painting = {
 				alpha = 0.3,
@@ -544,10 +544,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "あんたに言われなくても！べーっだ！",
 			painting = {
 				alpha = 0.3,
@@ -559,8 +559,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -632,10 +632,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "くんくん。「概念」はまだ「死」のままだから、マルティリウムかな？",
 			painting = {
 				alpha = 0.3,
@@ -650,10 +650,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "でもここは「列車」が展開した空間じゃないぞ！なにか別のものが構成したんだ！",
 			painting = {
 				alpha = 0.3,
@@ -665,8 +665,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -678,10 +678,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "とにかくすごく複雑だ！",
 			painting = {
 				alpha = 0.3,
@@ -696,10 +696,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "助手のことだって、位置測定装置で見つけたんだぞ！",
 			painting = {
 				alpha = 0.3,
@@ -711,8 +711,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -736,10 +736,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "助手のベッドから出てから？あたし頭いいでしょ！",
 			painting = {
 				alpha = 0.3,
@@ -751,8 +751,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -766,8 +766,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "クイーン・エリザベス(META)",
 			nameColor = "#FFC960",
+			actorName = "クイーン・エリザベス(META)",
 			hidePaintObj = true,
 			say = "はあ…援軍があんたたちとはね",
 			painting = {
@@ -785,8 +785,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "クイーン・エリザベス(META)",
 			nameColor = "#FFC960",
+			actorName = "クイーン・エリザベス(META)",
 			hidePaintObj = true,
 			say = "下僕とあんたたちのおかげで被害が出なくて済むけど…",
 			painting = {
@@ -804,8 +804,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "クイーン・エリザベス(META)",
 			nameColor = "#FFC960",
+			actorName = "クイーン・エリザベス(META)",
 			hidePaintObj = true,
 			say = "それよりなんでここに来たの？あんたたちの持ち場はほかでしょ？",
 			painting = {
@@ -821,10 +821,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "それは……",
 			painting = {
 				alpha = 0.3,
@@ -839,10 +839,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "いや、ちょっと複雑な事情があってな。一言ではうまく言えないのさ",
 			painting = {
 				alpha = 0.3,
@@ -857,10 +857,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "まぁいいわ。最近みんな色々な事情があるし、おかしなこともどんどん起きるもの",
 			painting = {
 				alpha = 0.3,
@@ -872,12 +872,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "とにかく、会えて嬉しいわ",
 			painting = {
 				alpha = 0.3,
@@ -892,10 +892,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "下僕とあんた達がいれば……本当に生きて帰れるかもしれないわ……",
 			painting = {
 				alpha = 0.3,
@@ -910,10 +910,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "大丈夫だ。必ず生きて帰らせる",
 			painting = {
 				alpha = 0.3,
@@ -928,10 +928,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "うん",
 			painting = {
 				alpha = 0.3,
@@ -984,10 +984,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "やっぱり……このエリアは待ち伏せされてるわね……",
 			painting = {
 				alpha = 0.3,
@@ -1045,10 +1045,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ああ。さっきの戦いでもこっちの実力を見ただろう？",
 			painting = {
 				alpha = 0.3,
@@ -1063,10 +1063,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "ふん、ここは私たちに任せな！",
 			painting = {
 				alpha = 0.3,

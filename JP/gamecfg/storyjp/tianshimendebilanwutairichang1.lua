@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,20 +27,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_600",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "豪華絢爛な宴会場には、色とりどりの茶菓子がずらりと並べられている。その中央、ひときわ目を引く場所には巨大な肖像画が堂々と掲げられていた。",
+			bgName = "star_level_bg_600",
 			bgm = "theme-25ds-az",
+			say = "豪華絢爛な宴会場には、色とりどりの茶菓子がずらりと並べられている。その中央、ひときわ目を引く場所には巨大な肖像画が堂々と掲げられていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "自身の肖像画の下で胸を張り、誇らしげに腰に手を当てるヴァリアントは心なしかいつもより大きく見えた。",
@@ -113,13 +113,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！踏み台に立ってるヴァリアントさん、すっごくカッコいいです！",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "踏み台のことは言わなくていいの！",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "リリサさん、よろしかったら私の隣へどうぞ",
 			typewriter = {
 				speed = 0.05,
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "慣れない雰囲気に少し身を硬くしていたリリサだったが、ほどなくして見知った人物がティーポットを手に駆け寄ってきた。",
@@ -263,13 +263,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なるほど……ならチェシャーさんのコスプレを極めるには、お茶の淹れ方もしっかりマスターしないといけないんですね",
 			typewriter = {
 				speed = 0.05,
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "善は急げ…チェシャーさん、お茶の淹れ方を教えてくれませんか！",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "チェシャーはぴょんぴょん跳ねながら、リリサを休憩室へと連れていった。",
@@ -367,27 +367,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_600",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_600",
 			say = "しばらくして、チェシャーに小声で励まされながら、リリサは慎重にお茶をみんなの前へと運んできた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -426,10 +426,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほう……？",
 			typewriter = {
 				speed = 0.05,
@@ -440,10 +440,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うーん……",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは……",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいえ、とても美味しいですわ。ただ、なんと言いますか……",
 			typewriter = {
 				speed = 0.05,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "チェシャーは可愛い猫耳のヘアアクセを取り出すと、目にも留まらぬ速さでリリサに取り付けた。",
@@ -723,13 +723,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いつでも楽しい……なんだかチェシャーさんのこと、少しわかった気がします",
 			typewriter = {
 				speed = 0.05,
@@ -763,13 +763,13 @@ return {
 			}
 		},
 		{
-			actor = 11800011,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 25,
+			actor = 11800011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい！頑張ります！",
 			typewriter = {
 				speed = 0.05,
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "弾けるような笑顔と歓声に包まれ、ティーパーティーはますます賑やかになっていくのだった――",
@@ -788,29 +788,29 @@ return {
 			}
 		},
 		{
-			actor = 205100,
-			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……今日はなんだかいつものお茶会より賑やかな気がするわね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -834,10 +834,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "このあとの発表会が、ますます楽しみになってきたね",
 			typewriter = {
 				speed = 0.05,

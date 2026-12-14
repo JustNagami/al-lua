@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_173",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "クルーズ船内のアクアリウムにやってきた。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,12 +45,12 @@ return {
 			}
 		},
 		{
-			actor = 108080,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 108080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "し、指揮官も魚たちを見に来たの？",
 			painting = {
 				alpha = 0.3,
@@ -62,8 +62,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -75,10 +75,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふふ、おはよう指揮官さん♪",
 			painting = {
 				alpha = 0.3,
@@ -90,12 +90,12 @@ return {
 			}
 		},
 		{
-			actor = 101401,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101401,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん？よかったら指揮官もエールウィンたちと一緒に見ませんか？",
 			painting = {
 				alpha = 0.3,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "適当に散策して帰るつもりが、予想外の組み合わせと会った。",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "一緒に回りたいとの誘いがあり、アクアリウムの通路をゆっくりと進んでいく。",
@@ -129,12 +129,12 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さん、クルーズ船なのにどうしてアクアリウムがあるのか気になりませんか？",
 			painting = {
 				alpha = 0.3,
@@ -149,10 +149,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ。「フラッシャーちゃんが提案して、そして承認された」ってことじゃないですよ？",
 			painting = {
 				alpha = 0.3,
@@ -179,10 +179,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101401,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんな普段あまり海の中を見ないからじゃないですか？水上艦は意外と海の中の風景を見る機会がないですし",
 			painting = {
 				alpha = 0.3,
@@ -197,10 +197,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぅ……さ、魚ちゃんたちがかわいいって皆も思ってたり…？",
 			painting = {
 				alpha = 0.3,
@@ -215,10 +215,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ブブー。ふせいかーい",
 			painting = {
 				alpha = 0.3,
@@ -233,10 +233,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アクアリウムは定番のデートスポットですからね～。雰囲気はおだやかで、照明もロマンチック…",
 			painting = {
 				alpha = 0.3,
@@ -251,10 +251,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "せっかくのバカンスですから、デートスポットを一つ追加しても納得できますよね～",
 			painting = {
 				alpha = 0.3,
@@ -269,10 +269,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そういうことがあったんだ……道理でわたしの提案がすぐ通ったと……",
 			painting = {
 				alpha = 0.3,
@@ -287,10 +287,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101401,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それだけじゃないでしょ？ふふふ、サン・ジャシントさん、もしかして冗談でした？",
 			painting = {
 				alpha = 0.3,
@@ -305,10 +305,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら、そんなに早くバラさないで～♪",
 			painting = {
 				alpha = 0.3,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "談笑している少女たちの声を聞きながら、巨大な水槽を見上げた。",
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "珊瑚の造庭を魚たちと、クジラやサメなどが混じって泳いでいる。",
@@ -381,10 +381,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さん、眉をひそめちゃっています？戻った後、ここの魚たちをどうするか悩んでたりします？",
 			painting = {
 				alpha = 0.3,
@@ -396,12 +396,12 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのことでしたら、フラッシャーちゃんにいいアイデアがありますよ♪",
 			painting = {
 				alpha = 0.3,
@@ -416,10 +416,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "は、はい！責任を持って面倒をみるよ……怪我しないように！",
 			painting = {
 				alpha = 0.3,
@@ -431,12 +431,12 @@ return {
 			}
 		},
 		{
-			actor = 101401,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101401,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "エールウィンも手伝わせてくださいね",
 			painting = {
 				alpha = 0.3,
@@ -451,10 +451,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "よかったぁ…くすん……ごめんなさいっ、涙が……フラッシャー、本当に、本当に嬉しい……！",
 			painting = {
 				alpha = 0.3,
@@ -466,8 +466,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -505,8 +505,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -534,8 +534,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -547,10 +547,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さん、相変わらず優しいですね",
 			painting = {
 				alpha = 0.3,
@@ -565,10 +565,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「アクアリウムがデートスポットだから設置された」というのは冗談でしたけど、でも……",
 			painting = {
 				alpha = 0.3,
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "サン・ジャシントがこちらの手を取り、そして……",
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "リードされるかのように手を引っ張られた",
@@ -602,12 +602,12 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "せっかくいい雰囲気ですもの、付き合ってくださいね。指揮官さん♪",
 			painting = {
 				alpha = 0.3,
@@ -619,27 +619,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_173",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_173",
 			say = "サン・ジャシントたちとのんびりとアクアリウムを散策した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -647,8 +647,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "外に出ると、もう日が暮れているようだ。とは言えまだ寝る時間じゃないし、もう少し回ろう――",

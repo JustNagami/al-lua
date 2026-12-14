@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_146",
+			side = 2,
 			withoutActorName = true,
 			bgm = "story-chunjie2025-1",
+			hideRecordIco = true,
 			actor = 503011,
 			nameColor = "#A9F548FF",
 			live2d = true,
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,14 +39,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "こっちの気配に気づいた建武は振り向いて笑みを見せた。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "こっちの気配に気づいた建武は振り向いて笑みを見せた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -56,10 +56,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "login",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = "login",
 			say = "随分早いご到着ですね。私の衣装がそんなに楽しみだったのかしら",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "その顔…ふん、このドレスの価値が分かっているようですね。そのセンスを認めてさしあげます",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――大したものだ",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――相変わらずいいデザインに仕上げているな",
 			typewriter = {
@@ -111,14 +111,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "main1",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "こちらの賛辞を聞いて建武はほんの少し口角を上げたものの、変わらずドレスの調整に集中していた。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
+			say = "こちらの賛辞を聞いて建武はほんの少し口角を上げたものの、変わらずドレスの調整に集中していた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -128,10 +128,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "まだ少し時間があります。出発するのは調整が終わったら…",
 			typewriter = {
 				speed = 0.05,
@@ -139,68 +139,68 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "フィット感を改めて確認するためか、胸元の布地を整え、そしてドレスを持ち上げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "衣装が体のラインを際立たせ、艶やかで美しいシルエットを描き出す。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "続いて少し体を横に向け、鏡越しに隅々までチェックしつつ、ボタンやストラップの位置を調整しているが……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ふと、何かを思い出したように顔を上げ、こっちを見つめてきた。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "ふと、何かを思い出したように顔を上げ、こっちを見つめてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "main2",
 			dir = 1,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "暇を持て余しているんでしょう？突っ立ってないで、手伝ってもらえないかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -221,11 +221,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――じゃあ、お茶でも淹れて来ようか",
 			typewriter = {
@@ -252,11 +252,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ん？ドレスの調整を手伝おうか？",
 			typewriter = {
@@ -295,14 +295,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "……お茶を淹れ、建武に一杯渡すと、彼女は優雅に一口飲んだ。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "……お茶を淹れ、建武に一杯渡すと、彼女は優雅に一口飲んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -322,14 +322,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "建武は手品のようにどこからともなく香水を何本か出し、こちらに選ばせた。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "建武は手品のようにどこからともなく香水を何本か出し、こちらに選ばせた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -339,10 +339,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――これは前いい香りだったのを覚えてる。今日のパーティーにちょうどいいんじゃないか？",
 			typewriter = {
@@ -354,10 +354,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "そうですね。この衣装にも合っていますし…これにします",
 			typewriter = {
 				speed = 0.05,
@@ -365,14 +365,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "提案を喜んで受け入れると、建武はこっちの衣装を気にかけているようだ。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "提案を喜んで受け入れると、建武はこっちの衣装を気にかけているようだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -392,42 +392,42 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "精巧なアクセサリーケースが取り出されたものの、中には様々な装飾品が並んでおり、どれを選べばよいか迷ってしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "助言を求めようと目を向けると、今度は彼女の身につけているプローチに目が止まった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "すると、まるでこっちの視線を追っていたかのように、胸元のブローチを見て、悟ったような表情を浮かべた。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "すると、まるでこっちの視線を追っていたかのように、胸元のブローチを見て、悟ったような表情を浮かべた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -437,10 +437,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "あら、これが気になったんですか？",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "いいセンスです。ちょうど材料が残っていますし、同じものを作ってあげましょう",
 			typewriter = {
 				speed = 0.05,
@@ -462,28 +462,28 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "そう言うと建武は手芸道具を取り出し、テキパキと作り始めた。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "そう言うと建武は手芸道具を取り出し、テキパキと作り始めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "しばらくして、彼女のものと同じデザインのブローチが完成した。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "しばらくして、彼女のものと同じデザインのブローチが完成した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -493,10 +493,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――気を使ってくれてありがとう",
 			typewriter = {
@@ -508,10 +508,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "当たり前です。今回はあなたと一緒に向かうのですから",
 			typewriter = {
 				speed = 0.05,
@@ -522,10 +522,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "着替えもあなたに合わせ、「目を惹く」ことよりも「釣り合う」ことを大事にしています",
 			typewriter = {
 				speed = 0.05,
@@ -533,14 +533,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "こっちの身なりを整えた後、建武は満足げに互いの衣装を見直し、そして鏡に映る自身の姿も確認して、ようやく安堵の笑みを浮かべた。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "こっちの身なりを整えた後、建武は満足げに互いの衣装を見直し、そして鏡に映る自身の姿も確認して、ようやく安堵の笑みを浮かべた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -550,10 +550,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "mission",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
 			say = "そろそろ時間です。出発しましょう",
 			typewriter = {
 				speed = 0.05,
@@ -564,10 +564,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "パーティーのオープニングは逃したくありませんから",
 			typewriter = {
 				speed = 0.05,
@@ -575,36 +575,36 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "一緒に部屋を出てパーティー会場へと向かった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "隣から漂ってくる控えめな香水の香りが、この素晴らしい夜にさらなる彩りを添えてくれた――",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "隣から漂ってくる控えめな香水の香りが、この素晴らしい夜にさらなる彩りを添えてくれた――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "パーティーが終わり、建武と部屋に戻ると――",
 			typewriter = {
@@ -612,17 +612,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -630,14 +630,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "ドア枠に手をつき、ゆっくりと脚を上げてハイヒールを脱ごうとした彼女の表情には、ちょっとした疲れの色が窺えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -671,14 +671,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "突然の提案を考える間もなく、建武にタキシードを脱がされた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -698,14 +698,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "近づいてきた彼女は軽く匂いを嗅いできた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -726,14 +726,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "いたずらっぽく微笑みながら、彼女は指で私の襟元を撫で回した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -757,10 +757,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――どうだろうな……",
 			typewriter = {
 				speed = 0.05,
@@ -782,14 +782,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "声に疲れが残っているものの、明らかに甘ったるい口調が混ざっていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -810,14 +810,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "無意識に彼女の靴に手を伸ばすと、建武は一瞬驚いた様子を見せた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -855,10 +855,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そういう意味だったのか……",
 			typewriter = {
 				speed = 0.05,
@@ -880,11 +880,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――はいはい、支えるよ",
 			typewriter = {
 				speed = 0.05,
@@ -941,11 +941,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――脱がしてもいいかな……？",
 			typewriter = {
 				speed = 0.05,
@@ -968,12 +968,12 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "ふふふ…そうですね。好きなようにしてちょうだい",
 			typewriter = {
@@ -1028,10 +1028,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――いいよ。マッサージなら…",
 			typewriter = {
 				speed = 0.05,
@@ -1039,28 +1039,28 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "頷き、建武の足裏をマッサージしようと準備しはじめた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "ドア枠に手をついたままだが、その表情はリラックスしていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1094,28 +1094,28 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "慎重にタイツの端を摘み、ゆっくりと下ろしていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "シルクのタイツは灯りで柔らかな光沢を放ち、建武の足首はより一層繊細で優雅に見えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1164,14 +1164,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "どうにか間一髪で支えたが……うっかり彼女のドレスの裾を踏んでしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1191,14 +1191,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "建武の言葉は途切れ、意味深な微笑みを浮かべた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

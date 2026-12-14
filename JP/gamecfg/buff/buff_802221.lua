@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 802221,
+				target = "TargetSelf",
 				countType = 802221
 			}
 		},
@@ -52,8 +52,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 802222,
+				target = "TargetSelf",
 				countType = 802222
 			}
 		},
@@ -64,8 +64,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 802223,
+				target = "TargetSelf",
 				countType = 802223
 			}
 		}
@@ -83,12 +83,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 802221,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "开局1每次触发+1",
 	stack = 4,
-	id = 802221,
+	color = "red",
 	icon = 802220,
 	last_effect = ""
 }

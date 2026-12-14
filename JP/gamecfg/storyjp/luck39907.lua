@@ -1,8 +1,8 @@
 return {
-	id = "LUCK39907",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK39907",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 399070,
@@ -38,8 +38,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399070,
 			dir = 1,
+			actor = 399070,
 			say = "「係留」、解除――どれほど苛烈な戦場であろうと、指揮官さまはこの大山が必ずお守りいたします",
 			painting = {
 				alpha = 0.3,
@@ -54,8 +54,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399070,
 			dir = 1,
+			actor = 399070,
 			say = "大山と共に歩む未来を、どうかご期待くださいませ",
 			painting = {
 				alpha = 0.3,

@@ -61,8 +61,8 @@ function var_0_0.execute(arg_1_0, arg_1_1)
 	end)
 	table.insert(var_1_14, function(arg_3_0)
 		pg.ConnectionMgr.GetInstance():Send(12006, {
-			equip_id = 0,
 			type = 0,
+			equip_id = 0,
 			ship_id = var_1_4,
 			pos = var_1_5
 		}, 12007, function(arg_4_0)

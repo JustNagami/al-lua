@@ -18,8 +18,8 @@ pg.base.island_camera_photo_frame = {}
 
 ;(function()
 	pg.base.island_camera_photo_frame[1001] = {
-		rarity = 2,
 		name = "デフォルト",
+		rarity = 2,
 		farme_path = "photo_frame_default",
 		frameTfName = "IslandDefaultFrame",
 		desc = "入手するとカメラ機能で「デフォルト」フレームを適用可能",
@@ -34,8 +34,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1002] = {
-		rarity = 2,
 		name = "動画",
+		rarity = 2,
 		farme_path = "photo_frame_vcr",
 		frameTfName = "IslandVcrFrame",
 		desc = "入手するとカメラ機能で「動画風」フレームを適用可能",
@@ -54,8 +54,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1003] = {
-		rarity = 2,
 		name = "切符",
+		rarity = 2,
 		farme_path = "photo_frame_counterfoil",
 		frameTfName = "IslandCounterfoilFrame",
 		desc = "入手するとカメラ機能で「切符風」フレームを適用可能",
@@ -74,8 +74,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1004] = {
-		rarity = 3,
 		name = "プロマイド",
+		rarity = 3,
 		farme_path = "photo_frame_polaroid",
 		frameTfName = "IslandInstantFrame",
 		desc = "入手するとカメラ機能で「プロマイド」フレームを適用可能",
@@ -94,8 +94,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1005] = {
-		rarity = 3,
 		name = "カード",
+		rarity = 3,
 		farme_path = "photo_frame_card",
 		frameTfName = "IslandCardInstantFrame",
 		desc = "入手するとカメラ機能で「カード」フレームを適用可能",
@@ -114,8 +114,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1006] = {
-		rarity = 3,
 		name = "トレンド",
+		rarity = 3,
 		farme_path = "photo_frame_ins",
 		frameTfName = "IslandInsFrame",
 		desc = "入手するとカメラ機能で「トレンド」フレームを適用可能",
@@ -134,8 +134,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1007] = {
-		rarity = 3,
 		name = "フィルム",
+		rarity = 3,
 		farme_path = "photo_frame_film",
 		frameTfName = "IslandFilmFrame",
 		desc = "入手するとカメラ機能で「フィルム」フレームを適用可能",
@@ -154,8 +154,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1008] = {
-		rarity = 3,
 		name = "クルミ",
+		rarity = 3,
 		farme_path = "photo_frame_Wood",
 		frameTfName = "IslandWoodFrame",
 		desc = "入手するとカメラ機能で「クルミ」フレームを適用可能",
@@ -174,8 +174,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1009] = {
-		rarity = 3,
 		name = "フォト",
+		rarity = 3,
 		farme_path = "photo_frame_Focus",
 		frameTfName = "IslandFocusFrame",
 		desc = "入手するとカメラ機能で「フォト」フレームを適用可能",

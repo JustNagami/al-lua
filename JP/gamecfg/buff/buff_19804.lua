@@ -39,14 +39,14 @@ return {
 	{},
 	{},
 	{},
-	time = 1,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 19804,
+	time = 1,
 	picture = "",
 	desc = "额外增加装填、伤害",
 	stack = 1,
-	id = 19804,
+	color = "red",
 	icon = 19800,
 	last_effect = ""
 }

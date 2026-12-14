@@ -9,9 +9,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_663",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_663",
 			bgm = "story-richang-5",
 			actor = 705101,
 			nameColor = "#A9F548FF",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -65,10 +65,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ここに来るのを楽しみにしてなかったっけ…？",
 			typewriter = {
 				speed = 0.05,
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			actor = 705101,
 			side = 2,
 			bgName = "star_level_bg_663",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705101,
 			nameColor = "#A9F548FF",
 			say = "水面を落ちた月明かりが、さざ波の中で静かに揺れていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,10 +179,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_663",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ウォーターパークに来たのに、レーンロープを見るのか…？",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――まだ何も遊んでないよね……？",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（……いや、まさかな……）",
 			typewriter = {
 				speed = 0.05,
@@ -413,10 +413,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――シノープ……大丈夫か？",
 			typewriter = {
 				speed = 0.05,
@@ -544,10 +544,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫なの？",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――また紐がほどけないようにしないと",
 			typewriter = {
 				speed = 0.05,

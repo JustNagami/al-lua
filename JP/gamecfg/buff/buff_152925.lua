@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152925,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152925,
+	color = "red",
 	icon = 152920,
 	last_effect = "",
 	effect_list = {
@@ -25,9 +25,9 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.1,
+				countType = 152920,
 				countTarget = 0,
-				countType = 152920
+				maxHPRatio = 0.1
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 152922,
+				target = "TargetSelf",
 				countType = 152920
 			}
 		}

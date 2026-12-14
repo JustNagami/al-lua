@@ -16,9 +16,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201905,
 				time = 20,
-				target = "TargetSelf",
-				skill_id = 201905
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -27,9 +27,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "2026虎UR活动 共鸣之声",
 	init_effect = "",
+	name = "2026虎UR活动 共鸣之声",
+	time = 0,
 	stack = 1,
 	id = 201908,
 	picture = "",

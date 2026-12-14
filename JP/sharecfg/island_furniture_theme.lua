@@ -15,8 +15,8 @@ pg.base.island_furniture_theme = {}
 
 ;(function()
 	pg.base.island_furniture_theme[1] = {
-		id = 1,
 		name = "クマキャンプ",
+		id = 1,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -53,8 +53,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[2] = {
-		id = 2,
 		name = "秋空楓庭",
+		id = 2,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -87,8 +87,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[3] = {
-		id = 3,
 		name = "クラシックガーデン",
+		id = 3,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -121,8 +121,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[4] = {
-		id = 4,
 		name = "夢ランド",
+		id = 4,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -158,8 +158,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[5] = {
-		id = 5,
 		name = "ウェスタンタウン",
+		id = 5,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -191,8 +191,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[6] = {
-		id = 6,
 		name = "バンブーパンダガーデン",
+		id = 6,
 		icon = "",
 		desc = "",
 		furniture = {

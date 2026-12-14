@@ -4,33 +4,33 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――これがローズマリー……",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			characterId = 0,
-			say = "――フレッシュレモン、ハチミツ、ローズマリー……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――フレッシュレモン、ハチミツ、ローズマリー……",
+			characterId = 0,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "――よし、全部揃ったな",
 			animation = "nod",
 			characterId = 0,
-			say = "――よし、全部揃ったな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――これでブレーメンのはちみつ水が作れるぞ",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -12,9 +12,9 @@ pg.base.dorm3d_volleyball = {}
 
 ;(function()
 	pg.base.dorm3d_volleyball[20220] = {
-		id = 20220,
 		scene_name = "TLX_volleyball",
 		endScore = 6,
+		id = 20220,
 		jinchang = {
 			{
 				"pre_Tianlangxing_PQ_jinchang",
@@ -119,9 +119,9 @@ pg.base.dorm3d_volleyball = {}
 		}
 	}
 	pg.base.dorm3d_volleyball[30221] = {
-		id = 30221,
 		scene_name = "ND_volleyball",
 		endScore = 6,
+		id = 30221,
 		jinchang = {
 			{
 				"pre_Nengdai_PQ_jinchang",
@@ -226,9 +226,9 @@ pg.base.dorm3d_volleyball = {}
 		}
 	}
 	pg.base.dorm3d_volleyball[19903] = {
-		id = 19903,
 		scene_name = "AB_volleyball",
 		endScore = 6,
+		id = 19903,
 		jinchang = {
 			{
 				"pre_ab_PQ_jinchang",

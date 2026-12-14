@@ -6,8 +6,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 1,
+				attr = "cri",
 				index = {
 					-1
 				}
@@ -19,8 +19,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
 				number = 0.2,
+				attr = "criDamage",
 				index = {
 					-1
 				}
@@ -35,8 +35,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -48,8 +48,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -65,8 +65,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -78,8 +78,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -95,8 +95,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -108,8 +108,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -125,8 +125,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -138,8 +138,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -155,8 +155,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -168,8 +168,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -185,8 +185,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -198,8 +198,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -215,8 +215,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -228,8 +228,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -245,8 +245,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -258,8 +258,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -275,8 +275,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -288,8 +288,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -305,8 +305,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						-1
 					}
@@ -318,8 +318,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
 					number = 0.2,
+					attr = "criDamage",
 					index = {
 						-1
 					}
@@ -327,9 +327,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "必爆BUFF",
 	time = 0,
+	name = "必爆BUFF",
+	init_effect = "",
 	picture = "",
 	desc = "使得非装备武器发射的子弹暴击率提高100%",
 	stack = 1,

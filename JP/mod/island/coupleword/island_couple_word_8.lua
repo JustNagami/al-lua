@@ -1,7 +1,7 @@
 return {
 	{
-		characterId = 90111,
-		say = "えー？もう仕事の時間ですか？眠いんですが……"
+		say = "えー？もう仕事の時間ですか？眠いんですが……",
+		characterId = 90111
 	},
 	{
 		emoji = 12,

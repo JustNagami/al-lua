@@ -9,9 +9,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_308",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_308",
 			bgm = "theme-room-rosy",
 			actor = 702072,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,10 +59,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――目が覚めた？",
 			typewriter = {
 				speed = 0.05,
@@ -75,10 +75,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――さっき急に倒れたから、とりあえずここで休んでもらったんだ",
 			typewriter = {
 				speed = 0.05,
@@ -91,10 +91,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――簡単に検査してみたけど、体は特に問題なさそうだった。ただ……",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			bgName = "star_level_bg_308",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――あれ……！？",
 			typewriter = {
 				speed = 0.05,
@@ -330,10 +330,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ヴォロシーロフ……何をするつもりだ？",
 			typewriter = {
 				speed = 0.05,

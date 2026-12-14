@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2025狮UR活动 辉翼狮支援 持续时间",
 	time = 20,
-	color = "yellow",
+	name = "2025狮UR活动 辉翼狮支援 持续时间",
+	init_effect = "",
+	id = 201369,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201369,
+	color = "yellow",
 	icon = 201369,
 	last_effect = "",
 	effect_list = {

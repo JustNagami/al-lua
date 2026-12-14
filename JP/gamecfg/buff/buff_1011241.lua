@@ -25,9 +25,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "luck",
+				number = 7,
 				target = "TargetSelf",
-				number = 7
+				attr = "luck"
 			}
 		}
 	},
@@ -51,9 +51,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -78,9 +78,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -105,9 +105,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -132,9 +132,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -159,9 +159,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -186,9 +186,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -213,9 +213,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -240,9 +240,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -267,9 +267,9 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
@@ -294,21 +294,21 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "luck",
+					number = 7,
 					target = "TargetSelf",
-					number = 7
+					attr = "luck"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "祥瑞御免",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 1011241,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011241,
+	color = "blue",
 	icon = 11240,
 	last_effect = ""
 }

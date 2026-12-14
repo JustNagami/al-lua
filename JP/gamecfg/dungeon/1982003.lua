@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -144,8 +144,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16792104,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -234,8 +234,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16792105,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -325,8 +325,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16792303,
-							delay = 0.1,
 							sickness = 0.5,
+							delay = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -345,10 +345,10 @@ return {
 									switchParam = 1
 								},
 								{
-									switchType = 1,
+									switchParam = 6,
 									switchTo = 2,
 									index = 1,
-									switchParam = 6,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										3331201,
@@ -356,9 +356,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchParam = 12,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3331203,
@@ -370,9 +370,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchParam = 15,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3331205,
@@ -384,9 +384,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 0,
+									index = 4,
 									switchParam = 3,
 									removeWeapon = {
 										3331205,

@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1105",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1105",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 10517,
-			say = "デュアルゲームコントローラー！？ハニー、もしかして一緒に遊ぼうってこと？",
 			voice = "event:/dorm/drom3d_Newjersey_other/drom3d_NewJersey_gift2_voice1",
+			actorName = 10517,
+			nameColor = "#FFFFFF",
+			say = "デュアルゲームコントローラー！？ハニー、もしかして一緒に遊ぼうってこと？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 10517,
-			say = "ちょうど最近、新しい技をいっぱい練習してたの。あはは、試してみる？",
 			voice = "event:/dorm/drom3d_Newjersey_other/drom3d_NewJersey_gift2_voice2",
+			actorName = 10517,
+			nameColor = "#FFFFFF",
+			say = "ちょうど最近、新しい技をいっぱい練習してたの。あはは、試してみる？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

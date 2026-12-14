@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 8.1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,13 +15,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				exposeGroup = 1,
 				time = 2,
 				cloakExpose = 36,
-				number = 1,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0
+				number = 1
 			}
 		},
 		{
@@ -31,8 +31,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -42,8 +42,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 60
+				skill_id = 60,
+				target = "TargetSelf"
 			}
 		},
 		{

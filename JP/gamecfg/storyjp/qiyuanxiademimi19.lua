@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "戦闘終了後、どうしても客として招きたいというロイヤル・オークたちと共に不落の要塞に向かった。",
-			bgm = "story-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔法協会がようやく虎の子の魔法団を前線に派遣してくれたのですね……本当に良かったです！",
 			typewriter = {
 				speed = 0.05,
@@ -66,10 +66,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "首都から遠路はるばるご苦労さまでした。今夜はゆっくり要塞の中でお休みください",
 			typewriter = {
 				speed = 0.05,
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "デュケーヌの紹介を経て、探索隊の一行は「首都の魔法協会から派遣された援軍」となっていた。",
@@ -91,11 +91,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】セントー。不落の要塞を守る王国騎士団の団長、詳細不明。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】セントー。不落の要塞を守る王国騎士団の団長、詳細不明。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,10 +170,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はい。不躾とは存じますが、皆さまは首都から発った軍でしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "アズィル城の情勢はどうなってますか？物資などの供給は間に合ってますか？住民たちの生活は安定してますか？",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ、ごめんなさい……ついつい聞きすぎてしまいました。大変な道のりでお疲れなのに……",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "外で……少し奇妙なことが起きるかもしれません。…今はまだはっきりとご説明できませんが……",
 			typewriter = {
 				speed = 0.05,
@@ -262,27 +262,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_311",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_311",
 			say = "不落の要塞・客室",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -367,10 +367,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ、我の閃光の術はすでに達人の域だ。照明器具なんかよりもよっぽど頼りになる",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そして、剣術と格闘術にも長けている",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ、我の剣術と格闘術は共に達人の域に達している",
 			typewriter = {
 				speed = 0.05,
@@ -409,10 +409,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 802040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その代わり、魔法においては……閃光の術以外はからっきしですね～",
 			typewriter = {
 				speed = 0.05,
@@ -461,11 +461,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【場所】淵層。200年前、未曾有の天災により出現した三層構造の深淵。危険な魔物が蔓延り、豊かな資源が存在する未知の領域。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【場所】淵層。200年前、未曾有の天災により出現した三層構造の深淵。危険な魔物が蔓延り、豊かな資源が存在する未知の領域。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -535,12 +535,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_311",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――――！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -589,10 +589,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "地震？ち、違う…外にいるのは――",
 			typewriter = {
 				speed = 0.05,
@@ -612,8 +612,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			say = "物見櫓で警鐘が鳴り響き、たちまち烽火が立ち昇ると、城壁の上にいる守備軍を明るく照らした。",
@@ -623,8 +623,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			hidePaintObj = true,
 			say = "城壁の下、目の前に広がる暗闇の中から、悪夢のような魔物たちが押し寄せる――",

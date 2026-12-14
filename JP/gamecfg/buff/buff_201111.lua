@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 三阶段结界",
 	time = 0,
-	color = "yellow",
+	name = "2024天城航母活动 EX 三阶段结界",
+	init_effect = "",
+	id = 201111,
 	picture = "",
 	desc = "",
 	stack = 99,
-	id = 201111,
+	color = "yellow",
 	icon = 201111,
 	last_effect = "",
 	effect_list = {
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 201112,
+				target = "TargetSelf",
 				countType = 10
 			}
 		},
@@ -51,8 +51,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 201113,
+				target = "TargetSelf",
 				countType = 20
 			}
 		},
@@ -74,8 +74,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 201114,
+				target = "TargetSelf",
 				countType = 30
 			}
 		},
@@ -97,8 +97,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 201115,
+				target = "TargetSelf",
 				countType = 40
 			}
 		},
@@ -120,8 +120,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 201116,
+				target = "TargetSelf",
 				countType = 50
 			}
 		},

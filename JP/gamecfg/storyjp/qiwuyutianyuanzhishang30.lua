@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "battle-unknown-approaching",
 			bgName = "star_level_bg_491",
 			say = "黒い魘魔たちがようやく攻勢を立て直した。",
-			bgm = "battle-unknown-approaching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "天を衝く轟く大波と共に、黒き壁がゆっくりと艦船たちの視界に入った。",
 			typewriter = {
@@ -47,9 +47,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_491",
 			actor = 307160,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "あの黒い壁……まさか――",
 			typewriter = {
@@ -61,17 +61,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -168,11 +168,11 @@ return {
 			}
 		},
 		{
-			actor = 9701060,
 			side = 2,
-			bgName = "star_level_bg_491",
-			nameColor = "#C3ABFF",
 			dir = 1,
+			bgName = "star_level_bg_491",
+			actor = 9701060,
+			nameColor = "#C3ABFF",
 			say = "黒い壁……",
 			typewriter = {
 				speed = 0.05,
@@ -183,17 +183,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -254,8 +254,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_491",
-			actor = 302250,
 			dir = 1,
+			actor = 302250,
 			nameColor = "#A9F548FF",
 			say = "皆さま、敵の軍勢が姿を見せました",
 			typewriter = {
@@ -267,17 +267,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -324,11 +324,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
-			bgName = "star_level_bg_491",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "star_level_bg_491",
+			actor = 307010,
+			nameColor = "#A9F548FF",
 			say = "これは壮観ね……",
 			typewriter = {
 				speed = 0.05,
@@ -339,17 +339,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -448,9 +448,9 @@ return {
 			}
 		},
 		{
-			actor = 102059,
 			side = 2,
 			bgName = "star_level_bg_306",
+			actor = 102059,
 			nameColor = "#A9F548FF",
 			say = "指揮官、敵の主力が周辺海域に迫ってきたから、各艦隊迎撃を開始したわ",
 			typewriter = {
@@ -462,17 +462,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

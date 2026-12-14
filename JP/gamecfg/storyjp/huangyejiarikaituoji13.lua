@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "story-richang-westdaily",
 			sequence = {
@@ -36,28 +36,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "足元に干し草の塊が風に乗って転がってきた。そこに愛馬が頭を近づけて大きく鼻を鳴らし、再び無気力な様子に戻った。",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "無論、馬は質問に答えない。耳元には変わらず風の音が鳴り響いた。",
@@ -108,8 +108,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ホーネット",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それはどうかにゃ？へリングこそ、遺言書の用意はできてる？",
 			typewriter = {
@@ -123,8 +123,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ホーネット",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「早撃ち」は誰のことか、思い知らせてあげる！",
 			typewriter = {
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "二人の会話が、荒野の静寂を破った。",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "声の方角を見ると、二人のカウガールが向かい合って立っていた。明らかに決闘の最中だった。",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "腹を決めて、とっくに疲れ切った馬の手綱をひいて――",
@@ -212,13 +212,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_176",
-			actorName = "二人",
-			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			hideOther = true,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "止まれ！",
 			typewriter = {
@@ -237,11 +237,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "辺境ガンナー",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "動くんじゃないよ～。胸に風穴を開けられたくないでしょ？",
@@ -256,9 +256,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "そうそう、そのまま大人しく手を上げなさいな～。言っとくけど銃を抜こうなんて馬鹿なマネはしないでね。私の方が早いから♪",
 			typewriter = {
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "自分が両手を上げたのを見て、二人は頷き合い足並みを揃えてこちらに近づいてきた。",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "へリングはこっちの腰に手を伸ばしてきてリボルバー拳銃を奪い、ホーネットに渡した。",
@@ -343,13 +343,13 @@ return {
 			}
 		},
 		{
-			actorName = "ホーネット",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "まぁまぁ、そう焦らないでね～とりあえず弾を…",
 			typewriter = {
@@ -363,9 +363,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "ん？このマーク…ヴァンデルライトギャング？！",
 			typewriter = {
@@ -394,9 +394,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "この銃身のマーク……間違いないわ",
 			typewriter = {
@@ -410,9 +410,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "でも噂では確か…銃身にマークが付いているのはそのギャングの創設者――「指揮官」だけ…",
 			typewriter = {
@@ -511,9 +511,9 @@ return {
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "そうよ！きっと本物の指揮官に違いない！",
 			typewriter = {
@@ -559,9 +559,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "それで、どうして指揮官はこんなところに？",
 			typewriter = {
@@ -613,13 +613,13 @@ return {
 			}
 		},
 		{
-			actorName = "ホーネット",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "ふふん。そう！もっと大事なのは…ねえ指揮官、私たちの仲間にならない？",
 			typewriter = {
@@ -646,9 +646,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "あはは！違うから安心して！別に勧誘じゃないって！",
 			typewriter = {
@@ -672,8 +672,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "彼女が指差した先の砂塵の中にぼんやりと建物のシルエットが見える。",
@@ -683,11 +683,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "辺境ガンナー",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "へへ、あそこには抗争なんかより何十倍も面白いことが起きてるんだよ？",
@@ -710,8 +710,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "そう話をしているうちに、さっきまで晴れていた空が暗くなり始めた。",
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "それから寒々しい風が唸り声をあげ始め、遠くから砂塵の嵐が町に押し寄せてきた。",
@@ -737,9 +737,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "いけない…砂塵嵐だわ",
 			typewriter = {
@@ -753,9 +753,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "ハワイアンガンナー",
 			dir = 1,
-			actorName = "ホーネット",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "ホーネット",
 			hidePaintObj = true,
 			say = "最近妙に多いわね…まあいい。指揮官、その馬まだ走れそう？",
 			typewriter = {
@@ -792,11 +792,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "辺境ガンナー",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官、町で会おう！",
@@ -806,8 +806,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "彼女たちはこっちに手を振り、横につないでいたぞれぞれの馬に乗り、舞い上がる砂塵の中にたちまち消えていった。",
@@ -830,8 +830,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "馬に飛び乗り、たてがみを撫でながら、鐙にしっかりと足をかけた。",
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "砂塵に沈む町を目掛け、迷いなく駆け出した。",

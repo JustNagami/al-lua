@@ -13,8 +13,8 @@ pg.base.dorm_data_template = {}
 
 ;(function()
 	pg.base.dorm_data_template[1] = {
-		name = "寮舎lv1",
 		training_ship_number = 6,
+		name = "寮舎lv1",
 		time = 15,
 		exp = 1,
 		capacity = 40000,
@@ -62,8 +62,8 @@ pg.base.dorm_data_template = {}
 		}
 	}
 	pg.base.dorm_data_template[2] = {
-		name = "寮舎lv2",
 		training_ship_number = 6,
+		name = "寮舎lv2",
 		time = 15,
 		exp = 1,
 		capacity = 40000,
@@ -111,8 +111,8 @@ pg.base.dorm_data_template = {}
 		}
 	}
 	pg.base.dorm_data_template[3] = {
-		name = "寮舎lv3",
 		training_ship_number = 6,
+		name = "寮舎lv3",
 		time = 15,
 		exp = 1,
 		capacity = 40000,
@@ -160,8 +160,8 @@ pg.base.dorm_data_template = {}
 		}
 	}
 	pg.base.dorm_data_template[4] = {
-		name = "寮舎lv4",
 		training_ship_number = 6,
+		name = "寮舎lv4",
 		time = 15,
 		exp = 1,
 		capacity = 40000,

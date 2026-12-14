@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "心象の力を手に入れ、マルコ・ポーロはかつて世界博覧会、そして「偽神事件」の時のように「審判型武装機構」を具現化させ始めた。",
-			bgm = "story-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一方、ラファエロにはフィレンツェへ向かわせ、飛空艇団の具現化を指示した。",
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「神光の基底」を用いて「神の御国」を再現し、あの「神」を降臨させることができたら⋯",
@@ -77,28 +77,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一方、際限ない純白の世界にて――",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "マルコ・ポーロが突然行った一連の采配は、明らかにこっちがさっき思いついたばかりのものだ。",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "石像は何も答えなかった。",
@@ -284,27 +284,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "石像に答えを求めてみた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "すると、程なくして一つの扉が浮かび上がった。",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "扉に触れた瞬間、目の前の世界が一変した――",
@@ -334,24 +334,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "记录04800501-17",
 			blackBg = true,
 			bgm = "theme-thehierophantv",
+			stopbgm = true,
+			asideType = 3,
+			say = "记录04800501-17",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -367,9 +367,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_tower",
 			oldPhoto = true,
-			dir = 1,
 			actor = 900478,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -379,17 +379,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -592,13 +592,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "実験が最終的にどんな結果になるのか⋯⋯楽しみです。ふふふふ",
 			typewriter = {
 				speed = 0.05,
@@ -606,28 +606,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしなく広がる純白に佇む像は、相も変わらず沈黙を貫いている。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -661,27 +661,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "また、一つの扉が現れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -689,24 +689,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "记录14531224-472",
 			blackBg = true,
 			bgm = "theme-thehierophantV",
+			stopbgm = true,
+			asideType = 3,
+			say = "记录14531224-472",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -722,9 +722,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			oldPhoto = true,
 			actor = 605070,
 			nameColor = "#A9F548FF",
@@ -735,17 +735,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "両シチリア王国",
 			dir = 1,
@@ -784,8 +784,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "両シチリア王国",
 			dir = 1,
@@ -799,8 +799,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "両シチリア王国",
 			dir = 1,
@@ -846,8 +846,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "両シチリア王国",
 			dir = 1,
@@ -893,8 +893,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "両シチリア王国",
 			dir = 1,
@@ -908,28 +908,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしなく広がる純白に佇む像は、相も変わらず沈黙を貫いている。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "また、一つの扉が現れた。",
@@ -987,24 +987,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "记录04800924-51",
 			blackBg = true,
 			bgm = "theme-thehierophantV",
+			stopbgm = true,
+			asideType = 3,
+			say = "记录04800924-51",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1018,30 +1018,30 @@ return {
 			}
 		},
 		{
-			actor = 900478,
-			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "セキュリティシステム、再構築完了",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1064,13 +1064,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "1から255までのボタン、すべてまとめてここに入れたから。それ以外は触らないことです",
 			typewriter = {
 				speed = 0.05,
@@ -1093,13 +1093,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "メカアービトレイター「戦車」もここに一台配置しておきました",
 			typewriter = {
 				speed = 0.05,
@@ -1152,13 +1152,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "結果が出たら連絡を",
 			typewriter = {
 				speed = 0.05,
@@ -1166,28 +1166,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしなく広がる純白に佇む像は、相も変わらず沈黙を貫いている。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1195,8 +1195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "しばらく待ったが、もう扉が出てくることはなかった。",
@@ -1336,8 +1336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "石像は相変わらず沈黙を保っている。果てしない純白の中で、自分の声だけが虚ろに響いていた。",

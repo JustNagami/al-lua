@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO22008",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO22008",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 20707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_implacable_hello8/drom3d_implacable_hello8",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "少し休みたくなった？いいわ。私の膝、肩、腕の中……どこで溺れたいかしら？",
-			voice = "event:/dorm/drom3d_implacable_hello8/drom3d_implacable_hello8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

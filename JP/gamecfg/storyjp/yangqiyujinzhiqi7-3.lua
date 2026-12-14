@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "battle-tulipa",
 			side = 2,
 			bgName = "bg_yujin_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "―――――！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-tulipa",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "―――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

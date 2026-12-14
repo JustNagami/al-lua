@@ -18,9 +18,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "柔らかな陽光のもとで二人の乗った小船がゆっくりと湖の中心へと進んでいる。",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "湿った微風が吹き抜けると、ローラーはふと目を輝かせ、少し悪戯っぽい笑みを浮かべた。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "笑いをこらえながら、オールを漕ぎ始めた。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "オールを一本差し出すと、ローラーは真剣な表情で受け取った。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			say = "湖の真ん中にある島が視界に入ったと同時に、数羽の水鳥が島から飛び立っていった。",
@@ -169,8 +169,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -218,27 +218,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_188",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_188",
 			say = "もうすぐ「巡航」は終わりの時を迎える。小船はゆっくりと湖心を越え、対岸の桟橋へと近づいていった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "岸に着くと、岸辺で見つけた葦で彼女に小さなバッジを作ってあげた。",
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_188",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "わあ……！ありがとう{tb}～",
 			typewriter = {
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "ローラーはバッジを服の目立つ場所に着け、何度も角度を調整した。",
@@ -309,14 +309,14 @@ return {
 			}
 		},
 		{
-			actor = 3201,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_188",
-			hidePaintObj = true,
-			actorName = "ローラー",
 			side = 2,
-			say = "船長！次の巡航はいつですか？",
+			bgName = "star_level_bg_188",
 			tbActor = true,
+			actor = 3201,
+			actorName = "ローラー",
+			hidePaintObj = true,
+			say = "船長！次の巡航はいつですか？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -339,10 +339,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_188",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "えへへっ…ローラー航海士、いつでも出発可能です～！",
 			typewriter = {
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_188",
 			hidePaintObj = true,
 			say = "風に揺れ動く葦のバッジに、午後の発見と楽しい時間のすべてが刻み込まれた。",

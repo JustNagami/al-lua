@@ -291,12 +291,12 @@ pg.base.island_production_slot = {}
 
 ;(function()
 	pg.base.island_production_slot[1001] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1001,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1001,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -313,12 +313,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1002] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1002,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1002,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -335,12 +335,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1003] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1003,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1003,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -357,12 +357,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1004] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1004,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1004,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -379,12 +379,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1005] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1005,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1005,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -401,12 +401,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1006] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1006,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1006,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -423,12 +423,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1007] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1007,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1007,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -445,12 +445,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1008] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1008,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1008,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -467,12 +467,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1009] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1009,
 		unlock_type = 0,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1009,
+		attribute = 0,
 		exclusion_slot = {
 			9001
 		},
@@ -489,12 +489,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1010] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1010,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1010,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -511,12 +511,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1011] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1011,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1011,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -533,12 +533,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1012] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1012,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1012,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -555,12 +555,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1013] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1013,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1013,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -577,12 +577,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1014] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1014,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1014,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -599,12 +599,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1015] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1015,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1015,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -621,12 +621,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1016] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1016,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1016,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -643,12 +643,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1017] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1017,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1017,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -665,12 +665,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1018] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1018,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1018,
+		attribute = 0,
 		exclusion_slot = {
 			9002
 		},
@@ -687,12 +687,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1019] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1019,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1019,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -709,12 +709,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1020] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1020,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1020,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -731,12 +731,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1021] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1021,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1021,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -753,12 +753,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1022] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1022,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1022,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -775,12 +775,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1023] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1023,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1023,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -797,12 +797,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1024] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1024,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1024,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -819,12 +819,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1025] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1025,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1025,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -841,12 +841,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1026] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1026,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1026,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -863,12 +863,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1027] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1027,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1027,
+		attribute = 0,
 		exclusion_slot = {
 			9003
 		},
@@ -885,12 +885,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1028] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1028,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1028,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -907,12 +907,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1029] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1029,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1029,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -929,12 +929,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1030] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1030,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1030,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -951,12 +951,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1031] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1031,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1031,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -973,12 +973,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1032] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1032,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1032,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -995,12 +995,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1033] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1033,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1033,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -1017,12 +1017,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1034] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1034,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1034,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -1039,12 +1039,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1035] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1035,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1035,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -1061,12 +1061,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1036] = {
-		animal = "",
-		place = 101,
-		attribute = 0,
-		type = 1,
-		id = 1036,
 		unlock_type = 1,
+		type = 1,
+		place = 101,
+		animal = "",
+		id = 1036,
+		attribute = 0,
 		exclusion_slot = {
 			9004
 		},
@@ -1083,12 +1083,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1101] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1101,
 		unlock_type = 0,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1101,
+		attribute = 0,
 		exclusion_slot = {
 			9101
 		},
@@ -1112,12 +1112,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1102] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1102,
 		unlock_type = 0,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1102,
+		attribute = 0,
 		exclusion_slot = {
 			9101
 		},
@@ -1141,12 +1141,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1103] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1103,
 		unlock_type = 0,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1103,
+		attribute = 0,
 		exclusion_slot = {
 			9101
 		},
@@ -1170,12 +1170,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1104] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1104,
 		unlock_type = 0,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1104,
+		attribute = 0,
 		exclusion_slot = {
 			9101
 		},
@@ -1199,12 +1199,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1105] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1105,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1105,
+		attribute = 0,
 		exclusion_slot = {
 			9102
 		},
@@ -1228,12 +1228,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1106] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1106,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1106,
+		attribute = 0,
 		exclusion_slot = {
 			9102
 		},
@@ -1257,12 +1257,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1107] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1107,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1107,
+		attribute = 0,
 		exclusion_slot = {
 			9102
 		},
@@ -1286,12 +1286,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1108] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1108,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1108,
+		attribute = 0,
 		exclusion_slot = {
 			9102
 		},
@@ -1315,12 +1315,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1109] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1109,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1109,
+		attribute = 0,
 		exclusion_slot = {
 			9103
 		},
@@ -1344,12 +1344,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1110] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1110,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1110,
+		attribute = 0,
 		exclusion_slot = {
 			9103
 		},
@@ -1373,12 +1373,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1111] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1111,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1111,
+		attribute = 0,
 		exclusion_slot = {
 			9103
 		},
@@ -1402,12 +1402,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1112] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1112,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1112,
+		attribute = 0,
 		exclusion_slot = {
 			9103
 		},
@@ -1431,12 +1431,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1113] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1113,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1113,
+		attribute = 0,
 		exclusion_slot = {
 			9104
 		},
@@ -1460,12 +1460,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1114] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1114,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1114,
+		attribute = 0,
 		exclusion_slot = {
 			9104
 		},
@@ -1489,12 +1489,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1115] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1115,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1115,
+		attribute = 0,
 		exclusion_slot = {
 			9104
 		},
@@ -1518,12 +1518,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1116] = {
-		animal = "",
-		place = 501,
-		attribute = 0,
-		type = 1,
-		id = 1116,
 		unlock_type = 1,
+		type = 1,
+		place = 501,
+		animal = "",
+		id = 1116,
+		attribute = 0,
 		exclusion_slot = {
 			9104
 		},
@@ -1547,12 +1547,12 @@ pg.base.island_production_slot = {}
 		}
 	}
 	pg.base.island_production_slot[1201] = {
-		animal = "",
-		place = 502,
-		attribute = 0,
-		type = 1,
-		id = 1201,
 		unlock_type = 0,
+		type = 1,
+		place = 502,
+		animal = "",
+		id = 1201,
+		attribute = 0,
 		exclusion_slot = {
 			9111
 		},
@@ -1568,12 +1568,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1202] = {
-		animal = "",
-		place = 502,
-		attribute = 0,
-		type = 1,
-		id = 1202,
 		unlock_type = 0,
+		type = 1,
+		place = 502,
+		animal = "",
+		id = 1202,
+		attribute = 0,
 		exclusion_slot = {
 			9111
 		},
@@ -1589,12 +1589,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1203] = {
-		animal = "",
-		place = 502,
-		attribute = 0,
-		type = 1,
-		id = 1203,
 		unlock_type = 1,
+		type = 1,
+		place = 502,
+		animal = "",
+		id = 1203,
+		attribute = 0,
 		exclusion_slot = {
 			9111
 		},
@@ -1610,12 +1610,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1204] = {
-		animal = "",
-		place = 502,
-		attribute = 0,
-		type = 1,
-		id = 1204,
 		unlock_type = 1,
+		type = 1,
+		place = 502,
+		animal = "",
+		id = 1204,
+		attribute = 0,
 		exclusion_slot = {
 			9112
 		},
@@ -1631,12 +1631,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1205] = {
-		animal = "",
-		place = 502,
-		attribute = 0,
-		type = 1,
-		id = 1205,
 		unlock_type = 1,
+		type = 1,
+		place = 502,
+		animal = "",
+		id = 1205,
+		attribute = 0,
 		exclusion_slot = {
 			9112
 		},
@@ -1652,12 +1652,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[1206] = {
-		animal = "",
-		place = 502,
-		attribute = 0,
-		type = 1,
-		id = 1206,
 		unlock_type = 1,
+		type = 1,
+		place = 502,
+		animal = "",
+		id = 1206,
+		attribute = 0,
 		exclusion_slot = {
 			9112
 		},
@@ -1674,12 +1674,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2001] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2001,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1687,12 +1687,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2002] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2002,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1700,12 +1700,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2003] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2003,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1713,12 +1713,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2004] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2004,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1726,12 +1726,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2005] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2005,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1739,12 +1739,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2006] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2006,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1752,12 +1752,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2007] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2007,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1765,12 +1765,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2008] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2008,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1778,12 +1778,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2009] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2009,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1791,12 +1791,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2010] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 401,
 		animal = "",
-		type = 2,
 		id = 2010,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			401001
 		},
@@ -1804,12 +1804,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2011] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2011,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1817,12 +1817,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2012] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2012,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1830,12 +1830,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2013] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2013,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1843,12 +1843,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2014] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2014,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1856,12 +1856,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2015] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2015,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1869,12 +1869,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2016] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2016,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1882,12 +1882,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2017] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2017,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1895,12 +1895,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2018] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2018,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1908,12 +1908,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2019] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2019,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
@@ -1921,24 +1921,24 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[2020] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 2,
 		place = 402,
 		animal = "",
-		type = 2,
 		id = 2020,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			402001
 		},
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[9001] = {
-		animal = "",
-		place = 101,
-		attribute = 1,
-		type = 9,
-		id = 9001,
 		unlock_type = 1,
+		type = 9,
+		place = 101,
+		animal = "",
+		id = 9001,
+		attribute = 1,
 		exclusion_slot = {
 			1001,
 			1002,
@@ -1963,12 +1963,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[9002] = {
-		animal = "",
-		place = 101,
-		attribute = 1,
-		type = 9,
-		id = 9002,
 		unlock_type = 1,
+		type = 9,
+		place = 101,
+		animal = "",
+		id = 9002,
+		attribute = 1,
 		exclusion_slot = {
 			1010,
 			1011,
@@ -1993,12 +1993,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[9003] = {
-		animal = "",
-		place = 101,
-		attribute = 1,
-		type = 9,
-		id = 9003,
 		unlock_type = 1,
+		type = 9,
+		place = 101,
+		animal = "",
+		id = 9003,
+		attribute = 1,
 		exclusion_slot = {
 			1019,
 			1020,
@@ -2023,12 +2023,12 @@ pg.base.island_production_slot = {}
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[9004] = {
-		animal = "",
-		place = 101,
-		attribute = 1,
-		type = 9,
-		id = 9004,
 		unlock_type = 1,
+		type = 9,
+		place = 101,
+		animal = "",
+		id = 9004,
+		attribute = 1,
 		exclusion_slot = {
 			1028,
 			1029,
@@ -2054,12 +2054,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9011] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 401,
 		animal = "",
-		type = 9,
 		id = 9011,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			401001,
 			401002,
@@ -2072,12 +2072,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9012] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 401,
 		animal = "",
-		type = 9,
 		id = 9012,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			401001,
 			401002,
@@ -2090,12 +2090,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9013] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 401,
 		animal = "",
-		type = 9,
 		id = 9013,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			401001,
 			401002,
@@ -2108,12 +2108,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9014] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 401,
 		animal = "",
-		type = 9,
 		id = 9014,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			401001,
 			401002,
@@ -2126,12 +2126,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9021] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 402,
 		animal = "",
-		type = 9,
 		id = 9021,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			402001,
 			402002,
@@ -2142,12 +2142,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9022] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 402,
 		animal = "",
-		type = 9,
 		id = 9022,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			402001,
 			402002,
@@ -2158,12 +2158,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9023] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 402,
 		animal = "",
-		type = 9,
 		id = 9023,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			402001,
 			402002,
@@ -2174,12 +2174,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9024] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 402,
 		animal = "",
-		type = 9,
 		id = 9024,
 		attribute = 2,
-		unlock_type = 1,
 		formula = {
 			402001,
 			402002,
@@ -2190,11 +2190,11 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9031] = {
 		exclusion_slot = "",
-		place = 102,
-		attribute = 3,
-		type = 3,
-		id = 9031,
 		unlock_type = 0,
+		type = 3,
+		place = 102,
+		id = 9031,
+		attribute = 3,
 		formula = {
 			101013
 		},
@@ -2216,11 +2216,11 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9032] = {
 		exclusion_slot = "",
-		place = 102,
-		attribute = 3,
-		type = 3,
-		id = 9032,
 		unlock_type = 1,
+		type = 3,
+		place = 102,
+		id = 9032,
+		attribute = 3,
 		formula = {
 			101015
 		},
@@ -2238,11 +2238,11 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9033] = {
 		exclusion_slot = "",
-		place = 102,
-		attribute = 3,
-		type = 3,
-		id = 9033,
 		unlock_type = 1,
+		type = 3,
+		place = 102,
+		id = 9033,
+		attribute = 3,
 		formula = {
 			101016
 		},
@@ -2260,11 +2260,11 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9034] = {
 		exclusion_slot = "",
-		place = 102,
-		attribute = 3,
-		type = 3,
-		id = 9034,
 		unlock_type = 1,
+		type = 3,
+		place = 102,
+		id = 9034,
+		attribute = 3,
 		formula = {
 			101018
 		},
@@ -2282,12 +2282,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9041] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 901,
 		animal = "",
-		type = 9,
 		id = 9041,
 		attribute = 4,
-		unlock_type = 0,
 		formula = {
 			901001,
 			901002,
@@ -2303,12 +2303,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9042] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 901,
 		animal = "",
-		type = 9,
 		id = 9042,
 		attribute = 4,
-		unlock_type = 1,
 		formula = {
 			901001,
 			901002,
@@ -2324,12 +2324,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9061] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 601,
 		animal = "",
-		type = 9,
 		id = 9061,
 		attribute = 4,
-		unlock_type = 0,
 		formula = {
 			601001,
 			601002,
@@ -2354,12 +2354,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9062] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 601,
 		animal = "",
-		type = 9,
 		id = 9062,
 		attribute = 4,
-		unlock_type = 1,
 		formula = {
 			601001,
 			601002,
@@ -2384,12 +2384,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9071] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 602,
 		animal = "",
-		type = 9,
 		id = 9071,
 		attribute = 4,
-		unlock_type = 0,
 		formula = {
 			602001,
 			602002,
@@ -2405,12 +2405,12 @@ pg.base.island_production_slot = {}
 	}
 	pg.base.island_production_slot[9072] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 602,
 		animal = "",
-		type = 9,
 		id = 9072,
 		attribute = 4,
-		unlock_type = 1,
 		formula = {
 			602001,
 			602002,
@@ -2428,12 +2428,12 @@ end)()
 ;(function()
 	pg.base.island_production_slot[9081] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 603,
 		animal = "",
-		type = 9,
 		id = 9081,
 		attribute = 4,
-		unlock_type = 0,
 		formula = {
 			603001,
 			603002,
@@ -2458,12 +2458,12 @@ end)()
 	}
 	pg.base.island_production_slot[9082] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 603,
 		animal = "",
-		type = 9,
 		id = 9082,
 		attribute = 4,
-		unlock_type = 1,
 		formula = {
 			603001,
 			603002,
@@ -2488,12 +2488,12 @@ end)()
 	}
 	pg.base.island_production_slot[9091] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 604,
 		animal = "",
-		type = 9,
 		id = 9091,
 		attribute = 4,
-		unlock_type = 0,
 		formula = {
 			604001,
 			604002,
@@ -2509,12 +2509,12 @@ end)()
 	}
 	pg.base.island_production_slot[9092] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 604,
 		animal = "",
-		type = 9,
 		id = 9092,
 		attribute = 4,
-		unlock_type = 1,
 		formula = {
 			604001,
 			604002,
@@ -2529,12 +2529,12 @@ end)()
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[9101] = {
-		animal = "",
-		place = 501,
-		attribute = 1,
-		type = 9,
-		id = 9101,
 		unlock_type = 1,
+		type = 9,
+		place = 501,
+		animal = "",
+		id = 9101,
+		attribute = 1,
 		exclusion_slot = {
 			1101,
 			1102,
@@ -2561,12 +2561,12 @@ end)()
 		}
 	}
 	pg.base.island_production_slot[9102] = {
-		animal = "",
-		place = 501,
-		attribute = 1,
-		type = 9,
-		id = 9102,
 		unlock_type = 1,
+		type = 9,
+		place = 501,
+		animal = "",
+		id = 9102,
+		attribute = 1,
 		exclusion_slot = {
 			1105,
 			1106,
@@ -2593,12 +2593,12 @@ end)()
 		}
 	}
 	pg.base.island_production_slot[9103] = {
-		animal = "",
-		place = 501,
-		attribute = 1,
-		type = 9,
-		id = 9103,
 		unlock_type = 1,
+		type = 9,
+		place = 501,
+		animal = "",
+		id = 9103,
+		attribute = 1,
 		exclusion_slot = {
 			1109,
 			1110,
@@ -2625,12 +2625,12 @@ end)()
 		}
 	}
 	pg.base.island_production_slot[9104] = {
-		animal = "",
-		place = 501,
-		attribute = 1,
-		type = 9,
-		id = 9104,
 		unlock_type = 1,
+		type = 9,
+		place = 501,
+		animal = "",
+		id = 9104,
+		attribute = 1,
 		exclusion_slot = {
 			1113,
 			1114,
@@ -2657,12 +2657,12 @@ end)()
 		}
 	}
 	pg.base.island_production_slot[9111] = {
-		animal = "",
-		place = 502,
-		attribute = 1,
-		type = 9,
-		id = 9111,
 		unlock_type = 1,
+		type = 9,
+		place = 502,
+		animal = "",
+		id = 9111,
+		attribute = 1,
 		exclusion_slot = {
 			1201,
 			1202,
@@ -2680,12 +2680,12 @@ end)()
 		activity_formula = {}
 	}
 	pg.base.island_production_slot[9112] = {
-		animal = "",
-		place = 502,
-		attribute = 1,
-		type = 9,
-		id = 9112,
 		unlock_type = 1,
+		type = 9,
+		place = 502,
+		animal = "",
+		id = 9112,
+		attribute = 1,
 		exclusion_slot = {
 			1204,
 			1205,
@@ -2704,12 +2704,12 @@ end)()
 	}
 	pg.base.island_production_slot[9201] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 703,
 		animal = "",
-		type = 9,
 		id = 9201,
 		attribute = 6,
-		unlock_type = 0,
 		formula = {
 			701014,
 			701015,
@@ -2722,12 +2722,12 @@ end)()
 	}
 	pg.base.island_production_slot[9202] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 703,
 		animal = "",
-		type = 9,
 		id = 9202,
 		attribute = 6,
-		unlock_type = 1,
 		formula = {
 			701014,
 			701015,
@@ -2740,12 +2740,12 @@ end)()
 	}
 	pg.base.island_production_slot[9203] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 704,
 		animal = "",
-		type = 9,
 		id = 9203,
 		attribute = 6,
-		unlock_type = 0,
 		formula = {
 			701008,
 			701009,
@@ -2758,12 +2758,12 @@ end)()
 	}
 	pg.base.island_production_slot[9204] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 704,
 		animal = "",
-		type = 9,
 		id = 9204,
 		attribute = 6,
-		unlock_type = 1,
 		formula = {
 			701008,
 			701009,
@@ -2776,12 +2776,12 @@ end)()
 	}
 	pg.base.island_production_slot[9205] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 705,
 		animal = "",
-		type = 9,
 		id = 9205,
 		attribute = 6,
-		unlock_type = 0,
 		formula = {
 			701019,
 			701020,
@@ -2792,12 +2792,12 @@ end)()
 	}
 	pg.base.island_production_slot[9206] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 705,
 		animal = "",
-		type = 9,
 		id = 9206,
 		attribute = 6,
-		unlock_type = 1,
 		formula = {
 			701019,
 			701020,
@@ -2808,12 +2808,12 @@ end)()
 	}
 	pg.base.island_production_slot[9207] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 706,
 		animal = "",
-		type = 9,
 		id = 9207,
 		attribute = 6,
-		unlock_type = 0,
 		formula = {
 			701001,
 			701002,
@@ -2835,12 +2835,12 @@ end)()
 	}
 	pg.base.island_production_slot[9208] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 706,
 		animal = "",
-		type = 9,
 		id = 9208,
 		attribute = 6,
-		unlock_type = 1,
 		formula = {
 			701001,
 			701002,
@@ -2862,12 +2862,12 @@ end)()
 	}
 	pg.base.island_production_slot[9211] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 201,
 		animal = "",
-		type = 9,
 		id = 9211,
 		attribute = 3,
-		unlock_type = 0,
 		formula = {
 			201001,
 			201002,
@@ -2890,12 +2890,12 @@ end)()
 	}
 	pg.base.island_production_slot[9212] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 201,
 		animal = "",
-		type = 9,
 		id = 9212,
 		attribute = 3,
-		unlock_type = 1,
 		formula = {
 			201001,
 			201002,
@@ -2918,12 +2918,12 @@ end)()
 	}
 	pg.base.island_production_slot[9213] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 201,
 		animal = "",
-		type = 9,
 		id = 9213,
 		attribute = 3,
-		unlock_type = 1,
 		formula = {
 			201001,
 			201002,
@@ -2946,12 +2946,12 @@ end)()
 	}
 	pg.base.island_production_slot[70201] = {
 		exclusion_slot = "",
+		unlock_type = 0,
+		type = 9,
 		place = 702,
 		animal = "",
-		type = 9,
 		id = 70201,
 		attribute = 0,
-		unlock_type = 0,
 		formula = {
 			7100001,
 			7100002,
@@ -3165,12 +3165,12 @@ end)()
 	}
 	pg.base.island_production_slot[70202] = {
 		exclusion_slot = "",
+		unlock_type = 1,
+		type = 9,
 		place = 702,
 		animal = "",
-		type = 9,
 		id = 70202,
 		attribute = 0,
-		unlock_type = 1,
 		formula = {
 			7100001,
 			7100002,

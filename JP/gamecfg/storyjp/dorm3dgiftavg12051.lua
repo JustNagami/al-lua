@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DGIFTAVG12051",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTAVG12051",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 30707,
-			side = 2,
 			wait = 1,
-			hidePaintObj = true,
-			nameColor = "#FFFFFF",
-			say = "あ。指揮官様！足音一つしなかったものですからびっくりしてしまいましたわ〜",
+			side = 2,
+			actorName = 30707,
 			voice = "event:/dorm/drom3d_Taiho_gift_timeline03_voice1/drom3d_Taiho_gift_timeline03_voice1",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "あ。指揮官様！足音一つしなかったものですからびっくりしてしまいましたわ〜",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -59,14 +59,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "ふふ、まさかですわ。新しいパジャマを出してるだけですわ～",
 			voice = "event:/dorm/drom3d_Taiho_gift_timeline03_voice2/drom3d_Taiho_gift_timeline03_voice2",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "ふふ、まさかですわ。新しいパジャマを出してるだけですわ～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,14 +101,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
 			wait = 1,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "それも指揮官様がまだ一度もご覧になったことのない特別な一着……ふふふ♪",
 			voice = "event:/dorm/drom3d_Taiho_gift_timeline03_voice3/drom3d_Taiho_gift_timeline03_voice3",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "それも指揮官様がまだ一度もご覧になったことのない特別な一着……ふふふ♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -121,14 +121,14 @@ return {
 			}
 		},
 		{
-			actorName = 30707,
-			side = 2,
 			wait = 1,
-			hidePaintObj = true,
+			side = 2,
+			actorName = 30707,
 			dir = 1,
-			nameColor = "#FFFFFF",
-			say = "どうぞお楽しみに～。それで…指揮官様に、新しいパジャマに着替える儀式に参加していただきたく♡",
 			voice = "event:/dorm/drom3d_Taiho_gift_timeline03_voice4/drom3d_Taiho_gift_timeline03_voice4",
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
+			say = "どうぞお楽しみに～。それで…指揮官様に、新しいパジャマに着替える儀式に参加していただきたく♡",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {

@@ -29,8 +29,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 115030,
+				target = "TargetSelf",
 				countType = 115030
 			}
 		},
@@ -40,8 +40,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.2,
-				countType = 115031
+				countType = 115031,
+				maxHPRatio = 0.2
 			}
 		},
 		{
@@ -50,8 +50,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 115031,
+				target = "TargetSelf",
 				countType = 115031
 			}
 		}
@@ -69,12 +69,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 115030,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115030,
+	color = "red",
 	icon = 115010,
 	last_effect = ""
 }

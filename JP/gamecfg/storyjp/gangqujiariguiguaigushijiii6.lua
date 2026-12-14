@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
-			say = "このクラブを調査してからもう二日が過ぎた。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "このクラブを調査してからもう二日が過ぎた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "情報によれば、ここのバーテンダーは特殊な酒を作り出すそうで、それを飲んだ者はもれなく全員彼女の熱狂的なファンになるという。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "どう考えても何か裏がありそうだ。",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "昨日の調査では全く進展がなかったため、今日は道に迷った客に扮して、潜入捜査をすることにした……",
 			typewriter = {
@@ -76,12 +76,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "ふん、見つけたぞ。コソコソしているネズミめ",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――！？",
 			typewriter = {
 				speed = 0.05,
@@ -105,12 +105,12 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
+			soundeffect = "event:/ui/tiji",
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
-			soundeffect = "event:/ui/tiji",
+			hideRecordIco = true,
 			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "――――！",
@@ -120,25 +120,25 @@ return {
 			}
 		},
 		{
-			nextBgName = "star_level_bg_115",
 			mode = 8,
 			bgName = "star_level_bg_115",
+			nextBgName = "star_level_bg_115",
 			blurTimeFactor = {
 				0.7,
 				1
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -146,14 +146,14 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "くらくらした感覚が少しずつ消えていくと、どこか懐かしい天井が目に映った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -164,10 +164,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……クラブの個室？",
 			typewriter = {
 				speed = 0.05,
@@ -175,12 +175,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "起きたか？",
 			typewriter = {
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "ゴージャスな椅子に座る端麗な女性が呼びかけてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "細長い指で優しくグラスをさすりながら、尻尾で椅子を叩いている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -222,9 +222,9 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			actor = 399022,
+			actorName = "？？？",
 			say = "昨日クラブでコソコソと嗅ぎ回っていたのはお前だな？",
 			typewriter = {
 				speed = 0.05,
@@ -232,12 +232,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "油断して取り逃してしまったが、まさか今日はここまで侵入してくるとはな……",
 			typewriter = {
@@ -246,12 +246,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "有り余る好奇心に良いことなんか一つもないぞ",
 			typewriter = {
@@ -265,9 +265,9 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			actor = 399022,
+			actorName = "？？？",
 			say = "だが、その勇気は賞賛に値する",
 			typewriter = {
 				speed = 0.05,
@@ -305,10 +305,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（状況を把握しきれていない上、囚われの身になっている……今は臨機応変に対応しないといけないな）",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――誰にも雇われていない。自分の意志でここを調査しているんだ",
 			typewriter = {
 				speed = 0.05,
@@ -480,9 +480,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_115",
 			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "随分と飲んだな、一般的な人間の基準を考えたら、お前はなかなかの逸材だ",
@@ -491,17 +491,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

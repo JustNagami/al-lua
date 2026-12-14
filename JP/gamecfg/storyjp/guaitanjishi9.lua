@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "theme-hospitalnight-mystic",
 			bgName = "star_level_bg_670",
 			say = "間取図によれば、ダクトの入口は放射線科の真下にあるが、地下へ通じる入口は図面に記されていなかった。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			say = "仕方なく、放射線科へ行ってから、そこで手分けして探すことにした。",
 			typewriter = {
@@ -97,11 +97,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "あら、ようやくまともなお医者様が来てくれたのかしら",
@@ -160,10 +160,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_670",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――地下へ続く入口を探している。この辺りにあると聞いたんだが",
 			typewriter = {
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "あ〜、推測が正しければ、その入口がどこにあるか知ってるかもしれない",
@@ -205,10 +205,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_670",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――何が望みなんだ？",
 			typewriter = {
@@ -217,11 +217,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "まあ、焦らないで……私が抱えてるこの機器が見えてる？",
@@ -231,14 +231,14 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "ガンズウェイは機器の画面をそっと叩き――その拍子に首元の襟が緩み、白い鎖骨を覗かせた。",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "ガンズウェイは機器の画面をそっと叩き――その拍子に首元の襟が緩み、白い鎖骨を覗かせた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -275,11 +275,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "入口の場所を教えてあげるわ！",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "あなたと会ってから変わったもの……理由はなんとなく見当がつくわね〜",
@@ -378,28 +378,28 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "耳をかすめた吐息が鼻を刺激する。不思議なことにその吐息はほのかなスパイスの香りを帯びていた。",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "耳をかすめた吐息が鼻を刺激する。不思議なことにその吐息はほのかなスパイスの香りを帯びていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "寄り添っているガンズウェイの体温が伝わってきたと思いきや、いつの間にか手を彼女に握られていた。",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "寄り添っているガンズウェイの体温が伝わってきたと思いきや、いつの間にか手を彼女に握られていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -451,11 +451,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "詳しく診るなら、やっぱり近いほどいいでしょ～",
@@ -465,11 +465,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "それに……さっきはあの機器で私の心の中のヒミツが見られちゃったから、次は私にも見させてもらわないと♪",
@@ -482,10 +482,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_670",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――別にそこまで付き合うって言った覚えはないけど…？",
 			typewriter = {
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "本当に地下の入口の場所が知りたいなら……私を満足させてみて？",
@@ -523,11 +523,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "変な患者",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "見た目から……心の奥まで……あなたのことをもっと知れると思うと、楽しみで仕方ないわ〜",

@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00706",
 	mode = 10,
+	id = "ISLANDSIDE00706",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "――島にある蜂の巣は全部撤去した……",
 			animation = "talk",
 			characterId = 0,
-			say = "――島にある蜂の巣は全部撤去した……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

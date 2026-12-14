@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				group = 801290,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{
@@ -72,8 +72,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -131,8 +131,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -190,8 +190,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -249,8 +249,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -308,8 +308,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -367,8 +367,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -426,8 +426,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -485,8 +485,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -544,8 +544,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -603,8 +603,8 @@ return {
 				},
 				arg_list = {
 					group = 801290,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -652,9 +652,9 @@ return {
 			}
 		}
 	},
-	time = 8,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 8,
 	picture = "",
 	desc = "无敌",
 	stack = 1,

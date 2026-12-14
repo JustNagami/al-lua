@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01010",
 	mode = 10,
+	id = "ISLANDSIDE01010",
 	map = {
 		{
 			100100,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "hi",
 			characterId = 0,
 			say = "――オリンピック",
-			animation = "hi",
 			face2Face = {
 				{
 					0,
@@ -34,87 +34,87 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "――このエナジースペシャルを飲んでみてくれ",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "……ん？誰……呼んだ……すぅ……",
 			animation = "think",
 			characterId = 100100,
 			subName = "製粉所管理人",
-			say = "……ん？誰……呼んだ……すぅ……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "あ……指揮官か……",
 			subName = "製粉所管理人",
 			characterId = 100100,
-			say = "あ……指揮官か……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "doubt",
 			say = "……元気が出るエナジードリンク？い……いいよ……ちょうど、眠くて……",
 			characterId = 100100,
 			subName = "製粉所管理人",
-			animation = "doubt",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "製粉所管理人",
-			characterId = 100100,
 			say = "ん……甘い……ニンジンの味がする……",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
-			characterId = 0,
-			say = "――気分はどうだ？",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "製粉所管理人",
 			characterId = 100100,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			say = "――気分はどうだ？",
+			characterId = 0,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
 			say = "……なんだか……ふわふわして……すぅ……Zzzz……",
+			subName = "製粉所管理人",
+			characterId = 100100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "…………",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――逆にぐっすり眠るようになった？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――どうやらレシピの調整が必要だな。ブレーメンのところへ戻ろう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -139,8 +139,8 @@ function var_0_0.register(arg_1_0)
 					mediator = ActivityBossTotalRewardPanelMediator,
 					viewComponent = ActivityBossTotalRewardPanel,
 					data = {
-						isAutoFight = false,
 						isLayer = true,
+						isAutoFight = false,
 						rewards = getProxy(ChapterProxy):PopActBossRewards(),
 						continuousBattleTimes = arg_1_0.contextData.continuousBattleTimes,
 						totalBattleTimes = arg_1_0.contextData.totalBattleTimes
@@ -166,8 +166,8 @@ function var_0_0.register(arg_1_0)
 				mediator = BossSingleTotalRewardPanelMediator,
 				viewComponent = BossSingleTotalRewardPanel,
 				data = {
-					isAutoFight = false,
 					isLayer = true,
+					isAutoFight = false,
 					rewards = getProxy(ChapterProxy):PopBossSingleRewards(),
 					continuousBattleTimes = arg_1_0.contextData.continuousBattleTimes,
 					totalBattleTimes = arg_1_0.contextData.totalBattleTimes
@@ -383,8 +383,8 @@ function var_0_0.warnFunc(arg_27_0, arg_27_1)
 
 	pg.MsgboxMgr.GetInstance():ShowMsgBox({
 		modal = true,
-		hideNo = true,
 		hideYes = true,
+		hideNo = true,
 		content = var_27_3,
 		onClose = var_27_6,
 		custom = {
@@ -549,10 +549,10 @@ local function var_0_2(arg_35_0, arg_35_1)
 	local var_35_1 = arg_35_0:getConfig("id")
 
 	return {
-		deathMark = false,
 		shipGS = 100,
-		rarity = 1,
 		intimacy = 100,
+		rarity = 1,
+		deathMark = false,
 		id = var_35_1,
 		tmpID = var_35_1,
 		skinId = arg_35_0:getConfig("skin_id"),

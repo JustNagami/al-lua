@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO21003",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO21003",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_nakhimov_hello3/drom3d_nakhimov_hello3",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "指揮官、仕事は終わった？じゃあ息抜きとして……ナヒーモフと10分だけ日向ぼっこしない？",
-			voice = "event:/dorm/drom3d_nakhimov_hello3/drom3d_nakhimov_hello3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

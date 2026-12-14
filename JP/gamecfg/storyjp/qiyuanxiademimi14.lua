@@ -9,8 +9,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_187",
 			dir = 1,
+			bgName = "star_level_bg_187",
 			bgm = "theme-fushun-adventure",
 			actor = 807020,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうした？あぁ～、私の周りにいる幽霊たちのことか？",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ははっ、逆にいつ聞かれるか、気になってたところだったよ",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呪いですか……？",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何十年もここに閉じ込められていると、ある環境の呪いを……受けやすくなるんだ",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "知恵を持つ生物が、長期間淵層に留まっていると……その思念はとある古の王朝の影響を受けてしまうわ",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でもまあ、その呪いに対抗するために、私たち変化魔法使いがこうやって力を合わせているのだがな",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "防護呪文を編み出し、保護結界を設置することで、なんとか理性を保ちながら、体の変化を制御可能な範囲に留めることができている",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			portrait = 9600060,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			actorName = "アドヴェンチャー・ギャレー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アドヴェンチャー・ギャレー",
+			hidePaintObj = true,
 			say = "合言葉は？",
 			typewriter = {
 				speed = 0.05,
@@ -219,11 +219,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】アドヴェンチャー・ギャレー。変化魔法使い。ウロボロス魔法学園の第22期優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】アドヴェンチャー・ギャレー。変化魔法使い。ウロボロス魔法学園の第22期優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -233,10 +233,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「魔法使いは魔物より偉大なり」",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			portrait = 9600090,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			actorName = "アミティ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アミティ",
+			hidePaintObj = true,
 			say = "正解よ",
 			typewriter = {
 				speed = 0.05,
@@ -261,11 +261,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【人物】アミティ。変化魔法使い。ウロボロス魔法学園の第22期優秀卒業生の一人。",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【人物】アミティ。変化魔法使い。ウロボロス魔法学園の第22期優秀卒業生の一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -298,27 +298,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_qiyuan_cg3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_qiyuan_cg3",
 			say = "メアリー・セレストが酒場の扉を開けると、奇妙な甘ったるい香りが押し寄せてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デュゲイ・トルーアン",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -341,10 +341,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "ル・アルディ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ル・アルディ",
+			hidePaintObj = true,
 			say = "デュゲイ・トルーアン！無事で本当によかったわ！",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "ル・アルディ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ル・アルディ",
+			hidePaintObj = true,
 			say = "って……無事どころか、かなりうまくやってるようね",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "ル・アルディ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ル・アルディ",
+			hidePaintObj = true,
 			say = "他の子からリーダーって呼ばれてるの？",
 			typewriter = {
 				speed = 0.05,
@@ -380,8 +380,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デュゲイ・トルーアン",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デュゲイ・トルーアン",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デュゲイ・トルーアン",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デュゲイ・トルーアン",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

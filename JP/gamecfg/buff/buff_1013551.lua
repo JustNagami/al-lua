@@ -13,8 +13,8 @@ return {
 				"onTorpedoWeaponBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -24,8 +24,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 400
+				number = 400,
+				attr = "torpedoPower"
 			}
 		}
 	},
@@ -37,8 +37,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -48,33 +48,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 400
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onTorpedoWeaponBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "torpedoPower",
-					number = 460
+					number = 400,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -87,8 +62,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -98,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 520
+					number = 460,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -112,8 +87,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -123,8 +98,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 600
+					number = 520,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -137,8 +112,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -148,8 +123,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 660
+					number = 600,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -162,8 +137,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -173,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 720
+					number = 660,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -187,8 +162,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -198,8 +173,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 800
+					number = 720,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -212,8 +187,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -223,8 +198,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 860
+					number = 800,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -237,8 +212,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -248,8 +223,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 920
+					number = 860,
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -262,8 +237,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -273,20 +248,45 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 1000
+					number = 920,
+					attr = "torpedoPower"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onTorpedoWeaponBulletCreate"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "cri"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "torpedoPower"
+				}
+			}
+		}
+	},
 	name = "U96",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 1013551,
+	time = 0,
 	picture = "",
 	desc = "自身鱼雷暴击率提高",
 	stack = 1,
-	id = 1013551,
+	color = "red",
 	icon = 13550,
 	last_effect = ""
 }

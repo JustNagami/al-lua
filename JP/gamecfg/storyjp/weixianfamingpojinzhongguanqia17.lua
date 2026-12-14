@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
-			say = "コピー体ララが完全に消滅すると、コアがあった部分からポロポロと大量のエナジーストーンが落ちてきた。",
 			bgm = "story-richang-8",
+			say = "コピー体ララが完全に消滅すると、コアがあった部分からポロポロと大量のエナジーストーンが落ちてきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "で、最後にもう一個使って…うん！これで十分のはず！",
 			typewriter = {
 				speed = 0.05,
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "ララは目を輝かせながら、集めたエナジーストーンを用途別に仕分けていた。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "ゲームメーカーグレートはララの手にある最後のエナジーストーンを吸収し、柔らかな光を放った――",
@@ -353,27 +353,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tolove_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tolove_1",
 			say = "次の瞬間、ビリビリと発された機械音とともに、ゲームメーカーグレートからもくもくと白い煙が上がった",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -497,29 +497,29 @@ return {
 			}
 		},
 		{
-			actor = 202120,
-			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陛下、ご主人様からメッセージが届きました――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -608,8 +608,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100010,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "やったぁ！楽しみ～！",
 			typewriter = {
@@ -618,8 +618,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -695,10 +695,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うん！たい焼きはもちろん、他にもいろんな美味しいものがあるよ～",
 			typewriter = {
 				speed = 0.05,
@@ -745,9 +745,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
 			mode = 1,
 			spacing = 30,
+			asideType = 4,
 			bgName = "star_level_bg_589",
 			rectOffset = {
 				100,
@@ -756,17 +756,17 @@ return {
 				400
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

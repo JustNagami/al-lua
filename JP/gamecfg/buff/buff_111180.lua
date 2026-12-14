@@ -26,12 +26,12 @@ return {
 				"onTeammateHpRatioUpdate"
 			},
 			arg_list = {
-				rant = 3000,
+				target = "TargetSelf",
 				initialCD = true,
 				time = 20,
-				skill_id = 111181,
 				hpUpperBound = 1,
-				target = "TargetSelf"
+				rant = 3000,
+				skill_id = 111181
 			}
 		}
 	},
@@ -48,12 +48,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 111180,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111180,
+	color = "yellow",
 	icon = 111180,
 	last_effect = ""
 }

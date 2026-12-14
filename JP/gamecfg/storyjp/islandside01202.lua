@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01202",
 	mode = 10,
+	id = "ISLANDSIDE01202",
 	map = {
 		{
 			100400,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "ルシタニアの剪定バサミが壊れたから、私のを借りに来たって？",
 			animation = "think",
 			characterId = 100400,
 			subName = "畑管理人",
-			say = "ルシタニアの剪定バサミが壊れたから、私のを借りに来たって？",
 			face2Face = {
 				{
 					0,
@@ -35,54 +35,54 @@ return {
 			}
 		},
 		{
-			subName = "畑管理人",
-			characterId = 100400,
 			say = "いいですけど……この前、買い替えるように言ったのに……",
+			subName = "畑管理人",
+			characterId = 100400,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "畑管理人",
-			characterId = 100400,
 			say = "そんな暇もないくらい、あの子は最近忙しいみたいですね……",
+			subName = "畑管理人",
+			characterId = 100400,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			animation = "talk",
-			characterId = 100400,
-			subName = "畑管理人",
 			say = "どうぞ。刃物ですから取り扱いは十分気をつけてください",
+			animation = "talk",
+			characterId = 100400,
+			subName = "畑管理人",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――分かった、ありがとう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "それと……使い終わったら、返してくださいね……",
 			subName = "畑管理人",
 			characterId = 100400,
-			say = "それと……使い終わったら、返してくださいね……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――安心して、ちゃんと返すように伝えておくから",
 			animation = "talk",
 			characterId = 0,
-			say = "――安心して、ちゃんと返すように伝えておくから",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

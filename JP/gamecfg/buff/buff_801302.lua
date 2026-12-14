@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801302,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801302,
+	color = "red",
 	icon = 801300,
 	last_effect = "",
 	effect_list = {
@@ -44,8 +44,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 1,
-				target = "TargetSelf",
 				skill_id = 801303,
+				target = "TargetSelf",
 				hpLowerBound = 0.5
 			}
 		},
@@ -57,8 +57,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.5,
-				target = "TargetSelf",
 				skill_id = 801304,
+				target = "TargetSelf",
 				hpLowerBound = 0
 			}
 		}

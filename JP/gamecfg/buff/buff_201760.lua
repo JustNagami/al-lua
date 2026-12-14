@@ -1,7 +1,7 @@
 return {
-	time = 7,
-	name = "2026伯利欣根活动 神光之网 初始化",
 	init_effect = "",
+	name = "2026伯利欣根活动 神光之网 初始化",
+	time = 7,
 	stack = 1,
 	id = 201760,
 	picture = "",

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152702,
 	picture = "",
 	desc = "机动属性降低",
 	stack = 1,
-	id = 152702,
+	color = "red",
 	icon = 152700,
 	last_effect = "Darkness",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -300
+				number = -300,
+				attr = "dodgeRate"
 			}
 		}
 	}

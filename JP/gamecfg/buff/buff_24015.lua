@@ -6,9 +6,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				maxTargetNumber = 0,
 				skill_id = 24011,
-				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -38,14 +38,14 @@ return {
 		}
 	},
 	{},
-	init_effect = "",
-	name = "",
 	time = 3,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 24015,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 24015,
+	color = "red",
 	icon = 20000,
 	last_effect = ""
 }

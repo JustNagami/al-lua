@@ -1,6 +1,6 @@
 return {
-	fadeOut = 1,
 	mode = 10,
+	fadeOut = 1,
 	id = "ISLAND1001005",
 	map = {
 		{
@@ -28,9 +28,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "――ジョン、これで十分かな？",
 			characterId = 0,
 			camera = "StoryCamera2",
-			say = "――ジョン、これで十分かな？",
 			face2Face = {
 				{
 					0,
@@ -43,10 +43,10 @@ return {
 			}
 		},
 		{
+			animation = "clap",
 			say = "おお！さすが指揮官！すごいすごい！",
 			characterId = 100600,
 			subName = "鉱山管理人",
-			animation = "clap",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -66,9 +66,9 @@ return {
 			}
 		},
 		{
+			say = "指揮官が掘ってくれた分を合わせたら揃ったよ！やっと希望が見えてきた…",
 			characterId = 100600,
 			subName = "鉱山管理人",
-			say = "指揮官が掘ってくれた分を合わせたら揃ったよ！やっと希望が見えてきた…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -81,76 +81,76 @@ return {
 			}
 		},
 		{
+			animation = "think",
 			say = "あと少し！完全に直すには屋根の補強用木材も欲しいから",
 			characterId = 100600,
 			subName = "鉱山管理人",
-			animation = "think",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "amaze",
 			say = "あ……も、木材ですか？そこは準備していませんでした……",
 			characterId = 100700,
 			subName = "森の管理人",
-			animation = "amaze",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――ジョン、今からでも間に合う？",
 			animation = "talk",
 			characterId = 0,
-			say = "――ジョン、今からでも間に合う？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			animation = "nod",
 			say = "うん！絶対に間に合うよ！",
 			characterId = 100600,
 			subName = "鉱山管理人",
-			animation = "nod",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "鉱山管理人",
-			characterId = 100600,
 			say = "指揮官たちが木材の準備をしてくれてる間に、この石炭を使って路面の修復からやってみる！",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
 			subName = "鉱山管理人",
 			characterId = 100600,
-			say = "二手に分かれれば間に合うでしょ！オブライン、指揮官を森に連れて行ってくれる？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "二手に分かれれば間に合うでしょ！オブライン、指揮官を森に連れて行ってくれる？",
+			subName = "鉱山管理人",
+			characterId = 100600,
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			animation = "nod",
 			say = "は、はい！",
 			characterId = 100700,
 			subName = "森の管理人",
-			animation = "nod",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "指揮官……早く木材を集めに行きましょう",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "指揮官……早く木材を集めに行きましょう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

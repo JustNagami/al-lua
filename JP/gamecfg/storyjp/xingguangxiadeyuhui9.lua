@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-ironblood-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "眩い光が収まると、意識は暗闇の中へと沈んでいった。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			mode = 8,
 			blackBg = true,
+			mode = 8,
 			nextBgName = "bg_story_task",
 			blurTimeFactor = {
 				0.7,
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "再び目を開けると、飛び込んできたのは、時の流れを感じさせる休憩室の天井だった。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ベッドサイドに置かれた通信機が点滅しながら光を放っている。ボタンを押すと、デュイスブルクからのメッセージが再生された。",
@@ -112,10 +112,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おかげで浄化装置の修理の目処がようやく立ったわ",
 			typewriter = {
 				speed = 0.05,
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "デュイスブルクは戦利品から得られた成果について少し興奮気味に語っていた。3日前と同じように。",
@@ -214,27 +214,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "すでに考えを練っていたため、作戦計画の修正を約3時間で終わらせた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "その後すぐに、デュイスブルクに連絡を取り、ルメイとの面会を前倒しに調整してもらうよう頼んだ。",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "突然の提案でデュイスブルクは流石に少し驚きながらも、好奇心からかその旨をルメイに取り次いでくれた。",
@@ -264,9 +264,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_300",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "約30分後――",
 			typewriter = {
@@ -278,17 +278,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -299,10 +299,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……作戦計画を？",
 			typewriter = {
 				speed = 0.05,
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "ルメイの性格をすでに知っているため、簡単に挨拶を済ませて、すぐに用意した作戦計画を差し出した。",
@@ -324,10 +324,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふむ……なかなか興味深い内容だ",
 			typewriter = {
 				speed = 0.05,
@@ -335,8 +335,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "修正点は兵力分散の是正、エリア偵察体制の強化、サンプル収集任務の3つに集中している。",
@@ -346,8 +346,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "つまり主要目標の成功率を高めることを優先し、作戦中に得られるかもしれない副次的な利益を切り捨てる形だ。",
@@ -360,10 +360,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "デュイスブルクから言われたことだけで、ここまで考えたというのか？",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "記憶を失う前は……相当優秀な指揮官だったのだろうな",
 			typewriter = {
 				speed = 0.05,
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "当然、ルメイはこの計画の裏の事情を知らない。",
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "褒めてもらったが、これ以上ややこしくならないよう黙っておこう。",
@@ -410,10 +410,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……しかし、貴殿はまるで作戦中に敵の伏兵があると確信しているようだ",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なぜそう考えた？",
 			typewriter = {
 				speed = 0.05,
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "やや疑念を含んだ視線を受けながらも、事前に用意していた答えを冷静に伝えた。",
@@ -498,8 +498,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "結局、異世界人の指揮官という設定に助けられ、ルメイはこの計画を受け入れてくれた。",
@@ -512,10 +512,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "非常に価値がある計画だ。現行の作戦に修正を加えよう",
 			typewriter = {
 				speed = 0.05,
@@ -526,10 +526,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それと…3日後の作戦では、貴殿に主力艦隊の指揮を任せたい。引き受けてくれるか？",
 			typewriter = {
 				speed = 0.05,
@@ -553,10 +553,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ。鉄血レジスタンスを選んでくれて感謝する",
 			typewriter = {
 				speed = 0.05,
@@ -567,10 +567,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_300",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これから演説の内容を詰めねばならない。話はまた後で",
 			typewriter = {
 				speed = 0.05,
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "少しためらったものの、「エターナル・スター」を調べて、セイレーンや敵に関する情報を集めたいという考えを伝えた。",
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_300",
 			hidePaintObj = true,
 			say = "ルメイは意外にも、その提案を快諾してくれた。",

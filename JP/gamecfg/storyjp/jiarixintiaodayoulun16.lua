@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_180",
+			bgm = "login_us_0401",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港への帰航が始まる前の夜、「探偵エセックス」の連絡を受け、荷卸通路にやってきた。",
-			bgm = "login_us_0401",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,11 +35,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_180",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、ようやく来ましたね。今夜の最後の調査を始めましょうか？",
 			painting = {
 				alpha = 0.3,
@@ -50,17 +50,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "微笑む「エセックス」はこちらの返事を待っているようだ。",
@@ -85,12 +85,12 @@ return {
 			}
 		},
 		{
-			actor = 107094,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107094,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん、七不思議の最後の事件……",
 			painting = {
 				alpha = 0.3,
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「探偵エセックスが本物か偽物か」についてですよ",
 			painting = {
 				alpha = 0.3,
@@ -120,12 +120,12 @@ return {
 			}
 		},
 		{
-			actor = 107094,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107094,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さあ、「ミステリー・ヘルパー」、その推理を教えて下さい",
 			painting = {
 				alpha = 0.3,
@@ -195,12 +195,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ふふふ♪中々やるじゃない♪事件の真相にたどり着いただけでなく、その間の事実情報もはっきりと推理できたなんて",
 			painting = {
 				alpha = 0.3,
@@ -211,17 +211,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,12 +325,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "だからこうしてあなたを誘ったこともお見通しだったってわけかしら？",
 			painting = {
 				alpha = 0.3,
@@ -354,12 +354,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ふふふ。なるほどなるほど～、ねえ、仲間に助けを呼ばないの？",
 			painting = {
 				alpha = 0.3,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "どうして助けを呼んでほしくないって思う？",
 			painting = {
 				alpha = 0.3,
@@ -400,12 +400,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ふふふ。バーに誘われた時、油断したわね。まさかそこを付け狙われたなんて",
 			painting = {
 				alpha = 0.3,
@@ -417,12 +417,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "今度はちゃんと気をつけるわ",
 			painting = {
 				alpha = 0.3,
@@ -446,12 +446,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "仕掛けてほしくないの？",
 			painting = {
 				alpha = 0.3,
@@ -463,12 +463,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "彼方よりやってきたオブザーバーから挨拶申し上げるわ。楽しかったわよ？「今回は」",
 			painting = {
 				alpha = 0.3,

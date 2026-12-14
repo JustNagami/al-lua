@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO11008",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO11008",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello8",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "ハニー、今日は何をしようか？今すっごくヒマだし、一緒に楽しく過ごそうよ！",
-			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

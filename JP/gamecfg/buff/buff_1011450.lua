@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1011451,
-				target = "TargetSelf",
-				time = 20
+				time = 20,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -17,9 +17,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 1011451,
 				target = "TargetSelf",
-				time = 15,
-				skill_id = 1011451
+				time = 15
 			}
 		}
 	},
@@ -36,12 +36,12 @@ return {
 	desc_get = "",
 	name = "过载炮击 +",
 	init_effect = "",
+	id = 1011450,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011450,
+	color = "red",
 	icon = 11450,
 	last_effect = ""
 }

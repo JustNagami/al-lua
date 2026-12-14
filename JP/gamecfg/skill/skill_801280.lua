@@ -9,10 +9,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillWeaponFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandomByWeight",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillWeaponFire",
+			target_choise = "TargetHarmRandomByWeight",
 			arg_list = {
 				delay = 1,
 				weaponType = "OtherWeapon"
@@ -22,10 +22,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -36,10 +36,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -50,10 +50,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -64,10 +64,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -78,10 +78,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -92,10 +92,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -106,10 +106,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -120,10 +120,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -134,10 +134,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -148,10 +148,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetHarmRandomByWeight",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetHarmRandomByWeight",
 				arg_list = {
 					delay = 1,
 					weaponType = "OtherWeapon"
@@ -162,9 +162,9 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "1",
+	desc = "",
 	painting = 1,
 	id = 801280,
-	picture = "1",
-	castCV = "skill",
-	desc = ""
+	castCV = "skill"
 }

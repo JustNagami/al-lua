@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -19,28 +19,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
+			bgm = "story-egypt-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ナイル川デルタ地帯。繁栄し、豊かで平和な土地。",
-			bgm = "story-egypt-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "この土地では新都・カイロと旧都・メンフィスが互いに呼応し合い、まるで王冠を飾る2つのパールのように輝いている。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "全面的にモダン化を成し遂げた新都と違い、旧都メンフィスのあちこちには、この地にあった文明の風土が色濃く残っている。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "一例を挙げると、1000年の歴史にまたがるかのような巨大な手漕ぎ船が川の上に静かに佇んでいる。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "その船首には金色の有翼ライオンの彫刻が高く掲げられ、その所有者の身分を示している。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "旧都の露台で、一人のロイヤルメイドと、ペットを侍らせているナイル総督がその領域を見下ろしていた。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "クレオパトラは質問に答えるのに集中するあまり、ポットから茶をずっと注ぎ続けていることに気づいていなかった。",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "その後、こぼしたお茶や濡らしたカーペットなどをなんとか片付け終えた。",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "寝そべっていたペットの獅子はその様子を一瞥するも、うたた寝に戻った。見慣れた光景らしい。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "ロイヤルメイドは一瞬、人が変わったかのように凛とした有能さを覗かせた。",
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "そして、またも自分が長らくお茶を注いでいることに気づいた。",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -449,8 +449,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -533,8 +533,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -581,8 +581,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "クレオパトラ",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -617,8 +617,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -629,8 +629,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ライオン",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -665,22 +665,22 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "theme-lion",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

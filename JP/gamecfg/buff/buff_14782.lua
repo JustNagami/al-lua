@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 14782,
 				nationality = 3,
+				skill_id = 14782,
 				check_target = {
 					"TargetNationalityFriendly",
 					"TargetShipTypeFriendly"
@@ -35,9 +35,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				nationality = 3,
 				maxTargetNumber = 0,
 				skill_id = 14783,
-				nationality = 3,
 				check_target = {
 					"TargetNationalityFriendly",
 					"TargetShipTypeFriendly"
@@ -61,12 +61,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 14780,
 	time = 5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 14780,
+	color = "red",
 	icon = 14780,
 	last_effect = ""
 }

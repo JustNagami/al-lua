@@ -6,9 +6,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			actorScale = 0.6,
 			bgm = "theme-fogsea",
 			actor = 9600010,
@@ -19,9 +19,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -56,8 +56,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.65,
 					dur = 0.1,
 					number = 3
@@ -73,8 +73,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.3,
 					dur = 0.1,
 					number = 3
@@ -82,9 +82,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
+			side = 2,
 			say = "目を開けると、慌てて駆け込んできたロイヤル・フォーチュンの姿があった。",
 			typewriter = {
 				speed = 0.05,
@@ -196,17 +196,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "甲板へ出た瞬間、その光景に圧巻された。",
 			typewriter = {
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "遠くに、二匹の蛇の魔獣に持ち上げられた白髪の少女がこちらを冷ややかに見渡している。",
 			typewriter = {
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "一方、偉大なるロイヤル・フォーチュン号の周りに、各艦はすでに戦闘隊形を取っていた。",
 			typewriter = {
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "セリミエが後方、クイーン・アンズ・リベンジが真ん中、リヤラ・ベイとヤーンバアデンが最前に立っている。",
 			typewriter = {
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "オーメン・ランゲ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海の残響",
 			dir = 1,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "オーメン・ランゲ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海の残響",
 			dir = 1,
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "オーメン・ランゲ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海の残響",
 			dir = 1,
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "オーメン・ランゲ",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海の残響",
 			dir = 1,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "白髪の少女が手を振ると、蛇の魔獣がリヤラ・ベイに向かって攻撃を仕掛けた。",
 			typewriter = {
@@ -334,11 +334,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,9 +386,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "壁雲の守り手",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 9600180,
 			nameColor = "#A9F548FF",
 			say = "させない！",
@@ -397,17 +397,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "強打を受けた蛇の魔獣の尻尾は、素早く水中へ引っ込んでいった。",
 			typewriter = {
@@ -470,8 +470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "セリミエはただ後列に隠れているのではなく、青く光る法陣の中で水晶玉に向かって呪文を唱え続けていた。",
 			typewriter = {
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "その効果のおかげか、周りの海霧はほとんど晴れていた。",
 			typewriter = {
@@ -546,14 +546,14 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "深海の残響",
 			dir = 1,
+			fontsize = 24,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "うっ……そう言われると、そう……かも……",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -593,11 +593,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "深海の残響",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "それを引き起こした張本人のところへ行けばいいでしょ？",
 			typewriter = {
@@ -651,11 +651,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "深海の残響",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "もう飽きた。今すぐ出ていくか、それともやるか！",
 			typewriter = {
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "二匹の蛇の魔獣がふたたび攻撃体勢に入り、白髪の少女もゆっくりと得物を構えた。",
 			typewriter = {

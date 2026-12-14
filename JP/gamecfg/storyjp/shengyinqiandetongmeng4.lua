@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_518",
+			bgm = "story-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「カラビニエーレ」の案内の下、審判号はレーゲンスブルク市に向かった。",
-			bgm = "story-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "道中の風景を見る限り、ここの地形は黒き領域に飲まれていない実験場βのものとかなり似ている。",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "ここの水路網の密度はかなりの規模感だった。",
@@ -51,11 +51,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "star_level_bg_518",
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "私はレーゲンスブルク大司教。帝国の選挙侯であり、この地の管理者でもある",
@@ -64,17 +64,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "町ではすでに自分たちの存在を察知していたようだ。この地を統治するレーゲンスブルク大司教が検問所の前でこちらの身分を確かめに来たらしい。",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "そこに現れたレーゲンスブルク大司教の姿は、まさに艦船「レーゲンスブルク」だった。",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "制御可能なMETA化技術を採用していると思わしき「レーゲンスブルク」は今、II型のセイレーンのような意匠の機械戦車に座っていた。",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "さらに、周囲には戦闘ドローンが旋回しており、横にいる盾と長槍を持った騎士の従者とは鮮明な対比をなしている。",
@@ -157,9 +157,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -177,13 +177,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 403030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ盲目的にセイレーンの技術を使っていると、こんな奇妙な組み合わせにもなるでしょうね",
 			typewriter = {
 				speed = 0.05,
@@ -266,9 +266,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			bgName = "star_level_bg_518",
 			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -278,17 +278,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

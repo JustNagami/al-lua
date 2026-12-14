@@ -37,8 +37,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5711] = {
 		id = 5711,
 		entrance_picture = "medalAlbum/5711",
-		is_out_of_print = 0,
 		group_name = "星光下的余晖",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -95,8 +95,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5769] = {
 		id = 5769,
 		entrance_picture = "medalAlbum/5769",
-		is_out_of_print = 0,
 		group_name = "华裳巧展喜事长",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -134,8 +134,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5812] = {
 		id = 5812,
 		entrance_picture = "medalAlbum/5812",
-		is_out_of_print = 0,
 		group_name = "樊笼内的神光",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -192,8 +192,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5875] = {
 		id = 5875,
 		entrance_picture = "medalAlbum/5875",
-		is_out_of_print = 0,
 		group_name = "深谷来信",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -235,8 +235,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5913] = {
 		id = 5913,
 		entrance_picture = "medalAlbum/5913",
-		is_out_of_print = 0,
 		group_name = "扬起郁金之旗",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -293,8 +293,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5970] = {
 		id = 5970,
 		entrance_picture = "medalAlbum/5970",
-		is_out_of_print = 0,
 		group_name = "高塔上的蔷薇",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -351,8 +351,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[5971] = {
 		id = 5971,
 		entrance_picture = "medalAlbum/5971",
-		is_out_of_print = 0,
 		group_name = "夏日重建",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -393,8 +393,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50021] = {
 		id = 50021,
 		entrance_picture = "MedalAlbum/50021",
-		is_out_of_print = 0,
 		group_name = "迷彩都市的寻踪者",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -432,8 +432,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50087] = {
 		id = 50087,
 		entrance_picture = "medalAlbum/50087",
-		is_out_of_print = 0,
 		group_name = "奇渊下的秘密",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -490,8 +490,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50136] = {
 		id = 50136,
 		entrance_picture = "medalAlbum/50136",
-		is_out_of_print = 0,
 		group_name = "起舞于天原之上",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -550,8 +550,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50209] = {
 		id = 50209,
 		entrance_picture = "medalAlbum/50209",
-		is_out_of_print = 0,
 		group_name = "飓风与自由群岛",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -594,8 +594,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50295] = {
 		id = 50295,
 		entrance_picture = "medalAlbum/50295",
-		is_out_of_print = 0,
 		group_name = "响彻于天穹之音",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -654,8 +654,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50359] = {
 		id = 50359,
 		entrance_picture = "medalAlbum/50359",
-		is_out_of_print = 0,
 		group_name = "光影风尚——拍摄进行时！",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -693,8 +693,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50405] = {
 		id = 50405,
 		entrance_picture = "medalAlbum/50405",
-		is_out_of_print = 0,
 		group_name = "春宴怀玉香满庭",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -732,8 +732,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50441] = {
 		id = 50441,
 		entrance_picture = "medalAlbum/50441",
-		is_out_of_print = 0,
 		group_name = "春满客栈online",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -776,8 +776,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50482] = {
 		id = 50482,
 		entrance_picture = "medalAlbum/50482",
-		is_out_of_print = 0,
 		group_name = "漫游者招募计划",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -820,8 +820,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50607] = {
 		id = 50607,
 		entrance_picture = "MedalAlbum/50607",
-		is_out_of_print = 0,
 		group_name = "圣印前的同盟",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -864,8 +864,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50616] = {
 		id = 50616,
 		entrance_picture = "MedalAlbum/50616",
-		is_out_of_print = 0,
 		group_name = "奢华！享梦！浮金湾！",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -907,8 +907,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[50659] = {
 		id = 50659,
 		entrance_picture = "MedalAlbum/50659",
-		is_out_of_print = 0,
 		group_name = "美梦巡演奇妙夜",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -951,8 +951,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51078] = {
 		id = 51078,
 		entrance_picture = "medalAlbum/51078",
-		is_out_of_print = 0,
 		group_name = "怪谈纪实：逃离白夜山庄！",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -990,8 +990,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51110] = {
 		id = 51110,
 		entrance_picture = "medalAlbum/51110",
-		is_out_of_print = 0,
 		group_name = "沉溺于星光之城",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1034,8 +1034,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51113] = {
 		id = 51113,
 		entrance_picture = "medalAlbum/51113",
-		is_out_of_print = 0,
 		group_name = "滨海极速",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1076,8 +1076,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51143] = {
 		id = 51143,
 		entrance_picture = "medalAlbum/51143",
-		is_out_of_print = 0,
 		group_name = "幽影迷城",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1120,8 +1120,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51154] = {
 		id = 51154,
 		entrance_picture = "MedalAlbum/51154",
-		is_out_of_print = 0,
 		group_name = "异常的日常进行中",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1163,8 +1163,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51611] = {
 		id = 51611,
 		entrance_picture = "MedalAlbum/51611",
-		is_out_of_print = 0,
 		group_name = "飓风与雾霭回廊",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,
@@ -1207,8 +1207,8 @@ pg.base.activity_medal_group = {}
 	pg.base.activity_medal_group[51409] = {
 		id = 51409,
 		entrance_picture = "medalAlbum/51409",
-		is_out_of_print = 0,
 		group_name = "真理学院的转校生",
+		is_out_of_print = 0,
 		activity_link = {
 			{
 				1,

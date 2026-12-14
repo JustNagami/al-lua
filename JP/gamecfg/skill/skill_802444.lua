@@ -9,39 +9,39 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
-			target_choise = "TargetSelf",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
+			target_choise = "TargetSelf",
 			arg_list = {
 				tag = "LTMCombo",
 				operation = -1
 			}
 		},
 		{
-			type = "BattleSkillWeaponFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillWeaponFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				delay = 1,
 				weaponType = "TorpedoWeapon"
 			}
 		},
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				weapon_id = 185041
 			}
 		},
 		{
-			type = "BattleSkillConsumeBuff",
-			casterAniEffect = "",
-			target_choise = "TargetAllFoe",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillConsumeBuff",
+			target_choise = "TargetAllFoe",
 			arg_list = {
 				buff_id = 802442,
 				consume_count = 15
@@ -51,39 +51,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185041
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -94,39 +94,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185042
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -137,39 +137,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185043
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -180,39 +180,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185044
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -223,39 +223,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185045
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -266,39 +266,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185046
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -309,39 +309,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185047
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -352,39 +352,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185048
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -395,39 +395,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185049
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -438,39 +438,39 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillEditTag",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillEditTag",
+				target_choise = "TargetSelf",
 				arg_list = {
 					tag = "LTMCombo",
 					operation = -1
 				}
 			},
 			{
-				type = "BattleSkillWeaponFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillWeaponFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					delay = 1,
 					weaponType = "TorpedoWeapon"
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 185050
 				}
 			},
 			{
-				type = "BattleSkillConsumeBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllFoe",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillConsumeBuff",
+				target_choise = "TargetAllFoe",
 				arg_list = {
 					buff_id = 802442,
 					consume_count = 15
@@ -481,9 +481,9 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "",
 	painting = 1,
 	id = 802444,
-	picture = "0",
-	castCV = "skill",
-	desc = ""
+	castCV = "skill"
 }

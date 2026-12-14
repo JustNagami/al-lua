@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_128",
-			say = "夜更けになっても、モスクワの部屋はまだ灯がついていた。",
 			bgm = "story-china",
+			say = "夜更けになっても、モスクワの部屋はまだ灯がついていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,14 +27,14 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "部屋に入ると、そこには碁石を手に、見慣れた木製囲碁盤を見つめている彼女の姿があった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -75,10 +75,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――こんな遅くまで研究をしてたの？",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――テストは順調みたいだな",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――サプライズ、か……こっちにはむしろ、モスクワはこの盤面で罠を張っているように見えるな",
 			typewriter = {
 				speed = 0.05,
@@ -286,42 +286,42 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "引き続き打ち続け、局面にプレッシャーを感じるようになった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "こちらの優勢を固め、モスクワに苦戦を強いれる一手を打とうとしたが…一瞬躊躇ってしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "すると、彼女は手をこちらの手に重ね包み込んできた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,14 +427,14 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "彼女は指を折らせ、そのまま手のひらを当てさせてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

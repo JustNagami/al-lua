@@ -19,8 +19,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByCannon",
-				number = 0.01
+				number = 0.01,
+				attr = "injureRatioByCannon"
 			}
 		},
 		{
@@ -31,8 +31,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = -0.01
+				number = -0.01,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -46,14 +46,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 6,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 801729,
 	picture = "",
 	desc = "",
 	stack = 12,
-	id = 801729,
+	color = "yellow",
 	icon = 801720,
 	last_effect = ""
 }

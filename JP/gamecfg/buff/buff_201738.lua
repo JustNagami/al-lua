@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "老EX困难模式判定修改与BAN技能",
 	init_effect = "",
+	name = "老EX困难模式判定修改与BAN技能",
+	time = 3,
 	stack = 1,
 	id = 201738,
 	picture = "",

@@ -1,98 +1,98 @@
 return {
-	id = "DORM3DVIDEO1102",
 	mode = 2,
 	shipGroup = 10517,
+	id = "DORM3DVIDEO1102",
 	label = "dorm3d_VIDEO_CHAT_LABEL",
 	scripts = {
 		{
-			say = "ん？ハニー、電話に出るのが早いね～",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone25",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone25"
+			say = "ん？ハニー、電話に出るのが早いね～"
 		},
 		{
-			say = "もしかして⋯⋯ずっとあたしの電話を待ってたの～？",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone26",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone26"
+			say = "もしかして⋯⋯ずっとあたしの電話を待ってたの～？"
 		},
 		{
-			say = "えっ、ほんとに待ってたの？ごめんね、待たせちゃって",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone27",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone27"
+			say = "えっ、ほんとに待ってたの？ごめんね、待たせちゃって"
 		},
 		{
-			say = "でも、すっごく嬉しいよ～！あたしの電話を待ってくれてるハニー⋯⋯",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone28",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone28"
+			say = "でも、すっごく嬉しいよ～！あたしの電話を待ってくれてるハニー⋯⋯"
 		},
 		{
-			say = "じっと待ちながら、あたしが先に動くのを待ってたハニー⋯⋯",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone29",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone29"
+			say = "じっと待ちながら、あたしが先に動くのを待ってたハニー⋯⋯"
 		},
 		{
-			say = "もう可愛すぎるでしょ～♡",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone30",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone30"
+			say = "もう可愛すぎるでしょ～♡"
 		},
 		{
-			say = "そういえば、あたしも褒められるべきじゃない？",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone31",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone31"
+			say = "そういえば、あたしも褒められるべきじゃない？"
 		},
 		{
-			say = "ちゃんと計画して、辛抱強くタイミングを見計らって⋯⋯",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone32",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone32"
+			say = "ちゃんと計画して、辛抱強くタイミングを見計らって⋯⋯"
 		},
 		{
-			say = "ハニーが一番あたしを求める瞬間に、キラッと登場する",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone33",
 			wait = 2,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone33"
+			say = "ハニーが一番あたしを求める瞬間に、キラッと登場する"
 		},
 		{
-			say = "ふふん♪なかなか素晴らしかったでしょ？",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone34",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone34"
+			say = "ふふん♪なかなか素晴らしかったでしょ？"
 		},
 		{
-			say = "ハニーの視線は、ちゃんとあたしに釘付けじゃないとダメよ♪",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone35",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone35"
+			say = "ハニーの視線は、ちゃんとあたしに釘付けじゃないとダメよ♪"
 		},
 		{
-			say = "これだけ息ピッタリなら⋯",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone36",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone36"
+			say = "これだけ息ピッタリなら⋯"
 		},
 		{
-			say = "どんなご褒美をハニーにあげるかちゃんと考えないとね～",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone37",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone37"
+			say = "どんなご褒美をハニーにあげるかちゃんと考えないとね～"
 		},
 		{
-			say = "どうしよっかな⋯⋯ご褒美はやっぱりあたしが動くしかないかな～？",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone38",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone38"
+			say = "どうしよっかな⋯⋯ご褒美はやっぱりあたしが動くしかないかな～？"
 		},
 		{
-			say = "ハニーに、ああしたり⋯こうしたり⋯いろんなことをしたいし⋯⋯",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone39",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone39"
+			say = "ハニーに、ああしたり⋯こうしたり⋯いろんなことをしたいし⋯⋯"
 		},
 		{
-			say = "甘～いアイスクリームみたいに、包み込んじゃいたい⋯⋯",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone40",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone40"
+			say = "甘～いアイスクリームみたいに、包み込んじゃいたい⋯⋯"
 		},
 		{
-			say = "ふふっ、溶けちゃいそ～♡",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone41",
 			wait = 1,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone41"
+			say = "ふふっ、溶けちゃいそ～♡"
 		},
 		{
-			say = "ハニーの今の顔、すっごく面白かった！録画したいくらい♡",
-			wait = 2,
 			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone42",
+			wait = 2,
+			say = "ハニーの今の顔、すっごく面白かった！録画したいくらい♡",
 			options = {
 				{
 					content = "自分も今のニュージャージーの顔が好きだ",
@@ -129,34 +129,34 @@ return {
 			}
 		},
 		{
-			say = "ん？反撃のチャンスを掴まれた？",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone43",
 			wait = 0.5,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone43"
+			say = "ん？反撃のチャンスを掴まれた？"
 		},
 		{
-			say = "さすがハニー、どんな隙も逃さない♪",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone44",
 			wait = 0.5,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone44"
+			say = "さすがハニー、どんな隙も逃さない♪"
 		},
 		{
-			say = "でもね、今はもっと良いチャンスが目の前にあるわよ⋯⋯",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone45",
 			wait = 0.5,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone45"
+			say = "でもね、今はもっと良いチャンスが目の前にあるわよ⋯⋯"
 		},
 		{
-			say = "この後のデートのために、特別なキスと⋯⋯さらに甘～いひとときを用意してるから♡",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone46",
 			wait = 0.5,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone46"
+			say = "この後のデートのために、特別なキスと⋯⋯さらに甘～いひとときを用意してるから♡"
 		},
 		{
-			say = "だから、早く会いに来てね！",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone47",
 			wait = 0.5,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone47"
+			say = "だから、早く会いに来てね！"
 		},
 		{
-			say = "さもないと⋯⋯あたしが先に仕掛けちゃうから！",
+			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone48",
 			wait = 0.5,
-			voice = "event:/dorm/drom3d_NewJersey_other/dorm3d_newjersey_telephone48"
+			say = "さもないと⋯⋯あたしが先に仕掛けちゃうから！"
 		}
 	}
 }

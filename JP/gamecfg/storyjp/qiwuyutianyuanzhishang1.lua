@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_111",
+			bgm = "story-newsakura",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「ヘレナ」との相談を終えたあと、「天の扉」への招待を受ける旨を重桜側に伝えた。",
-			bgm = "story-newsakura",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "一日かけて準備を整え、重桜に到着して5日目の朝、自分はヘレナと共に秘境へと向かう旅路についた。",
@@ -47,28 +47,28 @@ return {
 			}
 		},
 		{
-			actor = 102059,
-			side = 2,
 			bgName = "star_level_bg_537",
-			hidePaintObj = true,
+			side = 2,
+			actor = 102059,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、私たちが向かう場所は……港なの？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "旅は最初から驚きの連続だった。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "巨大な施設を隠せるような重桜領内の山へ向かうものとばかり思っていたが、まずは港だった。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "その後、重桜の艦船たちの案内で本島を離れた。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "ヘレナと航路をあれこれ推測していると、窓の外の景色が気付かぬうちに変化していた。",
@@ -123,27 +123,27 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 102059,
-			say = "指揮官、私たち…鏡面海域に入ったの？",
 			bgm = "map-longgong",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指揮官、私たち…鏡面海域に入ったの？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "東西と南北に走る二本の幹線道路に貫かれ、三つのはっきりとした環状区域に分かれている。",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "それぞれの環状区域もまた一つにまとまっている陸地ではなく、内部を縦横に走る水路によって、大小様々な区域に細分化されていた。",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "金色の輝きを放つ楼閣がそこかしこに立ち並び、外側が低く、内側が高くなる配置の法則に従っている。",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "そして、その最も中心には、雲を衝くかのような高塔がそびえ立っていた。",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "――「竜宮城」。重桜から提供された資料には、そう記されていた。",
@@ -231,29 +231,29 @@ return {
 			}
 		},
 		{
-			actor = 305080,
-			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、ヘレナ、天の扉へ向かうためには、目の前の城を必ず通る",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -277,10 +277,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "城内へ通じる水門は開いている。後はあの「お三方」が手配された者が、二人を天の扉まで案内してくれるだろう",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ、私には城内に入る許可が与えられていないのでな",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "元々、城内に入ることはそれほど手間のかかることではなかった……しかしこの城は「ナラク」事件の際に甚大な被害を受けてな",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大和さんが緊急修復を行った際、儀式の必要性から、環境改造が施されたのだ",
 			typewriter = {
 				speed = 0.05,
@@ -385,10 +385,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今の竜宮城は事実上、天の扉の延伸部分と見なされており、管理も当然ながらはるかに厳しくなっている",
 			typewriter = {
 				speed = 0.05,
@@ -422,27 +422,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_daofeng_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_daofeng_2",
 			say = "こうして、ヘレナと共に竜宮城の水門を通り抜けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "水門が閉まったその瞬間、周囲の環境は再びガラリと変わった。",
@@ -464,27 +464,27 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 102059,
-			say = "指揮官、私たち……海の中に入ってる！？",
 			bgm = "theme-longgong-another",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指揮官、私たち……海の中に入ってる！？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -492,8 +492,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_3",
 			hidePaintObj = true,
 			say = "見上げると、いつの間にか青い空は薄暗い海水に変わっていた。",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_3",
 			hidePaintObj = true,
 			say = "無数の海魚が都市から放たれる光に引き寄せられ、障壁の外側で群れをなして泳ぎ回っている。",
@@ -566,10 +566,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "改めまして、大山と申します。そして隣にいるのは四万十です。ここからは私たちがご案内させていただきます",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さまが見た資料の情報が少し古かっただけですよ",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なので、浮上や潜行といった些細なことを瞬時に行えるようになっても、何も不思議ではありませんよ？",
 			typewriter = {
 				speed = 0.05,
@@ -764,10 +764,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そんなに面倒なことをする必要はないわ。今の竜宮城には天の扉へとつながってる門があるから、そこをくくれば大丈夫",
 			typewriter = {
 				speed = 0.05,
@@ -804,9 +804,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（いや……違う）",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天の扉は現実世界には存在しないから、唯一ある「依り代」がその門なの",
 			typewriter = {
 				speed = 0.05,
@@ -901,10 +901,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なんでその門を竜宮城内に「置ける」のかは……それは完全に大和の意向としか。それ以上はわからないわ",
 			typewriter = {
 				speed = 0.05,
@@ -954,10 +954,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さまが水門を通って海の中に入れたのと同じように、門をくぐれば天の扉に入れますよ",
 			typewriter = {
 				speed = 0.05,
@@ -981,10 +981,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "いいえ、竜宮城は一つだけですよ。今の竜宮城はもはや現世の物ではなくなっていますから、こういう芸当が可能なのです",
 			typewriter = {
 				speed = 0.05,
@@ -1060,10 +1060,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "昔は……今より遥かに手間がかかりましたね",
 			typewriter = {
 				speed = 0.05,
@@ -1087,10 +1087,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あの頃は、私も中には入れませんでした",
 			typewriter = {
 				speed = 0.05,
@@ -1114,10 +1114,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そもそも、ここの入口は大和さんが「返魂の儀」を円滑に進めるために特別に設置したもので…",
 			typewriter = {
 				speed = 0.05,
@@ -1154,10 +1154,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あら、ごめんなさい。長々と話してしまいました",
 			typewriter = {
 				speed = 0.05,
@@ -1168,10 +1168,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官さま、ヘレナさま、こちらへ",
 			typewriter = {
 				speed = 0.05,
@@ -1179,27 +1179,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_daofeng_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_daofeng_4",
 			say = "重桜はほかの陣営との交流があまり進んでいなく、謎に包まれているところが多い。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1207,8 +1207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "中でも、大和に関わることとなると、不思議なほど謎が多い。",
@@ -1218,8 +1218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "アズールレーン上層部でも、彼女が戦艦であること、名前が大和であること以外に、何の情報も持ち合わせていないようだ。",
@@ -1229,8 +1229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "実際のところ、「ナラク」事件で活躍していたにも関わらず、誰も彼女の姿を見ていなかった。",
@@ -1240,8 +1240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "「艦船たちを儀式で蘇らせた」――簡単そうに言うが、やっている事は凄まじいものだ。",
@@ -1251,8 +1251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "これは、艦船が損傷し戦闘不能になり、引き揚げて修復した後に再び戦闘序列に加わるのとは異なる。",
@@ -1262,8 +1262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "ナラク事件における重桜艦船の多くは深刻な損傷を受け、中には「カラダ」さえ失ったものもいるそうだ。",
@@ -1273,8 +1273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "普通なら例え艦体を修理しても復活する可能性は皆無と思われるが……だが、大和はそれを成し遂げた。",
@@ -1284,8 +1284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "それも艦船自身のリュウコツに格納すべき情報だけで、文字通り「蘇らせた」のだ。",
@@ -1295,8 +1295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "そんな離れ業をどうやって実現したのかはさておき、本来すぐに消滅するはずだった情報を寸分違わず保存できたことだけでも、深く考えさせられる。",
@@ -1306,8 +1306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "特に、「薔薇の塔」が最後に放った眩い輝きを目撃した後では……",
@@ -1317,8 +1317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "大和のやっていることは計り知れない……この先何が待ち受けているのか期待しよう。",
@@ -1328,9 +1328,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "story-amahara-stage1",
 			sequence = {
 				{
@@ -1388,8 +1388,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

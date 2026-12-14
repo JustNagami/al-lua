@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-fogsea-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -29,9 +29,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "ステラポリス",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -41,9 +41,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「星軌標識」さえ灯せば、天文台の位置が星空の下に浮かび上がるってわけ！",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "お、おう……うん、頑張って！",
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "セリミエの指示した方角を12ノットで12分間進むと、ひとつの小さな島が唐突に姿を現した。",
-			bgm = "theme-fogsea",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -225,10 +225,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヘヘッ。あたしが占った通りでしょ！？星軌標識にたどり着いた！",
 			typewriter = {
 				speed = 0.05,
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "しかし、目の前の光景をはっきり捉えた途端、セリミエの顔が凍りついた。",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "小島の上には、半ば海に沈んだ古い建造物が見て取れる。",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "建造物は大きく崩れており、周囲は破片で埋め尽くされている。",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "まるで何か巨大なものに強引に打ち崩され、その後島ごと引きずられた挙句、長年海水に浸かっていたかのような有様だ。",
@@ -311,10 +311,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……私たちが、ですか？",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……で、でも場所は当たってるし？エッヘン！",
 			typewriter = {
 				speed = 0.05,
@@ -351,11 +351,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "行こ…………指揮官、これはもう使い物にならないよ",
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "ステラポリス",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もちろん！どの標識も担当の天文台が管理してるし、巡回員が毎週見回ってるんだよ！",

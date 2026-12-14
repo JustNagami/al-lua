@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-6",
 			side = 2,
 			bgName = "bg_tolove_2",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-6",
 			nameColor = "#A9F548FF",
 			say = "ーーーーーー！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ファイナルスパーク・ララ",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#FF9B93",
 			say = "……ヨ……ク……モ……",
@@ -83,8 +83,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -128,9 +128,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
+			side = 2,
 			say = "一行に広がる動揺などお構いなしに、ララのコピー体は忌々しい赤い光の奔流へと化し――",
 			typewriter = {
 				speed = 0.05,
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "眩い光が巨大な火の玉となり、天地をも揺るがす衝撃波と共に、周りの全てを木っ端微塵になぎ払っていくーー",
 			typewriter = {
@@ -178,28 +178,28 @@ return {
 			}
 		},
 		{
-			actor = 205010,
-			side = 2,
 			bgName = "bg_tolove_2",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 205010,
+			nameColor = "#A9F548FF",
 			say = "はぁ…みんな、怪我はない？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ファイナルスパーク・ララ",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#FF9B93",
 			say = "……「……」「……」「……」……",
@@ -257,8 +257,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "あろうことか、先ほど火の玉へと変じたはずのララコピー体が、一行の前に再びその姿を現した。",
 			typewriter = {
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "警告！警告！最終防衛システム起動！",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "最終チャレンジステージに突入します――",
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "ゲームメーカーグレートのモニターに、巨大な赤文字でカウントダウンが表示された——",
 			typewriter = {
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ゲームメーカーグレート",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "「10、9、8……」",
@@ -481,11 +481,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_tolove_2",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#A9F548FF",
 			say = "全艦、出撃！",
 			typewriter = {
 				speed = 0.05,

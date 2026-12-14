@@ -36,8 +36,8 @@ return {
 			}
 		}
 	},
-	id = 200983,
-	name = "2024匹兹堡活动 苍红之息",
 	cd = 0,
-	painting = "wuxingzhixi"
+	name = "2024匹兹堡活动 苍红之息",
+	painting = "wuxingzhixi",
+	id = 200983
 }

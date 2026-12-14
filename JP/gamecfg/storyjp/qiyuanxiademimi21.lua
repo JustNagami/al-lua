@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
-			say = "翌日。再び夜の帳が降り、魔物の軍団も再び要塞の外に集結した。",
 			bgm = "story-tulipa-pv",
+			say = "翌日。再び夜の帳が降り、魔物の軍団も再び要塞の外に集結した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "数百年続いた夜と同じように、セントーは騎士団に指示を飛ばし、魔物の大軍との戦いに身を投じた。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "一方、自分はマッセナ、ドイッチュラントたちと共に要塞を離れ、荒野の中であるものを探していた。",
 			typewriter = {
@@ -93,9 +93,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			actor = 804010,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
 			nameColor = "#A9F548FF",
 			say = "うん……直感は、こっちに行けって言ってるよ",
 			typewriter = {
@@ -104,29 +104,29 @@ return {
 			}
 		},
 		{
-			actor = 804010,
-			side = 2,
 			bgName = "star_level_bg_187",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
+			nameColor = "#A9F548FF",
 			say = "左！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -134,29 +134,29 @@ return {
 			}
 		},
 		{
-			actor = 804010,
-			side = 2,
 			bgName = "star_level_bg_187",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
+			nameColor = "#A9F548FF",
 			say = "そして……右！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_187",
-			actor = 804010,
 			dir = 1,
 			optionFlag = 1,
+			bgName = "star_level_bg_187",
+			actor = 804010,
 			nameColor = "#A9F548FF",
 			say = "ここでもう一度左……",
 			typewriter = {
@@ -177,17 +177,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -198,9 +198,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			actor = 804010,
 			dir = 1,
 			optionFlag = 1,
+			actor = 804010,
 			nameColor = "#A9F548FF",
 			say = "――見つけた！",
 			typewriter = {
@@ -213,10 +213,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_187",
 			nameColor = "#A9F548FF",
-			actorName = "魔法聖典",
 			optionFlag = 2,
-			say = "【宝の場所】虚妄の里にある魔法陣の場所がマップに登録された",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			say = "【宝の場所】虚妄の里にある魔法陣の場所がマップに登録された",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "同じ時刻、不落の要塞――",
 			typewriter = {
@@ -245,17 +245,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,27 +325,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
-			say = "しばらくして――セントーは最後の金色の矢を放ち、敵もまた撤退し始めた。",
 			bgm = "theme-tulipa",
+			say = "しばらくして――セントーは最後の金色の矢を放ち、敵もまた撤退し始めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
 			say = "魔法陣の崩壊により均衡が崩れ、この大規模な幻術は維持できなくなっていた。",
 			typewriter = {
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
 			say = "不落の要塞の幻影が消え、王国のために命を捧げたエルダーエルフたちの最期の地へと姿を変えた。",
 			typewriter = {
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
 			say = "その中に、謎の通路が現れた。",
 			typewriter = {

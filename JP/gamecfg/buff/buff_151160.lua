@@ -6,9 +6,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				maxTargetNumber = 0,
 				skill_id = 151160,
-				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -24,9 +24,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 151163,
 				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 151163,
 				index = {
 					1
 				},
@@ -41,9 +41,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 151164,
 				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 151164,
 				index = {
 					1
 				},
@@ -66,12 +66,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151160,
 	time = 0.2,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151160,
+	color = "red",
 	icon = 151160,
 	last_effect = ""
 }

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_186",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-cardrive-racing",
+			hideRecordIco = true,
 			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "重い足取りでピットへと戻り、誰もいない隅で一息つこうとした。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "…が、ガレージの曲がり角で、ここにいるはずのない少女と鉢合わせた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -49,10 +49,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ヴィックスバーグ？",
 			typewriter = {
 				speed = 0.05,
@@ -73,14 +73,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "ヴィックスバーグはキラキラした衣装に身を包み、つま先立ちで仮設の小さなステージに飛び乗ろうとしていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -115,28 +115,28 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "周りを見渡し誰もいないことを確かめると、彼女は胸を撫で下ろし、改めてこちらに向き直った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "彼女のきらきらと輝く瞳が眩しく見え、そこに映ってる自分までも星々に囲まれているかのようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -187,10 +187,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ヴィックスバーグ……？何を…？",
 			typewriter = {
 				speed = 0.05,
@@ -226,14 +226,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "彼女はそばに置いてあった旗を手に取ると、つま先立ちでレース取材用の小さなステージに上がり、自分を奮い立たせるように深く息を吸い込んだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -254,14 +254,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "彼女は申し訳なそうにぺろりと舌を出し、頬にうっすらと赤みが差していた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,10 +286,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――いいよ",
 			typewriter = {
 				speed = 0.05,
@@ -297,14 +297,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "軽く手を叩いてあげた。一回、二回、三回――彼女の両手もリズムに合わせて、胸の前でハートの形を作っていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -324,14 +324,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "また三拍。今度は腕を広げ、足を上げ、旗で華麗に半円を描いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "腕で宙に弧を描き、最後に胸元に止まった。小首を傾げ、きらきらした瞳でこちらを見つめた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -397,10 +397,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――しっかり届いてるよ。かわいいし、もっとお願いできる？",
 			typewriter = {
 				speed = 0.05,
@@ -422,14 +422,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "ヴィックスバーグは頬から耳元まで赤くなり、恥じいながらも真剣にこちらのリクエストに応えてくれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -450,28 +450,28 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "彼女は旗を頭上に掲げたり、手をそっと胸元に添えたり……ポーズを次々と決めていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "しかし、パフォーマンスに夢中になりすぎたあまり、足元の小石にまったく気づかず、回転する時に勢い余って――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -491,14 +491,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "彼女がバランスを崩した瞬間、咄嗟に駆け出し、しっかりと彼女を腕の中に抱きとめた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -509,10 +509,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫？",
 			typewriter = {
 				speed = 0.05,
@@ -538,10 +538,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――無事でよかったよ",
 			typewriter = {
 				speed = 0.05,
@@ -549,14 +549,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "ヴィックスバーグがしっかり立ち直ったのを確認して、手を離そうとしたその時、彼女にそっと裾を掴まれているのに気づいた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -577,14 +577,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "少女の呼吸がふわりと当たり、癒されていくような気がした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -619,14 +619,14 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "ヴィックスバーグは顔を上げると、唇を一度きゅっと結んで、何かを決めたような表情になった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -661,28 +661,28 @@ return {
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "彼女はゆっくりと瞼を閉じ、唇をそっとこちらに向けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 102361,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102361,
 			nameColor = "#A9F548FF",
 			say = "彼女に応えている間、時が長く長く止まったように感じた。唇が離れたとき、彼女の顔には紅が差していた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -30,8 +30,8 @@ var_0_0.PURCHASE_TRADE_TASK_ID = 20017002
 var_0_0.SELL_TRADE_TASK_ID = 20017003
 var_0_0.FINISH_TYPE = {
 	ON_GUIDE = 2,
-	ON_BEGIN = 1,
-	ON_END = 3
+	ON_END = 3,
+	ON_BEGIN = 1
 }
 var_0_0.loadedConfig = {
 	{

@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_595",
+			side = 2,
+			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "絶えない爆発の中、霧が凝縮した赤黒い巨獣が、獲物となる巨大機械に激しい猛攻を繰り返した。",
-			bgm = "battle-thechariotvii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -29,9 +29,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -69,32 +69,32 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_598",
-			factiontag = "サディア教国",
 			dir = 1,
+			factiontag = "サディア教国",
 			actor = 699010,
+			bgName = "star_level_bg_598",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "改めて！作戦段階「殲滅」、「クエンチング」を始めるわ！",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

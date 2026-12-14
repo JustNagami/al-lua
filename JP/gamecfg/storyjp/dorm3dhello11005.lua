@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO11005",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO11005",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello5",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "ハニー、あたしが焼いたクッキーはいる？仕事で疲れたハニーにはご褒美が必要でしょ？味も⋯⋯多分ハニーの好みに合わせられたと思うけど",
-			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "敌方自我识别护甲",
 	time = 5,
+	name = "敌方自我识别护甲",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -18,8 +18,8 @@ return {
 			arg_list = {
 				buff_id = 151535,
 				armor_type = 1,
-				target = "TargetSelf",
 				minTargetNumber = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"
@@ -35,8 +35,8 @@ return {
 			arg_list = {
 				buff_id = 151535,
 				armor_type = 2,
-				target = "TargetSelf",
 				minTargetNumber = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"
@@ -52,8 +52,8 @@ return {
 			arg_list = {
 				buff_id = 151536,
 				armor_type = 3,
-				target = "TargetSelf",
 				minTargetNumber = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"

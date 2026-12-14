@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 1010720,
 				time = 30,
-				target = "TargetSelf",
-				skill_id = 1010720
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1010724,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		}
 	},
@@ -104,12 +104,12 @@ return {
 	desc_get = "",
 	name = "守卫之盾 +",
 	init_effect = "",
+	id = 1010720,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010720,
+	color = "blue",
 	icon = 10720,
 	last_effect = ""
 }

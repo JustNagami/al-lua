@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				group = 117070,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -137,8 +137,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -193,8 +193,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -249,8 +249,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -305,8 +305,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -361,8 +361,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -417,8 +417,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -473,8 +473,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -529,8 +529,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -585,8 +585,8 @@ return {
 				},
 				arg_list = {
 					group = 117070,
-					attr = "isInvincible",
-					number = 1
+					number = 1,
+					attr = "isInvincible"
 				}
 			},
 			{
@@ -620,9 +620,9 @@ return {
 			}
 		}
 	},
-	time = 5,
 	name = "不沉舰",
 	init_effect = "jinengchufablue",
+	time = 5,
 	picture = "",
 	desc = "无敌",
 	stack = 1,

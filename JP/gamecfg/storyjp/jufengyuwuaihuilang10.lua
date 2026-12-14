@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-fogsea-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一時的な同盟が結成され、偉大なるロイヤル・フォーチュン号は再び出航した。",
-			bgm = "story-fogsea-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "星軌標識の光に照らされたことで、海域の霧靄はかなり晴れ、乱れた星空を映す水面が姿を現した。",
@@ -40,11 +40,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指揮官見て、この海……すっごくキレイ！船団のみんなにも見せたいね！",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "きらめく海面を見つめていると、視線がひとりでに吸い込まれていった。",
@@ -81,8 +81,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "bg_underwater",
 			factiontag = "指揮官",
+			bgName = "bg_underwater",
 			bgm = "story-tempest-oldpast",
 			actor = 0,
 			nameColor = "#A9F548FF",
@@ -93,17 +93,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underwater",
 			hidePaintObj = true,
 			say = "星空と海面が再び反転したかのように、意識は星空から墜ち、鋼鉄に覆われた海へと辿り着いた。",
@@ -122,27 +122,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuguang_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhuguang_4",
 			say = "果ての見えない鋼の艦隊が海上に陣を敷いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -150,11 +150,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900011,
 			actorName = "テスター？",
 			hidePaintObj = true,
 			say = "計算に誤差が生じたけど、まだ時間はあるわ",
@@ -164,11 +164,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900011,
 			actorName = "テスター？",
 			hidePaintObj = true,
 			say = "準備を継続？",
@@ -178,11 +178,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900230,
 			actorName = "コンパイラー？",
 			hidePaintObj = true,
 			say = "準備継続……？",
@@ -192,11 +192,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900230,
 			actorName = "コンパイラー？",
 			hidePaintObj = true,
 			say = "いいえ、もう手は尽くした",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_4",
 			hidePaintObj = true,
 			say = "見た感じ、どうやらテスターとコンパイラーは艦隊を率いて厳戒態勢を敷いているようだ。",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_4",
 			hidePaintObj = true,
 			say = "エクセキューターと量産型のほかに、型式が不明な巨大な海上機械や浮島要塞群がうっすらと見て取れた。",
@@ -270,11 +270,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900011,
 			actorName = "テスター？",
 			hidePaintObj = true,
 			say = "演算して判断した結果、まだ全然足りないわね",
@@ -284,11 +284,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900011,
 			actorName = "テスター？",
 			hidePaintObj = true,
 			say = "我々では「星空」に対抗できないわ",
@@ -298,11 +298,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900230,
 			actorName = "コンパイラー？",
 			hidePaintObj = true,
 			say = "……蓋然的",
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900230,
 			actorName = "コンパイラー？",
 			hidePaintObj = true,
 			say = "海は星空に繋ぎとめられ……我々は未だその海の上",
@@ -326,11 +326,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "？？？",
-			side = 2,
+			actor = 900230,
 			actorName = "コンパイラー？",
 			hidePaintObj = true,
 			say = "わたしたちはもう、敗北",
@@ -354,27 +354,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "見上げれば、頭上の星空は海面まで僅かの距離まで近づいてきている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "徐々に徐々に落ちてきているかのように。",
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "これほどの軍勢の中に居ながらも、拭いようのない不安が込み上げてくる。",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "もう「星空」を正面から見つめることはできなかった。",
@@ -417,8 +417,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_589",
 			factiontag = "指揮官",
+			bgName = "star_level_bg_589",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -428,17 +428,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -460,14 +460,14 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#FEF15E",
-			bgName = "star_level_bg_589",
 			side = 2,
+			bgName = "star_level_bg_589",
 			dir = 1,
+			bgm = "theme-amahara-core",
+			actor = 9600170,
 			actorName = "？？？",
 			say = "――「天域」",
-			bgm = "theme-amahara-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -494,8 +494,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "謎めいた影が、再び記録の中の世界に割り込んできた。",
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "謎めいた影に束の間の理性が戻ったようだった。",
@@ -610,27 +610,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "記録の世界が光へと溶けて消えていく。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "目の前の世界が元に戻っても、海に映る星空を見ていた。",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "ただ、先ほどまで視線を引き付けていた不思議な力はなくなっていた。",

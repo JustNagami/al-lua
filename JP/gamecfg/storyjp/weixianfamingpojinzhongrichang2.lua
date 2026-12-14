@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_112",
+			bgm = "story-richang-refreshing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港・体育館",
-			bgm = "story-richang-refreshing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ボルチモア！こいつでどうだ！",
 			typewriter = {
 				speed = 0.05,
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "ブレマートンとボルチモアが、テニスコートで熱戦を繰り広げていた。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "偶然通りがかったナナと春菜は、そんな試合に思わず立ち止まり、見入ってしまっていた。",
@@ -124,10 +124,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私も、なんだか身体を動かしたくなってきた！",
 			typewriter = {
 				speed = 0.05,
@@ -138,10 +138,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれ？そういえばここのコート、誰でも使えるみたい",
 			typewriter = {
 				speed = 0.05,
@@ -152,10 +152,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ほら、そこに「ご自由にお使いください」って書かれたラケットがあるし…",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "二人がラケットを手に取り、軽く振ってみたその時ーー",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "コートから春菜達に向け、テニスボールが飛んできた！",
@@ -198,12 +198,12 @@ return {
 			}
 		},
 		{
-			actor = 11100050,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 11100050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ…！",
 			typewriter = {
 				speed = 0.05,
@@ -211,8 +211,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "春菜がとっさにラケットを振ると、ボールは見事に打ち返された。",
@@ -235,10 +235,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "わぁ、すごいね！",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ごめん！私がミスったせいで…！",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと、大丈夫か？怪我してない？",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "むしろ観客がいてくれたほうがもっと燃えるってカンジよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それにしてもさっきの打ち返しは見事だったわ！春菜ってテニス上手いのね！",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ああ…なかなかやるな",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ねえ、ボルチモア。アタシたちだけでずっとやっててもこれ以上上達しなさそうだし、どうせならそちらの二人も誘ってみない？",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私はいいよ！テニスは大好きだから嬉しい！",
 			typewriter = {
 				speed = 0.05,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			actor = 11100020,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 11100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あたしも！ちょうどやりたかったんだ～",
 			typewriter = {
 				speed = 0.05,
@@ -396,8 +396,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "こうしてボルチモア達に春菜とナナも加わり、四人での試合が始まった。",
@@ -417,27 +417,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_112",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_112",
 			say = "しばらくして――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -461,10 +461,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふん、こういうことがあるから、スポーツは燃えるわね♪",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "軽いウォーミングアップの後、試合に合流、すると春菜たちはすぐに慣れ、ボルチモアやブレマートンと互角の戦いを繰り広げることに…",
@@ -486,10 +486,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "二人とも上手いね！な、春菜？",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "う、うん…！ショットもだけど、スタミナもすごくて…",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "でも…負けないわ！",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "深呼吸をして姿勢を整え、ステップを踏んで再びサーブを打つ。",
@@ -539,10 +539,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なかなかやる～じゃあ、アタシの新しい必殺技、見せてあげる！",
 			typewriter = {
 				speed = 0.05,
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "ブレマートンの強烈なスマッシュにより、ボールは猛スピードで飛び、遠くの茂みへと消えた。",
@@ -564,10 +564,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっちゃー…まだ必殺技はうまく制御できないみたい…えへへ",
 			typewriter = {
 				speed = 0.05,
@@ -575,8 +575,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "猫",
+			side = 2,
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -587,12 +587,12 @@ return {
 			}
 		},
 		{
-			actor = 11100050,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 11100050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きゃっ――！",
 			typewriter = {
 				speed = 0.05,
@@ -600,8 +600,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = -2250,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 0
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "ブレマートンのボールに驚いた猫が茂みから飛び出し春菜へと飛び込む。あまりにも突然の出来事で、春菜は思わず尻餅をついた。",
@@ -623,10 +623,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "春菜！大丈夫！？",
 			typewriter = {
 				speed = 0.05,
@@ -637,10 +637,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だ、大丈夫…でも、猫ちゃんの方が…",
 			typewriter = {
 				speed = 0.05,
@@ -648,8 +648,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "飛び出してきた猫は春菜の服の中に潜り込み、そのまま彼女にぺったりくっついて離れない。",
@@ -662,10 +662,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ん？また猫カフェから逃げ出した子か？",
 			typewriter = {
 				speed = 0.05,
@@ -686,12 +686,12 @@ return {
 			}
 		},
 		{
-			actor = 11100050,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 11100050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きゃあああ！",
 			typewriter = {
 				speed = 0.05,
@@ -699,8 +699,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -709,8 +709,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "みんなが春菜を助けようと駆け寄ったがーー",
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			say = "騒ぎを感じてか、猫は服のさらに奥へと潜り込んでしまった。",
@@ -734,10 +734,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ど、どうしよう…うぅ…",
 			typewriter = {
 				speed = 0.05,
@@ -748,10 +748,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103241,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ジャン・バールに連絡したから、すぐ来てくれるわよ！",
 			typewriter = {
 				speed = 0.05,
@@ -775,10 +775,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "待つしか……！",
 			typewriter = {
 				speed = 0.05,
@@ -786,8 +786,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "猫",
+			side = 2,
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -801,10 +801,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "う…わ、わかりました…お願いします…",
 			typewriter = {
 				speed = 0.05,
@@ -815,10 +815,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃあ、試合の結果は？",
 			typewriter = {
 				speed = 0.05,
@@ -842,10 +842,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_112",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……いや、この子の一人勝ちだな…！",
 			typewriter = {
 				speed = 0.05,
@@ -853,8 +853,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "猫",
+			side = 2,
 			bgName = "star_level_bg_112",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 500
+				number = 500,
+				attr = "cannonPower"
 			}
 		}
 	},
@@ -29,9 +29,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "属性变更",
 	init_effect = "",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 3,

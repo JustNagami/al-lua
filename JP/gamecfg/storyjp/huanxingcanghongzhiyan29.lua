@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-unknown-approaching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "特異点「ナラク」周辺海域",
-			bgm = "battle-unknown-approaching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "指揮官や長門たちが「ナラク」に突入した後、艦船たちはエンタープライズの統括のもとですぐに配置についた。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "予想通り、「ナラク」の力が時間とともに強くなっていき、開いた裂け目も数が増え、敵もまた手強くなっていった。",
@@ -58,10 +58,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮ユニットと思わしき敵性存在を検知。脅威度は高。注意して対処してください",
 			typewriter = {
 				speed = 0.05,
@@ -69,17 +69,17 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			shakeTime = 3,
+			nameColor = "#FF9B93",
 			actorName = "式鬼",
+			shakeTime = 3,
+			hidePaintObj = true,
 			say = "——————",
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_m_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 2
@@ -175,10 +175,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敵の力がどこから来ているか、私たちが一番よく知っていますので",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "その場所と攻撃の仕方はおそらく皆さまの考えていることとは違うかと",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お手本を見せることをどうかお許しいただければと存じます！",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大山さん！？ま、まさか大山さんたちが増援に来てくれるなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "では、渡良瀬が先に参ります",
 			typewriter = {
 				speed = 0.05,
@@ -268,9 +268,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_canghongzhiyan_cg7",
+			mode = 1,
+			hidePainting = true,
 			sequence = {
 				{
 					"",
@@ -278,17 +278,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -371,13 +371,13 @@ return {
 			}
 		},
 		{
-			actor = 501020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg7",
+			dir = 1,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "お！なんだか面白くなりそう！",
 			typewriter = {
 				speed = 0.05,
@@ -385,13 +385,13 @@ return {
 			}
 		},
 		{
-			actor = 501020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg7",
+			dir = 1,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "撫順も行くよー！",
 			typewriter = {
 				speed = 0.05,

@@ -2,12 +2,12 @@ local var_0_0 = class("WSAtlasWorld", import(".WSAtlas"))
 
 var_0_0.Fields = {
 	isDragging = "boolean",
-	tfMapModel = "userdata",
-	tfModel = "userdata",
 	tfAreaScene = "userdata",
+	wsTimer = "table",
+	tfMapModel = "userdata",
 	nowArea = "number",
 	dragTrigger = "userdata",
-	wsTimer = "table",
+	tfModel = "userdata",
 	twRotateId = "number",
 	isTransAnim = "boolean",
 	areaLockPressingAward = "table",
@@ -15,9 +15,9 @@ var_0_0.Fields = {
 	twFocusIds = "table"
 }
 var_0_0.Listeners = {
-	onUpdateActiveEntrance = "OnUpdateActiveEntrance",
-	onUpdatePortMark = "OnUpdatePortMark",
 	onUpdatePressingAward = "OnUpdatePressingAward",
+	onUpdatePortMark = "OnUpdatePortMark",
+	onUpdateActiveEntrance = "OnUpdateActiveEntrance",
 	onUpdateProgress = "OnUpdateProgress"
 }
 var_0_0.EventUpdateselectEntrance = "WSAtlasWorld.EventUpdateselectEntrance"

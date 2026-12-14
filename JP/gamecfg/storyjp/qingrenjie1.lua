@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			bgm = "battle-boss-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "執務室の扉が勢いよく開けられると、慌ただしく訪問者たちが中に入ってきた。",
@@ -123,14 +123,14 @@ return {
 			}
 		},
 		{
-			actor = 808010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "バレンタインチョコピンチが起きてるの！！",
 			fontsize = 60,
+			actor = 808010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "バレンタインチョコピンチが起きてるの！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チョコだけでなく、チョコを作るための型もチョコの入ったお菓子も全部売り切れなの……",
 			typewriter = {
 				speed = 0.05,
@@ -247,30 +247,30 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "こちらニーミよりラフィーへ！聞こえてるなら返事して！A2、C1、D2の商品を大至急補充して――",
+			bgName = "star_level_bg_171",
 			bgm = "story-richang-1",
+			actor = 401230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "こちらニーミよりラフィーへ！聞こえてるなら返事して！A2、C1、D2の商品を大至急補充して――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -285,10 +285,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "ラフィー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ラフィー",
+			hidePaintObj = true,
 			say = "Zzzz……",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "ラフィー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ラフィー",
+			hidePaintObj = true,
 			say = "チョコ……品出し……Zzzz",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "ジャベリン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ジャベリン",
+			hidePaintObj = true,
 			say = "ジャベリンよりニーミちゃんへ！ラフィーちゃんはもう倒れちゃってるよ……",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "ジャベリン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ジャベリン",
+			hidePaintObj = true,
 			say = "在庫もなくなってるし……",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "母港のチョコショップにやってきたのだが――",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "店内の各所にバレンタインのポスターが貼られているにもかかわらず、棚はどれも空っぽになっていた。",
@@ -464,12 +464,12 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、バレンタインのためにみんなで頑張りましょう！",
 			typewriter = {
 				speed = 0.05,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "しばらく考えた末、自分はちょっと特別な「卸業者」に連絡を入れた。",
@@ -509,10 +509,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "チョコの物資要請オーダーを受領しました。輸送プログラム、起動中――",
 			typewriter = {
 				speed = 0.05,
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "彼方から轟音と共に、パラシュートで巨大なコンテナがショップ前の空き地に投下された。",
@@ -560,10 +560,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "直近で母港のチョコ消費速度が急速に上昇していることをモニタリングしました",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "なので、応急調達プログラムでチョコの緊急購入を行い、物資備蓄に充てました",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "TBの物資支援のおかげで、チョコの品薄問題はひとまず解決された。",
@@ -648,8 +648,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "だが、明日にもやってくる販売ピークに果たして対応できるのかはまだ未知数だ……",
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "万全な準備をしておかないと……",

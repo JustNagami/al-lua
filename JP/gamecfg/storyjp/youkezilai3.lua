@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,8 +15,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "main-arbitrationsystem-theme",
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_chongdong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_chongdong",
 			say = "通信空間の深層――ここはアビータ同士が重要な情報を交換するための空間。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "データの奔流がここに集約し、広大な星空として具現化する。",
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "無数の星々がそれぞれの定位置に収まり、その煌めく誕生も壮絶な消滅も、この空間には何の影響もない。",
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "だが今この瞬間、星空は不気味な頻度で明滅している。",
@@ -118,10 +118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900286,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……あれは想定コストが膨大過ぎて、凍結されたんじゃなかった？",
 			typewriter = {
 				speed = 0.05,
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "流れる情報の異常と、話者の焦りを映し出しているかのように、星空は不気味に変化した。",
@@ -260,10 +260,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "さらに一桁増えるわね",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "もちろん、この件のコストをオブザーバーシステムの実験場に負担させることはないけど",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ならば試みるべきだと思うわ",
 			typewriter = {
 				speed = 0.05,
@@ -653,10 +653,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうですね――指揮官を見張ってもらえるかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -667,10 +667,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "確証はまだないけど、ワールドはすでに設備「ムンドゥス」を通じて指揮官に接触した可能性があるわ。そしてあの子が再び接触を図ることも",
 			typewriter = {
 				speed = 0.05,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
-			say = "世をはばかる錬金術師である自分だが、変わった経験をしたことがある。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "世をはばかる錬金術師である自分だが、変わった経験をしたことがある。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			say = "とある錬金術実験の失敗で、なぜかまったく知らない国に飛ばされたことがあり――",
 			typewriter = {
@@ -84,11 +84,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "この子は新しく取った弟子だ。以前巫女というものをやっていたらしいが……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -98,11 +98,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "自分の指導の下、彼女は少しずつ立派な錬金術師へと成長している。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,11 +150,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301572,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――巫女をやってた時、幽霊を見たことはないの？",
 			typewriter = {
 				speed = 0.05,
@@ -203,11 +203,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "春月は恥ずかしそうに笑みを浮かべた。彼女の頭を撫でようとした瞬間、机に置かれたロウソクの火が、突然揺れ動いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -229,28 +229,28 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			bgName = "star_level_bg_192",
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "暗闇が辺りを一瞬包み込んだが、あっという間にすぐに元に戻った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,11 +261,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "春月は頬を赤らめ、自分の懐から出ていった。恥ずかしさからか、彼女は背を向けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -313,11 +313,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "半透明の姿をした可愛らしい存在が扉の近くまで漂い、少し怯えながらこちらを覗き込んでいる。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,11 +327,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "春月はこちらの指を握りしめながら、目を輝かせていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -341,11 +341,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "こちらに悪意がないことが伝わったのか、半透明の存在が少しずつ近づいてきて――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

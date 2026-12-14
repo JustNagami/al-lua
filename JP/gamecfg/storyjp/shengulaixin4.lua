@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
-			say = "深夜、部屋の隅にあるカーテンの向こうから物音が聞こえた。慎重に近づきそっとカーテンを開けると――",
 			bgm = "theme-room-rosy",
+			say = "深夜、部屋の隅にあるカーテンの向こうから物音が聞こえた。慎重に近づきそっとカーテンを開けると――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,14 +49,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "看護師のワシントンがなぜかそこにいた。こちらに気づくと、ワシントンの瞳に一瞬期待の光が輝いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,10 +80,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105132,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……臨床練習？",
 			typewriter = {
 				speed = 0.05,
@@ -105,14 +105,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "返事をする間もなく、ワシントンに力任せにベッドへと引っ張られ、無防備のまま距離を縮められた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -147,28 +147,28 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "そう言いながら、ワシントンは聴診器を手に取り、こちらに向けてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "ところが、チューブが彼女の服に引っかかってしまい――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "不意に服が引っ張られ、ワシントンは思わず小さく悲鳴を挙げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "布地が引っ張られ、ただでさえタイト過ぎる衣服が肌にかすかな跡を残した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,12 +227,12 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "だ、大丈夫！心の準備ができていなくてちょっとびっくりしただけだ！",
 			typewriter = {
@@ -286,14 +286,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "しばらくして、ほんのりとした赤みが、彼女の白い肌をじわじわと滲ませていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,14 +306,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "彼女に近づき、その手から聴診器を受け取った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -348,28 +348,28 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "ワシントンは手を離し、こちらに委ねてくれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "彼女の服に絡まっていたチューブをすぐに取り外すことができた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -380,10 +380,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105132,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――取れたよ",
 			typewriter = {
 				speed = 0.05,
@@ -405,14 +405,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "ワシントンは顔を赤らめ、少し照れくさそうに小声で礼を言うと、すぐに眉をひそめて声を張り上げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -446,14 +446,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "ワシントンはぐっと近づいてきて、こちらをベッドに押し倒した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

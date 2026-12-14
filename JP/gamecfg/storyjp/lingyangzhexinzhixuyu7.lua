@@ -8,13 +8,13 @@ return {
 	},
 	scripts = {
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "ナビィ",
-			bgm = "qe-ova-3",
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			bgm = "qe-ova-3",
+			actor = -2,
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "最近おにぎりの作り方を見てたの",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "ナビィ",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "実践してみたいんだけど……",
 			typewriter = {
@@ -58,10 +58,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "ナビィ",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "具は何にしたらいいかな？",
@@ -86,11 +86,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "うん、そうだね",
 			typewriter = {
@@ -99,13 +99,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "ナビィ",
-			optionFlag = 1,
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			optionFlag = 1,
+			actor = -2,
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "少しずつ挑戦していく方がいいよね",
 			typewriter = {
@@ -117,11 +117,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{tb}に美味しいって言ってもらえるように頑張るよ！",
 			typewriter = {
@@ -130,13 +130,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "ナビィ",
-			optionFlag = 2,
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			actor = -2,
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "えっ？好きな具を全部入れるの……",
 			typewriter = {
@@ -148,11 +148,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "ナビィ",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もしかしたら、唯一無二のおにぎりができるかも！",
 			typewriter = {
@@ -161,13 +161,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "ナビィ",
-			optionFlag = 2,
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			actor = -2,
+			actorName = "ナビィ",
 			hidePaintObj = true,
 			say = "完成したら、{tb}にも絶対食べてもらうからね！",
 			typewriter = {

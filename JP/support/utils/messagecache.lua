@@ -98,8 +98,8 @@ end
 
 local function var_0_3(arg_3_0)
 	local var_3_0 = {
-		curRQLen_ = 0,
 		curRQPos_ = 0,
+		curRQLen_ = 0,
 		cacheQueue_ = {},
 		retrieveQueue_ = {},
 		cacheQueueLenLimit_ = arg_3_0 or var_0_0.MessageCache.DEFAULT_QUEUE_LENGTH

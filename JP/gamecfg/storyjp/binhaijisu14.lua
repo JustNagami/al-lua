@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "控え室ではブリストルが物資リストを何度も見繰り返していた。眉間を寄せ、険しい表情のまま彼女はパチンとファイルを閉じた。",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-racing",
+			say = "控え室ではブリストルが物資リストを何度も見繰り返していた。眉間を寄せ、険しい表情のまま彼女はパチンとファイルを閉じた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -30,10 +30,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ない",
 			typewriter = {
 				speed = 0.05,
@@ -41,8 +41,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "その様子を見て、隣で箱にラベル貼りをしていたウィリアム・D・ポーターがブリストルに近寄った。",
@@ -55,10 +55,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "何がないの？",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "1.2トン分あったレース公式コラボのチョコバーが丸ごと消えてる。ここにあったはずなのに",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "別の場所に運ばれたんじゃないの？",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ありえないよ。3回チェックしたけど、他のどこにもこの物資の受領記録はない",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "ブリストルは興奮していた。",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "二人はバタバタとパドックを抜け、会場入口にやってくると、宣材撮影をしている最中のヴィックスバーグに話しかけた。",
@@ -172,10 +172,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ヴィックスバーグ、ここから大型車両が出ていくのを見なかった？",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええと……大型車両ですか？トラックが1台あっちに向かって走っていったような…",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900553,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あ。コンテナには公式マークも入ってましたよ",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "車を出す予定は今日、なかったはずだけど……まさかそのトラックが犯人の車なの？",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101492,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可能性はすごく高い！そもそもあんな大量のチョコバーを消費する場所は他にないから……これは絶対に計画的な大盗難事件だ！",
 			typewriter = {
 				speed = 0.05,
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "ウィリアムは横に停めてあった「ハッピーD」に飛び乗り、エンジンを動かし軽快な音を鳴らした。",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "風を巻き上げながら彼女は飛び出し、湾岸道路の方角へと猛スピードで駆けていった。",
@@ -287,27 +287,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_168",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_168",
 			say = "「ハッピーD」に身を低くして張りつき、ウィリアムはレースマークがあるトラックに追いついた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "トラックはゆっくりと減速し路肩に駐車した。運転席の窓が下がると、そこから樫野が顔を出した。",
@@ -355,10 +355,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "えぇっ？！チョコバーを盗んだ犯人は……樫野？！",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ラベル……？",
 			typewriter = {
 				speed = 0.05,
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "ウィリアムはコンテナに入って、箱の周りを一周した。箱の上のラベルには確かに『カーパーツ』と書かれていた。",
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "しかしその筆跡はくねくねと曲がっていて、笑顔のマークも添えられていた。",
@@ -431,10 +431,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……あ",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_168",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ぼくが昨日貼ったラベルだ……ぼく、『チョコバー』と『カーパーツ』を逆にしちゃった……",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_168",
 			hidePaintObj = true,
 			say = "2秒ほどの沈黙の後、樫野が目をぱちくりさせていた。",

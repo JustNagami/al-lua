@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "20秒",
 	time = 0,
+	name = "20秒",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 152051,
-				target = "TargetSelf",
-				time = 20
+				time = 20,
+				target = "TargetSelf"
 			}
 		}
 	}

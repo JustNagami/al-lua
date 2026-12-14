@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK304",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK304",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 19903,
 			nameColor = "#FFFFFF",
+			actorName = 19903,
 			say = "えのぐ……！アンカレッジ……しっかりつかう…！",
 			typewriter = {
 				speed = 0.05,
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			actorName = 19903,
 			nameColor = "#FFFFFF",
+			actorName = 19903,
 			say = "うん！アンカレッジ……だいすきな{dorm3d}をかく！えへへ……",
 			typewriter = {
 				speed = 0.05,

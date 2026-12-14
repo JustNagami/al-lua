@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -222,9 +222,9 @@ return {
 									switchParam = 1.5
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 6,
 									addWeapon = {
 										3314005,
@@ -232,10 +232,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 11,
 									switchTo = 3,
 									index = 2,
-									switchParam = 11,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3314007,
@@ -247,16 +247,16 @@ return {
 									}
 								},
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 4,
 									index = 3,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 75016
 								},
 								{
-									index = 4,
 									switchParam = 15,
 									switchTo = 5,
+									index = 4,
 									switchType = 1,
 									addWeapon = {
 										3314009,
@@ -268,9 +268,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 1,
+									index = 5,
 									switchParam = 0.5,
 									removeWeapon = {
 										3314009,
@@ -293,8 +293,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16774007,
-							moveCast = true,
 							delay = 5,
+							moveCast = true,
 							corrdinate = {
 								5,
 								0,
@@ -305,11 +305,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 180,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 180,
 									setAI = 20009
 								}
 							}

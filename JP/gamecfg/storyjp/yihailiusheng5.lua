@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -25,20 +25,20 @@ return {
 			}
 		},
 		{
-			actor = 9702010,
-			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 9702010,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "なぜあの時そう思ったのか、自分でもはっきり説明できない",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "作戦失敗への悔しさからかもしれないし、SGへの信頼からかもしれない",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あるいは……もう忘れてしまった出来事が、心の奥底で何かを訴えかけていたのかもしれない",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そうして、約3年の歳月をかけてやっと円環を修復することができた",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "エネルギーが充填されるのを待ちながら、1つの答えを……待っていた",
 			typewriter = {
 				speed = 0.05,
@@ -128,12 +128,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_bsmre_16",
+			bgm = "beverly_short_inst",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "エネルギーの充填が完了すると、長い間沈黙していた円環が眩い光を放った。",
-			bgm = "beverly_short_inst",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -143,17 +143,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bsmre_16",
 			hidePaintObj = true,
 			say = "すると、光の中から懐かしい声が聞こえてきた。",
@@ -175,10 +175,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "久しぶりね、「ヘレナ」",
 			typewriter = {
 				speed = 0.05,
@@ -189,10 +189,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "「ヨークタウン」？",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "そんな……どうして？あなたはもう……",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "そうね、私は「寂滅審判」の前に倒れ、本来ならば消えてなくなっているはずだった",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "私たちは「零」の「主機」空間に奇襲をしかけたけど、突然この円環が起動して、それでみんなと離れ離れに……",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "その後、ずっとここで円環を修復してたの……",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "修復が終わって、今日初めて起動させたら、あなたが！",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あなたは知らないかもしれないけど、「ラプラスの悪魔」をくぐり抜けた後、私たちとアンチエックスの間に色々な事があって……",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "でも、やっぱりあなたはこの円環のことは覚えていないのね……",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "みんな忘れてしまってるわ……最も重要なことを",
 			typewriter = {
 				speed = 0.05,
@@ -531,10 +531,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "正直、あなたたちが審判者計画に対して全く異なる見解を持っていたことに驚いたわ",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "あなたにも記憶の欠落が……？",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ええ、記憶の欠落は「寂滅審判」が実行される前から発生していた",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "決戦の直前か、あるいはもっと前からかもしれない……その正確な時期はわからないわ",
 			typewriter = {
 				speed = 0.05,
@@ -647,10 +647,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "それからどうなったの？",
 			typewriter = {
 				speed = 0.05,
@@ -661,10 +661,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "結果として、私たちが失った記憶は想像以上に膨大であることが判明したわ",
 			typewriter = {
 				speed = 0.05,
@@ -705,10 +705,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "これは皆知っていたはず……だって開発段階から、私たちは何度もその内部に足を踏み入れてきたから",
 			typewriter = {
 				speed = 0.05,
@@ -734,10 +734,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "アビータ・タワー・XⅥ……",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "でも残念なことに、タワーが長い間休眠状態に陥ってるせいで、直接彼女に聞ける機会はなかった。これだって私が長年かけてようやく掴めた重要な情報よ",
 			typewriter = {
 				speed = 0.05,
@@ -807,10 +807,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "失くした記憶を取り戻したいという願い自体は難しいことではないわ。「塔」には全てが記録されてるから",
 			typewriter = {
 				speed = 0.05,
@@ -851,10 +851,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "うん、知りたいわ",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "自分が何を忘れたのか、どうしても知る必要がある",
 			typewriter = {
 				speed = 0.05,
@@ -879,10 +879,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "必ずそれを……思い出さなければならないから",
 			typewriter = {
 				speed = 0.05,
@@ -890,28 +890,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
+			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "眩い光が円環から放たれると、世界は純白に包まれた――",
-			bgm = "bgm-waterwave",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

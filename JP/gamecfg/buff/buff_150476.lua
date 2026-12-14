@@ -9,8 +9,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -1000
+					number = -1000,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -34,8 +34,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -1220
+					number = -1220,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -59,8 +59,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -1440
+					number = -1440,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -84,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -1660
+					number = -1660,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -109,8 +109,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -1880
+					number = -1880,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -134,8 +134,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -2100
+					number = -2100,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -159,8 +159,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -2220
+					number = -2220,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -184,8 +184,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -2440
+					number = -2440,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -209,8 +209,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -2760
+					number = -2760,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -234,8 +234,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = -3000
+					number = -3000,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -250,14 +250,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150476,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150476,
+	color = "red",
 	icon = 150480,
 	last_effect = "tiancheng_fenghuang1"
 }

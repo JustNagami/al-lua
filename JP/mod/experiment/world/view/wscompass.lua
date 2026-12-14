@@ -20,8 +20,8 @@ var_0_0.Fields = {
 }
 var_0_0.Listeners = {
 	onAdd = "OnAdd",
-	onRemove = "OnRemove",
-	onUpdateAttachment = "OnUpdateAttachment"
+	onUpdateAttachment = "OnUpdateAttachment",
+	onRemove = "OnRemove"
 }
 
 function var_0_0.GetCompassTpl(arg_1_0)

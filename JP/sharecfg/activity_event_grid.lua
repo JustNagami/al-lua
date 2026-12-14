@@ -11,9 +11,9 @@ pg.base.activity_event_grid = {}
 
 ;(function()
 	pg.base.activity_event_grid[1] = {
+		ticket_item = 59267,
 		id = 1,
 		explore_item = 59268,
-		ticket_item = 59267,
 		box = {
 			{
 				1,
@@ -154,9 +154,9 @@ pg.base.activity_event_grid = {}
 		}
 	}
 	pg.base.activity_event_grid[2] = {
+		ticket_item = 59392,
 		id = 2,
 		explore_item = 59393,
-		ticket_item = 59392,
 		box = {
 			{
 				1,

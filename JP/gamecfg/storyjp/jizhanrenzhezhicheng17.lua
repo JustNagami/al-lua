@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
-			say = "島風に送らせた支援要請を受け、援助が届いた。",
 			bgm = "sk-az-pv2",
+			say = "島風に送らせた支援要請を受け、援助が届いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			say = "手際の良さで名を馳せる公家の令嬢ガスコーニュが自ら輸送隊を率いて、大量の物資を携え城に駆けつけてくれた。",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			bgName = "star_level_bg_142",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "そして散歩と共に、物資リストの受け渡しをしたいと言われたが、どうも別の意図があるようにも思えた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -100,11 +100,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 999012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――予定では精鉄の矢じりは3000本だったはずだが、実際には7000本も入庫されてるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -153,11 +153,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "そうして一通りチェックし終わると、城内の情勢は明らかに好転した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -167,11 +167,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "緊張がいくらか緩むと、庭の美しい景色も自然と目に映り込む。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -181,11 +181,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "涼しい風が庭を吹き抜け、紅葉が空をゆるりと舞い、池へ落ちては幾重にも波紋を広げていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -208,11 +208,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "ガスコーニュは歩みを止め、心の奥まで見通すような穏やかな目で見つめてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -235,8 +235,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "……そして「応援」と「付き添い」と分析する",
 			typewriter = {
@@ -258,9 +258,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 1,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "主に関する情報は至るところに存在する",
 			typewriter = {
@@ -272,9 +272,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 1,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "ガスコーニュはただ、主と「感情」と「欲求」に特別関心を持ってるだけ",
 			typewriter = {
@@ -286,9 +286,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 2,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "ガスコーニュはずっと主の動向を見守っていた",
 			typewriter = {
@@ -300,9 +300,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			dir = 1,
 			optionFlag = 2,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "ご要望があれば、なんなりとお申し付けを。ガスコーニュがそれを実現する",
 			typewriter = {
@@ -389,11 +389,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "華美な修辞が一切なく、その素直さに応えずにはいられない言葉。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -403,11 +403,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 999012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "ガスコーニュはそっと自分のそばまで歩み寄ってきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -456,10 +456,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_142",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 999012,
 			nameColor = "#A9F548FF",
 			say = "――ありがとう。ガスコーニュの応援は、かけがえのない宝だ",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

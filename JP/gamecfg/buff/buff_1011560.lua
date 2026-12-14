@@ -34,12 +34,12 @@ return {
 	desc_get = "更换主炮弹药种类",
 	name = "2700磅的正义+",
 	init_effect = "",
+	id = 1011560,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "更换主炮弹药种类",
 	stack = 1,
-	id = 1011560,
+	color = "red",
 	icon = 11560,
 	last_effect = ""
 }

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-crownpolis",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "仲間の砲火で、二匹の蛇の魔獣にダメージを与えていった。対してオーメン・ランゲは攻めあぐねていた。",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "オーメン・ランゲは蛇の魔獣に攻撃をやめさせ、真剣に考え込んだ。ヤーンバアデンたちもこちらに合わせて砲撃を止めてくれた。",
 			typewriter = {
@@ -225,27 +225,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "その時、セリミエの水晶玉が突然まばゆい光を放ち、同時に遠方では三つのまばゆい星光が天へと突き上がった。",
 			bgm = "theme-ganjisawai",
+			say = "その時、セリミエの水晶玉が突然まばゆい光を放ち、同時に遠方では三つのまばゆい星光が天へと突き上がった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "霧靄が星の輝きによって払われ、天文台のある島が地平の果てにふたたび姿を現した――水底に走る深淵の裂け目もその獰猛な貌をあらわにした。",
 			typewriter = {
@@ -277,9 +277,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
+			side = 2,
 			say = "しかし、吸い込む力が発生するよりも早く、無数の金色の光幕が水面の下から裂け目をすべて塞いだ。危険が潜む海面は一転して凪の海へと変化していく。",
 			typewriter = {
 				speed = 0.05,
@@ -307,11 +307,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
-			say = "――――！",
 			soundeffect = "event:/battle/boom2",
+			say = "――――！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "まばゆい光をまとった巨大なフネが水中から浮かび上がり、蛇の魔獣に向けて一斉砲撃した。",
 			typewriter = {
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "蛇の魔獣は水中へ叩き落とされ、天を衝くほどの高波が上がった。",
 			typewriter = {
@@ -414,11 +414,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "ごめんなさーい！準備がちょっと長引いちゃって、支援が遅れちゃった！",
@@ -428,11 +428,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "深海の邪なるものよ――覚悟なさい！",
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "ノリノリのガンズウェイを前に、不利を悟ったオーメン・ランゲはすぐさま水中へ潜り、姿を消した。",
 			typewriter = {
@@ -499,8 +499,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

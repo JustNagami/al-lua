@@ -1,12 +1,12 @@
 return {
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 152851,
+	time = 0,
 	picture = "",
 	desc = "灭尽旧朽",
 	stack = 4,
-	id = 152851,
+	color = "blue",
 	icon = 152850,
 	last_effect = "",
 	blink = {
@@ -34,8 +34,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.02
+				number = -0.02,
+				attr = "injureRatio"
 			}
 		},
 		{

@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2025信标BOSS 大黄蜂meta 机制",
 	cd = 0,
-	painting = 1,
-	id = 201308,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 1,
+	id = 201308,
 	effect_list = {
 		{
 			target_choise = "TargetSelf",

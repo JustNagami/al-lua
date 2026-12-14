@@ -6,8 +6,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_187",
 			dir = 1,
+			bgName = "star_level_bg_187",
 			bgm = "yumia-az-story",
 			actor = 11300040,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "レイニャがいると心強いね！いつもありがと！",
 			typewriter = {
 				speed = 0.05,
@@ -66,10 +66,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "は、はい…！ありがとうございます……！そ、そうだ……あそこにも例の札が…",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんな危ない場所にも札を残してるの…？",
 			typewriter = {
 				speed = 0.05,
@@ -94,10 +94,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ちょっと確認させて——",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……はいはい。確かにわかりやすい名前ですね……",
 			typewriter = {
 				speed = 0.05,
@@ -132,29 +132,29 @@ return {
 			}
 		},
 		{
-			actor = 11300040,
-			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 11300040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……見つけました！三人とも……あそこにいます！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -165,10 +165,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大変！全員倒れてる……まさか気を失ってる！？",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ス……ハ……zZZ",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさに……完璧な作戦……zZZ",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼吸は安定していてます……。寝言を言ってますね……ただ眠ってるだけかも……",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "す、すごいね……高濃度マナ領域の中でこんなにぐっすり眠れるなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「艦船」って…やっぱり普通の人間とは違うのかしら",
 			typewriter = {
 				speed = 0.05,

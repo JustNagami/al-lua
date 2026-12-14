@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 2000,
-				target = "TargetSelf",
-				skill_id = 12640
+				skill_id = 12640,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					rant = 2000,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 				},
 				arg_list = {
 					rant = 2330,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 				},
 				arg_list = {
 					rant = 2660,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 				},
 				arg_list = {
 					rant = 2990,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					rant = 3320,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 				},
 				arg_list = {
 					rant = 3650,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 				},
 				arg_list = {
 					rant = 3980,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					rant = 4310,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 				},
 				arg_list = {
 					rant = 4640,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 				},
 				arg_list = {
 					rant = 5000,
-					target = "TargetSelf",
-					skill_id = 12640
+					skill_id = 12640,
+					target = "TargetSelf"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 12640,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 12640,
+	color = "red",
 	icon = 12640,
 	last_effect = ""
 }

@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "EX部分小怪入场后移动减速",
 	init_effect = "",
+	name = "EX部分小怪入场后移动减速",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 295022,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffFixVelocity",

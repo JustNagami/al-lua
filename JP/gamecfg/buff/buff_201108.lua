@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 困难模式三阶段",
 	time = 0,
-	color = "yellow",
+	name = "2024天城航母活动 EX 困难模式三阶段",
+	init_effect = "",
+	id = 201108,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201108,
+	color = "yellow",
 	icon = 201108,
 	last_effect = "",
 	effect_list = {
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201110,
-				target = "TargetSelf",
-				time = 0.1
+				time = 0.1,
+				target = "TargetSelf"
 			}
 		}
 	}

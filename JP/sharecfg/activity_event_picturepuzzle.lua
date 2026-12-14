@@ -41,8 +41,8 @@ pg.base.activity_event_picturepuzzle = {}
 ;(function()
 	pg.base.activity_event_picturepuzzle[549] = {
 		id = 549,
-		chapter = 1360001,
 		cd = 1200,
+		chapter = 1360001,
 		pickup_picturepuzzle = {
 			60031,
 			60033,
@@ -95,9 +95,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[758] = {
 		id = 758,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70053,
@@ -119,9 +119,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[783] = {
 		id = 783,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70077,
@@ -145,8 +145,8 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[935] = {
 		id = 935,
-		chapter = 1360001,
 		cd = 1200,
+		chapter = 1360001,
 		pickup_picturepuzzle = {
 			60031,
 			60033,
@@ -202,9 +202,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[959] = {
 		id = 959,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			60140,
@@ -223,9 +223,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[4058] = {
 		id = 4058,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70079,
@@ -249,9 +249,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[4178] = {
 		id = 4178,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70093,
@@ -273,9 +273,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[4669] = {
 		id = 4669,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70119,
@@ -292,8 +292,8 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[4733] = {
 		id = 4733,
-		chapter = 1360004,
 		cd = 600,
+		chapter = 1360004,
 		pickup_picturepuzzle = {
 			60307,
 			60309,
@@ -353,9 +353,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[4779] = {
 		id = 4779,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70138,
@@ -383,9 +383,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[4889] = {
 		id = 4889,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			60401,
@@ -407,9 +407,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[4935] = {
 		id = 4935,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70146,
@@ -431,9 +431,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[5093] = {
 		id = 5093,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70158,
@@ -450,8 +450,8 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[5267] = {
 		id = 5267,
-		chapter = 1360005,
 		cd = 600,
+		chapter = 1360005,
 		pickup_picturepuzzle = {
 			60472,
 			60474,
@@ -518,9 +518,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[5309] = {
 		id = 5309,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70181,
@@ -542,9 +542,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[5689] = {
 		id = 5689,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			65049,
@@ -560,9 +560,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[5788] = {
 		id = 5788,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			65521,
@@ -584,8 +584,8 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[5879] = {
 		id = 5879,
-		chapter = 1360006,
 		cd = 600,
+		chapter = 1360006,
 		pickup_picturepuzzle = {
 			65581,
 			65582,
@@ -650,9 +650,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[40476] = {
 		id = 40476,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70093,
@@ -674,9 +674,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[334] = {
 		id = 334,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			59831,
@@ -695,9 +695,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[40228] = {
 		id = 40228,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70077,
@@ -721,9 +721,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[40276] = {
 		id = 40276,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70025,
@@ -748,9 +748,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[40284] = {
 		id = 40284,
-		chapter = 1360001,
 		cd = 1200,
 		pickup_views = "",
+		chapter = 1360001,
 		pickup_picturepuzzle = {
 			60031,
 			60033,
@@ -799,9 +799,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[40305] = {
 		id = 40305,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			60140,
@@ -820,9 +820,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[40393] = {
 		id = 40393,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70079,
@@ -846,9 +846,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[40714] = {
 		id = 40714,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70053,
@@ -870,9 +870,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[41270] = {
 		id = 41270,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70146,
@@ -894,9 +894,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[50422] = {
 		id = 50422,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			65833,
@@ -918,8 +918,8 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[50493] = {
 		id = 50493,
-		chapter = 1360007,
 		cd = 600,
+		chapter = 1360007,
 		pickup_picturepuzzle = {
 			60600,
 			60601,
@@ -984,9 +984,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[50810] = {
 		id = 50810,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {},
 		drop_picturepuzzle = {
 			70213,
@@ -1014,9 +1014,9 @@ pg.base.activity_event_picturepuzzle = {}
 	}
 	pg.base.activity_event_picturepuzzle[51413] = {
 		id = 51413,
-		chapter = 0,
 		cd = 0,
 		pickup_views = "",
+		chapter = 0,
 		pickup_picturepuzzle = {
 			68771,
 			68772,

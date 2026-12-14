@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "cloakExposeExtra",
-				number = 20
+				number = 20,
+				attr = "cloakExposeExtra"
 			}
 		}
 	},
@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 802391,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802391,
+	color = "blue",
 	icon = 802390,
 	last_effect = ""
 }

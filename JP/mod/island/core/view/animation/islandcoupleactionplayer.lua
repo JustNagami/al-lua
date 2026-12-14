@@ -196,8 +196,8 @@ function var_0_0.NavigateToPoint(arg_17_0, arg_17_1, arg_17_2, arg_17_3, arg_17_
 
 	local var_17_5 = {
 		speed = 5,
-		waitUntilDone = true,
 		hide = false,
+		waitUntilDone = true,
 		unitId = arg_17_2.id,
 		unitType = arg_17_2.unitType,
 		position = {

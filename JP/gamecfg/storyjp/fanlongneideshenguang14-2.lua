@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-shenguang-freely",
 			side = 2,
 			bgName = "star_level_bg_307",
+			soundeffect = "event:/battle/boom2",
+			bgm = "battle-shenguang-freely",
 			nameColor = "#A9F548FF",
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "数合の後、マルコ・ポーロは下風に立つどころか、むしろますます勢いがつき、戦いの主導権を握り始めた。",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "トレントはそう言うと、精巧な黒い立方体を取り出した。",
 			typewriter = {
@@ -175,16 +175,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
-			say = "黒いキューブが砕くのと同時に、赤黒い霧が瞬く間に広がり、一帯の川面をすべて覆い尽くした。",
+			nameColor = "#A9F548FF",
 			bgm = "battle-shenguang-holy",
+			say = "黒いキューブが砕くのと同時に、赤黒い霧が瞬く間に広がり、一帯の川面をすべて覆い尽くした。",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				},
 				{
 					active = true,
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "「神」よ――汝に信仰を捧げん。その御力をここに示し給え！",
 			typewriter = {
@@ -323,16 +323,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
-			say = "言葉では言い表せられない力が奔流し、赤黒かった霧は一瞬にして灰白色へと変わり消え去った。",
+			nameColor = "#A9F548FF",
 			bgm = "battle-shenguang-freely",
+			say = "言葉では言い表せられない力が奔流し、赤黒かった霧は一瞬にして灰白色へと変わり消え去った。",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				},
 				{
 					active = false,
@@ -376,14 +376,14 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "サディア教国",
 			dir = 1,
+			fontsize = 24,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "（それにしても、セイレーンが作った装置とはいえ、なんて使い勝手のいい⋯⋯）",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "マルコ・ポーロが再び何やら言葉を唱えると、周囲一帯が金色の光に包まれると、ラファエロたちの身体はひときわ強く輝いていた",
 			typewriter = {

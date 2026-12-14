@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK201",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK201",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 30221,
 			nameColor = "#FFFFFF",
+			actorName = 30221,
 			say = "{dorm3d}からいただいたプレゼントは、大切に保管させていただきます",
 			typewriter = {
 				speed = 0.05,

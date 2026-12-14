@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 新EX模式我方判定 领舰 复活时无敌护盾",
 	time = 2,
+	name = "2025拉斐尔活动 新EX模式我方判定 领舰 复活时无敌护盾",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

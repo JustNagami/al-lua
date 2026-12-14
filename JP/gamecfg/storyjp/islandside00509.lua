@@ -4,17 +4,17 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――……おかしいな、この地面……足跡がやけに多い……ん？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――それに……どこかで見たような……",
 			animation = "nod",
 			characterId = 0,
-			say = "――それに……どこかで見たような……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "――あっちから物音が……！見に行こう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

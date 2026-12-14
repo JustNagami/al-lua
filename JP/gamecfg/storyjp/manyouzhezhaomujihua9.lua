@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_494",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "セーフハウスに戻り、ようやく一息ついた。雲龍と名寄はまだ戻っていなく、基地には設備が稼働する低い唸りだけが響いている。",
+			bgName = "star_level_bg_494",
 			bgm = "story-nonightcity",
+			say = "セーフハウスに戻り、ようやく一息ついた。雲龍と名寄はまだ戻っていなく、基地には設備が稼働する低い唸りだけが響いている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "モニターに集中していると、ふと頭上の換気ダクトから、何かがいるような音が聞こえてきた――",
@@ -39,29 +39,29 @@ return {
 			}
 		},
 		{
-			actor = 302281,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "ダクト内の監視カメラ映像を呼び出すと、そこには黒いスーツに身を包んだ何者かが通路を進んでいる姿があった。",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 302281,
+			nameColor = "#A9F548FF",
+			say = "ダクト内の監視カメラ映像を呼び出すと、そこには黒いスーツに身を包んだ何者かが通路を進んでいる姿があった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,11 +97,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "侵入者が体勢を変えようとした時、足がうっかりダクトの内側に触れ――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,11 +111,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "――！",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -125,11 +125,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "突如放たれた赤いレーザーが彼女の肩をかすめ、肩口のスーツが一瞬で融かされ、素肌が露わになった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,11 +165,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "次々と放たれるレーザーを木津は必死に避けようともがくが、背中が金属板にぶつかった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,11 +179,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "逃げ場を失った彼女を、さらなるレーザーが捉える――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -193,11 +193,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "黒いスーツが太もものあたりから焼け落ち、しなやかな脚が露わになる。腰のツールバッグやホルスターも、次々と融かされていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -220,11 +220,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "息つく暇もなく、今度は密集したレーザーの網が彼女めがけて急速に迫る――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,11 +247,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "絶体絶命の瞬間、彼女は背後のパネルを力任せに突き破った。そのままモニター室へと転がり込んだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,25 +261,25 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ボロボロになったスーツは、もはや残った前合わせと肩紐だけで辛うじて体に掛かっている程度で、大部分の肌が露になっていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -290,10 +290,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ……はぁ……",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こ、このレーザーは一体……スーツも装備も失って、どう任務を続ければ…！",
 			typewriter = {
 				speed = 0.05,
@@ -318,10 +318,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あっ！見、見るな……！木津のこのような格好……っ！",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "――木津？これは……随分と演出が凝ってるな",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "くっ……こ、これで我が屈すると思わないことだ！",
 			typewriter = {
 				speed = 0.05,
@@ -372,9 +372,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
-			important = true,
 			nameColor = "#A9F548FF",
+			important = true,
+			hidePaintObj = true,
 			say = "木津も例の捕獲任務を遂行していたようだが……今のうちに仲間に誘ってみるか？",
 			typewriter = {
 				speed = 0.05,
@@ -385,18 +385,18 @@ return {
 					flag = 1,
 					content = "木津を仲間に誘う",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 5,
 						flagValue = 1,
-						flagIndex = 5
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "仲間に誘わない",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 5,
 						flagValue = 0,
-						flagIndex = 5
+						flagID = 1
 					}
 				}
 			}

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 战车 过热射击",
 	time = 0,
+	name = "2025拉斐尔活动 战车 过热射击",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201239,
-				target = "TargetSelf",
-				time = 3
+				time = 3,
+				target = "TargetSelf"
 			}
 		}
 	}

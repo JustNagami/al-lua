@@ -6,19 +6,19 @@ return {
 		}
 	},
 	{
-		type = 4,
 		show = false,
+		type = 4,
 		unitIdList = {
 			10040033
 		}
 	},
 	{
-		type = 3,
-		name = "ISLAND1001006_1"
+		name = "ISLAND1001006_1",
+		type = 3
 	},
 	{
-		type = 4,
 		show = false,
+		type = 4,
 		unitIdList = {
 			0,
 			10040031,
@@ -28,16 +28,16 @@ return {
 		}
 	},
 	{
-		type = 3,
-		name = "ISLAND1001007"
+		name = "ISLAND1001007",
+		type = 3
 	},
 	{
-		type = 3,
-		name = "ISLAND1001007_1"
+		name = "ISLAND1001007_1",
+		type = 3
 	},
 	{
-		type = 4,
 		show = true,
+		type = 4,
 		unitIdList = {
 			0,
 			10040031,

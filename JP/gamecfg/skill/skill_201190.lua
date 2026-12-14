@@ -36,9 +36,9 @@ return {
 	uiEffect = "",
 	name = "2024鲁梅活动 航母自回血",
 	cd = 0,
-	painting = 0,
-	id = 201190,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = 0,
+	id = 201190
 }

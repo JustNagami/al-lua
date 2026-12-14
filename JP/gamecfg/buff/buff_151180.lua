@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				maxTargetNumber = 0,
 				skill_id = 151180,
-				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -53,12 +53,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151180,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151180,
+	color = "yellow",
 	icon = 151180,
 	last_effect = ""
 }

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 18433,
 	picture = "",
 	desc = "主炮每进行2次攻击，触发弹幕",
 	stack = 1,
-	id = 18433,
+	color = "red",
 	icon = 18430,
 	last_effect = "",
 	effect_list = {
@@ -29,8 +29,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 18434,
+				target = "TargetSelf",
 				countType = 18430
 			}
 		}

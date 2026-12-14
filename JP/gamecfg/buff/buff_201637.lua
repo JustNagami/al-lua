@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 约克城meta 基础减伤",
 	init_effect = "",
+	name = "2025信标BOSS 约克城meta 基础减伤",
+	time = 0,
 	stack = 1,
 	id = 201637,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.6
+				number = -0.6,
+				attr = "injureRatio"
 			}
 		},
 		{

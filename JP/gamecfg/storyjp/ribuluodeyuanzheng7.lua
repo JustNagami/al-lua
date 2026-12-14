@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"太陽未だ沈まぬ\n\n<size=45>「グロリアス」のある一日</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "theme-glorious-meta",
 			sequence = {
@@ -53,9 +53,9 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			sequence = {
 				{
 					"？？？・作戦指揮室",
@@ -79,8 +79,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
+			bgName = "star_level_bg_306",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -90,17 +90,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "思考を巡らせていたグロリアスの元に、長らく沈黙していた通信機が突如として鳴り響いた。",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "断片的な通信が途切れ、再び部屋は静寂に包まれた。",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "視界は徐々に霞み、こぼれ落ちる涙が静かな部屋を濡らす。まるで、長き孤独を経て、再び世界が彼女に語りかけたかのように。",
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			bgName = "star_level_bg_306",
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "もうめちゃくちゃよ…！",
@@ -300,17 +300,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -324,11 +324,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "各地の情報機関は一体何をしてるの！？あの妙な敵は一体どこから入り込んできた？",
@@ -338,11 +338,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どうして、これまで一切の情報が入ってこなかったの！？",
@@ -367,11 +367,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……鉄血とアイリス、セイレーン連合艦隊が全滅したって本当なの？",
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "敵の正体が不明な以上、戦力の逐次投入は避けるべきね……",
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "各地の艦隊に連絡して、最寄りの集合地点に集結させなさい！そしてただちに帰投するように！",
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「敵」にしてはかなり変よ……第二防衛ラインが突破された以上、第三防衛ラインが守り切れる保証はないわ",
@@ -464,11 +464,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ベル、各陣営の代表に連絡して、今すぐ緊急会議を開きたい",
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それとグロリアス、あなたにも大事な任務を託す",
@@ -492,11 +492,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "こういう状況に対応できる、裏の盟友がいるのよ",
@@ -506,11 +506,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "救援要請を出すわ。「日が沈まぬ国の名の下に」と……必ず応じてくれる",
@@ -520,11 +520,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "通信機の前で待機してなさい。返答が来たらすぐ報告して！",
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 207060,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "永昼帝国",
 			dir = 1,
+			actor = 207060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "承知しました！",
@@ -548,10 +548,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "永昼帝国",
 			side = 2,
 			bgName = "star_level_bg_306",
-			factiontag = "永昼帝国",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……あれから、何年経ったのでしょうか",
@@ -560,17 +560,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "首を振り、「グロリアス」は込み上げる感情を必死に抑え、再び穏やかな笑みを浮かべた。",
@@ -691,21 +691,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

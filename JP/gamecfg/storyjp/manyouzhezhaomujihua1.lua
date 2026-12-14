@@ -7,22 +7,22 @@ return {
 	},
 	scripts = {
 		{
-			actor = 312010,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指揮官指揮官～今忙しいにゃ？いや、忙しくても一旦手を止めてにゃ！",
 			bgm = "story-richang-1",
+			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指揮官指揮官～今忙しいにゃ？いや、忙しくても一旦手を止めてにゃ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -33,10 +33,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明石の最新傑作を見てほしいにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "午後の執務中、書類を一つ片付けたところで、明石が怪しげな装置を抱えて入ってきた。",
@@ -73,10 +73,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――無理なものは無理だよ。まだ仕事が残ってるから",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――今回は何を持ってきたんだ……？",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただのゲームじゃないにゃ！指揮官は、「ソーン・シティのアンタイ・インフォメーション・チーム指揮官」って配役にゃ～",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "好奇心に駆られ、デバイスを受け取ってスイッチを入れた。",
@@ -193,10 +193,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それじゃあ……リンク・スタートにゃ～！",
 			typewriter = {
 				speed = 0.05,
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "意識が切り替わった瞬間、色鮮やかなデータの奔流が目の前を駆け抜けていく――",
@@ -219,8 +219,8 @@ return {
 			asideType = 1,
 			bgm = "story-wanderingcity-future",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_manyouzhe_cg1",
 			mode = 1,
+			bgName = "bg_manyouzhe_cg1",
 			sequence = {
 				{
 					"",
@@ -263,8 +263,8 @@ return {
 				}
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "闇が消え去り、あらゆる感覚が一気に研ぎ澄まされ、再び目を開けた時、超高層ビルの屋上に立っていた。",
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "まるでさざ波のような澄んだ声。そんな声が隣から聞こえてきた。",
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -346,12 +346,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「お姉さま」と呼んで敬うべき頼もしい先輩ですよ",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -382,9 +382,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_manyouzhe_cg1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_manyouzhe_cg1",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "視界の端に半透明の任務インターフェースが表示され、マーカーやマップ、ルートが次々と詳細に展開された。",
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "雲龍が身を翻し、ビルの外に広がるネオンの深淵を臨むと、彼女の体が徐々に水流へと変わっていた。",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雲龍",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

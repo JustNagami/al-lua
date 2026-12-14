@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_115",
+			bgm = "theme-glorious-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「エリザベス」と別れた後、クジラに乗ってぶらぶらしていたミスDを呼び出した。",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "クジラの力をどう引き出すかについてはまだ思いつかないが…ヒントがあるとすれば、これまでクジラかミスDに異常があったのは、全て特殊な空間に入った後なのだ。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "マルティリウムでもそうだったし、満月の蕾に近づいた時もそうだった。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "「グロリアス」がいるこの場所も特殊な空間だ。ミスDを連れて行けばきっと何か起きるだろう。",
@@ -69,27 +69,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "エリザベスとライオンに撤退準備をするように連絡した後、コンパイラーにも連絡を入れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "薔薇の塔からの攻撃が弱まったことから、偽相物の大群が再び迫ってきている。そこでコンパイラーは修理を終えた量産型軍団を前線に戻したようだ。",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "「ボディを捨ててまで自爆などせずに、ちゃんとエリザベスと共に撤退する」ように念を押した後、ミスDを連れて作戦指揮室の前にやってきた。",
@@ -119,28 +119,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "作戦指令室の鍵はがかかっていなかった。",
-			bgm = "story-memory-grief",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "扉を押して中に入ると、再び無限に広がる空間に戻った。",
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "光と影はほとんど残っておらず、ほとんどが灰色がかった暗い色になっていた。",
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "「グロリアス」は剣を抱き、華麗な玉座の傍らに寄りかかって座っていた。",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "よろめきながらも、「グロリアス」はなんとか立ち上がった。",
 			typewriter = {
@@ -371,10 +371,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "うーん……ないね！",
 			typewriter = {
 				speed = 0.05,
@@ -385,10 +385,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "でもそう言われると……なくもないような？",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "ミスD",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ミスD",
+			hidePaintObj = true,
 			say = "クジラは元気にしてるよ！って助手！そんなに強く叩かないでよ！",
 			typewriter = {
 				speed = 0.05,
@@ -516,10 +516,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_589",
-			portrait = 900430,
-			dir = 1,
-			actorName = "ミスD",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 900430,
+			actorName = "ミスD",
 			hidePaintObj = true,
 			say = "だから叩くのをやめろー！やめてってばー！……あうっ！",
 			typewriter = {
@@ -637,28 +637,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-ucnf-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いつの間にか、巨大なクジラが下から現れ、そして一気に飛び上がった。",
-			bgm = "theme-ucnf-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -680,27 +680,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "永遠とも呼べる時間が過ぎたように感じたが、それもまた一瞬のようにも思えた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -708,8 +708,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "意識が戻ると、さっきまでいた場所にいた。しかし、空間全体の雰囲気はなんだか変わったように感じた。",
@@ -722,8 +722,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9707070,
 			dir = 1,
+			actor = 9707070,
 			nameColor = "#FFC960",
 			say = "……な、何をしたのですか？！",
 			typewriter = {
@@ -740,8 +740,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9707070,
 			dir = 1,
+			actor = 9707070,
 			nameColor = "#FFC960",
 			say = "……薔薇の塔の存在を…どうして感じられなくなったのですか？！",
 			typewriter = {
@@ -758,10 +758,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それ、ちょうどよかったんじゃない？",
 			typewriter = {
 				speed = 0.05,
@@ -769,28 +769,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_502",
+			bgm = "theme-elizabeth-andmeta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "無限に広がっていた空間が瞬く間に崩壊し、気がつくととある豪華なホールの中にいた。",
-			bgm = "theme-elizabeth-andmeta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -798,8 +798,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "奥の玉座には女王が座っており、微笑みながらこちらを見下していた。",
@@ -812,10 +812,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……陛下？",
 			typewriter = {
 				speed = 0.05,
@@ -852,10 +852,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "な、なぜ陛下が……？",
 			typewriter = {
 				speed = 0.05,
@@ -928,8 +928,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "そう言っていたずらっぽくウィンクした瞬間、女王の姿は薄くぼやけた。",
@@ -942,10 +942,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうやらそろそろ時間のようね",
 			typewriter = {
 				speed = 0.05,
@@ -956,10 +956,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "陛下……",
 			typewriter = {
 				speed = 0.05,
@@ -967,8 +967,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "「グロリアス」は声の震えを抑え、無理矢理気持ちを落ち着かせた。",
@@ -981,10 +981,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "報告申し上げます。救援要請に応答があり、この度は盟友の方々が艦隊を率いて支援に来てくれました",
 			typewriter = {
 				speed = 0.05,
@@ -995,10 +995,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……うん。分かったわ",
 			typewriter = {
 				speed = 0.05,
@@ -1009,10 +1009,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「グロリアス」、任務を果たし続けてくれてご苦労だったわ",
 			typewriter = {
 				speed = 0.05,
@@ -1023,10 +1023,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これより、新たな任務を与える",
 			typewriter = {
 				speed = 0.05,
@@ -1037,10 +1037,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "生きなさい。私たち全員がたどり着くはずだった、より良い未来を見届けなさい",
 			typewriter = {
 				speed = 0.05,
@@ -1051,10 +1051,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "かしこまりました。……陛下",
 			typewriter = {
 				speed = 0.05,
@@ -1065,10 +1065,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "盟友よ、私たちの「グロリアス」をよろしく頼むわ",
 			typewriter = {
 				speed = 0.05,
@@ -1092,10 +1092,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それじゃあ、薔薇の塔は私が引き受けるわ。最後まで守り抜くのが王の務めだから",
 			typewriter = {
 				speed = 0.05,
@@ -1106,10 +1106,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あんたたちも用事が済んだら、速やかに去りなさい",
 			typewriter = {
 				speed = 0.05,
@@ -1120,10 +1120,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そしてもう一人の私、最後に一つ手伝ってくれない？ここのロイヤルのために盛大な葬儀を挙げようじゃない！",
 			typewriter = {
 				speed = 0.05,
@@ -1131,8 +1131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "遠くから、「META」のエリザベスの意思が無言で応えたような感じがした。",
@@ -1142,8 +1142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "女王の姿は再び鮮明になり、消えかけていた周辺の光も幾分か明るくなった。",
@@ -1153,8 +1153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "それからのことは、立ち止まって見ている暇はなかった。",
@@ -1164,8 +1164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "女王には女王の務めがあるように、自分にも自分の務めがある。",
@@ -1175,8 +1175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "全員を無事に連れ戻す――",

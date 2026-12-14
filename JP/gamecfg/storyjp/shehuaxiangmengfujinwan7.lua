@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>水辺のカンツォーナ</size>",
@@ -17,20 +17,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_164",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "忙しない一日を終え、プールの縁にもたれながら水に身を委ねていた。",
+			bgName = "star_level_bg_164",
 			bgm = "story-villaisland-light",
+			say = "忙しない一日を終え、プールの縁にもたれながら水に身を委ねていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "捕まえましたわ。可愛い人間さん……「逃げ場なんてどこにもないから」",
@@ -82,11 +82,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "ひとりで考えごとに耽って……珍しい一人の時間を楽しんでいるのでしょうか？",
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "「いけない子ね、エムデンを差し置いて」",
@@ -146,10 +146,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――エムデン？いつここに来てたんだ？",
 			typewriter = {
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "ふふふ……人間さんがプールに入って、無防備になった瞬間から……",
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "「エムデンたちは……ずっと見ていたわ」",
@@ -252,10 +252,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――それは……",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "――エムデン……",
 			typewriter = {
@@ -448,11 +448,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "人間さんを丸ごと包み込んだので暖かいでしょう？……「もう……どこにも逃げ場はないわ」",
@@ -523,11 +523,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "おいで、可愛い人間さん……「共に……」",
@@ -537,11 +537,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "溺れていきましょう……「溺れるがいいわ……」",

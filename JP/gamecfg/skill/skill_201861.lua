@@ -1,9 +1,9 @@
 return {
-	focus_duration = 1,
-	name = "2026本宁顿活动 好人理查德 瞬移回中场",
 	cd = 0,
-	id = 201861,
+	name = "2026本宁顿活动 好人理查德 瞬移回中场",
+	focus_duration = 1,
 	cutin_cover = "haorenlichade_alter",
+	id = 201861,
 	painting = 0,
 	effect_list = {
 		{

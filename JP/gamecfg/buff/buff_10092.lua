@@ -1,7 +1,7 @@
 return {
-	time = 8,
 	name = "我是NO.1！-SPBUFF",
 	init_effect = "jinengchufablue",
+	time = 8,
 	picture = "",
 	desc = "受伤降低",
 	stack = 1,
@@ -23,8 +23,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.15
+				number = -0.15,
+				attr = "injureRatio"
 			}
 		}
 	}

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			bgm = "theme-ganjisawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "聖殿から脱出すると、ガンズウェイからフネの宴会室に招待された。",
-			bgm = "theme-ganjisawai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "「偉大なる財宝」の名にふさわしい豪華な内装。そしてテーブルには豪勢な料理が置かれている。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "ゆらゆら揺れる蝋燭の光、そして異郷のアロマの香りで、部屋の中にミステリアスな雰囲気が充満している。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "しかし――",
@@ -120,12 +120,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――――！！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "窓の外では彼女の半身とも言える船体から放たれる砲火が敵を蹂躙している。",
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "手前の皿にあるミニパンを手に取り、一口食べてみた。",
@@ -503,12 +503,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――――！！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "まるで力を誇示するかのように夜空を燃え上がらせた。",
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "ガンズウェイは肩を竦め、少し気まずそうに微笑んだ。",
@@ -897,8 +897,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "「肩の力を抜いて」と言われた瞬間、凄まじい眠気に襲われた。",
@@ -956,8 +956,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "甘く優しく、彼女は笑顔を見せた。",
@@ -967,9 +967,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg7",
-			mode = 8,
 			nextBgName = "bg_jufengv2_cg7",
+			mode = 8,
+			bgName = "bg_jufengv2_cg7",
 			blurTimeFactor = {
 				1,
 				1
@@ -990,8 +990,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "まぶたが重く、視界の中のすべてが曇っていく。",
@@ -1018,8 +1018,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "意識が遠のいでいく中で温かい抱擁に包まれた気がした。",
@@ -1028,17 +1028,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1061,12 +1061,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "宝船",
 			dir = 1,
 			blackBg = true,
+			actor = 9600070,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "別れの言葉は要らないわ",
 			typewriter = {

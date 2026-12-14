@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10131",
 	mode = 9,
+	id = "ISLANDTALK10131",
 	map = {
 		{
 			101300,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "集会島ガイド",
 			animation = "hi",
 			characterId = 101300,
 			say = "最高のパーティーへようこそ！美味しい食べ物！お酒！珍しいお宝！メリーがいつでも案内するよ！",
-			subName = "集会島ガイド",
 			face2Face = {
 				{
 					0,

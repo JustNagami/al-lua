@@ -7,24 +7,24 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			NextIcon = 1,
 			side = 2,
-			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_522",
 			bgm = "story-ghostnight-fascinsting",
+			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "資料室の扉を開けると、猩々緋の光が薄い霧をまとって流れ出し、耳もとに妖しい旋律が響いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,14 +32,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "書架と資料棚が並ぶはずの一室は、赤い光に包まれた一幕の舞台に変わっていた。",
 			typewriter = {
 				speed = 0.05,
@@ -64,11 +64,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――これはヨルクが作った幻か？",
 			typewriter = {
 				speed = 0.05,
@@ -90,14 +90,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "赤いスポットライトの下、ヨルクが一回転してみせた。手にした輪が紅の絹帯を巻き上げ、宙に美しい弧を描いた。",
 			typewriter = {
 				speed = 0.05,
@@ -136,11 +136,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――ヨルクのペースに呑まれそうだ",
 			typewriter = {
 				speed = 0.05,
@@ -176,14 +176,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "挑発に乗せられたわけではないが、それでも舞台へ上がることを選び、ヨルクへ手を差し出した。",
 			typewriter = {
 				speed = 0.05,
@@ -191,14 +191,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "指先が触れ合った瞬間、輪の絹帯がぶわりと広がった。",
 			typewriter = {
 				speed = 0.05,
@@ -210,11 +210,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――こうやって相手のペースを奪うのだな",
 			typewriter = {
 				speed = 0.05,
@@ -249,14 +249,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "ステップが交わるたび、周囲の景色は折り畳まれ、また果てしなく広がっていく――",
 			typewriter = {
 				speed = 0.05,
@@ -264,14 +264,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "逆さ吊りの古城、燃え盛る薔薇……数えきれない奇怪で華麗な幻影が、水面の映り込みのように、旋律の中でめまぐるしく移ろう。",
 			typewriter = {
 				speed = 0.05,
@@ -311,11 +311,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――確かに抗いがたい誘いだな……",
 			typewriter = {
 				speed = 0.05,
@@ -341,11 +341,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――いや。本当の「ペース」を探してるだけ",
 			typewriter = {
 				speed = 0.05,
@@ -353,14 +353,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "ターンステップの勢いに乗じて、わざと半拍ずらし、次の小節で新たなリズムに繋ぎ直す。",
 			typewriter = {
 				speed = 0.05,
@@ -368,14 +368,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "輪が弾く赤い光はもう散り乱れず、幻影もまた、崩れはじめた。",
 			typewriter = {
 				speed = 0.05,
@@ -414,11 +414,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
+			NextIcon = 1,
 			actorName = "{playername}",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "――曲がまだ終わってないなら、最後まで踊りきるだけだ",
 			typewriter = {
 				speed = 0.05,
@@ -426,14 +426,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "勢いのまま後ろへ倒れ込んだヨルクをしっかり腕で受け止めると、重心を落とした彼女のくびれがこちらの掌に触れた。",
 			typewriter = {
 				speed = 0.05,
@@ -441,14 +441,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "二人が静止すると、まわりの幻影もまた凍りついたように動きを止めた。",
 			typewriter = {
 				speed = 0.05,
@@ -470,14 +470,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "ヨルクはこっちの手を取り、自分の装束にそってゆっくりと上へ導く。少しずつ乱れていく鼓動が、布越しに伝わってきた。",
 			typewriter = {
 				speed = 0.05,
@@ -485,14 +485,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
 			spine = true,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 403113,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "舞台を包み込む艷やかな旋律は、いまや甘いような旋律に変わっている。",
 			typewriter = {
 				speed = 0.05,

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 30,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 61181,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61181,
+	color = "red",
 	icon = 61180,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 300
+				number = 300,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 300
+				number = 300,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.03
+				number = -0.03,
+				attr = "injureRatio"
 			}
 		}
 	}

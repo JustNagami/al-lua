@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = "airAssist",
-				number = -0.2
+				number = -0.2,
+				type = "airAssist"
 			}
 		},
 		{
@@ -31,14 +31,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801224,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801224,
+	color = "red",
 	icon = 801200,
 	last_effect = ""
 }

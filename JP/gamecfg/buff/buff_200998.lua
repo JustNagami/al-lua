@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动 X半影 次数盾 打破",
 	time = 1,
+	name = "2024匹兹堡活动 X半影 次数盾 打破",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

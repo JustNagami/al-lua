@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,9 +15,9 @@ return {
 				"onFoeDying"
 			},
 			arg_list = {
+				skill_id = 151422,
 				killer = "self",
-				target = "TargetSelf",
-				skill_id = 151422
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -26,9 +26,9 @@ return {
 				"onFoeDying"
 			},
 			arg_list = {
+				skill_id = 151422,
 				killer = "child",
-				target = "TargetSelf",
-				skill_id = 151422
+				target = "TargetSelf"
 			}
 		}
 	}

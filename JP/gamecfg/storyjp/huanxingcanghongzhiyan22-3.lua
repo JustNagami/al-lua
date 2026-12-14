@@ -9,8 +9,8 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
 			dir = 1,
+			bgName = "bg_canghongzhiyan_1",
 			bgm = "theme-nagato-meta",
 			actor = 9705060,
 			nameColor = "#FFC960",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,12 +39,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,10 +106,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "負けたお主がそれを知る必要などない",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "だが最後に一つだけ教えよう――天城は{playername}、我らが指揮官が蘇らせる",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "お主が「天城」の概念を身につけているせいで、天城の復活が妨げられておるのだ！",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "隙あり……！",
 			typewriter = {
 				speed = 0.05,
@@ -203,12 +203,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "――――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -256,28 +256,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_canghongzhiyan_1",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "比叡？！お主……比叡か！？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -288,10 +288,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "それにお主のこの姿……",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "長門さま、私のことは大丈夫です！今はこの敵を先に倒しましょう！",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "うむ。ならば次の一撃で決める！",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……あの「混じり物」の概念が変わってる…もう「天城」じゃなくなったよ…！",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "でも……なぜ倒れないの……？",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900445,
 			actorName = "混じりもの",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ふふふ……ふはははは！",
 			typewriter = {
 				speed = 0.05,
@@ -393,30 +393,30 @@ return {
 			}
 		},
 		{
-			actor = 900448,
 			nameColor = "#FFC960",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
-			actorName = "赤城(META)",
 			side = 2,
-			say = "この執念の本性と相対したいというのなら…",
+			bgName = "bg_canghongzhiyan_1",
 			bgm = "theme-akagi-meta",
+			actor = 900448,
+			actorName = "赤城(META)",
+			hidePaintObj = false,
+			say = "この執念の本性と相対したいというのなら…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -427,10 +427,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "いいですわ！その願い、叶えてさしあげます！",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "これでどう？もう満足かしら？",
 			typewriter = {
 				speed = 0.05,
@@ -455,10 +455,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "ワタツミを使って自らの執念を具現化……させた……？",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9702050,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "珍しいものを見せてくれましたね……",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "お主が纏っている幻影は………",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "まさか、天城の残ったタマシイ、そして加賀のタマシイ……全部お主の手中にあるのか？！",
 			typewriter = {
 				speed = 0.05,
@@ -516,10 +516,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "…ふふふ、今更そんなことをおっしゃるのですね…",
 			typewriter = {
 				speed = 0.05,
@@ -543,10 +543,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "ええ。天城姉さまはもうどこにもいないの。なのにあなたちはなぜまだ生きているの？",
 			typewriter = {
 				speed = 0.05,
@@ -557,10 +557,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "……話が通じませんね",
 			typewriter = {
 				speed = 0.05,
@@ -571,10 +571,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "執念の化生と話すことなどないぞ。比叡",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "ふふふふ……天城姉さまがいないなら…みんなあの世に送ってあげますわ！！",
 			typewriter = {
 				speed = 0.05,
@@ -604,10 +604,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "それから私も…後を追いますから",
 			typewriter = {
 				speed = 0.05,
@@ -618,10 +618,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "そう。何もかもが欠けることなく",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "赤城(META)",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "ふははは、あはははははは！！",
 			typewriter = {
 				speed = 0.05,

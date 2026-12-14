@@ -140,9 +140,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "疯狂科学家模式",
 	time = 2,
+	name = "疯狂科学家模式",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

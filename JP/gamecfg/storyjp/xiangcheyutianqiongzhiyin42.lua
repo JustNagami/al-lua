@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "battle-eagleunion",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "「スカイヴェール」事件終結後、自分はすぐさまアイリス教国へ向かった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "「美しい世界」で得た情報に加え、各陣営がエックスの脅威を改めて認識した。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "それにより、新たな同盟の再結成協議は驚くほど順調に進んだ。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "その3ヶ月後――とうとう果てしない会議に終止符が打たれた。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "分裂していた同盟は、本日をもって再び統一されたのである。",
@@ -92,30 +92,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
-			bgName = "bg_tianqiong_cg17",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "二つの道が、いま一つになり",
+			bgName = "bg_tianqiong_cg17",
 			bgm = "battle-newwind",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "二つの道が、いま一つになり",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "レキシントンⅡ",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -227,27 +227,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "演壇からは聞き覚えのある演説が響く。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "しかし記憶とは僅かに違う演説がある事を証明している――目の前の光景は、虚構の世界ではないのだと。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "これは現実――各々の力で辿り着いた現実だ。",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "だからこそ、今回は自分も演壇に立つことにした。",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "「アズールレーン」の指揮官として、過去を総括して未来を展望し、この会議を完璧に締めくくるために。",
@@ -299,9 +299,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -310,17 +310,17 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -354,9 +354,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,

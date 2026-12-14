@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				group = 150311,
-				attr = "perfectDodge",
-				number = 1
+				number = 1,
+				attr = "perfectDodge"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				group = 150311,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{
@@ -72,9 +72,9 @@ return {
 	{
 		time = 10
 	},
-	time = 5,
 	name = "彩虹计划改",
 	init_effect = "jinengchufablue",
+	time = 5,
 	picture = "",
 	desc = "完全闪避",
 	stack = 1,

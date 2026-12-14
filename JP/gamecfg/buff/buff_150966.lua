@@ -6,9 +6,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
+				number = 0.2,
 				bulletID = 167421,
-				number = 0.2
+				attr = "criDamage"
 			}
 		},
 		{
@@ -17,9 +17,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
+				number = 0.2,
 				bulletID = 167422,
-				number = 0.2
+				attr = "criDamage"
 			}
 		},
 		{
@@ -28,9 +28,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
+				number = 0.2,
 				bulletID = 167423,
-				number = 0.2
+				attr = "criDamage"
 			}
 		},
 		{
@@ -39,9 +39,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
+				number = 0.2,
 				bulletID = 167424,
-				number = 0.2
+				attr = "criDamage"
 			}
 		},
 		{
@@ -78,12 +78,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150966,
 	time = 5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150966,
+	color = "red",
 	icon = 150960,
 	last_effect = ""
 }

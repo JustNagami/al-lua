@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 0.5,
+				target = "TargetSelf",
 				skill_id_list = {
 					201201,
 					201202
@@ -32,8 +32,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 1,
+				target = "TargetSelf",
 				skill_id_list = {
 					201201,
 					201202
@@ -57,8 +57,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201203,
-				target = "TargetSelf",
-				time = 2
+				time = 2,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -75,9 +75,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024鲁梅活动 怪群",
 	time = 0,
+	name = "2024鲁梅活动 怪群",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

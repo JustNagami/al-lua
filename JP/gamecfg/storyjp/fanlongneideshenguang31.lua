@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果てしない純白の中で、像と静かに見つめ合っていた。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "像は相変わらず沈黙したままだが、心なしか少しだけ生気が増したように見えた。",
@@ -87,27 +87,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "そう思ったのも束の間、純白の空間はまた一瞬にして砕け散った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,28 +115,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_cg_11",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一方、サルデーニャ同盟では賑やかで快活な光景が広がっていた。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -144,9 +144,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_11",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_11",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -180,9 +180,9 @@ return {
 			bgName = "bg_shenguang_cg_11",
 			hidePainting = true,
 			dir = 1,
-			actorName = "二人",
-			actor = 699010,
 			nameColor = "#A9F548FF",
+			actor = 699010,
+			actorName = "二人",
 			hidePaintObj = true,
 			say = "勝ったー！",
 			typewriter = {
@@ -193,8 +193,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 605080,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -203,27 +203,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_underheaven_0",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_underheaven_0",
 			say = "「メカアービトレイター」の残骸の前で、誰もが勝利を祝い、歓喜に沸いていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -231,11 +231,11 @@ return {
 			}
 		},
 		{
-			actor = 608020,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 608020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ターゲットの完全破壊を確認！作戦成功よ！",
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 608030,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 608030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "バリアはすごく厄介だったのに、中身はこんなに脆いなんて⋯⋯",
@@ -259,11 +259,11 @@ return {
 			}
 		},
 		{
-			actor = 608030,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 608030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふふん。見かけ倒しってことね",
@@ -286,11 +286,11 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まるで夢みたい⋯⋯本当に勝ったの？",
@@ -313,11 +313,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "籠檻は打ち砕かれた⋯⋯ついにやり遂げたわね",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "これからは、海を自由に駆け巡っていける⋯⋯",
@@ -341,11 +341,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "ところで、マルコ・ポーロはこの⋯⋯「神の御国」をどうするつもり？",
@@ -370,11 +370,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "戦いが終わった後の諸々の調整は⋯⋯打ち上げが終わったらゆっくり話しましょう",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それで、私の偉大なる作戦を祝う打ち上げのことなんだけど――",
@@ -419,10 +419,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "マルコ・ポーロは突然言葉を止め、その目に一瞬迷いの光が輝いた。",
 			effects = {
 				{
@@ -450,11 +450,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ごめんね。ちょっと計画が変わっちゃったわ",
@@ -549,11 +549,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯確かに言葉通りの意味だし実際そうなるけど⋯そうじゃないわよ！",
@@ -578,11 +578,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "当たり前よ！ほら、覚えてる？法聖叙任式の時に、私はこの世界の者じゃないって言ったでしょう！？",
@@ -607,11 +607,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そっかぁー。あれは嘘じゃなかったんだ⋯⋯？",
@@ -636,11 +636,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "はいはい、分かったからもうそんな顔しないの。別にもう二度と戻れないわけじゃないわ",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "悪かったわね。そういうことよ！",
@@ -739,11 +739,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "ええ、マルコ・ポーロ、安心して。みんなで手を取り合って、サディア教国と共にサルデーニャ同盟の秩序を立て直し――",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふぅ⋯⋯そろそろ時間のようね",
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "マルコ・ポーロは少し切ない目でみんなを見渡した。",
@@ -823,27 +823,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_6",
 			say = "こうして、「法聖マルコ・ポーロ」は目を閉じ、静かに水面に横たわった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -851,8 +851,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "消えゆく光に照らされた彼女の顔は穏やかで、まるで満ち足りた夢を見ているようだった。",
@@ -862,8 +862,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "空から「マルコ・ポーロ」はみんなに囲まれて眠りについた「法聖マルコ・ポーロ」を静かに見つめていた。",
@@ -873,8 +873,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "やがて微笑みを浮かべ、背を向けて去っていった。",
@@ -884,8 +884,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "「マルコ・ポーロ」はサルデーニャ同盟を去ったが、サルデーニャ同盟の「マルコ・ポーロ法聖」は永遠にあり続けるだろう。",
@@ -895,23 +895,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

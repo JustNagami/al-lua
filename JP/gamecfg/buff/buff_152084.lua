@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.2
+				number = 0.2,
+				attr = "criDamage"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAircraftCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -43,8 +43,8 @@ return {
 				"onAircraftCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.2
+				number = 0.2,
+				attr = "criDamage"
 			}
 		},
 		{
@@ -55,8 +55,8 @@ return {
 			arg_list = {
 				buff_id = 152085,
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				nationality = 5,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetNationality"
@@ -82,8 +82,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -92,8 +92,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.2
+					number = 0.2,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -102,8 +102,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -112,8 +112,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.2
+					number = 0.2,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -124,8 +124,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -152,8 +152,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.111
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -162,8 +162,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.222
+					number = 0.222,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -172,8 +172,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.111
+					number = 0.111,
+					attr = "cri"
 				}
 			},
 			{
@@ -182,8 +182,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.222
+					number = 0.222,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -194,8 +194,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -222,8 +222,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -232,8 +232,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.244
+					number = 0.244,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -242,8 +242,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.122
+					number = 0.122,
+					attr = "cri"
 				}
 			},
 			{
@@ -252,8 +252,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.244
+					number = 0.244,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -264,8 +264,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -292,8 +292,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -302,8 +302,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.266
+					number = 0.266,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -312,8 +312,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.133
+					number = 0.133,
+					attr = "cri"
 				}
 			},
 			{
@@ -322,8 +322,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.266
+					number = 0.266,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -334,8 +334,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -362,8 +362,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -372,8 +372,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.288
+					number = 0.288,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -382,8 +382,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.144
+					number = 0.144,
+					attr = "cri"
 				}
 			},
 			{
@@ -392,8 +392,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.288
+					number = 0.288,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -404,8 +404,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -432,8 +432,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -442,8 +442,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.31
+					number = 0.31,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -452,8 +452,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.155
+					number = 0.155,
+					attr = "cri"
 				}
 			},
 			{
@@ -462,8 +462,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.31
+					number = 0.31,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -474,8 +474,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -502,8 +502,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -512,8 +512,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.332
+					number = 0.332,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -522,8 +522,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -532,8 +532,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.332
+					number = 0.332,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -544,8 +544,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -572,8 +572,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -582,8 +582,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.354
+					number = 0.354,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -592,8 +592,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.177
+					number = 0.177,
+					attr = "cri"
 				}
 			},
 			{
@@ -602,8 +602,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.354
+					number = 0.354,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -614,8 +614,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -642,8 +642,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -652,8 +652,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.376
+					number = 0.376,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -662,8 +662,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.188
+					number = 0.188,
+					attr = "cri"
 				}
 			},
 			{
@@ -672,8 +672,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.376
+					number = 0.376,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -684,8 +684,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -712,8 +712,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.2,
+					attr = "cri"
 				}
 			},
 			{
@@ -722,8 +722,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.4
+					number = 0.4,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -732,8 +732,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.2
+					number = 0.2,
+					attr = "cri"
 				}
 			},
 			{
@@ -742,8 +742,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.4
+					number = 0.4,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -754,8 +754,8 @@ return {
 				arg_list = {
 					buff_id = 152085,
 					minTargetNumber = 1,
-					target = "TargetSelf",
 					nationality = 5,
+					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
 						"TargetNationality"
@@ -777,12 +777,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152084,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152084,
+	color = "red",
 	icon = 152084,
 	last_effect = "zhangwu_yuhuanguanghuan"
 }

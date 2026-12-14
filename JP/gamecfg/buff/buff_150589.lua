@@ -26,13 +26,13 @@ return {
 	{},
 	{},
 	{},
-	time = 5,
-	name = "",
 	init_effect = "",
-	last_effect = "gangyishawa_wind",
+	name = "",
+	time = 5,
+	last_effect_cld_scale = true,
 	picture = "",
 	desc = "",
 	stack = 1,
 	id = 150589,
-	last_effect_cld_scale = true
+	last_effect = "gangyishawa_wind"
 }

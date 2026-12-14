@@ -14,9 +14,9 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
+				number = 500,
 				target = "TargetSelf",
-				number = 500
+				attr = "torpedoPower"
 			}
 		}
 	},
@@ -29,9 +29,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 500,
 					target = "TargetSelf",
-					number = 500
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -45,9 +45,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 590,
 					target = "TargetSelf",
-					number = 590
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -61,9 +61,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 680,
 					target = "TargetSelf",
-					number = 680
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -77,9 +77,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 800,
 					target = "TargetSelf",
-					number = 800
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -93,9 +93,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 890,
 					target = "TargetSelf",
-					number = 890
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -109,9 +109,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 980,
 					target = "TargetSelf",
-					number = 980
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -125,9 +125,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1100,
 					target = "TargetSelf",
-					number = 1100
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -141,9 +141,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1220,
 					target = "TargetSelf",
-					number = 1220
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -157,9 +157,9 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1340,
 					target = "TargetSelf",
-					number = 1340
+					attr = "torpedoPower"
 				}
 			}
 		}
@@ -173,21 +173,21 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
+					number = 1500,
 					target = "TargetSelf",
-					number = 1500
+					attr = "torpedoPower"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 151571,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151571,
+	color = "red",
 	icon = 151570,
 	last_effect = ""
 }

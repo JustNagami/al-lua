@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO11015",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO11015",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello15",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "あはは、もう待ちくたびれたよ、ハニー！はいこれ、ハニーのために作った特製アイスクリーム！一緒に食べながら今日のハッピーとモヤモヤをぜーんぶ話そうよ！",
-			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello15",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

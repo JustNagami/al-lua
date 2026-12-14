@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_509",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "春の日差しが心地よい午後。公園では花々が見事に咲き誇り、柔らかなピンクと白の霞のように連なっている。",
+			bgName = "star_level_bg_509",
 			bgm = "qe-ova-2",
+			say = "春の日差しが心地よい午後。公園では花々が見事に咲き誇り、柔らかなピンクと白の霞のように連なっている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,22 +29,22 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			actorName = "ローラー",
 			side = 2,
-			say = "わあ～！すごく素敵な景色！",
+			bgName = "star_level_bg_509",
 			tbActor = true,
+			actor = 3200,
+			actorName = "ローラー",
+			hidePaintObj = true,
+			say = "わあ～！すごく素敵な景色！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "軽やかな春服を身にまとったローラーと手を繋ぎながら公園の花々の中を歩いている。",
@@ -57,10 +57,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "見て！あの木の花、すごくキレイに咲いてますよ！",
 			typewriter = {
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "あそこなら、きっと凄く映える写真が撮れるはず！",
 			typewriter = {
@@ -87,10 +87,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "行きましょ～",
 			typewriter = {
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg25",
 			mode = 1,
+			bgName = "bg_project_explorer_cg25",
 			sequence = {
 				{
 					"",
@@ -108,17 +108,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "彼女に引っ張られながら木の下まで行くと、ローラーは手で花びらをそっと受け止めるようなポーズを取った。",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "カメラを持ち上げ、舞い散る花びらの中にいる彼女の姿を捉えた。",
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "そよ風が吹き抜け、数枚の花びらがローラーの髪を彩った瞬間、タイミングよくシャッターを切った。",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg25",
 			hidePaintObj = true,
 			say = "シャッター音とローラーの笑い声が響く中、次々と楽しい瞬間が写真に収められていった。",
@@ -257,11 +257,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
-			actorName = "ローラー",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "嬉しい！どの写真も凄く綺麗で、一番は選べないね",
 			typewriter = {
@@ -269,17 +269,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "満足そうにカメラアルバム内の写真を見ていたローラーだが、突然キラキラした目でこちらを見てきた。",
@@ -298,22 +298,22 @@ return {
 			}
 		},
 		{
-			actor = 3200,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			actorName = "ローラー",
 			side = 2,
-			say = "そろそろ{tb}とのツーショットを撮らないとですね～",
+			bgName = "star_level_bg_509",
 			tbActor = true,
+			actor = 3200,
+			actorName = "ローラー",
+			hidePaintObj = true,
+			say = "そろそろ{tb}とのツーショットを撮らないとですね～",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "ローラーはこちらに腕を絡めてきて、木の下まで行った後、タイマーをセットしてカメラを設置した。",
@@ -326,10 +326,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_509",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3200,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "じゃあ、カメラを見ててくださいね。素敵な笑顔で～",
 			typewriter = {
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "そう言ってローラーはこちらに体を預けてきて、腕を強く抱きしめた。",
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "カシャッ——",
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "空に舞う花びらと、春よりも輝く少女の笑顔が映し出されたのであった。",

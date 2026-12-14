@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_530",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "しばらく車に揺られたのち、マルコ・ポーロ法聖一行は目的地へと到着した。",
-			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "車から降りると、護衛担当の艦船――マッジョーレ・バラッカがすでに教会の前で待っていた。",
@@ -63,12 +63,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_530",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "ドン――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "そう言いながら、マッジョーレ・バラッカは丁寧にマルコ・ポーロを一礼する。",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "マルコ・ポーロは目の前の盛大な出迎えを見て、思わず感慨にふけった。",
@@ -187,11 +187,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（ここならマルコ・ポーロの威勢が勝ったわ。おーっほっほっほ！）",
@@ -216,11 +216,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ところで、この教会が私が次に開けることになってる神の武器庫9号なの？",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "確かに目の前の建造物は立派ではあるが、「神の武器庫」という名から受ける印象とは少し異なる。",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "地下ね⋯⋯まぁ納得できるわ。大きな施設を隠すには水中や地下が最適だもの",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "周囲の好奇の目を感じたのか、マルコ・ポーロは途中で言葉を切り、少し気まずそうに辺りを見回した。",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "ふと視線を上げると、上空に見覚えのある二つの人影を見つけた。",
@@ -309,9 +309,9 @@ return {
 		{
 			portrait = 601080,
 			side = 2,
-			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			bgName = "star_level_bg_530",
 			hidePainting = true,
 			actor = 601080,
 			nameColor = "#A9F548FF",
@@ -322,17 +322,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -340,12 +340,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_530",
+			side = 2,
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（パシャリ）",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,9 +422,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			bgName = "star_level_bg_530",
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -434,17 +434,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -452,11 +452,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（いやいや⋯⋯落ち着いて、私！この実験場の住人かもしれないわ！）",
@@ -507,8 +507,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "マルコ・ポーロの視線に気づいたカルドゥッチが二人のフォローに入った。",
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふーん⋯⋯あの二人は具現化されてからもう長いの？",
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "よろしい。私の英姿を記録するなら、むしろ人が多いほうがいいわ",
@@ -611,27 +611,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "マッジョーレ・バラッカに案内され教会の地下に入り、隠し扉を通ってある通路へと進んだ。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "トンネルの奥へ進むと、周囲の壁の材質が金属に変わり、照明も通路の構造も外と違った雰囲気を帯びた。",
@@ -650,8 +650,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "さらに、いつの間にか先頭はマッジョーレ・バラッカではなくラファエロが歩いていた。",
@@ -676,11 +676,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "安全認証が終わるまで、絶対に私を追い越さないでね！",
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "そう言うと、ラファエロは少し先にある物々しいゲートのほうへまっすぐ向かった。",
@@ -746,8 +746,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "マルコ・ポーロが頭の中であれこれ考えているうちに、ラファエロは第一チェックポイントの認証を済ませていた。",
@@ -757,8 +757,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "重厚なゲートがゆっくりと開き、先へ進む道が現れた時、マルコ・ポーロはある事実に気がついた。",
@@ -768,11 +768,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯ねえラファエロ、君はこの前「マルコ・ポーロしか開けられない」って言ってなかった？",
@@ -812,11 +812,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いやぁ冗談だって！あたしが通れるのは外のチェックポイントまでで、武器庫のゲートはマルコ・ポーロ猊下じゃなきゃ無理だよ！",
@@ -826,11 +826,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯同じ施設なのに⋯変だと思わない？",
@@ -937,11 +937,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ふーん、つまり君が何気なく描いている絵でも加護を帯びた神聖なるものであって⋯⋯",
@@ -986,11 +986,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯⋯念の為に聞くけど、その「心象」と「神の機械との相性」っていうのは？",
@@ -1119,8 +1119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "ラファエロは法聖の面前で聖座を「貶して」しまったことの重大さに気づいた。",
@@ -1130,8 +1130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "そして、気まずそうな表情を見せ、恐る恐るマルコ・ポーロのほうに向き直った。",
@@ -1141,8 +1141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一見動じていないマルコ・ポーロだが、その心はとっくに「心ここにあらず」といった様子だった――",
@@ -1152,11 +1152,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（心象の力は絵を通して使えるけど、聖座のルールに従うことが必要⋯でも私は今法聖だし？私こそがルールじゃない！？）",
@@ -1181,11 +1181,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（そうだ！仲間も描いてもらおう！⋯⋯法聖として、自分に忠実な部隊ぐらい持って当然でしょ！）",
@@ -1274,11 +1274,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ラファエロ、今度私のために絵を描くとき、もっと創造的なデザインを入れられる？",
@@ -1348,11 +1348,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "さすが大画家⋯⋯よくわかってるじゃないの！",
@@ -1427,13 +1427,13 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			actor = 601110,
 			hideOther = true,
 			actorName = "二人",
-			side = 0,
+			hidePaintObj = true,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,

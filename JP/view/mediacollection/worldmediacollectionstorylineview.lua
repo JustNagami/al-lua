@@ -6,52 +6,52 @@ var_0_0.HRZ_GAP = 467
 var_0_0.CHAPTER_PROGRESS_MIN_WIDTH = 120
 var_0_0.NATION_LIST = {
 	{
-		key = -1,
-		name = "word_shipNation_all"
+		name = "word_shipNation_all",
+		key = -1
 	},
 	{
-		key = 1,
-		name = "word_shipNation_baiYing"
+		name = "word_shipNation_baiYing",
+		key = 1
 	},
 	{
-		key = 2,
-		name = "word_shipNation_huangJia"
+		name = "word_shipNation_huangJia",
+		key = 2
 	},
 	{
-		key = 3,
-		name = "word_shipNation_chongYing"
+		name = "word_shipNation_chongYing",
+		key = 3
 	},
 	{
-		key = 4,
-		name = "word_shipNation_tieXue"
+		name = "word_shipNation_tieXue",
+		key = 4
 	},
 	{
-		key = 5,
-		name = "word_shipNation_dongHuang"
+		name = "word_shipNation_dongHuang",
+		key = 5
 	},
 	{
-		key = 6,
-		name = "word_shipNation_saDing"
+		name = "word_shipNation_saDing",
+		key = 6
 	},
 	{
-		key = 7,
-		name = "word_shipNation_beiLian"
+		name = "word_shipNation_beiLian",
+		key = 7
 	},
 	{
-		key = 10,
-		name = "word_shipNation_yuanwei"
+		name = "word_shipNation_yuanwei",
+		key = 10
 	},
 	{
-		key = 11,
-		name = "word_shipNation_yujinwangguo"
+		name = "word_shipNation_yujinwangguo",
+		key = 11
 	},
 	{
-		key = 12,
-		name = "word_shipNation_jinghuanlianmeng"
+		name = "word_shipNation_jinghuanlianmeng",
+		key = 12
 	},
 	{
-		key = 97,
-		name = "word_shipNation_meta_index"
+		name = "word_shipNation_meta_index",
+		key = 97
 	}
 }
 

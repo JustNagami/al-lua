@@ -11,19 +11,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――「育成計画バージョン3.0」……？思いのほか早いアップデートだな",
 			bgm = "story-richang-1",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――「育成計画バージョン3.0」……？思いのほか早いアップデートだな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "TBが送ってきた企画資料を確認すると、「育成対象」の項目に視線が留まった。",
@@ -62,10 +62,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "肯定。ナビゲーターの育成において、指揮官は優れた結果を出しました。指揮官が披露した忍耐力と適材適所の指導力により、予め設定された性格の進化を著しく促進しました",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同時に、「個性」という概念の理解においても前進をもたらしました……そうですよね、指揮官〜？",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "失礼しました。「パーソナル口調モジュール」の使用は使用場面を厳格に選定する必要があることを確認",
 			typewriter = {
 				speed = 0.05,
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "人工知能であるTBの話し方に、珍しく明確な感情の揺らぎが現れていた。",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "議論の雰囲気とはややそぐわないものの、この試みは間違いなく大きな進歩を意味しているだろう。",
@@ -139,10 +139,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "更なる分析サンプルを得るために、新バージョンの企画を始動させました",
 			typewriter = {
 				speed = 0.05,
@@ -153,10 +153,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今回の育成データはナビゲーターと比較し、「環境の影響」及び「差異化の誘導促進方式」における貴重な対照データの獲得を目的とします",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "回答：主な違いとして、パンルヴェの協力のもと、新たな変数メカニズムを導入しました",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これは「現実世界の不確実性」をより詳細にシミュレートするために設計されたものです",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "また、育成対象が様々な予期せぬ事象に直面した際の対応能力を観測することも可能です",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "詳細な内容とチュートリアルについては、端末に接続した後、ご自身で探索及び体験してみてください",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "過去の二度の経験を活かし、事前に関連データを調整しました",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、すぐに没入型端末に接続されますか？",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "オーダーを受領しました。端末を執務室に搬送中――",
 			typewriter = {
 				speed = 0.05,
@@ -303,28 +303,28 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_story_task_2",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "システム確認：育成対象の設定が完了しました。対象：スカベンジャー「ローラー」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -335,10 +335,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "リクエスト実行：育成任務を指揮官へ移管します",
 			typewriter = {
 				speed = 0.05,
@@ -346,28 +346,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_explorer_room1",
+			bgm = "qe-ova-13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "眩い光が消えると、柔らかな色調と温かみのある装飾で彩られた部屋にいた。",
-			bgm = "qe-ova-13",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "小さなクマのぬいぐるみを手に取って見ていると、ドアの外から微かなすすり泣きの声が聞こえた。",
@@ -412,8 +412,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "そっとドアを開けてみると――",
@@ -423,8 +423,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg33",
 			mode = 1,
+			bgName = "bg_project_explorer_cg33",
 			sequence = {
 				{
 					"",
@@ -432,17 +432,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			say = "そこには小さな女の子が、何かに怯えているかのように立っていた。胸元のフリルをぎゅっと握りしめ、肩を震わせていた…",
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			say = "女の子は勇気を振り絞り、泣き声が混じった声だった。",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			say = "しかし、涙を浮かべているつぶらな瞳は、不安を隠せていない。",
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			say = "女の子の目線に合わせるようにゆっくりとしゃがみ込み、そしてさっき手にしたクマのぬいぐるみをそっと差し出した。",
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -581,8 +581,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			say = "クマのぬいぐるみをぎゅっと抱きしめると、ローラーはようやく顔を上げて素敵な笑顔を見せてくれた。",
@@ -592,8 +592,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg33",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -604,27 +604,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_explorer_room1",
 			say = "そうして、ローラーを寝室に連れていき――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -648,10 +648,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "ほごしゃさま……ローラー…ぬいぐるみまんじゅうと…あそんでもいい？",
 			typewriter = {
@@ -676,10 +676,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "あ、ありがとう…ほごしゃさま",
 			typewriter = {
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "今ではだいぶ緊張感がほぐれたようだった。",
@@ -715,10 +715,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "あっ！ご、ごめんなさい、ローラーがかってによんだだけで……",
 			typewriter = {
@@ -730,10 +730,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "あの、ほごしゃさまは……どうよんでほしいの……？",
 			typewriter = {

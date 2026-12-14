@@ -23,12 +23,12 @@ return {
 	desc_get = "",
 	name = "吸引火力·妙高",
 	init_effect = "",
+	id = 1090430,
 	time = 5,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090430,
+	color = "blue",
 	icon = 4040,
 	last_effect = ""
 }

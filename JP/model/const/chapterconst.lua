@@ -468,9 +468,9 @@ var_0_0.EnemySize = {
 	3,
 	[96] = 100,
 	[98] = 100,
-	[97] = 100,
-	[95] = 98,
 	[99] = 99,
+	[95] = 98,
+	[97] = 100,
 	[94] = 99
 }
 var_0_0.EnemyPreference = {
@@ -489,9 +489,9 @@ var_0_0.EnemyPreference = {
 	1,
 	[96] = 1,
 	[98] = 9,
-	[97] = 100,
-	[95] = 8,
 	[99] = 99,
+	[95] = 8,
+	[97] = 100,
 	[94] = 99
 }
 var_0_0.ShamMoneyItem = 59900
@@ -577,13 +577,13 @@ end
 
 var_0_0.AUTOFIGHT_STOP_REASON = {
 	DOCK_OVERLOADED = 2,
-	SETTLEMENT = 7,
+	OIL_LACK = 3,
 	SHIP_ENERGY_LOW = 6,
 	MANUAL = 1,
 	GOLD_MAX = 4,
 	BATTLE_FAILED = 5,
-	UNKNOWN = 0,
-	OIL_LACK = 3
+	SETTLEMENT = 7,
+	UNKNOWN = 0
 }
 chapter_skip_battle = PlayerPrefs.GetInt("chapter_skip_battle") or 0
 

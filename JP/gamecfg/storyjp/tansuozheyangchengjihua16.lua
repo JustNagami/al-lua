@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_153",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "ローラーがドアを開けると、辺りは白銀の雪景色に包まれていた。",
+			bgName = "star_level_bg_153",
 			bgm = "qe-ova-13",
+			say = "ローラーがドアを開けると、辺りは白銀の雪景色に包まれていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,22 +29,22 @@ return {
 			}
 		},
 		{
-			actor = 3201,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_153",
-			hidePaintObj = true,
-			actorName = "ローラー",
 			side = 2,
-			say = "わあー！雪が降ってますよ！すごいすごい！",
+			bgName = "star_level_bg_153",
 			tbActor = true,
+			actor = 3201,
+			actorName = "ローラー",
+			hidePaintObj = true,
+			say = "わあー！雪が降ってますよ！すごいすごい！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "彼女は雪景色に興奮して走り出したが、すぐに軒下まで引っ込み、手をこすりながらハアハアと息を吹きかけていた。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "コートを持ってきて、震える彼女に着せて温めてあげた。",
@@ -81,10 +81,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_153",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "えへへ、わかりました～",
 			typewriter = {
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "雪がひらひらと舞う中、ローラーは手を伸ばしてそっと雪を受け止めようとした。どうやら彼女は、少しでも長く雪に留まってほしいようだ。",
@@ -107,10 +107,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_153",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "えっ、溶けちゃいました……",
 			typewriter = {
@@ -148,10 +148,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_153",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "そうなんですね……",
 			typewriter = {
@@ -160,14 +160,14 @@ return {
 			}
 		},
 		{
-			actor = 3201,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_153",
-			hidePaintObj = true,
-			actorName = "ローラー",
 			side = 2,
-			say = "……良いアイデアが思いつきました！",
+			bgName = "star_level_bg_153",
 			tbActor = true,
+			actor = 3201,
+			actorName = "ローラー",
+			hidePaintObj = true,
+			say = "……良いアイデアが思いつきました！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -177,10 +177,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_153",
-			actorName = "ローラー",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3201,
-			nameColor = "#A9F548FF",
+			actorName = "ローラー",
 			hidePaintObj = true,
 			say = "少しやり方を変えて、この雪をもう少し長く残しましょう！",
 			typewriter = {
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg3",
 			mode = 1,
+			bgName = "bg_project_explorer_cg3",
 			sequence = {
 				{
 					"",
@@ -198,17 +198,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			say = "ローラーは寒さで鼻先を赤くしながらも、笑顔いっぱいで両手で一生懸命雪をかき集めた。",
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			say = "体と頭の部分として、大きな雪玉を2つ作って積み重ね、腕として枝をつけて、顔を描き――",
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			say = "やがて雪だるまが完成すると、クリスマスの帽子とマフラーを持ってきて着せてあげた。",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			say = "ローラーは少し後ろへ下がり、満足げに自分の作品を眺めていた。",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ローラー",
+			side = 2,
 			bgName = "bg_project_explorer_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

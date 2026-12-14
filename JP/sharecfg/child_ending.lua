@@ -20,17 +20,17 @@ pg.base.child_ending = {}
 
 ;(function()
 	pg.base.child_ending[1] = {
-		pic = "bg_project_tb_cg26",
 		name = "写真モデル",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 201,
 		group = 1,
 		lock_name = "写真モデル",
-		polaroid_condition = 201,
-		level = 1,
+		pic = "bg_project_tb_cg26",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 1,
 		pic_preview = "tb_ending1",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -57,17 +57,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[2] = {
-		pic = "bg_project_tb_cg27",
 		name = "凄腕アーティスト",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 201,
 		group = 2,
 		lock_name = "凄腕アーティスト",
-		polaroid_condition = 201,
-		level = 1,
+		pic = "bg_project_tb_cg27",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 2,
 		pic_preview = "tb_ending2",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -99,17 +99,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[3] = {
-		pic = "bg_project_tb_cg28",
 		name = "人気ミュージシャン",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 201,
 		group = 3,
 		lock_name = "人気ミュージシャン",
-		polaroid_condition = 201,
-		level = 1,
+		pic = "bg_project_tb_cg28",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 3,
 		pic_preview = "tb_ending3",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -131,17 +131,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[4] = {
-		pic = "bg_project_tb_cg29",
 		name = "注目ニュースター",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 203,
 		group = 4,
 		lock_name = "注目ニュースター",
-		polaroid_condition = 203,
-		level = 1,
+		pic = "bg_project_tb_cg29",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 4,
 		pic_preview = "tb_ending4",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -173,17 +173,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[5] = {
-		pic = "bg_project_tb_cg30",
 		name = "達人コック",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 203,
 		group = 5,
 		lock_name = "達人コック",
-		polaroid_condition = 203,
-		level = 1,
+		pic = "bg_project_tb_cg30",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 5,
 		pic_preview = "tb_ending5",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -210,17 +210,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[6] = {
-		pic = "bg_project_tb_cg31",
 		name = "有望ライター",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 203,
 		group = 6,
 		lock_name = "有望ライター",
-		polaroid_condition = 203,
-		level = 1,
+		pic = "bg_project_tb_cg31",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 6,
 		pic_preview = "tb_ending6",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -247,17 +247,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[7] = {
-		pic = "bg_project_tb_cg32",
 		name = "期待アスリート",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 202,
 		group = 7,
 		lock_name = "期待アスリート",
-		polaroid_condition = 202,
-		level = 1,
+		pic = "bg_project_tb_cg32",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 7,
 		pic_preview = "tb_ending7",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -279,17 +279,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[8] = {
-		pic = "bg_project_tb_cg33",
 		name = "奇才ビジネスウーマン",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 202,
 		group = 8,
 		lock_name = "奇才ビジネスウーマン",
-		polaroid_condition = 202,
-		level = 1,
+		pic = "bg_project_tb_cg33",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 8,
 		pic_preview = "tb_ending8",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -316,17 +316,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[9] = {
-		pic = "bg_project_tb_cg34",
 		name = "溌剌ファーマー",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 202,
 		group = 9,
 		lock_name = "溌剌ファーマー",
-		polaroid_condition = 202,
-		level = 1,
+		pic = "bg_project_tb_cg34",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 9,
 		pic_preview = "tb_ending9",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -358,17 +358,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[10] = {
-		pic = "bg_project_tb_cg35",
 		name = "日常は繰り返す",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 0,
 		group = 10,
 		lock_name = "日常は繰り返す",
-		polaroid_condition = 0,
-		level = 1,
+		pic = "bg_project_tb_cg35",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 10,
 		pic_preview = "tb_ending10",
-		sp_bg = 2,
+		level = 1,
 		condition = {
 			{
 				1,
@@ -396,17 +396,17 @@ pg.base.child_ending = {}
 		}
 	}
 	pg.base.child_ending[11] = {
-		pic = "bg_project_tb_cg36",
 		name = "外に出ることなく",
-		unlock_desc = "開放可",
-		child_cg_basic_price = 2000,
+		polaroid_condition = 0,
 		group = 11,
 		lock_name = "外に出ることなく",
-		polaroid_condition = 0,
-		level = 1,
+		pic = "bg_project_tb_cg36",
+		unlock_desc = "開放可",
+		sp_bg = 2,
+		child_cg_basic_price = 2000,
 		id = 11,
 		pic_preview = "tb_ending11",
-		sp_bg = 2,
+		level = 1,
 		condition = {},
 		performance = {
 			143

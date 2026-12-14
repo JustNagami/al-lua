@@ -7,10 +7,10 @@ return {
 			},
 			arg_list = {
 				quota = 2,
-				skill_id = 18250,
+				target = "TargetSelf",
 				time = 10,
 				hpUpperBound = 0.5,
-				target = "TargetSelf"
+				skill_id = 18250
 			}
 		},
 		{
@@ -53,12 +53,12 @@ return {
 	desc_get = "",
 	name = "加斯科涅高血量小回复",
 	init_effect = "",
+	id = 18250,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 18250,
+	color = "blue",
 	icon = 18250,
 	last_effect = ""
 }

@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,14 +23,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,20 +50,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_527",
+			bgm = "story-richang-lightsweet",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ついに、母港漫研部の発表会が幕を開けた。",
-			bgm = "story-richang-lightsweet",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "指揮官と母港の面々が会場にやってくると、遠くからでも漫研部の設営したステージがはっきり目に映る。",
@@ -128,10 +128,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "きっと趣向を凝らした様々な演出が用意されているはずよ。どんなものが見られるのかワクワクしてしまうわ",
 			typewriter = {
 				speed = 0.05,
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "ステージ前には次第に仲間たちが集まり、誰もが開演を心待ちにしていた。",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "一方、撮影チームも早々に配置につき、この特別なステージを記録する準備を整えていた。",
@@ -239,9 +239,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_196",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "舞台裏では、漫研部一同が最後の確認を進めていた。",
 			typewriter = {
@@ -249,17 +249,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "衣装も……ばっちり……",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_196",
 			hidePaintObj = true,
 			say = "舞台袖では、間もなくステージに上がるリリサと美花莉にチェシャーとプリンツ・オイゲンが付き添っていた。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_196",
 			hidePaintObj = true,
 			say = "リリサと美花莉は、この日のために用意した一着目の衣装を身に纏っている。",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_196",
 			hidePaintObj = true,
 			say = "最初に披露するのは二人にとって最も馴染み深いキャラクター——リリエルとミリエラ。",
@@ -373,10 +373,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふぅ……深呼吸。リリサはやればできる子。母港中が注目するステージ…頑張ります！",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そうそう！いつもみたいに元気いっぱい飛び出していけばいいよ！",
 			typewriter = {
 				speed = 0.05,
@@ -401,10 +401,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "それも堂々とね。ここ数日の特訓の成果をみんなに見せてあげて",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うんうん！チェシャーはここでリリサのこと全力で応援してるからね！",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "美花莉もリハーサルのときみたいに、練習してきたものをそのまま見せれば大丈夫よ",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ええ、頑張ってくるわ！",
 			typewriter = {
 				speed = 0.05,
@@ -496,10 +496,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_196",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、それじゃみんなを思いっきり驚かせてらっしゃい～",
 			typewriter = {
 				speed = 0.05,
@@ -533,28 +533,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_527",
+			bgm = "theme-25ds-az",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "唐突にステージの照明が落ちると、会場のざわめきもそれに合わせるようにすっと静まった。",
-			bgm = "theme-25ds-az",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "リリサと美花莉の出番がついにやってきた。",
@@ -573,8 +573,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "皆の前に姿を現す……二人の天使……",
@@ -600,10 +600,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "たとえ絶望の波が打ち寄せたって、この漆黒の翼が粉々に砕くわっ！",
 			typewriter = {
 				speed = 0.05,
@@ -627,10 +627,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ただ愛が溢れるがままに…天使空挺隊ミリエラっ！",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "衣装とその所業に一体感があって、このステージにどれだけ思いを込めたのかが伝わってくるわ",
 			typewriter = {
 				speed = 0.05,
@@ -665,28 +665,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_527",
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "カシャッ——！カシャッ——！",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -720,27 +720,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_527",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_527",
 			say = "ステージ上で二人は背中合わせに立ち、背中の翼が照明の中でかすかに揺れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -764,10 +764,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "見知らぬはずなのにあたたかなこの地での、新たな仲間たちとの出会い――",
 			typewriter = {
 				speed = 0.05,
@@ -791,10 +791,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戦火のただ中にあってもの余裕の微笑みを浮かべ、どのような危機をも乗り越えられると信頼を発する――",
 			typewriter = {
 				speed = 0.05,
@@ -818,10 +818,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この母港で私たちが手にした、もうひとつの輝きを！",
 			typewriter = {
 				speed = 0.05,
@@ -829,8 +829,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "一発の砲声とともに、ステージの周りに絢爛豪華な花火と光が弾けた。",
@@ -840,8 +840,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "そしてその中に立つリリエルとミリエラ――光に包まれたその姿が変わっていく——",
@@ -851,29 +851,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "リリエル 天使空挺隊/リリサ",
-			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_2.5ds_cg1",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "じゃじゃーん！みんな、今のチェシャーにびっくりした？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -884,10 +884,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "ミリエラ 天使空挺隊/美花莉",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふ、そんなに見つめて、さては私の魅力の虜になったかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -895,8 +895,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "リリエル 天使空挺隊/リリサ",
+			side = 2,
 			bgName = "bg_2.5ds_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -911,10 +911,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "ミリエラ 天使空挺隊/美花莉",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんなと…そして指揮官と共に、その陰謀を粉々に打ち砕く！",
 			typewriter = {
 				speed = 0.05,
@@ -922,12 +922,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_2.5ds_cg1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "——！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -982,10 +982,10 @@ return {
 			portrait = 102080,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			actorName = "サンディエゴ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "サンディエゴ",
+			hidePaintObj = true,
 			say = "すごい！一瞬で着替えたよ！",
 			typewriter = {
 				speed = 0.05,
@@ -996,10 +996,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			actorName = "ジャベリン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ジャベリン",
+			hidePaintObj = true,
 			say = "リリサさんのチェシャーはすっごく可愛いし、美花莉さんのプリンツ・オイゲンもすっごくカッコいいです！",
 			typewriter = {
 				speed = 0.05,
@@ -1010,10 +1010,10 @@ return {
 			portrait = 702010,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			actorName = "アヴローラ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アヴローラ",
+			hidePaintObj = true,
 			say = "衣装だけじゃなく、憧れや感謝の気持ちまでしっかり表現されていますね",
 			typewriter = {
 				speed = 0.05,
@@ -1024,10 +1024,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "ミリエラ 天使空挺隊/美花莉",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "みんな——このお披露目は満足してもらえたかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -1035,20 +1035,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_2.5ds_cg1",
 			hidePaintObj = true,
-			say = "その台詞に合わせライトが一点へと集まり、リリサと美花莉は同時に最後の決めポーズを取った。",
 			soundeffect = "event:/ui/kuaimen",
+			say = "その台詞に合わせライトが一点へと集まり、リリサと美花莉は同時に最後の決めポーズを取った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_2.5ds_cg1",
 			hidePaintObj = true,
 			say = "ステージの上空には色鮮やかな幾多の花火が打ち上がり、同時に会場からは割れんばかりの歓声が巻き起こる。",
@@ -1061,10 +1061,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			portrait = 299030,
-			dir = 1,
-			actorName = "チェシャー",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 299030,
+			actorName = "チェシャー",
 			hidePaintObj = true,
 			say = "リリサ！美花莉！二人とも最高だったよ！",
 			typewriter = {
@@ -1076,10 +1076,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			portrait = 403030,
-			dir = 1,
-			actorName = "プリンツ・オイゲン",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 403030,
+			actorName = "プリンツ・オイゲン",
 			hidePaintObj = true,
 			say = "ふふ、どうやらこの特別な発表会は大成功みたいね",
 			typewriter = {
@@ -1091,10 +1091,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "リリエル 天使空挺隊/リリサ",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "美花莉ちゃん……この奇跡に満ちた場所で、こんなにあったかい仲間たちと一緒に輝けるなんて……",
 			typewriter = {
 				speed = 0.05,
@@ -1105,10 +1105,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "ミリエラ 天使空挺隊/美花莉",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……これはもう私たちの人生で最高で、一番不思議で最高な舞台ね！",
 			typewriter = {
 				speed = 0.05,
@@ -1116,28 +1116,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ミリエラ 天使空挺隊/美花莉",
+			side = 2,
 			bgName = "bg_2.5ds_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "同感です！それじゃ思いっきり――楽しみましょう！",
 			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "同感です！それじゃ思いっきり――楽しみましょう！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

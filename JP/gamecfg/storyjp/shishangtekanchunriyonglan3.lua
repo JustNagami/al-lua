@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "春の息吹が感じられる午後、エヴァーツェンの誘いで、彼女の部屋を訪れた。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,14 +39,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "ドアは少し開いており、何度かノックしても返事がなかったため、少し心配になりながら扉を開けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,10 +145,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ある意味自分とエヴァーツェンは似ているね",
 			typewriter = {
 				speed = 0.05,
@@ -170,14 +170,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "エヴァーツェンは驚いた顔で振り向いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,28 +306,28 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "理知的な語り口の裏でエヴァーツェンの息は早く、そして耳先までほんのり赤く染まっていった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "…彼女に言われた通り正面の席に腰を下ろし、そっと手を差し出した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,10 +338,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――エヴァーツェン、少しの間だけ手を貸してくれないか？",
 			typewriter = {
 				speed = 0.05,
@@ -363,28 +363,28 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "戸惑いつつも、エヴァーツェンは手を差し出してくれた。わずかに震えるその手からは、恥じらいと緊張が伝わってくる。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "本人はまだ自覚していないのだろうが…それを放置するような自分ではない。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ちょっと過呼吸気味になっているよ",
 			typewriter = {
 				speed = 0.05,
@@ -410,10 +410,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――さっき話していた相互作用とやらを今から実践してみようか",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――こっちの手を握って一緒に深呼吸して。深く、ゆっくりと……すーはー…いい感じだ",
 			typewriter = {
 				speed = 0.05,
@@ -450,14 +450,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "エヴァーツェンに落ち着かせるよう、呼吸のペースを整えてあげた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,10 +468,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――少しは落ち着いた？",
 			typewriter = {
 				speed = 0.05,
@@ -508,9 +508,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			hideRecordIco = true,
 			actor = 1101011,
 			nameColor = "#A9F548FF",
@@ -520,17 +520,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -538,14 +538,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "黄金に輝く太陽の下で、エヴァーツェンは静かにその想いを伝えようとしていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

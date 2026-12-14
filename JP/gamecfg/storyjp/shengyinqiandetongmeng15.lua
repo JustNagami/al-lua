@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,20 +32,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "水路を通ってジェノヴァ市に到着した後、ゲッツ一行は最高速度で聖印同盟軍の拠点に駆けつけた。",
+			bgName = "star_level_bg_305",
 			bgm = "theme-hrr",
+			say = "水路を通ってジェノヴァ市に到着した後、ゲッツ一行は最高速度で聖印同盟軍の拠点に駆けつけた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "港町であるジェノヴァは、帝国の防壁のおかげで、かろうじて近海エリアの一部が保たれている。",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "そのため、ここは黒き領域の観察と深潜を実行するのに最適な場所であり、壊滅したサディア同盟諸国の戦力も多く集結している。",
@@ -186,11 +186,11 @@ return {
 			}
 		},
 		{
-			actor = 602040,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 602040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "アヴィニョンならここからそう遠くないですわ。向こうの儀式が終わったら、適当な理由をつけてこっちに来てもらったらいいんじゃない？",
@@ -285,11 +285,11 @@ return {
 			}
 		},
 		{
-			actor = 602040,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 602040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "いつ潜りますか？ちなみにどれくらい潜る予定ですか？",
@@ -314,11 +314,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "推測を確かめたいの……",
@@ -441,11 +441,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "悪意……それは必ずしも悪い考えだけじゃないの…負の感情も含まれるのかも……「戦況が悪化すれば、絶望という負の感情も増幅されるノ！<(_ _)>」",
@@ -470,11 +470,11 @@ return {
 			}
 		},
 		{
-			actor = 408150,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 408150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "だから、あくまで推測……実証が必要よ「徹夜で調査したいっ ̯ -。」",
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 401140,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 401140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "夜は危険よ……やっぱり昼間まで待ったほうがいいんじゃない？",

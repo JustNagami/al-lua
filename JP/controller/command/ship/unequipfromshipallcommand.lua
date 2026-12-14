@@ -66,8 +66,8 @@ function var_0_0.fun(arg_3_0, arg_3_1, arg_3_2, arg_3_3, arg_3_4)
 	end
 
 	pg.ConnectionMgr.GetInstance():Send(12006, {
-		equip_id = 0,
 		type = 0,
+		equip_id = 0,
 		ship_id = arg_3_1.id,
 		pos = arg_3_2
 	}, 12007, function(arg_4_0)

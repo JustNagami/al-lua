@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO14003",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO14003",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_hello3/drom3d_aegir_hello3",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "今日は特別に選ばせてやるわ。私と一緒に街に出かける？それとも部屋で静かに過ごす？",
-			voice = "event:/dorm/drom3d_aegir_hello3/drom3d_aegir_hello3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

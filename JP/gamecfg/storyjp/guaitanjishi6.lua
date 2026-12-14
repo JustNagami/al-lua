@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_584",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "どうにかU-110の襲撃を振り切り、岸まで泳いで戻った。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "川辺を歩き回って探していると、木々の陰に場違いな景色が目に入った。",
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "木々と岩肌の間に、コンクリートのトンネル通路があった。",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "通路の先には重厚な金属扉があり、しかも人が通れるほどの隙間が開いていた。",
@@ -158,9 +158,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_543",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "金属扉の先に進むと、細長い廊下に出た。",
 			typewriter = {
@@ -168,17 +168,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "廊下の両側には雑多なものが積み上がっており、使い古されたセット用のパネル、絡まったケーブル、用途不明の機材が並んでいた。",
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "疑問を抱えながらも、仲間の痕跡を探しつつ通路の奥へ進み続けた。",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "しばらくして、廊下の突き当たりに半開きの扉が現れた。",
@@ -239,26 +239,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――プリマス、サンタフェ、Z11！いないのかー！？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "呼び声は広い部屋の中に響いた。しかし、何の返事もなかった。",
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "部屋にはさまざまな大きさの監視モニターがあり、ヴィラ内のありとあらゆる場所が映っていた。",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "あちこち見回していると、机の上に目が止まった。",
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "扉が再び閉まると、モニタールームは静けさを取り戻した。",
@@ -371,9 +371,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "現場監督",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			bgm = "story-richang-13",
 			actorName = "Z13",
+			bgm = "story-richang-13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……………",
 			typewriter = {
@@ -387,8 +387,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "現場スタッフ",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "グリフィン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "なんで指揮官が裏方に来てるの……？！",
 			typewriter = {
@@ -402,8 +402,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "現場監督",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "Z13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "知らないよ！ここだって本来隠れた場所じゃない！普通なら絶対見つかるはずないのに……",
 			typewriter = {
@@ -417,8 +417,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "現場スタッフ",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "撫順",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "も、もう出ましょうよ……ここは狭過ぎるから……！",
 			typewriter = {
@@ -427,23 +427,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
-			say = "大きな音とともに部屋の隅のロッカーが開き、ぎゅうぎゅう詰めで隠れていた数人の少女が転がり出てきた。",
 			soundeffect = "event:/ui/baozha1",
+			say = "大きな音とともに部屋の隅のロッカーが開き、ぎゅうぎゅう詰めで隠れていた数人の少女が転がり出てきた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 501090,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "現場スタッフ",
 			dir = 1,
+			actor = 501090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……とにかく、指揮官がこれ以上奥に進まないようにしないと！",
@@ -485,11 +485,11 @@ return {
 		{
 			portrait = 201151,
 			side = 2,
-			bgName = "star_level_bg_136",
 			factiontag = "ナース",
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_136",
 			actorName = "グリフィン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "まずは頭から通して……次は腕を……ボタンを留めて……",
 			typewriter = {
@@ -497,17 +497,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -524,8 +524,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "ナース",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "グリフィン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "よし、ここまでは順調！もっと急がないと……わっ？！",
 			typewriter = {
@@ -539,8 +539,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "ナース",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "グリフィン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ボタンがはじけ飛んだ？！しかも裾も！",
 			typewriter = {
@@ -549,8 +549,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "廊下をさらに進むと「スタッフ専用」の表示が掛かった扉の部屋が目に入り、中から少女の声が聞こえてきた。",
@@ -565,8 +565,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "ナース",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "グリフィン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Z13、これあたしのサイズに合わないんだけど",
 			typewriter = {
@@ -580,8 +580,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "扉を開けると、慌てふためくグリフィンの姿があった。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -612,12 +612,12 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
 			factiontag = "ナース",
 			dir = 1,
 			optionFlag = 1,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "指揮官って優しいわね……ってそうじゃない、ダメ！行かないで！！",
 			typewriter = {
@@ -626,12 +626,12 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
 			factiontag = "ナース",
 			dir = 1,
 			optionFlag = 2,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "助けが必要かって？うっ……あっ！そ、そうよ！",
 			typewriter = {
@@ -671,11 +671,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_136",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……もちろんいいけど",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "グリフィンはほっとした様子でこっちに背を向け、ストッキングのよれを整えるのを任せてきた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -700,10 +700,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "――それにしても、この衣装は……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -715,8 +715,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "グリフィンに近づき、彼女のストッキングがよれないように整える……と見せかけて彼女を軽く押さえつけた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -727,10 +727,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "――グリフィンはシュパーブの仲間の看護師かな？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -756,8 +756,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "グリフィンは一瞬びくっとしたが、こちらの意図に察知したのか、顔を真っ赤にして激しく首を横に振った。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -781,10 +781,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "――本当に？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -794,11 +794,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_136",
-			actor = 201151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "ぷにっとした脇腹を軽く弾くと、少女が緊張した吐息を漏らした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -836,11 +836,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_136",
-			actor = 201151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "わざとらしさを感じたものの、慌てぶりからして悪意はなさそうだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -858,17 +858,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -876,14 +876,14 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "自分は近くの衣装ラックに掛かっている「明らかに怪しい服」を何着か手に取った。",
 			hideRecordIco = true,
+			actor = 201151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "自分は近くの衣装ラックに掛かっている「明らかに怪しい服」を何着か手に取った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -946,14 +946,14 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "もう少し問い詰めようとしたとき、後ろから手が伸びてきて、瞬時に形勢が逆転した。",
 			hideRecordIco = true,
+			actor = 201151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "もう少し問い詰めようとしたとき、後ろから手が伸びてきて、瞬時に形勢が逆転した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

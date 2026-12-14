@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "story-thehierophantv",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_underheaven_0",
+			bgm = "story-thehierophantv",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "――――",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "ハイエロファントは何か特別な動作をしたわけではいように見えた。しかし次の瞬間、ミスDの通信機が突然鳴り出した。",
 			typewriter = {

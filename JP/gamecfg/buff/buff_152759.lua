@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "定身buff",
 	time = 1,
+	name = "定身buff",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

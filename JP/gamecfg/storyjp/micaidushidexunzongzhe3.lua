@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_3",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,30 +59,30 @@ return {
 			}
 		},
 		{
-			actor = 299013,
-			side = 2,
-			bgName = "star_level_bg_523",
 			factiontag = "捜査一課 警部",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_523",
+			bgm = "story-spycity-fashion",
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "どいてどいて、セキュリティが通りますわよー！",
-			bgm = "story-spycity-fashion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,10 +108,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ネプチューンより30秒くらい前に着いたばかりだが……これから探すところだよ",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――でもこの様子じゃ……望み薄だな",
 			typewriter = {
 				speed = 0.05,
@@ -152,11 +152,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――建物はまだ燃えてるし……消防が火を消した時にどれだけ残ってるかは……",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "ナレーション",
-			actorName = "ナレーション",
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 299013,
-			nameColor = "#A9F548FF",
+			actorName = "ナレーション",
 			say = "そのとき、遠くの空に雷鳴がとどろくと、次の瞬間には土砂降りの雨が降り出しました",
 			typewriter = {
 				speed = 0.05,
@@ -197,11 +197,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（……突っ込んだら負けな気がしてきた）",
 			typewriter = {
 				speed = 0.05,
@@ -209,11 +209,11 @@ return {
 			}
 		},
 		{
-			actor = 299013,
-			side = 2,
-			bgName = "star_level_bg_523",
 			factiontag = "捜査一課 警部",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_523",
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "それじゃアドバイザー、手分けして探しましょう。こっちは左側、そっちは右側でどう？",
 			typewriter = {
@@ -221,17 +221,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -249,10 +249,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（こんな状況で別行動……？）",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（もしネプチューンが潜入者なら、証拠を隠滅しながらも疑いを晴らす絶好のチャンスになるが……）",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（でも今単独行動できれば、調査の糸口がつかめるかも……）",
 			typewriter = {
 				speed = 0.05,
@@ -348,12 +348,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――じゃあ、その背中に隠しているものは何？",
 			typewriter = {
 				speed = 0.05,
@@ -361,12 +361,12 @@ return {
 			}
 		},
 		{
-			actor = 299013,
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "捜査一課 警部",
 			dir = 1,
 			optionFlag = 1,
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "背中……？",
 			typewriter = {
@@ -375,12 +375,12 @@ return {
 			}
 		},
 		{
-			actor = 299013,
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "捜査一課 警部",
 			dir = 1,
 			optionFlag = 1,
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "それより、この書類の方を見て？ほら、ゼロ課の業務記録と苦情の手紙を見つましたわ！",
 			typewriter = {
@@ -393,11 +393,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――あ！背中が燃えてる！",
 			typewriter = {
 				speed = 0.05,
@@ -424,12 +424,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――もらった！",
 			typewriter = {
 				speed = 0.05,
@@ -441,12 +441,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――どれどれ…焼き鳥20本、重桜牛3人前に、生ビールが5杯……？",
 			typewriter = {
 				speed = 0.05,
@@ -458,12 +458,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ただの飲み会のレシートか……",
 			typewriter = {
 				speed = 0.05,
@@ -520,12 +520,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ごめん。調査を続けよう",
 			typewriter = {
 				speed = 0.05,
@@ -552,11 +552,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――まだ何も。そっちは何か見つけたか？",
 			typewriter = {
 				speed = 0.05,
@@ -583,11 +583,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――これは……ゼロ課の業務記録？",
 			typewriter = {
 				speed = 0.05,
@@ -599,11 +599,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――これを書いた二人……一人はまったくの空白、もう一人は目次だけで1ページ分だと…？",
 			typewriter = {
 				speed = 0.05,
@@ -615,11 +615,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――しかも…「歩くのが速すぎただけで逮捕された」って苦情も……ほとんど燃やされてもう表題しか残っていないが……",
 			typewriter = {
 				speed = 0.05,
@@ -631,11 +631,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――はぁ……あまり役に立ちそうにないな",
 			typewriter = {
 				speed = 0.05,
@@ -647,11 +647,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ん？さっきからずっと右手を背中に隠してるけど、もしかして何か持ってるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -659,12 +659,12 @@ return {
 			}
 		},
 		{
-			actor = 299013,
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "捜査一課 警部",
 			dir = 1,
 			optionFlag = 2,
+			actor = 299013,
 			nameColor = "#A9F548FF",
 			say = "あっ……これは……",
 			typewriter = {
@@ -692,12 +692,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――！？ すぐこっちに渡して！",
 			typewriter = {
 				speed = 0.05,
@@ -739,12 +739,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（怪しい……）",
 			typewriter = {
 				speed = 0.05,
@@ -756,11 +756,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "特別顧問",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 299013,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……燃えちゃったものは仕方ない。引き続き探してみよう。",
 			typewriter = {
 				speed = 0.05,
@@ -785,28 +785,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_523",
-			factiontag = "監督",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			factiontag = "監督",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_523",
 			say = "カットぉー！にゃ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

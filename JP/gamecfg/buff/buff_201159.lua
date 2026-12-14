@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 0.5,
+				target = "TargetSelf",
 				skill_id = 201159
 			}
 		}
@@ -16,9 +16,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024风帆二期活动 剧情战我方潜艇召唤",
 	time = 5,
+	name = "2024风帆二期活动 剧情战我方潜艇召唤",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

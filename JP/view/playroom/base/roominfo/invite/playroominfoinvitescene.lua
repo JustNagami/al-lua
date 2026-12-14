@@ -1,8 +1,8 @@
 local var_0_0 = class("PlayRoomInfoInviteScene", import("view.base.BaseUI"))
 
 var_0_0.PAGE = {
-	FRIEND = 1,
-	GUILD = 2
+	GUILD = 2,
+	FRIEND = 1
 }
 
 function var_0_0.getUIName(arg_1_0)

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH12039",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH12039",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Taiho_ik_gfit1_tone5/drom3d_Taiho_ik_gfit1_tone5",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "こんなに優しい指揮官様、他の子に見られたら困りますわ……ふふふ",
-			voice = "event:/dorm/drom3d_Taiho_ik_gfit1_tone5/drom3d_Taiho_ik_gfit1_tone5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

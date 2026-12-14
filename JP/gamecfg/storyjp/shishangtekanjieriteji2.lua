@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "到着連絡を受けエレベーターホールに向かうと、ちょうどエレベーターから飛び出してきたZ52を目撃した。",
 			bgm = "story-nonightcity",
+			say = "到着連絡を受けエレベーターホールに向かうと、ちょうどエレベーターから飛び出してきたZ52を目撃した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,8 +115,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -156,10 +156,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――手伝おうか？",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			say = "ここまでの出来事を話し始めたZ52。滑り止めを探していた手も止まってしまった。",
 			typewriter = {
@@ -235,11 +235,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ええと、まずは滑り止めを見つけてタイツが落ちないようにして？話はそれからで…",
 			typewriter = {
 				speed = 0.05,
@@ -262,12 +262,12 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			say = "こうやってつければ……",
 			typewriter = {
@@ -280,11 +280,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――買い物袋を持ってあげるよ",
 			typewriter = {
 				speed = 0.05,
@@ -296,11 +296,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――買い物袋を預けてくれる？持ってあげるよ",
 			typewriter = {
 				speed = 0.05,
@@ -312,11 +312,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――話はタイツが落ちないようにしてからで…",
 			typewriter = {
 				speed = 0.05,
@@ -438,10 +438,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そうだな。ちなみにさっきケーキと飲み物を注文しておいたよ",
 			typewriter = {
 				speed = 0.05,
@@ -494,10 +494,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ええと、こっちじゃなくてあっちだよ？",
 			typewriter = {
 				speed = 0.05,

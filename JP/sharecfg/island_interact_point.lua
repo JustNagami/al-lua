@@ -42,12 +42,12 @@ pg.base.island_interact_point = {}
 
 ;(function()
 	pg.base.island_interact_point[1] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50128(Clone)/hudong_pre/50128A/pre_item_05_50128A",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 1,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 1,
 		timeline = {
 			1
 		},
@@ -61,12 +61,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[2] = {
-		slot_cnt = 3,
-		player_parent_path = "",
 		attach = "pre_item_05_50128(Clone)/hudong_pre/pre_item_05_50128B",
+		slot_cnt = 3,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 2,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 2,
 		timeline = {
 			2
 		},
@@ -80,12 +80,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[3] = {
-		slot_cnt = 2,
-		player_parent_path = "",
 		attach = "pre_item_05_50128(Clone)/hudong_pre/pre_item_05_50128C",
+		slot_cnt = 2,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 3,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 3,
 		timeline = {
 			3
 		},
@@ -99,12 +99,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[4] = {
-		slot_cnt = 2,
-		player_parent_path = "",
 		attach = "pre_item_05_50104(Clone)",
+		slot_cnt = 2,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 4,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 4,
 		timeline = {
 			4
 		},
@@ -118,12 +118,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[5] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50105(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 5,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 5,
 		timeline = {
 			5
 		},
@@ -137,12 +137,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[6] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50103(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 6,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 6,
 		timeline = {
 			6
 		},
@@ -156,12 +156,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[7] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50107(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 7,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 7,
 		timeline = {
 			7
 		},
@@ -175,12 +175,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[8] = {
-		slot_cnt = 2,
-		player_parent_path = "",
 		attach = "pre_item_05_50119(Clone)",
+		slot_cnt = 2,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 8,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 8,
 		timeline = {
 			8
 		},
@@ -194,12 +194,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[9] = {
-		slot_cnt = 2,
-		player_parent_path = "",
 		attach = "pre_item_05_50201(Clone)/hudong_pre/pre_item_05_50201a",
+		slot_cnt = 2,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 9,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 9,
 		timeline = {
 			9
 		},
@@ -213,12 +213,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[10] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50201(Clone)/hudong_pre/pre_item_05_50201b",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 10,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 10,
 		timeline = {
 			10
 		},
@@ -232,12 +232,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[11] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50202(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 11,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 11,
 		timeline = {
 			11
 		},
@@ -251,12 +251,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[12] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50205(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 12,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 12,
 		timeline = {
 			12
 		},
@@ -270,12 +270,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[13] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50212(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 13,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 13,
 		timeline = {
 			13
 		},
@@ -289,12 +289,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[14] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50251(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_50251",
-		id = 14,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 14,
 		timeline = {
 			17
 		},
@@ -308,12 +308,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[15] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50251(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_50251",
-		id = 15,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 15,
 		timeline = {
 			18
 		},
@@ -327,12 +327,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[16] = {
-		slot_cnt = 4,
-		player_parent_path = "",
 		attach = "pre_item_05_50277(Clone)",
+		slot_cnt = 4,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 16,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 16,
 		timeline = {
 			19
 		},
@@ -346,12 +346,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[17] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50253(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 17,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 17,
 		timeline = {
 			20
 		},
@@ -365,12 +365,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[18] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50254(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_50254",
-		id = 18,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 18,
 		timeline = {
 			21
 		},
@@ -384,12 +384,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[19] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50257(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_switch_model",
-		id = 19,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 19,
 		timeline = {
 			22,
 			23,
@@ -416,11 +416,11 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[20] = {
-		slot_cnt = 4,
 		attach = "pre_item_05_50153(Clone)",
+		slot_cnt = 4,
 		bt = "island/nodecanvas/agora/agora_common_wide",
-		id = 20,
 		allow_ship_interact = 1,
+		id = 20,
 		timeline = {
 			25
 		},
@@ -440,11 +440,11 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[21] = {
-		slot_cnt = 4,
 		attach = "pre_item_05_50159(Clone)",
+		slot_cnt = 4,
 		bt = "island/nodecanvas/agora/agora_common_wide",
-		id = 21,
 		allow_ship_interact = 1,
+		id = 21,
 		timeline = {
 			26
 		},
@@ -464,11 +464,11 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[22] = {
-		slot_cnt = 3,
 		attach = "pre_item_05_50152(Clone)",
+		slot_cnt = 3,
 		bt = "island/nodecanvas/agora/agora_common_front",
-		id = 22,
 		allow_ship_interact = 1,
+		id = 22,
 		timeline = {
 			27
 		},
@@ -487,11 +487,11 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[23] = {
-		slot_cnt = 1,
 		attach = "pre_item_05_50170(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 23,
 		allow_ship_interact = 1,
+		id = 23,
 		timeline = {
 			28
 		},
@@ -508,12 +508,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[24] = {
-		slot_cnt = 2,
-		player_parent_path = "",
 		attach = "pre_item_05_50301(Clone)",
+		slot_cnt = 2,
 		bt = "island/nodecanvas/agora/agora_common_wide",
-		id = 24,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 24,
 		timeline = {
 			29
 		},
@@ -527,12 +527,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[25] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50302(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 25,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 25,
 		timeline = {
 			30
 		},
@@ -546,11 +546,11 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[26] = {
-		slot_cnt = 1,
 		attach = "pre_item_05_50304(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 26,
 		allow_ship_interact = 1,
+		id = 26,
 		timeline = {
 			31
 		},
@@ -567,12 +567,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[27] = {
-		slot_cnt = 4,
-		player_parent_path = "",
 		attach = "pre_item_05_50306(Clone)",
+		slot_cnt = 4,
 		bt = "island/nodecanvas/agora/agora_common_wide",
-		id = 27,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 27,
 		timeline = {
 			32
 		},
@@ -586,12 +586,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[28] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50314(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 28,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 28,
 		timeline = {
 			33
 		},
@@ -605,12 +605,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[29] = {
-		slot_cnt = 2,
-		player_parent_path = "",
 		attach = "pre_item_05_50351(Clone)",
+		slot_cnt = 2,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 29,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 29,
 		timeline = {
 			34
 		},
@@ -624,12 +624,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[30] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50352(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 30,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 30,
 		timeline = {
 			35
 		},
@@ -643,12 +643,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[31] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50370(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common_wide",
-		id = 31,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 31,
 		timeline = {
 			36
 		},
@@ -662,12 +662,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[32] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50370(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common_wide",
-		id = 32,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 32,
 		timeline = {
 			37
 		},
@@ -681,12 +681,12 @@ pg.base.island_interact_point = {}
 		}
 	}
 	pg.base.island_interact_point[33] = {
-		slot_cnt = 1,
-		player_parent_path = "",
 		attach = "pre_item_05_50371(Clone)",
+		slot_cnt = 1,
 		bt = "island/nodecanvas/agora/agora_common",
-		id = 33,
 		allow_ship_interact = 1,
+		player_parent_path = "",
+		id = 33,
 		timeline = {
 			38
 		},

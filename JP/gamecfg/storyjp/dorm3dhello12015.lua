@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO12001",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO12001",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Taiho_hello15/drom3d_Taiho_hello15",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "指揮官様が会いに来てくださる度にとても嬉しい気持ちになります…でもいずれはお帰りになられると思うとどうしようもなく寂しくて……今回はどうか帰らないでいてくださいませんか？大鳳、何でもして差し上げますから！",
-			voice = "event:/dorm/drom3d_Taiho_hello15/drom3d_Taiho_hello15",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

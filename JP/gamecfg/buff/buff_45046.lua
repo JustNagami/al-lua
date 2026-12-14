@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "碧海亲和V",
 	time = 0,
-	color = "red",
+	name = "碧海亲和V",
+	init_effect = "",
+	id = 45046,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 45046,
+	color = "red",
 	icon = 45040,
 	last_effect = "",
 	effect_list = {
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 10
+				number = 10,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -30,8 +30,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 10
+				number = 10,
+				attr = "torpedoPower"
 			}
 		}
 	}

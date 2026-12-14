@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_605",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-quiet",
+			hideRecordIco = true,
 			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "屋上への扉を押し開けると、潮風が頬を撫で、何枚もの帆のように風で煽られている白いシーツが目に入った。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "そんなシーツの向こうで、パンルヴェの姿がかすかに揺れていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,28 +71,28 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "風が屋上に吹き付けると、洗濯ばさみで留めようとしていたシーツがロープから外れ、自分の方向へ舞い飛んできた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "パンルヴェは慌てて手を伸ばすも体勢を崩し、風にあおられてスカートの裾がめくれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -112,14 +112,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "シーツを掴むと同時にとっさに踏み込み、もう片方の手でパンルヴェの体を支えてあげた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -156,10 +156,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――手を貸そうか？",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――シーツを干すことにも、幸ある順番があるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
-			withoutActorName = true,
+			dir = 1,
 			hideRecordIco = true,
 			actor = 807023,
 			nameColor = "#A9F548FF",
@@ -325,14 +325,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "彼女を支えようとした自分も足元が定まらず、二人揃って倒れ込んでしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,10 +358,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫だ。問題ない……それにしても、シーツに絡めとられるなんて、なかなかあるものじゃないな",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――それは…占いの結果なのか？",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫、パンルヴェの判断を信じるよ",
 			typewriter = {
 				speed = 0.05,

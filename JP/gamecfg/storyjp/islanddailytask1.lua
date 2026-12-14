@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK1",
 	mode = 10,
+	id = "ISLANDDAILYTASK1",
 	map = {
 		{
 			100700,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "指揮官さん、本当にありがとうございます……",
 			animation = "nod",
 			characterId = 100700,
 			subName = "森の管理人",
-			say = "指揮官さん、本当にありがとうございます……",
 			face2Face = {
 				{
 					0,
@@ -35,18 +35,18 @@ return {
 			}
 		},
 		{
+			say = "これからも伐採場をしっかりと管理しますね〜",
 			subName = "森の管理人",
 			characterId = 100700,
-			say = "これからも伐採場をしっかりと管理しますね〜",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "これでもう皆さんが木材に困ることはなくなるはずです",
 			subName = "森の管理人",
 			characterId = 100700,
-			say = "これでもう皆さんが木材に困ることはなくなるはずです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

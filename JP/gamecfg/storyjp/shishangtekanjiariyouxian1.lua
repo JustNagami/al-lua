@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
-			say = "夜更けに、何やらごそごそと物音がして、誰かがものを探しているようだった。",
 			bgm = "bar-soft",
+			say = "夜更けに、何やらごそごそと物音がして、誰かがものを探しているようだった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "ドアをそっと開け、音のするほうへと向かった。",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			bgName = "star_level_bg_146",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "冷蔵庫の隙間からこぼれる微かな明かりを頼りに、ようやく音の正体にたどり着くと、そこではアンカレッジが冷蔵庫の中をカサコソと一生懸命探っていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,10 +88,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 199033,
 			actorName = "{playername}",
 			say = "――お腹がすいちゃったの？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -114,11 +114,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "声をかけると、アンカレッジはぴくりと肩を震わせて、こっちに振り向いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,10 +155,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 199033,
 			actorName = "{playername}",
 			say = "――いいよ",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -194,11 +194,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "いちごミルクのパックを取り出すと、アンカレッジは慎重にコップに注ぎ始めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -234,11 +234,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "勢い余ってミルクがコップから溢れ出してしまった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,11 +261,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "冷たい液体が肌を伝い、すべり落ちていく感覚に、アンカレッジはあたふたしながら、助けを求めるようにこっちを見上げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,11 +327,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "そう言って、アンカレッジは口元をぺろりと舐め、ミルクのついた顔をすり寄せてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

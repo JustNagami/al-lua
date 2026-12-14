@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 117041,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 117041,
+	color = "red",
 	icon = 117040,
 	last_effect = "",
 	effect_list = {
@@ -29,8 +29,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.03
+				number = 0.03,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -41,9 +41,9 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.999,
-				hpLowerBound = 0,
+				hpSigned = 0,
 				skill_id = 117040,
-				hpSigned = 0
+				hpLowerBound = 0
 			}
 		}
 	}

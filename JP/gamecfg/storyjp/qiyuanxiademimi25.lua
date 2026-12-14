@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_303",
+			bgm = "story-enzecheng-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "淵層第三階層・古戦場の遺跡",
-			bgm = "story-enzecheng-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "着きました",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここは……古戦場の遺跡？アルディたちはここから来たんだけど…",
 			typewriter = {
 				speed = 0.05,
@@ -67,10 +67,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官が不思議な出会いを果たした場所……",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……あれ？指揮官は雷と電に会ったことがあるのですか？",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そのお二方が招いた者のみ、神廟に踏み入れることができるのです",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まだこの世に残存する力があったなんて……これは私たちにとっても、良いことかもしれませんね……",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻術を解く前に、あの終末の戦いがどのようにして終わったのか、それを皆さんに伝えなくてはなりません",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あれは活力に満ち、木々が生い茂る時代でした。エルフの三賢者が大地を巡ると、身寄りのない子供でさえも武器を取り、希望のために戦おうとしていました",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "しかし、要塞が失われていくにつれ、三賢者の力も弱まり……",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "やがて賢者たちは、自ら眠りにつくことを代償に、厄災の子を永久の眠りに封印したのです",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この眠りの地は、厄災の子を封印した場所でもあります……",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、あなたから三賢者の加護魔法を感じます",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "賢者たちはまだ眠っているので……この封印が機能したままだといいんですが……",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――幻術魔法、解除！",
 			typewriter = {
 				speed = 0.05,
@@ -271,27 +271,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_557",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_557",
 			say = "幻術魔法が解除され、天に昇る巨大な古樹が夕暮れの中で姿を現した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "無数の黄土色の枝葉が懸命に空へと伸び、まるで神々の色褪せた王冠のように、滅びゆくエルフの最後の血脈を守っていた。",
@@ -326,10 +326,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これって……何かが木の生命力を吸収しています！",
 			typewriter = {
 				speed = 0.05,
@@ -388,28 +388,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_557",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -459,10 +459,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "結界が揺れています……でも、まだ足りないみたいです",
 			typewriter = {
 				speed = 0.05,
@@ -496,28 +496,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_557",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -564,8 +564,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "密集した火力爆撃により、邪悪な力を持つ結界は一瞬にして崩壊した。",
@@ -578,10 +578,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさか今の魔法使いがこれほどの力を持っているなんて……それに見間違いじゃなければ、先ほどあなたが使ったのは、軍用魔法ではないでしょうか？",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "私たちの時代でも、一握りの大魔法使いしか使えなかった高度な魔法でした",
 			typewriter = {
 				speed = 0.05,
@@ -606,10 +606,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今のを見て確信しました。あなたなら必ず厄災の子がもたらした災いを一掃できると……",
 			typewriter = {
 				speed = 0.05,
@@ -620,10 +620,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_557",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "道も開かれましたので、三賢者に……会いに行きましょう！",
 			typewriter = {
 				speed = 0.05,

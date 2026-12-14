@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "特殊起火",
 	time = 10.1,
+	name = "特殊起火",
+	init_effect = "",
 	picture = "",
 	desc = "持续伤害",
 	stack = 1,
@@ -15,13 +15,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				exposeGroup = 1,
 				time = 3,
 				cloakExpose = 36,
-				number = 404,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0
+				number = 404
 			}
 		},
 		{
@@ -31,8 +31,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatio"
 			}
 		},
 		{

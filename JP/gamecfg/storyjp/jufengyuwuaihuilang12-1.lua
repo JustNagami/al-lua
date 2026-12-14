@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "警報を受け、ロイヤル・フォーチュンは力のすべてをフネの動力に回した。",
 			bgm = "theme-fogsea",
+			say = "警報を受け、ロイヤル・フォーチュンは力のすべてをフネの動力に回した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "海水が耳元を弾け飛び、霧靄の中の幽霊船が放つ光は、幾つもの線のように繋がっていく。",
 			typewriter = {
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "星軌標識が遠ざかるにつれ、霧靄は再び濃くなっていき、進路を見極めるのも困難になっていった。",
 			typewriter = {
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "セリミエは標識の観測と誘導に全神経を注いだ。",
 			typewriter = {

@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				quota = 3,
-				target = "TargetSelf",
-				skill_id = 1011960
+				skill_id = 1011960,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -33,14 +33,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "峡湾之星 +",
 	time = 0,
-	color = "red",
+	name = "峡湾之星 +",
+	init_effect = "",
+	id = 1011960,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011960,
+	color = "red",
 	icon = 11960,
 	last_effect = ""
 }

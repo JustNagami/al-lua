@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 SP 九尾妖狐召唤自爆船",
 	time = 10,
+	name = "2024天城航母活动 SP 九尾妖狐召唤自爆船",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -25,8 +25,8 @@ return {
 			},
 			arg_list = {
 				quota = 2,
-				time = 3,
-				skill_id = 201082
+				skill_id = 201082,
+				time = 3
 			}
 		}
 	}

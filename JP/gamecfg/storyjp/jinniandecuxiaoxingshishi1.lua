@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-12",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "母港・執務室",
-			bgm = "story-richang-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、プロモーションビデオを見て欲しいにゃ～！",
 			typewriter = {
 				speed = 0.05,
@@ -72,22 +72,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			bgm = "story-richang-10",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -139,28 +139,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -171,10 +171,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……にゃ？ファイルを間違えたにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -182,28 +182,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "【都市の映像に切り替えて】【ノリノリの音楽を流して】",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "【画面を切り替えてタレント登場させる】",
@@ -224,28 +224,28 @@ return {
 		{
 			portrait = 799010,
 			side = 2,
-			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_blackfriday_cg2",
 			actorName = "チカロフ",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "うぅ……頭がクラクラしてて…ちょっと飲みすぎたようね……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -256,10 +256,10 @@ return {
 			portrait = 799010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "チカロフ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "チカロフ",
+			hidePaintObj = true,
 			say = "アフレコ進行でよかったわ…テンポとリップシンクさえどうにかすれば……",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			portrait = 799010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "チカロフ",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "チカロフ",
+			hidePaintObj = true,
 			say = "どれも明石のセールキャンペーンの対象商品よ。他はともかく、酒類はホントに安いの……見てみる価値があるわー",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_blackfriday_cg2",
 			hidePaintObj = true,
 			say = "【高級車が登場してカメラズームイン】",
@@ -334,10 +334,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "ニュージャージー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ニュージャージー",
+			hidePaintObj = true,
 			say = "わぉ！ハニー見て！今あたし公道を走ってるよ♪",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "ニュージャージー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ニュージャージー",
+			hidePaintObj = true,
 			say = "撮影で街中が交通規制になってるのに、あたしだけドライブを楽しめてるみたいだけど！？",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "斯特拉斯堡",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "斯特拉斯堡",
+			hidePaintObj = true,
 			say = "こほん。ニュージャージー……セリフを",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "ニュージャージー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ニュージャージー",
+			hidePaintObj = true,
 			say = "そうだった……ハニー！今年も明石がすごいお得なキャンペーンをやってくれるそうよ！",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "ニュージャージー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ニュージャージー",
+			hidePaintObj = true,
 			say = "あとで一緒に見に行こう！",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "斯特拉斯堡",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "斯特拉斯堡",
+			hidePaintObj = true,
 			say = "……台本と違うわね。あなた、まさか本気で明石のキャンペーンがお得だとか思ってないでしょうね…？",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "ニュージャージー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ニュージャージー",
+			hidePaintObj = true,
 			say = "え？違うの？！",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "ニュージャージー",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "ニュージャージー",
+			hidePaintObj = true,
 			say = "毎日ノベルティを配ってるのに！？",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "斯特拉斯堡",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "斯特拉斯堡",
+			hidePaintObj = true,
 			say = "それだけね……いいしきたりを残してくれたわ",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "明石",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "明石",
+			hidePaintObj = true,
 			say = "もちろんにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "明石",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "明石",
+			hidePaintObj = true,
 			say = "今年も余計なものはなく、徹底的にサービスするにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "明石",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "明石",
+			hidePaintObj = true,
 			say = "きせかえの再販や、キャンペーン期間限定のお得パックもぜーんぶ用意したにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "明石",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "明石",
+			hidePaintObj = true,
 			say = "では、キャンペーン開始日にまた会おうにゃ！",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_blackfriday_cg2",
 			hidePaintObj = true,
 			say = "【カメラは明るい空に切り替えて〆】",
@@ -524,29 +524,29 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "…………",
+			side = 2,
 			bgm = "story-richang-9",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -554,12 +554,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今ファイルを変えてくるにゃ――！",
 			typewriter = {
 				speed = 0.05,
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "チラシの束を置いて、明石は執務室からあっという間に消え去った。",

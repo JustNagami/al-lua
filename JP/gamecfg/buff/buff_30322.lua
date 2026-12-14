@@ -6,9 +6,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 30320,
-				countTarget = 10,
 				gunnerBonus = true,
+				countTarget = 10,
+				countType = 30320,
 				index = {
 					1
 				}
@@ -20,8 +20,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30322,
+				target = "TargetSelf",
 				countType = 30320
 			}
 		}
@@ -32,12 +32,12 @@ return {
 	desc_get = "主炮每进行10次攻击，触发专属弹幕-果敢II",
 	name = "专属弹幕-果敢II",
 	init_effect = "",
+	id = 30322,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行10次攻击，触发专属弹幕-果敢II",
 	stack = 1,
-	id = 30322,
+	color = "red",
 	icon = 30320,
 	last_effect = ""
 }

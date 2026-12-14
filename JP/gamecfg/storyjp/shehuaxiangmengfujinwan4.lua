@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"豪華絢爛！ゴールデン・ベイ\n\n<size=45>溶け合う鼓動</size>",
@@ -17,19 +17,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_490",
-			say = "黄金ビルの頂上では、ヘリの轟音が辺りに響き渡っていた。",
 			bgm = "story-richang-wavelight",
+			say = "黄金ビルの頂上では、ヘリの轟音が辺りに響き渡っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -37,14 +37,14 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "ドアが開けっ放しのヘリへと歩み寄ると、そこにはモガドールの姿があった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,44 +92,44 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "彼女の手を取り、揺れる機内へと乗り込むと、ヘリはすぐに上昇を始めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
-			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_490",
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "外の冷たい強風がモガドールの素肌を容赦なく吹き付ける。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -137,28 +137,28 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "しかし当のモガドールは身をすくめるどころか、むしろ風に向かって腕を伸ばしてみせた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "興奮に頬を紅く染めながら、彼女は期待の眼差しでこちらを見つめてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,10 +238,10 @@ return {
 			bgName = "star_level_bg_490",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 901074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――不思議な体験になりそうだ",
 			typewriter = {
 				speed = 0.05,
@@ -304,14 +304,14 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "息が荒くなり、頬を上気させたまま、彼女はまっすぐこちらの目を覗き込んできた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,10 +361,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 901074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……安全に気をつけたほうがよさそうだ",
 			typewriter = {
 				speed = 0.05,
@@ -414,28 +414,28 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "その時、機内に無機質な電子音が鳴った――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "予定の降下高度に達した合図だった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,28 +468,28 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "汗ばむ指で、しっかりと手を絡めてきたモガドール。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "こちらに身を寄せ、熱い吐息を吹き付けた後、鼻先を近づかせてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -550,44 +550,44 @@ return {
 			}
 		},
 		{
-			actor = 901074,
 			side = 2,
 			bgName = "star_level_bg_490",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901074,
 			nameColor = "#A9F548FF",
 			say = "迷うことなく空へと身を投げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901073,
-			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = "login",
+			side = 2,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "無重力感に包まれる中、ヘリが急速に遠ざかっていくように感じ、風のうなりだけが耳に響いた。",
 			hideRecordIco = true,
+			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "無重力感に包まれる中、ヘリが急速に遠ざかっていくように感じ、風のうなりだけが耳に響いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -621,28 +621,28 @@ return {
 			}
 		},
 		{
-			actor = 901073,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "言葉を返す余裕がないため、モガドールを強く抱きしめることにした。",
 			hideRecordIco = true,
+			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "言葉を返す余裕がないため、モガドールを強く抱きしめることにした。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 901073,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "抱き合ったまま落ちていく中、引き剥がそうとする風が、かえって二人を密着させた。",
 			hideRecordIco = true,
+			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "抱き合ったまま落ちていく中、引き剥がそうとする風が、かえって二人を密着させた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -652,10 +652,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "あは♥もっとぎゅってなったーー本当に最高！！",
 			typewriter = {
 				speed = 0.05,
@@ -666,10 +666,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "汗もすぐに乾いちゃったぁーーでも指揮官に触れてるところは……はあ……熱くて溶けちゃいそう♥",
 			typewriter = {
 				speed = 0.05,
@@ -680,10 +680,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "聞こえないーー？じゃあ、もう一回言うねぇーー！",
 			typewriter = {
 				speed = 0.05,
@@ -694,10 +694,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "しきかぁーんーー今モガドールのことでいっぱいでしょーー！？",
 			typewriter = {
 				speed = 0.05,
@@ -708,10 +708,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "匂いが風にかき消されちゃうけどーー大丈夫！指揮官のはもうーーモガドールの中にあるからぁーー",
 			typewriter = {
 				speed = 0.05,
@@ -737,10 +737,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "モガドールの目も……指揮官のことでいっぱいなのが……見えてるぅ？♥",
 			typewriter = {
 				speed = 0.05,
@@ -751,10 +751,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "雲にーー突っ込んだらーーモガドールをーーもっとーー強く抱きしめてーー♥",
 			typewriter = {
 				speed = 0.05,
@@ -825,10 +825,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ここではーー誰にも見つからないーー",
 			typewriter = {
 				speed = 0.05,
@@ -839,10 +839,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "二人だけでーーずっと、落ちていこーー",
 			typewriter = {
 				speed = 0.05,
@@ -853,10 +853,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_490",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901073,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "ぐへへーー着地するその時までーー二人だけの時間だよぉ♥",
 			typewriter = {
 				speed = 0.05,

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
+			bgm = "story-enzecheng-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "眠りの地・静寂の庭園",
-			bgm = "story-enzecheng-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg4",
 			hidePaintObj = true,
 			say = "生命の樹に覆い隠され、エルフの三賢者は静かに眠っている。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg4",
 			hidePaintObj = true,
 			say = "穏やかな表情をしているも、どことなく幻想的な威厳を発していた。",
@@ -61,10 +61,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "良かった……守護結界はまだ大丈夫ですね。封印の魔法も正常に機能していて、厄災の子はまだ目覚めてないようです……",
 			typewriter = {
 				speed = 0.05,
@@ -75,10 +75,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "これより三賢者を呼び覚まします。その時、厄災の子も三賢者と共に目を覚ますでしょう……",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "数百年ぶりに目覚める厄災の子はきっと衰弱しています。この機に乗じて倒しましょう",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "……いよいよ最終決戦になります",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "……ごめんなさい。私は緊張しています。あなたはもう準備できていますよね？",
 			typewriter = {
 				speed = 0.05,
@@ -131,10 +131,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "もし厄災の子に勝てたら、この汚染された淵層を浄化することができます",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "そうなれば暴風雪は止み、腐敗した樹木もかつての活力を取り戻し、砂に埋もれた建物も姿を現すでしょう……",
 			typewriter = {
 				speed = 0.05,
@@ -159,10 +159,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg4",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "かつてこの世界はとても美しいものでした。幼少期に見た春の生き生きとした若芽や新梢は忘れられませんでした。あのような美しい景色を、皆さんにも見てほしいです",
 			typewriter = {
 				speed = 0.05,
@@ -172,28 +172,28 @@ return {
 		{
 			portrait = "story_tablet",
 			side = 2,
-			bgName = "bg_qiyuan_cg5",
-			hidePaintObj = true,
-			actorName = "魔法聖典",
 			nameColor = "#A9F548FF",
-			say = "【特殊ヒント】警告！危険が接近中！危険が接近中！",
+			bgName = "bg_qiyuan_cg5",
 			hideRecordIco = true,
+			actorName = "魔法聖典",
+			hidePaintObj = true,
+			say = "【特殊ヒント】警告！危険が接近中！危険が接近中！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg5",
 			hidePaintObj = true,
 			say = "突如、エムデンから貰ったお守りが砕け散り、まるで生き物のような黒い霧がうねりだした。",
@@ -215,10 +215,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg5",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "……やりました！もうすぐ三賢者が目覚めます。皆さん、戦闘準備を――",
 			typewriter = {
 				speed = 0.05,
@@ -229,10 +229,10 @@ return {
 			portrait = 206072,
 			side = 2,
 			bgName = "bg_qiyuan_cg5",
-			hidePaintObj = true,
+			actorName = "アルビオン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "アルビオン",
+			hidePaintObj = true,
 			say = "……！？指揮官、その纏った魔法は……！？",
 			typewriter = {
 				speed = 0.05,
@@ -240,27 +240,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_qiyuan_cg6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_qiyuan_cg6",
 			say = "太陽の光がさらに眩しくなり、灼熱の陽光と黒い霧が交わり、不気味な光へと変化していった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ハウデン・リーウ",
+			side = 2,
 			bgName = "bg_qiyuan_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			side = 2,
 			bgName = "bg_qiyuan_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "エヴァーツェン",
+			side = 2,
 			bgName = "bg_qiyuan_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			side = 2,
 			bgName = "bg_qiyuan_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ハウデン・リーウ",
+			side = 2,
 			bgName = "bg_qiyuan_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "ハウデン・リーウ",
+			side = 2,
 			bgName = "bg_qiyuan_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -346,31 +346,31 @@ return {
 			}
 		},
 		{
-			hidePaintObj = true,
+			live2d = "login",
 			side = 2,
-			bgName = "star_level_bg_156",
 			dir = 1,
+			bgName = "star_level_bg_156",
 			bgm = "story-mirrorheart-mystic",
 			actor = 402071,
 			nameColor = "#FF9B93",
-			live2d = "login",
+			hidePaintObj = true,
 			say = "「厄災の子からの崇高な感謝を受け取るといいわ。可愛い人間ども」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -378,11 +378,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「私こそ厄災をもたらす流星、絶え間ない悪意、絶望の主よ」",
@@ -395,12 +395,12 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			actorName = "魔法聖典",
-			live2d = true,
+			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 402071,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "魔法聖典",
+			live2d = true,
 			say = "【人物の補足情報】エムデン。その正体は200年前この世界に降臨した流星の化身――厄災の子。",
 			typewriter = {
 				speed = 0.05,
@@ -408,11 +408,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = "headtouch",
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = "headtouch",
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「そこの人間、この私から三度も逃げ延びたわね」",
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「1回目は、この忌々しいエルダーエルフどもがあなたを守った」",
@@ -439,12 +439,12 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			actorName = "魔法聖典",
-			live2d = true,
+			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 402071,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "魔法聖典",
+			live2d = true,
 			say = "【人物の補足情報】{playername}。第1期淵層探索隊の指揮官。小隊メンバー、ボア・ベロー、ドイッチュラント、その他不明。",
 			typewriter = {
 				speed = 0.05,
@@ -455,12 +455,12 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			actorName = "魔法聖典",
-			live2d = true,
+			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 402071,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "魔法聖典",
+			live2d = true,
 			say = "眠りの地を探索した際、予想外の出来事により厄災の子と三賢者を目覚めさせ、その時に精霊の加護を得た。",
 			typewriter = {
 				speed = 0.05,
@@ -468,11 +468,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「2回目は、ここにクレマンソーを連れてきたわね。彼女を利用して、ようやく自由に動ける身分を手に入れた」",
@@ -485,12 +485,12 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			actorName = "魔法聖典",
-			live2d = true,
+			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 402071,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "魔法聖典",
+			live2d = true,
 			say = "【人物の補足情報】{playername}。第17期淵層探索隊の指揮官。小隊メンバー、クレマンソー、ラ・ガリソニエール、ジョッフル。",
 			typewriter = {
 				speed = 0.05,
@@ -498,11 +498,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「そして3回目、誰かが古代遺跡の仕掛けを利用して、あなたの行方をくらませた……」",
@@ -515,12 +515,12 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_156",
-			actorName = "魔法聖典",
-			live2d = true,
+			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 402071,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "魔法聖典",
+			live2d = true,
 			say = "【人物の補足情報】{playername}。第91期淵層探索隊の指揮官。小隊メンバー、ル・アルディ、デュゲイ・トルーアン、デュケーヌ。",
 			typewriter = {
 				speed = 0.05,
@@ -528,11 +528,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = "main3",
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = "main3",
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「でも今回は、絶対に……失敗しないわ」",
@@ -542,11 +542,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「事実、今回の成功は約束されているようなもの」",
@@ -556,11 +556,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「その身に宿す精霊の加護は、保護結界を破壊するためにも使える。それを利用して彼女らの精神を侵蝕してやるわ」",
@@ -570,11 +570,11 @@ return {
 			}
 		},
 		{
-			actor = 402071,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "「精霊の時代はもう潰えた。これより、厄災の時代が降臨するわ！」",
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			say = "迫りくる闇に対抗するかのように、手の中の魔法聖典が微かに光を発していた――",
@@ -598,26 +598,26 @@ return {
 			portrait = 402071,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "「魔法聖典」",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……エムデンは嬉しいですわ。指揮官はようやく全部を思い出したのですね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "真っ暗な中、突然目の前に現れた純白な少女は微笑んだ。",
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "彼女は自分の手を優しく握り、手のひらに柔らかな何かを残した。",

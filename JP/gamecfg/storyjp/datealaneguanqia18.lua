@@ -8,10 +8,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#A9F548FF",
+			bgm = "story-mmorpg",
 			actor = 11500060,
 			actorName = "八舞夕弦",
 			say = "拘束",
-			bgm = "story-mmorpg",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,17 +21,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "——！",
 			typewriter = {
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "狂った風が荒波を立てて、避けきれなかったセイレーン量産型をいくつも飲み込んだ。",
 			typewriter = {
@@ -142,9 +142,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_504",
 			actor = 301112,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "これが〈ベルセルク〉……まさに息の合った戦いぶりってやつね",
 			typewriter = {
@@ -152,17 +152,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -212,27 +212,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
-			say = "——！",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "二人の謎めいた少女が、熾烈な戦場へと割り込んだ。",
 			typewriter = {
@@ -437,10 +437,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "star_level_bg_504",
-			actor = 301122,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			say = "まあこの世界では、あなたたちのような存在は「異世界からの来訪者」と呼ばれています",
+			dir = 1,
+			actor = 301122,
+			nameColor = "#A9F548FF",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -475,11 +475,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "——！",
 			soundeffect = "event:/battle/boom2",
+			say = "——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

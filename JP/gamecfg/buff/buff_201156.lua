@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024风帆二期活动 光明女神的怜悯",
 	time = 15.5,
+	name = "2024风帆二期活动 光明女神的怜悯",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -25,9 +25,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201156,
 				time = 3,
-				target = "TargetSelf",
-				skill_id = 201156
+				target = "TargetSelf"
 			}
 		}
 	}

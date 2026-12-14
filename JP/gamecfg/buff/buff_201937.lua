@@ -1,12 +1,12 @@
 return {
-	time = 0.5,
-	name = "2026风帆四期 EX困难 虚影状态解除",
 	init_effect = "",
+	name = "2026风帆四期 EX困难 虚影状态解除",
+	time = 0.5,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201937,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCleanse",

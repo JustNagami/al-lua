@@ -14,8 +14,8 @@ pg.base.activity_ship_create = {}
 	pg.base.activity_ship_create[1] = {
 		id = 1,
 		activity_id = 51151,
-		pickup_num = 2,
 		create_id = 7,
+		pickup_num = 2,
 		pickup_list = {
 			101031,
 			101041,
@@ -174,8 +174,8 @@ pg.base.activity_ship_create = {}
 	pg.base.activity_ship_create[2] = {
 		id = 2,
 		activity_id = 51151,
-		pickup_num = 2,
 		create_id = 8,
+		pickup_num = 2,
 		pickup_list = {
 			103011,
 			103031,
@@ -280,8 +280,8 @@ pg.base.activity_ship_create = {}
 	pg.base.activity_ship_create[3] = {
 		id = 3,
 		activity_id = 51151,
-		pickup_num = 2,
 		create_id = 6,
+		pickup_num = 2,
 		pickup_list = {
 			103011,
 			103031,

@@ -1,8 +1,8 @@
 return {
-	id = 201528,
-	name = "2025白凤UR活动 天原加护-白凤",
 	cd = 0,
+	name = "2025白凤UR活动 天原加护-白凤",
 	painting = "baifeng",
+	id = 201528,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -11,8 +11,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3317407,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}
@@ -24,8 +24,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3317411,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

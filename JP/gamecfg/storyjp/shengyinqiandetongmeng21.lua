@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "平凡で何気ない一日。昨日の太陽はいつも通り沈み、今朝の太陽もいつも通り昇った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "今日もまた希望に満ちた一日だった。",
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サルデーニャ同盟",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "聖堂施設の天井壁画がやっと完成した――！",
@@ -164,11 +164,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サルデーニャ同盟",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あれは「街灯」と言うの！この光景は法聖猊下が夢の中で直々に見せてくださったものなんだから！",
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "ラファエロとカルドゥッチは雑談を交わしながら、教会の外へと歩いていく。",
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "次第に、二人の耳にどんどん驚きの声が聞こえてきた。",
@@ -227,11 +227,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "サルデーニャ同盟",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……街で騒ぎが起きてるの？サーカス団でも来た？",
@@ -270,27 +270,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_2",
 			say = "ラファエロとカルドゥッチは聖堂施設の一番高い塔に登った。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "太陽は依然として空高くにあるが、分厚い闇もまた空に広がっていた。",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "まるで空全体をキャンバスにして絵を描いているかのように、光と闇が明確に分かたれている。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "光と闇の境界線上に、巨大な玉座が漂っている。",
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "玉座の人影は判別し難いが、その声は朗々とサルデーニャ同盟の上空全体にこだました。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_underheaven_cg3",
 			mode = 1,
+			bgName = "bg_underheaven_cg3",
 			sequence = {
 				{
 					"",
@@ -351,17 +351,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マルコ·ポーロ",
+			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "「法聖」",
 			dir = 1,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "マルコ·ポーロ",
+			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "「法聖」",
 			dir = 1,
@@ -397,13 +397,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "マルコ·ポーロ",
 			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "「法聖」",
 			dir = 1,
 			fontsize = 60,
-			actorName = "マルコ·ポーロ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "君たちの法聖が――戻ってきたわよ！",
 			typewriter = {

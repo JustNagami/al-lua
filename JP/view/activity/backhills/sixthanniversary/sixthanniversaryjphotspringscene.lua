@@ -16,8 +16,8 @@ function var_0_0.didEnter(arg_3_0)
 			helps = pg.gametip.hotspring_help.tip,
 			contextSprites = {
 				{
-					name = "wenquanshoupai",
-					path = "props/wenquanshoupai"
+					path = "props/wenquanshoupai",
+					name = "wenquanshoupai"
 				}
 			}
 		})

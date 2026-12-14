@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
-			say = "約束の場所に着き、ドアを押し開けた。",
 			bgm = "theme-room-rosy",
+			say = "約束の場所に着き、ドアを押し開けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			say = "明るく可愛らしい内装を施された部屋には、ぬいぐるみが至る所に置かれていて、明らかに病院の他の場所と雰囲気が異なっていた。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			say = "中でもぬいぐるみに紛れ込んでいる「うさぎ」が、満足した笑顔でこっちを見つめていた。",
 			typewriter = {
@@ -124,14 +124,14 @@ return {
 			}
 		},
 		{
-			actor = 199051,
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199051,
 			nameColor = "#A9F548FF",
 			say = "ハルフォードに促され、彼女の隣の空いたソファに腰を下ろした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -151,14 +151,14 @@ return {
 			}
 		},
 		{
-			actor = 199051,
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199051,
 			nameColor = "#A9F548FF",
 			say = "自分が座っているソファを一瞥し、ハルフォードは何かを言いたげにもごもごとして、すぐ話題を変えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -239,10 +239,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199051,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――パーティーをわざわざ用意してくれてありがとう。感動したよ",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199051,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ハルフォードだって忙しいのに、どうして他の子に頼まなかったの？",
 			typewriter = {
 				speed = 0.05,
@@ -334,11 +334,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 199051,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――世話をかけたな",
 			typewriter = {
 				speed = 0.05,
@@ -410,11 +410,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 199051,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ハルフォード、そばにいてくれてありがとう",
 			typewriter = {
 				speed = 0.05,
@@ -452,28 +452,28 @@ return {
 			}
 		},
 		{
-			actor = 199051,
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199051,
 			nameColor = "#A9F548FF",
 			say = "頷き返し、肩の力を抜いて柔らかなソファに体を預けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199051,
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199051,
 			nameColor = "#A9F548FF",
 			say = "緊張が解けた途端、溜まっていた疲れが一気に押し寄せ、急に眠くなってきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -498,10 +498,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199051,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ああ…ちょっと眠たくなってきた",
 			typewriter = {
 				speed = 0.05,
@@ -524,14 +524,14 @@ return {
 			}
 		},
 		{
-			actor = 199051,
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199051,
 			nameColor = "#A9F548FF",
 			say = "もじもじと「ドラちゃん」のぬいぐるみを抱きしめたまま、ハルフォードは顔を真っ赤にしていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -553,14 +553,14 @@ return {
 			}
 		},
 		{
-			actor = 199051,
 			side = 2,
 			bgName = "star_level_bg_109",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199051,
 			nameColor = "#A9F548FF",
 			say = "その言葉を皮切りに、彼女はやっと勇気を奮わせたかのように話し続けた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

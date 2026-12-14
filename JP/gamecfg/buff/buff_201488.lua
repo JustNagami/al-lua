@@ -1,7 +1,7 @@
 return {
-	time = 0.5,
-	name = "2025马塞纳活动 EX 黑形态沉睡",
 	init_effect = "",
+	name = "2025马塞纳活动 EX 黑形态沉睡",
+	time = 0.5,
 	stack = 1,
 	id = 201488,
 	picture = "",
@@ -31,9 +31,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				minTargetNumber = 1,
 				skill_id = 200364,
-				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

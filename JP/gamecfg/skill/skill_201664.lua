@@ -1,8 +1,8 @@
 return {
-	id = 201664,
-	name = "2025列克星敦II活动 EX普通 BOSS拟态1",
 	cd = 0,
+	name = "2025列克星敦II活动 EX普通 BOSS拟态1",
 	painting = 0,
+	id = 201664,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -29,9 +29,9 @@ return {
 							switchParam = 1.5
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 13,
 							addWeapon = {
 								3345101,
@@ -39,9 +39,9 @@ return {
 							}
 						},
 						{
-							index = 2,
 							switchParam = 11,
 							switchTo = 3,
+							index = 2,
 							switchType = 1,
 							addWeapon = {
 								3345103,
@@ -53,9 +53,9 @@ return {
 							}
 						},
 						{
-							index = 3,
 							switchParam = 2,
 							switchTo = 4,
+							index = 3,
 							switchType = 1,
 							addWeapon = {
 								3345105
@@ -66,18 +66,18 @@ return {
 							}
 						},
 						{
-							index = 4,
 							switchType = 1,
 							switchTo = 5,
+							index = 4,
 							switchParam = 14,
 							addWeapon = {
 								3345106
 							}
 						},
 						{
-							index = 5,
 							switchType = 1,
 							switchTo = 1,
+							index = 5,
 							switchParam = 1,
 							removeWeapon = {
 								3345105,

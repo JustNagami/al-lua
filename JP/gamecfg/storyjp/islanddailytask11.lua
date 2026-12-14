@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK11",
 	mode = 10,
+	id = "ISLANDDAILYTASK11",
 	map = {
 		{
 			100100,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			say = "Zzz……ん？指揮官……これは水車小屋に必要な物か……",
 			characterId = 100100,
 			subName = "製粉所管理人",
-			say = "Zzz……ん？指揮官……これは水車小屋に必要な物か……",
 			face2Face = {
 				{
 					0,
@@ -34,28 +34,28 @@ return {
 			}
 		},
 		{
+			say = "……ああ、そっちに置いてくれればいいよ……ありがとう……",
 			animation = "think",
 			characterId = 100100,
 			subName = "製粉所管理人",
-			say = "……ああ、そっちに置いてくれればいいよ……ありがとう……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			subName = "製粉所管理人",
-			characterId = 100100,
 			say = "これで……もう少し寝れる……",
+			subName = "製粉所管理人",
+			characterId = 100100,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "Zzzzzz……",
 			subName = "製粉所管理人",
 			characterId = 100100,
-			say = "Zzzzzz……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_302",
 			bgm = "main-chunjie3",
+			hideRecordIco = true,
 			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "新春パーティーが終わったあと、キアサージと一緒に帰路についた。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,28 +39,28 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "夜が更けているにもかかわらず、通りは賑やかな雰囲気が残っていて、母港中まだ明るいままだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "ハンドバッグを片手に持っているキアサージは表情こそ変わらないものの、その目から満足の光を伺わせた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,10 +99,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――キアサージが楽しんでくれたならよかったよ",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――…それにしても、意外と東煌ドレスを着こなしているな……",
 			typewriter = {
 				speed = 0.05,
@@ -125,14 +125,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "服装について話を切り出すと、キアサージは自分の恰好を一度見つめ直し、そして少し誇らしげな口調で答えてくれた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -167,14 +167,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "キアサージは顔を上げてこっちを見た。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -195,14 +195,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "少し後ろを歩いていたキアサージだが、突然足を止めた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -237,14 +237,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "空いている手で靴を調整し始めたキアサージだが、さっきの言葉通りあまり慣れていないようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -265,11 +265,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――手伝おうか？",
 			typewriter = {
 				speed = 0.05,
@@ -296,11 +296,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――でもなんだか一人では難しいような……",
 			typewriter = {
 				speed = 0.05,
@@ -342,11 +342,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――やっぱり座りながら調整したほうがいいよ",
 			typewriter = {
 				speed = 0.05,
@@ -369,12 +369,12 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "……この調子だと、歩行に支障が出てしまう…",
 			typewriter = {
@@ -387,11 +387,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――手伝おう",
 			typewriter = {
 				speed = 0.05,
@@ -414,14 +414,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "キアサージの手を握ると、彼女の体もそっと傾いてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,14 +442,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "独り言のように、小さな声でつぶやいた彼女だが…",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -460,10 +460,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ん？どうしたの？",
 			typewriter = {
 				speed = 0.05,
@@ -485,28 +485,28 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "靴を直した後も、キアサージはこっちの手を離さなかった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "こうして手をつないだまま歩き、パーティーの感想を語り合った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -517,10 +517,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――そうだ。キアサージはなにか新年の目標はあるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――うん。キアサージらしい",
 			typewriter = {
 				speed = 0.05,
@@ -561,10 +561,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――でも…キアサージ自身に関する願いはないの？",
 			typewriter = {
 				speed = 0.05,
@@ -586,14 +586,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "考え込んだキアサージ。しばらくして顔を上げると、その瞳にはいつもとは違う光を宿していた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -604,10 +604,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――なにか思いついた？",
 			typewriter = {
 				speed = 0.05,
@@ -615,14 +615,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "彼女はまずうなずき、そして首を横に振った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -657,28 +657,28 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "ふと肩に重みを感じた。振り向くと、キアサージがこっちの肩に寄り掛かっていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "静かな寝息。そして口元に浮かぶ微かな笑み。キアサージはきっと自分の願い事に満足しているのだろう。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -689,10 +689,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――新年おめでとう。キアサージ",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――キアサージの願いが叶いますように",
 			typewriter = {
 				speed = 0.05,

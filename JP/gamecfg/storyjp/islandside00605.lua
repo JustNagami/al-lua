@@ -4,10 +4,10 @@ return {
 	map = {},
 	scripts = {
 		{
+			say = "持っていた小さな袋から、羊の好物のエサをひとつまみ取り出し、ゆっくりと近づいた。",
+			withoutIcon = true,
 			withoutName = true,
 			camera = "StoryCameraSideTask1",
-			withoutIcon = true,
-			say = "持っていた小さな袋から、羊の好物のエサをひとつまみ取り出し、ゆっくりと近づいた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -27,17 +27,17 @@ return {
 			}
 		},
 		{
+			say = "――よ～し、おとなしくしてくれよ……大丈夫だ、家に帰ろう",
 			animation = "nod",
 			characterId = 0,
-			say = "――よ～し、おとなしくしてくれよ……大丈夫だ、家に帰ろう",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――アメリゴのところへ戻ろう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO21004",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO21004",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_nakhimov_hello4/drom3d_nakhimov_hello4",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "指揮官、設備の状態を全部チェックしたよ。全て正常に稼働してるから、ここで作業しても大丈夫",
-			voice = "event:/dorm/drom3d_nakhimov_hello4/drom3d_nakhimov_hello4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

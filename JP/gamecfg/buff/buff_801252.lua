@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.015
+				number = -0.015,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.015
+					number = -0.015,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.02
+					number = -0.02,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.025
+					number = -0.025,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.03
+					number = -0.03,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.035
+					number = -0.035,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.045
+					number = -0.045,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.055
+					number = -0.055,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801252,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 801252,
+	color = "red",
 	icon = 801250,
 	last_effect = ""
 }

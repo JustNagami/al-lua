@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -16,9 +16,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-seaandsun-soft",
 			sequence = {
 				{
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ねえ、ご飯をたべた後もずっとここに引きこもっているけど…",
@@ -49,17 +49,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンを横目に作戦案を1枚分の紙に書き起こした。",
@@ -122,11 +122,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "「掟約」のテンペスタ",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あのさぁ……指揮官ってここに来てからちゃんと休んでないよね？",
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "（ガチャッ）",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "船倉の扉が開き、大きな海賊帽子が見えると、ウィダーが顔を覗かせた。",
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "「隠世」のテンペスタ",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうなの？最近「たーみなる」はちょっと調子が変で…なんだか、こっちから呼びかけてもなかなか答えてくれないんだよね……",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			recallOption = true,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -413,10 +413,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（特に破損している箇所もないし、焦げた匂いもしないな）",
 			typewriter = {
 				speed = 0.05,
@@ -427,10 +427,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「たーみなる」、起動！",
 			typewriter = {
 				speed = 0.05,
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "叩いてみたら？それで直るかもしれないよ！",
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "ポーツは手に持っているボトルを軽く振り回した。",
@@ -549,8 +549,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -559,11 +559,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "トレジャー・ハンター",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あははは！言ってみただけだって！ウィダーちゃんったら動転しすぎ！",
@@ -630,11 +630,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "「隠世」のテンペスタ",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そうか……",
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "ウィダーはしょんぼりしてしまった。",
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "（ドン）",
@@ -724,11 +724,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "「隠世」のテンペスタ",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……？",
@@ -768,28 +768,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg3",
+			bgm = "main-seaandsun",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（ドン）",
-			bgm = "main-seaandsun",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg3",
 			hidePaintObj = true,
 			say = "机を軽く叩いてみると、やっぱり自分の行動に呼応するかのように動いた。",
@@ -853,8 +853,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg4",
 			hidePaintObj = true,
 			say = "（カタン）",
@@ -863,17 +863,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -881,8 +881,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg4",
 			hidePaintObj = true,
 			say = "その時、机の下の板がパっと開いた。",
@@ -892,9 +892,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -907,9 +907,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -999,9 +999,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1030,9 +1030,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1077,9 +1077,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1092,9 +1092,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1137,9 +1137,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1152,9 +1152,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1247,9 +1247,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1342,9 +1342,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュン、ウィダー、ポーツが次々と部屋から出ていった。…が、ドルフィンはまだ机の下に残ったままだ。",
 			typewriter = {
@@ -1352,17 +1352,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1380,9 +1380,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1395,9 +1395,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,
@@ -1425,9 +1425,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "船団の新入り",
 			dir = 1,
 			actor = 9600110,

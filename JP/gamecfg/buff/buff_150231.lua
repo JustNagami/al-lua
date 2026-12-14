@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.05
+				number = 0.05,
+				attr = "cri"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.05
+				number = 0.05,
+				attr = "criDamage"
 			}
 		}
 	},
@@ -36,8 +36,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.05
+					number = 0.05,
+					attr = "cri"
 				}
 			},
 			{
@@ -46,32 +46,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.05
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
-					number = 0.061
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "criDamage",
-					number = 0.061
+					number = 0.05,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -84,8 +60,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.072
+					number = 0.061,
+					attr = "cri"
 				}
 			},
 			{
@@ -94,8 +70,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.072
+					number = 0.061,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -108,8 +84,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.083
+					number = 0.072,
+					attr = "cri"
 				}
 			},
 			{
@@ -118,8 +94,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.083
+					number = 0.072,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -132,8 +108,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.094
+					number = 0.083,
+					attr = "cri"
 				}
 			},
 			{
@@ -142,8 +118,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.094
+					number = 0.083,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -156,8 +132,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.105
+					number = 0.094,
+					attr = "cri"
 				}
 			},
 			{
@@ -166,8 +142,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.105
+					number = 0.094,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -180,8 +156,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.116
+					number = 0.105,
+					attr = "cri"
 				}
 			},
 			{
@@ -190,8 +166,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.116
+					number = 0.105,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -204,8 +180,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.127
+					number = 0.116,
+					attr = "cri"
 				}
 			},
 			{
@@ -214,8 +190,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.127
+					number = 0.116,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -228,8 +204,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.138
+					number = 0.127,
+					attr = "cri"
 				}
 			},
 			{
@@ -238,8 +214,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.138
+					number = 0.127,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -252,8 +228,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.15
+					number = 0.138,
+					attr = "cri"
 				}
 			},
 			{
@@ -262,8 +238,32 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.15
+					number = 0.138,
+					attr = "criDamage"
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.15,
+					attr = "cri"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.15,
+					attr = "criDamage"
 				}
 			}
 		}
@@ -271,12 +271,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 150231,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150231,
+	color = "red",
 	icon = 150230,
 	last_effect = ""
 }

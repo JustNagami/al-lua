@@ -9,19 +9,19 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				weapon_id = 164501
 			}
 		},
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				weapon_id = 61631
 			}
@@ -30,14 +30,14 @@ return {
 			target_choise = "TargetSelf",
 			type = "BattleSkillCLSArea",
 			arg_list = {
-				effect = "bulunnusi_hengsao",
 				life_time = 0.5,
+				effect = "bulunnusi_hengsao",
 				move_type = 1,
 				range = 45,
 				delay = 0.85,
-				damage_param_a = 100,
 				damage_param_b = 0,
 				speed_x = 0,
+				damage_param_a = 100,
 				damage_tag_list = {
 					"Brennus"
 				},
@@ -51,19 +51,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164501
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -72,14 +72,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 100,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 100,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -94,19 +94,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164502
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -115,14 +115,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 200,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 200,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -137,19 +137,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164503
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -158,14 +158,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 300,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 300,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -180,19 +180,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164504
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -201,14 +201,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 400,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 400,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -223,19 +223,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164505
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -244,14 +244,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 500,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 500,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -266,19 +266,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164506
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -287,14 +287,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 600,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 600,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -309,19 +309,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164507
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -330,14 +330,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 700,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 700,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -352,19 +352,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164508
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -373,14 +373,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 800,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 800,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -395,19 +395,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164509
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -416,14 +416,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 900,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 900,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -438,19 +438,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 164510
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 61631
 				}
@@ -459,14 +459,14 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "bulunnusi_hengsao",
 					life_time = 0.5,
+					effect = "bulunnusi_hengsao",
 					move_type = 1,
 					range = 45,
 					delay = 0.85,
-					damage_param_a = 1000,
 					damage_param_b = 0,
 					speed_x = 0,
+					damage_param_a = 1000,
 					damage_tag_list = {
 						"Brennus"
 					},
@@ -481,9 +481,9 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "",
 	painting = 0,
 	id = 150006,
-	picture = "0",
-	castCV = "",
-	desc = ""
+	castCV = ""
 }

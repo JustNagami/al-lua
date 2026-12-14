@@ -24,9 +24,9 @@ end
 
 function var_0_1.push(arg_3_0, arg_3_1)
 	local var_3_0 = {
-		_prev = 0,
 		_next = 0,
 		removed = false,
+		_prev = 0,
 		value = arg_3_1
 	}
 
@@ -62,9 +62,9 @@ end
 
 function var_0_1.unshift(arg_6_0, arg_6_1)
 	local var_6_0 = {
-		_prev = 0,
 		_next = 0,
 		removed = false,
+		_prev = 0,
 		value = arg_6_1
 	}
 
@@ -161,9 +161,9 @@ function var_0_1.insert(arg_14_0, arg_14_1, arg_14_2)
 	end
 
 	local var_14_0 = {
-		_prev = 0,
 		_next = 0,
 		removed = false,
+		_prev = 0,
 		value = arg_14_1
 	}
 

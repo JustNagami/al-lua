@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "员工通行卡-标枪增伤",
 	time = 60,
-	color = "blue",
+	name = "员工通行卡-标枪增伤",
+	init_effect = "",
+	id = 61152,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61152,
+	color = "blue",
 	icon = 61150,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.05
+				number = 0.05,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

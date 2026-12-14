@@ -2,8 +2,8 @@ local var_0_0 = class("WSMapCamera", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	map = "table",
-	camera = "userdata",
-	gid = "number"
+	gid = "number",
+	camera = "userdata"
 }
 
 function var_0_0.Setup(arg_1_0)

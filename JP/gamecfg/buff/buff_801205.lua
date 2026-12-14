@@ -32,9 +32,9 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				skill_id = 801202,
 				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 801202,
 				index = {
 					3
 				},
@@ -50,9 +50,9 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				skill_id = 801205,
 				maxWeaponNumber = 0,
 				check_weapon = true,
+				skill_id = 801205,
 				index = {
 					3
 				},
@@ -72,14 +72,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 6,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801205,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 801205,
+	color = "red",
 	icon = 801200,
 	last_effect = ""
 }

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 困难模式二阶段灵体被动",
 	time = 0.1,
-	color = "yellow",
+	name = "2024天城航母活动 EX 困难模式二阶段灵体被动",
+	init_effect = "",
+	id = 201106,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201106,
+	color = "yellow",
 	icon = 201106,
 	last_effect = "",
 	effect_list = {

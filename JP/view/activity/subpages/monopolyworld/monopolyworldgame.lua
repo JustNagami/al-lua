@@ -63,18 +63,18 @@ local var_0_20 = "cell event"
 local var_0_21 = "cell item"
 local var_0_22 = {
 	{
-		path_length = 1,
 		name = "gulitemengya_1",
+		path_length = 1,
 		cell_type = var_0_18
 	},
 	{
-		path_length = 2,
 		name = "gulitemengya_2",
+		path_length = 2,
 		cell_type = var_0_18
 	},
 	{
-		path_length = 3,
 		name = "gulitemengya_3",
+		path_length = 3,
 		cell_type = var_0_18
 	},
 	{

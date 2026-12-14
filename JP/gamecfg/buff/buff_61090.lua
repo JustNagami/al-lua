@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 61090,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61090,
+	color = "red",
 	icon = 61090,
 	last_effect = "",
 	effect_list = {
@@ -17,12 +17,12 @@ return {
 			},
 			arg_list = {
 				check_target = "TargetSelf",
-				minTargetNumber = 1,
+				skill_id = 61090,
 				targetMaxHPRatio = 0.99,
+				minTargetNumber = 1,
 				time = 20,
 				quota = 3,
-				target = "TargetSelf",
-				skill_id = 61090
+				target = "TargetSelf"
 			}
 		}
 	}

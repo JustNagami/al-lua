@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 202120,
 			side = 2,
 			bgName = "star_level_bg_504",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "陛下、各員が艦隊を率いて配置につきました",
 			bgm = "dal-az-battle",
+			actor = 202120,
+			nameColor = "#A9F548FF",
+			say = "陛下、各員が艦隊を率いて配置につきました",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,17 +20,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

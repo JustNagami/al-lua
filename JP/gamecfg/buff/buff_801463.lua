@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_GCMETAHIT",
-				number = 0.04
+				number = 0.04,
+				attr = "DMG_TAG_EHC_GCMETAHIT"
 			}
 		}
 	},
@@ -19,8 +19,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -33,8 +33,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.046
+					number = 0.046,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -47,8 +47,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.052
+					number = 0.052,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -75,8 +75,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.066
+					number = 0.066,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -89,8 +89,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.072
+					number = 0.072,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.08
+					number = 0.08,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -117,8 +117,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.086
+					number = 0.086,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -131,8 +131,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.092
+					number = 0.092,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -145,8 +145,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_GCMETAHIT",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_GCMETAHIT"
 				}
 			}
 		}
@@ -154,12 +154,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 801463,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801463,
+	color = "red",
 	icon = 801460,
 	last_effect = ""
 }

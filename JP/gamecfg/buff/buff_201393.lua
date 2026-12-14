@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025狮UR活动 塞壬支援 最大召唤数量上限",
 	init_effect = "",
+	name = "2025狮UR活动 塞壬支援 最大召唤数量上限",
+	time = 0,
 	stack = 99,
 	id = 201393,
 	picture = "",

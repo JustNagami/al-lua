@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "NA海域中心奇异点",
@@ -25,12 +25,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
-			say = "気がつくと、ちょうどマルコ・ポーロがいる船室のハッチを開けようとした瞬間に戻っていた。",
 			bgm = "battle-eagleunion",
+			say = "気がつくと、ちょうどマルコ・ポーロがいる船室のハッチを開けようとした瞬間に戻っていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "懐中時計の針は、数秒分しか進んでいない。",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "少し離れたところでは、「レディハッター」ことマルコ・ポーロがまだ熟睡している。",
@@ -114,11 +114,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			actorName = "通信",
 			nameColor = "#A9F548FF",
-			say = "――――",
 			soundeffect = "event:/ui/didi",
+			actorName = "通信",
+			hidePaintObj = true,
+			say = "――――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -128,10 +128,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "指揮官、データの記録は終わった？",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "わかった",
 			typewriter = {
 				speed = 0.05,

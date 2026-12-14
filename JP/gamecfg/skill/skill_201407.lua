@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2025狮UR活动 剧情战触发 召唤塞壬单位（人形） 开场随机位置",
 	cd = 0,
-	painting = 0,
-	id = 201407,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201407,
 	effect_list = {
 		{
 			type = "BattleSkillTeleport",

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_606",
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "朝、のんびりとした猫の鳴き声に起こされ、漂ってくる食べものの香りに誘われるままキッチンに足を向けた。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,42 +65,42 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "彼女はこちらに振り向き、彼女の足元で缶詰に夢中だった猫も顔を上げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "艶めかしいラインを際立たせた薄手のワンピースだけを身に纏い、調理台の前で優しい微笑みを見せるカザン。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "そんな彼女の姿とともに、小鳥のさえずりとグツグツと料理が煮える音が幸せな朝を彩った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,10 +111,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――起きたらもうこんな時間だったとは……ひょっとして目覚ましを止めてくれたのか？",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "返事しようとした時、ふわふわの毛並みが足元を軽く撫でた。そのまま屈んで甘えてくる猫の頭を撫でてやった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -191,10 +191,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――ナデナデだけでいいのか？",
 			typewriter = {
 				speed = 0.05,
@@ -270,10 +270,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――よく眠れたよ",
 			typewriter = {
 				speed = 0.05,
@@ -307,42 +307,42 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "カップを受け取ろうとしたが、カザンが先に手に取り、そのまま少し口元まで持ち上げた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "ふぅ…と優しく息を吹きかけた。その目は潤んでおり、頬もほんのりと赤らんでいるように見えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "カザンはそのままミルクを少し口をつけた。白い牛乳で唇周りにかすかな痕跡が残らせ、彼女の瞳は満ち足りたような笑みを湛えていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,28 +361,28 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "カザンから差し出されたミルクを受け取ろうと指先が触れた瞬間、彼女はそっと小指を絡めてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "ほのかなミルクの香りがする。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -454,8 +454,8 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			actor = 705091,
 			optionFlag = 1,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "さあ指揮官、こっちへ。温かいハグで包んであげるわ",
 			typewriter = {
@@ -481,8 +481,8 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			actor = 705091,
 			optionFlag = 2,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "じゃあ早くこっちへ……温かいハグで包んであげるわ",
 			typewriter = {
@@ -491,14 +491,14 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "昨晩と変わらず、呼吸のための空間すらない力いっぱいの抱擁。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 1000
+				number = 1000,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -24,8 +24,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.1
+				number = -0.1,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -38,8 +38,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 1000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -48,33 +48,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.1
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 1110
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.111
+					number = -0.1,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -88,8 +63,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1220
+					number = 1110,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -98,8 +73,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.122
+					number = -0.111,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -113,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1330
+					number = 1220,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -123,8 +98,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.133
+					number = -0.122,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -138,8 +113,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1440
+					number = 1330,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -148,8 +123,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.144
+					number = -0.133,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -163,8 +138,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1550
+					number = 1440,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -173,8 +148,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.155
+					number = -0.144,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -188,8 +163,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1660
+					number = 1550,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -198,8 +173,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.166
+					number = -0.155,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -213,8 +188,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1770
+					number = 1660,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -223,8 +198,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.177
+					number = -0.166,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -238,8 +213,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1880
+					number = 1770,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -248,8 +223,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.188
+					number = -0.177,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -263,8 +238,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2000
+					number = 1880,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -273,20 +248,45 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.2
+					number = -0.188,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 2000,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = -0.2,
+					attr = "injureRatio"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "",
-	color = "yellow",
+	id = 18241,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 18241,
+	color = "yellow",
 	icon = 18240,
 	last_effect = ""
 }

@@ -9,8 +9,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.02
+					number = -0.02,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -19,8 +19,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.02
+					number = -0.02,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -34,8 +34,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.032
+					number = -0.032,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -44,8 +44,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.032
+					number = -0.032,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -59,8 +59,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.044
+					number = -0.044,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -69,8 +69,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.044
+					number = -0.044,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -84,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.056
+					number = -0.056,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -94,8 +94,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.056
+					number = -0.056,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -109,8 +109,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.07
+					number = -0.07,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -119,8 +119,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.07
+					number = -0.07,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -134,8 +134,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.084
+					number = -0.084,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -144,8 +144,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.084
+					number = -0.084,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -159,8 +159,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.098
+					number = -0.098,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -169,8 +169,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.098
+					number = -0.098,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -184,8 +184,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.112
+					number = -0.112,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -194,8 +194,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.112
+					number = -0.112,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -209,8 +209,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.126
+					number = -0.126,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -219,8 +219,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.126
+					number = -0.126,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -234,8 +234,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.14
+					number = -0.14,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			},
 			{
@@ -244,8 +244,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_Hakuhou",
-					number = -0.14
+					number = -0.14,
+					attr = "DMG_TAG_EHC_Hakuhou"
 				}
 			}
 		}
@@ -253,12 +253,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151535,
 	time = 5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151535,
+	color = "red",
 	icon = 151530,
 	last_effect = "baifeng_xunyan"
 }

@@ -1,10 +1,10 @@
 local var_0_0 = class("BattleFailTipLayer", import("..base.BaseUI"))
 
 var_0_0.PowerUpBtn = {
-	ShipBreakUp = 4,
+	EquipLevelUp = 2,
 	SkillLevelUp = 3,
-	ShipLevelUp = 1,
-	EquipLevelUp = 2
+	ShipBreakUp = 4,
+	ShipLevelUp = 1
 }
 
 function var_0_0.getUIName(arg_1_0)

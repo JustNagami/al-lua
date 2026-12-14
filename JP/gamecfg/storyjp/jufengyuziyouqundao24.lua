@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュンは何とか気合を入れて、3号島の大灯台へと向かった。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "道中、壁雲の守り手が近海の敵を積極的に掃討しているという話を耳にした。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			hidePaintObj = true,
 			say = "壁雲の守り手の行動により、多くの船団の闘志が触発された。おかげで三日目の包囲状況にも関わらず、島の雰囲気はむしろ明るかった。",
@@ -55,9 +55,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_jufengv3_1",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ロイヤル・フォーチュン一行は防御壁を通過し、大灯台の下にやってきた。",
 			typewriter = {
@@ -65,17 +65,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,11 +102,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "この前も超すごいお宝がある予感がしたの！",
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「たーみなる」、扉を開いて！",
@@ -190,27 +190,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "「たーみなる」はみんなの期待を裏切らなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "短いスキャンのあと、「たーみなる」は隠し扉を起動し、一行は灯台内部を探索できるようになった。",
@@ -229,27 +229,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "だが意外なことに、大灯台の内部には上へと続く螺旋階段のほかには何もなかった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "テンペスタ船団",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ドルフィン、何か気になることは？",
@@ -331,27 +331,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "こうして、一行は塔の頂上にたどり着いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "頂上には発光体はなく、その代わりに中央に黒い金属柱が一本だけ立っていた。",
@@ -370,8 +370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "誰よりも早く、女神教会の二人が調査行動を始めた。",
@@ -396,28 +396,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_cg3",
+			bgm = "theme-ganjisawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ガンズウェイは持ってきたランタンから液体のような炎をすくい取り、パールの額と手のひらに塗った。",
-			bgm = "theme-ganjisawai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg3",
 			hidePaintObj = true,
 			say = "続いて、パールは金属柱のある場所を見定め、左手でそっと触れた。",
@@ -436,27 +436,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg4",
 			say = "金属柱はブーンという音を発した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "金属柱は触れた部分から、上下へと無数の金属板がうごめきながら割れていく。",
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "それはまるで波打つ巨大な金属の獣の鱗のようで、隙間から赤い光が見え隠れしている。",
@@ -491,8 +491,8 @@ return {
 			bgName = "bg_jufengv3_cg4",
 			factiontag = "女神教会",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ガンズウェイ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「女神の光が道を照らしますように——」",
 			typewriter = {
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "ガンズウェイは再びランタンから炎をすくい取り、今度はパールの杖に塗った。",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg4",
 			hidePaintObj = true,
 			say = "そのあと、パールは杖を掲げ、さっき左手で触れた場所を強く叩いた。",
@@ -523,27 +523,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg5",
 			say = "杖が当たると、波打っていた金属板は炎の中で一気に消え、柱の中に隠されていた物体が姿を表した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -556,8 +556,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "テンペスタ船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ロイヤル・フォーチュン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "これって……",
 			typewriter = {
@@ -571,8 +571,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "復讐の女王船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "クイーン・アンズ・リベンジ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……金属のボール？",
 			typewriter = {
@@ -586,8 +586,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "テンペスタ船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ドルフィン",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あっ、これが超すごいお宝だよ！",
 			typewriter = {
@@ -601,8 +601,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "女神教会",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ガンズウェイ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「コンパイラーの目」……",
 			typewriter = {
@@ -616,8 +616,8 @@ return {
 			bgName = "bg_jufengv3_cg5",
 			factiontag = "女神教会",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ガンズウェイ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "危ない！みんな気をつけて！",
 			typewriter = {
@@ -626,27 +626,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg6",
 			say = "金属の壁が消滅するにつれ、「コンパイラーの目」と呼ばれた金属球がその姿を現した。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -654,8 +654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg6",
 			hidePaintObj = true,
 			say = "そして突如、空に向かってまばゆい光線を放った。",
@@ -665,8 +665,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg6",
 			hidePaintObj = true,
 			say = "自由群島上空を覆っていた異常な星空が打ち砕かれ、それによって阻まれていた骸骨獣の群れを凶暴化させてしまった。",
@@ -681,8 +681,8 @@ return {
 			bgName = "bg_jufengv3_cg6",
 			factiontag = "復讐の女王船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "クイーン・アンズ・リベンジ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あ！星空のバリアが……！",
 			typewriter = {
@@ -696,8 +696,8 @@ return {
 			bgName = "bg_jufengv3_cg6",
 			factiontag = "復讐の女王船団",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "ロイヤル・ジェームズ",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "あわわ！見て、みんな……骸骨獣が我を失って一気に来てるよ！",
 			typewriter = {
@@ -707,9 +707,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_jufengv3_2",
 			factiontag = "女神教会",
 			dir = 1,
+			bgName = "bg_jufengv3_2",
 			actor = 9600070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -720,17 +720,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

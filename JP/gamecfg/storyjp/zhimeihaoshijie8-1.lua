@@ -10,18 +10,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "――ああ……これで、いいんだ",
 			bgm = "story-musicanniversary-gorgeous",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "――ああ……これで、いいんだ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "疑念を手放し、祝福と歓喜に包まれた世界の中へと身を委ね、この美しい世界と完全に一つになろう。",
@@ -40,29 +40,29 @@ return {
 			}
 		},
 		{
-			actor = 107020,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 107020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、分裂したアズールレーンを再び一つにまとめ上げた最大の功績は、間違いなくあなたのものよ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -111,10 +111,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どこへでも、一緒に行く",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ハニー、あたしもよ～！",
 			typewriter = {
 				speed = 0.05,
@@ -136,8 +136,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -146,29 +146,29 @@ return {
 			}
 		},
 		{
-			actor = 205011,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 205011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まさか本当に成し遂げるとはね……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -227,29 +227,29 @@ return {
 			}
 		},
 		{
-			actor = 405050,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 405050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "長い一日だったな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -260,10 +260,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "この日のために、我々は幾度も泥濘を歩み、幾度も傷を負った",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "だが、すべては報われた。新たな時代が今ここに始まる",
 			typewriter = {
 				speed = 0.05,
@@ -298,29 +298,29 @@ return {
 			}
 		},
 		{
-			actor = 805010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これはアイリスの加護のもとに成し遂げられた偉業です。おめでとうございます、指揮官",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -344,10 +344,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同じ時代を生きられたことを、誇りに思うわ……指揮官",
 			typewriter = {
 				speed = 0.05,
@@ -358,26 +358,26 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "重桜も再びアズールレーンの一員として戻り、同じ旗のもとに立ちます",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -450,29 +450,29 @@ return {
 			}
 		},
 		{
-			actor = 705020,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あなたならできると思っていました。おめでとうございます。同志指揮官",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -509,10 +509,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同志指揮官、その時はまた力を貸してください",
 			typewriter = {
 				speed = 0.05,
@@ -546,29 +546,29 @@ return {
 			}
 		},
 		{
-			actor = 605010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "完璧な演説でしたね。心が震えるほどに素晴らしかったです",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -579,10 +579,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "これほどの大行事がもしサディア帝国で行われていれば、もっと良かったのですが……ふふふ、 アイリスは本当に幸運ですね",
 			typewriter = {
 				speed = 0.05,
@@ -629,29 +629,29 @@ return {
 			}
 		},
 		{
-			actor = 1199010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 1199010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ふふっ、これで今後はもう、チュリッパ王国の陣営所属についていちいち説明に頭を抱える必要もなくなるわね",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -662,10 +662,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1199010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "すべてはあなたのおかげよ。我らがチュリッパ王国艦隊の恩人にして、尊敬すべき指揮官！",
 			typewriter = {
 				speed = 0.05,
@@ -673,29 +673,29 @@ return {
 			}
 		},
 		{
-			actor = 502010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 502010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "各陣営が争いを捨て、同じ旗の下でひとつの存在として歩み出す――",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -742,29 +742,29 @@ return {
 			}
 		},
 		{
-			actor = 102160,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "あぁ、同盟再結成がやっと果たされたわね！もう会議しなくていいのよね！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -775,10 +775,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官！ヘレナ！私たちもやっと自由だよ～！",
 			typewriter = {
 				speed = 0.05,
@@ -802,10 +802,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大賛成！",
 			typewriter = {
 				speed = 0.05,
@@ -816,10 +816,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指揮官、あなたが賛成なら3対0、反対でも2対1よ！",
 			typewriter = {
 				speed = 0.05,
@@ -830,10 +830,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少数は多数に従うってことで、長～いバカンスに出発ね～！",
 			typewriter = {
 				speed = 0.05,
@@ -841,14 +841,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
 			mode = 1,
 			bgName = "bg_guild_blue_n",
+			asideType = 4,
 			spacing = 30,
 			bgm = "login",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -884,9 +884,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_503",
 			mode = 1,
 			asideType = 4,
+			bgName = "star_level_bg_503",
 			spacing = 30,
 			rectOffset = {
 				800,
@@ -910,9 +910,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_528",
 			mode = 1,
 			asideType = 4,
+			bgName = "star_level_bg_528",
 			spacing = 30,
 			rectOffset = {
 				800,
@@ -944,9 +944,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_545",
 			mode = 1,
 			asideType = 4,
+			bgName = "star_level_bg_545",
 			spacing = 30,
 			rectOffset = {
 				800,
@@ -978,8 +978,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -993,8 +993,8 @@ return {
 			bgName = "bg_tianqiong_cg3",
 			bgm = "login",
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,12 +18,12 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_665",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "theme-magicalnight-mystic",
+			hideRecordIco = true,
 			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "鮮やかな色彩の絵画が所狭しと飾られている部屋で、一枚一枚がそれぞれ異なる物語を語りかけている。",
@@ -32,9 +32,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -46,14 +46,14 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "目を見張る作品群の中でもひときわ目を引いたのは、まるで生きているかのような少女の肖像画だった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -75,12 +75,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "んんー♡あたしのこの作品はどれも中々いい感じでしょう？どう、気に入った？",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……すごく綺麗だ",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……え？",
 			typewriter = {
 				speed = 0.05,
@@ -182,28 +182,28 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "少女はその指先でそっとこちらの頬をなぞり、鮮やかな一筋の色彩を残した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "まだ乾ききらない絵の具の湿り気を帯びたまま、彼女の指先はゆっくりと首筋へ滑り降りていく。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,10 +306,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――その色……どこかで見たことがある気がする……",
 			typewriter = {
 				speed = 0.05,
@@ -407,12 +407,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "君が命を吹き込んでくれたからこそ、あたしたちはこうしてもう一度、君と巡り会えたんだから",
 			typewriter = {
@@ -421,26 +421,26 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "少女はこちらの手を取ると、彼女の胸元にそっと押し当てた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "感じる？この鼓動も君のおかげ♡",
 			typewriter = {
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "まあ……あたしとしては、団長には外の世界を見てきてほしいかな。もっといっぱい面白いことを体験してきてほしいの♪",
 			typewriter = {
@@ -508,12 +508,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "だって、絵の中の景色がどんなに綺麗だったとしても、自分の手で触れるホンモノには敵わないでしょ☆",
 			typewriter = {
@@ -522,26 +522,26 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "少女は指で胸に――ハートを描いた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "だからもう行って！まだまだ仲間たちが君を待ってるから！",
 			typewriter = {
@@ -550,12 +550,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "団長がどの道を選んでも、あたしたちはずっとそばにいるから♡あたしたちは永遠に団長のものだよ☆",
 			typewriter = {

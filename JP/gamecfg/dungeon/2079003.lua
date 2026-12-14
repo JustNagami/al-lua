@@ -3,8 +3,8 @@ return {
 	stages = {
 		{
 			stageIndex = 1,
-			backGroundStageID = 1,
 			timeCount = 180,
+			backGroundStageID = 1,
 			totalArea = {
 				-80,
 				20,
@@ -44,8 +44,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16909003,
-							delay = 0,
 							sickness = 0.5,
+							delay = 0,
 							corrdinate = {
 								-10,
 								0,
@@ -64,18 +64,18 @@ return {
 									switchParam = 1.5
 								},
 								{
-									switchParam = 300,
+									switchType = 1,
 									switchTo = 0,
 									index = 1,
-									switchType = 1,
+									switchParam = 300,
 									setAI = 70149
 								}
 							}
 						},
 						{
 							monsterTemplateID = 16909004,
-							delay = 0,
 							sickness = 0.5,
+							delay = 0,
 							corrdinate = {
 								-10,
 								0,
@@ -94,10 +94,10 @@ return {
 									switchParam = 1.5
 								},
 								{
-									switchParam = 300,
+									switchType = 1,
 									switchTo = 0,
 									index = 1,
-									switchType = 1,
+									switchParam = 300,
 									setAI = 70150
 								}
 							}

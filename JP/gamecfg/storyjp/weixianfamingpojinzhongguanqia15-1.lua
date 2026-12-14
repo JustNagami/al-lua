@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "一行はゲームメーカーグレートに表示された座標を元に、見知らぬ海域へと足を踏み入れた。",
 			bgm = "story-richang-7",
+			say = "一行はゲームメーカーグレートに表示された座標を元に、見知らぬ海域へと足を踏み入れた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "その言葉が終わるか否や、波間の彼方より無数の敵がその姿を現した。",
 			typewriter = {
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "今まで遭遇した敵とは違い、装備が洗練されており、その火力もより強化されているように見受けられる…",
 			typewriter = {
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "ーーーーーー！",
 			soundeffect = "event:/battle/boom2",
+			say = "ーーーーーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -16,27 +16,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "ナナと唯、そしてリヴァプール、デヴォンシャー、ヌビアンの3人のロイヤルメイドで構成された探索隊が、周辺海域の捜索を行っている。",
 			bgm = "story-richang-refreshing",
+			say = "ナナと唯、そしてリヴァプール、デヴォンシャー、ヌビアンの3人のロイヤルメイドで構成された探索隊が、周辺海域の捜索を行っている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "と、リヴァプールが言いかけたその瞬間、風切り音とともに数発の砲弹が飛来し、それと合わせて水平線の向こうから――――敵が姿を現した。",
 			typewriter = {
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "一行は互いをフォローしつつ、素早く反撃を開始する。",
 			typewriter = {
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "ほどなくして、第一探索隊は襲来した敵を軽々と退けた…が、結局エナジーストーンの痕跡は見つからずじまいだった。",
 			typewriter = {
@@ -201,17 +201,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -248,10 +248,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tolove_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分かりました。すぐ取り掛かります",
 			typewriter = {
 				speed = 0.05,

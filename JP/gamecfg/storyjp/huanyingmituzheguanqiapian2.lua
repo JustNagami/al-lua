@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -23,29 +23,29 @@ return {
 			}
 		},
 		{
-			bgm = "battle-DOS-onstage",
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "―――！！！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-DOS-onstage",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "―――！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,10 +108,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "あら？もう根を上げたの？あなたって、その程度だったかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900512,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "……何度も経験したからって、面倒ごとに慣れる訳じゃない",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "確かにそれは道理ね",
 			typewriter = {
 				speed = 0.05,
@@ -160,14 +160,14 @@ return {
 			}
 		},
 		{
-			actor = 900513,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			actorName = "？？？",
 			side = 2,
-			say = "でも……",
+			bgName = "star_level_bg_650",
 			soundeffect = "event:/battle/boom2",
+			actor = 900513,
+			actorName = "？？？",
+			hidePaintObj = true,
+			say = "でも……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "―――！！！",
@@ -227,10 +227,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "敵の残数くらい、教えたって罰は当たらないでしょ！",
 			typewriter = {
 				speed = 0.05,
@@ -238,28 +238,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "theme-arbitrator-tower",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一方、「幻像の塔」入り口ホールにて――",
-			bgm = "theme-arbitrator-tower",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -296,10 +296,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "確認：通信は接続状態を維持。音声、データ転送ともにエラーは見られません",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "データ保護バリア正常作動中、レーダーとセンサーの数値を同時解析しています",
 			typewriter = {
 				speed = 0.05,
@@ -365,10 +365,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同感……なんか、ちょっと眠くなってきた……ここにバスタブがあればいいのに。TB、作ってくれない？",
 			typewriter = {
 				speed = 0.05,
@@ -379,10 +379,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "申し訳ありません。幻像の塔の空間は制御していませんので、物体の「生成」は不可能です",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "そ……残念",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まぁ、壁にもたれるくらいなら……？",
 			typewriter = {
 				speed = 0.05,
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "ふとインペロが壁に手を触れると、そこから壁や床の模様が次々と変化して……",
@@ -432,10 +432,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "気をつけろ！",
 			typewriter = {
 				speed = 0.05,
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "キアサージがすぐさまインペロを壁から引き離したが、模様の変化は止まらなかった。",
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "まるでウイルスによって侵食されていくかのように……不自然な風景が広がっていく。",
@@ -468,10 +468,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "む。これって……",
 			typewriter = {
 				speed = 0.05,
@@ -559,27 +559,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_650",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_650",
 			say = "しばらくの後、キアサージを筆頭とする偵察隊の面々は依然として塔内の複雑な通路を進んでいた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -603,10 +603,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "TB、来る道中で見かけた他エリアへの通路や結節点は、すべて未起動状態のままだった",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "マップ上に、上層へ移動可能と推定される地点をマークしました",
 			typewriter = {
 				speed = 0.05,
@@ -669,12 +669,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "―――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -720,28 +720,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
+			bgm = "battle-DOS-onstage",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "突然、奥の壁が吹き飛び生じた大穴から、砂煙と共に、黒ずくめの少女が転がり出てきた。",
-			bgm = "battle-DOS-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "そしてもう一人、同じく黒ずくめの大鎌を構えた少女が、ふわりと先の少女の側に降り立つ。",
@@ -763,10 +763,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "誰だ！？",
 			typewriter = {
 				speed = 0.05,
@@ -774,8 +774,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "二人の少女も偵察隊の存在に気づき、こちらを見つつため息を吐き――",
@@ -801,10 +801,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "これまで運が良かったことなんて、一度たりともあったかしら？",
 			typewriter = {
 				speed = 0.05,
@@ -815,10 +815,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900513,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "ここに居ること自体、運の悪さが極まっていると思うけれど？",
 			typewriter = {
 				speed = 0.05,
@@ -829,10 +829,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900512,
 			actorName = "？？？",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "……確かにそうね",
 			typewriter = {
 				speed = 0.05,
@@ -840,12 +840,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_650",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "―――！！！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "互いの言葉が交錯する中、大きな穴が連続して壁に穿たれ、穴の中にいくつもの光点が浮かび上がる。",
@@ -902,8 +902,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "そしてそこから異形の者たちが一匹、また一匹とその姿を現した。",
@@ -913,8 +913,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "それはよく見知ったセイレーンの姿にも見えたが、いつも以上に異様にも見えた。",
@@ -927,10 +927,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "おお、おおおお…これじゃまるで珍セイレーン博覧会じゃないですか！なかなか興味深い！",
 			typewriter = {
 				speed = 0.05,
@@ -938,8 +938,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -951,10 +951,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "ここのセイレーン、そもそも「幻像の塔」の外に持ち出せるのか？",
 			typewriter = {
 				speed = 0.05,
@@ -991,10 +991,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "まあ戦ってもデータは取れますけどね！私はそれでもダイジョーブ！",
 			typewriter = {
 				speed = 0.05,
@@ -1057,10 +1057,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900512,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……うん",
 			typewriter = {
 				speed = 0.05,
@@ -1068,8 +1068,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "轟く砲火の中、大振りの武器が再び舞い始めた——",
@@ -1079,8 +1079,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -1097,17 +1097,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1118,10 +1118,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tower",
-			actorName = "ピュリっち",
+			nameColor = "#A9F548FF",
 			bgm = "story-6",
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "ピュリっち",
 			hidePaintObj = true,
 			say = "うっ……",
 			typewriter = {
@@ -1146,10 +1146,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900233,
 			actorName = "ピュリっち",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "どうしてまだここに……？",
 			typewriter = {
 				speed = 0.05,
@@ -1160,10 +1160,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900233,
 			actorName = "ピュリっち",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "めんどい……こうなったら、自爆するしかねぇな",
 			typewriter = {
 				speed = 0.05,
@@ -1174,10 +1174,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900233,
 			actorName = "ピュリっち",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "こんな訳わからない空間に閉じ込められた意味不明の断片なんて……",
 			typewriter = {
 				speed = 0.05,
@@ -1188,10 +1188,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_tower",
-			actorName = "ピュリっち",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "ピュリっち",
 			hidePaintObj = true,
 			say = "吹っ飛べ——！！",
 			typewriter = {

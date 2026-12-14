@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = "？？？",
-			bgName = "star_level_bg_608",
+			side = 2,
 			nameColor = "#A9F548FF",
-			say = "フンフフ～ン♪",
+			bgName = "star_level_bg_608",
 			bgm = "doa-az-story-1",
+			say = "フンフフ～ン♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_608",
 			say = "軽快な鼻歌が伸びやかなメロディに溶け込み、ボードゲーム室の半開きのドアから漏れて聞こえる。",
 			typewriter = {
@@ -38,28 +38,28 @@ return {
 			}
 		},
 		{
-			actor = 10600141,
 			side = 2,
 			bgName = "star_level_bg_608",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600141,
 			nameColor = "#A9F548FF",
 			say = "そっとドアを押し開けると、最初に目に入ったのは入口付近で陽気な音楽を流しているラジオだった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600141,
 			side = 2,
 			bgName = "star_level_bg_608",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600141,
 			nameColor = "#A9F548FF",
 			say = "パティは広げられた地図のど真ん中に仰向けに寝転がり、宙に浮かせたままのつま先を、リズムに合わせて揺らしている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -96,9 +96,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_608",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_608",
 			hideRecordIco = true,
 			actor = 10600141,
 			nameColor = "#A9F548FF",
@@ -108,17 +108,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -131,10 +131,10 @@ return {
 			bgName = "star_level_bg_608",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――パティ、その格好って……？",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			bgName = "star_level_bg_608",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……パティを撫でる？",
 			typewriter = {
 				speed = 0.05,

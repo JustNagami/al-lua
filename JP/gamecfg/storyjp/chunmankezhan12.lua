@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_128",
-			say = "普段は物資の保管に使われる倉庫だが、その真の使い道はそうじゃない。",
 			bgm = "story-china",
+			say = "普段は物資の保管に使われる倉庫だが、その真の使い道はそうじゃない。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,14 +27,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "実はこの場所こそが、今回のテストの心臓部であり、ボガトィーリのマシンルームでもある。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,14 +54,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "ボガトィーリは寛いだ様子で座り込んでいて、大量のケーブルがつながっているサーバーにもたれかかっている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -72,10 +72,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――サーバーメンテナンス中に寝ちゃったのかな……",
 			typewriter = {
 				speed = 0.05,
@@ -96,56 +96,56 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "質問の声は静寂に溶け込み、ファンの回る音だけが広い倉庫の中で聞こえている。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "ボガトィーリを連れ帰ろうと、彼女の体を抱きかかえようとした。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "が、体に触れた瞬間、彼女の全身から力が抜けて、勢いよくこちらに倒れてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "息を漏らしながらも、頭がこっちの首筋あたりに乗せ、全身の重さを遠慮なくこちらに預けてきた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,10 +216,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――大丈夫？",
 			typewriter = {
 				speed = 0.05,
@@ -311,42 +311,42 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "質問させる暇さえくれず、彼女はもっとくっついてきた。どうやらバランスのいい体勢を探しているようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "倉庫に再び静寂が訪れた。今はっきり感じ取れるのは、ボガトィーリの体の重量と温もりだけ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "どれほど経ったのだろうか？十数秒か、あるいは数分か……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,10 +357,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――……ボガトィーリ？",
 			typewriter = {
 				speed = 0.05,
@@ -368,14 +368,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "返事はない。ただ呼吸の音だけが耳元で聞こえる。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

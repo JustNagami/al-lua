@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
-			say = "快晴の中、カーオーディオで軽快な音楽を流しながら、海沿いの道を車で走っている。",
 			bgm = "story-richang-light",
+			say = "快晴の中、カーオーディオで軽快な音楽を流しながら、海沿いの道を車で走っている。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			say = "今日はエヴァーツェンと一緒に彼女がずっと気にかけていたマングローブ林を撮影し、生態系観察日誌を補完する予定だ。",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			say = "持っている本を閉じ、エヴァーツェンは興味深そうに遠くを眺めていた。",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_105",
-			hideOther = true,
 			dir = 1,
+			hideOther = true,
+			bgName = "star_level_bg_105",
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "ふぅ……空気が澄んでいて…身体が軽くなる気がします",
@@ -99,17 +99,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -148,8 +148,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "カメラを構えて、いつでも記録できるよう準備を整えた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -186,10 +186,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "――「マングローブ」って「紅樹」とも言うんだっけ？でも葉の色は普通に緑だけど…？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -226,10 +226,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "――なるほど、だから「紅樹」とも言うのか",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -252,40 +252,40 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_105",
-			actor = 1101012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "カメラの設定を整え、エヴァーツェンが指差したものを一枚一枚撮影していった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101012,
-			side = 2,
 			bgName = "star_level_bg_105",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "エヴァーツェンと一緒に、たくさんの生態記録を写真に収めることができた。",
 			hideRecordIco = true,
+			actor = 1101012,
+			nameColor = "#A9F548FF",
+			say = "エヴァーツェンと一緒に、たくさんの生態記録を写真に収めることができた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -323,8 +323,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "エヴァーツェンはそっとこっちの袖を引いて、立ち止まらせた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -335,10 +335,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "――どこにいるんだ……？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,8 +350,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "彼女が指差す方向に視線を落とすと、小さな赤いカニがこちらの気配を察したのか、慌てて逃げようとしていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -363,8 +363,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "片方のハサミは身体と同じくらい大きく、もう片方は信じられないほど小さい。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -376,8 +376,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "カニが逃げ惑っている隙を狙い、滑稽だが愛嬌を感じさせる一瞬を逃さなかった。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -414,8 +414,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "どこか間の抜けた動きをしている小さなカニと遊ぼうと手を伸ばしてみた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -452,8 +452,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "そんなことを言っている間に、小さなカニは泥地の中の穴を見つけて潜り込むと、二度と顔を出さなかった。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -514,11 +514,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
-			actor = 1101012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "カメラを向けられたことに気づき、エヴァーツェンは少し不思議そうに首をかしげた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -528,9 +528,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hideRecordIco = true,
 			withoutActorName = true,
 			soundeffect = "event:/ui/kuaimen",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "シャッター音が響き、少女の一瞬を写真に収めた。",
@@ -562,11 +562,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 1101012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――うん。すごく絵になりそうだったから、思わずシャッターを切っちゃった",
 			typewriter = {
 				speed = 0.05,
@@ -577,11 +577,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 1101012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――今のエヴァーツェンは、まるでこのマングローブ林の守護精霊みたいで……すごく綺麗だよ",
 			typewriter = {
 				speed = 0.05,
@@ -593,10 +593,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "――写真にしなきゃもったいない気がした",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -619,10 +619,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "――もちろん",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -634,8 +634,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "エヴァーツェンにカメラを渡すと、彼女はその写真をしばらく眺めていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

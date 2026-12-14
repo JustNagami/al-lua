@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,20 +32,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "戴冠式が終わると、フリードリヒ・デア・グローセは慣例に従い謁見と祝福を受けた。",
+			bgName = "star_level_bg_177",
 			bgm = "battle-hrr",
+			say = "戴冠式が終わると、フリードリヒ・デア・グローセは慣例に従い謁見と祝福を受けた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "しかし、その矢先に悪い知らせが水を差した。",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "神聖総連帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "戴冠式の後、黒き領域が全面攻撃を開始しました。現在、各所の辺境部隊から戦闘報告が寄せられています",
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ボウヤ……ボウヤ？",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "フリードリヒ・デア・グローセの声が思考を遮った。",
@@ -183,11 +183,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ここには私がいるわ",
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "では、ボウヤはどうしてここに召喚されたの？",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ボウヤはこれらのことに集中すべきよ",
@@ -273,9 +273,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "――現在最も疑わしいのは、突如出現した塔だ。まずはそっちから調べよう",
 			typewriter = {
 				speed = 0.05,
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "それと、プリンツ・オイゲンとマルコ・ポーロを借りてもいいかしら？",
@@ -380,11 +380,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "その通りよ",
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "マルコ・ポーロにはサルデーニャ同盟方面へ向かってもらうわ",
@@ -511,11 +511,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "他の配備軍はそのまま維持し、指揮権はあなたたち四人に移譲する。ひとまず5つの戦線はこんな感じで行くわ",
@@ -631,11 +631,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ボウヤはどうする？どこから調査を始めるの？",

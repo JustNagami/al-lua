@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 战车代行者护盾心态",
 	time = 0,
+	name = "2025拉斐尔活动 战车代行者护盾心态",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

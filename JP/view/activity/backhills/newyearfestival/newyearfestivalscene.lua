@@ -182,8 +182,8 @@ function var_0_0.UpdateView(arg_17_0)
 end
 
 var_0_0.edge2area = {
-	["7_8"] = "bottom2",
 	["3_8"] = "bottom",
+	["7_8"] = "bottom2",
 	["5_6"] = "front"
 }
 

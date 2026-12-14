@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_2",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -71,32 +71,32 @@ return {
 			}
 		},
 		{
-			live2d = true,
 			side = 2,
-			bgName = "star_level_bg_116",
 			factiontag = "ゼロ課 警部",
 			dir = 1,
+			bgName = "star_level_bg_116",
+			live2dIdleIndex = 2,
 			bgm = "story-nonightcity",
 			actor = 404071,
 			nameColor = "#A9F548FF",
-			live2dIdleIndex = 2,
+			live2d = true,
 			say = "た、助けてーー！誰かーー！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -124,10 +124,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――もしかして……ツェンカー警部？",
 			typewriter = {
@@ -141,10 +141,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ここはゼロ課の秘密拠点だよな？どうして囚われの身になってるんだ…？",
 			typewriter = {
@@ -188,10 +188,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――本当に長そうだな……",
 			typewriter = {
@@ -205,10 +205,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（ここは流れ通りにやるか、それとも……）",
 			typewriter = {
@@ -265,10 +265,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（展開が急だな）",
 			typewriter = {
@@ -283,10 +283,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――「あの人」って？",
 			typewriter = {
@@ -349,10 +349,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――分かった。あとは自分に任せてくれ",
 			typewriter = {
@@ -511,10 +511,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――様子を見ることに気を取られ、背後からの別の仲間に気づかなかった",
 			typewriter = {
@@ -529,10 +529,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――薬を飲まされ、次目覚めた時には体が小さくなっていた……",
 			typewriter = {
@@ -706,10 +706,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（……長すぎないか？）",
 			typewriter = {
@@ -724,10 +724,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（撮影用のフィルムもタダじゃないんだが……一応母港の予算を使ってるよな…）",
 			typewriter = {
@@ -742,10 +742,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――待て待て、ツェンカー警部、要点だけを頼む",
 			typewriter = {
@@ -760,10 +760,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――誰が襲ってきたんだ？襲撃者はどうやってゼロ課の拠点に入ったんだ？",
 			typewriter = {
@@ -842,10 +842,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――待った！もういい。これだけで十分だ",
 			typewriter = {
@@ -860,10 +860,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――ちなみにいつ襲われたんだ？吾妻がここから離れてどれぐらい経っている？",
 			typewriter = {
@@ -894,10 +894,10 @@ return {
 			factiontag = "特別顧問",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "――もうわかった！あとはこっちに任せてくれ！",
 			typewriter = {
@@ -921,11 +921,11 @@ return {
 			}
 		},
 		{
-			actor = 404071,
 			side = 2,
 			bgName = "star_level_bg_116",
 			factiontag = "ゼロ課 警部",
 			dir = 1,
+			actor = 404071,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "って、待って！出る前に私を解放してーー！",
@@ -937,28 +937,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_116",
-			factiontag = "監督",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "明石",
+			factiontag = "監督",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_116",
 			say = "カットぉー！にゃ！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

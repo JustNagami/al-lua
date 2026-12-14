@@ -3,17 +3,17 @@ local var_0_0 = class("Dorm3dRoomTemplateScene", import("view.dorm3d.Core.Dorm3d
 var_0_0.CAMERA = {
 	GIFT = 8,
 	PHOTO_FREE = 11,
-	TALK = 4,
+	FURNITURE_WATCH = 7,
 	PHOTO = 10,
+	AIM2 = 2,
+	TALK = 4,
 	POV = 12,
 	IK_WATCH = 13,
 	CUSTOM = 15,
-	ROLE = 3,
-	AIM = 1,
 	ROLE2 = 9,
-	FURNITURE_WATCH = 7,
+	ROLE = 3,
 	SKIN = 14,
-	AIM2 = 2
+	AIM = 1
 }
 var_0_0.CAMERA_MAX_OPERATION = {
 	RIGHT = "right",
@@ -352,8 +352,8 @@ function var_0_0.BindEvent(arg_15_0)
 
 	local var_15_2 = {
 		PlayEnterExtraItem = true,
-		HideCharacterBylayer = true,
 		EnableHeadIK = true,
+		HideCharacterBylayer = true,
 		RevertCharacterBylayer = true
 	}
 

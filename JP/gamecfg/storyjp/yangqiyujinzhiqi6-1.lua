@@ -7,25 +7,25 @@ return {
 	},
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "―――――！",
 			bgm = "battle-tulipa",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "―――――！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "チュリッパ王国の艦隊が迎撃している。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "怒りを込めた砲弾の一発一発が、忌まわしき敵を次々と焼き払っていく。",
@@ -104,28 +104,28 @@ return {
 		{
 			portrait = 1101010,
 			side = 2,
-			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_yujin_cg1",
 			actorName = "エヴァーツェン",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……セイレーンの艦隊が、燃えています",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -136,10 +136,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "エヴァーツェン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "エヴァーツェン",
+			hidePaintObj = true,
 			say = "王国海軍壊滅から今日まで流れたすべての血が……今、この炎を見ているのですね",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "エヴァーツェン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "エヴァーツェン",
+			hidePaintObj = true,
 			say = "私たちは、ついにやり遂げました……チュリッパ王国はついにやり遂げました……",
 			typewriter = {
 				speed = 0.05,
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -190,10 +190,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "エヴァーツェン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "エヴァーツェン",
+			hidePaintObj = true,
 			say = "そうですね、ゼーヴェンさん……これはまだ始まりに過ぎません",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "エヴァーツェン",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "エヴァーツェン",
+			hidePaintObj = true,
 			say = "私たちの新しい未来は……ここから始まるのです",
 			typewriter = {
 				speed = 0.05,
@@ -215,12 +215,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yujin_cg1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "―――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "デ・ゼーヴェン・プロヴィンシェン",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,

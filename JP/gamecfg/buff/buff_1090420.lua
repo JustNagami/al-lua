@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1090421,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		},
 		{
@@ -34,12 +34,12 @@ return {
 	desc_get = "",
 	name = "火力全开·威严",
 	init_effect = "",
+	id = 1090420,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090420,
+	color = "red",
 	icon = 2010,
 	last_effect = ""
 }

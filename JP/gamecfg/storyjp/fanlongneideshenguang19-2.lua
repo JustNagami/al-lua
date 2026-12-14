@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			bgName = "bg_shenguang_cg_7",
+			mode = 1,
 			bgm = "story-shenguang-holy",
 			sequence = {
 				{
@@ -14,17 +14,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,12 +32,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_shenguang_cg_7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "―――――！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_7",
 			hidePaintObj = true,
 			say = "「神光の織網」の力による強化を受け、ラファエロは「アンドレア」の目の前まで一気に駆け抜けた。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_7",
 			hidePaintObj = true,
 			say = "当の「アンドレア」も、変換が成った「永夜の領域」の力を行使し始め、一瞬にして光と闇が世界を二分させた。",
@@ -105,11 +105,11 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
-			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
+			bgName = "bg_shenguang_cg_8",
+			hidePainting = true,
 			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -119,17 +119,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -137,9 +137,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -152,9 +152,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -183,9 +183,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -198,9 +198,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -245,9 +245,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -292,9 +292,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -323,9 +323,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -338,9 +338,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -353,9 +353,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -368,9 +368,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -383,9 +383,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -398,9 +398,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -413,9 +413,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -428,9 +428,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -443,9 +443,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_8",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_8",
 			factiontag = "両シチリア王国",
 			dir = 1,
 			actor = 9705080,
@@ -458,11 +458,11 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
-			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
+			bgName = "bg_shenguang_cg_9",
+			hidePainting = true,
 			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -472,17 +472,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -490,9 +490,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -505,9 +505,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -536,9 +536,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -551,9 +551,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -566,9 +566,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -581,9 +581,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -596,9 +596,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -611,9 +611,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -706,9 +706,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -737,9 +737,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -752,9 +752,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -783,9 +783,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -798,9 +798,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -813,9 +813,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -828,9 +828,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_9",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_9",
 			factiontag = "フィレンツェ共和国",
 			dir = 1,
 			actor = 605080,
@@ -843,24 +843,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "少し前。「最終審判の儀式」を行う場所にて――",
-			bgm = "theme-marcopolo",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "「儀式のトラブル」を理由にカルドゥッチたちを集めると、マルコ・ポーロは先ほどラファエロに話した内容を改めて皆に説明した。",
@@ -889,8 +889,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "案の定、ラファエロの読みどおり、艦船たちはすんなりとマルコ・ポーロへの協力を申し出た。",
@@ -900,8 +900,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "そして、マルコ・ポーロは自らの作戦を語り始めた――",
@@ -926,11 +926,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "⋯戦力はすでにローマに集結させていて、そして「アンドレア」も同じく戦力を集中させている",
@@ -955,11 +955,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そんな思い通りにはさせない！",
@@ -984,11 +984,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "そして神の目の届くところで、神がまったく想定していない形で戦力を一点に集中させる",
@@ -1073,11 +1073,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "私は依然として法聖のまま、そして教国の軍隊は聖座⋯つまり法聖の思うがまま",
@@ -1102,11 +1102,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "サディア教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "ああ、軍の指示なら心配いらないわ。「儀式の場で下された神託でした」ということにしてしまえば、みんな納得せざるを得ないもの",
@@ -1175,11 +1175,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
-			say = "驚きのあまり唖然とした「アンドレア」に、ラファエロはマルコ・ポーロの計画を最後まで説明した。",
 			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
+			say = "驚きのあまり唖然とした「アンドレア」に、ラファエロはマルコ・ポーロの計画を最後まで説明した。",
 			effects = {
 				{
 					active = false,
@@ -1191,17 +1191,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

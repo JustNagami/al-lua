@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 403041,
-			side = 2,
 			bgName = "star_level_bg_521",
-			nameColor = "#FF9B93",
+			side = 2,
 			dir = 1,
-			say = "やはりあなたは「予言の子」ね……勝つべくして勝ったわ",
 			bgm = "theme-highseasfleet-reborn",
+			actor = 403041,
+			nameColor = "#FF9B93",
+			say = "やはりあなたは「予言の子」ね……勝つべくして勝ったわ",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

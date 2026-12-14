@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_gaoliangyishang",
-				number = 0.15
+				number = 0.15,
+				attr = "DMG_TAG_EHC_gaoliangyishang"
 			}
 		}
 	},
@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 190138,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 190138,
+	color = "red",
 	icon = 190130,
 	last_effect = ""
 }

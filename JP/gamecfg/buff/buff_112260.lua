@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112260,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112260,
+	color = "red",
 	icon = 112260,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				skill_id = 112260,
+				time = 0.1,
 				fleetAttr = "YumiaMANA>=100",
-				time = 0.1
+				skill_id = 112260
 			}
 		}
 	}

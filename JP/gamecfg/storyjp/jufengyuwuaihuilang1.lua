@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -34,10 +34,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "果てなく、広く……",
 			typewriter = {
@@ -46,9 +46,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -64,13 +64,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "それもまた果てなく、広く……",
 			typewriter = {
 				speed = 0.05,
@@ -78,13 +78,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "ポリスの総力を挙げ、幾年もの時を待ち……",
 			typewriter = {
 				speed = 0.05,
@@ -95,10 +95,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "水鏡に星を観て、ついに……",
 			typewriter = {
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "白砂の上で蒼髪の少女が、手の届きそうな星空を見上げていた。",
@@ -118,13 +118,13 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -144,22 +144,22 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "観て……導いて……星の航路を垣間見るために……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -167,8 +167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "星空の奥で何かが星々とともに瞬きはじめた。",
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
 			mode = 1,
+			bgName = "star_level_bg_594",
 			sequence = {
 				{
 					"",
@@ -197,10 +197,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……？！",
 			typewriter = {
@@ -223,10 +223,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "手掛かりが現れました……観測時間が安全域から30%超過……記録を始め……",
 			typewriter = {
@@ -235,13 +235,13 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
 			mode = 1,
+			bgName = "star_level_bg_594",
 			sequence = {
 				{
 					"",
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "……声…？",
 			typewriter = {
 				speed = 0.05,
@@ -297,13 +297,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "三重の遮音法陣に問題はありません……中枢の遮断装置も正常に稼働しています……",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "この声、わたくしの「観測」を通って届いてる……？！",
 			typewriter = {
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "星々から「黒」が降り注ぎ、海を汚し、白砂の上へと際限なく広がっていく。",
@@ -345,10 +345,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "計画外の「侵食」を確認すれば、「導引」は中止すべきですが……",
 			typewriter = {
@@ -360,10 +360,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "でも……次の機会を待つ時間的余裕は、もう……",
 			typewriter = {
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "何か決心をしたメルクーリィは、目前まで迫った「黒」を静かに見据えた。",
@@ -386,10 +386,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_594",
-			actorName = "？？？",
+			nameColor = "#FEF15E",
 			dir = 1,
 			actor = 9600170,
-			nameColor = "#FEF15E",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "わたくしは星渡りの導き手・メルクーリィ。それで――何かご用でしょうか？",
 			typewriter = {

@@ -7,20 +7,20 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 30521
+				skill_id = 30521,
+				target = "TargetSelf"
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕1",
 	time = 0,
-	color = "red",
+	name = "专属弹幕1",
+	init_effect = "",
+	id = 30523,
 	picture = "",
 	desc = "氧气不足上浮时，触发专属弹幕",
 	stack = 1,
-	id = 30523,
+	color = "red",
 	icon = 30520,
 	last_effect = ""
 }

@@ -7,8 +7,8 @@ end
 
 function var_0_0.ResUISettings(arg_2_0)
 	return {
-		order = 5,
 		anim = true,
+		order = 5,
 		showType = PlayerResUI.TYPE_ALL
 	}
 end
@@ -91,8 +91,8 @@ function var_0_0.Register(arg_4_0)
 	end)
 	arg_4_0._formationLogic:AddCheckRemove(function(arg_13_0, arg_13_1, arg_13_2, arg_13_3, arg_13_4)
 		pg.MsgboxMgr.GetInstance():ShowMsgBox({
-			zIndex = -100,
 			hideNo = false,
+			zIndex = -100,
 			content = i18n("battle_preCombatLayer_quest_leaveFleet", arg_13_2:getConfigTable().name),
 			onYes = arg_13_1,
 			onNo = arg_13_0
@@ -128,8 +128,8 @@ function var_0_0.didEnter(arg_18_0)
 		if arg_18_0._currentForm == var_0_0.FORM_EDIT then
 			table.insert(var_19_0, function(arg_20_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					zIndex = -100,
 					hideNo = false,
+					zIndex = -100,
 					content = i18n("battle_preCombatLayer_save_confirm"),
 					onYes = function()
 						arg_18_0:emit(ExercisePreCombatMediator.ON_COMMIT_EDIT, function()
@@ -157,8 +157,8 @@ function var_0_0.didEnter(arg_18_0)
 		if arg_18_0._currentForm == var_0_0.FORM_EDIT then
 			table.insert(var_25_0, function(arg_26_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					zIndex = -100,
 					hideNo = false,
+					zIndex = -100,
 					content = i18n("battle_preCombatLayer_save_march"),
 					onYes = function()
 						arg_18_0:emit(ExercisePreCombatMediator.ON_COMMIT_EDIT, function()

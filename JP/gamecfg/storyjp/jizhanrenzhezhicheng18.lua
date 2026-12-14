@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_167",
-			say = "天守閣の修理が完了し、執務区域も再び稼働し始めた。",
 			bgm = "sk-az-pv2",
+			say = "天守閣の修理が完了し、執務区域も再び稼働し始めた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,42 +35,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "山積みの手紙と戦おうとしていたところ、ふと黒い人影が目に入った。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "その人影を追うと――風に靡く銀色の髪と、引き締まった黒装束が見えた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "月明かりの中で、城の地図を一心に描いているようだ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -117,28 +117,28 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "素早く地図を収め、彼女は軽やかな身のこなしで月明かりの中へ飛び込み――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "そして次の瞬間、冷たい夜風と共にこちらに迫り、刃のように鋭い目でこっちを見つめた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -162,10 +162,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――他の子を残業に付き合わせるわけにはいかないからな",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "――計画は悪くない。だが、計画とはいつも状況の変化に追いつかないものだ",
 			typewriter = {
 				speed = 0.05,
@@ -257,42 +257,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "声に驚きの色を少し帯びながらも、手練れた忍者は再び宙へ舞い上がった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "後ろの縁側を見渡した後、彼女は下にある静かな庭へ視線を投げ――",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "――そして再びこちらに目を向けた。まるでこちらの言葉の真偽を確かめているかのように。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -326,42 +326,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "軽やかな身のこなしで一瞬で朱塗りの欄干を飛び越え、屋根へと疾駆していった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "こちらは追いかける素振りを見せつつ、自分の立ち位置を調整した。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "案の定、この追走劇は長く続かず、呼吸数回のうちにソユーズは足を止め、表情を一変させた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,28 +422,28 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "そう言って、太ももに巻かれた苦無をなぞったソユーズ。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "その瞬間、彼女は用心深い獲物ではなく、標的を定めた狩人となった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -504,27 +504,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
-			say = "月明かりが彼女のラインを際立たせ、銀白の長髪が颯爽と風になびいていた。",
 			bgm = "sk-az-pv2",
+			say = "月明かりが彼女のラインを際立たせ、銀白の長髪が颯爽と風になびいていた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "自分は暗い部屋に追い込まれ、もう間もなく追走劇が幕を閉じるところだった。",
 			typewriter = {
@@ -542,8 +542,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "しかし間一髪のところで、壁にあった目立たない突起を押した――",
 			typewriter = {
@@ -552,29 +552,29 @@ return {
 			}
 		},
 		{
-			actor = 705022,
-			side = 2,
 			bgName = "star_level_bg_517",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "軽いからくりの音が鳴ると、糸が射出され、瞬く間にソユーズを捕らえる網が広がった。",
 			hideRecordIco = true,
+			actor = 705022,
+			nameColor = "#A9F548FF",
+			say = "軽いからくりの音が鳴ると、糸が射出され、瞬く間にソユーズを捕らえる網が広がった。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -587,8 +587,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "彼女の目に驚きの色が走り、彼女は反射的に動いていた。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -600,8 +600,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "だが、危険を回避しようとしたその行動が、かえって彼女を追い詰めてしまった。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -661,11 +661,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "両膝を軽く曲げた状態で、首を垂れるような姿勢のソユーズ。その忍装束には破れ目がいくつもできていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -675,11 +675,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "乱れた銀髪が床に垂れ、小刻みな息遣いとともに軽く震えていた。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -689,11 +689,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "しかし、逃れられない窮地に追い込まれても、彼女の表情に動揺の色は一切なかった。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

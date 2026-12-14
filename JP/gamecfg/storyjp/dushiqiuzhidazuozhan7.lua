@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -45,22 +45,22 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "……い、今のはいったい何？！",
 			bgm = "story-mirrorheart-mystic",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……い、今のはいったい何？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "誰もいない大通りを、ジャベリンは必死に走っていた。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "その背後を「妖異」が不気味な黒い残像を引きずりながら執拗に追ってくる。",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "ジャベリンは逃げているが、追いつかれそうだ。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "急いで角を曲がり、周りを見渡したその時、道端に古い電話ボックスがあるのが目に入った！",
@@ -138,29 +138,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "はぁ……はぁ……どうやら気づかれてないみたい……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "電話ボックスに飛び込む前、ジャベリンは空き缶を蹴って音を立て、「妖異」を別の道へ誘導した。",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "「プー……プー……ザザ……回線に異常が発生しています……しばらくしてからおかけ直しください……」",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "電話ボックスの外では「妖異」が薄暗い街灯の下で、獲物が動揺するのを楽しんでいるかのようにゆっくりと徘徊していた。",
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "開錠、恋愛相談、霊感体験……壁一面に貼られたさまざまなチラシの中で、簡素な白黒広告がジャベリンの目を引いた。",
@@ -294,9 +294,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_495",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_495",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "ジャベリンが一つ一つボタンを押していくと、電話がつながった――",
@@ -365,27 +365,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_496",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_496",
 			say = "電話に出てスピーカーをオンにし、同時に慣れた動きで必要な装備を身につけ始める。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -409,10 +409,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "助けてください！影の化け物に遭遇してずっと追いかけられてるんです！電話ボックスに隠れてるんですけど、まだ周りにいて…！",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}……",
 			typewriter = {
 				speed = 0.05,
@@ -460,30 +460,30 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "（……本当に、来てくれるのかな？）",
 			bgm = "battle-nightmare-theme",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（……本当に、来てくれるのかな？）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "受話器を握りしめながら、ジャベリンは高鳴っている心の中でその名前を何度も唱え続けた。",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "その時、急に「妖異」が飛びかかってきた。電話ボックスが激しく震え、明かりが点滅し、ガラスにはいくつもの黒い痕が走った。",
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "その言葉とともに、闇の中で一筋の光が弾けた。",
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "その光は純粋で鋭く、「妖異」の歪んだ身体を正確に切り裂いた。",
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			actor = 900556,
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "「妖異」",
 			dir = 1,
+			actor = 900556,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "&……%￥#……￥%――！！",
@@ -575,8 +575,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "それから数分の間、電話ボックスのガラス越しに、ジャベリンは理解をはるかに超えた戦いを目撃した。",
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "最後の一撃が決まると、「妖異」は泡のように弾けた後、一筋の煙へ変わり、特殊な装置の中へ収容された。",
@@ -711,8 +711,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "恥ずかしそうに何度も手を振ったジャベリンだったが、電話ボックスから一歩出た瞬間、ふと勢いよく振り返った。",
@@ -761,8 +761,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "ジャベリンはしどろもどろに言いながら、どんどん顔を赤くしていった。",
@@ -863,8 +863,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "ジャベリンは一瞬あっけにとられ、そして明かりを灯されたかのように破顔した。",

@@ -1,7 +1,7 @@
 return {
-	time = 40,
-	name = "2026本宁顿活动 EX普通 吹风阶段 初始随机为左",
 	init_effect = "",
+	name = "2026本宁顿活动 EX普通 吹风阶段 初始随机为左",
+	time = 40,
 	stack = 1,
 	id = 201868,
 	picture = "",
@@ -23,8 +23,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 10,
-				skill_id = 201869
+				skill_id = 201869,
+				time = 10
 			}
 		},
 		{
@@ -34,8 +34,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 20,
-				skill_id = 201868
+				skill_id = 201868,
+				time = 20
 			}
 		}
 	}

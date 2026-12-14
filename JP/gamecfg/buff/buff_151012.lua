@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "igniteShorten",
-				number = 3
+				number = 3,
+				attr = "igniteShorten"
 			}
 		}
 	},
@@ -28,14 +28,14 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 151012,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151012,
+	color = "blue",
 	icon = 151010,
 	last_effect = ""
 }

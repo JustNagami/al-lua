@@ -25,9 +25,9 @@ pg.base.activity_event_turning = {}
 
 ;(function()
 	pg.base.activity_event_turning[1] = {
+		type = 1,
 		id = 1,
 		total_num = 7,
-		type = 1,
 		groupid_list = {
 			1050001,
 			1050004,
@@ -93,9 +93,9 @@ pg.base.activity_event_turning = {}
 		}
 	}
 	pg.base.activity_event_turning[2] = {
+		type = 2,
 		id = 2,
 		total_num = 7,
-		type = 2,
 		groupid_list = {
 			1100001,
 			1100002,
@@ -161,9 +161,9 @@ pg.base.activity_event_turning = {}
 		}
 	}
 	pg.base.activity_event_turning[3] = {
+		type = 1,
 		id = 3,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -216,9 +216,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[4] = {
+		type = 1,
 		id = 4,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -271,9 +271,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[5] = {
+		type = 1,
 		id = 5,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -326,9 +326,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[6] = {
+		type = 1,
 		id = 6,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -381,9 +381,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[7] = {
+		type = 1,
 		id = 7,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -436,9 +436,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[8] = {
+		type = 1,
 		id = 8,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -491,9 +491,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[9] = {
+		type = 1,
 		id = 9,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -546,9 +546,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[10] = {
+		type = 1,
 		id = 10,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -601,9 +601,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[11] = {
+		type = 1,
 		id = 11,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -656,9 +656,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[12] = {
+		type = 1,
 		id = 12,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -711,9 +711,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[13] = {
+		type = 1,
 		id = 13,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -766,9 +766,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[14] = {
+		type = 1,
 		id = 14,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -821,9 +821,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[15] = {
+		type = 1,
 		id = 15,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{
@@ -876,9 +876,9 @@ pg.base.activity_event_turning = {}
 		story_task = {}
 	}
 	pg.base.activity_event_turning[16] = {
+		type = 1,
 		id = 16,
 		total_num = 0,
-		type = 1,
 		groupid_list = {},
 		task_table = {
 			{

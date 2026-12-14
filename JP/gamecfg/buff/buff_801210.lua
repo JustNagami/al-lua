@@ -47,9 +47,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 801213,
 				target = "TargetSelf",
-				time = 30,
-				skill_id = 801213
+				time = 30
 			}
 		},
 		{
@@ -59,8 +59,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.4,
-				target = "TargetSelf",
 				skill_id = 801212,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -75,14 +75,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801210,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801210,
+	color = "red",
 	icon = 801210,
 	last_effect = ""
 }

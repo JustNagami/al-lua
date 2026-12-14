@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			asideType = 3,
 			mode = 1,
+			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -26,19 +26,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
-			say = "圧迫感のある5つの塔の内、3つが早くも片付いた。",
 			bgm = "battle-hrr",
+			say = "圧迫感のある5つの塔の内、3つが早くも片付いた。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			say = "まるで敷かれたレールの上を走るかのごとく、予定調和された勝利にどんどん近づいていく。",
 			typewriter = {
@@ -191,30 +191,30 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "「法聖」",
 			dir = 1,
-			paintingNoise = true,
+			bgName = "bg_aircraft_future",
 			bgm = "theme-marcopolo",
 			actor = 699010,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
 			say = "ふふふ、指揮官、元気にやってるかしら？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

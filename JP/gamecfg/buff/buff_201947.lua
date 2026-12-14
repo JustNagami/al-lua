@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2026风帆四期 EX普通 虚影状态",
 	init_effect = "",
+	name = "2026风帆四期 EX普通 虚影状态",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201947,
-	picture = "",
 	last_effect = "Bossbomb_red",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCleanse",

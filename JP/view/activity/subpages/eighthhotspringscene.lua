@@ -16,8 +16,8 @@ function var_0_0.didEnter(arg_3_0)
 			helps = pg.gametip.eighth_tip_spring.tip,
 			contextSprites = {
 				{
-					name = "eighthwenquanshoupai",
-					path = "props/eighthwenquanshoupai"
+					path = "props/eighthwenquanshoupai",
+					name = "eighthwenquanshoupai"
 				}
 			}
 		})

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "特殊点燃",
 	time = 9.1,
+	name = "特殊点燃",
+	init_effect = "",
 	picture = "",
 	desc = "持续伤害-视为点燃",
 	stack = 1,
@@ -15,13 +15,13 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				exposeGroup = 1,
 				time = 3,
 				cloakExpose = 36,
-				number = 349,
+				exposeGroup = 1,
 				dotType = 1,
-				k = 0
+				number = 349
 			}
 		},
 		{
@@ -32,8 +32,8 @@ return {
 			},
 			arg_list = {
 				group = 19925,
-				attr = "damageReduceFromAmmoType_3",
-				number = -0.05
+				number = -0.05,
+				attr = "damageReduceFromAmmoType_3"
 			}
 		},
 		{

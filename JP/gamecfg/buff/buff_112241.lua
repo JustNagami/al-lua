@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 100
+				number = 100,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 100
+				number = 100,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -34,8 +34,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 112222,
-				target = "TargetSelf",
-				time = 5
+				time = 5,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -45,8 +45,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 112247,
-				target = "TargetSelf",
-				time = 20
+				time = 20,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -58,8 +58,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 100
+					number = 100,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 100
+					number = 100,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -79,8 +79,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -90,54 +90,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddBuff",
-				trigger = {
-					"onUpdate"
-				},
-				arg_list = {
-					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
-				}
-			},
-			{
-				type = "BattleBuffAddBuff",
-				trigger = {
-					"onUpdate"
-				},
-				arg_list = {
-					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -150,8 +104,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 300
+					number = 200,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -160,8 +114,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 300
+					number = 200,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -171,8 +125,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -182,8 +136,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -196,8 +150,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 400
+					number = 300,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -206,8 +160,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 400
+					number = 300,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -217,8 +171,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -228,8 +182,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -242,8 +196,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -252,8 +206,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 500
+					number = 400,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -263,8 +217,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -274,8 +228,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -288,8 +242,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 600
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -298,8 +252,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 600
+					number = 500,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -309,8 +263,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -320,8 +274,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -334,8 +288,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 700
+					number = 600,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -344,8 +298,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 700
+					number = 600,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -355,8 +309,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -366,8 +320,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -380,8 +334,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 800
+					number = 700,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -390,8 +344,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 800
+					number = 700,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -401,8 +355,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -412,8 +366,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -426,8 +380,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 900
+					number = 800,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -436,8 +390,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 900
+					number = 800,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -447,8 +401,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -458,8 +412,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -472,8 +426,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 900,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -482,8 +436,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1000
+					number = 900,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -493,8 +447,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 112222,
-					target = "TargetSelf",
-					time = 5
+					time = 5,
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -504,20 +458,66 @@ return {
 				},
 				arg_list = {
 					buff_id = 112247,
-					target = "TargetSelf",
-					time = 20
+					time = 20,
+					target = "TargetSelf"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddBuff",
+				trigger = {
+					"onUpdate"
+				},
+				arg_list = {
+					buff_id = 112222,
+					time = 5,
+					target = "TargetSelf"
+				}
+			},
+			{
+				type = "BattleBuffAddBuff",
+				trigger = {
+					"onUpdate"
+				},
+				arg_list = {
+					buff_id = 112247,
+					time = 20,
+					target = "TargetSelf"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 112241,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112241,
+	color = "red",
 	icon = 112220,
 	last_effect = ""
 }

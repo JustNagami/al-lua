@@ -193,9 +193,9 @@ end
 
 function var_0_0.Convert2StoryBg(arg_8_0, arg_8_1)
 	return ({
-		educate_tb_1 = "bg_project_tb_room1",
+		educate_tb_3 = "bg_project_tb_room3",
 		educate_tb_2 = "bg_project_tb_room2",
-		educate_tb_3 = "bg_project_tb_room3"
+		educate_tb_1 = "bg_project_tb_room1"
 	})[arg_8_1] or arg_8_1
 end
 

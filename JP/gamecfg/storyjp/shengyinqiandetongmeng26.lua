@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-vichy-church",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,9 +32,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_firedust_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "黒き太陽が空に君臨し、世界は冷たい光を浴びている――",
 			typewriter = {
@@ -42,9 +42,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,9 +52,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					interlayer = 1001,
 					name = "yuanzhou_juqing01",
-					interlayer = 1001
+					active = true
 				}
 			},
 			location = {
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
 			say = "デビルは兜型の機械の上に座り、唖然とした表情で少し離れた場所にいるクレマンソーを見つめている。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
 			say = "あのデビルがこれほど感情を露わにしているのを見るのは初めてだ。",
@@ -111,12 +111,12 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900335,
 			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "技術進歩のスピードが随分速いね、感心するわ……",
 			typewriter = {
 				speed = 0.05,
@@ -208,12 +208,12 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900335,
 			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "今の話はここまで。用がないなら仕事に戻るわ",
 			typewriter = {
 				speed = 0.05,

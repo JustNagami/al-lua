@@ -17,9 +17,9 @@ return {
 			},
 			arg_list = {
 				buff_id = 151804,
-				hpLowerBound = 0.25,
+				hpSigned = 1,
 				target = "TargetSelf",
-				hpSigned = 1
+				hpLowerBound = 0.25
 			}
 		}
 	},
@@ -36,12 +36,12 @@ return {
 	desc_get = "血量检测",
 	name = "",
 	init_effect = "",
+	id = 151803,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151803,
+	color = "red",
 	icon = 151800,
 	last_effect = ""
 }

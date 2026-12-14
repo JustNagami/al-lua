@@ -727,9 +727,9 @@ local var_0_36 = {
 		good = var_0_19
 	},
 	{
-		speed = 0,
 		name = "watch",
 		time = 20,
+		speed = 0,
 		catch_speed = 180,
 		type = var_0_30,
 		act = var_0_14,
@@ -785,9 +785,9 @@ local var_0_36 = {
 		good = var_0_19
 	},
 	{
-		speed = 30,
 		name = "Anglerfish",
 		direct = -1,
+		speed = 30,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -806,9 +806,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 20,
 		name = "Fish_A",
 		direct = -1,
+		speed = 20,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -827,9 +827,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 20,
 		name = "Fish_B",
 		direct = -1,
+		speed = 20,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -848,9 +848,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 20,
 		name = "Fish_C",
 		direct = -1,
+		speed = 20,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -869,9 +869,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 10,
 		name = "Fish_D",
 		direct = -1,
+		speed = 10,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -890,9 +890,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 30,
 		name = "Fish_E",
 		direct = -1,
+		speed = 30,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -911,9 +911,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 20,
 		name = "Fish_manjuu",
 		direct = -1,
+		speed = 20,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -932,9 +932,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 30,
 		name = "Seal",
 		direct = -1,
+		speed = 30,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -953,9 +953,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 30,
 		name = "Submarine",
 		direct = -1,
+		speed = 30,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -974,9 +974,9 @@ local var_0_36 = {
 		}
 	},
 	{
-		speed = 30,
 		name = "Sunfish",
 		direct = -1,
+		speed = 30,
 		type = var_0_31,
 		act = var_0_15,
 		scene = var_0_23,
@@ -1048,8 +1048,8 @@ local var_0_50 = "char apply act"
 local var_0_51 = {
 	{
 		speed = 3,
-		id = 1,
 		tf = "Shiratsuyu",
+		id = 1,
 		bindIds = {
 			2
 		},
@@ -1064,8 +1064,8 @@ local var_0_51 = {
 			},
 			{
 				sync = true,
-				offsetX = -50,
 				direct = -1,
+				offsetX = -50,
 				type = var_0_49,
 				moveToX = {
 					300,
@@ -1099,8 +1099,8 @@ local var_0_51 = {
 	},
 	{
 		id = 2,
-		speed = 3,
 		tf = "Shigure",
+		speed = 3,
 		actions = {
 			{
 				posX = 1200,
@@ -1112,8 +1112,8 @@ local var_0_51 = {
 			},
 			{
 				sync = true,
-				offsetX = 50,
 				direct = -1,
+				offsetX = 50,
 				type = var_0_49
 			},
 			{
@@ -1143,8 +1143,8 @@ local var_0_51 = {
 	},
 	{
 		id = 3,
-		speed = 2,
 		tf = "eldridge",
+		speed = 2,
 		actions = {
 			{
 				posX = -1200,
@@ -1190,8 +1190,8 @@ local var_0_51 = {
 	},
 	{
 		id = 4,
-		speed = 4,
 		tf = "bombBoat",
+		speed = 4,
 		actions = {
 			{
 				posX = 1200,
@@ -1213,8 +1213,8 @@ local var_0_51 = {
 	},
 	{
 		id = 5,
-		speed = 3,
 		tf = "Fleet",
+		speed = 3,
 		actions = {
 			{
 				posX = -1200,
@@ -1249,8 +1249,8 @@ local var_0_51 = {
 	},
 	{
 		id = 6,
-		speed = 4,
 		tf = "Glowworm",
+		speed = 4,
 		actions = {
 			{
 				posX = 1200,

@@ -259,8 +259,8 @@ end
 local function var_0_15(arg_22_0)
 	local var_22_0 = var_0_4.gsub(arg_22_0.authority, "^.-@", "")
 	local var_22_1 = {
-		connection = "close, TE",
 		te = "trailers",
+		connection = "close, TE",
 		["user-agent"] = var_0_8.USERAGENT,
 		host = var_22_0
 	}
@@ -287,9 +287,9 @@ local function var_0_15(arg_22_0)
 end
 
 local var_0_16 = {
-	host = "",
 	scheme = "http",
 	path = "/",
+	host = "",
 	port = var_0_10
 }
 

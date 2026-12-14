@@ -29,12 +29,12 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "指揮官、今……何か見えたか？",
 			typewriter = {
 				speed = 0.05,
@@ -54,11 +54,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 205162,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "全く、口が上手いやつだな",
 			typewriter = {
@@ -69,11 +69,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 205162,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "そこまで言うなら、我が近づいても…逃げるなよ？",
 			typewriter = {
@@ -82,13 +82,13 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "そうか？",
 			typewriter = {
 				speed = 0.05,
@@ -96,13 +96,13 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "ふ……ならばいい",
 			typewriter = {
 				speed = 0.05,

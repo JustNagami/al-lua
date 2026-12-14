@@ -7,20 +7,20 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.2
+				number = -0.2,
+				attr = "injureRatio"
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕1",
 	time = 5,
-	color = "red",
+	name = "专属弹幕1",
+	init_effect = "",
+	id = 30525,
 	picture = "",
 	desc = "氧气不足上浮时，减伤效果",
 	stack = 1,
-	id = 30525,
+	color = "red",
 	icon = 30520,
 	last_effect = ""
 }

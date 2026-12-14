@@ -4,25 +4,25 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "――最後の一匹……",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "――うん、ちゃんとついてきてるな",
 			animation = "nod",
 			characterId = 0,
-			say = "――うん、ちゃんとついてきてるな",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "――よし、アメリゴのところへ戻ろう",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

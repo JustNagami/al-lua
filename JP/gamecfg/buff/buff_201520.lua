@@ -1,10 +1,10 @@
 return {
-	time = 0,
 	name = "2025白凤UR活动 EX普通 烟雾玉烟雾效果",
 	init_effect = "",
+	time = 0,
+	picture = "",
 	stack = 1,
 	id = 201520,
-	picture = "",
 	last_effect = "",
 	blink = {
 		1,
@@ -21,8 +21,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.5
+				number = 0.5,
+				attr = "injureRatio"
 			}
 		}
 	}

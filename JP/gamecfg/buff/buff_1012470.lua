@@ -78,12 +78,12 @@ return {
 	desc_get = "",
 	name = "棘鳍",
 	init_effect = "",
+	id = 1012470,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1012470,
+	color = "red",
 	icon = 12470,
 	last_effect = ""
 }

@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2103",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2103",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 79902,
-			say = "…いい匂い……指揮官、プレゼントにイヌハッカでも混ぜたの？",
 			voice = "event:/dorm/drom3d_nakhimov_freegift_voice3/drom3d_nakhimov_freegift_voice3",
+			actorName = 79902,
+			nameColor = "#FFFFFF",
+			say = "…いい匂い……指揮官、プレゼントにイヌハッカでも混ぜたの？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
