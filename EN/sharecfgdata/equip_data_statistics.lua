@@ -131439,6 +131439,57 @@ _G.pg.base.equip_data_statistics[80722] = {
 	},
 	hidden_skill_id = {},
 }
+_G.pg.base.equip_data_statistics[80731] = {
+	ammo = 10,
+	descrip = "Barrage",
+	icon = "1",
+	id = 80731,
+	name = "All Out Assault I",
+	nationality = 0,
+	rarity = 1,
+	speciality = "<[NA]>",
+	tech = 1,
+	torpedo_ammo = 0,
+	type = 1,
+	value_1 = "0",
+	value_2 = 0,
+	value_3 = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {},
+	weapon_id = {
+		61881,
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		1,
+		19,
+		20,
+		21,
+	},
+	part_sub = {
+		2,
+		3,
+		4,
+		5,
+		8,
+		13,
+		18,
+	},
+	equip_parameters = {},
+	label = {},
+}
+_G.pg.base.equip_data_statistics[80732] = {
+	base = 80731,
+	id = 80732,
+	name = "All Out Assault II",
+	weapon_id = {
+		61882,
+	},
+	hidden_skill_id = {},
+}
 _G.pg.base.equip_data_statistics[80751] = {
 	ammo = 10,
 	descrip = "技能弹幕",
@@ -152410,6 +152461,125 @@ _G.pg.base.equip_data_statistics[91413] = {
 	},
 	hidden_skill_id = {},
 }
+_G.pg.base.equip_data_statistics[91420] = {
+	ammo = 10,
+	attribute_1 = "durability",
+	descrip = "My Hero, I'll always love you, forever and ever~!",
+	icon = "91420",
+	id = 91420,
+	name = "Guardian's Heart",
+	nationality = 8,
+	rarity = 5,
+	speciality = "<[NA]>",
+	tech = 0,
+	torpedo_ammo = 0,
+	type = 10,
+	value_1 = "250",
+	value_2 = 0,
+	value_3 = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {
+		6,
+	},
+	weapon_id = {},
+	skill_id = {
+		{
+			61190,
+			1,
+		},
+	},
+	hidden_skill_id = {},
+	part_main = {},
+	part_sub = {},
+	equip_parameters = {},
+	label = {
+		"FFNF",
+		"DEV",
+	},
+}
+_G.pg.base.equip_data_statistics[91421] = {
+	base = 91420,
+	id = 91421,
+	value_1 = "280",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91422] = {
+	base = 91420,
+	id = 91422,
+	value_1 = "310",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91423] = {
+	base = 91420,
+	id = 91423,
+	value_1 = "340",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91424] = {
+	base = 91420,
+	id = 91424,
+	value_1 = "370",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91425] = {
+	base = 91420,
+	id = 91425,
+	value_1 = "400",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91426] = {
+	base = 91420,
+	id = 91426,
+	value_1 = "430",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91427] = {
+	base = 91420,
+	id = 91427,
+	value_1 = "460",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91428] = {
+	base = 91420,
+	id = 91428,
+	value_1 = "490",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91429] = {
+	base = 91420,
+	id = 91429,
+	value_1 = "520",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91430] = {
+	base = 91420,
+	id = 91430,
+	value_1 = "550",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91431] = {
+	anti_siren = 100,
+	base = 91420,
+	id = 91431,
+	value_1 = "580",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91432] = {
+	anti_siren = 200,
+	base = 91420,
+	id = 91432,
+	value_1 = "610",
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[91433] = {
+	anti_siren = 300,
+	base = 91420,
+	id = 91433,
+	value_1 = "640",
+	hidden_skill_id = {},
+}
 _G.pg.base.equip_data_statistics[95000] = {
 	ammo = 3,
 	attribute_2 = "cannon",
@@ -169907,6 +170077,108 @@ _G.pg.base.equip_data_statistics[171202] = {
 	},
 	hidden_skill_id = {},
 }
+_G.pg.base.equip_data_statistics[171231] = {
+	ammo = 10,
+	descrip = "Barrage",
+	icon = "1",
+	id = 171231,
+	name = "All Out Assault I",
+	nationality = 0,
+	rarity = 1,
+	speciality = "<[NA]>",
+	tech = 1,
+	torpedo_ammo = 0,
+	type = 1,
+	value_1 = "0",
+	value_2 = 0,
+	value_3 = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {},
+	weapon_id = {
+		171231,
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		1,
+		19,
+		20,
+		21,
+	},
+	part_sub = {
+		2,
+		3,
+		4,
+		5,
+		8,
+		13,
+		18,
+	},
+	equip_parameters = {},
+	label = {},
+}
+_G.pg.base.equip_data_statistics[171232] = {
+	base = 171231,
+	id = 171232,
+	name = "All Out Assault II",
+	weapon_id = {
+		171232,
+	},
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[171233] = {
+	ammo = 10,
+	descrip = "Barrage",
+	icon = "1",
+	id = 171233,
+	name = "All Out Assault (Torpedo) I",
+	nationality = 0,
+	rarity = 1,
+	speciality = "<[NA]>",
+	tech = 1,
+	torpedo_ammo = 0,
+	type = 1,
+	value_1 = "0",
+	value_2 = 0,
+	value_3 = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {},
+	weapon_id = {
+		171233,
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		1,
+		19,
+		20,
+		21,
+	},
+	part_sub = {
+		2,
+		3,
+		4,
+		5,
+		8,
+		13,
+		18,
+	},
+	equip_parameters = {},
+	label = {},
+}
+_G.pg.base.equip_data_statistics[171234] = {
+	base = 171233,
+	id = 171234,
+	name = "All Out Assault (Torpedo) II",
+	weapon_id = {
+		171234,
+	},
+	hidden_skill_id = {},
+}
 _G.pg.base.equip_data_statistics[180000] = {
 	ammo = 3,
 	descrip = "默认装备",
@@ -172784,6 +173056,39 @@ _G.pg.base.equip_data_statistics[3317601] = {
 	name = "【2025白凤UR活动 剧情战】457主炮（非战列舰种使用的特殊版本）",
 	weapon_id = {
 		3317601,
+	},
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[3465203] = {
+	anti_siren = 300,
+	base = 44320,
+	damage = "107 x 4",
+	id = 3465203,
+	name = "【2026诺曼底活动 剧情战】诺曼底外观主炮",
+	weapon_id = {
+		3465203,
+	},
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[3465204] = {
+	anti_siren = 300,
+	base = 31320,
+	damage = "16 x 6",
+	id = 3465204,
+	name = "【2026诺曼底活动 剧情战】空想外观主炮",
+	weapon_id = {
+		3465204,
+	},
+	hidden_skill_id = {},
+}
+_G.pg.base.equip_data_statistics[3465205] = {
+	anti_siren = 300,
+	base = 5680,
+	damage = "182 x 3",
+	id = 3465205,
+	name = "【2026诺曼底活动 剧情战】空想外观鱼雷",
+	weapon_id = {
+		3465205,
 	},
 	hidden_skill_id = {},
 }

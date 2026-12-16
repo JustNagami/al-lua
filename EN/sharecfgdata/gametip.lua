@@ -17639,6 +17639,9 @@ _G.pg.base.gametip.battle_text_benningdun_1 = {
 _G.pg.base.gametip.battle_text_benningdun_2 = {
 	tip = "The wind blows <color=#2baaff>eastward</color>.",
 }
+_G.pg.base.gametip.battle_text_kongxiang_1 = {
+	tip = "Battle Simulation - Main Fleet RLD Acceleration",
+}
 _G.pg.base.gametip.series_enemy_mood = {
 	tip = "Low Morale",
 }
@@ -19140,6 +19143,15 @@ _G.pg.base.gametip.flagship_display_mode_2 = {
 }
 _G.pg.base.gametip.flagship_display_mode_3 = {
 	tip = "Show All",
+}
+_G.pg.base.gametip.flagship_display_mode_cg_1 = {
+	tip = "Don't Display Keepsake",
+}
+_G.pg.base.gametip.flagship_display_mode_cg_2 = {
+	tip = "Only display Keepsake",
+}
+_G.pg.base.gametip.flagship_display_mode_cg_3 = {
+	tip = "Display both",
 }
 _G.pg.base.gametip.flagship_educate_slot_lock_tip = {
 	tip = "Feature unlocks after completing any tutorial in <color=#39bfff>Project Identity</color>.",
@@ -21047,6 +21059,13 @@ _G.pg.base.gametip.UrExchange_Pt_help = {
 	tip = {
 		{
 			info = "The exchange rules on the event page are the same as in the event shop.\nThe UR ship can only be redeemed 2 times in total during the event. \nThe first time requires 200 UR Vouchers, and the second time requires 300 UR Vouchers.",
+		},
+	},
+}
+_G.pg.base.gametip.UrExchange_Pt_NPC_help = {
+	tip = {
+		{
+			info = "Tap the \"\"Invite Character\"\" button to spend your UR Vouchers and have Le Fantasque formally join your fleet.\n200 UR Vouchers are needed to use the \"\"Invite Character\"\" feature. Additionally, if you already own a copy of Le Fantasque, you can tap \"\"Invite Character\"\" to obtain another copy of Le Fantasque for 300 UR Vouchers.\nObtaining Le Fantasque from this page will be treated as the same as obtaining her from the event exchange.",
 		},
 	},
 }
@@ -29386,6 +29405,9 @@ _G.pg.base.gametip.exchange_code_after_time = {
 _G.pg.base.gametip.exchange_code_skin_tip = {
 	tip = "Skin",
 }
+_G.pg.base.gametip.exchange_code_outside_valid_period = {
+	tip = "This serial code is valid from $1 to $2.",
+}
 _G.pg.base.gametip.battlepass_main_tip_2606 = {
 	tip = "Complete Cruise Missions between 6/1/2026 - 7/31/2026, accumulate <icon name=pt w=0.5 h=0.5/>, and receive <color=#854747>Königsberg META</color> and other rewards!",
 }
@@ -31636,10 +31658,116 @@ _G.pg.base.gametip.monthsign_timer = {
 _G.pg.base.gametip.world_shop_purchase_count = {
 	tip = "Stock",
 }
-_G.pg.base.gametip["261210_story_title"] = {
-	tip = "Prelude of the Entombed",
+_G.pg.base.gametip.npc_time_tip = {
+	tip = "You have set a provisional character as your secretary ship.\nShe will be removed in $1 days unless she permanently joins your fleet.",
 }
-_G.pg.base.gametip["261210_story_title_en"] = {
-	tip = "",
+_G.pg.base.gametip.npc_time_over = {
+	tip = "$1's provisional period has ended.\nShe has been removed from the secretary ship position.",
+}
+_G.pg.base.gametip.npc_time_skip_btn_txt = {
+	tip = "To event",
+}
+_G.pg.base.gametip.npc_time_over_and_replace = {
+	tip = "$1's provisional period has ended.\nShe has been replaced with $2.",
+}
+_G.pg.base.gametip.cg_skin_shop_buy_time_out = {
+	tip = "Keepsake cannot be purchased at this moment.",
+}
+_G.pg.base.gametip.cg_skin_toggle_item = {
+	tip = "Keepsakes",
+}
+_G.pg.base.gametip.cg_skin_title = {
+	tip = "Keepsakes",
+}
+_G.pg.base.gametip.chapter_tip_change_special_on = {
+	tip = "Change to special formation: $1",
+}
+_G.pg.base.gametip.chapter_tip_change_special_off = {
+	tip = "The conditions to change to the special formation were not met; the formation has been set to $1.",
+}
+_G.pg.base.gametip.chapter_tip_change_special_ban = {
+	tip = "The conditions to change to the special formation have not been met.",
+}
+_G.pg.base.gametip.kongxiang_activity_end_prompt = {
+	tip = "You already own \"\".",
+}
+_G.pg.base.gametip.CarRacingGame_Pause_Text = {
+	tip = "Resume",
+}
+_G.pg.base.gametip.CarRacingGame_Leave_Text = {
+	tip = "You will lose your progress if you quit the game. Are you sure you'd like to quit?",
+}
+_G.pg.base.gametip.CarRacingGame_Settlement_This_Text = {
+	tip = "Current Time:",
+}
+_G.pg.base.gametip.CarRacingGame_Settlement_best_Text = {
+	tip = "Fastest Time:",
+}
+_G.pg.base.gametip.CarRacingGame_Settlement_Time_Text = {
+	tip = "Auto Camera",
+}
+_G.pg.base.gametip.carracing_minigame_ranktext = {
+	tip = "Current Rank:",
+}
+_G.pg.base.gametip.carracing_minigame_timetext = {
+	tip = "Completion Time:",
+}
+_G.pg.base.gametip.carracing_minigame_ranktip = {
+	tip = "Only displaying friends and guild members.",
+}
+_G.pg.base.gametip.carracing_minigame_help = {
+	tip = {
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help1",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help2",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help3",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help4",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help5",
+				path = "",
+			},
+		},
+		ImageMode = true,
+		defaultpage = 1,
+		disableScroll = true,
+		pageMode = true,
+		windowSize = {
+			x = 1263,
+			y = 873,
+		},
+		windowPos = {
+			y = -70,
+		},
+		helpSize = {
+			x = 1176,
+			y = 1024,
+		},
+	},
+}
+_G.pg.base.gametip.carracing_minigame_own_rank = {
+	tip = "My Rank",
+}
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
+	tip = "Unlocks 12/24.",
 }
 

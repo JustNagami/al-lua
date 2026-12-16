@@ -2283,6 +2283,13 @@ function temp()
 						n = {
 							this = true
 						}
+					},
+					a = {
+						r = {
+							d = {
+								this = true
+							}
+						}
 					}
 				},
 				a = {
@@ -2689,6 +2696,29 @@ function temp()
 						}
 					}
 				},
+				v = {
+					a = {
+						l = {
+							i = {
+								e = {
+									r = {
+										[" "] = {
+											P = {
+												a = {
+													u = {
+														l = {
+															this = true
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
 				s = {
 					h = {
 						i = {
@@ -2942,7 +2972,18 @@ function temp()
 								e = {
 									a = {
 										u = {
-											this = true
+											this = true,
+											[" "] = {
+												M = {
+													E = {
+														T = {
+															A = {
+																this = true
+															}
+														}
+													}
+												}
+											}
 										}
 									}
 								}
@@ -3544,6 +3585,27 @@ function temp()
 			o = {
 				r = {
 					g = {
+						e = {
+							s = {
+								[" "] = {
+									L = {
+										e = {
+											y = {
+												g = {
+													u = {
+														e = {
+															s = {
+																this = true
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						},
 						i = {
 							a = {
 								this = true
@@ -7289,6 +7351,25 @@ function temp()
 						}
 					}
 				},
+				F = {
+					a = {
+						n = {
+							t = {
+								a = {
+									s = {
+										q = {
+											u = {
+												e = {
+													this = true
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
 				M = {
 					a = {
 						r = {
@@ -9553,6 +9634,19 @@ function temp()
 							}
 						}
 					}
+				},
+				m = {
+					a = {
+						n = {
+							d = {
+								i = {
+									e = {
+										this = true
+									}
+								}
+							}
+						}
+					}
 				}
 			},
 			w = {
@@ -10278,6 +10372,11 @@ function temp()
 									e = {
 										this = true
 									}
+								}
+							},
+							g = {
+								e = {
+									this = true
 								}
 							}
 						}
