@@ -103,6 +103,11 @@ function temp()
 				}
 			}
 		},
+		曼 = {
+			底 = {
+				this = true
+			}
+		},
 		瓦 = {
 			露 = {
 				this = true

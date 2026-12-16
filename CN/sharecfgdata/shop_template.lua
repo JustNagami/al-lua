@@ -4911,6 +4911,40 @@ _G.pg.base.shop_template[31080] = {
 	},
 	time_new = {},
 }
+_G.pg.base.shop_template[31915] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "7000物资兑换1个浪漫心意外观箱",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "shopping_street",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 31915,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 7000,
+	resource_type = 1,
+	second_text = "",
+	tag = 0,
+	time = "always",
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		30391,
+	},
+	time_new = {},
+}
 _G.pg.base.shop_template[31916] = {
 	akashi_pick = 0,
 	collaboration_skin_time = "",
@@ -39505,6 +39539,466 @@ _G.pg.base.shop_template[60901] = {
 				2026,
 				12,
 				9,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[60906] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "300钻石购买换装抵扣礼包（20261216，空想）",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "gift_package",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 60906,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 300,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {
+		{
+			"level",
+			80,
+		},
+		{
+			"time",
+			1,
+		},
+	},
+	effect_args = {
+		68412,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[60907] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "300钻石购买换装抵扣礼包（20261216，阿尔比恩）",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "gift_package",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 60907,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 300,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {
+		{
+			"level",
+			80,
+		},
+		{
+			"time",
+			1,
+		},
+	},
+	effect_args = {
+		68413,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[60908] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "300钻石购买换装抵扣礼包（20261216，诺曼底）",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "gift_package",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 60908,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 300,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {
+		{
+			"level",
+			80,
+		},
+		{
+			"time",
+			1,
+		},
+	},
+	effect_args = {
+		68414,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[60909] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "880钻石购买限时建造补给(20261216版本)",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "gift_package",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 60909,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 880,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			1,
+		},
+	},
+	effect_args = {
+		40138,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2027,
+				1,
+				6,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[60910] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "120钻石购买限时攻略补给(20261216版本)",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "gift_package",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 60910,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 120,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			5,
+		},
+	},
+	effect_args = {
+		40117,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2027,
+				1,
+				6,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[60911] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "500钻石购买家具币礼包(20261216版本)",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "gift_package",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 60911,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 500,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			2,
+		},
+	},
+	effect_args = {
+		40106,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2027,
+				1,
+				6,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[60912] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "300钻石购买心智单元礼包(20261216版本)",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "gift_package",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 60912,
+	limit_args2 = "",
+	num = 1,
+	order = 0,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 300,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 2,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			2,
+		},
+	},
+	effect_args = {
+		40119,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2027,
+				1,
+				6,
 			},
 			{
 				23,
@@ -98073,14 +98567,14 @@ _G.pg.base.shop_template[71078] = {
 	id = 71078,
 	limit_args2 = "",
 	num = 1,
-	order = 17,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 1180,
 	resource_type = 14,
 	second_text = "",
-	tag = 6,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -98094,7 +98588,7 @@ _G.pg.base.shop_template[71078] = {
 			{
 				2026,
 				12,
-				10,
+				16,
 			},
 			{
 				0,
@@ -98106,7 +98600,7 @@ _G.pg.base.shop_template[71078] = {
 			{
 				2026,
 				12,
-				17,
+				23,
 			},
 			{
 				23,
@@ -98132,14 +98626,14 @@ _G.pg.base.shop_template[71079] = {
 	id = 71079,
 	limit_args2 = "",
 	num = 1,
-	order = 17,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 1180,
 	resource_type = 14,
 	second_text = "",
-	tag = 6,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -98153,7 +98647,7 @@ _G.pg.base.shop_template[71079] = {
 			{
 				2026,
 				12,
-				10,
+				16,
 			},
 			{
 				0,
@@ -98165,7 +98659,7 @@ _G.pg.base.shop_template[71079] = {
 			{
 				2026,
 				12,
-				17,
+				23,
 			},
 			{
 				23,
@@ -98191,14 +98685,14 @@ _G.pg.base.shop_template[71080] = {
 	id = 71080,
 	limit_args2 = "",
 	num = 1,
-	order = 17,
+	order = 11,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 1180,
 	resource_type = 14,
 	second_text = "",
-	tag = 6,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -98212,7 +98706,7 @@ _G.pg.base.shop_template[71080] = {
 			{
 				2026,
 				12,
-				10,
+				16,
 			},
 			{
 				0,
@@ -98224,7 +98718,7 @@ _G.pg.base.shop_template[71080] = {
 			{
 				2026,
 				12,
-				17,
+				23,
 			},
 			{
 				23,
@@ -98250,14 +98744,14 @@ _G.pg.base.shop_template[71081] = {
 	id = 71081,
 	limit_args2 = "",
 	num = 1,
-	order = 17,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 980,
 	resource_type = 14,
 	second_text = "",
-	tag = 6,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -98271,7 +98765,7 @@ _G.pg.base.shop_template[71081] = {
 			{
 				2026,
 				12,
-				10,
+				16,
 			},
 			{
 				0,
@@ -98283,7 +98777,7 @@ _G.pg.base.shop_template[71081] = {
 			{
 				2026,
 				12,
-				17,
+				23,
 			},
 			{
 				23,
@@ -98309,14 +98803,14 @@ _G.pg.base.shop_template[71082] = {
 	id = 71082,
 	limit_args2 = "",
 	num = 1,
-	order = 17,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 980,
 	resource_type = 14,
 	second_text = "",
-	tag = 6,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -98330,7 +98824,7 @@ _G.pg.base.shop_template[71082] = {
 			{
 				2026,
 				12,
-				10,
+				16,
 			},
 			{
 				0,
@@ -98342,7 +98836,7 @@ _G.pg.base.shop_template[71082] = {
 			{
 				2026,
 				12,
-				17,
+				23,
 			},
 			{
 				23,
@@ -98368,14 +98862,14 @@ _G.pg.base.shop_template[71083] = {
 	id = 71083,
 	limit_args2 = "",
 	num = 1,
-	order = 17,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 980,
 	resource_type = 14,
 	second_text = "",
-	tag = 6,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -98389,7 +98883,7 @@ _G.pg.base.shop_template[71083] = {
 			{
 				2026,
 				12,
-				10,
+				16,
 			},
 			{
 				0,
@@ -98401,7 +98895,7 @@ _G.pg.base.shop_template[71083] = {
 			{
 				2026,
 				12,
-				17,
+				23,
 			},
 			{
 				23,
@@ -98427,7 +98921,7 @@ _G.pg.base.shop_template[71084] = {
 	id = 71084,
 	limit_args2 = "",
 	num = 1,
-	order = 10,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
@@ -98447,8 +98941,8 @@ _G.pg.base.shop_template[71084] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -98459,8 +98953,8 @@ _G.pg.base.shop_template[71084] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -98486,14 +98980,14 @@ _G.pg.base.shop_template[71085] = {
 	id = 71085,
 	limit_args2 = "",
 	num = 1,
-	order = 17,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 780,
 	resource_type = 14,
 	second_text = "",
-	tag = 6,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -98507,7 +99001,7 @@ _G.pg.base.shop_template[71085] = {
 			{
 				2026,
 				12,
-				10,
+				16,
 			},
 			{
 				0,
@@ -98519,7 +99013,7 @@ _G.pg.base.shop_template[71085] = {
 			{
 				2026,
 				12,
-				17,
+				23,
 			},
 			{
 				23,
@@ -98545,7 +99039,7 @@ _G.pg.base.shop_template[71086] = {
 	id = 71086,
 	limit_args2 = "",
 	num = 1,
-	order = 10,
+	order = 12,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
@@ -98565,8 +99059,8 @@ _G.pg.base.shop_template[71086] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -98577,8 +99071,8 @@ _G.pg.base.shop_template[71086] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -107710,8 +108204,8 @@ _G.pg.base.shop_template[71244] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -107722,8 +108216,8 @@ _G.pg.base.shop_template[71244] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -107769,8 +108263,8 @@ _G.pg.base.shop_template[71245] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -107781,8 +108275,8 @@ _G.pg.base.shop_template[71245] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -107828,8 +108322,8 @@ _G.pg.base.shop_template[71246] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -107840,8 +108334,8 @@ _G.pg.base.shop_template[71246] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -107887,8 +108381,8 @@ _G.pg.base.shop_template[71247] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -107899,8 +108393,8 @@ _G.pg.base.shop_template[71247] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -107946,8 +108440,8 @@ _G.pg.base.shop_template[71248] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -107958,8 +108452,8 @@ _G.pg.base.shop_template[71248] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -108005,8 +108499,8 @@ _G.pg.base.shop_template[71249] = {
 		{
 			{
 				2026,
-				5,
-				20,
+				12,
+				16,
 			},
 			{
 				0,
@@ -108017,8 +108511,8 @@ _G.pg.base.shop_template[71249] = {
 		{
 			{
 				2026,
-				5,
-				27,
+				12,
+				23,
 			},
 			{
 				23,
@@ -110050,14 +110544,14 @@ _G.pg.base.shop_template[71293] = {
 	id = 71293,
 	limit_args2 = "",
 	num = 1,
-	order = 5,
+	order = 10,
 	package_sort_id = 0,
 	package_tag = "",
 	package_tag_open = 0,
 	resource_num = 1680,
 	resource_type = 14,
 	second_text = "",
-	tag = 2,
+	tag = 1,
 	time_second = 0,
 	type = 6,
 	type_order = 0,
@@ -110070,8 +110564,8 @@ _G.pg.base.shop_template[71293] = {
 		{
 			{
 				2026,
-				2,
 				12,
+				16,
 			},
 			{
 				0,
@@ -110082,8 +110576,8 @@ _G.pg.base.shop_template[71293] = {
 		{
 			{
 				2026,
-				2,
-				15,
+				12,
+				23,
 			},
 			{
 				23,
@@ -118167,6 +118661,419 @@ _G.pg.base.shop_template[71430] = {
 				2026,
 				11,
 				29,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[71431] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "购买皮肤:261216空想双面",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 71431,
+	limit_args2 = "",
+	num = 1,
+	order = 6,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 1680,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		801102,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[71432] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "购买皮肤:261216诺曼底L2D+",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 71432,
+	limit_args2 = "",
+	num = 1,
+	order = 6,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 1260,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		805041,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[71433] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "购买皮肤:261216阿尔比恩L2D+",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 71433,
+	limit_args2 = "",
+	num = 1,
+	order = 6,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 1260,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		206074,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[71434] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "购买皮肤:261216乔治莱格SPINE",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 71434,
+	limit_args2 = "",
+	num = 1,
+	order = 6,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 980,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		802051,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[71435] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "购买皮肤:261216圣女贞德特殊SPINE",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 71435,
+	limit_args2 = "",
+	num = 1,
+	order = 6,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 1030,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		802023,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[71436] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "购买皮肤:261216卡萨尔",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 71436,
+	limit_args2 = "",
+	num = 1,
+	order = 6,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 780,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		901151,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[71437] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "购买皮肤:261216骑士保罗",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 71437,
+	limit_args2 = "",
+	num = 1,
+	order = 6,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 780,
+	resource_type = 14,
+	second_text = "",
+	tag = 2,
+	time_second = 0,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		901161,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
 			},
 			{
 				23,
@@ -137277,6 +138184,183 @@ _G.pg.base.shop_template[90566] = {
 				2026,
 				12,
 				9,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[90570] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "20261216限时皮肤体验：空想（国服）",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop_timelimit",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 90570,
+	limit_args2 = "",
+	num = 1,
+	order = 1,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 1,
+	resource_type = 795,
+	second_text = "",
+	tag = 0,
+	time_second = 172800,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		801102,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[90571] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "20261216限时皮肤体验：阿尔比恩（国服）",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop_timelimit",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 90571,
+	limit_args2 = "",
+	num = 1,
+	order = 2,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 1,
+	resource_type = 792,
+	second_text = "",
+	tag = 0,
+	time_second = 172800,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		206074,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
+			},
+			{
+				23,
+				59,
+				59,
+			},
+		},
+	},
+	time_new = {},
+}
+_G.pg.base.shop_template[90572] = {
+	akashi_pick = 0,
+	collaboration_skin_time = "",
+	desc = "20261216限时皮肤体验：诺曼底（国服）",
+	discount = 0,
+	first_icon = "",
+	first_text = "",
+	genre = "skin_shop_timelimit",
+	group = 0,
+	group_buy_count = 0,
+	group_limit = 0,
+	group_type = 0,
+	id = 90572,
+	limit_args2 = "",
+	num = 1,
+	order = 3,
+	package_sort_id = 0,
+	package_tag = "",
+	package_tag_open = 0,
+	resource_num = 1,
+	resource_type = 793,
+	second_text = "",
+	tag = 0,
+	time_second = 172800,
+	type = 6,
+	type_order = 0,
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		805041,
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				16,
+			},
+			{
+				0,
+				0,
+				0,
+			},
+		},
+		{
+			{
+				2026,
+				12,
+				23,
 			},
 			{
 				23,

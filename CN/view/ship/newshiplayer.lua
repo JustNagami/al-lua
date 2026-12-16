@@ -886,7 +886,7 @@ function var_0_0.starsAnimation(arg_57_0)
 
 				arg_57_0.inAnimating = false
 
-				setActive(arg_57_0.npc, arg_57_0._shipVO:isActivityNpc())
+				UpdateNpcTag(arg_57_0.npc, arg_57_0._shipVO, nil, "npc_tag_big")
 				setActive(arg_57_0._shade, false)
 			end, go(arg_57_0.metaRepeatTF), arg_57_0.metaRepeatTF.rect.width, 0, 1):setOnUpdate(System.Action_float(function(arg_75_0)
 				setAnchoredPosition(arg_57_0.metaRepeatTF, {
@@ -900,7 +900,7 @@ function var_0_0.starsAnimation(arg_57_0)
 		else
 			arg_57_0.inAnimating = false
 
-			setActive(arg_57_0.npc, arg_57_0._shipVO:isActivityNpc())
+			UpdateNpcTag(arg_57_0.npc, arg_57_0._shipVO, nil, "npc_tag_big")
 			setActive(arg_57_0._shade, false)
 		end
 	end)
