@@ -307,6 +307,10 @@ function var_0_0.UpdatePainting(arg_29_0, arg_29_1)
 	for iter_29_0, iter_29_1 in ipairs(arg_29_0.btns) do
 		local var_29_3 = iter_29_1:IsActive(var_29_0)
 
+		if isa(var_29_0, VirtualCgCharShip) then
+			var_29_3 = false
+		end
+
 		if var_29_3 then
 			table.insert(var_29_2, iter_29_1)
 		end

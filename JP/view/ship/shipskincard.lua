@@ -20,6 +20,7 @@ function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.timelimitTag = findTF(arg_1_0.tr, "bg/timelimit")
 	arg_1_0.timelimitTimeTxt = findTF(arg_1_0.tr, "bg/timelimit_time")
 	arg_1_0.shareFlag = findTF(arg_1_0.tr, "bg/share")
+	arg_1_0.npcFlag = findTF(arg_1_0.tr, "bg/npc")
 	arg_1_0.changeSkinTF = findTF(arg_1_0.tr, "bg/change_skin")
 	arg_1_0.changeSkinToggle = ChangeSkinToggle.New(findTF(arg_1_0.changeSkinTF, "ToggleUI"))
 
@@ -191,6 +192,8 @@ function var_0_0.updateData(arg_6_0, arg_6_1, arg_6_2, arg_6_3)
 			arg_6_0.skinTimer.func()
 		end
 	end
+
+	UpdateNpcTag(arg_6_0.npcFlag, arg_6_0.ship)
 end
 
 function var_0_0.updateSelected(arg_11_0, arg_11_1)

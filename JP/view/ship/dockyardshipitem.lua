@@ -136,49 +136,46 @@ function var_0_0.flush(arg_6_0)
 		end
 
 		flushShipCard(arg_6_0.tr, var_6_0)
-
-		local var_6_2 = var_6_0:isActivityNpc()
-
-		setActive(arg_6_0.npc, var_6_2)
+		UpdateNpcTag(arg_6_0.npc, var_6_0)
 
 		if arg_6_0.lock then
 			arg_6_0.lock.gameObject:SetActive(var_6_0:GetLockState() == Ship.LOCK_STATE_LOCK)
 		end
 
-		local var_6_3 = var_6_0.energy <= Ship.ENERGY_MID
+		local var_6_2 = var_6_0.energy <= Ship.ENERGY_MID
 
-		if var_6_3 then
-			local var_6_4 = GetSpriteFromAtlas("energy", var_6_0:getEnergyPrint())
+		if var_6_2 then
+			local var_6_3 = GetSpriteFromAtlas("energy", var_6_0:getEnergyPrint())
 
-			if not var_6_4 then
+			if not var_6_3 then
 				warning("找不到疲劳")
 			end
 
-			setImageSprite(arg_6_0.energyTF, var_6_4)
+			setImageSprite(arg_6_0.energyTF, var_6_3)
 		end
 
-		setActive(arg_6_0.energyTF, var_6_3)
+		setActive(arg_6_0.energyTF, var_6_2)
 		setText(arg_6_0.nameTF, var_6_0:GetColorName(shortenString(var_6_0:getName(), PLATFORM_CODE == PLATFORM_US and 6 or 7)))
 
-		local var_6_5
+		local var_6_4
 
 		if var_6_0.user then
-			local var_6_6 = Clone(var_6_0)
+			local var_6_5 = Clone(var_6_0)
 
-			var_6_6.id = GuildAssaultFleet.GetRealId(var_6_6.id)
-			var_6_5 = ShipStatus.ShipStatusToTag(var_6_6, arg_6_0.hideTagFlags)
+			var_6_5.id = GuildAssaultFleet.GetRealId(var_6_5.id)
+			var_6_4 = ShipStatus.ShipStatusToTag(var_6_5, arg_6_0.hideTagFlags)
 		else
-			var_6_5 = ShipStatus.ShipStatusToTag(var_6_0, arg_6_0.hideTagFlags)
+			var_6_4 = ShipStatus.ShipStatusToTag(var_6_0, arg_6_0.hideTagFlags)
 		end
 
-		if var_6_5 then
-			arg_6_0.iconStatusTxt.text = var_6_5[3]
+		if var_6_4 then
+			arg_6_0.iconStatusTxt.text = var_6_4[3]
 
-			GetSpriteFromAtlasAsync(var_6_5[1], var_6_5[2], function(arg_7_0)
+			GetSpriteFromAtlasAsync(var_6_4[1], var_6_4[2], function(arg_7_0)
 				setImageSprite(arg_6_0.iconStatus, arg_7_0, true)
 				setActive(arg_6_0.iconStatus, true)
 
-				if var_6_5[1] == "shipstatus" then
+				if var_6_4[1] == "shipstatus" then
 					arg_6_0.iconStatus.sizeDelta = Vector2(195, 36)
 					arg_6_0.iconStatusTxt.fontSize = 30
 				end

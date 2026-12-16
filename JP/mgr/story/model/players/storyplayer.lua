@@ -816,7 +816,9 @@ function var_0_0.PlayOptionEffect(arg_70_0, arg_70_1, arg_70_2, arg_70_3, arg_70
 	local var_70_6 = pg.PoolMgr.GetInstance()
 
 	local function var_70_7(arg_71_0, arg_71_1, arg_71_2)
-		var_70_6:LoadPoolAssetAsync("ui/" .. arg_71_0, "", typeof(GameObject), function(arg_72_0)
+		local var_71_0 = "ui/" .. arg_71_0
+
+		var_70_6:GetPrefab(var_71_0, "", true, function(arg_72_0)
 			local var_72_0 = arg_72_0.transform
 
 			setParent(var_72_0, arg_71_1, false)
@@ -825,7 +827,7 @@ function var_0_0.PlayOptionEffect(arg_70_0, arg_70_1, arg_70_2, arg_70_3, arg_70
 
 			var_72_1:SetEndEvent(function()
 				var_72_1:SetEndEvent(nil)
-				var_70_6:ReturnPoolAsset(arg_71_0, "", arg_72_0)
+				var_70_6:ReturnPrefab(var_71_0, "", arg_72_0)
 				arg_71_2()
 			end)
 			setActive(var_72_0, true)

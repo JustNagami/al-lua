@@ -117,7 +117,7 @@ function var_0_0.Update(arg_6_0, arg_6_1)
 			onButton(arg_6_0, arg_7_2, function()
 				existCall(arg_6_0.onAwardClick(var_7_0))
 			end, SFX_PANEL)
-			setActive(arg_7_2:Find("Mask"), RefluxSummaryView.ExistDrop(var_7_0))
+			setActive(arg_7_2:Find("Mask"), RefluxSummaryView.IsDropGot(var_7_0))
 		end
 	end)
 end

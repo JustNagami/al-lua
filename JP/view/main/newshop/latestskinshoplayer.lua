@@ -272,6 +272,7 @@ function var_0_0.init(arg_14_0)
 	arg_14_0.dynamicIcon = arg_14_0.adapt:Find("right/functionsAndTags/dynamic/icon")
 	arg_14_0.showBgToggle = arg_14_0.adapt:Find("right/functionsAndTags/showBg")
 	arg_14_0.dynamicResToggle = arg_14_0.adapt:Find("right/functionsAndTags/dynamic/l2d_res_state")
+	arg_14_0.npcFlag = arg_14_0.adapt:Find("top/title/npc")
 	arg_14_0.tagList = UIItemList.New(arg_14_0.adapt:Find("right/functionsAndTags/tags"), arg_14_0.adapt:Find("right/functionsAndTags/tags/tag"))
 	arg_14_0.giftPackBtn = arg_14_0.adapt:Find("right/giftPackBtn")
 	arg_14_0.price = arg_14_0.adapt:Find("right/price")
@@ -549,6 +550,10 @@ function var_0_0.GetGiftPackCommodities(arg_32_0)
 end
 
 function var_0_0.SetSkinScroll(arg_33_0)
+	if not arg_33_0.scrollrect then
+		return
+	end
+
 	arg_33_0.scrollrect.isNewLoadingMethod = true
 
 	function arg_33_0.scrollrect.onInitItem(arg_34_0)
@@ -563,6 +568,10 @@ function var_0_0.SetSkinScroll(arg_33_0)
 end
 
 function var_0_0.Refresh(arg_36_0, arg_36_1)
+	if not arg_36_0.commodities or #arg_36_0.commodities == 0 then
+		return
+	end
+
 	arg_36_0:ClearCards()
 
 	arg_36_0.cards = {}
@@ -1064,6 +1073,7 @@ function var_0_0.RefreshMainView(arg_58_0, arg_58_1)
 	arg_58_0:FlushPrice(arg_58_1)
 	arg_58_0:FlushObtainBtn(arg_58_1)
 	arg_58_0:FlushGifgPackBtn(arg_58_1)
+	setActive(arg_58_0.npcFlag, arg_58_0.shipSkin:AvailableForNpc())
 
 	arg_58_0.showingCommodity = arg_58_1
 end
@@ -2974,6 +2984,10 @@ end
 
 function var_0_0.CheckDownloadSkinList(arg_177_0, arg_177_1)
 	local var_177_0 = {}
+
+	if not arg_177_0.commodities then
+		arg_177_0.commodities = {}
+	end
 
 	for iter_177_0, iter_177_1 in ipairs(arg_177_0.commodities) do
 		PaintingGroupConst.AddPaintingNameBySkinID(var_177_0, iter_177_1:getSkinId())

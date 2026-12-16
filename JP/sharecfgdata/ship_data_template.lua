@@ -11074,6 +11074,7 @@ _G.pg.base.ship_data_template[102131] = {
 	buff_list_display = {
 		10880,
 		4091,
+		153130,
 		20121,
 	},
 	hide_buff_list = {},
@@ -11120,6 +11121,7 @@ _G.pg.base.ship_data_template[102132] = {
 	buff_list_display = {
 		10880,
 		4091,
+		153130,
 		20121,
 	},
 	hide_buff_list = {},
@@ -11166,6 +11168,7 @@ _G.pg.base.ship_data_template[102133] = {
 	buff_list_display = {
 		10880,
 		4091,
+		153130,
 		20121,
 	},
 	hide_buff_list = {},
@@ -11212,6 +11215,7 @@ _G.pg.base.ship_data_template[102134] = {
 	buff_list_display = {
 		10880,
 		4091,
+		153130,
 		20122,
 	},
 	hide_buff_list = {},
@@ -117870,6 +117874,199 @@ _G.pg.base.ship_data_template[801094] = {
 	},
 	hide_buff_list = {},
 }
+_G.pg.base.ship_data_template[801101] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 90100,
+	equip_id_2 = 5400,
+	equip_id_3 = 0,
+	group_type = 80110,
+	id = 801101,
+	max_level = 100,
+	oil_at_end = 12,
+	oil_at_start = 1,
+	star = 3,
+	star_max = 6,
+	strengthen_id = 80110,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153200,
+		153220,
+		153230,
+	},
+	buff_list_display = {
+		153200,
+		153220,
+		153230,
+		30771,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[801102] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80110,
+	id = 801102,
+	max_level = 100,
+	oil_at_end = 12,
+	oil_at_start = 1,
+	star = 4,
+	star_max = 6,
+	strengthen_id = 80110,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153200,
+		153220,
+		153230,
+		30771,
+	},
+	buff_list_display = {
+		153200,
+		153220,
+		153230,
+		30771,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[801103] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80110,
+	id = 801103,
+	max_level = 100,
+	oil_at_end = 12,
+	oil_at_start = 1,
+	star = 5,
+	star_max = 6,
+	strengthen_id = 80110,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153200,
+		153220,
+		153230,
+		30771,
+	},
+	buff_list_display = {
+		153200,
+		153220,
+		153230,
+		30771,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[801104] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80110,
+	id = 801104,
+	max_level = 100,
+	oil_at_end = 12,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 80110,
+	type = 1,
+	specific_type = {
+		"GNR",
+	},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153200,
+		153220,
+		153230,
+		30772,
+	},
+	buff_list_display = {
+		153200,
+		153220,
+		153230,
+		30772,
+	},
+	hide_buff_list = {},
+}
 _G.pg.base.ship_data_template[802011] = {
 	can_get_proficency = 0,
 	energy = 150,
@@ -118603,6 +118800,189 @@ _G.pg.base.ship_data_template[802044] = {
 		151430,
 		151440,
 		28282,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[802051] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 90200,
+	equip_id_2 = 5300,
+	equip_id_3 = 0,
+	group_type = 80205,
+	id = 802051,
+	max_level = 70,
+	oil_at_end = 5,
+	oil_at_start = 1,
+	star = 3,
+	star_max = 6,
+	strengthen_id = 80205,
+	type = 2,
+	specific_type = {},
+	equip_1 = {
+		2,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153110,
+		153120,
+	},
+	buff_list_display = {
+		153110,
+		153120,
+		30761,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[802052] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80205,
+	id = 802052,
+	max_level = 80,
+	oil_at_end = 7,
+	oil_at_start = 1,
+	star = 4,
+	star_max = 6,
+	strengthen_id = 80205,
+	type = 2,
+	specific_type = {},
+	equip_1 = {
+		2,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153110,
+		153120,
+		30761,
+	},
+	buff_list_display = {
+		153110,
+		153120,
+		30761,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[802053] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80205,
+	id = 802053,
+	max_level = 90,
+	oil_at_end = 9,
+	oil_at_start = 1,
+	star = 5,
+	star_max = 6,
+	strengthen_id = 80205,
+	type = 2,
+	specific_type = {},
+	equip_1 = {
+		2,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153110,
+		153120,
+		30761,
+	},
+	buff_list_display = {
+		153110,
+		153120,
+		30761,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[802054] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80205,
+	id = 802054,
+	max_level = 100,
+	oil_at_end = 11,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 80205,
+	type = 2,
+	specific_type = {},
+	equip_1 = {
+		2,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153110,
+		153120,
+		30762,
+	},
+	buff_list_display = {
+		153110,
+		153120,
+		30762,
 	},
 	hide_buff_list = {},
 }
@@ -119884,6 +120264,201 @@ _G.pg.base.ship_data_template[805034] = {
 		150020,
 		150030,
 		150040,
+	},
+	hide_buff_list = {
+		2,
+		340,
+	},
+}
+_G.pg.base.ship_data_template[805041] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80504,
+	id = 805041,
+	max_level = 100,
+	oil_at_end = 17,
+	oil_at_start = 1,
+	star = 3,
+	star_max = 6,
+	strengthen_id = 80504,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {
+		153160,
+		153170,
+		153180,
+	},
+	buff_list_display = {
+		153160,
+		153170,
+		153180,
+	},
+	hide_buff_list = {
+		340,
+	},
+}
+_G.pg.base.ship_data_template[805042] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80504,
+	id = 805042,
+	max_level = 100,
+	oil_at_end = 17,
+	oil_at_start = 1,
+	star = 4,
+	star_max = 6,
+	strengthen_id = 80504,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {
+		153160,
+		153170,
+		153180,
+	},
+	buff_list_display = {
+		153160,
+		153170,
+		153180,
+	},
+	hide_buff_list = {
+		1,
+		340,
+	},
+}
+_G.pg.base.ship_data_template[805043] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80504,
+	id = 805043,
+	max_level = 100,
+	oil_at_end = 17,
+	oil_at_start = 1,
+	star = 5,
+	star_max = 6,
+	strengthen_id = 80504,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {
+		153160,
+		153170,
+		153180,
+	},
+	buff_list_display = {
+		153160,
+		153170,
+		153180,
+	},
+	hide_buff_list = {
+		1,
+		340,
+	},
+}
+_G.pg.base.ship_data_template[805044] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80504,
+	id = 805044,
+	max_level = 100,
+	oil_at_end = 17,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 80504,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {
+		153160,
+		153170,
+		153180,
+	},
+	buff_list_display = {
+		153160,
+		153170,
+		153180,
 	},
 	hide_buff_list = {
 		2,
@@ -121543,6 +122118,191 @@ _G.pg.base.ship_data_template[901034] = {
 	},
 	hide_buff_list = {},
 }
+_G.pg.base.ship_data_template[901151] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 90700,
+	equip_id_2 = 5400,
+	equip_id_3 = 0,
+	group_type = 90115,
+	id = 901151,
+	max_level = 70,
+	oil_at_end = 3,
+	oil_at_start = 1,
+	star = 2,
+	star_max = 5,
+	strengthen_id = 90115,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153140,
+		153150,
+	},
+	buff_list_display = {
+		153140,
+		153150,
+		28031,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[901152] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 90115,
+	id = 901152,
+	max_level = 80,
+	oil_at_end = 5,
+	oil_at_start = 1,
+	star = 3,
+	star_max = 5,
+	strengthen_id = 90115,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153140,
+		153150,
+		28031,
+	},
+	buff_list_display = {
+		153140,
+		153150,
+		28031,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[901153] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 90115,
+	id = 901153,
+	max_level = 90,
+	oil_at_end = 7,
+	oil_at_start = 1,
+	star = 4,
+	star_max = 5,
+	strengthen_id = 90115,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153140,
+		153150,
+		28031,
+	},
+	buff_list_display = {
+		153140,
+		153150,
+		28031,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[901154] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 90115,
+	id = 901154,
+	max_level = 100,
+	oil_at_end = 9,
+	oil_at_start = 1,
+	star = 5,
+	star_max = 5,
+	strengthen_id = 90115,
+	type = 1,
+	specific_type = {
+		"AUX",
+	},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153140,
+		153150,
+		28032,
+	},
+	buff_list_display = {
+		153140,
+		153150,
+		28032,
+	},
+	hide_buff_list = {},
+}
 _G.pg.base.ship_data_template[901041] = {
 	can_get_proficency = 0,
 	energy = 150,
@@ -123020,6 +123780,191 @@ _G.pg.base.ship_data_template[901144] = {
 		150230,
 		150240,
 		30322,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[901161] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 90700,
+	equip_id_2 = 5400,
+	equip_id_3 = 0,
+	group_type = 90116,
+	id = 901161,
+	max_level = 70,
+	oil_at_end = 3,
+	oil_at_start = 1,
+	star = 2,
+	star_max = 5,
+	strengthen_id = 90116,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153240,
+		153250,
+	},
+	buff_list_display = {
+		153240,
+		153250,
+		28031,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[901162] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 90116,
+	id = 901162,
+	max_level = 80,
+	oil_at_end = 5,
+	oil_at_start = 1,
+	star = 3,
+	star_max = 5,
+	strengthen_id = 90116,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153240,
+		153250,
+		28031,
+	},
+	buff_list_display = {
+		153240,
+		153250,
+		28031,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[901163] = {
+	can_get_proficency = 0,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 90116,
+	id = 901163,
+	max_level = 90,
+	oil_at_end = 7,
+	oil_at_start = 1,
+	star = 4,
+	star_max = 5,
+	strengthen_id = 90116,
+	type = 1,
+	specific_type = {},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153240,
+		153250,
+		28031,
+	},
+	buff_list_display = {
+		153240,
+		153250,
+		28031,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[901164] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 90116,
+	id = 901164,
+	max_level = 100,
+	oil_at_end = 9,
+	oil_at_start = 1,
+	star = 5,
+	star_max = 5,
+	strengthen_id = 90116,
+	type = 1,
+	specific_type = {
+		"GNR",
+	},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153240,
+		153250,
+		28032,
+	},
+	buff_list_display = {
+		153240,
+		153250,
+		28032,
 	},
 	hide_buff_list = {},
 }
@@ -137966,6 +138911,87 @@ _G.pg.base.ship_data_template[900565] = {
 		340,
 	},
 }
+_G.pg.base.ship_data_template[900570] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 10000,
+	id = 900570,
+	max_level = 100,
+	oil_at_end = 10,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 10000,
+	type = 18,
+	specific_type = {},
+	equip_1 = {
+		3,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {},
+	buff_list_display = {},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[900571] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 10000,
+	id = 900571,
+	max_level = 100,
+	oil_at_end = 10,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 10000,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {},
+	buff_list_display = {},
+	hide_buff_list = {
+		2,
+		340,
+	},
+}
 _G.pg.base.ship_data_template[900801] = {
 	can_get_proficency = 1,
 	energy = 150,
@@ -138662,6 +139688,108 @@ _G.pg.base.ship_data_template[900815] = {
 		30692,
 	},
 	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[900816] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 80110,
+	id = 900816,
+	max_level = 100,
+	oil_at_end = 12,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 80110,
+	type = 1,
+	specific_type = {
+		"GNR",
+	},
+	equip_1 = {
+		1,
+	},
+	equip_2 = {
+		5,
+	},
+	equip_3 = {
+		6,
+	},
+	equip_4 = {
+		10,
+		14,
+	},
+	equip_5 = {
+		10,
+		14,
+	},
+	airassist_time = {},
+	buff_list = {
+		153200,
+		153220,
+		153230,
+		30772,
+	},
+	buff_list_display = {
+		153200,
+		153220,
+		153230,
+		30772,
+	},
+	hide_buff_list = {},
+}
+_G.pg.base.ship_data_template[900817] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 19904,
+	id = 900817,
+	max_level = 100,
+	oil_at_end = 19,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 19904,
+	type = 10,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		7,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {
+		25,
+	},
+	buff_list = {
+		19660,
+		19670,
+		19680,
+		19002,
+	},
+	buff_list_display = {
+		19660,
+		19670,
+		19680,
+		19002,
+	},
+	hide_buff_list = {
+		2,
+		340,
+	},
 }
 _G.pg.base.ship_data_template[900907] = {
 	can_get_proficency = 1,
@@ -152048,6 +153176,193 @@ _G.pg.base.ship_data_template[9705104] = {
 	},
 	hide_buff_list = {
 		2,
+		340,
+	},
+}
+_G.pg.base.ship_data_template[9705111] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 970511,
+	id = 9705111,
+	max_level = 100,
+	oil_at_end = 16,
+	oil_at_start = 1,
+	star = 3,
+	star_max = 6,
+	strengthen_id = 970511,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {},
+	buff_list_display = {
+		802480,
+		802490,
+		802500,
+		802511,
+	},
+	hide_buff_list = {
+		340,
+	},
+}
+_G.pg.base.ship_data_template[9705112] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 970511,
+	id = 9705112,
+	max_level = 100,
+	oil_at_end = 16,
+	oil_at_start = 1,
+	star = 4,
+	star_max = 6,
+	strengthen_id = 970511,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {
+		802511,
+	},
+	buff_list_display = {
+		802480,
+		802490,
+		802500,
+		802511,
+	},
+	hide_buff_list = {
+		340,
+	},
+}
+_G.pg.base.ship_data_template[9705113] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 970511,
+	id = 9705113,
+	max_level = 100,
+	oil_at_end = 16,
+	oil_at_start = 1,
+	star = 5,
+	star_max = 6,
+	strengthen_id = 970511,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {
+		802511,
+	},
+	buff_list_display = {
+		802480,
+		802490,
+		802500,
+		802511,
+	},
+	hide_buff_list = {
+		340,
+	},
+}
+_G.pg.base.ship_data_template[9705114] = {
+	can_get_proficency = 1,
+	energy = 150,
+	equip_id_1 = 0,
+	equip_id_2 = 0,
+	equip_id_3 = 0,
+	group_type = 970511,
+	id = 9705114,
+	max_level = 100,
+	oil_at_end = 16,
+	oil_at_start = 1,
+	star = 6,
+	star_max = 6,
+	strengthen_id = 970511,
+	type = 5,
+	specific_type = {},
+	equip_1 = {
+		4,
+	},
+	equip_2 = {
+		1,
+		2,
+	},
+	equip_3 = {
+		6,
+		21,
+	},
+	equip_4 = {
+		10,
+	},
+	equip_5 = {
+		10,
+	},
+	airassist_time = {},
+	buff_list = {
+		802512,
+	},
+	buff_list_display = {
+		802480,
+		802490,
+		802500,
+		802512,
+	},
+	hide_buff_list = {
+		1,
 		340,
 	},
 }

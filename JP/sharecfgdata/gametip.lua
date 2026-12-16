@@ -17306,6 +17306,9 @@ _G.pg.base.gametip.battle_text_benningdun_1 = {
 _G.pg.base.gametip.battle_text_benningdun_2 = {
 	tip = "風が<color=#ffaa2b>東へ</color>吹いている……",
 }
+_G.pg.base.gametip.battle_text_kongxiang_1 = {
+	tip = "戦術シミュレーション-主力艦隊装填加速",
+}
 _G.pg.base.gametip.series_enemy_mood = {
 	tip = "戦意低下",
 }
@@ -18818,6 +18821,15 @@ _G.pg.base.gametip.flagship_display_mode_2 = {
 }
 _G.pg.base.gametip.flagship_display_mode_3 = {
 	tip = "全て表示",
+}
+_G.pg.base.gametip.flagship_display_mode_cg_1 = {
+	tip = "紀念を非表示 ",
+}
+_G.pg.base.gametip.flagship_display_mode_cg_2 = {
+	tip = "紀念のみ表示",
+}
+_G.pg.base.gametip.flagship_display_mode_cg_3 = {
+	tip = "両方表示",
 }
 _G.pg.base.gametip.flagship_educate_slot_lock_tip = {
 	tip = "<color=#39bfff>「TB育成」</color>の任意のチュートリアルクリア後に機能が開放されます",
@@ -20728,6 +20740,13 @@ _G.pg.base.gametip.UrExchange_Pt_help = {
 	tip = {
 		{
 			info = "イベントバナーでの交換とイベントショップと同様にカウントされます。\n合計で2回のみ交換できます。\n1回目：URチケット×200；2回目：URチケット×300。",
+		},
+	},
+}
+_G.pg.base.gametip.UrExchange_Pt_NPC_help = {
+	tip = {
+		{
+			info = "「正式加入」ボタンをタップするとUR交換チケットを消費して、「ル・ファンタスク」を正式加入させることができます。\n「正式加入」はURチケットを200消費します。また、正式加入済みの「ル・ファンタスク」を所持している状態で「正式加入」をタップすると、1回だけさらにURチケットを300消費して追加で「ル・ファンタスク」を1体入手できます。\n本ページの「正式加入」をタップした場合、イベントショップで「ル・ファンタスク」と交換したのと同じ扱いになります。",
 		},
 	},
 }
@@ -29126,6 +29145,9 @@ _G.pg.base.gametip.exchange_code_after_time = {
 _G.pg.base.gametip.exchange_code_skin_tip = {
 	tip = "着せ替え",
 }
+_G.pg.base.gametip.exchange_code_outside_valid_period = {
+	tip = "このシリアルコードは$1から$2まで利用可能です",
+}
 _G.pg.base.gametip.battlepass_main_tip_2606 = {
 	tip = "2026/6/1-2026/7/31キャンペーン期間中、シーズン任務累計<icon name=pt w=0.5 h=0.5/>入手報酬で<color=#854747>「ケーニヒスベルク(META)」</color>などを入手可能",
 }
@@ -31323,10 +31345,10 @@ _G.pg.base.gametip.auto_chapter_unlock_tip_series = {
 	tip = "自動攻略モードで完全自動で海域1回クリアして開放",
 }
 _G.pg.base.gametip.easter_egg_complate = {
-	tip = "",
+	tip = "クリア進捗",
 }
 _G.pg.base.gametip.easter_egg_tips = {
-	tip = "",
+	tip = "隠し要素を集めて報酬を手に入れよう",
 }
 _G.pg.base.gametip.entrance_maintain = {
 	tip = "準備中です",
@@ -31373,5 +31395,117 @@ _G.pg.base.gametip["261210_story_title"] = {
 }
 _G.pg.base.gametip["261210_story_title_en"] = {
 	tip = "Prelude of the Entombed",
+}
+_G.pg.base.gametip.npc_time_tip = {
+	tip = "仮加入キャラが秘書艦枠に設定されています\n正式加入期限は$1日後までとなります",
+}
+_G.pg.base.gametip.npc_time_over = {
+	tip = "秘書艦枠に設定されている$1（仮加入）は正式加入期限が過ぎたため、\n秘書艦枠から外されました",
+}
+_G.pg.base.gametip.npc_time_skip_btn_txt = {
+	tip = "イベント",
+}
+_G.pg.base.gametip.npc_time_over_and_replace = {
+	tip = "秘書艦枠に設定されている$1（仮加入）は正式加入期限が過ぎたため、\n$2に変更されました",
+}
+_G.pg.base.gametip.cg_skin_shop_buy_time_out = {
+	tip = "販売期間外の紀念です",
+}
+_G.pg.base.gametip.cg_skin_toggle_item = {
+	tip = "紀念",
+}
+_G.pg.base.gametip.cg_skin_title = {
+	tip = "紀念",
+}
+_G.pg.base.gametip.chapter_tip_change_special_on = {
+	tip = "特殊陣形に変更：$1",
+}
+_G.pg.base.gametip.chapter_tip_change_special_off = {
+	tip = "陣形変更条件に満たしていないため、$1に変更しました",
+}
+_G.pg.base.gametip.chapter_tip_change_special_ban = {
+	tip = "陣形変更条件に満たしていません",
+}
+_G.pg.base.gametip.kongxiang_activity_end_prompt = {
+	tip = "着せ替え「空想のシンデレラ」入手済み",
+}
+_G.pg.base.gametip.CarRacingGame_Pause_Text = {
+	tip = "ゲーム再開",
+}
+_G.pg.base.gametip.CarRacingGame_Leave_Text = {
+	tip = "ゲームを終了するとプレイ状況が失われます。\nゲームを終了しますか？",
+}
+_G.pg.base.gametip.CarRacingGame_Settlement_This_Text = {
+	tip = "現在記録",
+}
+_G.pg.base.gametip.CarRacingGame_Settlement_best_Text = {
+	tip = "最高記録",
+}
+_G.pg.base.gametip.CarRacingGame_Settlement_Time_Text = {
+	tip = "自動カメラ追従",
+}
+_G.pg.base.gametip.carracing_minigame_ranktext = {
+	tip = "現在順位",
+}
+_G.pg.base.gametip.carracing_minigame_timetext = {
+	tip = "クリア時間",
+}
+_G.pg.base.gametip.carracing_minigame_ranktip = {
+	tip = "フレンドと大艦隊メンバーのみ表示",
+}
+_G.pg.base.gametip.carracing_minigame_help = {
+	tip = {
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help1",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help2",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help3",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help4",
+				path = "",
+			},
+		},
+		{
+			icon = {
+				atlas = "helpbg/carracing_minigame_help5",
+				path = "",
+			},
+		},
+		ImageMode = true,
+		defaultpage = 1,
+		disableScroll = true,
+		pageMode = true,
+		windowSize = {
+			x = 1263,
+			y = 873,
+		},
+		windowPos = {
+			y = -70,
+		},
+		helpSize = {
+			x = 1176,
+			y = 1024,
+		},
+	},
+}
+_G.pg.base.gametip.carracing_minigame_own_rank = {
+	tip = "自己順位",
+}
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
+	tip = "12/24（木）メンテで開放",
 }
 
