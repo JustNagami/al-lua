@@ -253921,7 +253921,7 @@ _G.pg.base.task_data_template[27873] = {
 		"LEVEL",
 		{
 			displayMode = 2,
-			mapIdx = 1850001,
+			mapIdx = 2080001,
 		},
 	},
 }
