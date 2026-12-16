@@ -753,17 +753,17 @@ function var_0_0.GetFlagShip(arg_81_0)
 		var_81_2 = arg_81_0:GetNativeFlagShip(var_81_1)
 	end
 
-	return var_81_2
+	return var_81_2, var_81_2 and var_81_2.id or nil
 end
 
-function var_0_0.CollectionFlagShipList(arg_82_0, arg_82_1, arg_82_2)
+function var_0_0.CollectionFlagShipList(arg_82_0, arg_82_1)
 	local var_82_0 = {}
 	local var_82_1 = {}
 
 	arg_82_0:updateCharSettings()
-	arg_82_0:collectChar(var_82_1, arg_82_0:GetShipPhantomMarks(), var_82_0)
-	arg_82_0:collectEduChar(var_82_1, arg_82_0:GetShipPhantomMarks(), var_82_0)
-	arg_82_0:collectCgChar(var_82_1, arg_82_0:GetShipPhantomMarks(), var_82_0)
+	arg_82_0:collectChar(var_82_1, arg_82_1, var_82_0)
+	arg_82_0:collectEduChar(var_82_1, var_82_0)
+	arg_82_0:collectCgChar(var_82_1, var_82_0)
 
 	return var_82_0, var_82_1
 end
@@ -815,7 +815,7 @@ function var_0_0.collectChar(arg_85_0, arg_85_1, arg_85_2, arg_85_3)
 	end
 end
 
-function var_0_0.collectEduChar(arg_86_0, arg_86_1, arg_86_2, arg_86_3)
+function var_0_0.collectEduChar(arg_86_0, arg_86_1, arg_86_2)
 	local var_86_0 = getProxy(SettingsProxy):GetFlagShipDisplayMode()
 
 	if getProxy(PlayerProxy):getRawData():ExistEducateChar() and var_86_0 ~= FlAG_SHIP_DISPLAY_NO_EDUCATECHAR then
@@ -824,11 +824,11 @@ function var_0_0.collectEduChar(arg_86_0, arg_86_1, arg_86_2, arg_86_3)
 		local var_86_1 = getProxy(PlayerProxy):getRawData():GetEducateCharacter()
 		local var_86_2 = VirtualEducateCharShip.New(var_86_1)
 
-		arg_86_3[PlayerVitaeShipsPage.EDUCATE_CHAR_SLOT_ID] = var_86_2
+		arg_86_2[PlayerVitaeShipsPage.EDUCATE_CHAR_SLOT_ID] = var_86_2
 	end
 end
 
-function var_0_0.collectCgChar(arg_87_0, arg_87_1, arg_87_2, arg_87_3)
+function var_0_0.collectCgChar(arg_87_0, arg_87_1, arg_87_2)
 	local var_87_0 = getProxy(PlayerProxy):getRawData():ExistCgChar()
 	local var_87_1 = getProxy(SettingsProxy):GetFlagCgShipDisplayMode()
 
@@ -838,35 +838,53 @@ function var_0_0.collectCgChar(arg_87_0, arg_87_1, arg_87_2, arg_87_3)
 		local var_87_2 = getProxy(PlayerProxy):getRawData():GetCgCharacter()
 		local var_87_3 = VirtualCgCharShip.New(var_87_2)
 
-		arg_87_3[PlayerVitaeShipsPage.CG_CHAR_SLOT_ID] = var_87_3
+		arg_87_2[PlayerVitaeShipsPage.CG_CHAR_SLOT_ID] = var_87_3
 	end
 end
 
-function var_0_0.fillterRawShip(arg_88_0, arg_88_1, arg_88_2, arg_88_3)
-	local var_88_0 = getProxy(SettingsProxy)
+function var_0_0.randomSecretarySlot(arg_88_0, arg_88_1, arg_88_2)
+	local var_88_0 = getProxy(PlayerProxy)
 
-	if getProxy(PlayerProxy):getFlag("random_skin") then
-		local var_88_1 = math.random(#arg_88_2)
-
-		arg_88_3 = arg_88_2[var_88_1]
-
-		var_88_0:setCurrentSecretaryIndex(var_88_1)
-		getProxy(PlayerProxy):setFlag("random_skin", false)
+	if not var_88_0:getFlag("random_skin") then
+		return arg_88_2
 	end
 
-	local var_88_2 = arg_88_1[arg_88_3]
+	var_88_0:setFlag("random_skin", false)
+
+	if not arg_88_1 or #arg_88_1 <= 0 then
+		return arg_88_2
+	end
+
+	local var_88_1 = arg_88_1[math.random(#arg_88_1)]
+	local var_88_2 = table.indexof(PlayerVitaeShipsPage.GetSlotIndexList(), var_88_1)
 
 	if not var_88_2 then
-		local var_88_3 = PlayerVitaeShipsPage.GetSlotIndexList()
-		local var_88_4 = table.indexof(var_88_3, arg_88_3)
+		return arg_88_2
+	end
 
-		if var_88_4 and var_88_4 > 0 then
-			for iter_88_0 = var_88_4 + 1 > #var_88_3 and 1 or var_88_4 + 1, #var_88_3 do
-				arg_88_3 = var_88_3[iter_88_0]
-				var_88_2 = arg_88_1[arg_88_3]
+	getProxy(SettingsProxy):setCurrentSecretaryIndex(var_88_2)
 
-				if var_88_2 then
-					var_88_0:setCurrentSecretaryIndex(iter_88_0)
+	return var_88_1
+end
+
+function var_0_0.fillterRawShip(arg_89_0, arg_89_1, arg_89_2, arg_89_3)
+	local var_89_0 = getProxy(SettingsProxy)
+
+	arg_89_3 = arg_89_0:randomSecretarySlot(arg_89_2, arg_89_3)
+
+	local var_89_1 = arg_89_1[arg_89_3]
+
+	if not var_89_1 then
+		local var_89_2 = PlayerVitaeShipsPage.GetSlotIndexList()
+		local var_89_3 = table.indexof(var_89_2, arg_89_3)
+
+		if var_89_3 and var_89_3 > 0 then
+			for iter_89_0 = var_89_3 + 1 > #var_89_2 and 1 or var_89_3 + 1, #var_89_2 do
+				arg_89_3 = var_89_2[iter_89_0]
+				var_89_1 = arg_89_1[arg_89_3]
+
+				if var_89_1 then
+					var_89_0:setCurrentSecretaryIndex(iter_89_0)
 
 					break
 				end
@@ -874,89 +892,69 @@ function var_0_0.fillterRawShip(arg_88_0, arg_88_1, arg_88_2, arg_88_3)
 		end
 	end
 
-	if not var_88_2 then
-		arg_88_3 = 1
+	if not var_89_1 then
+		arg_89_3 = 1
 
-		var_88_0:setCurrentSecretaryIndex(arg_88_3)
+		var_89_0:setCurrentSecretaryIndex(arg_89_3)
 
-		var_88_2 = arg_88_1[arg_88_3]
+		var_89_1 = arg_89_1[arg_89_3]
 	end
 
-	return var_88_2
+	return var_89_1
 end
 
-function var_0_0.GetSecretaryShip(arg_89_0, arg_89_1)
-	arg_89_1 = arg_89_1 and arg_89_1 or 1
+function var_0_0.GetSecretaryShip(arg_90_0, arg_90_1)
+	arg_90_1 = arg_90_1 and arg_90_1 or 1
 
-	local var_89_0 = arg_89_0:GetShipPhantomMarks()
-	local var_89_1 = {}
-	local var_89_2 = {}
-	local var_89_3 = getProxy(BayProxy)
+	local var_90_0 = arg_90_0:GetShipPhantomMarks()
+	local var_90_1 = {}
+	local var_90_2 = getProxy(BayProxy)
 
-	for iter_89_0, iter_89_1 in ipairs(var_89_0) do
-		var_89_1[iter_89_0] = false
+	for iter_90_0, iter_90_1 in ipairs(var_90_0) do
+		var_90_1[iter_90_0] = false
 
-		local var_89_4 = var_89_3:GetShipPhantom(iter_89_1)
+		local var_90_3 = var_90_2:GetShipPhantom(iter_90_1)
 
-		if var_89_4 then
-			var_89_1[iter_89_0] = var_89_4
+		if var_90_3 then
+			var_90_1[iter_90_0] = var_90_3
 		end
-
-		table.insert(var_89_2, iter_89_0)
 	end
 
-	if var_89_1[arg_89_1] then
-		return var_89_1[arg_89_1]
+	if var_90_1[arg_90_1] then
+		return var_90_1[arg_90_1]
 	end
 
-	local var_89_5
+	local var_90_4
 
-	for iter_89_2, iter_89_3 in ipairs(var_89_1) do
-		if iter_89_3 then
-			var_89_5 = iter_89_3
+	for iter_90_2, iter_90_3 in ipairs(var_90_1) do
+		if iter_90_3 then
+			var_90_4 = iter_90_3
 
 			break
 		end
 	end
 
-	return var_89_5
-end
-
-function var_0_0.GetSecAndEduFlagShip(arg_90_0, arg_90_1)
-	local var_90_0 = {}
-	local var_90_1 = {}
-
-	arg_90_0:collectChar(var_90_1, arg_90_0:GetShipPhantomMarks(), var_90_0)
-	arg_90_0:collectEduChar(var_90_1, arg_90_0:GetShipPhantomMarks(), var_90_0)
-
-	return arg_90_0:fillterRawShip(var_90_0, var_90_1, arg_90_1)
+	return var_90_4
 end
 
 function var_0_0.GetRandomFlagShip(arg_91_0, arg_91_1)
 	local var_91_0 = getProxy(SettingsProxy)
 	local var_91_1, var_91_2 = arg_91_0:CollectionFlagShipList(var_91_0:GetRandomFlagShipList())
 
-	if getProxy(PlayerProxy):getFlag("random_skin") then
-		local var_91_3 = math.random(#var_91_2)
+	arg_91_1 = arg_91_0:randomSecretarySlot(var_91_2, arg_91_1)
 
-		arg_91_1 = var_91_2[var_91_3]
+	local var_91_3 = var_91_1[arg_91_1]
 
-		var_91_0:setCurrentSecretaryIndex(var_91_3)
-		getProxy(PlayerProxy):setFlag("random_skin", false)
-	end
+	if not var_91_3 then
+		local var_91_4 = PlayerVitaeShipsPage.GetSlotIndexList()
+		local var_91_5 = table.indexof(var_91_4, arg_91_1)
 
-	local var_91_4 = var_91_1[arg_91_1]
+		if var_91_5 and var_91_5 > 0 then
+			for iter_91_0 = var_91_5 + 1, #var_91_4 do
+				arg_91_1 = var_91_4[iter_91_0]
+				var_91_3 = var_91_1[arg_91_1]
 
-	if not var_91_4 then
-		local var_91_5 = PlayerVitaeShipsPage.GetSlotIndexList()
-		local var_91_6 = table.indexof(var_91_5, arg_91_1)
-
-		if var_91_6 and var_91_6 > 0 then
-			for iter_91_0 = var_91_6 + 1, #var_91_5 do
-				arg_91_1 = var_91_5[iter_91_0]
-				var_91_4 = var_91_1[arg_91_1]
-
-				if var_91_4 then
+				if var_91_3 then
 					var_91_0:setCurrentSecretaryIndex(iter_91_0)
 
 					break
@@ -965,36 +963,36 @@ function var_0_0.GetRandomFlagShip(arg_91_0, arg_91_1)
 		end
 	end
 
-	if not var_91_4 then
-		local var_91_7 = {}
+	if not var_91_3 then
+		local var_91_6 = {}
 
 		for iter_91_1, iter_91_2 in pairs(var_91_1) do
 			if iter_91_2 then
-				table.insert(var_91_7, iter_91_1)
+				table.insert(var_91_6, iter_91_1)
 			end
 		end
 
-		if #var_91_7 > 0 then
-			arg_91_1 = var_91_7[math.random(1, #var_91_7)]
-			var_91_4 = var_91_1[arg_91_1]
+		if #var_91_6 > 0 then
+			arg_91_1 = var_91_6[math.random(1, #var_91_6)]
+			var_91_3 = var_91_1[arg_91_1]
 
-			local var_91_8 = table.indexof(var_91_2, arg_91_1)
+			local var_91_7 = table.indexof(PlayerVitaeShipsPage.GetSlotIndexList(), arg_91_1)
 
-			if var_91_8 then
-				var_91_0:setCurrentSecretaryIndex(var_91_8)
+			if var_91_7 then
+				var_91_0:setCurrentSecretaryIndex(var_91_7)
 			end
 		end
 	end
 
-	if not var_91_4 then
+	if not var_91_3 then
 		arg_91_1 = 1
 
 		var_91_0:setCurrentSecretaryIndex(arg_91_1)
 
-		var_91_4 = var_91_1[arg_91_1]
+		var_91_3 = var_91_1[arg_91_1]
 	end
 
-	return var_91_4
+	return var_91_3
 end
 
 function var_0_0.GetDisplayShipList(arg_92_0)
@@ -1007,9 +1005,7 @@ function var_0_0.GetDisplayShipList(arg_92_0)
 		var_92_1 = arg_92_0:GetShipPhantomMarks()
 	end
 
-	local var_92_2, var_92_3 = arg_92_0:CollectionFlagShipList(var_92_1)
-
-	return var_92_2
+	return (arg_92_0:CollectionFlagShipList(var_92_1))
 end
 
 function var_0_0.GetNextFlagShip(arg_93_0)
