@@ -186617,7 +186617,7 @@ _G.pg.base.item_virtual_data_statistics[67021] = {
 }
 _G.pg.base.item_virtual_data_statistics[67022] = {
 	album_config = "",
-	display = "「試着貸出」対象になった着せ替えを一定時間内使用可能にするチケット",
+	display = "「試着貸出」対象になった着せ替えを一定時間内使用可能にするチケット。イベント終了（2027.01.06まで）で削除されます",
 	drop_arg = "",
 	drop_gold_max = 0,
 	drop_oil_max = 0,
@@ -186626,7 +186626,7 @@ _G.pg.base.item_virtual_data_statistics[67022] = {
 	is_world = 0,
 	link_id = 0,
 	max_num = 0,
-	name = "試着貸出チケット",
+	name = "試着貸出チケット（2027.01.06まで）",
 	order = 0,
 	rarity = 4,
 	replace_item = 0,

@@ -433844,7 +433844,7 @@ _G.pg.base.chapter_template[2080006] = {
 		},
 	},
 	icon = {
-		"z46",
+		"z46_alter",
 	},
 	awards = {
 		{
@@ -438578,7 +438578,7 @@ _G.pg.base.chapter_template[2080026] = {
 		},
 	},
 	icon = {
-		"z46",
+		"z46_alter",
 	},
 	awards = {
 		{
@@ -439505,7 +439505,7 @@ _G.pg.base.chapter_template[2080041] = {
 		},
 	},
 	icon = {
-		"z46",
+		"z46_alter",
 	},
 	awards = {
 		{
