@@ -1509,12 +1509,15 @@ function var_0_0.ClearMeshPainting(arg_81_0, arg_81_1)
 		end
 	end
 
-	if arg_81_1 then
+	if arg_81_1 and arg_81_0._paintingManager then
 		arg_81_0._paintingManager:SetPaintingFadeOut(function()
 			var_81_0()
 		end)
 	else
-		arg_81_0._paintingManager:SetPaintingAlpha(0)
+		if arg_81_0._paintingManager then
+			arg_81_0._paintingManager:SetPaintingAlpha(0)
+		end
+
 		var_81_0()
 	end
 end
@@ -2905,6 +2908,8 @@ function var_0_0.willExit(arg_169_0)
 
 	if arg_169_0._paintingManager then
 		arg_169_0._paintingManager:Dispose()
+
+		arg_169_0._paintingManager = nil
 	end
 
 	if arg_169_0.interactionPreview then

@@ -102011,7 +102011,6 @@ _G.pg.base.ship_skin_template[206074] = {
 	id = 206074,
 	illustrator = -1,
 	illustrator2 = -1,
-	l2d_drag_rate = "",
 	l2d_ignore_drag = 0,
 	l2d_se = "",
 	lip_smoothing = 0,
@@ -102245,6 +102244,11 @@ _G.pg.base.ship_skin_template[206074] = {
 		20607478,
 		20607479,
 		20607480,
+	},
+	l2d_drag_rate = {
+		0.2,
+		0.2,
+		0.2,
 	},
 	get_showing = {
 		show = 1,

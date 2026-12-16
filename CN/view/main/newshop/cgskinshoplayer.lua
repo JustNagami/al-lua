@@ -22,7 +22,7 @@ function var_0_0.getResource(arg_1_0)
 		end
 	end
 
-	return ResPathSupport.UniqueLuaArr(ResPathSupport.MergeLuaArr(var_0_0.super.getResource(arg_1_0), var_1_1, var_1_0))
+	return (ResPathSupport.UniqueLuaArr(ResPathSupport.MergeLuaArr(var_0_0.super.getResource(arg_1_0), var_1_1, var_1_0)))
 end
 
 function var_0_0.getUIName(arg_2_0)

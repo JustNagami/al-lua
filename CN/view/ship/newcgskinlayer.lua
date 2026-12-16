@@ -11,8 +11,10 @@ end
 function var_0_0.getResource(arg_3_0)
 	local var_3_0 = arg_3_0.contextData.cg_list
 	local var_3_1 = {
-		CgSkin.GetCgPrint(var_3_0)
+		"ui/getrole"
 	}
+
+	table.insertto(var_3_1, CgSkin.GetCgPrint(var_3_0))
 
 	return table.insertto(var_3_1, var_0_0.super.getResource(arg_3_0))
 end

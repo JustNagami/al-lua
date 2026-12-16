@@ -31,14 +31,13 @@ function var_0_0.GetResource(arg_7_0)
 	local var_7_0 = {}
 	local var_7_1 = tonumber(arg_7_0:getCgConfig("tag"))
 
-	if var_7_1 == 1 then
-		table.insert(var_7_0, "painting/" .. arg_7_0:getCgConfig("painting"))
-	elseif var_7_1 == 2 then
+	if var_7_1 == 2 then
 		table.insert(var_7_0, "spinepainting/" .. arg_7_0:getCgConfig("painting"))
 	elseif var_7_1 == 3 then
 		table.insert(var_7_0, "live2d/" .. arg_7_0:getCgConfig("painting"))
 	end
 
+	table.insert(var_7_0, "painting/" .. arg_7_0:getCgConfig("painting"))
 	table.insert(var_7_0, "cgpaintingshopicon/" .. arg_7_0:getCgConfig("prefab"))
 
 	return var_7_0

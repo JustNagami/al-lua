@@ -24,6 +24,7 @@ function var_0_4.Init(arg_3_0)
 	arg_3_0._resCacheList = {}
 	arg_3_0._allPool = {}
 	arg_3_0._ob2Pool = {}
+	arg_3_0._pendingFXLoads = {}
 
 	local var_3_0 = GameObject()
 
@@ -54,6 +55,7 @@ function var_0_4.Clear(arg_4_0)
 	arg_4_0._resCacheList = {}
 	arg_4_0._ob2Pool = {}
 	arg_4_0._allPool = {}
+	arg_4_0._pendingFXLoads = {}
 
 	Object.Destroy(arg_4_0._poolRoot)
 
@@ -332,46 +334,71 @@ function var_0_4.InstFX(arg_32_0, arg_32_1, arg_32_2)
 	local var_32_0 = arg_32_0.GetFXPath(arg_32_1)
 	local var_32_1
 	local var_32_2 = arg_32_0._allPool[var_32_0]
+	local var_32_3 = arg_32_0._resCacheList[var_32_0]
 
 	if var_32_2 then
 		var_32_1 = arg_32_0:popPool(var_32_2, arg_32_2)
-	elseif arg_32_0._resCacheList[var_32_0] ~= nil then
-		arg_32_0:InitPool(var_32_0, arg_32_0._resCacheList[var_32_0])
+	elseif var_32_3 ~= nil and not IsNil(var_32_3) then
+		arg_32_0:InitPool(var_32_0, var_32_3)
 
-		local var_32_3 = arg_32_0._allPool[var_32_0]
+		local var_32_4 = arg_32_0._allPool[var_32_0]
 
-		var_32_1 = arg_32_0:popPool(var_32_3, arg_32_2)
+		var_32_1 = arg_32_0:popPool(var_32_4, arg_32_2)
 	else
-		LoadAnyAsync(var_32_0, "", nil, function(arg_33_0)
-			if not arg_32_0._poolRoot then
-				PoolUtil.Destroy(arg_33_0)
+		if var_32_3 ~= nil then
+			arg_32_0._resCacheList[var_32_0] = nil
+		end
 
-				return
-			else
+		if not arg_32_0._pendingFXLoads[var_32_0] then
+			local var_32_5 = {}
+			local var_32_6 = arg_32_0._poolRoot
+
+			arg_32_0._pendingFXLoads[var_32_0] = var_32_5
+
+			LoadAnyAsync(var_32_0, "", nil, function(arg_33_0)
+				if arg_32_0._pendingFXLoads[var_32_0] ~= var_32_5 or arg_32_0._poolRoot ~= var_32_6 then
+					PoolUtil.Destroy(arg_33_0)
+
+					return
+				end
+
+				arg_32_0._pendingFXLoads[var_32_0] = nil
+
+				if not var_32_6 then
+					PoolUtil.Destroy(arg_33_0)
+
+					return
+				end
+
 				assert(arg_33_0, "特效资源加载失败：" .. arg_32_1)
-				arg_32_0:InitPool(var_32_0, arg_33_0)
-			end
-		end)
+
+				if arg_32_0._allPool[var_32_0] then
+					PoolUtil.Destroy(arg_33_0)
+				else
+					arg_32_0._resCacheList[var_32_0] = arg_33_0
+
+					arg_32_0:InitPool(var_32_0, arg_33_0)
+				end
+			end)
+		end
 
 		var_32_1 = GameObject(arg_32_1 .. "临时假obj")
 
 		var_32_1:SetActive(false)
-
-		arg_32_0._resCacheList[var_32_0] = var_32_1
 	end
 
-	local var_32_4 = tf(var_32_1):Find("bullet")
+	local var_32_7 = tf(var_32_1):Find("bullet")
 
-	if var_32_4 and var_32_4:GetComponent(typeof(SpineAnim)) then
-		local var_32_5 = var_32_4:GetComponent(typeof(SpineAnim))
-		local var_32_6 = var_32_4:GetComponent("SkeletonRenderer")
-		local var_32_7 = "normal"
+	if var_32_7 and var_32_7:GetComponent(typeof(SpineAnim)) then
+		local var_32_8 = var_32_7:GetComponent(typeof(SpineAnim))
+		local var_32_9 = var_32_7:GetComponent("SkeletonRenderer")
+		local var_32_10 = "normal"
 
-		if var_32_6 then
-			var_32_7 = SpineAnimUtil.GetCharAnimDirect(var_32_6, math.sign(var_32_4.localScale.x), "normal")
+		if var_32_9 then
+			var_32_10 = SpineAnimUtil.GetCharAnimDirect(var_32_9, math.sign(var_32_7.localScale.x), "normal")
 		end
 
-		var_32_5:SetAction(var_32_7, 0, false)
+		var_32_8:SetAction(var_32_10, 0, false)
 	end
 
 	return var_32_1
@@ -1154,7 +1181,7 @@ function var_0_4.GetEnemyResource(arg_75_0)
 	return var_75_0
 end
 
-function var_0_4.GetWeaponResource(arg_77_0, arg_77_1)
+function var_0_4.GetWeaponResource(arg_77_0, arg_77_1, arg_77_2)
 	local var_77_0 = {}
 
 	if arg_77_0 == -1 then
@@ -1165,7 +1192,7 @@ function var_0_4.GetWeaponResource(arg_77_0, arg_77_1)
 
 	if var_77_1.type == var_0_2.EquipmentType.MAIN_CANNON or var_77_1.type == var_0_2.EquipmentType.SUB_CANNON or var_77_1.type == var_0_2.EquipmentType.TORPEDO or var_77_1.type == var_0_2.EquipmentType.ANTI_AIR or var_77_1.type == var_0_2.EquipmentType.ANTI_SEA or var_77_1.type == var_0_2.EquipmentType.POINT_HIT_AND_LOCK or var_77_1.type == var_0_2.EquipmentType.MANUAL_METEOR or var_77_1.type == var_0_2.EquipmentType.BOMBER_PRE_CAST_ALERT or var_77_1.type == var_0_2.EquipmentType.DEPTH_CHARGE or var_77_1.type == var_0_2.EquipmentType.MANUAL_TORPEDO or var_77_1.type == var_0_2.EquipmentType.DISPOSABLE_TORPEDO or var_77_1.type == var_0_2.EquipmentType.MANUAL_AAMISSILE or var_77_1.type == var_0_2.EquipmentType.BEAM or var_77_1.type == var_0_2.EquipmentType.SPACE_LASER or var_77_1.type == var_0_2.EquipmentType.FLEET_RANGE_ANTI_AIR or var_77_1.type == var_0_2.EquipmentType.MANUAL_MISSILE or var_77_1.type == var_0_2.EquipmentType.AUTO_MISSILE or var_77_1.type == var_0_2.EquipmentType.MISSILE then
 		for iter_77_0, iter_77_1 in ipairs(var_77_1.bullet_ID) do
-			local var_77_2 = var_0_4.GetBulletResource(iter_77_1, arg_77_1)
+			local var_77_2 = var_0_4.GetBulletResource(iter_77_1, arg_77_1, arg_77_2)
 
 			for iter_77_2, iter_77_3 in ipairs(var_77_2) do
 				var_77_0[#var_77_0 + 1] = iter_77_3
@@ -1260,8 +1287,11 @@ function var_0_4.GetEquipResource(arg_78_0, arg_78_1, arg_78_2)
 	return var_78_0
 end
 
-function var_0_4.GetBulletResource(arg_79_0, arg_79_1)
+function var_0_4.GetBulletResource(arg_79_0, arg_79_1, arg_79_2)
 	local var_79_0 = {}
+
+	arg_79_2 = arg_79_2 or {}
+
 	local var_79_1
 
 	if arg_79_1 ~= nil and arg_79_1 ~= 0 then
@@ -1309,7 +1339,7 @@ function var_0_4.GetBulletResource(arg_79_0, arg_79_1)
 
 	if var_79_2.extra_param.shrapnel then
 		for iter_79_0, iter_79_1 in ipairs(var_79_2.extra_param.shrapnel) do
-			local var_79_5 = var_0_4.GetBulletResource(iter_79_1.bullet_ID)
+			local var_79_5 = var_0_4.GetBulletResource(iter_79_1.bullet_ID, nil, arg_79_2)
 
 			for iter_79_2, iter_79_3 in ipairs(var_79_5) do
 				var_79_0[#var_79_0 + 1] = iter_79_3
@@ -1323,11 +1353,22 @@ function var_0_4.GetBulletResource(arg_79_0, arg_79_1)
 		end
 
 		if iter_79_5.buff_id then
-			local var_79_6 = var_0_0.Battle.BattleDataFunction.GetResFromBuff(iter_79_5.buff_id, 1, {})
+			local var_79_6 = var_0_1.GetResFromBuff(iter_79_5.buff_id, 1, arg_79_2, arg_79_1)
 
 			for iter_79_6, iter_79_7 in ipairs(var_79_6) do
 				var_79_0[#var_79_0 + 1] = iter_79_7
 			end
+		end
+	end
+
+	local var_79_7 = var_79_2.extra_param.buff_id
+
+	if var_79_7 then
+		local var_79_8 = var_79_2.extra_param.buff_level or 1
+		local var_79_9 = var_0_1.GetResFromBuff(var_79_7, var_79_8, arg_79_2, arg_79_1)
+
+		for iter_79_8, iter_79_9 in ipairs(var_79_9) do
+			var_79_0[#var_79_0 + 1] = iter_79_9
 		end
 	end
 

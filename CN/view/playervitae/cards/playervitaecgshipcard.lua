@@ -21,19 +21,25 @@ function var_0_0.Flush(arg_2_0)
 
 	arg_2_0.ship = var_2_1
 
-	LoadSpriteAsync("cgpaintingvitaeicon/" .. arg_2_0.ship:getPrefab(), "", function(arg_4_0)
-		if not IsNil(arg_2_0.paintingTr) then
-			arg_2_0.paintingTr:GetComponent("Image").sprite = arg_4_0
-		end
+	local var_2_3 = "cgpaintingvitaeicon/" .. string.lower(arg_2_0.ship:getPrefab())
+
+	SplitPackConst.DownloadByLuaArr({
+		var_2_3
+	}, function()
+		LoadSpriteAsync(var_2_3, "", function(arg_5_0)
+			if not IsNil(arg_2_0.paintingTr) then
+				arg_2_0.paintingTr:GetComponent("Image").sprite = arg_5_0
+			end
+		end)
 	end)
 end
 
-function var_0_0.Clear(arg_5_0)
-	if arg_5_0.ship then
+function var_0_0.Clear(arg_6_0)
+	if arg_6_0.ship then
 		-- block empty
 	end
 
-	removeOnButton(arg_5_0._tf)
+	removeOnButton(arg_6_0._tf)
 end
 
 return var_0_0
