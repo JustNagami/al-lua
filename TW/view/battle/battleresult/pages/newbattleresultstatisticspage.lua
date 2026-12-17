@@ -614,7 +614,10 @@ function var_0_0.UpdateFailedPainting(arg_63_0, arg_63_1)
 			return
 		end
 
-		Object.Instantiate(arg_64_0, arg_63_0.paintingTr).transform:SetAsFirstSibling()
+		local var_64_0 = arg_64_0
+
+		setParent(var_64_0.transform, arg_63_0.paintingTr, true)
+		var_64_0.transform:SetAsFirstSibling()
 		arg_63_1()
 	end)
 	arg_63_0:DisplayShipDialogue(var_63_0[math.random(#var_63_0)])

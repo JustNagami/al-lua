@@ -22,7 +22,7 @@ function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4)
 		end
 
 		LoadAnyAsync("template/shipcardtpl", "", nil, function(arg_3_0)
-			local var_3_0 = Instantiate(arg_3_0)
+			local var_3_0 = arg_3_0
 
 			var_1_0(var_3_0)
 		end)

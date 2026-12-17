@@ -47,7 +47,7 @@ end
 
 function var_0_0.loadPrefab(arg_7_0, arg_7_1, arg_7_2)
 	LoadAnyAsync(arg_7_1, "", nil, function(arg_8_0)
-		arg_7_2(instantiate(arg_8_0))
+		arg_7_2(arg_8_0)
 	end)
 end
 

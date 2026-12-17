@@ -279,7 +279,7 @@ function var_0_0.GetEffect(arg_35_0, arg_35_1, arg_35_2)
 			return
 		end
 
-		arg_35_2(Instantiate(arg_36_0))
+		arg_35_2(arg_36_0)
 	end)
 end
 

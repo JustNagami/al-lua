@@ -15,11 +15,10 @@ function var_0_0.IsWorking(arg_2_0)
 end
 
 function var_0_0.InstantiateObj(arg_3_0, arg_3_1, arg_3_2)
-	local var_3_0 = Object.Instantiate(arg_3_1, arg_3_2)
+	setParent(arg_3_1, arg_3_2)
+	table.insert(arg_3_0.rollBacks, arg_3_1)
 
-	table.insert(arg_3_0.rollBacks, var_3_0)
-
-	return var_3_0
+	return arg_3_1
 end
 
 function var_0_0.CloneTplTo(arg_4_0, arg_4_1, arg_4_2, arg_4_3)
