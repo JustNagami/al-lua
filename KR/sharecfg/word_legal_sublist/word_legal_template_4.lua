@@ -1165,7 +1165,12 @@ function temp()
 		로 = {
 			우 = {
 				웜 = {
-					this = true
+					this = true,
+					· = {
+						改 = {
+							this = true
+						}
+					}
 				}
 			},
 			스 = {

@@ -7,28 +7,6 @@ var_0_0.word_legal_template_8 = {}
 local var_0_1 = var_0_0.word_legal_template_8
 
 function temp()
-	var_0_1.올 = {
-		레 = {
-			그 = {
-				this = true
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.탈 = {
-		린 = {
-			this = true
-		}
-	}
-end
-
-temp()
-
-function temp()
 	var_0_1.강 = {
 		구 = {
 			트 = {
@@ -668,6 +646,36 @@ function temp()
 						}
 					}
 				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.云 = {
+		仙 = {
+			（ = {
+				后 = {
+					排 = {
+						） = {
+							this = true
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.和 = {
+		睦 = {
+			号 = {
+				this = true
 			}
 		}
 	}

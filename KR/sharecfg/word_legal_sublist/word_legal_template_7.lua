@@ -7,56 +7,6 @@ var_0_0.word_legal_template_7 = {}
 local var_0_1 = var_0_0.word_legal_template_7
 
 function temp()
-	var_0_1.론 = {
-		["("] = {
-			μ = {
-				장 = {
-					비 = {
-						[")"] = {
-							this = true
-						}
-					}
-				}
-			}
-		},
-		this = {
-			this = true
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.샤 = {
-		른 = {
-			호 = {
-				르 = {
-					스 = {
-						트 = {
-							this = true,
-							· = {
-								M = {
-									E = {
-										T = {
-											A = {
-												this = true
-											}
-										}
-									}
-								}
-							}
-						}
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
 	var_0_1.뤼 = {
 		초 = {
 			this = true
@@ -687,6 +637,28 @@ function temp()
 					this = true
 				}
 			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.올 = {
+		레 = {
+			그 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.탈 = {
+		린 = {
+			this = true
 		}
 	}
 end

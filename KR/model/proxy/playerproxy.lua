@@ -88,7 +88,7 @@ function var_0_0.register(arg_1_0)
 	arg_1_0:on(11802, function(arg_8_0)
 		local var_8_0 = arg_1_0.data:clone()
 
-		var_8_0:SetCommonFlag(arg_8_0.id, arg_8_0.value == 1)
+		var_8_0:UpdateCommonFlag(arg_8_0.id, arg_8_0.value == 1)
 		arg_1_0:updatePlayer(var_8_0)
 	end)
 end

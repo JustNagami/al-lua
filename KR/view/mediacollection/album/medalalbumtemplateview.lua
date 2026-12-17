@@ -94,8 +94,8 @@ function var_0_0.SetMedalGroupData(arg_7_0, arg_7_1)
 	for iter_7_0 = 1, arg_7_0.MEDAL_COUNT do
 		local var_7_1 = var_7_0[iter_7_0]
 
-		LoadImageSpriteAsync("activitymedal/" .. var_7_1 .. "_l", arg_7_0.slots[iter_7_0].slot, true)
-		LoadImageSpriteAsync("activitymedal/" .. var_7_1, arg_7_0.slots[iter_7_0].active, true)
+		LoadImageSpriteAsync("activitymedal/" .. var_7_1 .. "_l", "", arg_7_0.slots[iter_7_0].slot, true)
+		LoadImageSpriteAsync("activitymedal/" .. var_7_1, "", arg_7_0.slots[iter_7_0].active, true)
 	end
 end
 
@@ -110,8 +110,6 @@ end
 
 function var_0_0.init(arg_10_0)
 	arg_10_0:FindUI()
-
-	arg_10_0.loader = AutoLoader.New()
 end
 
 function var_0_0.FindUI(arg_11_0)
@@ -179,113 +177,110 @@ function var_0_0.AddListener(arg_13_0)
 			helps = var_18_0
 		})
 	end)
-	onButton(arg_13_0, arg_13_0.medalLock, function()
-		local var_19_0 = arg_13_0.currentMedalGroup:getConfig("item_show")[2]
-		local var_19_1 = {
-			type = var_19_0[1],
-			id = var_19_0[2],
-			count = var_19_0[3]
-		}
 
-		arg_13_0:emit(BaseUI.ON_DROP, var_19_1)
+	local function var_13_0(arg_19_0)
+		local var_19_0 = arg_13_0.currentMedalGroup:getConfig("item_show")
+		local var_19_1 = var_19_0 and var_19_0[arg_19_0]
+
+		if not var_19_1 or not var_19_1[1] then
+			return
+		end
+
+		arg_13_0:emit(BaseUI.ON_DROP, Drop.Create(var_19_1))
+	end
+
+	onButton(arg_13_0, arg_13_0.medalLock, function()
+		var_13_0(2)
 	end, SFX_PANEL)
 
 	if arg_13_0.trophyLock then
 		onButton(arg_13_0, arg_13_0.trophyLock, function()
-			local var_20_0 = arg_13_0.currentMedalGroup:getConfig("item_show")[1]
-			local var_20_1 = {
-				type = var_20_0[1],
-				id = var_20_0[2],
-				count = var_20_0[3]
-			}
-
-			arg_13_0:emit(BaseUI.ON_DROP, var_20_1)
+			var_13_0(1)
 		end, SFX_PANEL)
 	end
 end
 
-function var_0_0.showMedalView(arg_21_0, arg_21_1)
-	arg_21_0.medalDetailView:SetCurrentIndex(arg_21_1)
-	arg_21_0.medalDetailView:UpdateMedal()
-	arg_21_0.medalDetailView:SetActive(true)
+function var_0_0.showMedalView(arg_22_0, arg_22_1)
+	arg_22_0.medalDetailView:SetCurrentIndex(arg_22_1)
+	arg_22_0.medalDetailView:UpdateMedal()
+	arg_22_0.medalDetailView:SetActive(true)
 end
 
-function var_0_0.showTaskView(arg_22_0)
-	arg_22_0.medalTaskView:ShowMedalTask()
-	arg_22_0.medalTaskView:SetActive(true)
+function var_0_0.showTaskView(arg_23_0)
+	arg_23_0.medalTaskView:ShowMedalTask()
+	arg_23_0.medalTaskView:SetActive(true)
 end
 
-function var_0_0.UpdateView(arg_23_0)
-	local var_23_0 = arg_23_0.currentMedalGroup:GetMedalIds()
-	local var_23_1 = arg_23_0.currentMedalGroup:GetMedalList()
+function var_0_0.UpdateView(arg_24_0)
+	local var_24_0 = arg_24_0.currentMedalGroup:GetMedalIds()
+	local var_24_1 = arg_24_0.currentMedalGroup:GetMedalList()
 
-	for iter_23_0 = 1, arg_23_0.MEDAL_COUNT do
-		local var_23_2 = var_23_0[iter_23_0]
-		local var_23_3 = arg_23_0.slots[iter_23_0]
+	for iter_24_0 = 1, arg_24_0.MEDAL_COUNT do
+		local var_24_2 = var_24_0[iter_24_0]
+		local var_24_3 = arg_24_0.slots[iter_24_0]
 
-		if var_23_1[var_23_2].timeStamp then
-			setActive(var_23_3.active, true)
+		if var_24_1[var_24_2].timeStamp then
+			setActive(var_24_3.active, true)
 		else
-			setActive(var_23_3.active, false)
+			setActive(var_24_3.active, false)
 		end
 	end
 
-	if arg_23_0.trophyLock then
-		arg_23_0.trophyLock:GetComponent(typeof(Image)).enabled = not arg_23_0:OwnTrophy()
+	if arg_24_0.trophyLock then
+		arg_24_0.trophyLock:GetComponent(typeof(Image)).enabled = not arg_24_0:OwnTrophy()
 	end
 
-	arg_23_0.medalLock:GetComponent(typeof(Image)).enabled = not arg_23_0:OwnMedal()
+	arg_24_0.medalLock:GetComponent(typeof(Image)).enabled = not arg_24_0:OwnMedal()
 
-	setActive(arg_23_0.taskBtn, arg_23_0.currentMedalGroup:GetMedalGroupState() == ActivityMedalGroup.STATE_ACTIVE)
+	setActive(arg_24_0.taskBtn, arg_24_0.currentMedalGroup:GetMedalGroupState() == ActivityMedalGroup.STATE_ACTIVE)
 end
 
-function var_0_0.OwnTrophy(arg_24_0)
-	local var_24_0 = arg_24_0.currentMedalGroup:getConfig("task_show")
-	local var_24_1 = -1
-
-	if var_24_0 and type(var_24_0) == "table" then
-		var_24_1 = var_24_0[1]
-	end
-
-	if var_24_1 <= 0 then
-		return false
-	end
-
-	local var_24_2 = pg.task_data_template[var_24_1].award_display[1]
-
-	return Task.OwnSpAward(var_24_2)
-end
-
-function var_0_0.OwnMedal(arg_25_0)
+function var_0_0.OwnTrophy(arg_25_0)
 	local var_25_0 = arg_25_0.currentMedalGroup:getConfig("task_show")
 	local var_25_1 = -1
 
 	if var_25_0 and type(var_25_0) == "table" then
-		var_25_1 = var_25_0[2]
+		var_25_1 = var_25_0[1]
 	end
 
 	if var_25_1 <= 0 then
 		return false
 	end
 
-	local var_25_2 = pg.task_data_template[var_25_1].award_display
-	local var_25_3 = var_25_2[#var_25_2]
+	local var_25_2 = pg.task_data_template[var_25_1].award_display[1]
 
-	return Task.OwnSpAward(var_25_3)
+	return Task.OwnSpAward(var_25_2)
 end
 
-function var_0_0.FlushTaskPanel(arg_26_0)
-	arg_26_0.medalTaskView:SetMedalGroup(arg_26_0.currentMedalGroup)
-	arg_26_0.medalTaskView:ShowMedalTask()
+function var_0_0.OwnMedal(arg_26_0)
+	local var_26_0 = arg_26_0.currentMedalGroup:getConfig("task_show")
+	local var_26_1 = -1
+
+	if var_26_0 and type(var_26_0) == "table" then
+		var_26_1 = var_26_0[2]
+	end
+
+	if var_26_1 <= 0 then
+		return false
+	end
+
+	local var_26_2 = pg.task_data_template[var_26_1].award_display
+	local var_26_3 = var_26_2[#var_26_2]
+
+	return Task.OwnSpAward(var_26_3)
 end
 
-function var_0_0.willExit(arg_27_0)
-	arg_27_0.medalDetailView:SetActive(false)
-	arg_27_0.medalTaskView:SetActive(false)
-	arg_27_0.medalDetailView:Dispose()
-	arg_27_0.medalTaskView:Dispose()
-	pg.UIMgr.GetInstance():UnOverlayPanel(arg_27_0._tf)
-	arg_27_0.loader:Clear()
+function var_0_0.FlushTaskPanel(arg_27_0)
+	arg_27_0.medalTaskView:SetMedalGroup(arg_27_0.currentMedalGroup)
+	arg_27_0.medalTaskView:ShowMedalTask()
+end
+
+function var_0_0.willExit(arg_28_0)
+	arg_28_0.medalDetailView:SetActive(false)
+	arg_28_0.medalTaskView:SetActive(false)
+	arg_28_0.medalDetailView:Dispose()
+	arg_28_0.medalTaskView:Dispose()
+	pg.UIMgr.GetInstance():UnOverlayPanel(arg_28_0._tf)
 end
 
 return var_0_0

@@ -64,7 +64,9 @@ var_0_1.ANCHORS_TYPE = {
 }
 
 function var_0_1.Init(arg_1_0)
-	PoolMgr.GetInstance():GetUI("ShareUI", false, function(arg_2_0)
+	arg_1_0._loader = var_0_0.AutoLoaderMgr.GetInstance():GetAutoLoader(nil, nil)
+
+	arg_1_0._loader:GetPrefab("ui/ShareUI", "", false, function(arg_2_0)
 		arg_1_0.go = arg_2_0
 
 		arg_1_0.go:SetActive(false)
@@ -394,7 +396,10 @@ function var_0_1.Dispose(arg_26_0)
 		var_0_0.UIMgr.GetInstance():UnOverlayPanel(arg_26_0.panel, arg_26_0.tr)
 	end
 
-	PoolMgr.GetInstance():ReturnUI("ShareUI", arg_26_0.go)
+	var_0_0.AutoLoaderMgr.GetInstance():ReleaseAutoLoader(tostring(arg_26_0._loader))
+
+	arg_26_0._loader = nil
+
 	var_0_0.DelegateInfo.Dispose(arg_26_0)
 
 	arg_26_0.go = nil

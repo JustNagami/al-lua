@@ -7,40 +7,6 @@ var_0_0.word_legal_template_6 = {}
 local var_0_1 = var_0_0.word_legal_template_6
 
 function temp()
-	var_0_1.킹 = {
-		[" "] = {
-			조 = {
-				지 = {
-					[" "] = {
-						["5"] = {
-							세 = {
-								this = true
-							}
-						}
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.밸 = {
-		리 = {
-			언 = {
-				트 = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
 	var_0_1.유 = {
 		니 = {
 			콘 = {
@@ -1098,6 +1064,56 @@ function temp()
 		},
 		켄 = {
 			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.론 = {
+		["("] = {
+			μ = {
+				장 = {
+					비 = {
+						[")"] = {
+							this = true
+						}
+					}
+				}
+			}
+		},
+		this = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.샤 = {
+		른 = {
+			호 = {
+				르 = {
+					스 = {
+						트 = {
+							this = true,
+							· = {
+								M = {
+									E = {
+										T = {
+											A = {
+												this = true
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 end

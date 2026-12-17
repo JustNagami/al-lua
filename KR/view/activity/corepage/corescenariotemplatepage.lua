@@ -1,5 +1,4 @@
 local var_0_0 = class("CoreScenarioTemplatePage", import("view.base.BaseSubView"))
-local var_0_1 = import("Mgr/Pool/PoolPlural")
 
 var_0_0.LINE_COLOR = {
 	"43536c",
@@ -51,17 +50,17 @@ function var_0_0.OnInit(arg_2_0)
 	setActive(arg_2_0.unreleasedNodeTpl, false)
 
 	arg_2_0.pools = {
-		[arg_2_0.storyNodeTpl] = var_0_1.New(go(arg_2_0.storyNodeTpl), 0),
-		[arg_2_0.oneLineTpl] = var_0_1.New(go(arg_2_0.oneLineTpl), 0),
-		[arg_2_0.branchHeadTpl] = var_0_1.New(go(arg_2_0.branchHeadTpl), 0),
-		[arg_2_0.branchCenterTpl] = var_0_1.New(go(arg_2_0.branchCenterTpl), 0),
-		[arg_2_0.branchUpTpl] = var_0_1.New(go(arg_2_0.branchUpTpl), 0),
-		[arg_2_0.branchDownTpl] = var_0_1.New(go(arg_2_0.branchDownTpl), 0),
-		[arg_2_0.unionTailTpl] = var_0_1.New(go(arg_2_0.unionTailTpl), 0),
-		[arg_2_0.unionCenterTpl] = var_0_1.New(go(arg_2_0.unionCenterTpl), 0),
-		[arg_2_0.unionUpTpl] = var_0_1.New(go(arg_2_0.unionUpTpl), 0),
-		[arg_2_0.unionDownTpl] = var_0_1.New(go(arg_2_0.unionDownTpl), 0),
-		[arg_2_0.unreleasedNodeTpl] = var_0_1.New(go(arg_2_0.unreleasedNodeTpl), 0)
+		[arg_2_0.storyNodeTpl] = PoolUtil.New(go(arg_2_0.storyNodeTpl), 0),
+		[arg_2_0.oneLineTpl] = PoolUtil.New(go(arg_2_0.oneLineTpl), 0),
+		[arg_2_0.branchHeadTpl] = PoolUtil.New(go(arg_2_0.branchHeadTpl), 0),
+		[arg_2_0.branchCenterTpl] = PoolUtil.New(go(arg_2_0.branchCenterTpl), 0),
+		[arg_2_0.branchUpTpl] = PoolUtil.New(go(arg_2_0.branchUpTpl), 0),
+		[arg_2_0.branchDownTpl] = PoolUtil.New(go(arg_2_0.branchDownTpl), 0),
+		[arg_2_0.unionTailTpl] = PoolUtil.New(go(arg_2_0.unionTailTpl), 0),
+		[arg_2_0.unionCenterTpl] = PoolUtil.New(go(arg_2_0.unionCenterTpl), 0),
+		[arg_2_0.unionUpTpl] = PoolUtil.New(go(arg_2_0.unionUpTpl), 0),
+		[arg_2_0.unionDownTpl] = PoolUtil.New(go(arg_2_0.unionDownTpl), 0),
+		[arg_2_0.unreleasedNodeTpl] = PoolUtil.New(go(arg_2_0.unreleasedNodeTpl), 0)
 	}
 	arg_2_0.nodeTplWidth = arg_2_0.storyNodeTpl.rect.width
 	arg_2_0.oneLineWidth = arg_2_0.oneLineTpl.rect.width
@@ -86,9 +85,7 @@ function var_0_0.OnInit(arg_2_0)
 	end, SFX_PANEL)
 	setText(arg_2_0._tf:Find("TopPage/Desc/Desc"), i18n("series_enemy_storyreward"))
 
-	arg_2_0.mapGroup = {}
 	arg_2_0.currentBG = nil
-	arg_2_0.loader = AutoLoader.New()
 end
 
 function var_0_0.SetCoreStoryPage(arg_5_0, arg_5_1)
@@ -181,9 +178,9 @@ function var_0_0.RecyclePools(arg_13_0)
 	arg_13_0.storyNodeTFsById = {}
 end
 
-local var_0_2 = 1
-local var_0_3 = 2
-local var_0_4 = 3
+local var_0_1 = 1
+local var_0_2 = 2
+local var_0_3 = 3
 
 function var_0_0.UpdateStoryNodeStatus(arg_14_0)
 	local var_14_0 = 0
@@ -203,7 +200,7 @@ function var_0_0.UpdateStoryNodeStatus(arg_14_0)
 		local var_14_7 = var_14_6:GetConfigID()
 		local var_14_8 = var_14_6:GetPreEvent()
 		local var_14_9 = true
-		local var_14_10 = var_0_2
+		local var_14_10 = var_0_1
 		local var_14_11 = var_14_6:GetStoryName()
 		local var_14_12 = false
 
@@ -242,7 +239,7 @@ function var_0_0.UpdateStoryNodeStatus(arg_14_0)
 					var_16_0 = var_16_4 <= var_16_5
 					var_14_4[var_14_7].reuqire = var_16_4
 				elseif arg_16_0[1] == ActivitySpStoryNode.CONDITION.PRE_PASSED then
-					var_16_0 = var_14_4[var_14_6:GetPreEvent()].status == var_0_4
+					var_16_0 = var_14_4[var_14_6:GetPreEvent()].status == var_0_3
 				elseif arg_16_0[1] == ActivitySpStoryNode.CONDITION.TASK_FINISHED then
 					local var_16_6 = var_14_3:getFinishTaskById(arg_16_0[2]) ~= nil
 
@@ -264,9 +261,9 @@ function var_0_0.UpdateStoryNodeStatus(arg_14_0)
 		end
 
 		if var_14_12 then
-			var_14_10 = var_0_4
-		elseif var_14_9 then
 			var_14_10 = var_0_3
+		elseif var_14_9 then
+			var_14_10 = var_0_2
 		end
 
 		var_14_4[var_14_7].status = var_14_10
@@ -280,12 +277,12 @@ function var_0_0.checkRequireBlock(arg_18_0, arg_18_1)
 	local var_18_0 = arg_18_1:GetConfigID()
 	local var_18_1 = arg_18_0.storyNodeStatus[var_18_0]
 
-	if var_18_1.reuqire and var_18_1.status ~= var_0_4 and arg_18_1:GetCleanAnimator() then
-		if var_18_1.status == var_0_2 then
+	if var_18_1.reuqire and var_18_1.status ~= var_0_3 and arg_18_1:GetCleanAnimator() then
+		if var_18_1.status == var_0_1 then
 			arg_18_0.spStoryUnreleasedNode = arg_18_1
 
 			return false
-		elseif var_18_1.status == var_0_3 then
+		elseif var_18_1.status == var_0_2 then
 			local var_18_2 = getProxy(PlayerProxy):getRawData().id
 
 			if PlayerPrefs.GetInt("player_" .. var_18_2 .. "_activity_spStoryNodeID_" .. var_18_0 .. "_unlock", 0) == 0 then
@@ -734,7 +731,7 @@ function var_0_0.UpdateStory(arg_19_0, arg_19_1)
 			var_19_18 = arg_19_0.spStoryUnlockNode:GetCleanAnimator()
 		end
 
-		ResourceMgr.Inst:getAssetAsync("ui/" .. var_19_18, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function(arg_36_0)
+		LoadAnyAsync("ui/" .. var_19_18, "", nil, function(arg_36_0)
 			local var_36_0 = Instantiate(arg_36_0)
 			local var_36_1 = Vector3.New(-525, 0, 0)
 
@@ -742,7 +739,7 @@ function var_0_0.UpdateStory(arg_19_0, arg_19_1)
 
 			setParent(var_36_0, var_19_17)
 			WorldConst.ArrayEffectOrder(var_19_17, 200)
-		end), true, true)
+		end)
 	end
 
 	arg_19_0.spStoryUnreleasedNode = nil
@@ -769,7 +766,7 @@ function var_0_0.UpdateStory(arg_19_0, arg_19_1)
 				setTextColor(var_19_26, Color.NewHex(var_19_27[var_19_24]))
 			end
 
-			if var_19_24 == var_0_2 then
+			if var_19_24 == var_0_1 then
 				local var_19_29 = var_19_22:GetUnlockDesc()
 				local var_19_30 = ""
 
@@ -798,27 +795,27 @@ function var_0_0.UpdateStory(arg_19_0, arg_19_1)
 
 			local var_19_32 = var_19_22:GetType()
 
-			setActive(var_19_25:Find("circle/lock"), var_19_24 == var_0_2)
+			setActive(var_19_25:Find("circle/lock"), var_19_24 == var_0_1)
 
-			if var_19_24 == var_0_2 then
+			if var_19_24 == var_0_1 then
 				setActive(var_19_25:Find("circle/Story"), false)
 				setActive(var_19_25:Find("circle/Battle"), false)
 				setText(var_19_25:Find(""))
 			elseif var_19_32 == ActivitySpStoryNode.NODE_TYPE.STORY then
 				setActive(var_19_25:Find("circle/Story"), var_19_32 == ActivitySpStoryNode.NODE_TYPE.STORY)
 				setActive(var_19_25:Find("circle/Battle"), var_19_32 == ActivitySpStoryNode.NODE_TYPE.BATTLE)
-				setActive(var_19_25:Find("circle/Story/Done"), var_19_24 == var_0_4)
+				setActive(var_19_25:Find("circle/Story/Done"), var_19_24 == var_0_3)
 			elseif var_19_32 == ActivitySpStoryNode.NODE_TYPE.BATTLE then
 				setActive(var_19_25:Find("circle/Story"), var_19_32 == ActivitySpStoryNode.NODE_TYPE.STORY)
 				setActive(var_19_25:Find("circle/Battle"), var_19_32 == ActivitySpStoryNode.NODE_TYPE.BATTLE)
-				setActive(var_19_25:Find("circle/Battle/Done"), var_19_24 == var_0_4)
+				setActive(var_19_25:Find("circle/Battle/Done"), var_19_24 == var_0_3)
 			end
 
-			setActive(var_19_25:Find("circle/bk/Inactive"), var_19_24 == var_0_2)
-			setActive(var_19_25:Find("circle/bk/Active"), var_19_24 == var_0_3)
-			setActive(var_19_25:Find("circle/bk/Readed"), var_19_24 == var_0_4)
-			setActive(var_19_25:Find("info/bk/BG/Inactive"), var_19_24 == var_0_2)
-			setActive(var_19_25:Find("info/bk/BG/Active"), var_19_24 ~= var_0_2)
+			setActive(var_19_25:Find("circle/bk/Inactive"), var_19_24 == var_0_1)
+			setActive(var_19_25:Find("circle/bk/Active"), var_19_24 == var_0_2)
+			setActive(var_19_25:Find("circle/bk/Readed"), var_19_24 == var_0_3)
+			setActive(var_19_25:Find("info/bk/BG/Inactive"), var_19_24 == var_0_1)
+			setActive(var_19_25:Find("info/bk/BG/Active"), var_19_24 ~= var_0_1)
 
 			local var_19_33 = var_19_25:Find("condition")
 
@@ -842,7 +839,7 @@ function var_0_0.UpdateStory(arg_19_0, arg_19_1)
 			end
 
 			onButton(arg_19_0, var_19_25, function()
-				if var_19_24 == var_0_2 then
+				if var_19_24 == var_0_1 then
 					return
 				end
 
@@ -910,7 +907,7 @@ function var_0_0.Move2UnlockStory(arg_41_0)
 		local var_41_3 = var_41_2:GetConfigID()
 		local var_41_4 = arg_41_0.storyNodeStatus[var_41_3]
 
-		if var_41_4.status > var_0_2 and (not var_41_4.reuqire or not var_41_2:GetCleanAnimator()) then
+		if var_41_4.status > var_0_1 and (not var_41_4.reuqire or not var_41_2:GetCleanAnimator()) then
 			var_41_1 = var_41_3
 
 			break
@@ -957,7 +954,7 @@ function var_0_0.SwitchStoryMapAndBGM(arg_42_0)
 		local var_42_4 = var_42_3[iter_42_0]
 		local var_42_5 = var_42_4:GetConfigID()
 
-		if arg_42_0.storyNodeStatus[var_42_5].status == var_0_4 then
+		if arg_42_0.storyNodeStatus[var_42_5].status == var_0_3 then
 			local var_42_6 = var_42_4:GetCleanAnimator()
 
 			var_42_0 = var_42_4:GetCleanBG() ~= "" and var_42_4:GetCleanBG() or var_42_0
@@ -996,119 +993,109 @@ function var_0_0.SwitchBG(arg_43_0, arg_43_1, arg_43_2, arg_43_3)
 
 	arg_43_0.currentBG = arg_43_1
 
-	for iter_43_0, iter_43_1 in ipairs(arg_43_0.mapGroup) do
-		arg_43_0.loader:ClearRequest(iter_43_1)
-	end
-
-	table.clear(arg_43_0.mapGroup)
-
-	local var_43_0 = arg_43_0.loader:GetSpriteDirect("bg/" .. arg_43_1[1].BG, "", function(arg_44_0)
-		setImageSprite(arg_43_0.bg, arg_44_0)
-		SetActive(arg_43_0.bg, true)
-	end)
-
-	table.insert(arg_43_0.mapGroup, var_43_0)
+	SetActive(arg_43_0.bg, true)
+	arg_43_0._loader:GetImageSprite("bg/" .. arg_43_1[1].BG, "", arg_43_0.bg, false)
 end
 
-function var_0_0.TrySubmitTask(arg_45_0)
-	local var_45_0 = true
+function var_0_0.TrySubmitTask(arg_44_0)
+	local var_44_0 = true
 
-	for iter_45_0, iter_45_1 in ipairs(arg_45_0.spStoryNodes) do
-		local var_45_1 = iter_45_1:GetStoryName()
+	for iter_44_0, iter_44_1 in ipairs(arg_44_0.spStoryNodes) do
+		local var_44_1 = iter_44_1:GetStoryName()
 
-		if var_45_1 and var_45_1 ~= "" then
-			var_45_0 = var_45_0 and pg.NewStoryMgr.GetInstance():IsPlayed(var_45_1)
+		if var_44_1 and var_44_1 ~= "" then
+			var_44_0 = var_44_0 and pg.NewStoryMgr.GetInstance():IsPlayed(var_44_1)
 		end
 
-		if not var_45_0 then
+		if not var_44_0 then
 			break
 		end
 	end
 
-	arg_45_0:UpdateStoryTask()
+	arg_44_0:UpdateStoryTask()
 
-	if var_45_0 and arg_45_0.storyTask and arg_45_0.storyTask:getTaskStatus() == 1 then
-		arg_45_0.coreStoryPage:emit(ActivityMediator.ON_TASK_SUBMIT, arg_45_0.storyTask)
+	if var_44_0 and arg_44_0.storyTask and arg_44_0.storyTask:getTaskStatus() == 1 then
+		arg_44_0.coreStoryPage:emit(ActivityMediator.ON_TASK_SUBMIT, arg_44_0.storyTask)
 
 		return
 	end
 end
 
-function var_0_0.PlayStory(arg_46_0, arg_46_1, arg_46_2, arg_46_3)
-	if not arg_46_1 then
-		return existCall(arg_46_2)
+function var_0_0.PlayStory(arg_45_0, arg_45_1, arg_45_2, arg_45_3)
+	if not arg_45_1 then
+		return existCall(arg_45_2)
 	end
 
-	local var_46_0 = pg.NewStoryMgr.GetInstance()
-	local var_46_1 = var_46_0:IsPlayed(arg_46_1)
+	local var_45_0 = pg.NewStoryMgr.GetInstance()
+	local var_45_1 = var_45_0:IsPlayed(arg_45_1)
 
 	seriesAsync({
-		function(arg_47_0)
-			if var_46_1 and not arg_46_3 then
-				return arg_47_0()
+		function(arg_46_0)
+			if var_45_1 and not arg_45_3 then
+				return arg_46_0()
 			end
 
-			local var_47_0 = tonumber(arg_46_1)
+			local var_46_0 = tonumber(arg_45_1)
 
-			if var_47_0 and var_47_0 > 0 then
-				arg_46_0.coreStoryPage:emit(ActivityMediator.GO_PERFORM_COMBAT, {
-					stageId = var_47_0,
-					exitCallback = arg_46_2
+			if var_46_0 and var_46_0 > 0 then
+				arg_45_0.coreStoryPage:emit(ActivityMediator.GO_PERFORM_COMBAT, {
+					stageId = var_46_0,
+					exitCallback = arg_45_2
 				})
 			else
-				var_46_0:Play(arg_46_1, arg_47_0, arg_46_3)
+				var_45_0:Play(arg_45_1, arg_46_0, arg_45_3)
 			end
 		end,
-		function(arg_48_0, ...)
-			existCall(arg_46_2, ...)
+		function(arg_47_0, ...)
+			existCall(arg_45_2, ...)
 		end
 	})
 end
 
-function var_0_0.UpdateStoryTask(arg_49_0)
-	local var_49_0 = arg_49_0.activity:getConfig("config_client").task_id
-	local var_49_1 = getProxy(TaskProxy):getTaskVO(var_49_0)
+function var_0_0.UpdateStoryTask(arg_48_0)
+	local var_48_0 = arg_48_0.activity:getConfig("config_client").task_id
+	local var_48_1 = getProxy(TaskProxy):getTaskVO(var_48_0)
 
-	if not var_49_1 then
-		errorMsg("Missing Activity Task ID : " .. var_49_0)
+	if not var_48_1 then
+		errorMsg("Missing Activity Task ID : " .. var_48_0)
 	end
 
-	arg_49_0.storyTask = var_49_1 or Task.New({
-		id = var_49_0
+	arg_48_0.storyTask = var_48_1 or Task.New({
+		id = var_48_0
 	})
 end
 
-function var_0_0.OnSubmitTaskDone(arg_50_0)
-	arg_50_0:UpdateView()
+function var_0_0.OnSubmitTaskDone(arg_49_0)
+	arg_49_0:UpdateView()
 end
 
-function var_0_0.RefreshNodeTitle(arg_51_0, arg_51_1, arg_51_2)
-	setScrollText(arg_51_1:Find("info/bk/title_form/title"), arg_51_2)
+function var_0_0.RefreshNodeTitle(arg_50_0, arg_50_1, arg_50_2)
+	setScrollText(arg_50_1:Find("info/bk/title_form/title"), arg_50_2)
 end
 
-function var_0_0.RefreshUnlockDesc(arg_52_0, arg_52_1, arg_52_2, arg_52_3)
-	setScrollText(arg_52_1:Find("info/bk/title_form/title"), arg_52_3)
+function var_0_0.RefreshUnlockDesc(arg_51_0, arg_51_1, arg_51_2, arg_51_3)
+	setScrollText(arg_51_1:Find("info/bk/title_form/title"), arg_51_3)
 end
 
-function var_0_0.Show(arg_53_0)
-	var_0_0.super.Show(arg_53_0)
-	arg_53_0:OverlayPanel(arg_53_0._tf)
-	arg_53_0:OverlayPanel(arg_53_0.topPage, {
+function var_0_0.Show(arg_52_0)
+	var_0_0.super.Show(arg_52_0)
+	arg_52_0:OverlayPanel(arg_52_0._tf)
+	arg_52_0:OverlayPanel(arg_52_0.topPage, {
 		stopTop = true
 	})
 end
 
-function var_0_0.Hide(arg_54_0)
-	arg_54_0:UnOverlayPanel(arg_54_0.topPage, arg_54_0._tf)
-	arg_54_0:UnOverlayPanel(arg_54_0._tf, arg_54_0._parentTf)
-	var_0_0.super.Hide(arg_54_0)
+function var_0_0.Hide(arg_53_0)
+	arg_53_0:UnOverlayPanel(arg_53_0.topPage, arg_53_0._tf)
+	arg_53_0:UnOverlayPanel(arg_53_0._tf, arg_53_0._parentTf)
+	var_0_0.super.Hide(arg_53_0)
 end
 
-function var_0_0.OnDestroy(arg_55_0)
-	arg_55_0:RecyclePools()
+function var_0_0.OnDestroy(arg_54_0)
+	arg_54_0:RecyclePools()
 
-	for iter_55_0, iter_55_1 in pairs(arg_55_0.pools) do
-		iter_55_1:Clear()
+	for iter_54_0, iter_54_1 in pairs(arg_54_0.pools) do
+		iter_54_1:Clear()
 	end
 end
 

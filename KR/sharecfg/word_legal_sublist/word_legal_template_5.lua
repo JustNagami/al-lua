@@ -369,36 +369,6 @@ end
 temp()
 
 function temp()
-	var_0_1.萤 = {
-		火 = {
-			虫 = {
-				["."] = {
-					改 = {
-						this = true
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.勇 = {
-		敢 = {
-			["."] = {
-				改 = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
 	var_0_1.셰 = {
 		필 = {
 			드 = {
@@ -794,6 +764,40 @@ function temp()
 		데 = {
 			슈 = {
 				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.킹 = {
+		[" "] = {
+			조 = {
+				지 = {
+					[" "] = {
+						["5"] = {
+							세 = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.밸 = {
+		리 = {
+			언 = {
+				트 = {
+					this = true
+				}
 			}
 		}
 	}

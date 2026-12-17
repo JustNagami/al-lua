@@ -22,7 +22,12 @@ function temp()
 			this = true
 		},
 		디 = {
-			this = true
+			this = true,
+			· = {
+				改 = {
+					this = true
+				}
+			}
 		},
 		우 = {
 			this = true,

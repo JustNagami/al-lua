@@ -275,7 +275,7 @@ function var_0_0.handleNotification(arg_19_0, arg_19_1)
 			onYes = function()
 				local var_22_0 = pg.SdkMgr.GetInstance():GetLoginType()
 
-				if var_22_0 == LoginType.PLATFORM or var_22_0 == LoginType.PLATFORM_TENCENT then
+				if var_22_0 == LoginType.PLATFORM or LoginType.PLATFORM_TENCENT then
 					arg_19_0.viewComponent:switchToServer()
 				elseif var_22_0 == LoginType.PLATFORM_YOSTARJP or var_22_0 == LoginType.PLATFORM_YOSTARUS then
 					arg_19_0.viewComponent:switchToAiriLogin()

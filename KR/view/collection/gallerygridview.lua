@@ -81,7 +81,7 @@ function var_0_0.refresh(arg_13_0, arg_13_1)
 	arg_13_1 = arg_13_1 or {}
 	arg_13_0.cardTFList = {}
 
-	arg_13_0.resLoader:Clear()
+	arg_13_0.resLoader:ClearRequests()
 	arg_13_0.scrollRect:SetTotalCount(#arg_13_1, -1)
 end
 
@@ -89,6 +89,10 @@ function var_0_0.openPicViewLayer(arg_14_0, arg_14_1)
 	local var_14_0 = arg_14_0:getPicInfoForShowByIndex(arg_14_1)
 
 	if not var_14_0 then
+		return
+	end
+
+	if GalleryConst.CheckLockTip(var_14_0.id) then
 		return
 	end
 
@@ -127,6 +131,7 @@ function var_0_0.updateCard(arg_16_0, arg_16_1, arg_16_2)
 	setActive(var_16_4, true)
 	setText(var_16_4, string.format("%d", arg_16_1))
 	setActive(var_16_5, arg_16_0:isPicNew(var_16_0))
+	GalleryConst.UpdateCardLockState(arg_16_2, var_16_0.id, "Lock")
 	onButton(arg_16_0.owner, arg_16_2, function()
 		arg_16_0:openPicViewLayer(arg_16_1)
 	end, SFX_PANEL)
@@ -141,10 +146,10 @@ function var_0_0.updateCardImg(arg_18_0, arg_18_1, arg_18_2)
 		local var_18_3 = var_18_2.name
 
 		if string.lower(var_18_3) ~= string.lower(var_18_1) then
-			arg_18_0.resLoader:LoadSprite(var_18_0, var_18_1, arg_18_2, false)
+			arg_18_0.resLoader:GetImageSprite(var_18_0, var_18_1, arg_18_2, false)
 		end
 	else
-		arg_18_0.resLoader:LoadSprite(var_18_0, var_18_1, arg_18_2, false)
+		arg_18_0.resLoader:GetImageSprite(var_18_0, var_18_1, arg_18_2, false)
 	end
 end
 
@@ -172,6 +177,13 @@ function var_0_0.updateEmptyCard(arg_19_0, arg_19_1)
 	arg_19_0:updateCardImg(var_19_0, var_19_1)
 	setActive(var_19_2, false)
 	setActive(var_19_3, false)
+
+	local var_19_4 = arg_19_1:Find("Lock")
+
+	if not IsNil(var_19_4) then
+		setActive(var_19_4, false)
+	end
+
 	arg_19_0:updateEmptyCardDownloadState(arg_19_1)
 end
 

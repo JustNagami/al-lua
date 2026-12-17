@@ -129,7 +129,11 @@ function var_0_0.updatePainting(arg_12_0, arg_12_1, arg_12_2, arg_12_3, arg_12_4
 		end))
 	end
 
-	setPaintingPrefab(arg_12_2, arg_12_1, "chuanwu")
+	arg_12_0._loader:GetPaintingPrefab({
+		arg_12_2,
+		arg_12_1,
+		"chuanwu"
+	}, false, nil)
 
 	local var_12_1 = arg_12_2:Find("fitter"):GetChild(0)
 
@@ -144,7 +148,11 @@ function var_0_0.updatePainting(arg_12_0, arg_12_1, arg_12_2, arg_12_3, arg_12_4
 		end
 	end
 
-	setPaintingPrefabAsync(arg_12_3, arg_12_1, "chuanwu")
+	arg_12_0._loader:GetPaintingPrefab({
+		arg_12_3,
+		arg_12_1,
+		"chuanwu"
+	}, true, nil)
 
 	local var_12_3 = arg_12_3:Find("fitter"):GetChild(0)
 

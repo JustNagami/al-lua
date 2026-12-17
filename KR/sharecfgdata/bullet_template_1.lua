@@ -1178761,6 +1178761,7 @@ _G.pg.base.bullet_template_1[3345201] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 		lastTime = 0.01,
 		shrapnel = {
@@ -1178837,6 +1178838,7 @@ _G.pg.base.bullet_template_1[3345202] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 		lastTime = 0.01,
 		shrapnel = {
@@ -1178850,6 +1178852,7 @@ _G.pg.base.bullet_template_1[3345202] = {
 				barrage_ID = 3345206,
 				bullet_ID = 3345206,
 				emitterType = "BattleBulletEmitter",
+				ignoreB = true,
 				inheritAngle = 1,
 			},
 			{
@@ -1178913,6 +1178916,7 @@ _G.pg.base.bullet_template_1[3345203] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 		lastTime = 0.01,
 		shrapnel = {
@@ -1178989,6 +1178993,7 @@ _G.pg.base.bullet_template_1[3345204] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 		lastTime = 0.01,
 		shrapnel = {
@@ -1179260,6 +1179265,7 @@ _G.pg.base.bullet_template_1[3345208] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1179314,6 +1179320,7 @@ _G.pg.base.bullet_template_1[3345209] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1179368,6 +1179375,7 @@ _G.pg.base.bullet_template_1[3345210] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1179739,6 +1179747,7 @@ _G.pg.base.bullet_template_1[3345216] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180007,6 +1180016,7 @@ _G.pg.base.bullet_template_1[3345220] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180509,6 +1180519,7 @@ _G.pg.base.bullet_template_1[3345227] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180563,6 +1180574,7 @@ _G.pg.base.bullet_template_1[3345228] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180617,6 +1180629,7 @@ _G.pg.base.bullet_template_1[3345229] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180671,6 +1180684,7 @@ _G.pg.base.bullet_template_1[3345230] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180725,6 +1180739,7 @@ _G.pg.base.bullet_template_1[3345231] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180779,6 +1180794,7 @@ _G.pg.base.bullet_template_1[3345232] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180833,6 +1180849,7 @@ _G.pg.base.bullet_template_1[3345233] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180887,6 +1180904,7 @@ _G.pg.base.bullet_template_1[3345234] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180941,6 +1180959,7 @@ _G.pg.base.bullet_template_1[3345235] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1180995,6 +1181014,7 @@ _G.pg.base.bullet_template_1[3345236] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1181049,6 +1181069,7 @@ _G.pg.base.bullet_template_1[3345237] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1181197,6 +1181218,7 @@ _G.pg.base.bullet_template_1[3345239] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1181258,6 +1181280,7 @@ _G.pg.base.bullet_template_1[3345240] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1181313,6 +1181336,7 @@ _G.pg.base.bullet_template_1[3345241] = {
 	attach_buff = {},
 	extra_param = {
 		fragile = 1,
+		ignoreB = true,
 		ignoreShield = true,
 		lastTime = 0.01,
 		shrapnel = {
@@ -1181378,6 +1181402,7 @@ _G.pg.base.bullet_template_1[3345242] = {
 	attach_buff = {},
 	extra_param = {
 		fragile = 1,
+		ignoreB = true,
 		ignoreShield = true,
 		lastTime = 0.01,
 		shrapnel = {
@@ -1181442,6 +1181467,7 @@ _G.pg.base.bullet_template_1[3345243] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1181496,6 +1181522,7 @@ _G.pg.base.bullet_template_1[3345244] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1181912,6 +1181939,7 @@ _G.pg.base.bullet_template_1[3345250] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1181966,6 +1181994,7 @@ _G.pg.base.bullet_template_1[3345251] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182020,6 +1182049,7 @@ _G.pg.base.bullet_template_1[3345252] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182074,6 +1182104,7 @@ _G.pg.base.bullet_template_1[3345253] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182128,6 +1182159,7 @@ _G.pg.base.bullet_template_1[3345254] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182182,6 +1182214,7 @@ _G.pg.base.bullet_template_1[3345255] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182236,6 +1182269,7 @@ _G.pg.base.bullet_template_1[3345256] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182290,6 +1182324,7 @@ _G.pg.base.bullet_template_1[3345257] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182344,6 +1182379,7 @@ _G.pg.base.bullet_template_1[3345258] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182511,6 +1182547,7 @@ _G.pg.base.bullet_template_1[3345260] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182565,6 +1182602,7 @@ _G.pg.base.bullet_template_1[3345261] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182619,6 +1182657,7 @@ _G.pg.base.bullet_template_1[3345262] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182673,6 +1182712,7 @@ _G.pg.base.bullet_template_1[3345263] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182727,6 +1182767,7 @@ _G.pg.base.bullet_template_1[3345264] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182781,6 +1182822,7 @@ _G.pg.base.bullet_template_1[3345265] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182835,6 +1182877,7 @@ _G.pg.base.bullet_template_1[3345266] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182889,6 +1182932,7 @@ _G.pg.base.bullet_template_1[3345267] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1182943,6 +1182987,7 @@ _G.pg.base.bullet_template_1[3345268] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183347,6 +1183392,7 @@ _G.pg.base.bullet_template_1[3345274] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183420,6 +1183466,7 @@ _G.pg.base.bullet_template_1[3345275] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183605,6 +1183652,7 @@ _G.pg.base.bullet_template_1[3345277] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183659,6 +1183707,7 @@ _G.pg.base.bullet_template_1[3345278] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183713,6 +1183762,7 @@ _G.pg.base.bullet_template_1[3345279] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183767,6 +1183817,7 @@ _G.pg.base.bullet_template_1[3345280] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183821,6 +1183872,7 @@ _G.pg.base.bullet_template_1[3345281] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183875,6 +1183927,7 @@ _G.pg.base.bullet_template_1[3345282] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183929,6 +1183982,7 @@ _G.pg.base.bullet_template_1[3345283] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1183983,6 +1184037,7 @@ _G.pg.base.bullet_template_1[3345284] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184037,6 +1184092,7 @@ _G.pg.base.bullet_template_1[3345285] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184091,6 +1184147,7 @@ _G.pg.base.bullet_template_1[3345286] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184145,6 +1184202,7 @@ _G.pg.base.bullet_template_1[3345287] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184199,6 +1184257,7 @@ _G.pg.base.bullet_template_1[3345288] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184420,6 +1184479,7 @@ _G.pg.base.bullet_template_1[3345291] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184499,6 +1184559,7 @@ _G.pg.base.bullet_template_1[3345292] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184578,6 +1184639,7 @@ _G.pg.base.bullet_template_1[3345293] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184734,6 +1184796,7 @@ _G.pg.base.bullet_template_1[3345295] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184813,6 +1184876,7 @@ _G.pg.base.bullet_template_1[3345296] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184892,6 +1184956,7 @@ _G.pg.base.bullet_template_1[3345297] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1184971,6 +1185036,7 @@ _G.pg.base.bullet_template_1[3345298] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
@@ -1185050,6 +1185116,7 @@ _G.pg.base.bullet_template_1[3345299] = {
 	hit_type = {},
 	attach_buff = {},
 	extra_param = {
+		ignoreB = true,
 		ignoreShield = true,
 	},
 }
