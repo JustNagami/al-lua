@@ -148,6 +148,8 @@ function var_0_0.loadOrbitUI(arg_9_0, arg_9_1, arg_9_2, arg_9_3, arg_9_4, arg_9_
 		else
 			arg_9_0:CreateOrbitUI(0, arg_10_0, arg_9_2, arg_9_3, arg_9_4, arg_9_5, arg_9_6)
 		end
+
+		GameObject.Destroy(arg_10_0)
 	end)
 end
 
@@ -159,7 +161,7 @@ function var_0_0.CreateOrbitUI(arg_11_0, arg_11_1, arg_11_2, arg_11_3, arg_11_4,
 	local var_11_0 = arg_11_3 .. "_bound"
 	local var_11_1 = arg_11_7[var_11_0][1]
 	local var_11_2 = arg_11_7[var_11_0][2]
-	local var_11_3 = Object.Instantiate(arg_11_2)
+	local var_11_3 = instantiate(arg_11_2)
 	local var_11_4 = 0
 
 	if arg_11_1 ~= 0 then
@@ -236,6 +238,10 @@ function var_0_0.CreateOrbitUI(arg_11_0, arg_11_1, arg_11_2, arg_11_3, arg_11_4,
 
 	SetActive(var_11_9, false)
 	onNextTick(function()
+		if arg_11_0.state == var_0_0.STATE_DISPOSE then
+			return
+		end
+
 		SetActive(var_11_9, arg_11_0._visible)
 	end)
 	arg_11_0:sortAttachmentGO()
