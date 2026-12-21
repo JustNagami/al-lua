@@ -818,10 +818,10 @@ function var_0_0.PlayOptionEffect(arg_71_0, arg_71_1, arg_71_2, arg_71_3, arg_71
 	local var_71_3 = var_71_0[2]
 	local var_71_4 = var_71_1 == StoryStep.OPTION_ANIM_ONLY_BTN or var_71_1 == StoryStep.OPTION_ANIM_BOTH
 	local var_71_5 = var_71_1 == StoryStep.OPTION_ANIM_ONLY_ICON or var_71_1 == StoryStep.OPTION_ANIM_BOTH
-	local var_71_6 = PoolMgr.GetInstance()
+	local var_71_6 = pg.PoolMgr.GetInstance()
 
 	local function var_71_7(arg_72_0, arg_72_1, arg_72_2)
-		var_71_6:GetUI(arg_72_0, true, function(arg_73_0)
+		var_71_6:LoadPoolAssetAsync("ui/" .. arg_72_0, "", typeof(GameObject), function(arg_73_0)
 			local var_73_0 = arg_73_0.transform
 
 			setParent(var_73_0, arg_72_1, false)
@@ -830,7 +830,7 @@ function var_0_0.PlayOptionEffect(arg_71_0, arg_71_1, arg_71_2, arg_71_3, arg_71
 
 			var_73_1:SetEndEvent(function()
 				var_73_1:SetEndEvent(nil)
-				var_71_6:ReturnUI(arg_72_0, arg_73_0)
+				var_71_6:ReturnPoolAsset(arg_72_0, "", arg_73_0)
 				arg_72_2()
 			end)
 			setActive(var_73_0, true)
