@@ -722,6 +722,7 @@ local var_0_0 = {
 	[SCENE.SPWEAPON_STOREHOUSE] = function(arg_108_0, arg_108_1)
 		arg_108_0.mediator = SpWeaponStoreHouseMediator
 		arg_108_0.viewComponent = SpWeaponStoreHouseScene
+		arg_108_0.cleanChild = true
 	end,
 	[SCENE.WORLD_COLLECTION] = function(arg_109_0, arg_109_1)
 		arg_109_0.mediator = WorldMediaCollectionMediator
@@ -1998,10 +1999,12 @@ function SCENE.CheckPreloadData(arg_297_0, arg_297_1)
 		}, {
 			__index = var_305_1
 		}):getResource()
-		local var_305_3, var_305_4 = pcall(function()
+		local var_305_3, var_305_4 = xpcall(function()
 			SplitPackConst.DownloadByLuaArr(var_305_2, arg_305_0, {
 				showMask = true
 			})
+		end, function(...)
+			return debug.traceback(...)
 		end)
 
 		if not var_305_3 then

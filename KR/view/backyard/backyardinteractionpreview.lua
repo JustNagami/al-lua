@@ -283,7 +283,7 @@ end
 
 function var_0_0.LoadRes(arg_30_0, arg_30_1, arg_30_2)
 	LoadAnyAsync(arg_30_1, "", nil, function(arg_31_0)
-		arg_30_2(Instantiate(arg_31_0))
+		arg_30_2(arg_31_0)
 	end)
 end
 

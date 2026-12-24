@@ -140,16 +140,13 @@ function var_0_0.Clear(arg_10_0)
 end
 
 function var_0_0.Destroy(arg_11_0)
-	local var_11_0 = UIUtil.IsGameObject(arg_11_0)
-	local var_11_1 = var_11_0 and UIUtil.IsPrefab(arg_11_0)
-
-	if var_11_0 and not var_11_1 then
+	if UIUtil.IsGameObject(arg_11_0) and arg_11_0.scene:IsValid() then
 		Object.Destroy(arg_11_0)
 
 		return true
-	else
-		return false
 	end
+
+	return false
 end
 
 return var_0_0

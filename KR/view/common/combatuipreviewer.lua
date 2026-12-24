@@ -537,7 +537,11 @@ function var_0_0.overrideSkeletonShader(arg_33_0, arg_33_1)
 		return
 	end
 
-	local var_33_0 = Shader.Find(var_0_10)
+	local var_33_0 = pg.ShaderMgr.GetInstance():GetShader(var_0_10)
+
+	if IsNil(var_33_0) then
+		var_33_0 = Shader.Find(var_0_10)
+	end
 
 	if IsNil(var_33_0) then
 		warning("CombatUIPreviewer: shader not found " .. var_0_10)
@@ -569,6 +573,8 @@ function var_0_0.overrideSkeletonShader(arg_33_0, arg_33_1)
 
 					var_33_7.shader = var_33_0
 
+					var_33_7:SetFloat("_StraightAlphaInput", 1)
+					var_33_7:EnableKeyword("_STRAIGHT_ALPHA_INPUT")
 					var_33_2:set_Item(var_33_6, var_33_7)
 					table.insert(arg_33_0.overrideMaterials, var_33_7)
 				end

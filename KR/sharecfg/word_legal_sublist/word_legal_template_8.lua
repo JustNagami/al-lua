@@ -62,7 +62,18 @@ function temp()
 				},
 				리 = {
 					블 = {
-						this = true
+						this = true,
+						· = {
+							M = {
+								E = {
+									T = {
+										A = {
+											this = true
+										}
+									}
+								}
+							}
+						}
 					}
 				}
 			},

@@ -35,6 +35,7 @@ function var_0_0.GetActivityBtnList()
 		MainActToLoveBtn,
 		MainActHolidayVillaBtn,
 		MainCoreActivityBtn2,
+		MainCoreActivityBtn3,
 		MainActRemasterBtn,
 		MainActRemasterActivaingBtn,
 		MainActRemasterMapBtn

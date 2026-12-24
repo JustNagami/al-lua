@@ -59,7 +59,7 @@ function var_0_0.findUI(arg_8_0)
 	arg_8_0.squareContainer = arg_8_0.slider:Find("SquareList")
 	arg_8_0.squareTpl = arg_8_0.slider:Find("Squre")
 	arg_8_0.squareList = UIItemList.New(arg_8_0.squareContainer, arg_8_0.squareTpl)
-	arg_8_0.sliderSC = GetComponent(arg_8_0.slider, "Slider")
+	arg_8_0.sliderSC = GetComponent(arg_8_0.slider, typeof(Slider))
 end
 
 function var_0_0.initData(arg_9_0)

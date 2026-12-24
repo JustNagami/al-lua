@@ -1152,7 +1152,7 @@ function var_0_0.UpdateStory(arg_40_0)
 		})
 		setText(var_40_16:Find("text"), arg_40_0.spStoryUnreleasedNode:GetDisplayName())
 		LoadAnyAsync("ui/" .. arg_40_0.spStoryUnreleasedNode:GetCleanAnimator(), nil, typeof(GameObject), function(arg_56_0)
-			local var_56_0 = Instantiate(arg_56_0)
+			local var_56_0 = arg_56_0
 			local var_56_1 = Vector3.New(-525, 0, 380)
 
 			tf(var_56_0).localPosition = var_56_1
