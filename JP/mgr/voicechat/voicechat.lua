@@ -22,11 +22,17 @@ function var_0_0.GetBgName(arg_2_0)
 end
 
 function var_0_0.GetShipName(arg_3_0)
-	local var_3_0 = ShipGroup.getDefaultShipConfig(arg_3_0.shipGroup)
+	local var_3_0 = pg.dorm3d_dorm_template[arg_3_0.shipGroup]
 
-	assert(var_3_0, "shipGroup not found:" .. arg_3_0.shipGroup)
+	if var_3_0 and var_3_0.name then
+		return var_3_0.name
+	end
 
-	return var_3_0.name
+	local var_3_1 = ShipGroup.getDefaultShipConfig(arg_3_0.shipGroup)
+
+	assert(var_3_1, "shipGroup not found:" .. arg_3_0.shipGroup)
+
+	return var_3_1.name
 end
 
 function var_0_0.MarkSkip(arg_4_0)

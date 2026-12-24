@@ -25,6 +25,7 @@ function var_0_0.Ctor(arg_1_0)
 		MainReplaceFoodSequence.New(),
 		MainOverDueEquipmentSequence.New(),
 		MainSkinDiscountItemTipSequence.New(),
+		MainBuySkinGiveGiftTipSequence.New(),
 		MainOverDueSkinDiscountItemSequence.New(),
 		MainOverDueAttireSequence.New(),
 		MainOverDueSkinSequence.New(),

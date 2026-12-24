@@ -73,11 +73,11 @@ function var_0_0.didEnter(arg_5_0)
 		})
 
 		if var_5_6.count == 0 then
-			setText(arg_5_0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_free", "<icon name=" .. var_5_2:GetResIcon() .. " w=1.1 h=1.1/>", var_5_5, ShipGroup.getDefaultShipNameByGroupID(arg_5_0.contextData.groupId), var_5_0:getConfig("room")))
+			setText(arg_5_0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_free", "<icon name=" .. var_5_2:GetResIcon() .. " w=1.1 h=1.1/>", var_5_5, Apartment.GetName(arg_5_0.contextData.groupId), var_5_0:getConfig("room")))
 		elseif var_5_4 > 0 then
-			setText(arg_5_0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_discount", "<icon name=" .. var_5_2:GetResIcon() .. " w=1.1 h=1.1/>", var_5_6.count, var_5_5, ShipGroup.getDefaultShipNameByGroupID(arg_5_0.contextData.groupId), var_5_0:getConfig("room")))
+			setText(arg_5_0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_discount", "<icon name=" .. var_5_2:GetResIcon() .. " w=1.1 h=1.1/>", var_5_6.count, var_5_5, Apartment.GetName(arg_5_0.contextData.groupId), var_5_0:getConfig("room")))
 		else
-			setText(arg_5_0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_original", "<icon name=" .. var_5_2:GetResIcon() .. " w=1.1 h=1.1/>", var_5_6.count, ShipGroup.getDefaultShipNameByGroupID(arg_5_0.contextData.groupId), var_5_0:getConfig("room")))
+			setText(arg_5_0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_original", "<icon name=" .. var_5_2:GetResIcon() .. " w=1.1 h=1.1/>", var_5_6.count, Apartment.GetName(arg_5_0.contextData.groupId), var_5_0:getConfig("room")))
 		end
 
 		setText(arg_5_0._tf:Find("Window/Download"), "")

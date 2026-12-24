@@ -308,6 +308,8 @@ pg.furniture_data_template.all = {
 	100089,
 	100091,
 	100090,
+	100092,
+	100093,
 	200001,
 	200002,
 	200003,
@@ -4056,6 +4058,8 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		100089,
 		100091,
 		100090,
+		100092,
+		100093,
 		200001,
 		200002,
 		200003,
@@ -11212,6 +11216,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		100089,
 		100091,
 		100090,
+		100092,
+		100093,
 		31101,
 		54104,
 		54105
@@ -15172,7 +15178,9 @@ pg.furniture_data_template.get_id_list_by_type = {
 		100082,
 		100084,
 		100085,
-		100088
+		100088,
+		100092,
+		100093
 	},
 	{
 		15119,
@@ -32432,6 +32440,193 @@ end)()
 		},
 		interAction_group = {}
 	}
+	pg.base.furniture_data_template[100092] = {
+		advice = 0,
+		name = "くるくる饅頭カップ",
+		count = 1,
+		type = 7,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "nvpuchabeiicon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 0,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 4,
+		belong = 1,
+		canputon = 0,
+		id = 100092,
+		comfortable = 0,
+		describe = "くるくる～くるくる～くるくる～饅頭カップピョ！",
+		dorm_id = 0,
+		tag = 6,
+		spine_action_replace = "",
+		size = {
+			5,
+			9
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"nvpuchabeiB",
+				"normal"
+			},
+			{
+				"nvpuchabeiT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"sit1",
+						nil,
+						"sit"
+					}
+				},
+				{
+					nil,
+					1
+				},
+				{
+					1
+				},
+				{
+					{
+						"sit1"
+					},
+					{
+						"sit2"
+					}
+				}
+			},
+			{},
+			{
+				0,
+				0
+			}
+		},
+		spine_extra = {
+			{
+				{},
+				{
+					0,
+					0
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		followBone = {
+			{
+				"char1",
+				1
+			},
+			{
+				"char2",
+				-1
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[100093] = {
+		advice = 0,
+		name = "ゆったり岩風呂",
+		count = 1,
+		type = 7,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "shuiliuwenquanicon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 0,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 4,
+		belong = 1,
+		canputon = 0,
+		id = 100093,
+		comfortable = 0,
+		describe = "さらさら流れるお湯で、疲れをぜんぶ流しちゃおう～",
+		dorm_id = 0,
+		tag = 6,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			6,
+			6
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"shuiliuwenquanB",
+				"normal"
+			},
+			{
+				"shuiliuwenquanT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"wash"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{
+				{
+					27.6,
+					92.9
+				},
+				{
+					296,
+					277
+				},
+				"chuanmo/shuiliuwenquan_mask"
+			},
+			{
+				-28,
+				-91
+			},
+			{
+				1,
+				1
+			}
+		},
+		followBone = {
+			"char",
+			1
+		},
+		interAction_group = {}
+	}
 	pg.base.furniture_data_template[200001] = {
 		advice = 0,
 		name = "魔女に与えられし空想",
@@ -36634,6 +36829,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[4113] = {
 		can_rotate = 0,
 		describe = "青いテーブルクロスに覆われる大きなラウンドテーブル。多くのものが置けそう",
@@ -36754,8 +36951,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[4201] = {
 		can_rotate = 0,
 		describe = "チェロの声を聞くと気持ちが落ち着く",
@@ -40995,6 +41190,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[8120] = {
 		can_rotate = 0,
 		describe = "テーブルが足りない！そんな時にだけ使われる樽。",
@@ -41083,8 +41280,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[8201] = {
 		can_rotate = 0,
 		describe = "何本目で酔うかな～",
@@ -45304,6 +45499,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[13206] = {
 		can_rotate = 0,
 		describe = "研究用の機材。",
@@ -45380,8 +45577,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[13302] = {
 		can_rotate = 0,
 		describe = "闇の世界へようこそ…",
@@ -49933,6 +50128,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[17106] = {
 		can_rotate = 1,
 		describe = "祈りを捧げ、幸運を願う。",
@@ -50009,8 +50206,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[17108] = {
 		can_rotate = 1,
 		describe = "「今年こそ、グレイゴーストに勝つように」",
@@ -54804,6 +54999,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[21002] = {
 		can_rotate = 0,
 		describe = "MARIAGE D'AMOUR",
@@ -54891,8 +55088,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[21102] = {
 		can_rotate = 0,
 		describe = "この素晴らしい瞬間を見届けよう。",
@@ -59603,6 +59798,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[24118] = {
 		can_rotate = 0,
 		describe = "「中で丸くなりたいにゃ……」",
@@ -59707,8 +59904,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[24120] = {
 		can_rotate = 0,
 		describe = "「いただきます！にゃ」",
@@ -64391,6 +64586,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[29103] = {
 		can_rotate = 0,
 		describe = "大きな巻き貝で作られた椅子。潮風の音が若干うるさく感じる",
@@ -64494,8 +64691,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[29105] = {
 		can_rotate = 0,
 		describe = "ヒトデモチーフのカーペット。あまり似ていない",
@@ -69163,6 +69358,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[35106] = {
 		can_rotate = 0,
 		describe = "すがすがしい日だよな、明日は",
@@ -69239,8 +69436,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[35108] = {
 		can_rotate = 0,
 		describe = "溢れ出る場違い感",
@@ -73747,6 +73942,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[38112] = {
 		can_rotate = 0,
 		describe = "「いつかバラも植えたいのですね」",
@@ -73823,8 +74020,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[38114] = {
 		can_rotate = 0,
 		describe = "そして捕えられたボアである。",
@@ -78102,6 +78297,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[41106] = {
 		can_rotate = 0,
 		describe = "「これはまた水軍とやらと違う趣になるよのう」",
@@ -78192,8 +78389,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[41108] = {
 		can_rotate = 0,
 		describe = "幸せと楽しさが溢れる花壇",
@@ -82583,6 +82778,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[45121] = {
 		can_rotate = 0,
 		describe = "椅子に座って少し休憩をしよう",
@@ -82686,8 +82883,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[45123] = {
 		can_rotate = 0,
 		describe = "「上質の素材で作られた執務椅子です。仕事の能率を1.3％向上できるはずです」",
@@ -86954,6 +87149,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[49105] = {
 		can_rotate = 0,
 		describe = "「んー倒れ込んだり起きれなくなっちゃいますよー」",
@@ -87044,8 +87241,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[49107] = {
 		advice = 0,
 		name = "饅頭楽団",
@@ -91261,6 +91456,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[53108] = {
 		can_rotate = 0,
 		describe = "「頑張ってシグニット、べ、別に緊張することなんてないよ！」",
@@ -91350,8 +91547,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[53110] = {
 		can_rotate = 1,
 		describe = "「今夜のライブは饅頭がやるらしいです。饅頭、演奏できるです…？」",
@@ -95564,6 +95759,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[57119] = {
 		advice = 0,
 		name = "鉄板焼饅頭",
@@ -95721,8 +95918,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[58001] = {
 		can_rotate = 0,
 		describe = "大吉大利！家宅平安！",
@@ -100021,6 +100216,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[61122] = {
 		can_rotate = 0,
 		describe = "ディフェンスオブ饅頭！ピョ！",
@@ -100112,8 +100309,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[61124] = {
 		can_rotate = 1,
 		describe = "記録更新するピョ！",
@@ -104303,6 +104498,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[66124] = {
 		advice = 0,
 		name = "アズールポセイドン",
@@ -104467,8 +104664,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[66126] = {
 		advice = 0,
 		name = "イエロースティンガー",
@@ -109077,6 +109272,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[72113] = {
 		can_rotate = 0,
 		describe = "一つ採ってもバレないよね？",
@@ -109153,8 +109350,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[72115] = {
 		can_rotate = 0,
 		describe = "波に幾度も打たれ、ちょっとつるつるになった岩礁",
@@ -113518,6 +113713,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[76115] = {
 		can_rotate = 0,
 		describe = "パンダたちの大好物（の盆栽）。毎日たくさん食べなくてはならないのだ…",
@@ -113594,8 +113791,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[76117] = {
 		can_rotate = 0,
 		describe = "ミニパンダぬいぐるみが置いてあるナイトスタンド",
@@ -117940,6 +118135,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[80304] = {
 		can_rotate = 0,
 		describe = "間もなく夜の部の営業時間です",
@@ -118016,8 +118213,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[80306] = {
 		can_rotate = 1,
 		describe = "有名ブランドのビールやコーラなどを利用したインテリア",
@@ -122131,6 +122326,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[84171] = {
 		can_rotate = 0,
 		describe = "説明不要な、ジオラマ町の欠かせないパーツ！",
@@ -122238,8 +122435,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[84174] = {
 		advice = 0,
 		name = "グリーンバックスタジオ",
@@ -126582,6 +126777,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[88110] = {
 		can_rotate = 0,
 		describe = "デビル饅頭は～♪……なんだっけ？",
@@ -126658,8 +126855,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[88112] = {
 		can_rotate = 0,
 		describe = "「こぼしたら罰金だぞ。気をつけろ」",
@@ -130717,6 +130912,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[91302] = {
 		can_rotate = 0,
 		describe = "高音質のサラウンド音声を提供するにゃ～",
@@ -130793,8 +130990,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[91304] = {
 		can_rotate = 0,
 		describe = "ステージに踊る白鳥たちピョ！",
@@ -134903,6 +135098,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[95133] = {
 		can_rotate = 0,
 		describe = "錬金釜だ。ただしセイレーン風",
@@ -135007,8 +135204,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[95140] = {
 		can_rotate = 0,
 		describe = "持ち上げることが不可能な大きさの写本。書いてある文字も普通に読めない……",
@@ -139304,6 +139499,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[98312] = {
 		can_rotate = 0,
 		describe = "奇妙な風格を漂わせる饅頭肖像",
@@ -139380,8 +139577,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[98314] = {
 		can_rotate = 0,
 		describe = "下に名言が一行だけ刻まれた饅頭肖像",
@@ -143996,6 +144191,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[302112] = {
 		can_rotate = 0,
 		describe = "踏み出す一歩に、満ち溢れるラグジュアリーを",
@@ -144072,8 +144269,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[302114] = {
 		can_rotate = 0,
 		describe = "ここで働くにはちゃんとした正装が必要ピョ",
@@ -148650,6 +148845,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[305114] = {
 		can_rotate = 0,
 		describe = "意外と頑丈な竹垣！これも忍術と関係あるの…？",
@@ -148726,8 +148923,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[305116] = {
 		can_rotate = 0,
 		describe = "順番通りに座って～",
@@ -153441,6 +153636,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[310110] = {
 		can_rotate = 0,
 		describe = "衣装のシューズならここに！",
@@ -153517,8 +153714,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[310112] = {
 		can_rotate = 0,
 		describe = "高さの調整も簡単にでき、メイクにも使いやすい",
@@ -158221,6 +158416,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[315112] = {
 		advice = 0,
 		name = "不気味の街灯",
@@ -158375,8 +158572,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[316001] = {
 		can_rotate = 0,
 		describe = "メルヘンチックでプリンセスっぽく！",
@@ -162833,6 +163028,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[320101] = {
 		advice = 0,
 		name = "メディカル身長計",
@@ -163001,8 +163198,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[320103] = {
 		can_rotate = 0,
 		describe = "安全のために、激しい動きは非推奨",
@@ -167627,6 +167822,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[325116] = {
 		can_rotate = 0,
 		describe = "色んなものを収納できる木製の棚",
@@ -167703,8 +167900,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[325118] = {
 		can_rotate = 0,
 		describe = "今日はどの本を読もうかな？",
@@ -172186,6 +172381,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[332106] = {
 		can_rotate = 0,
 		describe = "役に立たないお清めのはじまりはじまり～",
@@ -172274,8 +172471,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[332108] = {
 		can_rotate = 0,
 		describe = "失われた扉を開き、瞬く光の中で、秘められし古の言葉を探そう",
@@ -176894,6 +177089,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[335113] = {
 		can_rotate = 0,
 		describe = "競売品を運ぶ展示饅頭、リアルタイムでお宝を展示する",
@@ -176989,8 +177186,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[335115] = {
 		can_rotate = 0,
 		describe = "一品一品に、唯一無二の輝き！",
@@ -181554,6 +181749,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[341112] = {
 		advice = 0,
 		name = "廃病院のカプセル",
@@ -181693,8 +181890,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[341114] = {
 		can_rotate = 0,
 		describe = "もう「先客」がいるピョ……",
@@ -186097,6 +186292,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+;(function()
 	pg.base.furniture_data_template[346102] = {
 		can_rotate = 0,
 		describe = "食べものも飲みものもいっぱい！一緒に楽しもう！",
@@ -186207,8 +186404,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-;(function()
 	pg.base.furniture_data_template[346104] = {
 		can_rotate = 0,
 		describe = "あの屋根を見れば、ここがアタリだって分かるよ！",

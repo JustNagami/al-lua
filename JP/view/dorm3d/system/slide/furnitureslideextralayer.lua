@@ -45,7 +45,7 @@ function var_0_0.InitUI(arg_3_0)
 			local var_5_2 = pg.dorm3d_resource.get_id_list_by_ship_group[var_5_1][2]
 
 			GetImageSpriteFromAtlasAsync(pg.dorm3d_resource[var_5_2].head_Icon, "", arg_5_2:Find("icon"), true)
-			setText(arg_5_2:Find("name"), ShipGroup.getDefaultShipNameByGroupID(var_5_1))
+			setText(arg_5_2:Find("name"), Apartment.GetName(var_5_1))
 			onButton(arg_3_0, arg_5_2, function()
 				arg_3_0:emit(FurnitureSlideExtraMediator.GO_SLIDE_PERFORMANCE, var_5_1)
 			end, SFX_DORM_CLICK)

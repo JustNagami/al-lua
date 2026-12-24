@@ -215,7 +215,9 @@ function var_0_0.setCharSit(arg_9_0, arg_9_1, arg_9_2)
 	local var_9_1 = arg_9_2.pos
 	local var_9_2 = arg_9_2.anim
 
-	arg_9_1.model:SetLocalScale(var_0_2)
+	arg_9_1.curScale.x = var_0_2.x
+
+	var_9_0:SetLocalScale(arg_9_1.curScale)
 	arg_9_0:setCharAction(var_9_0, "sit", 0, nil)
 	arg_9_0:setAnimAction(var_9_2, "sit", 0, nil)
 

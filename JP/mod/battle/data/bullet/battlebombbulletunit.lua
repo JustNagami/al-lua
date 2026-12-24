@@ -54,6 +54,10 @@ function var_0_3.IsOutRange(arg_5_0, arg_5_1)
 end
 
 function var_0_3.OutRange(arg_6_0)
+	if arg_6_0._disposed then
+		return
+	end
+
 	local var_6_0 = {
 		UID = unitUniqueID
 	}

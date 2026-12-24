@@ -12,6 +12,9 @@ local var_0_4 = var_0_0.Battle.BattleBullet
 
 function var_0_4.Ctor(arg_1_0)
 	var_0_4.super.Ctor(arg_1_0)
+
+	arg_1_0._disposed = false
+
 	var_0_0.EventListener.AttachEventListener(arg_1_0)
 
 	arg_1_0.resMgr = var_0_0.Battle.BattleResourceManager.GetInstance()
@@ -21,6 +24,10 @@ function var_0_4.Ctor(arg_1_0)
 end
 
 function var_0_4.Update(arg_2_0, arg_2_1)
+	if arg_2_0._disposed or not arg_2_0._bulletData or not arg_2_0._tf then
+		return
+	end
+
 	local var_2_0 = arg_2_0._bulletData:GetSpeed()
 
 	arg_2_0._calcSpeed:Set(var_2_0.x, var_2_0.y, var_2_0.z)
@@ -86,6 +93,10 @@ function var_0_4.RemoveBulletEvent(arg_7_0)
 end
 
 function var_0_4.onBulletHit(arg_8_0, arg_8_1)
+	if arg_8_0._disposed or not arg_8_0._go or IsNil(arg_8_0._go) then
+		return
+	end
+
 	local var_8_0 = arg_8_1.Data
 	local var_8_1 = arg_8_1.Data.UID
 	local var_8_2 = arg_8_1.Data.type
@@ -94,12 +105,20 @@ function var_0_4.onBulletHit(arg_8_0, arg_8_1)
 end
 
 function var_0_4.onIntercepted(arg_9_0)
+	if arg_9_0._disposed or not arg_9_0._go or IsNil(arg_9_0._go) then
+		return
+	end
+
 	local var_9_0, var_9_1 = var_0_0.Battle.BattleFXPool.GetInstance():GetFX(arg_9_0:GetBulletData():GetTemplate().hit_fx)
 
 	pg.EffectMgr.GetInstance():PlayBattleEffect(var_9_0, var_9_1:Add(arg_9_0:GetPosition()), true)
 end
 
 function var_0_4.onOutRange(arg_10_0, arg_10_1)
+	if arg_10_0._disposed or not arg_10_0._go or IsNil(arg_10_0._go) then
+		return
+	end
+
 	arg_10_0:DoOutRange()
 end
 
@@ -112,6 +131,8 @@ function var_0_4.GetPosition(arg_12_0)
 end
 
 function var_0_4.Dispose(arg_13_0)
+	arg_13_0._disposed = true
+
 	if arg_13_0._rotateScript then
 		arg_13_0._rotateScript:SetSpeed(Vector3.zero)
 	end
@@ -153,6 +174,12 @@ function var_0_4.GetTrackFXID(arg_17_0)
 end
 
 function var_0_4.AddModel(arg_18_0, arg_18_1)
+	if arg_18_0._disposed then
+		var_0_0.Battle.BattleResourceManager.GetInstance():DestroyOb(arg_18_1)
+
+		return false
+	end
+
 	if arg_18_0._isTempGO and arg_18_0._go == nil then
 		var_0_0.Battle.BattleResourceManager.GetInstance():DestroyOb(arg_18_1)
 

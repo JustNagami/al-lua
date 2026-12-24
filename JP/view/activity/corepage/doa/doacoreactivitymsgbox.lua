@@ -1,8 +1,5 @@
 local var_0_0 = class("DOACoreActivityMsgBox", import("view.base.BaseSubView"))
 
-var_0_0.SKIP_TYPE_SCENE = 2
-var_0_0.SKIP_TYPE_ACTIVITY = 3
-
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	var_0_0.super.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 end
@@ -61,9 +58,16 @@ function var_0_0.Show(arg_7_0, arg_7_1)
 
 	changeToScrollText(arg_7_0.title, var_7_1.name)
 	setText(arg_7_0.desc, var_7_0.desc)
-	setActive(arg_7_0.owner, false)
-	setActive(arg_7_0.ownerLimit, true)
-	setText(arg_7_0.ownerLimit:Find("Text"), arg_7_1.count .. "/" .. (arg_7_1.count_limit or 0))
+
+	if arg_7_1.show_type == Msgbox4LinkCollectGuide.SHOW_TYPE_NORMAL then
+		setActive(arg_7_0.owner, true)
+		setActive(arg_7_0.ownerLimit, false)
+		setText(arg_7_0.owner:Find("Text"), arg_7_1.count)
+	elseif arg_7_1.show_type == Msgbox4LinkCollectGuide.SHOW_TYPE_LIMIT then
+		setActive(arg_7_0.owner, false)
+		setActive(arg_7_0.ownerLimit, true)
+		setText(arg_7_0.ownerLimit:Find("Text"), arg_7_1.count .. "/" .. (arg_7_1.count_limit or 0))
+	end
 
 	local var_7_2 = #arg_7_1.skipable_list
 
@@ -83,9 +87,9 @@ function var_0_0.Show(arg_7_0, arg_7_1)
 			local var_8_4 = arg_8_2:Find("skip_btn")
 
 			onButton(arg_7_0, var_8_4, function()
-				if var_8_1 == var_0_0.SKIP_TYPE_SCENE then
+				if var_8_1 == Msgbox4LinkCollectGuide.SKIP_TYPE_SCENE then
 					pg.m02:sendNotification(GAME.GO_SCENE, var_8_2[1], var_8_2[2] or {})
-				elseif var_8_1 == var_0_0.SKIP_TYPE_ACTIVITY then
+				elseif var_8_1 == Msgbox4LinkCollectGuide.SKIP_TYPE_ACTIVITY then
 					pg.m02:sendNotification(GAME.GO_SCENE, SCENE.ACTIVITY, {
 						id = var_8_2
 					})

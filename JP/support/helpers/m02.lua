@@ -3946,7 +3946,7 @@ local var_0_23
 local var_0_24
 local var_0_25
 
-local function var_0_26(arg_268_0, arg_268_1)
+function setTextWithFontRuns(arg_268_0, arg_268_1, arg_268_2)
 	local var_268_0 = arg_268_0:GetComponent(typeof(Text))
 	local var_268_1 = arg_268_1 and tostring(arg_268_1) or ""
 	local var_268_2 = var_268_0.font
@@ -4021,7 +4021,7 @@ local function var_0_26(arg_268_0, arg_268_1)
 			}
 		}
 	else
-		var_268_16 = var_268_3.SplitTextFontRuns(var_268_1, var_268_14)
+		var_268_16 = var_268_3.SplitTextFontRuns(var_268_1, var_268_14, arg_268_2)
 	end
 
 	local var_268_17 = #var_268_16 == 1 and var_268_0.alignment or TextAnchor.MiddleLeft
@@ -4087,7 +4087,7 @@ local function var_0_26(arg_268_0, arg_268_1)
 	arg_268_0.sizeDelta = Vector2.New(var_268_19, var_268_20)
 end
 
-local function var_0_27(arg_271_0, arg_271_1, arg_271_2)
+local function var_0_26(arg_271_0, arg_271_1, arg_271_2)
 	local var_271_0 = arg_271_0:Find("base")
 	local var_271_1, var_271_2, var_271_3 = Equipment.GetInfoTrans(arg_271_1, arg_271_2)
 
@@ -4110,7 +4110,7 @@ local function var_0_27(arg_271_0, arg_271_1, arg_271_2)
 		var_271_2 = var_271_2 .. var_271_7
 	end
 
-	var_0_26(var_271_0:Find("value"), var_271_2)
+	setTextWithFontRuns(var_271_0:Find("value"), var_271_2)
 	setActive(var_271_0:Find("value/up"), arg_271_1.compare and arg_271_1.compare > 0)
 	setActive(var_271_0:Find("value/down"), arg_271_1.compare and arg_271_1.compare < 0)
 	triggerToggle(var_271_0, arg_271_1.lock_open)
@@ -4125,8 +4125,8 @@ local function var_0_27(arg_271_0, arg_271_1, arg_271_2)
 	end
 end
 
-local function var_0_28(arg_272_0, arg_272_1, arg_272_2, arg_272_3)
-	var_0_27(arg_272_0, arg_272_2, arg_272_3)
+local function var_0_27(arg_272_0, arg_272_1, arg_272_2, arg_272_3)
+	var_0_26(arg_272_0, arg_272_2, arg_272_3)
 
 	if not arg_272_2.sub or #arg_272_2.sub == 0 then
 		return
@@ -4144,7 +4144,7 @@ function var_0_23(arg_274_0, arg_274_1, arg_274_2, arg_274_3)
 	for iter_274_0, iter_274_1 in ipairs(arg_274_2) do
 		local var_274_0 = cloneTplTo(arg_274_1, arg_274_0)
 
-		var_0_28(var_274_0, arg_274_1, iter_274_1, arg_274_3)
+		var_0_27(var_274_0, arg_274_1, iter_274_1, arg_274_3)
 	end
 end
 
@@ -4155,7 +4155,7 @@ function updateEquipInfo(arg_275_0, arg_275_1, arg_275_2, arg_275_3)
 	setActive(arg_275_0:Find("skill"), arg_275_2)
 
 	if arg_275_2 then
-		var_0_28(arg_275_0:Find("skill/attr"), var_275_0, {
+		var_0_27(arg_275_0:Find("skill/attr"), var_275_0, {
 			name = i18n("skill"),
 			value = setColorStr(arg_275_2.name, "#FFDE00FF")
 		}, arg_275_3)
@@ -4178,7 +4178,7 @@ function updateEquipInfo(arg_275_0, arg_275_1, arg_275_2, arg_275_3)
 		}, arg_275_3)
 	end
 
-	var_0_28(arg_275_0:Find("part/attr"), var_275_0, {
+	var_0_27(arg_275_0:Find("part/attr"), var_275_0, {
 		name = i18n("equip_info_23")
 	}, arg_275_3)
 
@@ -4451,7 +4451,7 @@ function DropResultIntegration(arg_290_0)
 	table.sort(arg_290_0, CompareFuncs(var_290_6))
 end
 
-local function var_0_29()
+local function var_0_28()
 	local var_294_0 = {}
 	local var_294_1 = pg.TimeMgr.GetInstance():GetServerTime()
 
@@ -4533,7 +4533,7 @@ function getLoginConfig()
 	end
 
 	local var_298_0 = pg.TimeMgr.GetInstance():GetServerTime()
-	local var_298_1 = var_0_29()
+	local var_298_1 = var_0_28()
 	local var_298_2 = pg.login[var_298_1].login_static
 
 	var_298_2 = var_298_2 ~= "" and var_298_2 or "login"
@@ -4608,19 +4608,19 @@ function setIntimacyIcon(arg_299_0, arg_299_1, arg_299_2)
 	})
 end
 
-local var_0_30
+local var_0_29
 
 function nowWorld()
-	var_0_30 = var_0_30 or getProxy(WorldProxy)
+	var_0_29 = var_0_29 or getProxy(WorldProxy)
 
-	return var_0_30 and var_0_30.world
+	return var_0_29 and var_0_29.world
 end
 
 function removeWorld()
-	var_0_30.world:Dispose()
+	var_0_29.world:Dispose()
 
-	var_0_30.world = nil
-	var_0_30 = nil
+	var_0_29.world = nil
+	var_0_29 = nil
 end
 
 function switch(arg_307_0, arg_307_1, arg_307_2, ...)
@@ -4643,7 +4643,7 @@ function parseTimeConfig(arg_308_0)
 	end
 end
 
-local var_0_31 = {
+local var_0_30 = {
 	__add = function(arg_309_0, arg_309_1)
 		return NewPos(arg_309_0.x + arg_309_1.x, arg_309_0.y + arg_309_1.y)
 	end,
@@ -4671,7 +4671,7 @@ function NewPos(arg_314_0, arg_314_1)
 	local var_314_0 = setmetatable({
 		x = arg_314_0,
 		y = arg_314_1
-	}, var_0_31)
+	}, var_0_30)
 
 	function var_314_0.SqrMagnitude(arg_315_0)
 		return arg_315_0.x * arg_315_0.x + arg_315_0.y * arg_315_0.y
@@ -4690,12 +4690,12 @@ function NewPos(arg_314_0, arg_314_1)
 	return var_314_0
 end
 
-local var_0_32
+local var_0_31
 
 function Timekeeping()
-	warning(Time.realtimeSinceStartup - (var_0_32 or Time.realtimeSinceStartup), Time.realtimeSinceStartup)
+	warning(Time.realtimeSinceStartup - (var_0_31 or Time.realtimeSinceStartup), Time.realtimeSinceStartup)
 
-	var_0_32 = Time.realtimeSinceStartup
+	var_0_31 = Time.realtimeSinceStartup
 end
 
 function GetRomanDigit(arg_318_0)
@@ -5000,7 +5000,7 @@ function CheckShipExpOverflow(arg_340_0)
 	return true
 end
 
-local var_0_33 = {
+local var_0_32 = {
 	[11] = "equip_skin_detail_tip",
 	[17] = "item_type17_tip2",
 	[16] = "item_type16_tip2",
@@ -5053,10 +5053,10 @@ function RegisterDetailButton(arg_341_0, arg_341_1, arg_341_2)
 			elseif arg_341_2:getConfig("usage") ~= ItemUsage.EX_RE_MAP then
 				local var_342_4 = getProxy(TechnologyProxy):getItemCanUnlockBluePrint(arg_341_2.id) and "tech" or arg_341_2:getConfig("type")
 
-				if var_0_33[var_342_4] then
+				if var_0_32[var_342_4] then
 					local var_342_5 = {
 						item2Row = true,
-						content = i18n(var_0_33[var_342_4]),
+						content = i18n(var_0_32[var_342_4]),
 						itemList = underscore.map(arg_341_2:getConfig("display_icon"), function(arg_345_0)
 							return Drop.Create(arg_345_0)
 						end)
@@ -5073,7 +5073,7 @@ function RegisterDetailButton(arg_341_0, arg_341_1, arg_341_2)
 					end
 				end
 
-				setActive(arg_341_1, tobool(var_0_33[var_342_4]))
+				setActive(arg_341_1, tobool(var_0_32[var_342_4]))
 			end
 		end,
 		[DROP_TYPE_EQUIP] = function()
@@ -5108,11 +5108,11 @@ function RegisterNewStyleDetailButton(arg_355_0, arg_355_1, arg_355_2)
 		[DROP_TYPE_ITEM] = function()
 			local var_356_0 = getProxy(TechnologyProxy):getItemCanUnlockBluePrint(arg_355_2.id) and "tech" or arg_355_2:getConfig("type")
 
-			if var_0_33[var_356_0] then
+			if var_0_32[var_356_0] then
 				local var_356_1 = {
 					useDeepShow = true,
 					showOwn = var_356_0 == 11,
-					content = i18n(var_0_33[var_356_0]),
+					content = i18n(var_0_32[var_356_0]),
 					itemList = underscore.map(arg_355_2:getConfig("display_icon"), function(arg_357_0)
 						return Drop.Create(arg_357_0)
 					end)
@@ -5123,7 +5123,7 @@ function RegisterNewStyleDetailButton(arg_355_0, arg_355_1, arg_355_2)
 				end, SFX_PANEL)
 			end
 
-			setActive(arg_355_1, tobool(var_0_33[var_356_0]))
+			setActive(arg_355_1, tobool(var_0_32[var_356_0]))
 		end
 	}, function()
 		setActive(arg_355_1, false)

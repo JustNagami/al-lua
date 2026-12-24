@@ -395,6 +395,7 @@ pg.skill_data_template.all = {
 	61170,
 	61180,
 	61190,
+	61200,
 	7000,
 	9030,
 	9031,
@@ -14104,6 +14105,20 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[61200] = {
+		desc_get = "",
+		name = "発着艦訓練",
+		type = 0,
+		max_level = 0,
+		desc = "戦闘開始時、自身のすべての艦載機の威力補正が5%アップ（同じ効果は最大値のみ適用される）",
+		id = 61200,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[7000] = {
 		desc_get = "",
 		name = "ライン演習",
@@ -14263,6 +14278,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[9061] = {
 		desc_get = "",
 		name = "火力全開",
@@ -14369,8 +14386,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[9071] = {
 		desc_get = "",
 		name = "対空配置",
@@ -21380,6 +21395,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[10900] = {
 		desc_get = "",
 		name = "救助活動",
@@ -21531,8 +21548,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[10910] = {
 		desc_get = "",
 		name = "新生連合艦隊旗艦",
@@ -29839,6 +29854,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[11890] = {
 		desc_get = "自身が受ける炎上ダメージが5%（レベル最大で15%）軽減し、炎上持続時間が3秒間短縮する。一度の戦闘中に一回だけ、受けたダメージで自身の耐久が最大値の25%を下回った場合、10秒間自身の回避率が10%（最大レベルで30%）アップ",
 		name = "光焔の中の奇跡",
@@ -29945,8 +29962,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[11900] = {
 		desc_get = "",
 		name = "北極航路の守り手",
@@ -39310,6 +39325,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[12960] = {
 		desc_get = "",
 		name = "守りの炎",
@@ -39371,8 +39388,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[12970] = {
 		desc_get = "",
 		name = "実技指導",
@@ -48924,6 +48939,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[13960] = {
 		desc_get = "",
 		name = "励起の盾",
@@ -49066,8 +49083,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[13970] = {
 		desc_get = "",
 		name = "頑張って戦い…なさい！",
@@ -60220,6 +60235,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[14970] = {
 		desc_get = "",
 		name = "前中後の視野",
@@ -60371,8 +60388,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[14980] = {
 		desc_get = "",
 		name = "バトルテンション・ハイ",
@@ -72015,6 +72030,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[15970] = {
 		desc_get = "",
 		name = "ちょいアツの酒匂？",
@@ -72166,8 +72183,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[15980] = {
 		desc_get = "",
 		name = "迎邀す刃",
@@ -83645,6 +83660,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[16980] = {
 		desc_get = "",
 		name = "聖座のジャッジメント",
@@ -83751,8 +83768,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[16990] = {
 		desc_get = "",
 		name = "祝福されし明星の導き",
@@ -94921,6 +94936,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[150040] = {
 		desc_get = "",
 		name = "感情モジュール誤作動「臨界爆発」",
@@ -95027,8 +95044,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[150050] = {
 		desc_get = "",
 		name = "薔薇のエース！",
@@ -106337,6 +106352,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[151030] = {
 		desc_get = "",
 		name = "グローリーダッシュ",
@@ -106436,8 +106453,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[151040] = {
 		desc_get = "",
 		name = "ヒーリング・シールド",
@@ -118179,6 +118194,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[152000] = {
 		desc_get = "",
 		name = "帝国の裁断者",
@@ -118321,8 +118338,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[152010] = {
 		desc_get = "",
 		name = "縛られし裁断",
@@ -129833,6 +129848,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[153080] = {
 		desc_get = "",
 		name = "锡诺普跨射底座-1",
@@ -129847,8 +129864,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[153081] = {
 		desc_get = "",
 		name = "锡诺普跨射底座-2",
@@ -139832,6 +139847,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[19400] = {
 		desc_get = "",
 		name = "白龍雲影",
@@ -139893,8 +139910,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[19410] = {
 		desc_get = "",
 		name = "呑み干す黄金の渦",
@@ -147897,6 +147912,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[20232] = {
 		desc_get = "",
 		name = "全弾発射-ポートランド級Ⅱ",
@@ -147911,8 +147928,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[20241] = {
 		desc_get = "",
 		name = "全弾発射-ニューオーリンズ級Ⅰ",
@@ -149299,6 +149314,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[22232] = {
 		desc_get = "",
 		name = "全弾発射-妙高型Ⅱ",
@@ -149313,8 +149330,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[22241] = {
 		desc_get = "",
 		name = "全弾発射-利根型Ⅰ",
@@ -150701,6 +150716,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[26311] = {
 		desc_get = "",
 		name = "全弾発射-クルスクⅠ",
@@ -150715,8 +150732,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[26312] = {
 		desc_get = "",
 		name = "全弾発射-クルスクⅡ",
@@ -152107,6 +152122,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[29342] = {
 		desc_get = "",
 		name = "特殊弾幕-アルバコアII",
@@ -152121,8 +152138,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[29351] = {
 		desc_get = "",
 		name = "特殊弾幕-サンディエゴI",
@@ -153513,6 +153528,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[29861] = {
 		desc_get = "",
 		name = "特殊弾幕-リトル・チェシャーⅠ",
@@ -153527,8 +153544,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[29862] = {
 		desc_get = "",
 		name = "特殊弾幕-リトル・チェシャーⅡ",
@@ -154915,6 +154930,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[30391] = {
 		desc_get = "",
 		name = "特殊弾幕-Z52Ⅰ",
@@ -154929,8 +154946,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[30392] = {
 		desc_get = "",
 		name = "特殊弾幕-Z52Ⅱ",
@@ -157918,6 +157933,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[103100] = {
 		desc_get = "",
 		name = "双影無双",
@@ -157965,8 +157982,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[103110] = {
 		desc_get = "",
 		name = "百華蜜",
@@ -166958,6 +166973,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[107150] = {
 		desc_get = "",
 		name = "双子の連携・亜美",
@@ -167021,8 +167038,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[107160] = {
 		desc_get = "",
 		name = "いたずらチアリング・真美",
@@ -175030,6 +175045,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[110340] = {
 		desc_get = "",
 		name = "扇・霜袖雪舞",
@@ -175044,8 +175061,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[110350] = {
 		desc_get = "",
 		name = "扇・紫氷連華",
@@ -183836,6 +183851,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[118050] = {
 		desc_get = "",
 		name = "ミリエラシュート",
@@ -183933,8 +183950,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[118060] = {
 		desc_get = "",
 		name = "ミリエラインパクト",
@@ -189716,6 +189731,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[800495] = {
 		desc_get = "",
 		name = "炬火の力-レパルスⅠ",
@@ -189732,8 +189749,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[800497] = {
 		desc_get = "",
 		name = "炬火の力-レパルスⅡ",
@@ -194852,6 +194867,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[801030] = {
 		desc_get = "",
 		name = "カミエータの輝き",
@@ -194958,8 +194975,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[801040] = {
 		desc_get = "",
 		name = "コンビネーション・タンツァヴァーチ",
@@ -200414,6 +200429,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[801591] = {
 		desc_get = "",
 		name = "焔追の灰-ボルツァーノⅠ",
@@ -200430,8 +200447,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[801592] = {
 		desc_get = "",
 		name = "焔追の灰-ボルツァーノⅡ",
@@ -205789,6 +205804,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[802145] = {
 		desc_get = "",
 		name = "焔追の灰・レーゲンスブルクⅠ",
@@ -205805,8 +205822,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[802147] = {
 		desc_get = "",
 		name = "焔追の灰・レーゲンスブルクⅡ",
@@ -210053,6 +210068,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[902270] = {
 		desc_get = "",
 		name = "スター・ガード",
@@ -210067,8 +210084,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[902280] = {
 		desc_get = "",
 		name = "空域演習",
@@ -221185,6 +221200,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[1011870] = {
 		desc_get = "",
 		name = "絶対命中のオールドレディ・改 +",
@@ -221372,8 +221389,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[1011960] = {
 		desc_get = "",
 		name = "輝ける峡湾の星 +",

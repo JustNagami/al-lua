@@ -71,6 +71,7 @@ var_0_0.EXTRA_TRIGGER_LADY_DISTANCE = "Dorm3dRoomTemplateScene.EXTRA_TRIGGER_LAD
 var_0_0.EXTRA_CHECK_IN_SECTOR = "Dorm3dRoomTemplateScene.EXTRA_CHECK_IN_SECTOR"
 var_0_0.ART_SCENE_WILL_CHANGE = "Dorm3dRoomTemplateScene.ART_SCENE_WILL_CHANGE"
 var_0_0.ART_SCENE_CHANGED = "Dorm3dRoomTemplateScene.ART_SCENE_CHANGED"
+var_0_0.GLOBAL_BLACKBOARD_NAME = "Dorm3dGlobal"
 var_0_0.POV_CLOSE_DISTANCE = 1.5
 var_0_0.POV_PENDING_CLOSE_DISTANCE = 2
 
@@ -156,9 +157,9 @@ end
 function var_0_0.Ctor(arg_8_0, ...)
 	var_0_0.super.Ctor(arg_8_0, ...)
 
-	arg_8_0.loader = AutoLoader.New()
-	arg_8_0.hxHelper = Dorm3dHxHelper.New(arg_8_0.loader)
+	arg_8_0.hxHelper = Dorm3dHxHelper.New()
 	arg_8_0.scene = arg_8_0
+	arg_8_0.requestDic = {}
 end
 
 function var_0_0.SetRoom(arg_9_0, arg_9_1)
@@ -166,6 +167,8 @@ function var_0_0.SetRoom(arg_9_0, arg_9_1)
 end
 
 function var_0_0.preload(arg_10_0, arg_10_1)
+	arg_10_0.dormLoader = Dorm3dLoader.New(arg_10_0)
+
 	tolua.loadassembly("MagicaClothV2")
 	tolua.loadassembly("ParadoxNotion")
 	tolua.loadassembly("Yongshi.BLRP.Runtime")
@@ -678,7 +681,7 @@ function var_0_0.LoadSingleCharacter(arg_67_0, arg_67_1, arg_67_2)
 
 	assert(var_67_5)
 	table.insert(var_67_0, function(arg_68_0)
-		arg_67_0.hxHelper:LoadMaterials(arg_67_1, arg_68_0)
+		arg_67_0.hxHelper:LoadMaterials(arg_67_0.dormLoader, arg_67_1, arg_68_0)
 	end)
 
 	var_67_1.skinId = var_67_4
@@ -689,7 +692,7 @@ function var_0_0.LoadSingleCharacter(arg_67_0, arg_67_1, arg_67_2)
 	table.insert(var_67_0, function(arg_69_0)
 		local var_69_0 = string.format("dorm3d/character/%s/prefabs/%s", var_67_3, var_67_5)
 
-		arg_67_0.loader:GetPrefab(var_69_0, "", function(arg_70_0)
+		arg_67_0.dormLoader:GetPrefab(var_69_0, "", true, function(arg_70_0)
 			arg_67_0:MoveObjectToBaseScene(arg_70_0)
 
 			var_67_1.ladyGameObject = arg_70_0
@@ -715,7 +718,7 @@ function var_0_0.LoadSingleCharacter(arg_67_0, arg_67_1, arg_67_2)
 					if checkABExist(var_67_8) then
 						table.insert(var_67_1.skinIdList, iter_67_1)
 						table.insert(var_67_0, function(arg_71_0)
-							arg_67_0.loader:GetPrefab(var_67_8, "", function(arg_72_0)
+							arg_67_0.dormLoader:GetPrefab(var_67_8, "", true, function(arg_72_0)
 								arg_67_0:MoveObjectToBaseScene(arg_72_0)
 
 								arg_67_0.skinDict[iter_67_1] = {
@@ -740,7 +743,7 @@ function var_0_0.LoadSingleCharacter(arg_67_0, arg_67_1, arg_67_2)
 			table.insert(var_67_0, function(arg_73_0)
 				local var_73_0 = string.lower("dorm3d/furniture/item/" .. var_67_9.item_prefab)
 
-				arg_67_0.loader:GetPrefab(var_73_0, "", function(arg_74_0)
+				arg_67_0.dormLoader:GetPrefab(var_73_0, "", true, function(arg_74_0)
 					arg_67_0:MoveObjectToBaseScene(arg_74_0)
 
 					var_67_1.tfPendintItem = arg_74_0.transform
@@ -807,632 +810,631 @@ function var_0_0.initNodeCanvas(arg_79_0)
 	var_79_0:RegisterFunc("ChangeWatch", function(arg_84_0)
 		arg_79_0:emit(var_0_0.CHANGE_WATCH, arg_84_0)
 	end)
+
+	local var_79_1 = NodeCanvas.Framework.GlobalBlackboard.Find(var_0_0.GLOBAL_BLACKBOARD_NAME)
+
+	if IsNil(var_79_1) then
+		var_79_1 = GameObject.New(var_0_0.GLOBAL_BLACKBOARD_NAME):AddComponent(typeof(NodeCanvas.Framework.GlobalBlackboard))
+	end
+
+	arg_79_0.globalBlackboard = var_79_1
+
+	arg_79_0:SetGlobalBlackboardValue("currentZone", arg_79_0.contextData.currentZoneNodeName)
+	arg_79_0:SetGlobalBlackboardValue("inTimeline", false)
 end
 
-function var_0_0.SetAllBlackbloardValue(arg_85_0, arg_85_1, arg_85_2)
-	arg_85_0[arg_85_1] = arg_85_2
+function var_0_0.SetGlobalBlackboardValue(arg_85_0, arg_85_1, arg_85_2)
+	if IsNil(arg_85_0.globalBlackboard) then
+		return
+	end
 
-	for iter_85_0, iter_85_1 in pairs(arg_85_0.ladyDict) do
-		arg_85_0:SetBlackboardValue(iter_85_1, arg_85_1, arg_85_2)
+	pg.NodeCanvasMgr.GetInstance():SetBlackboradValue(arg_85_1, arg_85_2, arg_85_0.globalBlackboard)
+end
+
+function var_0_0.SetAllBlackbloardValue(arg_86_0, arg_86_1, arg_86_2)
+	arg_86_0[arg_86_1] = arg_86_2
+
+	for iter_86_0, iter_86_1 in pairs(arg_86_0.ladyDict) do
+		arg_86_0:SetBlackboardValue(iter_86_1, arg_86_1, arg_86_2)
 	end
 end
 
-function var_0_0.SetBlackboardValue(arg_86_0, arg_86_1, arg_86_2, arg_86_3)
-	arg_86_1:SetBlackboardValue(arg_86_2, arg_86_3)
+function var_0_0.SetBlackboardValue(arg_87_0, arg_87_1, arg_87_2, arg_87_3)
+	arg_87_1:SetBlackboardValue(arg_87_2, arg_87_3)
 end
 
-function var_0_0.GetBlackboardValue(arg_87_0, arg_87_1, arg_87_2)
-	return arg_87_1:GetBlackboardValue(arg_87_2)
+function var_0_0.GetBlackboardValue(arg_88_0, arg_88_1, arg_88_2)
+	return arg_88_1:GetBlackboardValue(arg_88_2)
 end
 
-function var_0_0.didEnter(arg_88_0)
-	local var_88_0 = -21.6 / Screen.height
+function var_0_0.didEnter(arg_89_0)
+	local var_89_0 = -21.6 / Screen.height
 
-	arg_88_0.joystickDelta = Vector2.zero
-	arg_88_0.joystickTimer = FrameTimer.New(function()
-		local var_89_0 = arg_88_0.joystickDelta * var_88_0
-		local var_89_1 = var_89_0.x
-		local var_89_2 = var_89_0.y
+	arg_89_0.joystickDelta = Vector2.zero
+	arg_89_0.joystickTimer = FrameTimer.New(function()
+		local var_90_0 = arg_89_0.joystickDelta * var_89_0
+		local var_90_1 = var_90_0.x
+		local var_90_2 = var_90_0.y
 
-		local function var_89_3(arg_90_0, arg_90_1, arg_90_2)
-			local var_90_0 = arg_90_0[arg_90_1]
+		local function var_90_3(arg_91_0, arg_91_1, arg_91_2)
+			local var_91_0 = arg_91_0[arg_91_1]
 
-			var_90_0.m_InputAxisValue = arg_90_2
-			arg_90_0[arg_90_1] = var_90_0
+			var_91_0.m_InputAxisValue = arg_91_2
+			arg_91_0[arg_91_1] = var_91_0
 		end
 
-		if arg_88_0.surroudCamera and not arg_88_0.pinchMode then
-			var_89_3(arg_88_0.surroudCamera, "m_XAxis", var_89_1)
-			var_89_3(arg_88_0.surroudCamera, "m_YAxis", var_89_2)
-		elseif arg_88_0.furniturePOV and arg_88_0.cameras[var_0_0.CAMERA.FURNITURE_WATCH] and isActive(arg_88_0.cameras[var_0_0.CAMERA.FURNITURE_WATCH]) then
-			var_89_3(arg_88_0.furniturePOV, "m_HorizontalAxis", var_89_1)
-			var_89_3(arg_88_0.furniturePOV, "m_VerticalAxis", var_89_2)
+		if arg_89_0.surroudCamera and not arg_89_0.pinchMode then
+			var_90_3(arg_89_0.surroudCamera, "m_XAxis", var_90_1)
+			var_90_3(arg_89_0.surroudCamera, "m_YAxis", var_90_2)
+		elseif arg_89_0.furniturePOV and arg_89_0.cameras[var_0_0.CAMERA.FURNITURE_WATCH] and isActive(arg_89_0.cameras[var_0_0.CAMERA.FURNITURE_WATCH]) then
+			var_90_3(arg_89_0.furniturePOV, "m_HorizontalAxis", var_90_1)
+			var_90_3(arg_89_0.furniturePOV, "m_VerticalAxis", var_90_2)
 		end
 
-		arg_88_0.joystickDelta = Vector2.zero
+		arg_89_0.joystickDelta = Vector2.zero
 	end, 1, -1)
 
-	arg_88_0.joystickTimer:Start()
+	arg_89_0.joystickTimer:Start()
 
-	local var_88_1 = 1.75
+	local var_89_1 = 1.75
 
-	arg_88_0.moveStickTimer = FrameTimer.New(function()
-		if not arg_88_0.moveStickDraging then
+	arg_89_0.moveStickTimer = FrameTimer.New(function()
+		if not arg_89_0.moveStickDraging then
 			return
 		end
 
-		local var_91_0 = arg_88_0.moveStickPosition
-		local var_91_1 = 200
-		local var_91_2 = (var_91_0 - arg_88_0.moveStickOrigin):ClampMagnitude(var_91_1)
-		local var_91_3 = var_91_2 / var_91_1
+		local var_92_0 = arg_89_0.moveStickPosition
+		local var_92_1 = 200
+		local var_92_2 = (var_92_0 - arg_89_0.moveStickOrigin):ClampMagnitude(var_92_1)
+		local var_92_3 = var_92_2 / var_92_1
 
-		arg_88_0.moveStickPosition = arg_88_0.moveStickOrigin + var_91_2
+		arg_89_0.moveStickPosition = arg_89_0.moveStickOrigin + var_92_2
 
-		local var_91_4 = Vector3.New(var_91_3.x, 0, var_91_3.y)
-		local var_91_5 = arg_88_0.mainCameraTF:TransformDirection(var_91_4)
+		local var_92_4 = Vector3.New(var_92_3.x, 0, var_92_3.y)
+		local var_92_5 = arg_89_0.mainCameraTF:TransformDirection(var_92_4)
 
-		var_91_5.y = 0
+		var_92_5.y = 0
 
-		local var_91_6 = var_91_5:Normalize()
+		local var_92_6 = var_92_5:Normalize()
 
-		var_91_6:Mul(var_88_1)
+		var_92_6:Mul(var_89_1)
 
-		if isActive(arg_88_0.cameras[var_0_0.CAMERA.POV]) then
-			arg_88_0.playerController:SimpleMove(var_91_6)
+		if isActive(arg_89_0.cameras[var_0_0.CAMERA.POV]) then
+			arg_89_0.playerController:SimpleMove(var_92_6)
 
-			arg_88_0.tweenFOV = true
-		elseif isActive(arg_88_0.cameras[var_0_0.CAMERA.PHOTO_FREE]) then
-			arg_88_0.cameras[var_0_0.CAMERA.PHOTO_FREE]:GetComponent(typeof(UnityEngine.CharacterController)):Move(var_91_6 * Time.deltaTime)
-			arg_88_0:emit(Dorm3dPhotoMediator.CAMERA_STICK_MOVE, var_91_3:Normalize())
+			arg_89_0.tweenFOV = true
+		elseif isActive(arg_89_0.cameras[var_0_0.CAMERA.PHOTO_FREE]) then
+			arg_89_0.cameras[var_0_0.CAMERA.PHOTO_FREE]:GetComponent(typeof(UnityEngine.CharacterController)):Move(var_92_6 * Time.deltaTime)
+			arg_89_0:emit(Dorm3dPhotoMediator.CAMERA_STICK_MOVE, var_92_3:Normalize())
 			onNextTick(function()
-				local var_92_0 = arg_88_0.cameras[var_0_0.CAMERA.PHOTO_FREE]
-				local var_92_1 = arg_88_0:GetRestritedHeightRange()
-				local var_92_2 = math.InverseLerp(var_92_1[1], var_92_1[2], var_92_0.position.y)
+				local var_93_0 = arg_89_0.cameras[var_0_0.CAMERA.PHOTO_FREE]
+				local var_93_1 = arg_89_0:GetRestritedHeightRange()
+				local var_93_2 = math.InverseLerp(var_93_1[1], var_93_1[2], var_93_0.position.y)
 
-				arg_88_0:emit(Dorm3dPhotoMediator.CAMERA_LIFT_CHANGED, var_92_2)
+				arg_89_0:emit(Dorm3dPhotoMediator.CAMERA_LIFT_CHANGED, var_93_2)
 			end)
 		end
 	end, 1, -1)
 
-	arg_88_0.moveStickTimer:Start()
+	arg_89_0.moveStickTimer:Start()
 
-	arg_88_0.pinchMode = false
-	arg_88_0.pinchSize = 0
-	arg_88_0.pinchValue = 1
-	arg_88_0.pinchNodeOrder = 1
+	arg_89_0.pinchMode = false
+	arg_89_0.pinchSize = 0
+	arg_89_0.pinchValue = 1
+	arg_89_0.pinchNodeOrder = 1
 
-	GlobalClickEventMgr.Inst:AddBeginPinchFunc(function(arg_93_0, arg_93_1)
-		if arg_88_0.surroudCamera and isActive(arg_88_0.surroudCamera) then
-			arg_88_0.pinchMode = true
-			arg_88_0.pinchSize = (arg_93_0 - arg_93_1):Magnitude()
-			arg_88_0.pinchNodeOrder = arg_93_1.x < arg_93_0.x and -1 or 1
+	GlobalClickEventMgr.Inst:AddBeginPinchFunc(function(arg_94_0, arg_94_1)
+		if arg_89_0.surroudCamera and isActive(arg_89_0.surroudCamera) then
+			arg_89_0.pinchMode = true
+			arg_89_0.pinchSize = (arg_94_0 - arg_94_1):Magnitude()
+			arg_89_0.pinchNodeOrder = arg_94_1.x < arg_94_0.x and -1 or 1
 
 			return
 		end
 
-		if isActive(arg_88_0.cameras[var_0_0.CAMERA.POV]) then
-			if (arg_93_0 - arg_93_1):Magnitude() < Screen.height * 0.5 then
-				arg_88_0.pinchMode = true
-				arg_88_0.pinchSize = (arg_93_0 - arg_93_1):Magnitude()
-				arg_88_0.pinchNodeOrder = arg_93_1.x < arg_93_0.x and -1 or 1
+		if isActive(arg_89_0.cameras[var_0_0.CAMERA.POV]) then
+			if (arg_94_0 - arg_94_1):Magnitude() < Screen.height * 0.5 then
+				arg_89_0.pinchMode = true
+				arg_89_0.pinchSize = (arg_94_0 - arg_94_1):Magnitude()
+				arg_89_0.pinchNodeOrder = arg_94_1.x < arg_94_0.x and -1 or 1
 			end
 
 			return
 		end
 	end)
 
-	local var_88_2 = 0.01
+	local var_89_2 = 0.01
 
 	if IsUnityEditor then
-		var_88_2 = 0.1
+		var_89_2 = 0.1
 	end
 
-	local var_88_3 = var_88_2 * 1080 / Screen.height
+	local var_89_3 = var_89_2 * 1080 / Screen.height
 
-	GlobalClickEventMgr.Inst:AddPinchFunc(function(arg_94_0, arg_94_1)
-		if not arg_88_0.pinchMode then
+	GlobalClickEventMgr.Inst:AddPinchFunc(function(arg_95_0, arg_95_1)
+		if not arg_89_0.pinchMode then
 			return
 		end
 
-		local var_94_0 = (arg_94_0 - arg_94_1):Magnitude()
-		local var_94_1 = arg_88_0.pinchSize - var_94_0
-		local var_94_2 = arg_88_0.pinchNodeOrder * (arg_94_1.x < arg_94_0.x and -1 or 1)
-		local var_94_3 = var_94_1 * var_88_3 * var_94_2
+		local var_95_0 = (arg_95_0 - arg_95_1):Magnitude()
+		local var_95_1 = arg_89_0.pinchSize - var_95_0
+		local var_95_2 = arg_89_0.pinchNodeOrder * (arg_95_1.x < arg_95_0.x and -1 or 1)
+		local var_95_3 = var_95_1 * var_89_3 * var_95_2
 
-		if isActive(arg_88_0.cameras[var_0_0.CAMERA.POV]) then
-			local var_94_4 = 0.5
-			local var_94_5 = 1
+		if isActive(arg_89_0.cameras[var_0_0.CAMERA.POV]) then
+			local var_95_4 = 0.5
+			local var_95_5 = 1
 
-			arg_88_0.pinchValue = math.clamp(arg_88_0.pinchValue + var_94_3, var_94_4, var_94_5)
-			arg_88_0.pinchSize = var_94_0
+			arg_89_0.pinchValue = math.clamp(arg_89_0.pinchValue + var_95_3, var_95_4, var_95_5)
+			arg_89_0.pinchSize = var_95_0
 
-			arg_88_0:SetPOVFOV(arg_88_0.POVOriginalFOV * arg_88_0.pinchValue)
+			arg_89_0:SetPOVFOV(arg_89_0.POVOriginalFOV * arg_89_0.pinchValue)
 
-			arg_88_0.tweenFOV = nil
+			arg_89_0.tweenFOV = nil
 
 			return
 		end
 
-		if isActive(arg_88_0.surroudCamera) and arg_88_0.surroudCamera == arg_88_0.cameras[var_0_0.CAMERA.PHOTO] then
-			local var_94_6 = 0.5
-			local var_94_7 = 1
+		if isActive(arg_89_0.surroudCamera) and arg_89_0.surroudCamera == arg_89_0.cameras[var_0_0.CAMERA.PHOTO] then
+			local var_95_6 = 0.5
+			local var_95_7 = 1
 
-			arg_88_0:SetPinchValue(math.clamp(arg_88_0.pinchValue + var_94_3, var_94_6, var_94_7))
+			arg_89_0:SetPinchValue(math.clamp(arg_89_0.pinchValue + var_95_3, var_95_6, var_95_7))
 
-			arg_88_0.pinchSize = var_94_0
+			arg_89_0.pinchSize = var_95_0
 
 			return
 		end
 	end)
 	GlobalClickEventMgr.Inst:AddEndPinchFunc(function()
-		arg_88_0.pinchMode = false
-		arg_88_0.pinchSize = 0
+		arg_89_0.pinchMode = false
+		arg_89_0.pinchSize = 0
 	end)
 
-	arg_88_0.cameraBlendCallbacks = {}
-	arg_88_0.activeCMCamera = nil
+	arg_89_0.cameraBlendCallbacks = {}
+	arg_89_0.activeCMCamera = nil
 
-	function arg_88_0.camBrainEvenetHandler.OnBlendStarted(arg_96_0)
-		if arg_88_0.activeCMCamera then
-			arg_88_0:OnCameraBlendFinished(arg_88_0.activeCMCamera)
+	function arg_89_0.camBrainEvenetHandler.OnBlendStarted(arg_97_0)
+		if arg_89_0.activeCMCamera then
+			arg_89_0:OnCameraBlendFinished(arg_89_0.activeCMCamera)
 		end
 
-		local var_96_0 = arg_88_0.camBrain.ActiveVirtualCamera
+		local var_97_0 = arg_89_0.camBrain.ActiveVirtualCamera
 
-		arg_88_0.activeCMCamera = var_96_0
+		arg_89_0.activeCMCamera = var_97_0
 	end
 
-	function arg_88_0.camBrainEvenetHandler.OnBlendFinished(arg_97_0)
-		arg_88_0.activeCMCamera = nil
+	function arg_89_0.camBrainEvenetHandler.OnBlendFinished(arg_98_0)
+		arg_89_0.activeCMCamera = nil
 
-		arg_88_0:OnCameraBlendFinished(arg_97_0)
+		arg_89_0:OnCameraBlendFinished(arg_98_0)
 	end
 
-	arg_88_0.expressionDict = {}
+	arg_89_0.expressionDict = {}
 
-	arg_88_0:OverlayPanel(arg_88_0.blockLayer)
-	arg_88_0:ActiveCamera(arg_88_0.cameras[var_0_0.CAMERA.POV])
-	arg_88_0:InitExtraSystem()
+	arg_89_0:OverlayPanel(arg_89_0.blockLayer)
+	arg_89_0:ActiveCamera(arg_89_0.cameras[var_0_0.CAMERA.POV])
+	arg_89_0:InitExtraSystem()
 
-	local var_88_4
-	local var_88_5
-	local var_88_6 = arg_88_0.resumeCallback
+	local var_89_4
+	local var_89_5
+	local var_89_6 = arg_89_0.resumeCallback
 
-	function arg_88_0.resumeCallback()
-		var_88_5 = true
+	function arg_89_0.resumeCallback()
+		var_89_5 = true
 
-		if var_88_4 then
-			existCall(var_88_6)
+		if var_89_4 then
+			existCall(var_89_6)
 		end
 	end
 
-	arg_88_0:RefreshSlots(nil, function()
-		var_88_4 = true
+	arg_89_0:RefreshSlots(nil, function()
+		var_89_4 = true
 
-		if var_88_5 then
-			existCall(var_88_6)
+		if var_89_5 then
+			existCall(var_89_6)
 		end
 	end)
 
-	arg_88_0.updateHandler = UpdateBeat:CreateListener(function()
+	arg_89_0.updateHandler = UpdateBeat:CreateListener(function()
 		xpcall(function()
-			arg_88_0:Update()
+			arg_89_0:Update()
 		end, function(...)
 			errorMsg(debug.traceback(...))
 		end)
 	end)
 
-	UpdateBeat:AddListener(arg_88_0.updateHandler)
+	UpdateBeat:AddListener(arg_89_0.updateHandler)
 end
 
-function var_0_0.InitData(arg_103_0)
-	if not arg_103_0.contextData.ladyZone then
-		arg_103_0.contextData.ladyZone = {}
+function var_0_0.InitData(arg_104_0)
+	if not arg_104_0.contextData.ladyZone then
+		arg_104_0.contextData.ladyZone = {}
 
-		local var_103_0
-		local var_103_1 = arg_103_0.room:getConfig("default_zone")
+		local var_104_0
+		local var_104_1 = arg_104_0.room:getConfig("default_zone")
 
-		for iter_103_0, iter_103_1 in ipairs(var_103_1) do
-			arg_103_0.contextData.ladyZone[iter_103_1[1]] = iter_103_1[2]
+		for iter_104_0, iter_104_1 in ipairs(var_104_1) do
+			arg_104_0.contextData.ladyZone[iter_104_1[1]] = iter_104_1[2]
 
-			if table.contains(arg_103_0.contextData.groupIds, iter_103_1[1]) then
-				var_103_0 = var_103_0 or arg_103_0.contextData.ladyZone[iter_103_1[1]]
+			if table.contains(arg_104_0.contextData.groupIds, iter_104_1[1]) then
+				var_104_0 = var_104_0 or arg_104_0.contextData.ladyZone[iter_104_1[1]]
 			end
 		end
 
-		arg_103_0.contextData.currentZoneNodeName = var_103_0 or var_103_1[1][2]
+		arg_104_0.contextData.currentZoneNodeName = var_104_0 or var_104_1[1][2]
 	end
 
-	arg_103_0.zoneDatas = _.select(arg_103_0.room:GetZones(), function(arg_104_0)
-		return not arg_104_0:IsGlobal()
+	arg_104_0.zoneDatas = _.select(arg_104_0.room:GetZones(), function(arg_105_0)
+		return not arg_105_0:IsGlobal()
 	end)
-	arg_103_0.ladyActiveZone = {}
-	arg_103_0.activeLady = {}
+	arg_104_0.ladyActiveZone = {}
+	arg_104_0.activeLady = {}
 end
 
-function var_0_0.Update(arg_105_0)
-	arg_105_0.raycastCamera.fieldOfView = arg_105_0.mainCameraTF:GetComponent(typeof(Camera)).fieldOfView
+function var_0_0.Update(arg_106_0)
+	arg_106_0.raycastCamera.fieldOfView = arg_106_0.mainCameraTF:GetComponent(typeof(Camera)).fieldOfView
 
-	if arg_105_0.tweenFOV then
-		local var_105_0 = Damp(1, 1, Time.deltaTime)
+	if arg_106_0.tweenFOV then
+		local var_106_0 = Damp(1, 1, Time.deltaTime)
 
-		arg_105_0.pinchValue = Mathf.Lerp(arg_105_0.pinchValue, 1, var_105_0)
+		arg_106_0.pinchValue = Mathf.Lerp(arg_106_0.pinchValue, 1, var_106_0)
 
-		arg_105_0:SetPOVFOV(arg_105_0.POVOriginalFOV * arg_105_0.pinchValue)
+		arg_106_0:SetPOVFOV(arg_106_0.POVOriginalFOV * arg_106_0.pinchValue)
 
-		if arg_105_0.pinchValue > 0.99 then
-			arg_105_0.tweenFOV = nil
+		if arg_106_0.pinchValue > 0.99 then
+			arg_106_0.tweenFOV = nil
 		end
 	end
 
-	if isActive(arg_105_0.cameras[var_0_0.CAMERA.POV]) then
-		arg_105_0:TriggerLadyDistance()
+	if isActive(arg_106_0.cameras[var_0_0.CAMERA.POV]) then
+		arg_106_0:TriggerLadyDistance()
 	end
 
-	if arg_105_0.enableFloatUpdate then
-		arg_105_0:UpdateFloatPosition()
+	if arg_106_0.enableFloatUpdate then
+		arg_106_0:UpdateFloatPosition()
 	end
 
-	arg_105_0:CheckInSector()
+	arg_106_0:CheckInSector()
 
-	if arg_105_0.systemManager then
-		arg_105_0.systemManager:Update(Time.deltaTime)
+	if arg_106_0.systemManager then
+		arg_106_0.systemManager:Update(Time.deltaTime)
 	end
 end
 
-function var_0_0.CheckInSector(arg_106_0)
-	if not isActive(arg_106_0.cameras[var_0_0.CAMERA.POV]) then
+function var_0_0.CheckInSector(arg_107_0)
+	if not isActive(arg_107_0.cameras[var_0_0.CAMERA.POV]) then
 		return
 	end
 
-	local var_106_0 = arg_106_0.mainCameraTF.position
+	local var_107_0 = arg_107_0.mainCameraTF.position
 
-	for iter_106_0, iter_106_1 in pairs(arg_106_0.ladyDict) do
-		if iter_106_1.lady then
-			local var_106_1 = tobool(arg_106_0.activeLady[iter_106_0])
-			local var_106_2 = {
-				Radius = 2,
-				Angle = 120,
-				Position = iter_106_1.lady.position,
-				Rotation = iter_106_1.lady.rotation
-			}
-
-			if var_106_1 ~= tobool(var_0_0.IsPointInSector(var_106_2, var_106_0)) then
-				arg_106_0.activeLady[iter_106_0] = not var_106_1
-
-				arg_106_0:emit(var_0_0.ON_ENTER_SECTOR, iter_106_0)
-			end
-		end
-	end
-end
-
-function var_0_0.TriggerLadyDistance(arg_107_0)
 	for iter_107_0, iter_107_1 in pairs(arg_107_0.ladyDict) do
 		if iter_107_1.lady then
-			iter_107_1.dis = (iter_107_1.lady.position - arg_107_0.player.position).magnitude
+			local var_107_1 = tobool(arg_107_0.activeLady[iter_107_0])
+			local var_107_2 = {
+				Radius = 2,
+				Angle = 120,
+				Position = iter_107_1.lady.position,
+				Rotation = iter_107_1.lady.rotation
+			}
 
-			if (arg_107_0:GetBlackboardValue(iter_107_1, "inPending") and var_0_0.POV_PENDING_CLOSE_DISTANCE or var_0_0.POV_CLOSE_DISTANCE) > iter_107_1.dis ~= arg_107_0:GetBlackboardValue(iter_107_1, "inDistance") then
-				arg_107_0:SetBlackboardValue(iter_107_1, "inDistance", iter_107_1.dis < var_0_0.POV_CLOSE_DISTANCE)
-				arg_107_0:emit(var_0_0.ON_CHANGE_DISTANCE, iter_107_0, iter_107_1.dis < var_0_0.POV_CLOSE_DISTANCE)
+			if var_107_1 ~= tobool(var_0_0.IsPointInSector(var_107_2, var_107_0)) then
+				arg_107_0.activeLady[iter_107_0] = not var_107_1
+
+				arg_107_0:emit(var_0_0.ON_ENTER_SECTOR, iter_107_0)
 			end
 		end
 	end
 end
 
-function var_0_0.OnStickMove(arg_108_0, arg_108_1)
-	arg_108_0.joystickDelta = arg_108_1
+function var_0_0.TriggerLadyDistance(arg_108_0)
+	for iter_108_0, iter_108_1 in pairs(arg_108_0.ladyDict) do
+		if iter_108_1.lady then
+			iter_108_1.dis = (iter_108_1.lady.position - arg_108_0.player.position).magnitude
+
+			if (arg_108_0:GetBlackboardValue(iter_108_1, "inPending") and var_0_0.POV_PENDING_CLOSE_DISTANCE or var_0_0.POV_CLOSE_DISTANCE) > iter_108_1.dis ~= arg_108_0:GetBlackboardValue(iter_108_1, "inDistance") then
+				arg_108_0:SetBlackboardValue(iter_108_1, "inDistance", iter_108_1.dis < var_0_0.POV_CLOSE_DISTANCE)
+				arg_108_0:emit(var_0_0.ON_CHANGE_DISTANCE, iter_108_0, iter_108_1.dis < var_0_0.POV_CLOSE_DISTANCE)
+			end
+		end
+	end
 end
 
-function var_0_0.SetPinchValue(arg_109_0, arg_109_1)
-	arg_109_0.pinchValue = arg_109_1
-
-	arg_109_0:SetCameraObrits()
+function var_0_0.OnStickMove(arg_109_0, arg_109_1)
+	arg_109_0.joystickDelta = arg_109_1
 end
 
-function var_0_0.GetPOVFOV(arg_110_0)
-	local var_110_0 = arg_110_0.cameras[var_0_0.CAMERA.POV].m_Lens
+function var_0_0.SetPinchValue(arg_110_0, arg_110_1)
+	arg_110_0.pinchValue = arg_110_1
 
-	return ReflectionHelp.RefGetField(typeof("Cinemachine.LensSettings"), "FieldOfView", var_110_0)
+	arg_110_0:SetCameraObrits()
 end
 
-function var_0_0.SetPOVFOV(arg_111_0, arg_111_1)
+function var_0_0.GetPOVFOV(arg_111_0)
 	local var_111_0 = arg_111_0.cameras[var_0_0.CAMERA.POV].m_Lens
 
-	ReflectionHelp.RefSetField(typeof("Cinemachine.LensSettings"), "FieldOfView", var_111_0, arg_111_1)
-
-	arg_111_0.cameras[var_0_0.CAMERA.POV].m_Lens = var_111_0
+	return ReflectionHelp.RefGetField(typeof("Cinemachine.LensSettings"), "FieldOfView", var_111_0)
 end
 
-function var_0_0.RefreshSlots(arg_112_0, arg_112_1, arg_112_2)
-	arg_112_0:emit(FurnitureSystem.REFRESH_SLOTS, arg_112_1, arg_112_2)
+function var_0_0.SetPOVFOV(arg_112_0, arg_112_1)
+	local var_112_0 = arg_112_0.cameras[var_0_0.CAMERA.POV].m_Lens
+
+	ReflectionHelp.RefSetField(typeof("Cinemachine.LensSettings"), "FieldOfView", var_112_0, arg_112_1)
+
+	arg_112_0.cameras[var_0_0.CAMERA.POV].m_Lens = var_112_0
 end
 
-function var_0_0.RefreshSlotsEmpty(arg_113_0, arg_113_1)
-	arg_113_0:emit(FurnitureSystem.REFRESH_SLOTS_EMPTY, arg_113_1)
+function var_0_0.RefreshSlots(arg_113_0, arg_113_1, arg_113_2)
+	arg_113_0:emit(FurnitureSystem.REFRESH_SLOTS, arg_113_1, arg_113_2)
 end
 
-function var_0_0.CheckSceneItemActiveByPath(arg_114_0, arg_114_1)
-	local var_114_0 = arg_114_0:GetSceneItem(arg_114_1)
-
-	return arg_114_0:CheckSceneItemActive(var_114_0)
+function var_0_0.RefreshSlotsEmpty(arg_114_0, arg_114_1)
+	arg_114_0:emit(FurnitureSystem.REFRESH_SLOTS_EMPTY, arg_114_1)
 end
 
-function var_0_0.CheckSceneItemActive(arg_115_0, arg_115_1)
-	local var_115_0 = arg_115_0:GetExtraSystem(FurnitureSystem)
+function var_0_0.CheckSceneItemActiveByPath(arg_115_0, arg_115_1)
+	local var_115_0 = arg_115_0:GetSceneItem(arg_115_1)
 
-	assert(var_115_0, "FurnitureSystem is not initialized")
-
-	return var_115_0:CheckSceneItemActive(arg_115_1)
+	return arg_115_0:CheckSceneItemActive(var_115_0)
 end
 
-function var_0_0.ChangeCharacterPosition(arg_116_0, arg_116_1)
-	local var_116_0 = arg_116_0:GetBlackboardValue(arg_116_1, "groupId")
+function var_0_0.CheckSceneItemActive(arg_116_0, arg_116_1)
+	local var_116_0 = arg_116_0:GetExtraSystem(FurnitureSystem)
 
-	arg_116_0:ResetCharPoint(arg_116_1, arg_116_0:GetLadyActiveZone(var_116_0))
-	arg_116_0:SyncInterestTransform(arg_116_1)
+	assert(var_116_0, "FurnitureSystem is not initialized")
+
+	return var_116_0:CheckSceneItemActive(arg_116_1)
 end
 
-function var_0_0.SyncCurrentInterestTransform(arg_117_0)
-	local var_117_0 = arg_117_0:GetCurrentLadyEnv()
+function var_0_0.ChangeCharacterPosition(arg_117_0, arg_117_1)
+	local var_117_0 = arg_117_0:GetBlackboardValue(arg_117_1, "groupId")
 
-	arg_117_0:SyncInterestTransform(var_117_0)
+	arg_117_0:ResetCharPoint(arg_117_1, arg_117_0:GetLadyActiveZone(var_117_0))
+	arg_117_0:SyncInterestTransform(arg_117_1)
 end
 
-function var_0_0.SyncInterestTransform(arg_118_0, arg_118_1)
-	arg_118_0.ladyInterest.position = arg_118_1.ladyInterestRoot.position
-	arg_118_0.ladyInterest.rotation = arg_118_1.ladyInterestRoot.rotation
+function var_0_0.SyncCurrentInterestTransform(arg_118_0)
+	local var_118_0 = arg_118_0:GetCurrentLadyEnv()
+
+	arg_118_0:SyncInterestTransform(var_118_0)
 end
 
-function var_0_0.SyncInterestTransformByTf(arg_119_0, arg_119_1)
-	arg_119_0.ladyInterest.position = arg_119_1.position
-	arg_119_0.ladyInterest.rotation = arg_119_1.rotation
+function var_0_0.SyncInterestTransform(arg_119_0, arg_119_1)
+	arg_119_0.ladyInterest.position = arg_119_1.ladyInterestRoot.position
+	arg_119_0.ladyInterest.rotation = arg_119_1.ladyInterestRoot.rotation
 end
 
-function var_0_0.ChangePlayerPosition(arg_120_0, arg_120_1)
-	arg_120_1 = arg_120_1 or arg_120_0.contextData.currentZoneNodeName
-
-	local var_120_0 = (arg_120_0.zoneByName[arg_120_1] or arg_120_0.ikPointByName[arg_120_1]):Find("PlayerPoint").position
-
-	arg_120_0.player.position = var_120_0
-	arg_120_0.cameras[var_0_0.CAMERA.POV].transform.position = arg_120_0.playerEye.position
-
-	local var_120_1 = arg_120_0.ladyInterest.position - arg_120_0.playerEye.position
-	local var_120_2 = Quaternion.LookRotation(var_120_1).eulerAngles
-	local var_120_3 = var_120_2.y
-	local var_120_4 = var_120_2.x
-	local var_120_5 = arg_120_0.compPovAim.m_HorizontalAxis
-
-	var_120_5.Value = arg_120_0:GetNearestAngle(var_120_3, var_120_5.m_MinValue, var_120_5.m_MaxValue)
-	arg_120_0.compPovAim.m_HorizontalAxis = var_120_5
-
-	local var_120_6 = arg_120_0.compPovAim.m_VerticalAxis
-
-	var_120_6.Value = var_120_4
-	arg_120_0.compPovAim.m_VerticalAxis = var_120_6
+function var_0_0.SyncInterestTransformByTf(arg_120_0, arg_120_1)
+	arg_120_0.ladyInterest.position = arg_120_1.position
+	arg_120_0.ladyInterest.rotation = arg_120_1.rotation
 end
 
-function var_0_0.GetCurrentZoneNodeName(arg_121_0)
-	return arg_121_0.contextData.currentZoneNodeName
+function var_0_0.ChangePlayerPosition(arg_121_0, arg_121_1)
+	arg_121_1 = arg_121_1 or arg_121_0.contextData.currentZoneNodeName
+
+	local var_121_0 = (arg_121_0.zoneByName[arg_121_1] or arg_121_0.ikPointByName[arg_121_1]):Find("PlayerPoint").position
+
+	arg_121_0.player.position = var_121_0
+	arg_121_0.cameras[var_0_0.CAMERA.POV].transform.position = arg_121_0.playerEye.position
+
+	local var_121_1 = arg_121_0.ladyInterest.position - arg_121_0.playerEye.position
+	local var_121_2 = Quaternion.LookRotation(var_121_1).eulerAngles
+	local var_121_3 = var_121_2.y
+	local var_121_4 = var_121_2.x
+	local var_121_5 = arg_121_0.compPovAim.m_HorizontalAxis
+
+	var_121_5.Value = arg_121_0:GetNearestAngle(var_121_3, var_121_5.m_MinValue, var_121_5.m_MaxValue)
+	arg_121_0.compPovAim.m_HorizontalAxis = var_121_5
+
+	local var_121_6 = arg_121_0.compPovAim.m_VerticalAxis
+
+	var_121_6.Value = var_121_4
+	arg_121_0.compPovAim.m_VerticalAxis = var_121_6
 end
 
-function var_0_0.GetLadyBaseZone(arg_122_0, arg_122_1)
-	return arg_122_0.contextData.ladyZone[arg_122_1]
+function var_0_0.GetCurrentZoneNodeName(arg_122_0)
+	return arg_122_0.contextData.currentZoneNodeName
 end
 
-function var_0_0.GetLadyActiveZone(arg_123_0, arg_123_1)
-	return arg_123_0.ladyActiveZone[arg_123_1] or arg_123_0:GetLadyBaseZone(arg_123_1)
+function var_0_0.GetLadyBaseZone(arg_123_0, arg_123_1)
+	return arg_123_0.contextData.ladyZone[arg_123_1]
 end
 
-function var_0_0.SetLadyActiveZone(arg_124_0, arg_124_1, arg_124_2)
-	arg_124_0.ladyActiveZone[arg_124_1] = arg_124_2 or arg_124_0:GetLadyBaseZone(arg_124_1)
+function var_0_0.GetLadyActiveZone(arg_124_0, arg_124_1)
+	return arg_124_0.ladyActiveZone[arg_124_1] or arg_124_0:GetLadyBaseZone(arg_124_1)
 end
 
-function var_0_0.GetZoneByName(arg_125_0, arg_125_1)
-	return arg_125_0.zoneByName[arg_125_1]
+function var_0_0.SetLadyActiveZone(arg_125_0, arg_125_1, arg_125_2)
+	arg_125_0.ladyActiveZone[arg_125_1] = arg_125_2 or arg_125_0:GetLadyBaseZone(arg_125_1)
 end
 
-function var_0_0.GetIKPointByName(arg_126_0, arg_126_1)
-	return arg_126_0.ikPointByName[arg_126_1]
+function var_0_0.GetZoneByName(arg_126_0, arg_126_1)
+	return arg_126_0.zoneByName[arg_126_1]
 end
 
-function var_0_0.GetSlotByID(arg_127_0, arg_127_1)
-	local var_127_0 = arg_127_0:GetExtraSystem(FurnitureSystem)
-
-	assert(var_127_0, "FurnitureSystem is not initialized")
-
-	return var_127_0:GetSlotByID(arg_127_1)
+function var_0_0.GetIKPointByName(arg_127_0, arg_127_1)
+	return arg_127_0.ikPointByName[arg_127_1]
 end
 
-function var_0_0.GetScreenPosition(arg_128_0, arg_128_1, arg_128_2)
-	arg_128_2 = arg_128_2 or arg_128_0.raycastCamera
+function var_0_0.GetSlotByID(arg_128_0, arg_128_1)
+	local var_128_0 = arg_128_0:GetExtraSystem(FurnitureSystem)
 
-	local var_128_0 = arg_128_2:WorldToScreenPoint(arg_128_1)
+	assert(var_128_0, "FurnitureSystem is not initialized")
 
-	if var_128_0.z < 0 then
-		var_128_0.x = var_128_0.x + (var_128_0.x < 0 and -1 or 1) * Screen.width
-		var_128_0.y = var_128_0.y + (var_128_0.y < 0 and -1 or 1) * Screen.height
-		var_128_0.z = -var_128_0.z
+	return var_128_0:GetSlotByID(arg_128_1)
+end
+
+function var_0_0.GetScreenPosition(arg_129_0, arg_129_1, arg_129_2)
+	arg_129_2 = arg_129_2 or arg_129_0.raycastCamera
+
+	local var_129_0 = arg_129_2:WorldToScreenPoint(arg_129_1)
+
+	if var_129_0.z < 0 then
+		var_129_0.x = var_129_0.x + (var_129_0.x < 0 and -1 or 1) * Screen.width
+		var_129_0.y = var_129_0.y + (var_129_0.y < 0 and -1 or 1) * Screen.height
+		var_129_0.z = -var_129_0.z
 	end
 
-	return var_128_0
+	return var_129_0
 end
 
-function var_0_0.GetLocalPosition(arg_129_0, arg_129_1, arg_129_2)
-	return LuaHelper.ScreenToLocal(arg_129_2, arg_129_1, pg.UIMgr.GetInstance().uiCameraComp)
+function var_0_0.GetLocalPosition(arg_130_0, arg_130_1, arg_130_2)
+	return LuaHelper.ScreenToLocal(arg_130_2, arg_130_1, pg.UIMgr.GetInstance().uiCameraComp)
 end
 
-function var_0_0.GetModelRoot(arg_130_0)
-	return arg_130_0.modelRoot
+function var_0_0.GetModelRoot(arg_131_0)
+	return arg_131_0.modelRoot
 end
 
-function var_0_0.ShiftZoneSafe(arg_131_0, arg_131_1)
-	local var_131_0 = {}
+function var_0_0.ShiftZoneSafe(arg_132_0, arg_132_1)
+	local var_132_0 = {}
 
-	if arg_131_0.room:isPersonalRoom() and not arg_131_0:GetBlackboardValue(arg_131_0:GetCurrentLadyEnv(), "inPending") then
-		table.insert(var_131_0, function(arg_132_0)
-			arg_131_0:OutOfLazy(arg_131_0.apartment:GetConfigID(), arg_132_0)
+	if arg_132_0.room:isPersonalRoom() and not arg_132_0:GetBlackboardValue(arg_132_0:GetCurrentLadyEnv(), "inPending") then
+		table.insert(var_132_0, function(arg_133_0)
+			arg_132_0:OutOfLazy(arg_132_0.apartment:GetConfigID(), arg_133_0)
 		end)
 	end
 
-	table.insert(var_131_0, function(arg_133_0)
-		arg_131_0:ShiftZone(arg_131_1, arg_133_0)
+	table.insert(var_132_0, function(arg_134_0)
+		arg_132_0:ShiftZone(arg_132_1, arg_134_0)
 	end)
-	seriesAsync(var_131_0, function()
-		arg_131_0:CheckQueue()
+	seriesAsync(var_132_0, function()
+		arg_132_0:CheckQueue()
 	end)
 end
 
-function var_0_0.ShiftZone(arg_135_0, arg_135_1, arg_135_2)
-	local var_135_0 = arg_135_0:GetZoneByName(arg_135_1)
+function var_0_0.ShiftZone(arg_136_0, arg_136_1, arg_136_2)
+	local var_136_0 = arg_136_0:GetZoneByName(arg_136_1)
 
-	if not var_135_0 then
-		errorMsg(arg_135_1 .. " Not Find")
-		existCall(arg_135_2)
+	if not var_136_0 then
+		errorMsg(arg_136_1 .. " Not Find")
+		existCall(arg_136_2)
 
 		return
 	end
 
 	seriesAsync({
-		function(arg_136_0)
-			arg_135_0:emit(var_0_0.SHOW_BLOCK)
-			arg_135_0:ShowBlackScreen(true, arg_136_0)
-		end,
 		function(arg_137_0)
-			if arg_135_0.shiftLady or arg_135_0.room:isPersonalRoom() then
-				local var_137_0 = arg_135_0.shiftLady or arg_135_0.apartment:GetConfigID()
+			arg_136_0:emit(var_0_0.SHOW_BLOCK)
+			arg_136_0:ShowBlackScreen(true, arg_137_0)
+		end,
+		function(arg_138_0)
+			if arg_136_0.shiftLady or arg_136_0.room:isPersonalRoom() then
+				local var_138_0 = arg_136_0.shiftLady or arg_136_0.apartment:GetConfigID()
 
-				arg_135_0.shiftLady = nil
-				arg_135_0.contextData.ladyZone[var_137_0] = var_135_0.name
+				arg_136_0.shiftLady = nil
+				arg_136_0.contextData.ladyZone[var_138_0] = var_136_0.name
 
-				local var_137_1 = arg_135_0.ladyDict[var_137_0]
+				local var_138_1 = arg_136_0.ladyDict[var_138_0]
 
-				arg_135_0:SetLadyActiveZone(var_137_0, arg_135_0:GetLadyBaseZone(var_137_0))
+				arg_136_0:SetLadyActiveZone(var_138_0, arg_136_0:GetLadyBaseZone(var_138_0))
 
-				if arg_135_0:GetBlackboardValue(var_137_1, "inPending") then
-					arg_135_0:SetOutPending(var_137_1)
-					arg_135_0:SwitchAnim(var_137_1, var_0_0.ANIM.IDLE)
+				if arg_136_0:GetBlackboardValue(var_138_1, "inPending") then
+					arg_136_0:SetOutPending(var_138_1)
+					arg_136_0:SwitchAnim(var_138_1, var_0_0.ANIM.IDLE)
 					onNextTick(function()
-						arg_135_0:ChangeCharacterPosition(var_137_1)
-						arg_137_0()
+						arg_136_0:ChangeCharacterPosition(var_138_1)
+						arg_138_0()
 					end)
 				else
-					arg_135_0:ChangeCharacterPosition(var_137_1)
-					arg_137_0()
+					arg_136_0:ChangeCharacterPosition(var_138_1)
+					arg_138_0()
 				end
 			else
-				arg_137_0()
+				arg_138_0()
 			end
 		end,
-		function(arg_139_0)
-			arg_135_0.contextData.currentZoneNodeName = var_135_0.name
+		function(arg_140_0)
+			arg_136_0.contextData.currentZoneNodeName = var_136_0.name
 
-			if SlideExtraSystem.IsOpen(arg_135_0.room) and arg_135_0.contextData.currentZoneNodeName == SlideConst.SLIDE_ZONE then
-				arg_135_0:SyncInterestTransformByTf(var_135_0.transform:Find("StayPoint"))
-			elseif not arg_135_0.apartment then
-				for iter_139_0, iter_139_1 in pairs(arg_135_0.ladyDict) do
-					if arg_135_0:GetLadyBaseZone(iter_139_0) == arg_135_0.contextData.currentZoneNodeName then
-						arg_135_0:SyncInterestTransform(iter_139_1)
+			arg_136_0:SetGlobalBlackboardValue("currentZone", var_136_0.name)
+
+			if SlideExtraSystem.IsOpen(arg_136_0.room) and arg_136_0.contextData.currentZoneNodeName == SlideConst.SLIDE_ZONE then
+				arg_136_0:SyncInterestTransformByTf(var_136_0.transform:Find("StayPoint"))
+			elseif not arg_136_0.apartment then
+				for iter_140_0, iter_140_1 in pairs(arg_136_0.ladyDict) do
+					if arg_136_0:GetLadyBaseZone(iter_140_0) == arg_136_0.contextData.currentZoneNodeName then
+						arg_136_0:SyncInterestTransform(iter_140_1)
 
 						break
 					end
 				end
 			end
 
-			arg_135_0:ChangePlayerPosition()
-			arg_135_0:TriggerLadyDistance()
-			arg_135_0:CheckInSector()
-			arg_139_0()
-		end,
-		function(arg_140_0)
-			arg_135_0:UpdateZoneList()
-			arg_135_0:ShowBlackScreen(false, arg_140_0)
+			arg_136_0:ChangePlayerPosition()
+			arg_136_0:TriggerLadyDistance()
+			arg_136_0:CheckInSector()
+			arg_140_0()
 		end,
 		function(arg_141_0)
-			arg_135_0:emit(var_0_0.HIDE_BLOCK)
-			arg_141_0()
+			arg_136_0:UpdateZoneList()
+			arg_136_0:ShowBlackScreen(false, arg_141_0)
+		end,
+		function(arg_142_0)
+			arg_136_0:emit(var_0_0.HIDE_BLOCK)
+			arg_142_0()
 		end
-	}, arg_135_2)
+	}, arg_136_2)
 end
 
-function var_0_0.ActiveCamera(arg_142_0, arg_142_1)
-	local var_142_0 = isActive(arg_142_1)
+function var_0_0.ActiveCamera(arg_143_0, arg_143_1)
+	local var_143_0 = isActive(arg_143_1)
 
-	table.Foreach(arg_142_0.cameras, function(arg_143_0, arg_143_1)
-		setActive(arg_143_1, arg_143_1 == arg_142_1)
+	table.Foreach(arg_143_0.cameras, function(arg_144_0, arg_144_1)
+		setActive(arg_144_1, arg_144_1 == arg_143_1)
 	end)
 
-	if var_142_0 then
-		arg_142_0:OnCameraBlendFinished(arg_142_1)
+	if var_143_0 then
+		arg_143_0:OnCameraBlendFinished(arg_143_1)
 	end
 end
 
-function var_0_0.ActiveCameraByName(arg_144_0, arg_144_1)
-	local var_144_0 = arg_144_0.cameraRoot:Find(arg_144_1)
+function var_0_0.ActiveCameraByName(arg_145_0, arg_145_1)
+	local var_145_0 = arg_145_0.cameraRoot:Find(arg_145_1)
 
-	assert(var_144_0, "ActiveCameraByName: " .. arg_144_1 .. " not found")
-	table.Foreach(arg_144_0.cameras, function(arg_145_0, arg_145_1)
-		setActive(arg_145_1, false)
+	assert(var_145_0, "ActiveCameraByName: " .. arg_145_1 .. " not found")
+	table.Foreach(arg_145_0.cameras, function(arg_146_0, arg_146_1)
+		setActive(arg_146_1, false)
 	end)
-	setActive(var_144_0, true)
+	setActive(var_145_0, true)
 
-	arg_144_0.cameras[var_0_0.CAMERA.CUSTOM] = var_144_0:GetComponent(typeof(Cinemachine.CinemachineVirtualCamera))
+	arg_145_0.cameras[var_0_0.CAMERA.CUSTOM] = var_145_0:GetComponent(typeof(Cinemachine.CinemachineVirtualCamera))
 end
 
-function var_0_0.ShowBlackScreen(arg_146_0, arg_146_1, arg_146_2)
-	local var_146_0 = arg_146_0.blackSceneInfo or {
+function var_0_0.ShowBlackScreen(arg_147_0, arg_147_1, arg_147_2)
+	local var_147_0 = arg_147_0.blackSceneInfo or {
 		color = "#000000",
 		time = 0.3,
-		delay = arg_146_1 and 0 or 0.3
+		delay = arg_147_1 and 0 or 0.3
 	}
 
-	setImageColor(arg_146_0.blackLayer, Color.NewHex(var_146_0.color))
-	setActive(arg_146_0.blackLayer, true)
-	setCanvasGroupAlpha(arg_146_0.blackLayer, arg_146_1 and 0 or 1)
-	arg_146_0:managedTween(LeanTween.alphaCanvas, function()
-		if not arg_146_1 then
-			setActive(arg_146_0.blackLayer, false)
+	setImageColor(arg_147_0.blackLayer, Color.NewHex(var_147_0.color))
+	setActive(arg_147_0.blackLayer, true)
+	setCanvasGroupAlpha(arg_147_0.blackLayer, arg_147_1 and 0 or 1)
+	arg_147_0:managedTween(LeanTween.alphaCanvas, function()
+		if not arg_147_1 then
+			setActive(arg_147_0.blackLayer, false)
 		end
 
-		existCall(arg_146_2)
-	end, GetComponent(arg_146_0.blackLayer, typeof(CanvasGroup)), arg_146_1 and 1 or 0, var_146_0.time):setDelay(var_146_0.delay)
+		existCall(arg_147_2)
+	end, GetComponent(arg_147_0.blackLayer, typeof(CanvasGroup)), arg_147_1 and 1 or 0, var_147_0.time):setDelay(var_147_0.delay)
 end
 
-function var_0_0.RegisterOrbits(arg_148_0, arg_148_1)
-	arg_148_0 = arg_148_0.scene
-	arg_148_0.orbits = {
-		original = arg_148_1.m_Orbits
+function var_0_0.RegisterOrbits(arg_149_0, arg_149_1)
+	arg_149_0 = arg_149_0.scene
+	arg_149_0.orbits = {
+		original = arg_149_1.m_Orbits
 	}
-	arg_148_0.orbits.current = _.range(3):map(function(arg_149_0)
-		local var_149_0 = arg_148_0.orbits.original[arg_149_0 - 1]
+	arg_149_0.orbits.current = _.range(3):map(function(arg_150_0)
+		local var_150_0 = arg_149_0.orbits.original[arg_150_0 - 1]
 
-		return Cinemachine.CinemachineFreeLook.Orbit.New(var_149_0.m_Height, var_149_0.m_Radius)
+		return Cinemachine.CinemachineFreeLook.Orbit.New(var_150_0.m_Height, var_150_0.m_Radius)
 	end)
-	arg_148_0.surroudCamera = arg_148_1
+	arg_149_0.surroudCamera = arg_149_1
 end
 
-function var_0_0.SetCameraObrits(arg_150_0)
-	arg_150_0 = arg_150_0.scene
-
-	local var_150_0 = arg_150_0.surroudCamera
-
-	if not var_150_0 then
-		return
-	end
-
-	local var_150_1 = arg_150_0.orbits.original[1]
-
-	for iter_150_0 = 0, #arg_150_0.orbits.current - 1 do
-		local var_150_2 = arg_150_0.orbits.current[iter_150_0 + 1]
-		local var_150_3 = arg_150_0.orbits.original[iter_150_0]
-
-		var_150_2.m_Height = math.lerp(var_150_1.m_Height, var_150_3.m_Height, arg_150_0.pinchValue)
-		var_150_2.m_Radius = var_150_3.m_Radius * arg_150_0.pinchValue
-	end
-
-	var_150_0.m_Orbits = arg_150_0.orbits.current
-end
-
-function var_0_0.RevertCameraOrbit(arg_151_0)
+function var_0_0.SetCameraObrits(arg_151_0)
 	arg_151_0 = arg_151_0.scene
 
 	local var_151_0 = arg_151_0.surroudCamera
@@ -1441,267 +1443,266 @@ function var_0_0.RevertCameraOrbit(arg_151_0)
 		return
 	end
 
-	for iter_151_0 = 0, #arg_151_0.orbits.current - 1 do
-		local var_151_1 = arg_151_0.orbits.current[iter_151_0 + 1]
-		local var_151_2 = arg_151_0.orbits.original[iter_151_0]
+	local var_151_1 = arg_151_0.orbits.original[1]
 
-		var_151_1.m_Height = var_151_2.m_Height
-		var_151_1.m_Radius = var_151_2.m_Radius
+	for iter_151_0 = 0, #arg_151_0.orbits.current - 1 do
+		local var_151_2 = arg_151_0.orbits.current[iter_151_0 + 1]
+		local var_151_3 = arg_151_0.orbits.original[iter_151_0]
+
+		var_151_2.m_Height = math.lerp(var_151_1.m_Height, var_151_3.m_Height, arg_151_0.pinchValue)
+		var_151_2.m_Radius = var_151_3.m_Radius * arg_151_0.pinchValue
 	end
 
 	var_151_0.m_Orbits = arg_151_0.orbits.current
-	arg_151_0.surroudCamera = nil
 end
 
-function var_0_0.ActiveStateCamera(arg_152_0, arg_152_1, arg_152_2)
-	local var_152_0 = {
-		base = function(arg_153_0)
-			arg_152_0:RegisterCameraBlendFinished(arg_152_0.cameras[var_0_0.CAMERA.POV], arg_153_0)
-			arg_152_0:ActiveCamera(arg_152_0.cameras[var_0_0.CAMERA.POV])
-		end,
-		watch = function(arg_154_0)
-			assert(arg_152_0.apartment)
-			arg_152_0:SyncInterestTransform(arg_152_0:GetCurrentLadyEnv())
-			arg_152_0:SetCameraLady(arg_152_0:GetCurrentLadyEnv())
-			arg_152_0:RegisterCameraBlendFinished(arg_152_0.cameras[var_0_0.CAMERA.ROLE], arg_154_0)
-			arg_152_0:ActiveCamera(arg_152_0.cameras[var_0_0.CAMERA.ROLE])
-		end,
-		walk = function(arg_155_0)
-			arg_152_0:RegisterCameraBlendFinished(arg_152_0.cameras[var_0_0.CAMERA.POV], arg_155_0)
-			arg_152_0:ActiveCamera(arg_152_0.cameras[var_0_0.CAMERA.POV])
-		end,
-		ik = function(arg_156_0)
-			arg_156_0()
-		end,
-		gift = function(arg_157_0)
-			assert(arg_152_0.apartment)
-			arg_152_0:SetCameraLady(arg_152_0:GetCurrentLadyEnv())
-			arg_152_0:RegisterCameraBlendFinished(arg_152_0.cameras[var_0_0.CAMERA.GIFT], arg_157_0)
-			arg_152_0:ActiveCamera(arg_152_0.cameras[var_0_0.CAMERA.GIFT])
-		end,
-		standby = function(arg_158_0)
-			assert(arg_152_0.apartment)
-			arg_152_0:SetCameraLady(arg_152_0:GetCurrentLadyEnv())
+function var_0_0.RevertCameraOrbit(arg_152_0)
+	arg_152_0 = arg_152_0.scene
 
-			arg_152_0.cameras[var_0_0.CAMERA.ROLE2].transform.position = arg_152_0.cameraRole.transform.position
+	local var_152_0 = arg_152_0.surroudCamera
 
-			arg_152_0:RegisterCameraBlendFinished(arg_152_0.cameras[var_0_0.CAMERA.ROLE2], arg_158_0)
-			arg_152_0:ActiveCamera(arg_152_0.cameras[var_0_0.CAMERA.ROLE2])
+	if not var_152_0 then
+		return
+	end
+
+	for iter_152_0 = 0, #arg_152_0.orbits.current - 1 do
+		local var_152_1 = arg_152_0.orbits.current[iter_152_0 + 1]
+		local var_152_2 = arg_152_0.orbits.original[iter_152_0]
+
+		var_152_1.m_Height = var_152_2.m_Height
+		var_152_1.m_Radius = var_152_2.m_Radius
+	end
+
+	var_152_0.m_Orbits = arg_152_0.orbits.current
+	arg_152_0.surroudCamera = nil
+end
+
+function var_0_0.ActiveStateCamera(arg_153_0, arg_153_1, arg_153_2)
+	local var_153_0 = {
+		base = function(arg_154_0)
+			arg_153_0:RegisterCameraBlendFinished(arg_153_0.cameras[var_0_0.CAMERA.POV], arg_154_0)
+			arg_153_0:ActiveCamera(arg_153_0.cameras[var_0_0.CAMERA.POV])
 		end,
-		talk = function(arg_159_0)
-			assert(arg_152_0.apartment)
-			arg_152_0:SetCameraLady(arg_152_0:GetCurrentLadyEnv())
-			arg_152_0:SyncInterestTransform(arg_152_0:GetCurrentLadyEnv())
-			arg_152_0:RegisterCameraBlendFinished(arg_152_0.cameras[var_0_0.CAMERA.TALK], arg_159_0)
-			arg_152_0:ActiveCamera(arg_152_0.cameras[var_0_0.CAMERA.TALK])
+		watch = function(arg_155_0)
+			assert(arg_153_0.apartment)
+			arg_153_0:SyncInterestTransform(arg_153_0:GetCurrentLadyEnv())
+			arg_153_0:SetCameraLady(arg_153_0:GetCurrentLadyEnv())
+			arg_153_0:RegisterCameraBlendFinished(arg_153_0.cameras[var_0_0.CAMERA.ROLE], arg_155_0)
+			arg_153_0:ActiveCamera(arg_153_0.cameras[var_0_0.CAMERA.ROLE])
+		end,
+		walk = function(arg_156_0)
+			arg_153_0:RegisterCameraBlendFinished(arg_153_0.cameras[var_0_0.CAMERA.POV], arg_156_0)
+			arg_153_0:ActiveCamera(arg_153_0.cameras[var_0_0.CAMERA.POV])
+		end,
+		ik = function(arg_157_0)
+			arg_157_0()
+		end,
+		gift = function(arg_158_0)
+			assert(arg_153_0.apartment)
+			arg_153_0:SetCameraLady(arg_153_0:GetCurrentLadyEnv())
+			arg_153_0:RegisterCameraBlendFinished(arg_153_0.cameras[var_0_0.CAMERA.GIFT], arg_158_0)
+			arg_153_0:ActiveCamera(arg_153_0.cameras[var_0_0.CAMERA.GIFT])
+		end,
+		standby = function(arg_159_0)
+			assert(arg_153_0.apartment)
+			arg_153_0:SetCameraLady(arg_153_0:GetCurrentLadyEnv())
+
+			arg_153_0.cameras[var_0_0.CAMERA.ROLE2].transform.position = arg_153_0.cameraRole.transform.position
+
+			arg_153_0:RegisterCameraBlendFinished(arg_153_0.cameras[var_0_0.CAMERA.ROLE2], arg_159_0)
+			arg_153_0:ActiveCamera(arg_153_0.cameras[var_0_0.CAMERA.ROLE2])
+		end,
+		talk = function(arg_160_0)
+			assert(arg_153_0.apartment)
+			arg_153_0:SetCameraLady(arg_153_0:GetCurrentLadyEnv())
+			arg_153_0:SyncInterestTransform(arg_153_0:GetCurrentLadyEnv())
+			arg_153_0:RegisterCameraBlendFinished(arg_153_0.cameras[var_0_0.CAMERA.TALK], arg_160_0)
+			arg_153_0:ActiveCamera(arg_153_0.cameras[var_0_0.CAMERA.TALK])
 		end
 	}
-	local var_152_1 = {}
+	local var_153_1 = {}
 
-	table.insert(var_152_1, function(arg_160_0)
-		switch(arg_152_1, var_152_0, arg_160_0, arg_160_0)
+	table.insert(var_153_1, function(arg_161_0)
+		switch(arg_153_1, var_153_0, arg_161_0, arg_161_0)
 	end)
-	seriesAsync(var_152_1, arg_152_2)
+	seriesAsync(var_153_1, arg_153_2)
 end
 
-function var_0_0.GetSceneItem(arg_161_0, arg_161_1)
-	local var_161_0
+function var_0_0.GetSceneItem(arg_162_0, arg_162_1)
+	local var_162_0
 
-	if string.find(arg_161_1, "FurnitureSlots/") == 1 then
-		arg_161_1 = string.gsub(arg_161_1, "^FurnitureSlots/", "", 1)
-		var_161_0 = arg_161_0.slotRoot:Find(arg_161_1)
+	if string.find(arg_162_1, "FurnitureSlots/") == 1 then
+		arg_162_1 = string.gsub(arg_162_1, "^FurnitureSlots/", "", 1)
+		var_162_0 = arg_162_0.slotRoot:Find(arg_162_1)
 	else
-		var_161_0 = arg_161_0.modelRoot:Find(arg_161_1)
+		var_162_0 = arg_162_0.modelRoot:Find(arg_162_1)
 	end
 
-	if not var_161_0 then
-		warning(string.format("Missing scene item path: %s", arg_161_1))
+	if not var_162_0 then
+		warning(string.format("Missing scene item path: %s", arg_162_1))
 	end
 
-	return var_161_0
+	return var_162_0
 end
 
-function var_0_0.SetSceneAnimSpeed(arg_162_0, arg_162_1, arg_162_2)
-	table.Ipairs(arg_162_1 or {}, function(arg_163_0, arg_163_1)
-		if arg_162_0.sceneAnimatorDict[arg_163_1] then
-			arg_162_0.sceneAnimatorDict[arg_163_1].animator.speed = arg_162_2
+function var_0_0.SetSceneAnimSpeed(arg_163_0, arg_163_1, arg_163_2)
+	table.Ipairs(arg_163_1 or {}, function(arg_164_0, arg_164_1)
+		if arg_163_0.sceneAnimatorDict[arg_164_1] then
+			arg_163_0.sceneAnimatorDict[arg_164_1].animator.speed = arg_163_2
 		end
 	end)
 end
 
-function var_0_0.SetExtraAnimSpeed(arg_164_0, arg_164_1, arg_164_2)
-	table.Ipairs(arg_164_1 or {}, function(arg_165_0, arg_165_1)
-		local var_165_0 = arg_165_1[1]
+function var_0_0.SetExtraAnimSpeed(arg_165_0, arg_165_1, arg_165_2)
+	table.Ipairs(arg_165_1 or {}, function(arg_166_0, arg_166_1)
+		local var_166_0 = arg_166_1[1]
 
-		if arg_164_0.extraItems and arg_164_0.extraItems[var_165_0] then
-			arg_164_0.extraItems[var_165_0].trans:GetComponent(typeof(Animator)).speed = arg_164_2
+		if arg_165_0.extraItems and arg_165_0.extraItems[var_166_0] then
+			arg_165_0.extraItems[var_166_0].trans:GetComponent(typeof(Animator)).speed = arg_165_2
 		end
 	end)
 end
 
-function var_0_0.PlayEnterSceneAnim(arg_166_0, arg_166_1, arg_166_2, arg_166_3)
-	arg_166_3 = arg_166_3 or 1
+function var_0_0.PlayEnterSceneAnim(arg_167_0, arg_167_1, arg_167_2, arg_167_3)
+	arg_167_3 = arg_167_3 or 1
 
-	local var_166_0 = {}
+	local var_167_0 = {}
 
-	if arg_166_1 and #arg_166_1 > 0 then
-		table.Ipairs(arg_166_1, function(arg_167_0, arg_167_1)
-			arg_166_0:PlaySceneItemAnim(arg_167_1[1], arg_167_1[2], arg_166_2)
-			arg_166_0:SetSceneAnimSpeed({
-				arg_167_1[1]
-			}, arg_166_3)
-			table.insert(var_166_0, arg_167_1[1])
+	if arg_167_1 and #arg_167_1 > 0 then
+		table.Ipairs(arg_167_1, function(arg_168_0, arg_168_1)
+			arg_167_0:PlaySceneItemAnim(arg_168_1[1], arg_168_1[2], arg_167_2)
+			arg_167_0:SetSceneAnimSpeed({
+				arg_168_1[1]
+			}, arg_167_3)
+			table.insert(var_167_0, arg_168_1[1])
 		end)
 	end
 
-	arg_166_0:ResetSceneItemAnimators(var_166_0)
+	arg_167_0:ResetSceneItemAnimators(var_167_0)
 end
 
-function var_0_0.PlayEnterExtraItem(arg_168_0, arg_168_1, arg_168_2, arg_168_3, arg_168_4)
-	arg_168_3 = arg_168_3 or 1
+function var_0_0.PlayEnterExtraItem(arg_169_0, arg_169_1, arg_169_2, arg_169_3, arg_169_4)
+	arg_169_3 = arg_169_3 or 1
 
-	local var_168_0 = {}
+	local var_169_0 = {}
 
-	if arg_168_2 and #arg_168_2 > 0 then
-		table.Ipairs(arg_168_2, function(arg_169_0, arg_169_1)
-			local var_169_0 = arg_169_1[3] and Vector3.New(unpack(arg_169_1[3]))
-			local var_169_1 = arg_169_1[4] and Quaternion.Euler(unpack(arg_169_1[4]))
-			local var_169_2 = #arg_169_1 > 4 and arg_169_1[5] or nil
+	if arg_169_2 and #arg_169_2 > 0 then
+		table.Ipairs(arg_169_2, function(arg_170_0, arg_170_1)
+			local var_170_0 = arg_170_1[3] and Vector3.New(unpack(arg_170_1[3]))
+			local var_170_1 = arg_170_1[4] and Quaternion.Euler(unpack(arg_170_1[4]))
+			local var_170_2 = #arg_170_1 > 4 and arg_170_1[5] or nil
 
-			arg_168_0:LoadCharacterExtraItem(arg_168_1, arg_169_1[1], arg_169_1[2], var_169_0, var_169_1, var_169_2, arg_168_3, arg_168_4)
-			table.insert(var_168_0, arg_169_1[1])
+			arg_169_0:LoadCharacterExtraItem(arg_169_1, arg_170_1[1], arg_170_1[2], var_170_0, var_170_1, var_170_2, arg_169_3, arg_169_4)
+			table.insert(var_169_0, arg_170_1[1])
 		end)
 	end
 
-	arg_168_0:ResetCharacterExtraItem(var_168_0)
+	arg_169_0:ResetCharacterExtraItem(var_169_0)
 end
 
-function var_0_0.HideSceneItem(arg_170_0, arg_170_1)
-	if arg_170_1 and #arg_170_1 > 0 then
-		if arg_170_0.tempHideSceneItems and #arg_170_0.tempHideSceneItems > 0 then
-			arg_170_0:ResetTempHideSceneItems(arg_170_1)
+function var_0_0.HideSceneItem(arg_171_0, arg_171_1)
+	if arg_171_1 and #arg_171_1 > 0 then
+		if arg_171_0.tempHideSceneItems and #arg_171_0.tempHideSceneItems > 0 then
+			arg_171_0:ResetTempHideSceneItems(arg_171_1)
 		end
 
-		arg_170_0.tempHideSceneItems = {}
+		arg_171_0.tempHideSceneItems = {}
 
-		table.Ipairs(arg_170_1, function(arg_171_0, arg_171_1)
-			local var_171_0 = arg_170_0:GetSceneItem(arg_171_1)
+		table.Ipairs(arg_171_1, function(arg_172_0, arg_172_1)
+			local var_172_0 = arg_171_0:GetSceneItem(arg_172_1)
 
-			setActive(var_171_0, false)
-			table.insert(arg_170_0.tempHideSceneItems, arg_171_1)
+			setActive(var_172_0, false)
+			table.insert(arg_171_0.tempHideSceneItems, arg_172_1)
 		end)
 	end
 end
 
-function var_0_0.ResetTempHideSceneItems(arg_172_0, arg_172_1)
-	arg_172_1 = arg_172_1 or {}
+function var_0_0.ResetTempHideSceneItems(arg_173_0, arg_173_1)
+	arg_173_1 = arg_173_1 or {}
 
-	if arg_172_0.tempHideSceneItems and #arg_172_0.tempHideSceneItems > 0 then
-		table.Ipairs(arg_172_0.tempHideSceneItems, function(arg_173_0, arg_173_1)
-			if table.contains(arg_172_1, arg_173_1) then
+	if arg_173_0.tempHideSceneItems and #arg_173_0.tempHideSceneItems > 0 then
+		table.Ipairs(arg_173_0.tempHideSceneItems, function(arg_174_0, arg_174_1)
+			if table.contains(arg_173_1, arg_174_1) then
 				return
 			end
 
-			local var_173_0 = arg_172_0:GetSceneItem(arg_173_1)
+			local var_174_0 = arg_173_0:GetSceneItem(arg_174_1)
 
-			setActive(var_173_0, true)
+			setActive(var_174_0, true)
 		end)
 
-		arg_172_0.tempHideSceneItems = nil
+		arg_173_0.tempHideSceneItems = nil
 	end
 end
 
-function var_0_0.EnableCurrentHeadIK(arg_174_0, arg_174_1)
-	local var_174_0 = arg_174_0:GetCurrentLadyEnv()
+function var_0_0.EnableCurrentHeadIK(arg_175_0, arg_175_1)
+	local var_175_0 = arg_175_0:GetCurrentLadyEnv()
 
-	arg_174_0:EnableHeadIK(var_174_0, arg_174_1)
+	arg_175_0:EnableHeadIK(var_175_0, arg_175_1)
 end
 
-function var_0_0.EnableHeadIK(arg_175_0, arg_175_1, arg_175_2)
-	arg_175_1.ladyHeadIKComp.enableIk = arg_175_2
+function var_0_0.EnableHeadIK(arg_176_0, arg_176_1, arg_176_2)
+	arg_176_1.ladyHeadIKComp.enableIk = arg_176_2
 end
 
-function var_0_0.SettingHeadAimIK(arg_176_0, arg_176_1, arg_176_2, arg_176_3)
-	local var_176_0
+function var_0_0.SettingHeadAimIK(arg_177_0, arg_177_1, arg_177_2, arg_177_3)
+	local var_177_0
 
-	if arg_176_2[1] == 0 then
-		arg_176_0:EnableHeadIK(arg_176_1, false)
+	if arg_177_2[1] == 0 then
+		arg_177_0:EnableHeadIK(arg_177_1, false)
 
 		return
-	elseif arg_176_2[1] == 1 then
-		arg_176_0:EnableHeadIK(arg_176_1, true)
+	elseif arg_177_2[1] == 1 then
+		arg_177_0:EnableHeadIK(arg_177_1, true)
 
-		var_176_0 = arg_176_0.mainCameraTF:Find("AimTarget")
-	elseif arg_176_2[1] == 2 then
-		arg_176_0:EnableHeadIK(arg_176_1, true)
-		table.IpairsCArray(arg_176_1.lady:GetComponentsInChildren(typeof(Transform), true), function(arg_177_0, arg_177_1)
-			if arg_177_1.name ~= arg_176_2[2] then
+		var_177_0 = arg_177_0.mainCameraTF:Find("AimTarget")
+	elseif arg_177_2[1] == 2 then
+		arg_177_0:EnableHeadIK(arg_177_1, true)
+		table.IpairsCArray(arg_177_1.lady:GetComponentsInChildren(typeof(Transform), true), function(arg_178_0, arg_178_1)
+			if arg_178_1.name ~= arg_177_2[2] then
 				return
 			end
 
-			var_176_0 = arg_177_1
+			var_177_0 = arg_178_1
 		end)
 	end
 
-	arg_176_1.ladyHeadIKComp.AimTarget = var_176_0
+	arg_177_1.ladyHeadIKComp.AimTarget = var_177_0
 
-	if not arg_176_3 and arg_176_2[3] then
-		arg_176_1.ladyHeadIKComp.BodyWeight = arg_176_2[3]
+	if not arg_177_3 and arg_177_2[3] then
+		arg_177_1.ladyHeadIKComp.BodyWeight = arg_177_2[3]
 	end
 
-	if not arg_176_3 and arg_176_2[4] then
-		arg_176_1.ladyHeadIKComp.HeadWeight = arg_176_2[4]
-	end
-end
-
-function var_0_0.ResetHeadAimIK(arg_178_0, arg_178_1)
-	arg_178_0:EnableHeadIK(arg_178_1, true)
-
-	arg_178_1.ladyHeadIKComp.AimTarget = arg_178_0.mainCameraTF:Find("AimTarget")
-	arg_178_1.ladyHeadIKComp.HeadWeight = arg_178_1.ladyHeadIKData.HeadWeight
-	arg_178_1.ladyHeadIKComp.BodyWeight = arg_178_1.ladyHeadIKData.BodyWeight
-end
-
-function var_0_0.HideCharacter(arg_179_0, arg_179_1)
-	for iter_179_0, iter_179_1 in pairs(arg_179_0.ladyDict) do
-		if iter_179_0 ~= arg_179_1 then
-			arg_179_0:HideCharacterBylayer(iter_179_1)
-		end
+	if not arg_177_3 and arg_177_2[4] then
+		arg_177_1.ladyHeadIKComp.HeadWeight = arg_177_2[4]
 	end
 end
 
-function var_0_0.RevertCharacter(arg_180_0, arg_180_1)
+function var_0_0.ResetHeadAimIK(arg_179_0, arg_179_1)
+	arg_179_0:EnableHeadIK(arg_179_1, true)
+
+	arg_179_1.ladyHeadIKComp.AimTarget = arg_179_0.mainCameraTF:Find("AimTarget")
+	arg_179_1.ladyHeadIKComp.HeadWeight = arg_179_1.ladyHeadIKData.HeadWeight
+	arg_179_1.ladyHeadIKComp.BodyWeight = arg_179_1.ladyHeadIKData.BodyWeight
+end
+
+function var_0_0.HideCharacter(arg_180_0, arg_180_1)
 	for iter_180_0, iter_180_1 in pairs(arg_180_0.ladyDict) do
 		if iter_180_0 ~= arg_180_1 then
-			arg_180_0:RevertCharacterBylayer(iter_180_1)
+			arg_180_0:HideCharacterBylayer(iter_180_1)
 		end
 	end
 end
 
-function var_0_0.HideCharacterBylayer(arg_181_0, arg_181_1)
-	local var_181_0 = "Bip001"
-	local var_181_1 = arg_181_1.lady:Find("all")
-
-	for iter_181_0 = 0, var_181_1.childCount - 1 do
-		local var_181_2 = var_181_1:GetChild(iter_181_0)
-
-		if var_181_2.name ~= var_181_0 then
-			pg.ViewUtils.SetLayer(var_181_2, Layer.UIHidden)
+function var_0_0.RevertCharacter(arg_181_0, arg_181_1)
+	for iter_181_0, iter_181_1 in pairs(arg_181_0.ladyDict) do
+		if iter_181_0 ~= arg_181_1 then
+			arg_181_0:RevertCharacterBylayer(iter_181_1)
 		end
 	end
-
-	if arg_181_1.tfPendintItem then
-		pg.ViewUtils.SetLayer(arg_181_1.tfPendintItem, Layer.UIHidden)
-	end
-
-	if arg_181_1.ladyWatchFloat then
-		pg.ViewUtils.SetLayer(arg_181_1.ladyWatchFloat, Layer.UIHidden)
-	end
-
-	Dorm3dHxHelper.SetModelHolyLightActive(arg_181_1.lady, arg_181_0.holyLightRoot, false)
 end
 
-function var_0_0.RevertCharacterBylayer(arg_182_0, arg_182_1)
+function var_0_0.HideCharacterBylayer(arg_182_0, arg_182_1)
 	local var_182_0 = "Bip001"
 	local var_182_1 = arg_182_1.lady:Find("all")
 
@@ -1709,1025 +1710,1073 @@ function var_0_0.RevertCharacterBylayer(arg_182_0, arg_182_1)
 		local var_182_2 = var_182_1:GetChild(iter_182_0)
 
 		if var_182_2.name ~= var_182_0 then
-			pg.ViewUtils.SetLayer(var_182_2, Layer.Character3D)
+			pg.ViewUtils.SetLayer(var_182_2, Layer.UIHidden)
 		end
 	end
 
 	if arg_182_1.tfPendintItem then
-		pg.ViewUtils.SetLayer(arg_182_1.tfPendintItem, Layer.Default)
+		pg.ViewUtils.SetLayer(arg_182_1.tfPendintItem, Layer.UIHidden)
 	end
 
 	if arg_182_1.ladyWatchFloat then
-		pg.ViewUtils.SetLayer(arg_182_1.ladyWatchFloat, Layer.Default)
+		pg.ViewUtils.SetLayer(arg_182_1.ladyWatchFloat, Layer.UIHidden)
 	end
 
-	Dorm3dHxHelper.SetModelHolyLightActive(arg_182_1.lady, arg_182_0.holyLightRoot, true)
+	Dorm3dHxHelper.SetModelHolyLightActive(arg_182_1.lady, arg_182_0.holyLightRoot, false)
 end
 
-function var_0_0.EnterFurnitureWatchMode(arg_183_0)
-	arg_183_0:SetAllBlackbloardValue("inLockLayer", true)
-	arg_183_0:EnableJoystick(true)
-	arg_183_0:HideCharacter()
+function var_0_0.RevertCharacterBylayer(arg_183_0, arg_183_1)
+	local var_183_0 = "Bip001"
+	local var_183_1 = arg_183_1.lady:Find("all")
+
+	for iter_183_0 = 0, var_183_1.childCount - 1 do
+		local var_183_2 = var_183_1:GetChild(iter_183_0)
+
+		if var_183_2.name ~= var_183_0 then
+			pg.ViewUtils.SetLayer(var_183_2, Layer.Character3D)
+		end
+	end
+
+	if arg_183_1.tfPendintItem then
+		pg.ViewUtils.SetLayer(arg_183_1.tfPendintItem, Layer.Default)
+	end
+
+	if arg_183_1.ladyWatchFloat then
+		pg.ViewUtils.SetLayer(arg_183_1.ladyWatchFloat, Layer.Default)
+	end
+
+	Dorm3dHxHelper.SetModelHolyLightActive(arg_183_1.lady, arg_183_0.holyLightRoot, true)
 end
 
-function var_0_0.ExitFurnitureWatchMode(arg_184_0, arg_184_1)
-	arg_184_0:HideFurnitureSlots()
+function var_0_0.EnterFurnitureWatchMode(arg_184_0)
+	arg_184_0:SetAllBlackbloardValue("inLockLayer", true)
+	arg_184_0:EnableJoystick(true)
+	arg_184_0:HideCharacter()
+end
 
-	local var_184_0 = arg_184_0.cameras[var_0_0.CAMERA.POV]
+function var_0_0.ExitFurnitureWatchMode(arg_185_0, arg_185_1)
+	arg_185_0:HideFurnitureSlots()
+
+	local var_185_0 = arg_185_0.cameras[var_0_0.CAMERA.POV]
 
 	seriesAsync({
-		function(arg_185_0)
-			arg_184_0.furniturePOV = nil
-
-			arg_184_0:EnableJoystick(false)
-			arg_184_0:emit(var_0_0.SHOW_BLOCK)
-			arg_184_0:ShowBlackScreen(true, arg_185_0)
-		end,
 		function(arg_186_0)
-			existCall(arg_184_1)
-			arg_184_0:RevertCharacter()
-			arg_184_0:SetAllBlackbloardValue("inLockLayer", false)
-			arg_184_0:RegisterCameraBlendFinished(var_184_0, arg_186_0)
-			arg_184_0:ActiveCamera(var_184_0)
+			arg_185_0.furniturePOV = nil
+
+			arg_185_0:EnableJoystick(false)
+			arg_185_0:emit(var_0_0.SHOW_BLOCK)
+			arg_185_0:ShowBlackScreen(true, arg_186_0)
 		end,
 		function(arg_187_0)
-			arg_184_0:ShowBlackScreen(false, arg_187_0)
+			existCall(arg_185_1)
+			arg_185_0:RevertCharacter()
+			arg_185_0:SetAllBlackbloardValue("inLockLayer", false)
+			arg_185_0:RegisterCameraBlendFinished(var_185_0, arg_187_0)
+			arg_185_0:ActiveCamera(var_185_0)
+		end,
+		function(arg_188_0)
+			arg_185_0:ShowBlackScreen(false, arg_188_0)
 		end
 	}, function()
-		arg_184_0:emit(var_0_0.HIDE_BLOCK)
+		arg_185_0:emit(var_0_0.HIDE_BLOCK)
 	end)
-	arg_184_0:RefreshSlots()
+	arg_185_0:RefreshSlots()
 end
 
-function var_0_0.SwitchFurnitureZone(arg_189_0, arg_189_1)
-	local var_189_0 = "FurnitureWatch" .. arg_189_1:GetWatchCameraName()
-	local var_189_1 = arg_189_0.cameraRoot:Find(var_189_0)
+function var_0_0.SwitchFurnitureZone(arg_190_0, arg_190_1)
+	arg_190_0:SwitchFurnitureCamera("FurnitureWatch" .. arg_190_1:GetWatchCameraName())
+end
 
-	if not var_189_1 then
-		errorMsg(var_189_0 .. " Not Find Under CM Cameras")
+function var_0_0.SwitchFurnitureCamera(arg_191_0, arg_191_1)
+	local var_191_0 = arg_191_0.cameraRoot:Find(arg_191_1)
+
+	if not var_191_0 then
+		errorMsg(arg_191_1 .. " Not Find Under CM Cameras")
 
 		return
 	end
 
-	local var_189_2 = var_189_1:GetComponent(typeof(Cinemachine.CinemachineVirtualCamera))
+	local var_191_1 = var_191_0:GetComponent(typeof(Cinemachine.CinemachineVirtualCamera))
 
-	if arg_189_0.cameraFurnitureWatch and arg_189_0.cameraFurnitureWatch ~= var_189_2 then
-		arg_189_0:UnRegisterCameraBlendFinished(arg_189_0.cameraFurnitureWatch)
-		setActive(arg_189_0.cameraFurnitureWatch, false)
+	if arg_191_0.cameraFurnitureWatch and arg_191_0.cameraFurnitureWatch ~= var_191_1 then
+		arg_191_0:UnRegisterCameraBlendFinished(arg_191_0.cameraFurnitureWatch)
+		setActive(arg_191_0.cameraFurnitureWatch, false)
 	end
 
-	arg_189_0.cameraFurnitureWatch = var_189_2
-	arg_189_0.cameras[var_0_0.CAMERA.FURNITURE_WATCH] = arg_189_0.cameraFurnitureWatch
-	arg_189_0.furniturePOV = arg_189_0.cameraFurnitureWatch:GetCinemachineComponent(Cinemachine.CinemachineCore.Stage.Aim)
+	arg_191_0.cameraFurnitureWatch = var_191_1
+	arg_191_0.cameras[var_0_0.CAMERA.FURNITURE_WATCH] = arg_191_0.cameraFurnitureWatch
+	arg_191_0.furniturePOV = arg_191_0.cameraFurnitureWatch:GetCinemachineComponent(Cinemachine.CinemachineCore.Stage.Aim)
 
-	arg_189_0:RegisterCameraBlendFinished(arg_189_0.cameraFurnitureWatch, function()
-		arg_189_0:emit(var_0_0.HIDE_BLOCK)
+	arg_191_0:RegisterCameraBlendFinished(arg_191_0.cameraFurnitureWatch, function()
+		arg_191_0:emit(var_0_0.HIDE_BLOCK)
 	end)
-	arg_189_0:emit(var_0_0.SHOW_BLOCK)
-	arg_189_0:ActiveCamera(arg_189_0.cameraFurnitureWatch)
+	arg_191_0:emit(var_0_0.SHOW_BLOCK)
+	arg_191_0:ActiveCamera(arg_191_0.cameraFurnitureWatch)
 end
 
-function var_0_0.HideFurnitureSlots(arg_191_0)
-	arg_191_0:emit(FurnitureSystem.HIDE_SLOTS)
+function var_0_0.HideFurnitureSlots(arg_193_0)
+	arg_193_0:emit(FurnitureSystem.HIDE_SLOTS)
 end
 
-function var_0_0.DisplayFurnitureSlots(arg_192_0, arg_192_1)
-	arg_192_0:emit(FurnitureSystem.DISPLAY_SLOTS, arg_192_1)
+function var_0_0.DisplayFurnitureSlots(arg_194_0, arg_194_1)
+	arg_194_0:emit(FurnitureSystem.DISPLAY_SLOTS, arg_194_1)
 end
 
-function var_0_0.UpdateDisplaySlots(arg_193_0, arg_193_1)
-	arg_193_0:emit(FurnitureSystem.UPDATE_DISPLAY_SLOTS, arg_193_1)
+function var_0_0.UpdateDisplaySlots(arg_195_0, arg_195_1)
+	arg_195_0:emit(FurnitureSystem.UPDATE_DISPLAY_SLOTS, arg_195_1)
 end
 
-function var_0_0.EnterPhotoMode(arg_194_0, arg_194_1, arg_194_2)
-	arg_194_0:SetAllBlackbloardValue("inLockLayer", true)
-	arg_194_0:emit(var_0_0.ENABLE_SCENEBLOCK, true)
+function var_0_0.EnterPhotoMode(arg_196_0, arg_196_1, arg_196_2)
+	arg_196_0:SetAllBlackbloardValue("inLockLayer", true)
+	arg_196_0:emit(var_0_0.ENABLE_SCENEBLOCK, true)
 	seriesAsync({
-		function(arg_195_0)
-			arg_194_0:TempHideUI(true, arg_195_0)
-		end,
-		function(arg_196_0)
-			arg_194_0:ShowBlackScreen(true, arg_196_0)
-		end,
 		function(arg_197_0)
-			local var_197_0 = arg_194_0.apartment:GetConfigID()
-			local var_197_1 = arg_194_0.ladyDict[var_197_0]
-
-			arg_194_0:SwitchAnim(var_197_1, arg_194_2)
-			var_197_1.ladyAnimator:Update(0)
-			arg_194_0:ResetCharPoint(var_197_1, arg_194_1:GetWatchCameraName())
-			arg_194_0:SyncInterestTransform(var_197_1)
-			setActive(var_197_1.ladySafeCollider, true)
-			arg_194_0:HideCharacter(var_197_0)
-
-			local var_197_2 = arg_194_0.cameras[var_0_0.CAMERA.PHOTO]
-			local var_197_3 = var_197_2.m_XAxis
-
-			var_197_3.Value = 180
-			var_197_2.m_XAxis = var_197_3
-
-			local var_197_4 = var_197_2.m_YAxis
-
-			var_197_4.Value = 0.7
-			var_197_2.m_YAxis = var_197_4
-			arg_194_0.pinchValue = 1
-
-			arg_194_0:RegisterOrbits(arg_194_0.cameras[var_0_0.CAMERA.PHOTO])
-			arg_194_0:SetCameraObrits()
-			setActive(arg_194_0.restrictedBox, true)
-			arg_194_0:RegisterCameraBlendFinished(var_197_2, arg_197_0)
-			arg_194_0:ActiveCamera(var_197_2)
+			arg_196_0:TempHideUI(true, arg_197_0)
 		end,
 		function(arg_198_0)
-			arg_194_0:ShowBlackScreen(false, arg_198_0)
+			arg_196_0:ShowBlackScreen(true, arg_198_0)
+		end,
+		function(arg_199_0)
+			local var_199_0 = arg_196_0.apartment:GetConfigID()
+			local var_199_1 = arg_196_0.ladyDict[var_199_0]
+
+			arg_196_0:SwitchAnim(var_199_1, arg_196_2)
+			var_199_1.ladyAnimator:Update(0)
+			arg_196_0:ResetCharPoint(var_199_1, arg_196_1:GetWatchCameraName())
+			arg_196_0:SyncInterestTransform(var_199_1)
+			setActive(var_199_1.ladySafeCollider, true)
+			arg_196_0:HideCharacter(var_199_0)
+
+			local var_199_2 = arg_196_0.cameras[var_0_0.CAMERA.PHOTO]
+			local var_199_3 = var_199_2.m_XAxis
+
+			var_199_3.Value = 180
+			var_199_2.m_XAxis = var_199_3
+
+			local var_199_4 = var_199_2.m_YAxis
+
+			var_199_4.Value = 0.7
+			var_199_2.m_YAxis = var_199_4
+			arg_196_0.pinchValue = 1
+
+			arg_196_0:RegisterOrbits(arg_196_0.cameras[var_0_0.CAMERA.PHOTO])
+			arg_196_0:SetCameraObrits()
+			setActive(arg_196_0.restrictedBox, true)
+			arg_196_0:RegisterCameraBlendFinished(var_199_2, arg_199_0)
+			arg_196_0:ActiveCamera(var_199_2)
+		end,
+		function(arg_200_0)
+			arg_196_0:ShowBlackScreen(false, arg_200_0)
 		end
 	}, function()
-		arg_194_0:EnableJoystick(true)
+		arg_196_0:EnableJoystick(true)
 	end)
 end
 
-function var_0_0.ExitPhotoMode(arg_200_0)
-	arg_200_0:emit(var_0_0.SHOW_BLOCK)
-	arg_200_0:EnableJoystick(false)
+function var_0_0.ExitPhotoMode(arg_202_0)
+	arg_202_0:emit(var_0_0.SHOW_BLOCK)
+	arg_202_0:EnableJoystick(false)
 	seriesAsync({
-		function(arg_201_0)
-			arg_200_0:ShowBlackScreen(true, arg_201_0)
-		end,
-		function(arg_202_0)
-			arg_200_0:RevertCameraOrbit()
-
-			local var_202_0 = arg_200_0:GetCurrentLadyEnv()
-
-			arg_200_0:SwitchAnim(var_202_0, var_0_0.ANIM.IDLE)
-			setActive(var_202_0.ladySafeCollider, false)
-			onNextTick(function()
-				arg_200_0:ChangeCharacterPosition(var_202_0)
-			end)
-
-			if arg_200_0.contextData.photoFreeMode then
-				arg_200_0:EnablePOVLayer(false)
-
-				arg_200_0.contextData.photoFreeMode = nil
-			end
-
-			setActive(arg_200_0.restrictedBox, false)
-
-			local var_202_1 = arg_200_0.cameras[var_0_0.CAMERA.POV]
-
-			arg_200_0:RegisterCameraBlendFinished(var_202_1, arg_202_0)
-			arg_200_0:ActiveCamera(var_202_1)
+		function(arg_203_0)
+			arg_202_0:ShowBlackScreen(true, arg_203_0)
 		end,
 		function(arg_204_0)
-			arg_200_0:RevertCharacter(arg_200_0.apartment:GetConfigID())
-			arg_200_0:ShowBlackScreen(false, arg_204_0)
+			arg_202_0:RevertCameraOrbit()
+
+			local var_204_0 = arg_202_0:GetCurrentLadyEnv()
+
+			arg_202_0:SwitchAnim(var_204_0, var_0_0.ANIM.IDLE)
+			setActive(var_204_0.ladySafeCollider, false)
+			onNextTick(function()
+				arg_202_0:ChangeCharacterPosition(var_204_0)
+			end)
+
+			if arg_202_0.contextData.photoFreeMode then
+				arg_202_0:EnablePOVLayer(false)
+
+				arg_202_0.contextData.photoFreeMode = nil
+			end
+
+			setActive(arg_202_0.restrictedBox, false)
+
+			local var_204_1 = arg_202_0.cameras[var_0_0.CAMERA.POV]
+
+			arg_202_0:RegisterCameraBlendFinished(var_204_1, arg_204_0)
+			arg_202_0:ActiveCamera(var_204_1)
+		end,
+		function(arg_206_0)
+			arg_202_0:RevertCharacter(arg_202_0.apartment:GetConfigID())
+			arg_202_0:ShowBlackScreen(false, arg_206_0)
 		end
 	}, function()
-		arg_200_0:RefreshSlots()
-		arg_200_0:SetAllBlackbloardValue("inLockLayer", false)
-		arg_200_0:emit(var_0_0.HIDE_BLOCK)
-		arg_200_0:emit(var_0_0.ENABLE_SCENEBLOCK, false)
-		arg_200_0:TempHideUI(false)
+		arg_202_0:RefreshSlots()
+		arg_202_0:SetAllBlackbloardValue("inLockLayer", false)
+		arg_202_0:emit(var_0_0.HIDE_BLOCK)
+		arg_202_0:emit(var_0_0.ENABLE_SCENEBLOCK, false)
+		arg_202_0:TempHideUI(false)
 	end)
 end
 
-function var_0_0.SwitchCameraZone(arg_206_0, arg_206_1, arg_206_2, arg_206_3)
-	arg_206_0:emit(var_0_0.SHOW_BLOCK)
+function var_0_0.SwitchCameraZone(arg_208_0, arg_208_1, arg_208_2, arg_208_3)
+	arg_208_0:emit(var_0_0.SHOW_BLOCK)
 	seriesAsync({
-		function(arg_207_0)
-			arg_206_0:ShowBlackScreen(true, arg_207_0)
+		function(arg_209_0)
+			arg_208_0:ShowBlackScreen(true, arg_209_0)
 		end,
-		function(arg_208_0)
-			local var_208_0 = arg_206_0:GetCurrentLadyEnv()
+		function(arg_210_0)
+			local var_210_0 = arg_208_0:GetCurrentLadyEnv()
 
-			arg_206_0:SwitchAnim(var_208_0, arg_206_2)
+			arg_208_0:SwitchAnim(var_210_0, arg_208_2)
 			onNextTick(function()
-				arg_206_0:ResetCharPoint(var_208_0, arg_206_1:GetWatchCameraName())
-				arg_206_0:SyncInterestTransform(var_208_0)
+				arg_208_0:ResetCharPoint(var_210_0, arg_208_1:GetWatchCameraName())
+				arg_208_0:SyncInterestTransform(var_210_0)
 
-				if arg_206_0.contextData.photoFreeMode then
-					arg_206_0.camBrain.enabled = false
+				if arg_208_0.contextData.photoFreeMode then
+					arg_208_0.camBrain.enabled = false
 
-					arg_206_0:SwitchPhotoCamera()
+					arg_208_0:SwitchPhotoCamera()
 
-					arg_206_0.camBrain.enabled = true
+					arg_208_0.camBrain.enabled = true
 
 					onDelayTick(function()
-						arg_206_0.camBrain.enabled = false
+						arg_208_0.camBrain.enabled = false
 
-						arg_206_0:SwitchPhotoCamera()
+						arg_208_0:SwitchPhotoCamera()
 
-						arg_206_0.camBrain.enabled = true
+						arg_208_0.camBrain.enabled = true
 					end, 0.1)
 				end
 
-				arg_208_0()
+				arg_210_0()
 			end)
 		end,
-		function(arg_211_0)
-			arg_206_0:ShowBlackScreen(false, arg_211_0)
+		function(arg_213_0)
+			arg_208_0:ShowBlackScreen(false, arg_213_0)
 		end
 	}, function()
-		arg_206_0:emit(var_0_0.HIDE_BLOCK)
-		existCall(arg_206_3)
+		arg_208_0:emit(var_0_0.HIDE_BLOCK)
+		existCall(arg_208_3)
 	end)
 end
 
-function var_0_0.SwitchPhotoCamera(arg_213_0)
-	if not arg_213_0.contextData.photoFreeMode then
-		arg_213_0:EnableJoystick(false)
-		arg_213_0:EnablePOVLayer(true)
+function var_0_0.SwitchPhotoCamera(arg_215_0)
+	if not arg_215_0.contextData.photoFreeMode then
+		arg_215_0:EnableJoystick(false)
+		arg_215_0:EnablePOVLayer(true)
 
-		local var_213_0 = arg_213_0.cameras[var_0_0.CAMERA.PHOTO_FREE]
-		local var_213_1 = arg_213_0.cameras[var_0_0.CAMERA.PHOTO_FREE]:Find("PhotoFree Camera"):GetComponent(typeof(Cinemachine.CinemachineVirtualCamera)):GetCinemachineComponent(Cinemachine.CinemachineCore.Stage.Aim)
-		local var_213_2 = arg_213_0.mainCameraTF.rotation:ToEulerAngles()
-		local var_213_3 = var_213_1.m_HorizontalAxis
+		local var_215_0 = arg_215_0.cameras[var_0_0.CAMERA.PHOTO_FREE]
+		local var_215_1 = arg_215_0.cameras[var_0_0.CAMERA.PHOTO_FREE]:Find("PhotoFree Camera"):GetComponent(typeof(Cinemachine.CinemachineVirtualCamera)):GetCinemachineComponent(Cinemachine.CinemachineCore.Stage.Aim)
+		local var_215_2 = arg_215_0.mainCameraTF.rotation:ToEulerAngles()
+		local var_215_3 = var_215_1.m_HorizontalAxis
 
-		var_213_3.Value = var_213_2.y
-		var_213_1.m_HorizontalAxis = var_213_3
+		var_215_3.Value = var_215_2.y
+		var_215_1.m_HorizontalAxis = var_215_3
 
-		local var_213_4 = var_213_1.m_VerticalAxis
+		local var_215_4 = var_215_1.m_VerticalAxis
 
-		var_213_4.Value = arg_213_0:GetNearestAngle(var_213_2.x, var_213_4.m_MinValue, var_213_4.m_MaxValue)
-		var_213_1.m_VerticalAxis = var_213_4
+		var_215_4.Value = arg_215_0:GetNearestAngle(var_215_2.x, var_215_4.m_MinValue, var_215_4.m_MaxValue)
+		var_215_1.m_VerticalAxis = var_215_4
 
-		local var_213_5 = arg_213_0.mainCameraTF.position
-		local var_213_6 = arg_213_0:GetRestritedHeightRange()
-		local var_213_7 = math.InverseLerp(var_213_6[1], var_213_6[2], var_213_5.y)
+		local var_215_5 = arg_215_0.mainCameraTF.position
+		local var_215_6 = arg_215_0:GetRestritedHeightRange()
+		local var_215_7 = math.InverseLerp(var_215_6[1], var_215_6[2], var_215_5.y)
 
-		var_213_5.y = math.clamp(var_213_5.y, var_213_6[1], var_213_6[2])
-		var_213_0.transform.position = var_213_5
+		var_215_5.y = math.clamp(var_215_5.y, var_215_6[1], var_215_6[2])
+		var_215_0.transform.position = var_215_5
 
-		arg_213_0:emit(Dorm3dPhotoMediator.CAMERA_LIFT_CHANGED, var_213_7)
-		arg_213_0:ActiveCamera(arg_213_0.cameras[var_0_0.CAMERA.PHOTO_FREE])
+		arg_215_0:emit(Dorm3dPhotoMediator.CAMERA_LIFT_CHANGED, var_215_7)
+		arg_215_0:ActiveCamera(arg_215_0.cameras[var_0_0.CAMERA.PHOTO_FREE])
 	else
-		arg_213_0:EnableJoystick(true)
-		arg_213_0:EnablePOVLayer(false)
-		arg_213_0:ActiveCamera(arg_213_0.cameras[var_0_0.CAMERA.PHOTO])
+		arg_215_0:EnableJoystick(true)
+		arg_215_0:EnablePOVLayer(false)
+		arg_215_0:ActiveCamera(arg_215_0.cameras[var_0_0.CAMERA.PHOTO])
 	end
 
-	arg_213_0.contextData.photoFreeMode = not arg_213_0.contextData.photoFreeMode
+	arg_215_0.contextData.photoFreeMode = not arg_215_0.contextData.photoFreeMode
 end
 
-function var_0_0.SetPhotoCameraHeight(arg_214_0, arg_214_1)
-	local var_214_0 = arg_214_0.cameras[var_0_0.CAMERA.PHOTO_FREE]
-	local var_214_1 = arg_214_0:GetRestritedHeightRange()
-	local var_214_2 = math.lerp(var_214_1[1], var_214_1[2], arg_214_1)
+function var_0_0.SetPhotoCameraHeight(arg_216_0, arg_216_1)
+	local var_216_0 = arg_216_0.cameras[var_0_0.CAMERA.PHOTO_FREE]
+	local var_216_1 = arg_216_0:GetRestritedHeightRange()
+	local var_216_2 = math.lerp(var_216_1[1], var_216_1[2], arg_216_1)
 
-	var_214_0:GetComponent(typeof(UnityEngine.CharacterController)):Move(Vector3.New(0, var_214_2 - var_214_0.position.y, 0))
+	var_216_0:GetComponent(typeof(UnityEngine.CharacterController)):Move(Vector3.New(0, var_216_2 - var_216_0.position.y, 0))
 	onNextTick(function()
-		local var_215_0 = arg_214_0:GetRestritedHeightRange()
-		local var_215_1 = math.InverseLerp(var_215_0[1], var_215_0[2], var_214_0.position.y)
+		local var_217_0 = arg_216_0:GetRestritedHeightRange()
+		local var_217_1 = math.InverseLerp(var_217_0[1], var_217_0[2], var_216_0.position.y)
 
-		arg_214_0:emit(Dorm3dPhotoMediator.CAMERA_LIFT_CHANGED, var_215_1)
+		arg_216_0:emit(Dorm3dPhotoMediator.CAMERA_LIFT_CHANGED, var_217_1)
 	end)
 end
 
-function var_0_0.ResetPhotoCameraPosition(arg_216_0)
-	local var_216_0 = arg_216_0.cameras[var_0_0.CAMERA.PHOTO]
-	local var_216_1 = var_216_0.m_XAxis
+function var_0_0.ResetPhotoCameraPosition(arg_218_0)
+	local var_218_0 = arg_218_0.cameras[var_0_0.CAMERA.PHOTO]
+	local var_218_1 = var_218_0.m_XAxis
 
-	var_216_1.Value = 180
-	var_216_0.m_XAxis = var_216_1
+	var_218_1.Value = 180
+	var_218_0.m_XAxis = var_218_1
 
-	local var_216_2 = var_216_0.m_YAxis
+	local var_218_2 = var_218_0.m_YAxis
 
-	var_216_2.Value = 0.7
-	var_216_0.m_YAxis = var_216_2
+	var_218_2.Value = 0.7
+	var_218_0.m_YAxis = var_218_2
 end
 
-function var_0_0.ResetCurrentCharPoint(arg_217_0, arg_217_1)
-	local var_217_0 = arg_217_0:GetCurrentLadyEnv()
+function var_0_0.ResetCurrentCharPoint(arg_219_0, arg_219_1)
+	local var_219_0 = arg_219_0:GetCurrentLadyEnv()
 
-	arg_217_0:ResetCharPoint(var_217_0, arg_217_1)
+	arg_219_0:ResetCharPoint(var_219_0, arg_219_1)
 end
 
-function var_0_0.ResetCharPoint(arg_218_0, arg_218_1, arg_218_2)
-	local var_218_0 = (arg_218_0.zoneByName[arg_218_2] or arg_218_0.ikPointByName[arg_218_2]):Find("StayPoint")
+function var_0_0.ResetCharPoint(arg_220_0, arg_220_1, arg_220_2)
+	local var_220_0 = (arg_220_0.zoneByName[arg_220_2] or arg_220_0.ikPointByName[arg_220_2]):Find("StayPoint")
 
-	arg_218_1.lady.position = var_218_0.position
-	arg_218_1.lady.rotation = var_218_0.rotation
+	arg_220_1.lady.position = var_220_0.position
+	arg_220_1.lady.rotation = var_220_0.rotation
 end
 
-function var_0_0.GetNearestAngle(arg_219_0, arg_219_1, arg_219_2, arg_219_3)
-	if arg_219_3 < arg_219_2 then
-		arg_219_3 = arg_219_3 + 360
+function var_0_0.GetNearestAngle(arg_221_0, arg_221_1, arg_221_2, arg_221_3)
+	if arg_221_3 < arg_221_2 then
+		arg_221_3 = arg_221_3 + 360
 	end
 
-	if arg_219_2 <= arg_219_1 and arg_219_1 <= arg_219_3 then
-		return arg_219_1
+	if arg_221_2 <= arg_221_1 and arg_221_1 <= arg_221_3 then
+		return arg_221_1
 	end
 
-	local var_219_0 = (arg_219_2 + arg_219_3) / 2
+	local var_221_0 = (arg_221_2 + arg_221_3) / 2
 
-	arg_219_1 = var_219_0 - Mathf.DeltaAngle(arg_219_1, var_219_0)
-	arg_219_1 = math.clamp(arg_219_1, arg_219_2, arg_219_3)
+	arg_221_1 = var_221_0 - Mathf.DeltaAngle(arg_221_1, var_221_0)
+	arg_221_1 = math.clamp(arg_221_1, arg_221_2, arg_221_3)
 
-	return arg_219_1
+	return arg_221_1
 end
 
-function var_0_0.PlayTimeline(arg_220_0, arg_220_1, arg_220_2)
-	local var_220_0 = {}
-	local var_220_1 = arg_220_0.dormSceneMgr.artSceneInfo
-	local var_220_2 = arg_220_1.scene and arg_220_1.sceneRoot and arg_220_1.scene .. "|" .. arg_220_1.sceneRoot or var_220_1
-	local var_220_3 = Dorm3dSceneMgr.IsSameSceneInfo(var_220_2, arg_220_0.dormSceneMgr.sceneInfo)
+function var_0_0.PlayTimeline(arg_222_0, arg_222_1, arg_222_2)
+	local var_222_0 = {}
+	local var_222_1 = arg_222_0.dormSceneMgr.artSceneInfo
+	local var_222_2 = arg_222_1.scene and arg_222_1.sceneRoot and arg_222_1.scene .. "|" .. arg_222_1.sceneRoot or var_222_1
+	local var_222_3 = Dorm3dSceneMgr.IsSameSceneInfo(var_222_2, arg_222_0.dormSceneMgr.sceneInfo)
 
-	if arg_220_0.waitForTimeline then
-		table.insert(var_220_0, function(arg_221_0)
-			local var_221_0 = arg_220_0.waitForTimeline
+	if arg_222_0.waitForTimeline then
+		table.insert(var_222_0, function(arg_223_0)
+			local var_223_0 = arg_222_0.waitForTimeline
 
-			arg_220_0.waitForTimeline = nil
+			arg_222_0.waitForTimeline = nil
 
-			var_221_0()
-			arg_221_0()
+			var_223_0()
+			arg_223_0()
 		end)
 	end
 
-	table.insert(var_220_0, function(arg_222_0)
-		arg_220_0:LoadTimelineScene(arg_220_1.name, false, nil, arg_222_0)
+	table.insert(var_222_0, function(arg_224_0)
+		arg_222_0:LoadTimelineScene(arg_222_1.name, false, nil, arg_224_0)
 	end)
-	table.insert(var_220_0, function(arg_223_0)
-		arg_220_0:ChangeArtScene(var_220_2, arg_223_0)
+	table.insert(var_222_0, function(arg_225_0)
+		arg_222_0:ChangeArtScene(var_222_2, arg_225_0)
+	end)
+	table.insert(var_222_0, function(arg_226_0)
+		arg_222_0:SetGlobalBlackboardValue("inTimeline", true)
+		arg_226_0()
 	end)
 
-	if var_220_3 then
-		table.insert(var_220_0, function(arg_224_0)
-			arg_220_0:emit(FurnitureSystem.REFRESH_SLOTS_DEFAULT, function()
-				setActive(arg_220_0.slotRoot, true)
-				arg_224_0()
+	if var_222_3 then
+		table.insert(var_222_0, function(arg_227_0)
+			arg_222_0:emit(FurnitureSystem.REFRESH_SLOTS_DEFAULT, function()
+				setActive(arg_222_0.slotRoot, true)
+				arg_227_0()
 			end)
 		end)
 	end
 
-	table.insert(var_220_0, function(arg_226_0)
-		local var_226_0 = Dorm3dHxHelper.GetTimelineMainCharacter()
+	table.insert(var_222_0, function(arg_229_0)
+		local var_229_0 = Dorm3dHxHelper.GetTimelineMainCharacter()
 
 		Dorm3dHxHelper.ShowHolyLight({
-			var_226_0
-		}, arg_220_0.holyLightRoot)
+			var_229_0
+		}, arg_222_0.holyLightRoot)
 
-		local var_226_1 = GameObject.Find("[actor]").transform
-		local var_226_2 = var_226_1:GetComponentsInChildren(typeof(Animator), true)
+		local var_229_1 = GameObject.Find("[actor]").transform
+		local var_229_2 = var_229_1:GetComponentsInChildren(typeof(Animator), true)
 
-		table.IpairsCArray(var_226_2, function(arg_227_0, arg_227_1)
-			GetOrAddComponent(arg_227_1.transform, typeof(DftAniEvent))
+		table.IpairsCArray(var_229_2, function(arg_230_0, arg_230_1)
+			GetOrAddComponent(arg_230_1.transform, typeof(DftAniEvent))
 		end)
 
-		var_226_0 = var_226_0 or var_226_1:GetComponentInChildren(typeof("BLHXCharacterPropertiesController")).transform
+		var_229_0 = var_229_0 or var_229_1:GetComponentInChildren(typeof("BLHXCharacterPropertiesController")).transform
 
-		local var_226_3
+		local var_229_3
 
-		eachChild(GameObject.Find("[camera]").transform, function(arg_228_0)
-			if arg_228_0.tag == "MainCamera" then
-				var_226_3 = arg_228_0
+		eachChild(GameObject.Find("[camera]").transform, function(arg_231_0)
+			if arg_231_0.tag == "MainCamera" then
+				var_229_3 = arg_231_0
 			end
 		end)
-		assert(var_226_3, "Missing MainCamera")
+		assert(var_229_3, "Missing MainCamera")
 
-		local var_226_4 = GameObject.Find("[sequence]").transform
+		local var_229_4 = GameObject.Find("[sequence]").transform
 
-		arg_220_0.nowTimelinePlayer = TimelinePlayer.New(var_226_4)
+		arg_222_0.nowTimelinePlayer = TimelinePlayer.New(var_229_4)
 
-		TimelineSupport.InitSubtitle(arg_220_0.nowTimelinePlayer.comDirector, arg_220_0.apartment:GetCallName())
-		arg_220_0.nowTimelinePlayer:Register(arg_220_1.time, function(arg_229_0, arg_229_1, arg_229_2)
-			switch(arg_229_1.stringParameter, {
+		TimelineSupport.InitSubtitle(arg_222_0.nowTimelinePlayer.comDirector, arg_222_0.apartment:GetCallName())
+		arg_222_0.nowTimelinePlayer:Register(arg_222_1.time, function(arg_232_0, arg_232_1, arg_232_2)
+			switch(arg_232_1.stringParameter, {
 				TimelinePause = function()
-					arg_229_0:SetSpeed(0)
+					arg_232_0:SetSpeed(0)
 				end,
 				TimelineResume = function()
-					arg_229_0:SetSpeed(1)
+					arg_232_0:SetSpeed(1)
 				end,
 				TimelinePlayOnTime = function()
-					if arg_229_1.intParameter == 0 or arg_229_1.intParameter == arg_229_2.selectIndex then
-						arg_229_0:SetTime(arg_229_1.floatParameter)
+					if arg_232_1.intParameter == 0 or arg_232_1.intParameter == arg_232_2.selectIndex then
+						arg_232_0:SetTime(arg_232_1.floatParameter)
 					end
 				end,
 				TimelineSelectStart = function()
-					arg_229_2.selectIndex = nil
+					arg_232_2.selectIndex = nil
 
-					if arg_220_1.options then
-						local var_233_0 = arg_220_1.options[arg_229_1.intParameter]
+					if arg_222_1.options then
+						local var_236_0 = arg_222_1.options[arg_232_1.intParameter]
 
-						arg_220_0:DoTimelineOption(var_233_0, function(arg_234_0)
-							arg_229_2.selectIndex = arg_234_0
-							arg_229_2.optionIndex = var_233_0[arg_234_0].flag
+						arg_222_0:DoTimelineOption(var_236_0, function(arg_237_0)
+							arg_232_2.selectIndex = arg_237_0
+							arg_232_2.optionIndex = var_236_0[arg_237_0].flag
 
-							arg_229_0:Play()
+							arg_232_0:Play()
 						end)
 					end
 				end,
 				TimelineTouchStart = function()
-					arg_229_2.selectIndex = nil
+					arg_232_2.selectIndex = nil
 
-					if arg_220_1.touchs then
-						local var_235_0 = arg_220_1.touchs[arg_229_1.intParameter]
+					if arg_222_1.touchs then
+						local var_238_0 = arg_222_1.touchs[arg_232_1.intParameter]
 
-						arg_220_0:DoTimelineTouch(arg_220_1.touchs[arg_229_1.intParameter], function(arg_236_0)
-							arg_229_2.selectIndex = arg_236_0
-							arg_229_2.optionIndex = var_235_0[arg_236_0].flag
+						arg_222_0:DoTimelineTouch(arg_222_1.touchs[arg_232_1.intParameter], function(arg_239_0)
+							arg_232_2.selectIndex = arg_239_0
+							arg_232_2.optionIndex = var_238_0[arg_239_0].flag
 						end)
 					end
 				end,
 				TimelineSelectLoop = function()
-					if not arg_229_2.selectIndex then
-						arg_229_0:RawSetTime(arg_229_1.floatParameter)
+					if not arg_232_2.selectIndex then
+						arg_232_0:RawSetTime(arg_232_1.floatParameter)
 					end
 				end,
 				TimelineSelect = function()
-					arg_229_2.selectIndex = arg_229_1.intParameter
+					arg_232_2.selectIndex = arg_232_1.intParameter
 				end,
 				TimelineAccompanyJump = function()
-					if arg_220_0.canTriggerAccompanyPerformance then
-						arg_220_0.canTriggerAccompanyPerformance = false
+					if arg_222_0.canTriggerAccompanyPerformance then
+						arg_222_0.canTriggerAccompanyPerformance = false
 
-						local var_239_0 = arg_220_1.accompanys[arg_229_1.intParameter]
-						local var_239_1 = var_239_0[math.random(#var_239_0)]
+						local var_242_0 = arg_222_1.accompanys[arg_232_1.intParameter]
+						local var_242_1 = var_242_0[math.random(#var_242_0)]
 
-						arg_229_0:SetTime(var_239_1)
+						arg_232_0:SetTime(var_242_1)
 					end
 				end,
 				TimelineIKStart = function()
-					arg_229_2.selectIndex = nil
+					arg_232_2.selectIndex = nil
 
-					local var_240_0 = arg_229_1.intParameter
+					local var_243_0 = arg_232_1.intParameter
 
-					arg_220_0:emit(RoomIKSystem.SET_IK_TIMELINE_STATUS, var_226_0.gameObject, var_240_0, var_226_3)
+					arg_222_0:emit(RoomIKSystem.SET_IK_TIMELINE_STATUS, var_229_0.gameObject, var_243_0, var_229_3)
 				end,
 				TimelineEnd = function()
-					arg_229_2.finish = true
+					arg_232_2.finish = true
 
-					arg_229_0:SetSpeed(0)
+					arg_232_0:SetSpeed(0)
 				end,
 				TimelineAimIKStart = function()
-					arg_229_2.selectIndex = nil
+					arg_232_2.selectIndex = nil
 
-					local var_242_0 = arg_229_1.intParameter
+					local var_245_0 = arg_232_1.intParameter
 
-					arg_220_0:emit(AimIKSystem.ENTER_TIMELINE_AIMIK_STATUS, var_242_0)
+					arg_222_0:emit(AimIKSystem.ENTER_TIMELINE_AIMIK_STATUS, var_245_0)
 				end
 			}, function()
-				warning("other event trigger:" .. arg_229_1.stringParameter)
+				warning("other event trigger:" .. arg_232_1.stringParameter)
 			end)
 
-			if arg_229_2.finish then
-				arg_220_0.timelineMark = arg_229_2
-				arg_220_0.timelineFinishCall = nil
+			if arg_232_2.finish then
+				arg_222_0.timelineMark = arg_232_2
+				arg_222_0.timelineFinishCall = nil
 
 				pg.m02:sendNotification(var_0_0.TIMELINE_END)
-				arg_220_0:emit(RoomIKSystem.EXIT_IK_TIMELINE_STATUS)
-				arg_226_0()
+				arg_222_0:emit(RoomIKSystem.EXIT_IK_TIMELINE_STATUS)
+				arg_229_0()
 			end
 		end)
 
-		function arg_220_0.timelineFinishCall()
-			arg_220_0.nowTimelinePlayer:TriggerEvent({
+		function arg_222_0.timelineFinishCall()
+			arg_222_0.nowTimelinePlayer:TriggerEvent({
 				stringParameter = "TimelineEnd"
 			})
 		end
 
-		arg_220_0:HideCharacter()
-		setActive(arg_220_0.mainCameraTF, false)
-		setActive(var_226_3, true)
-		eachChild(arg_220_0.rtTimelineScreen, function(arg_245_0)
-			setActive(arg_245_0, false)
+		arg_222_0:HideCharacter()
+		setActive(arg_222_0.mainCameraTF, false)
+		setActive(var_229_3, true)
+		eachChild(arg_222_0.rtTimelineScreen, function(arg_248_0)
+			setActive(arg_248_0, false)
 		end)
-		setActive(arg_220_0.rtTimelineScreen, true)
-		setActive(arg_220_0.rtTimelineScreen:Find("btn_skip"), arg_220_0.inReplayTalk)
-		arg_220_0.nowTimelinePlayer:Start()
+		setActive(arg_222_0.rtTimelineScreen, true)
+		setActive(arg_222_0.rtTimelineScreen:Find("btn_skip"), arg_222_0.inReplayTalk)
+		arg_222_0.nowTimelinePlayer:Start()
 	end)
-	table.insert(var_220_0, function(arg_246_0)
-		arg_220_0:ShowBlackScreen(true, function()
-			arg_220_0.nowTimelinePlayer:Stop()
-			arg_220_0.nowTimelinePlayer:Dispose()
+	table.insert(var_222_0, function(arg_249_0)
+		arg_222_0:ShowBlackScreen(true, function()
+			arg_222_0.nowTimelinePlayer:Stop()
+			arg_222_0.nowTimelinePlayer:Dispose()
 
-			arg_220_0.nowTimelinePlayer = nil
+			arg_222_0.nowTimelinePlayer = nil
 
-			arg_220_0:UnloadTimelineScene(arg_220_1.name, false, arg_246_0)
+			arg_222_0:UnloadTimelineScene(arg_222_1.name, false, arg_249_0)
 		end)
 	end)
-	table.insert(var_220_0, function(arg_248_0)
-		arg_220_0:RevertArtScene(var_220_1, arg_248_0, var_220_3)
+	table.insert(var_222_0, function(arg_251_0)
+		arg_222_0:SetGlobalBlackboardValue("inTimeline", false)
+		arg_222_0:RevertArtScene(var_222_1, arg_251_0, var_222_3)
 	end)
-	seriesAsync(var_220_0, function()
-		setActive(arg_220_0.rtTimelineScreen, false)
-		arg_220_0:RevertCharacter()
-		setActive(arg_220_0.mainCameraTF, true)
-		arg_220_0:InitHolyLight()
+	seriesAsync(var_222_0, function()
+		setActive(arg_222_0.rtTimelineScreen, false)
+		arg_222_0:RevertCharacter()
+		setActive(arg_222_0.mainCameraTF, true)
+		arg_222_0:InitHolyLight()
 
-		local var_249_0 = arg_220_0.timelineMark
+		local var_252_0 = arg_222_0.timelineMark
 
-		arg_220_0.timelineMark = nil
+		arg_222_0.timelineMark = nil
 
-		existCall(arg_220_2, var_249_0, function(arg_250_0)
-			arg_220_0:ShowBlackScreen(false, arg_250_0)
+		existCall(arg_222_2, var_252_0, function(arg_253_0)
+			arg_222_0:ShowBlackScreen(false, arg_253_0)
 		end)
 	end)
 end
 
-function var_0_0.GetCurrentLadyEnv(arg_251_0)
-	if not arg_251_0.apartment then
+function var_0_0.GetCurrentLadyEnv(arg_254_0)
+	if not arg_254_0.apartment then
 		return nil
 	end
 
-	return arg_251_0.ladyDict[arg_251_0.apartment:GetConfigID()]
+	return arg_254_0.ladyDict[arg_254_0.apartment:GetConfigID()]
 end
 
-function var_0_0.PlayCurrentSingleAction(arg_252_0, ...)
-	local var_252_0 = arg_252_0:GetCurrentLadyEnv()
+function var_0_0.PlayCurrentSingleAction(arg_255_0, ...)
+	local var_255_0 = arg_255_0:GetCurrentLadyEnv()
 
-	return arg_252_0:PlaySingleAction(var_252_0, ...)
+	return arg_255_0:PlaySingleAction(var_255_0, ...)
 end
 
-function var_0_0.PlaySingleAction(arg_253_0, arg_253_1, arg_253_2, arg_253_3, arg_253_4)
-	arg_253_1:PlaySingleAction(arg_253_2, arg_253_3, arg_253_4)
+function var_0_0.PlaySingleAction(arg_256_0, arg_256_1, arg_256_2, arg_256_3, arg_256_4)
+	arg_256_1:PlaySingleAction(arg_256_2, arg_256_3, arg_256_4)
 end
 
-function var_0_0.SwitchCurrentAnim(arg_254_0, ...)
-	local var_254_0 = arg_254_0:GetCurrentLadyEnv()
+function var_0_0.SwitchCurrentAnim(arg_257_0, ...)
+	local var_257_0 = arg_257_0:GetCurrentLadyEnv()
 
-	return arg_254_0:SwitchAnim(var_254_0, ...)
+	return arg_257_0:SwitchAnim(var_257_0, ...)
 end
 
-function var_0_0.SwitchAnim(arg_255_0, arg_255_1, arg_255_2, arg_255_3, arg_255_4)
-	arg_255_1:SwitchAnim(arg_255_2, arg_255_3, arg_255_4)
+function var_0_0.SwitchAnim(arg_258_0, arg_258_1, arg_258_2, arg_258_3, arg_258_4)
+	arg_258_1:SwitchAnim(arg_258_2, arg_258_3, arg_258_4)
 end
 
-function var_0_0.PlayFaceAnim(arg_256_0, arg_256_1, arg_256_2, arg_256_3)
-	arg_256_1:PlayFaceAnim(arg_256_2, arg_256_3)
+function var_0_0.PlayFaceAnim(arg_259_0, arg_259_1, arg_259_2, arg_259_3)
+	arg_259_1:PlayFaceAnim(arg_259_2, arg_259_3)
 end
 
-function var_0_0.RegisterAnimCallback(arg_257_0, arg_257_1, arg_257_2)
-	arg_257_0:GetCurrentLadyEnv().animCallbacks[arg_257_1] = arg_257_2
+function var_0_0.RegisterAnimCallback(arg_260_0, arg_260_1, arg_260_2)
+	arg_260_0:GetCurrentLadyEnv().animCallbacks[arg_260_1] = arg_260_2
 end
 
-function var_0_0.SetCharacterAnimSpeed(arg_258_0, arg_258_1)
-	local var_258_0 = arg_258_0:GetCurrentLadyEnv()
+function var_0_0.SetCharacterAnimSpeed(arg_261_0, arg_261_1)
+	local var_261_0 = arg_261_0:GetCurrentLadyEnv()
 
-	var_258_0.ladyAnimator.speed = arg_258_1
-	var_258_0.ladyHeadIKComp.blinkSpeed = var_258_0.ladyHeadIKData.blinkSpeed * arg_258_1
+	var_261_0.ladyAnimator.speed = arg_261_1
+	var_261_0.ladyHeadIKComp.blinkSpeed = var_261_0.ladyHeadIKData.blinkSpeed * arg_261_1
 
-	if arg_258_1 > 0 then
-		var_258_0.ladyHeadIKComp.DampTime = var_258_0.ladyHeadIKData.DampTime / arg_258_1
+	if arg_261_1 > 0 then
+		var_261_0.ladyHeadIKComp.DampTime = var_261_0.ladyHeadIKData.DampTime / arg_261_1
 	else
-		var_258_0.ladyHeadIKComp.DampTime = var_258_0.ladyHeadIKData.DampTime * math.huge
+		var_261_0.ladyHeadIKComp.DampTime = var_261_0.ladyHeadIKData.DampTime * math.huge
 	end
 end
 
-function var_0_0.OnAnimationEvent(arg_259_0, arg_259_1)
-	if arg_259_1.animatorClipInfo.weight < 0.5 then
+function var_0_0.OnAnimationEvent(arg_262_0, arg_262_1)
+	if arg_262_1.animatorClipInfo.weight < 0.5 then
 		return
 	end
 
-	local var_259_0 = arg_259_1.stringParameter
-	local var_259_1 = table.removebykey(arg_259_0.animEventCallbacks, var_259_0)
+	local var_262_0 = arg_262_1.stringParameter
+	local var_262_1 = table.removebykey(arg_262_0.animEventCallbacks, var_262_0)
 
-	existCall(var_259_1)
+	existCall(var_262_1)
 end
 
-function var_0_0.RegisterAnimEventCallback(arg_260_0, arg_260_1, arg_260_2)
-	arg_260_0.animEventCallbacks[arg_260_1] = arg_260_2
+function var_0_0.RegisterAnimEventCallback(arg_263_0, arg_263_1, arg_263_2)
+	arg_263_0.animEventCallbacks[arg_263_1] = arg_263_2
 end
 
-function var_0_0.PlaySceneItemAnim(arg_261_0, arg_261_1, arg_261_2, arg_261_3)
-	arg_261_0.sceneAnimatorDict = arg_261_0.sceneAnimatorDict or {}
+function var_0_0.PlaySceneItemAnim(arg_264_0, arg_264_1, arg_264_2, arg_264_3)
+	arg_264_0.sceneAnimatorDict = arg_264_0.sceneAnimatorDict or {}
 
-	if not arg_261_0.sceneAnimatorDict[arg_261_1] then
-		local var_261_0 = pg.dorm3d_scene_animator[arg_261_1]
-		local var_261_1 = arg_261_0:GetSceneItem(var_261_0.item_name)
+	if not arg_264_0.sceneAnimatorDict[arg_264_1] then
+		local var_264_0 = pg.dorm3d_scene_animator[arg_264_1]
+		local var_264_1 = arg_264_0:GetSceneItem(var_264_0.item_name)
 
-		assert(var_261_1, "Missing Scene Animator in pg.dorm3d_scene_animator: " .. arg_261_1 .. " " .. var_261_0.item_name)
+		assert(var_264_1, "Missing Scene Animator in pg.dorm3d_scene_animator: " .. arg_264_1 .. " " .. var_264_0.item_name)
 
-		if not var_261_1 then
+		if not var_264_1 then
 			return
 		end
 
-		local var_261_2 = var_261_1:GetComponent(typeof(Animator))
+		local var_264_2 = var_264_1:GetComponent(typeof(Animator))
 
-		if not var_261_2 then
+		if not var_264_2 then
 			return
 		end
 
-		arg_261_0.sceneAnimatorDict[arg_261_1] = {
-			trans = var_261_1,
-			animator = var_261_2
+		arg_264_0.sceneAnimatorDict[arg_264_1] = {
+			trans = var_264_1,
+			animator = var_264_2
 		}
 	end
 
-	if not arg_261_3 and arg_261_0.sceneAnimatorDict[arg_261_1].animator:GetCurrentAnimatorStateInfo(0):IsName(arg_261_2) then
+	if not arg_264_3 and arg_264_0.sceneAnimatorDict[arg_264_1].animator:GetCurrentAnimatorStateInfo(0):IsName(arg_264_2) then
 		return
 	end
 
-	arg_261_0.sceneAnimatorDict[arg_261_1].animator:PlayInFixedTime(arg_261_2, -1, arg_261_3 and 0 or -math.huge)
+	arg_264_0.sceneAnimatorDict[arg_264_1].animator:PlayInFixedTime(arg_264_2, -1, arg_264_3 and 0 or -math.huge)
 end
 
-function var_0_0.ResetSceneItemAnimators(arg_262_0, arg_262_1)
-	if not arg_262_0.sceneAnimatorDict then
+function var_0_0.ResetSceneItemAnimators(arg_265_0, arg_265_1)
+	if not arg_265_0.sceneAnimatorDict then
 		return
 	end
 
-	table.Foreach(arg_262_0.sceneAnimatorDict, function(arg_263_0, arg_263_1)
-		if arg_262_1 and table.contains(arg_262_1, arg_263_0) then
+	table.Foreach(arg_265_0.sceneAnimatorDict, function(arg_266_0, arg_266_1)
+		if arg_265_1 and table.contains(arg_265_1, arg_266_0) then
 			return
 		end
 
-		setActive(arg_263_1.trans, false)
-		setActive(arg_263_1.trans, true)
+		setActive(arg_266_1.trans, false)
+		setActive(arg_266_1.trans, true)
 
-		arg_262_0.sceneAnimatorDict[arg_263_0] = nil
+		arg_265_0.sceneAnimatorDict[arg_266_0] = nil
 	end)
 end
 
-function var_0_0.LoadCharacterExtraItem(arg_264_0, arg_264_1, arg_264_2, arg_264_3, arg_264_4, arg_264_5, arg_264_6, arg_264_7, arg_264_8)
-	local function var_264_0(arg_265_0)
-		if arg_264_6 then
-			local var_265_0 = arg_265_0:GetComponent(typeof(Animator))
+function var_0_0.LoadCharacterExtraItem(arg_267_0, arg_267_1, arg_267_2, arg_267_3, arg_267_4, arg_267_5, arg_267_6, arg_267_7, arg_267_8)
+	local function var_267_0(arg_268_0)
+		if arg_267_6 then
+			local var_268_0 = arg_268_0:GetComponent(typeof(Animator))
 
-			if var_265_0 then
-				var_265_0:Play(arg_264_6, -1, arg_264_8 and 0 or -math.huge)
+			if var_268_0 then
+				var_268_0:Play(arg_267_6, -1, arg_267_8 and 0 or -math.huge)
 
-				var_265_0.speed = arg_264_7
+				var_268_0.speed = arg_267_7
 			end
 		end
 	end
 
-	arg_264_0.extraItems = arg_264_0.extraItems or {}
+	arg_267_0.extraItems = arg_267_0.extraItems or {}
 
-	local var_264_1
+	local var_267_1
 
-	if arg_264_3 == "" then
-		var_264_1 = arg_264_1.lady
-	elseif arg_264_3 == "scene_root" then
-		var_264_1 = arg_264_0.modelRoot
+	if arg_267_3 == "" then
+		var_267_1 = arg_267_1.lady
+	elseif arg_267_3 == "scene_root" then
+		var_267_1 = arg_267_0.modelRoot
 	else
-		table.IpairsCArray(arg_264_1.lady:GetComponentsInChildren(typeof(Transform), true), function(arg_266_0, arg_266_1)
-			if arg_266_1.name == arg_264_3 then
-				var_264_1 = arg_266_1
+		table.IpairsCArray(arg_267_1.lady:GetComponentsInChildren(typeof(Transform), true), function(arg_269_0, arg_269_1)
+			if arg_269_1.name == arg_267_3 then
+				var_267_1 = arg_269_1
 			end
 		end)
 	end
 
-	if not var_264_1 then
+	if not var_267_1 then
 		return
 	end
 
-	local var_264_2 = arg_264_0.extraItems[arg_264_2]
+	local var_267_2 = arg_267_0.requestDic[arg_267_2]
 
-	if var_264_2 then
-		if var_264_2.handler == var_264_1 then
-			var_264_0(var_264_2.trans)
+	if var_267_2 and var_267_2.handler == var_267_1 and var_267_2.trans then
+		var_267_0(var_267_2.trans)
+
+		return
+	end
+
+	local function var_267_3(arg_270_0)
+		setParent(arg_270_0, var_267_1)
+
+		if arg_267_4 then
+			setLocalPosition(arg_270_0, arg_267_4)
+		end
+
+		if arg_267_5 then
+			setLocalRotation(arg_270_0, arg_267_5)
+		end
+
+		var_267_0(arg_270_0)
+	end
+
+	if var_267_2 then
+		if var_267_2.handler == var_267_1 then
+			var_267_2.attach = var_267_3
 
 			return
 		end
 
-		arg_264_0.loader:ReturnPrefab(var_264_2.trans.gameObject)
+		arg_267_0.dormLoader:CancelRequest(var_267_2.request)
 
-		arg_264_0.extraItems[arg_264_2] = nil
+		arg_267_0.extraItems[arg_267_2] = nil
 	end
 
-	arg_264_0.loader:GetPrefab(string.lower("dorm3d/" .. arg_264_2), "", function(arg_267_0)
-		setParent(arg_267_0, var_264_1)
+	local var_267_4 = {
+		handler = var_267_1,
+		attach = var_267_3
+	}
 
-		if arg_264_4 then
-			setLocalPosition(arg_267_0, arg_264_4)
-		end
+	arg_267_0.requestDic[arg_267_2] = var_267_4
+	var_267_4.request = arg_267_0.dormLoader:GetPrefab(string.lower("dorm3d/" .. arg_267_2), "", true, function(arg_271_0, arg_271_1)
+		var_267_4.request = arg_271_1
+		var_267_4.trans = arg_271_0.transform
+		arg_267_0.extraItems[arg_267_2] = var_267_4
 
-		if arg_264_5 then
-			setLocalRotation(arg_267_0, arg_264_5)
-		end
+		var_267_4.attach(arg_271_0)
 
-		var_264_0(arg_267_0)
-
-		arg_264_0.extraItems[arg_264_2] = {
-			trans = arg_267_0.transform,
-			handler = var_264_1
-		}
+		var_267_4.attach = nil
 	end)
 end
 
-function var_0_0.ResetCharacterExtraItem(arg_268_0, arg_268_1)
-	if not arg_268_0.extraItems then
+function var_0_0.ResetCharacterExtraItem(arg_272_0, arg_272_1)
+	if not arg_272_0.extraItems then
 		return
 	end
 
-	table.Foreach(arg_268_0.extraItems, function(arg_269_0, arg_269_1)
-		if arg_268_1 and table.contains(arg_268_1, arg_269_0) then
+	table.Foreach(arg_272_0.requestDic, function(arg_273_0, arg_273_1)
+		if arg_272_1 and table.contains(arg_272_1, arg_273_0) then
 			return
 		end
 
-		arg_268_0.loader:ReturnPrefab(arg_269_1.trans.gameObject)
+		arg_272_0.dormLoader:CancelRequest(arg_273_1.request)
 
-		arg_268_0.extraItems[arg_269_0] = nil
+		arg_272_0.extraItems[arg_273_0] = nil
+		arg_272_0.requestDic[arg_273_0] = nil
 	end)
 end
 
-function var_0_0.RegisterCameraBlendFinished(arg_270_0, arg_270_1, arg_270_2)
-	arg_270_0.cameraBlendCallbacks[arg_270_1] = arg_270_2
+function var_0_0.RegisterCameraBlendFinished(arg_274_0, arg_274_1, arg_274_2)
+	arg_274_0.cameraBlendCallbacks[arg_274_1] = arg_274_2
 end
 
-function var_0_0.UnRegisterCameraBlendFinished(arg_271_0, arg_271_1)
-	arg_271_0.cameraBlendCallbacks[arg_271_1] = nil
+function var_0_0.UnRegisterCameraBlendFinished(arg_275_0, arg_275_1)
+	arg_275_0.cameraBlendCallbacks[arg_275_1] = nil
 end
 
-function var_0_0.OnCameraBlendFinished(arg_272_0, arg_272_1)
-	if not arg_272_1 then
+function var_0_0.OnCameraBlendFinished(arg_276_0, arg_276_1)
+	if not arg_276_1 then
 		return
 	end
 
-	local var_272_0 = table.removebykey(arg_272_0.cameraBlendCallbacks, arg_272_1)
+	local var_276_0 = table.removebykey(arg_276_0.cameraBlendCallbacks, arg_276_1)
 
-	existCall(var_272_0)
+	existCall(var_276_0)
 end
 
-function var_0_0.PlayHeartFX(arg_273_0, arg_273_1)
-	local var_273_0 = arg_273_0.ladyDict[arg_273_1]
+function var_0_0.PlayHeartFX(arg_277_0, arg_277_1)
+	local var_277_0 = arg_277_0.ladyDict[arg_277_1]
 
-	setActive(var_273_0.effectHeart, false)
-	setActive(var_273_0.effectHeart, true)
+	setActive(var_277_0.effectHeart, false)
+	setActive(var_277_0.effectHeart, true)
 	pg.CriMgr.GetInstance():PlaySE_V3("ui-dorm_joyful")
 end
 
-function var_0_0.PlayExpression(arg_274_0, arg_274_1)
-	local var_274_0 = arg_274_1.name
-	local var_274_1 = arg_274_0.expressionDict[var_274_0]
-	local var_274_2 = 5
+function var_0_0.PlayExpression(arg_278_0, arg_278_1)
+	local var_278_0 = arg_278_1.name
+	local var_278_1 = arg_278_0.expressionDict[var_278_0]
+	local var_278_2 = 5
 
-	if var_274_1 then
-		local var_274_3 = var_274_1.timer
-
-		var_274_3:Reset(nil, var_274_2)
-		var_274_3:Start()
-
-		if var_274_1.instance then
-			setActive(var_274_1.instance, false)
-			setActive(var_274_1.instance, true)
+	if var_278_1 then
+		if var_278_1.instance then
+			var_278_1.timer:Stop()
+			var_278_1.timer:Reset(nil, var_278_2)
+			var_278_1.timer:Start()
+			setActive(var_278_1.instance, false)
+			setActive(var_278_1.instance, true)
 		end
 
 		return
 	end
 
-	local var_274_4 = {
-		name = var_274_0,
+	local var_278_3 = {
+		name = var_278_0,
 		timer = Timer.New(function()
-			arg_274_0:RemoveExpression(var_274_0)
-		end, var_274_2, 1, true)
+			arg_278_0:RemoveExpression(var_278_0)
+		end, var_278_2, 1, true)
 	}
 
-	arg_274_0.expressionDict[var_274_0] = var_274_4
-
-	arg_274_0.loader:GetPrefab("dorm3D/effect/prefab/expression/" .. var_274_0, var_274_0, function(arg_276_0)
-		var_274_4.instance = arg_276_0
+	arg_278_0.expressionDict[var_278_0] = var_278_3
+	var_278_3.request = arg_278_0.dormLoader:GetPrefab("dorm3D/effect/prefab/expression/" .. var_278_0, "", true, function(arg_280_0, arg_280_1)
+		var_278_3.request = arg_280_1
+		var_278_3.instance = arg_280_0
 
 		onNextTick(function()
-			local var_277_0 = arg_274_0:GetCurrentLadyEnv()
+			if arg_278_0.expressionDict[var_278_0] ~= var_278_3 then
+				return
+			end
 
-			setParent(arg_276_0, var_277_0.ladyHeadCenter)
+			local var_281_0 = arg_278_0:GetCurrentLadyEnv()
+
+			setParent(arg_280_0, var_281_0.ladyHeadCenter)
 		end)
-		setLocalPosition(arg_276_0, Vector3(0, 0, -0.2))
-		setActive(arg_276_0, false)
-		setActive(arg_276_0, true)
-	end, var_274_4)
+		setLocalPosition(arg_280_0, Vector3(0, 0, -0.2))
+		setActive(arg_280_0, false)
+		setActive(arg_280_0, true)
+		var_278_3.timer:Start()
+	end)
 end
 
-function var_0_0.RemoveExpression(arg_278_0, arg_278_1)
-	local var_278_0 = arg_278_0.expressionDict[arg_278_1]
+function var_0_0.RemoveExpression(arg_282_0, arg_282_1)
+	local var_282_0 = arg_282_0.expressionDict[arg_282_1]
 
-	if not var_278_0 then
+	if not var_282_0 then
 		return
 	end
 
-	arg_278_0.loader:ClearRequest(var_278_0)
+	arg_282_0.expressionDict[arg_282_1] = nil
 
-	if var_278_0.instance then
-		arg_278_0.loader:ReturnPrefab(var_278_0.instance)
-	end
-
-	arg_278_0.expressionDict[arg_278_1] = nil
+	var_282_0.timer:Stop()
+	arg_282_0.dormLoader:CancelRequest(var_282_0.request)
 end
 
-function var_0_0.ShowOrHideCanWatchMark(arg_279_0, arg_279_1, arg_279_2)
-	setActive(arg_279_1.ladyWatchFloat, arg_279_2)
+function var_0_0.ShowOrHideCanWatchMark(arg_283_0, arg_283_1, arg_283_2)
+	setActive(arg_283_1.ladyWatchFloat, arg_283_2)
 end
 
-function var_0_0.GetCameraSettings(arg_280_0)
-	local var_280_0 = arg_280_0:GetExtraSystem(Dorm3dLightingSystem)
+function var_0_0.GetCameraSettings(arg_284_0)
+	local var_284_0 = arg_284_0:GetExtraSystem(Dorm3dLightingSystem)
 
-	assert(var_280_0, "Dorm3dLightingSystem is not initialized")
+	assert(var_284_0, "Dorm3dLightingSystem is not initialized")
 
-	return var_280_0:GetCameraSettings()
+	return var_284_0:GetCameraSettings()
 end
 
-function var_0_0.onBackPressed(arg_281_0)
-	if arg_281_0.exited or arg_281_0.retainCount > 0 then
+function var_0_0.onBackPressed(arg_285_0)
+	if arg_285_0.exited or arg_285_0.retainCount > 0 then
 		-- block empty
 	else
-		arg_281_0:closeView()
+		arg_285_0:closeView()
 	end
 end
 
-function var_0_0.LoadTimelineScene(arg_282_0, arg_282_1, arg_282_2, arg_282_3, arg_282_4)
-	arg_282_0.dormSceneMgr:LoadTimelineScene({
-		name = arg_282_1,
-		assetRootName = arg_282_0.apartment:getConfig("asset_name"),
-		isCache = arg_282_2,
-		waitForTimeline = arg_282_3,
-		loadSceneFunc = function(arg_283_0, arg_283_1)
-			local var_283_0 = Dorm3dHxHelper.GetTimelineMainCharacter()
+function var_0_0.LoadTimelineScene(arg_286_0, arg_286_1, arg_286_2, arg_286_3, arg_286_4)
+	arg_286_0.dormSceneMgr:LoadTimelineScene({
+		name = arg_286_1,
+		assetRootName = arg_286_0.apartment:getConfig("asset_name"),
+		isCache = arg_286_2,
+		waitForTimeline = arg_286_3,
+		loadSceneFunc = function(arg_287_0, arg_287_1)
+			local var_287_0 = Dorm3dHxHelper.GetTimelineMainCharacter()
 
-			Dorm3dHxHelper.HideCharacterPart(var_283_0, nil, true)
-			arg_282_0:HXCharacter(var_283_0)
+			Dorm3dHxHelper.HideCharacterPart(var_287_0, nil, true)
+			arg_286_0:HXCharacter(var_287_0)
 		end
-	}, arg_282_4)
+	}, arg_286_4)
 end
 
-function var_0_0.UnloadTimelineScene(arg_284_0, arg_284_1, arg_284_2, arg_284_3)
-	arg_284_0.dormSceneMgr:UnloadTimelineScene(arg_284_1, arg_284_2, arg_284_3)
+function var_0_0.UnloadTimelineScene(arg_288_0, arg_288_1, arg_288_2, arg_288_3)
+	arg_288_0.dormSceneMgr:UnloadTimelineScene(arg_288_1, arg_288_2, arg_288_3)
 end
 
-function var_0_0.ChangeArtScene(arg_285_0, arg_285_1, arg_285_2)
-	if Dorm3dSceneMgr.IsSameSceneInfo(arg_285_1, arg_285_0.dormSceneMgr.artSceneInfo) then
-		existCall(arg_285_2)
+function var_0_0.ChangeArtScene(arg_289_0, arg_289_1, arg_289_2)
+	if Dorm3dSceneMgr.IsSameSceneInfo(arg_289_1, arg_289_0.dormSceneMgr.artSceneInfo) then
+		existCall(arg_289_2)
 
 		return
 	end
 
-	local var_285_0 = Dorm3dSceneMgr.IsSameSceneInfo(arg_285_1, arg_285_0.dormSceneMgr.sceneInfo)
-	local var_285_1 = {}
+	local var_289_0 = Dorm3dSceneMgr.IsSameSceneInfo(arg_289_1, arg_289_0.dormSceneMgr.sceneInfo)
+	local var_289_1 = {}
 
-	table.insert(var_285_1, function(arg_286_0)
-		arg_285_0:emit(var_0_0.ART_SCENE_WILL_CHANGE, arg_285_1, var_285_0)
-		arg_286_0()
+	table.insert(var_289_1, function(arg_290_0)
+		arg_289_0:emit(var_0_0.ART_SCENE_WILL_CHANGE, arg_289_1, var_289_0)
+		arg_290_0()
 	end)
-	table.insert(var_285_1, function(arg_287_0)
-		arg_285_0.dormSceneMgr:ChangeArtScene(arg_285_1, arg_287_0)
+	table.insert(var_289_1, function(arg_291_0)
+		arg_289_0.dormSceneMgr:ChangeArtScene(arg_289_1, arg_291_0)
 	end)
-	table.insert(var_285_1, function(arg_288_0)
-		arg_285_0:RefreshArtSceneRefs()
-		arg_285_0:emit(var_0_0.ART_SCENE_CHANGED, arg_285_1, var_285_0)
-		arg_288_0()
+	table.insert(var_289_1, function(arg_292_0)
+		arg_289_0:RefreshArtSceneRefs()
+		arg_289_0:emit(var_0_0.ART_SCENE_CHANGED, arg_289_1, var_289_0)
+		arg_292_0()
 	end)
-	table.insert(var_285_1, function(arg_289_0)
-		setActive(arg_285_0.slotRoot, false)
-		arg_289_0()
+	table.insert(var_289_1, function(arg_293_0)
+		setActive(arg_289_0.slotRoot, false)
+		arg_293_0()
 	end)
-	warning(">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>", arg_285_1, arg_285_0.dormSceneMgr.sceneInfo, Dorm3dSceneMgr.IsSameSceneInfo(arg_285_1, arg_285_0.dormSceneMgr.sceneInfo))
 
-	if Dorm3dSceneMgr.IsSameSceneInfo(arg_285_1, arg_285_0.dormSceneMgr.sceneInfo) then
-		table.insert(var_285_1, function(arg_290_0)
-			arg_285_0:SwitchDayNight(1)
-			arg_285_0:emit(CollectionSystem.TEMP_HIDE, true)
-			arg_290_0()
+	if Dorm3dSceneMgr.IsSameSceneInfo(arg_289_1, arg_289_0.dormSceneMgr.sceneInfo) then
+		table.insert(var_289_1, function(arg_294_0)
+			arg_289_0:SwitchDayNight(1)
+			arg_289_0:emit(CollectionSystem.TEMP_HIDE, true)
+			arg_294_0()
 		end)
 	end
 
-	seriesAsync(var_285_1, arg_285_2)
+	seriesAsync(var_289_1, arg_289_2)
 end
 
-function var_0_0.RefreshArtSceneRefs(arg_291_0)
-	local var_291_0 = GameObject.Find("scene_root")
+function var_0_0.RefreshArtSceneRefs(arg_295_0)
+	local var_295_0 = GameObject.Find("scene_root")
 
-	assert(var_291_0, "Missing scene_root after art scene change")
+	assert(var_295_0, "Missing scene_root after art scene change")
 
-	arg_291_0.modelRoot = var_291_0.transform
+	arg_295_0.modelRoot = var_295_0.transform
 end
 
-function var_0_0.MoveObjectToBaseScene(arg_292_0, arg_292_1)
-	local var_292_0 = Dorm3dSceneMgr.ParseInfo(arg_292_0.dormSceneMgr.sceneInfo)
-	local var_292_1 = SceneManager.GetSceneByName(var_292_0 .. "_base")
+function var_0_0.MoveObjectToBaseScene(arg_296_0, arg_296_1)
+	local var_296_0 = Dorm3dSceneMgr.ParseInfo(arg_296_0.dormSceneMgr.sceneInfo)
+	local var_296_1 = SceneManager.GetSceneByName(var_296_0 .. "_base")
 
-	arg_292_1.transform:SetParent(nil)
-	SceneManager.MoveGameObjectToScene(arg_292_1, var_292_1)
+	arg_296_1.transform:SetParent(nil)
+	SceneManager.MoveGameObjectToScene(arg_296_1, var_296_1)
 end
 
-function var_0_0.RevertArtScene(arg_293_0, arg_293_1, arg_293_2, arg_293_3)
-	local var_293_0 = {}
+function var_0_0.RevertArtScene(arg_297_0, arg_297_1, arg_297_2, arg_297_3)
+	local var_297_0 = {}
 
-	table.insert(var_293_0, function(arg_294_0)
-		arg_293_0:ChangeArtScene(arg_293_1, arg_294_0)
+	table.insert(var_297_0, function(arg_298_0)
+		arg_297_0:ChangeArtScene(arg_297_1, arg_298_0)
 	end)
-	table.insert(var_293_0, function(arg_295_0)
-		setActive(arg_293_0.slotRoot, true)
-		arg_295_0()
+	table.insert(var_297_0, function(arg_299_0)
+		setActive(arg_297_0.slotRoot, true)
+		arg_299_0()
 	end)
-	table.insert(var_293_0, function(arg_296_0)
-		arg_293_0:SwitchDayNight(arg_293_0.contextData.timeIndex)
+	table.insert(var_297_0, function(arg_300_0)
+		arg_297_0:SwitchDayNight(arg_297_0.contextData.timeIndex)
 		onNextTick(function()
-			local function var_297_0()
-				arg_293_0:emit(CollectionSystem.TEMP_HIDE, false)
-				arg_296_0()
+			local function var_301_0()
+				arg_297_0:emit(CollectionSystem.TEMP_HIDE, false)
+				arg_300_0()
 			end
 
-			arg_293_0:RefreshSlots(nil, arg_293_3 and var_297_0 or nil)
+			arg_297_0:RefreshSlots(nil, arg_297_3 and var_301_0 or nil)
 
-			if not arg_293_3 then
-				var_297_0()
+			if not arg_297_3 then
+				var_301_0()
 			end
 		end)
 	end)
-	seriesAsync(var_293_0, arg_293_2)
+	seriesAsync(var_297_0, arg_297_2)
 end
 
-function var_0_0.ChangeSubScene(arg_299_0, arg_299_1, arg_299_2)
-	local var_299_0 = {}
+function var_0_0.ChangeSubScene(arg_303_0, arg_303_1, arg_303_2)
+	local var_303_0 = {}
 
-	table.insert(var_299_0, function(arg_300_0)
-		arg_299_0.dormSceneMgr:ChangeSubScene(arg_299_1, arg_300_0)
+	table.insert(var_303_0, function(arg_304_0)
+		arg_303_0.dormSceneMgr:ChangeSubScene(arg_303_1, arg_304_0)
 	end)
 
-	local var_299_1 = arg_299_0:GetCurrentLadyEnv()
-	local var_299_2 = arg_299_0:GetBlackboardValue(var_299_1, "groupId")
+	local var_303_1 = arg_303_0:GetCurrentLadyEnv()
+	local var_303_2 = arg_303_0:GetBlackboardValue(var_303_1, "groupId")
 
-	table.insert(var_299_0, function(arg_301_0)
-		if Dorm3dSceneMgr.IsSameSceneInfo(arg_299_1, arg_299_0.dormSceneMgr.sceneInfo) then
-			arg_299_0:SetLadyActiveZone(var_299_2, var_299_1.walkBornPoint or arg_299_0:GetLadyBaseZone(var_299_2))
+	table.insert(var_303_0, function(arg_305_0)
+		if Dorm3dSceneMgr.IsSameSceneInfo(arg_303_1, arg_303_0.dormSceneMgr.sceneInfo) then
+			arg_303_0:SetLadyActiveZone(var_303_2, var_303_1.walkBornPoint or arg_303_0:GetLadyBaseZone(var_303_2))
 		else
-			arg_299_0:SetLadyActiveZone(var_299_2, var_299_1.walkBornPoint or "Default")
+			arg_303_0:SetLadyActiveZone(var_303_2, var_303_1.walkBornPoint or "Default")
 		end
 
-		arg_301_0()
+		arg_305_0()
 	end)
 
-	if not Dorm3dSceneMgr.IsSameSceneInfo(arg_299_1, arg_299_0.dormSceneMgr.subSceneInfo) then
-		table.insert(var_299_0, function(arg_302_0)
-			local var_302_0, var_302_1 = Dorm3dSceneMgr.ParseInfo(arg_299_1)
-			local var_302_2 = var_302_0 .. "_base"
+	if not Dorm3dSceneMgr.IsSameSceneInfo(arg_303_1, arg_303_0.dormSceneMgr.subSceneInfo) then
+		table.insert(var_303_0, function(arg_306_0)
+			local var_306_0, var_306_1 = Dorm3dSceneMgr.ParseInfo(arg_303_1)
+			local var_306_2 = var_306_0 .. "_base"
 
-			arg_299_0:ResetSceneStructure(SceneManager.GetSceneByName(var_302_2))
+			arg_303_0:ResetSceneStructure(SceneManager.GetSceneByName(var_306_2))
 
-			if Dorm3dSceneMgr.IsSameSceneInfo(arg_299_1, arg_299_0.dormSceneMgr.sceneInfo) then
-				arg_299_0:RefreshSlots()
+			if Dorm3dSceneMgr.IsSameSceneInfo(arg_303_1, arg_303_0.dormSceneMgr.sceneInfo) then
+				arg_303_0:RefreshSlots()
 			else
-				arg_299_0:SwitchAnim(var_299_1, var_0_0.ANIM.IDLE)
+				arg_303_0:SwitchAnim(var_303_1, var_0_0.ANIM.IDLE)
 			end
 
-			if not Dorm3dSceneMgr.IsSameSceneInfo(arg_299_0.dormSceneMgr.subSceneInfo, arg_299_0.dormSceneMgr.sceneInfo) then
-				arg_299_0:RefreshSlotsEmpty()
+			if not Dorm3dSceneMgr.IsSameSceneInfo(arg_303_0.dormSceneMgr.subSceneInfo, arg_303_0.dormSceneMgr.sceneInfo) then
+				arg_303_0:RefreshSlotsEmpty()
 			end
 
-			arg_302_0()
+			arg_306_0()
 		end)
 	end
 
-	table.insert(var_299_0, function(arg_303_0)
+	table.insert(var_303_0, function(arg_307_0)
 		onNextTick(function()
-			arg_299_0:ChangeCharacterPosition(var_299_1)
-			arg_299_0:ChangePlayerPosition(arg_299_0:GetLadyActiveZone(var_299_2))
-			arg_299_0:TriggerLadyDistance()
-			arg_299_0:CheckInSector()
-			arg_303_0()
+			arg_303_0:ChangeCharacterPosition(var_303_1)
+			arg_303_0:ChangePlayerPosition(arg_303_0:GetLadyActiveZone(var_303_2))
+			arg_303_0:TriggerLadyDistance()
+			arg_303_0:CheckInSector()
+			arg_307_0()
 		end)
 	end)
-	seriesAsync(var_299_0, arg_299_2)
+	seriesAsync(var_303_0, arg_303_2)
 end
 
-function var_0_0.IsPointInSector(arg_305_0, arg_305_1)
-	local var_305_0 = arg_305_1 - arg_305_0.Position
+function var_0_0.IsPointInSector(arg_309_0, arg_309_1)
+	local var_309_0 = arg_309_1 - arg_309_0.Position
 
-	if var_305_0.y > arg_305_0.Radius then
+	if var_309_0.y > arg_309_0.Radius then
 		return false
 	end
 
-	var_305_0.y = 0
+	var_309_0.y = 0
 
-	if var_305_0.magnitude > arg_305_0.Radius then
+	if var_309_0.magnitude > arg_309_0.Radius then
 		return false
 	end
 
-	local var_305_1 = arg_305_0.Rotation
+	local var_309_1 = arg_309_0.Rotation
 
-	return Vector3.Angle(var_305_1 * Vector3.forward, var_305_0) <= arg_305_0.Angle / 2
+	return Vector3.Angle(var_309_1 * Vector3.forward, var_309_0) <= arg_309_0.Angle / 2
 end
 
-function var_0_0.GetRestritedHeightRange(arg_306_0)
-	if not arg_306_0.isMultiFloor then
-		return arg_306_0.restrictedHeightRange
+function var_0_0.GetRestritedHeightRange(arg_310_0)
+	if not arg_310_0.isMultiFloor then
+		return arg_310_0.restrictedHeightRange
 	else
-		for iter_306_0 = #arg_306_0.restrictedHeightRange, 1, -1 do
-			local var_306_0 = arg_306_0.restrictedHeightRange[iter_306_0]
+		for iter_310_0 = #arg_310_0.restrictedHeightRange, 1, -1 do
+			local var_310_0 = arg_310_0.restrictedHeightRange[iter_310_0]
 
-			if arg_306_0.mainCameraTF.position.y >= var_306_0[1] then
-				return var_306_0
+			if arg_310_0.mainCameraTF.position.y >= var_310_0[1] then
+				return var_310_0
 			end
 		end
 
-		return arg_306_0.restrictedHeightRange[1]
+		return arg_310_0.restrictedHeightRange[1]
 	end
 end
 
-function var_0_0.willExit(arg_307_0)
-	var_0_0.super.willExit(arg_307_0)
-	arg_307_0.joystickTimer:Stop()
-	arg_307_0.moveStickTimer:Stop()
-	UpdateBeat:RemoveListener(arg_307_0.updateHandler)
+function var_0_0.willExit(arg_311_0)
+	var_0_0.super.willExit(arg_311_0)
+	arg_311_0.joystickTimer:Stop()
+	arg_311_0.moveStickTimer:Stop()
+	UpdateBeat:RemoveListener(arg_311_0.updateHandler)
 
-	if arg_307_0.moveTimer then
-		arg_307_0.moveTimer:Stop()
+	if arg_311_0.moveTimer then
+		arg_311_0.moveTimer:Stop()
 
-		arg_307_0.moveTimer = nil
+		arg_311_0.moveTimer = nil
 	end
 
-	if arg_307_0.moveWaitTimer then
-		arg_307_0.moveWaitTimer:Stop()
+	if arg_311_0.moveWaitTimer then
+		arg_311_0.moveWaitTimer:Stop()
 
-		arg_307_0.moveWaitTimer = nil
+		arg_311_0.moveWaitTimer = nil
 	end
 
 	GlobalClickEventMgr.Inst:RemoveBeginPinchFunc()
@@ -2735,31 +2784,38 @@ function var_0_0.willExit(arg_307_0)
 	GlobalClickEventMgr.Inst:RemoveEndPinchFunc()
 	pg.IKMgr.GetInstance():ResetActiveIKs()
 
-	for iter_307_0, iter_307_1 in pairs(arg_307_0.ladyDict) do
-		GetComponent(iter_307_1.lady, typeof(EventTriggerListener)):ClearEvents()
+	for iter_311_0, iter_311_1 in pairs(arg_311_0.ladyDict) do
+		GetComponent(iter_311_1.lady, typeof(EventTriggerListener)):ClearEvents()
 	end
 
-	arg_307_0.camBrainEvenetHandler.OnBlendStarted = nil
-	arg_307_0.camBrainEvenetHandler.OnBlendFinished = nil
+	arg_311_0.camBrainEvenetHandler.OnBlendStarted = nil
+	arg_311_0.camBrainEvenetHandler.OnBlendFinished = nil
 
-	arg_307_0:UnOverlayPanel(arg_307_0.blockLayer, arg_307_0._tf)
-	table.Foreach(arg_307_0.expressionDict, function(arg_308_0)
-		arg_307_0:RemoveExpression(arg_308_0)
+	arg_311_0:UnOverlayPanel(arg_311_0.blockLayer, arg_311_0._tf)
+	table.Foreach(arg_311_0.expressionDict, function(arg_312_0)
+		arg_311_0:RemoveExpression(arg_312_0)
 	end)
-	arg_307_0.loader:Clear()
+	arg_311_0.dormLoader:Dispose()
 
-	arg_307_0.hxHelper = nil
+	arg_311_0.hxHelper = nil
 
 	pg.ClickEffectMgr.GetInstance():SetClickEffect("NORMAL")
-	pg.NodeCanvasMgr.GetInstance():Clear()
-	arg_307_0.dormSceneMgr:Dispose()
 
-	arg_307_0.dormSceneMgr = nil
+	if not IsNil(arg_311_0.globalBlackboard) then
+		Destroy(arg_311_0.globalBlackboard.gameObject)
+
+		arg_311_0.globalBlackboard = nil
+	end
+
+	pg.NodeCanvasMgr.GetInstance():Clear()
+	arg_311_0.dormSceneMgr:Dispose()
+
+	arg_311_0.dormSceneMgr = nil
 
 	ReflectionHelp.RefSetProperty(typeof("UnityEngine.LightmapSettings"), "lightmaps", nil, nil)
 
-	if arg_307_0.transformFilter then
-		arg_307_0.transformFilter:Dispose()
+	if arg_311_0.transformFilter then
+		arg_311_0.transformFilter:Dispose()
 	end
 end
 

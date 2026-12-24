@@ -116,7 +116,7 @@ function var_0_1.SplitTextAtFirstHan(arg_8_0)
 	return string.sub(arg_8_0, 1, var_8_0 - 1), string.sub(arg_8_0, var_8_0), var_8_0
 end
 
-function var_0_1.SplitTextFontRuns(arg_9_0, arg_9_1)
+function var_0_1.SplitTextFontRuns(arg_9_0, arg_9_1, arg_9_2)
 	local var_9_0 = {}
 	local var_9_1 = {}
 	local var_9_2
@@ -182,24 +182,24 @@ function var_0_1.SplitTextFontRuns(arg_9_0, arg_9_1)
 			var_9_6 = var_9_8 + 1
 		else
 			local var_9_16 = string.byte(arg_9_0, var_9_6)
-			local var_9_17 = var_9_16 >= 128
+			local var_9_17 = var_9_16 < 192 and 1 or var_9_16 < 224 and 2 or var_9_16 < 240 and 3 or 4
+			local var_9_18 = string.sub(arg_9_0, var_9_6, var_9_6 + var_9_17 - 1)
+			local var_9_19 = var_9_16 >= 128 and (not arg_9_2 or var_0_1.FindFirstHanPosition(var_9_18) ~= nil)
 
-			if var_9_2 and var_9_3 ~= var_9_17 then
+			if var_9_2 and var_9_3 ~= var_9_19 then
 				var_9_5()
 			end
 
 			if not var_9_2 then
-				var_9_2, var_9_3 = {}, var_9_17
+				var_9_2, var_9_3 = {}, var_9_19
 
 				for iter_9_0, iter_9_1 in ipairs(var_9_1) do
 					var_9_2[#var_9_2 + 1] = iter_9_1.token
 				end
 			end
 
-			local var_9_18 = var_9_16 < 192 and 1 or var_9_16 < 224 and 2 or var_9_16 < 240 and 3 or 4
-
-			var_9_2[#var_9_2 + 1] = string.sub(arg_9_0, var_9_6, var_9_6 + var_9_18 - 1)
-			var_9_6 = var_9_6 + var_9_18
+			var_9_2[#var_9_2 + 1] = var_9_18
+			var_9_6 = var_9_6 + var_9_17
 		end
 	end
 

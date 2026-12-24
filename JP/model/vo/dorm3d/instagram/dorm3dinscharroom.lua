@@ -8,7 +8,7 @@ function var_0_0.Ctor(arg_1_0, arg_1_1)
 end
 
 function var_0_0.GetName(arg_2_0)
-	return ShipGroup.getDefaultShipNameByGroupID(arg_2_0.groupId)
+	return Apartment.GetName(arg_2_0.groupId)
 end
 
 function var_0_0.GetFurnitureNum(arg_3_0)

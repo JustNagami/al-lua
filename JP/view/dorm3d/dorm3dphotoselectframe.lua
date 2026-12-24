@@ -134,10 +134,22 @@ function var_0_0.init(arg_2_0)
 
 			arg_2_0.loadingDic[arg_5_1] = true
 
-			ResourceMgr.Inst:getAssetAsync("ui/" .. var_5_0.frameTfName, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function(arg_8_0)
-				arg_2_0.loadingDic[arg_5_1] = false
+			Dorm3dLoader.LoadFrameInstance("ui/" .. var_5_0.frameTfName, function(arg_8_0)
+				arg_2_0.loadingDic[arg_5_1] = nil
 
-				local var_8_0 = Object.Instantiate(arg_8_0, arg_2_0.frameAdapter).transform
+				if IsNil(arg_8_0) then
+					return
+				end
+
+				if arg_2_0.exited then
+					Object.Destroy(arg_8_0)
+
+					return
+				end
+
+				setParent(arg_8_0, arg_2_0.frameAdapter)
+
+				local var_8_0 = arg_8_0.transform
 
 				arg_2_0.frameDic[arg_5_1] = var_8_0
 
@@ -241,7 +253,7 @@ function var_0_0.init(arg_2_0)
 				else
 					setActive(var_8_0, false)
 				end
-			end), true, true)
+			end)
 		end)
 
 		if arg_5_1 == 1 then
@@ -255,6 +267,10 @@ function var_0_0.didEnter(arg_15_0)
 		arg_15_0:closeView()
 	end, SFX_CANCEL)
 	onButton(arg_15_0, arg_15_0.confirmBtnTrans, function()
+		if not arg_15_0.frameDic[arg_15_0.selectIndex] then
+			return
+		end
+
 		arg_15_0:SelectFrame()
 		arg_15_0:closeView()
 	end, SFX_CANCEL)
