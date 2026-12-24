@@ -7,6 +7,48 @@ var_0_0.word_legal_template_13 = {}
 local var_0_1 = var_0_0.word_legal_template_13
 
 function temp()
+	var_0_1.騎 = {
+		士 = {
+			保 = {
+				羅 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.敦 = {
+		克 = {
+			爾 = {
+				克 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.讓 = {
+		· = {
+			巴 = {
+				爾 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
 	var_0_1.四 = {
 		萬 = {
 			十 = {
@@ -460,46 +502,6 @@ function temp()
 	var_0_1.鄧 = {
 		肯 = {
 			this = true
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.瓦 = {
-		爾 = {
-			帕 = {
-				萊 = {
-					索 = {
-						this = true
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.暴 = {
-		風 = {
-			雨 = {
-				this = true
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.幻 = {
-		想 = {
-			號 = {
-				this = true
-			}
 		}
 	}
 end

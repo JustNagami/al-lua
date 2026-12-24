@@ -71,6 +71,8 @@ function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.skills = {}
 
 	arg_1_0:updateCommanderSkills()
+	arg_1_0:cleanupInvalidSpecialForm()
+	arg_1_0:initSpecialForm()
 end
 
 function var_0_0.setup(arg_6_0, arg_6_1)
@@ -774,24 +776,178 @@ function var_0_0.getFormationStg(arg_81_0)
 	return PlayerPrefs.GetInt("team_formation_" .. arg_81_0.id, 1)
 end
 
-function var_0_0.canUseStrategy(arg_82_0, arg_82_1)
-	local var_82_0 = pg.strategy_data_template[arg_82_1.id]
+function var_0_0.ownsSpecialFormTrigger(arg_82_0, arg_82_1)
+	local var_82_0 = ChapterConst.SpecialFormations[arg_82_1]
 
-	if var_82_0.type == ChapterConst.StgTypeForm then
-		if arg_82_0:getFormationStg() == var_82_0.id then
+	if not var_82_0 or #var_82_0 == 0 then
+		return false
+	end
+
+	for iter_82_0, iter_82_1 in pairs(arg_82_0.ships or {}) do
+		if table.contains(var_82_0, iter_82_1:getGroupId()) then
+			return true
+		end
+	end
+
+	return false
+end
+
+function var_0_0.canActivateSpecialForm(arg_83_0, arg_83_1)
+	local var_83_0 = ChapterConst.SpecialFormations[arg_83_1]
+
+	if not var_83_0 or #var_83_0 == 0 then
+		return false
+	end
+
+	for iter_83_0, iter_83_1 in pairs(arg_83_0.ships or {}) do
+		if (iter_83_1.hpRant or 0) > 0 and table.contains(var_83_0, iter_83_1:getGroupId()) then
+			return true
+		end
+	end
+
+	return false
+end
+
+function var_0_0.getStoredSpecialFormStg(arg_84_0)
+	return PlayerPrefs.GetInt("team_special_form_" .. arg_84_0.id, 0)
+end
+
+function var_0_0.setStoredSpecialFormStg(arg_85_0, arg_85_1)
+	PlayerPrefs.SetInt("team_special_form_" .. arg_85_0.id, arg_85_1 or 0)
+end
+
+function var_0_0.getSpecialFormFrozen(arg_86_0)
+	return PlayerPrefs.GetInt("team_special_form_frozen_" .. arg_86_0.id, 0) ~= 0
+end
+
+function var_0_0.setSpecialFormFrozen(arg_87_0, arg_87_1)
+	PlayerPrefs.SetInt("team_special_form_frozen_" .. arg_87_0.id, arg_87_1 and 1 or 0)
+end
+
+function var_0_0.getOwnedSpecialForms(arg_88_0)
+	local var_88_0 = {}
+
+	for iter_88_0, iter_88_1 in pairs(ChapterConst.SpecialFormations) do
+		if arg_88_0:ownsSpecialFormTrigger(iter_88_0) then
+			table.insert(var_88_0, iter_88_0)
+		end
+	end
+
+	table.sort(var_88_0)
+
+	return var_88_0
+end
+
+function var_0_0.getUsableSpecialForms(arg_89_0)
+	local var_89_0 = {}
+
+	for iter_89_0, iter_89_1 in pairs(ChapterConst.SpecialFormations) do
+		if arg_89_0:canActivateSpecialForm(iter_89_0) then
+			table.insert(var_89_0, iter_89_0)
+		end
+	end
+
+	table.sort(var_89_0)
+
+	return var_89_0
+end
+
+function var_0_0.getNextSpecialFormStg(arg_90_0)
+	local var_90_0 = arg_90_0:getUsableSpecialForms()
+
+	if #var_90_0 == 0 then
+		return 0
+	end
+
+	local var_90_1 = arg_90_0:getStoredSpecialFormStg()
+
+	if var_90_1 == 0 then
+		return var_90_0[1]
+	end
+
+	local var_90_2 = table.indexof(var_90_0, var_90_1)
+
+	if not var_90_2 then
+		return var_90_0[1]
+	end
+
+	return var_90_0[var_90_2 % #var_90_0 + 1]
+end
+
+function var_0_0.getSpecialFormClickTarget(arg_91_0, arg_91_1, arg_91_2)
+	if arg_91_2 then
+		return arg_91_0:getNextSpecialFormStg()
+	end
+
+	if arg_91_0:canActivateSpecialForm(arg_91_1) then
+		return arg_91_1
+	end
+
+	return arg_91_0:getUsableSpecialForms()[1] or 0
+end
+
+function var_0_0.getActiveFormationStg(arg_92_0)
+	local var_92_0 = arg_92_0:getStoredSpecialFormStg()
+
+	if var_92_0 ~= 0 and not arg_92_0:getSpecialFormFrozen() and arg_92_0:canActivateSpecialForm(var_92_0) then
+		return var_92_0
+	end
+
+	return arg_92_0:getFormationStg()
+end
+
+function var_0_0.isSpecialFormEnabled(arg_93_0, arg_93_1)
+	if arg_93_1 then
+		return arg_93_0:getStoredSpecialFormStg() == arg_93_1
+	end
+
+	return arg_93_0:getStoredSpecialFormStg() ~= 0
+end
+
+function var_0_0.cleanupInvalidSpecialForm(arg_94_0)
+	if arg_94_0:getStoredSpecialFormStg() == 0 and arg_94_0:getSpecialFormFrozen() then
+		arg_94_0:setSpecialFormFrozen(false)
+	end
+end
+
+function var_0_0.initSpecialForm(arg_95_0)
+	local var_95_0 = arg_95_0:getStoredSpecialFormStg()
+
+	if var_95_0 ~= 0 and arg_95_0:ownsSpecialFormTrigger(var_95_0) then
+		if arg_95_0:canActivateSpecialForm(var_95_0) then
+			if arg_95_0:getSpecialFormFrozen() then
+				arg_95_0:setSpecialFormFrozen(false)
+			end
+		elseif not arg_95_0:getSpecialFormFrozen() then
+			arg_95_0:setSpecialFormFrozen(true)
+		end
+	end
+end
+
+function var_0_0.canUseStrategy(arg_96_0, arg_96_1)
+	local var_96_0 = pg.strategy_data_template[arg_96_1.id]
+
+	if var_96_0.type == ChapterConst.StgTypeForm then
+		if arg_96_0:getFormationStg() == var_96_0.id and not arg_96_0:isSpecialFormEnabled() then
 			pg.TipsMgr.GetInstance():ShowTips(i18n("level_scene_formation_active_already"))
 
 			return false
 		end
-	elseif var_82_0.type == ChapterConst.StgTypeConsume or var_82_0.type == ChapterConst.StgTypeBindSupportConsume then
-		if arg_82_1.count <= 0 then
+	elseif var_96_0.type == ChapterConst.StgTypeSpecialForm then
+		if #arg_96_0:getUsableSpecialForms() == 0 then
+			pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_ban"))
+
+			return false
+		end
+	elseif var_96_0.type == ChapterConst.StgTypeConsume or var_96_0.type == ChapterConst.StgTypeBindSupportConsume then
+		if arg_96_1.count <= 0 then
 			pg.TipsMgr.GetInstance():ShowTips(i18n("level_scene_not_enough"))
 
 			return false
 		end
 
-		if var_82_0.id == ChapterConst.StrategyRepair and _.all(arg_82_0:getShips(true), function(arg_83_0)
-			return arg_83_0.hpRant == 0 or arg_83_0.hpRant == 10000
+		if var_96_0.id == ChapterConst.StrategyRepair and _.all(arg_96_0:getShips(true), function(arg_97_0)
+			return arg_97_0.hpRant == 0 or arg_97_0.hpRant == 10000
 		end) then
 			pg.TipsMgr.GetInstance():ShowTips(i18n("level_scene_full_hp"))
 
@@ -802,177 +958,177 @@ function var_0_0.canUseStrategy(arg_82_0, arg_82_1)
 	return true
 end
 
-function var_0_0.getNextStgUser(arg_84_0, arg_84_1)
-	return arg_84_0.id
+function var_0_0.getNextStgUser(arg_98_0, arg_98_1)
+	return arg_98_0.id
 end
 
-function var_0_0.GetStatusStrategy(arg_85_0)
-	return arg_85_0.stgIds
+function var_0_0.GetStatusStrategy(arg_99_0)
+	return arg_99_0.stgIds
 end
 
-function var_0_0.getFleetType(arg_86_0)
-	assert(arg_86_0.fleetType)
+function var_0_0.getFleetType(arg_100_0)
+	assert(arg_100_0.fleetType)
 
-	return arg_86_0.fleetType
+	return arg_100_0.fleetType
 end
 
-function var_0_0.canClearTorpedo(arg_87_0)
-	local var_87_0 = arg_87_0:getShipsByTeam(TeamType.Vanguard, true)
+function var_0_0.canClearTorpedo(arg_101_0)
+	local var_101_0 = arg_101_0:getShipsByTeam(TeamType.Vanguard, true)
 
-	return _.any(var_87_0, function(arg_88_0)
-		return ShipType.IsTypeQuZhu(arg_88_0:getShipType())
+	return _.any(var_101_0, function(arg_102_0)
+		return ShipType.IsTypeQuZhu(arg_102_0:getShipType())
 	end)
 end
 
-function var_0_0.getHuntingRange(arg_89_0, arg_89_1)
-	if arg_89_0:getFleetType() ~= FleetType.Submarine then
+function var_0_0.getHuntingRange(arg_103_0, arg_103_1)
+	if arg_103_0:getFleetType() ~= FleetType.Submarine then
 		assert(false)
 
 		return {}
 	end
 
-	local var_89_0 = arg_89_1 or arg_89_0.startPos
-	local var_89_1 = arg_89_0:getShipsByTeam(TeamType.Submarine, true)[1]
-	local var_89_2 = arg_89_0:triggerSkill(FleetSkill.TypeHuntingLv) or 0
-	local var_89_3 = var_89_1:getHuntingRange(var_89_1:getHuntingLv() + var_89_2)
+	local var_103_0 = arg_103_1 or arg_103_0.startPos
+	local var_103_1 = arg_103_0:getShipsByTeam(TeamType.Submarine, true)[1]
+	local var_103_2 = arg_103_0:triggerSkill(FleetSkill.TypeHuntingLv) or 0
+	local var_103_3 = var_103_1:getHuntingRange(var_103_1:getHuntingLv() + var_103_2)
 
-	return (_.map(var_89_3, function(arg_90_0)
+	return (_.map(var_103_3, function(arg_104_0)
 		return {
-			row = var_89_0.row + arg_90_0[1],
-			column = var_89_0.column + arg_90_0[2]
+			row = var_103_0.row + arg_104_0[1],
+			column = var_103_0.column + arg_104_0[2]
 		}
 	end))
 end
 
-function var_0_0.inHuntingRange(arg_91_0, arg_91_1, arg_91_2)
-	return _.any(arg_91_0:getHuntingRange(), function(arg_92_0)
-		return arg_92_0.row == arg_91_1 and arg_92_0.column == arg_91_2
+function var_0_0.inHuntingRange(arg_105_0, arg_105_1, arg_105_2)
+	return _.any(arg_105_0:getHuntingRange(), function(arg_106_0)
+		return arg_106_0.row == arg_105_1 and arg_106_0.column == arg_105_2
 	end)
 end
 
-function var_0_0.getSummonCost(arg_93_0)
-	local var_93_0 = arg_93_0:getShips(false)
+function var_0_0.getSummonCost(arg_107_0)
+	local var_107_0 = arg_107_0:getShips(false)
 
-	return _.reduce(var_93_0, 0, function(arg_94_0, arg_94_1)
-		return arg_94_0 + arg_94_1:getEndBattleExpend()
+	return _.reduce(var_107_0, 0, function(arg_108_0, arg_108_1)
+		return arg_108_0 + arg_108_1:getEndBattleExpend()
 	end)
 end
 
-function var_0_0.DealDMG2Ships(arg_95_0, arg_95_1)
-	for iter_95_0, iter_95_1 in pairs(arg_95_0.ships) do
-		local var_95_0 = iter_95_1.hpRant
+function var_0_0.DealDMG2Ships(arg_109_0, arg_109_1)
+	for iter_109_0, iter_109_1 in pairs(arg_109_0.ships) do
+		local var_109_0 = iter_109_1.hpRant
 
-		iter_95_1.hpRant = math.clamp(iter_95_1.hpRant - arg_95_1, 0, 10000)
-		iter_95_1.hpChange = (iter_95_1.hpChange or 0) + (iter_95_1.hpRant - var_95_0)
+		iter_109_1.hpRant = math.clamp(iter_109_1.hpRant - arg_109_1, 0, 10000)
+		iter_109_1.hpChange = (iter_109_1.hpChange or 0) + (iter_109_1.hpRant - var_109_0)
 	end
 end
 
-function var_0_0.getMapAura(arg_96_0)
-	local var_96_0 = {}
+function var_0_0.getMapAura(arg_110_0)
+	local var_110_0 = {}
 
-	for iter_96_0, iter_96_1 in pairs(arg_96_0.ships) do
-		local var_96_1 = iter_96_1:getMapAuras()
+	for iter_110_0, iter_110_1 in pairs(arg_110_0.ships) do
+		local var_110_1 = iter_110_1:getMapAuras()
 
-		for iter_96_2, iter_96_3 in ipairs(var_96_1) do
-			table.insert(var_96_0, iter_96_3)
+		for iter_110_2, iter_110_3 in ipairs(var_110_1) do
+			table.insert(var_110_0, iter_110_3)
 		end
-	end
-
-	return var_96_0
-end
-
-function var_0_0.getMapAid(arg_97_0)
-	local var_97_0 = {}
-
-	for iter_97_0, iter_97_1 in pairs(arg_97_0.ships) do
-		local var_97_1 = iter_97_1:getMapAids()
-
-		for iter_97_2, iter_97_3 in ipairs(var_97_1) do
-			local var_97_2 = var_97_0[iter_97_1] or {}
-
-			table.insert(var_97_2, iter_97_3)
-
-			var_97_0[iter_97_1] = var_97_2
-		end
-	end
-
-	return var_97_0
-end
-
-function var_0_0.updateCommanderSkills(arg_98_0)
-	local var_98_0 = arg_98_0:getCommanders()
-
-	for iter_98_0, iter_98_1 in pairs(var_98_0) do
-		_.each(iter_98_1:getSkills(), function(arg_99_0)
-			_.each(arg_99_0:getTacticSkill(), function(arg_100_0)
-				table.insert(arg_98_0.skills, FleetSkill.New(FleetSkill.SystemCommanderNeko, arg_100_0))
-			end)
-		end)
-	end
-end
-
-function var_0_0.getSkills(arg_101_0)
-	return arg_101_0.skills
-end
-
-function var_0_0.getSkill(arg_102_0, arg_102_1)
-	return _.detect(arg_102_0:getSkills(), function(arg_103_0)
-		return arg_103_0.id == arg_102_1
-	end)
-end
-
-function var_0_0.findSkills(arg_104_0, arg_104_1)
-	return _.filter(arg_104_0:getSkills(), function(arg_105_0)
-		return arg_105_0:GetType() == arg_104_1
-	end)
-end
-
-function var_0_0.triggerSkill(arg_106_0, arg_106_1)
-	return arg_106_0.chapter:triggerSkill(arg_106_0, arg_106_1)
-end
-
-function var_0_0.findCommanderBySkillId(arg_107_0, arg_107_1)
-	local var_107_0 = arg_107_0:getCommanders()
-
-	for iter_107_0, iter_107_1 in pairs(var_107_0) do
-		if _.any(iter_107_1:getSkills(), function(arg_108_0)
-			return _.any(arg_108_0:getTacticSkill(), function(arg_109_0)
-				return arg_109_0 == arg_107_1
-			end)
-		end) then
-			return iter_107_1
-		end
-	end
-end
-
-function var_0_0.getFleetAirDominanceValue(arg_110_0)
-	local var_110_0 = 0
-
-	for iter_110_0, iter_110_1 in ipairs(arg_110_0:getShips(false)) do
-		var_110_0 = var_110_0 + calcAirDominanceValue(iter_110_1, arg_110_0:getCommanders())
 	end
 
 	return var_110_0
 end
 
-function var_0_0.StaticTransformChapterFleet2Fleet(arg_111_0, arg_111_1)
-	local var_111_0 = _.pluck(arg_111_0:getShipsByTeam(TeamType.Vanguard, arg_111_1), "id")
+function var_0_0.getMapAid(arg_111_0)
+	local var_111_0 = {}
 
-	table.insertto(var_111_0, _.pluck(arg_111_0:getShipsByTeam(TeamType.Main, arg_111_1), "id"))
+	for iter_111_0, iter_111_1 in pairs(arg_111_0.ships) do
+		local var_111_1 = iter_111_1:getMapAids()
 
-	local var_111_1 = {}
+		for iter_111_2, iter_111_3 in ipairs(var_111_1) do
+			local var_111_2 = var_111_0[iter_111_1] or {}
 
-	for iter_111_0, iter_111_1 in pairs(arg_111_0.commanders) do
-		table.insert(var_111_1, {
-			pos = iter_111_0,
-			id = iter_111_1 and iter_111_1.id
+			table.insert(var_111_2, iter_111_3)
+
+			var_111_0[iter_111_1] = var_111_2
+		end
+	end
+
+	return var_111_0
+end
+
+function var_0_0.updateCommanderSkills(arg_112_0)
+	local var_112_0 = arg_112_0:getCommanders()
+
+	for iter_112_0, iter_112_1 in pairs(var_112_0) do
+		_.each(iter_112_1:getSkills(), function(arg_113_0)
+			_.each(arg_113_0:getTacticSkill(), function(arg_114_0)
+				table.insert(arg_112_0.skills, FleetSkill.New(FleetSkill.SystemCommanderNeko, arg_114_0))
+			end)
+		end)
+	end
+end
+
+function var_0_0.getSkills(arg_115_0)
+	return arg_115_0.skills
+end
+
+function var_0_0.getSkill(arg_116_0, arg_116_1)
+	return _.detect(arg_116_0:getSkills(), function(arg_117_0)
+		return arg_117_0.id == arg_116_1
+	end)
+end
+
+function var_0_0.findSkills(arg_118_0, arg_118_1)
+	return _.filter(arg_118_0:getSkills(), function(arg_119_0)
+		return arg_119_0:GetType() == arg_118_1
+	end)
+end
+
+function var_0_0.triggerSkill(arg_120_0, arg_120_1)
+	return arg_120_0.chapter:triggerSkill(arg_120_0, arg_120_1)
+end
+
+function var_0_0.findCommanderBySkillId(arg_121_0, arg_121_1)
+	local var_121_0 = arg_121_0:getCommanders()
+
+	for iter_121_0, iter_121_1 in pairs(var_121_0) do
+		if _.any(iter_121_1:getSkills(), function(arg_122_0)
+			return _.any(arg_122_0:getTacticSkill(), function(arg_123_0)
+				return arg_123_0 == arg_121_1
+			end)
+		end) then
+			return iter_121_1
+		end
+	end
+end
+
+function var_0_0.getFleetAirDominanceValue(arg_124_0)
+	local var_124_0 = 0
+
+	for iter_124_0, iter_124_1 in ipairs(arg_124_0:getShips(false)) do
+		var_124_0 = var_124_0 + calcAirDominanceValue(iter_124_1, arg_124_0:getCommanders())
+	end
+
+	return var_124_0
+end
+
+function var_0_0.StaticTransformChapterFleet2Fleet(arg_125_0, arg_125_1)
+	local var_125_0 = _.pluck(arg_125_0:getShipsByTeam(TeamType.Vanguard, arg_125_1), "id")
+
+	table.insertto(var_125_0, _.pluck(arg_125_0:getShipsByTeam(TeamType.Main, arg_125_1), "id"))
+
+	local var_125_1 = {}
+
+	for iter_125_0, iter_125_1 in pairs(arg_125_0.commanders) do
+		table.insert(var_125_1, {
+			pos = iter_125_0,
+			id = iter_125_1 and iter_125_1.id
 		})
 	end
 
 	return TypedFleet.New({
 		fleetType = FleetType.Normal,
-		ship_list = var_111_0,
-		commanders = var_111_1
+		ship_list = var_125_0,
+		commanders = var_125_1
 	})
 end
 

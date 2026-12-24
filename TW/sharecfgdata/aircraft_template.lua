@@ -90456,6 +90456,190 @@ _G.pg.base.aircraft_template[184950] = {
 		184960,
 	},
 }
+_G.pg.base.aircraft_template[185141] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 162,
+	dodge = 0.303,
+	dodge_limit = 12,
+	funnel_behavior = "",
+	hp_growth = 1183,
+	icon = "kongxiang_plane",
+	id = 185141,
+	max_hp = 76,
+	model_ID = "kongxiang_plane",
+	name = "空想特殊飞机Lv1",
+	nationality = 8,
+	scale = 1,
+	spawn_brownian = 1,
+	speed = 50,
+	type = 1,
+	weapon_ID = {
+		185151,
+		185161,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.84,
+				-1.25,
+				0,
+			},
+			{
+				0.77,
+				1.48,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[185142] = {
+	base = 185141,
+	hp_growth = 1345,
+	id = 185142,
+	max_hp = 83,
+	name = "空想特殊飞机Lv2",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185152,
+		185162,
+	},
+}
+_G.pg.base.aircraft_template[185143] = {
+	base = 185141,
+	hp_growth = 1507,
+	id = 185143,
+	max_hp = 90,
+	name = "空想特殊飞机Lv3",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185153,
+		185163,
+	},
+}
+_G.pg.base.aircraft_template[185144] = {
+	base = 185141,
+	hp_growth = 1669,
+	id = 185144,
+	max_hp = 97,
+	name = "空想特殊飞机Lv4",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185154,
+		185164,
+	},
+}
+_G.pg.base.aircraft_template[185145] = {
+	base = 185141,
+	hp_growth = 1829,
+	id = 185145,
+	max_hp = 105,
+	name = "空想特殊飞机Lv5",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185155,
+		185165,
+	},
+}
+_G.pg.base.aircraft_template[185146] = {
+	base = 185141,
+	hp_growth = 2103,
+	id = 185146,
+	max_hp = 112,
+	name = "空想特殊飞机Lv6",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185156,
+		185166,
+	},
+}
+_G.pg.base.aircraft_template[185147] = {
+	base = 185141,
+	hp_growth = 2378,
+	id = 185147,
+	max_hp = 119,
+	name = "空想特殊飞机Lv7",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185157,
+		185167,
+	},
+}
+_G.pg.base.aircraft_template[185148] = {
+	base = 185141,
+	hp_growth = 2652,
+	id = 185148,
+	max_hp = 126,
+	name = "空想特殊飞机Lv8",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185158,
+		185168,
+	},
+}
+_G.pg.base.aircraft_template[185149] = {
+	base = 185141,
+	hp_growth = 2926,
+	id = 185149,
+	max_hp = 133,
+	name = "空想特殊飞机Lv9",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185159,
+		185169,
+	},
+}
+_G.pg.base.aircraft_template[185150] = {
+	base = 185141,
+	hp_growth = 3201,
+	id = 185150,
+	max_hp = 140,
+	name = "空想特殊飞机Lv10",
+	spawn_brownian = 1,
+	weapon_ID = {
+		185160,
+		185170,
+	},
+}
 _G.pg.base.aircraft_template[200101] = {
 	ACC_growth = 0,
 	AP_growth = 2000,
@@ -294470,6 +294654,386 @@ _G.pg.base.aircraft_template[3440107] = {
 		},
 	},
 }
+_G.pg.base.aircraft_template[3466075] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 1680,
+	icon = "unknownV_bhr_feiji",
+	id = 3466075,
+	max_hp = 60,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】R型拟态物 航母舰载机 Lv1",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466080,
+		3466085,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466076] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 1960,
+	icon = "unknownV_bhr_feiji",
+	id = 3466076,
+	max_hp = 90,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】R型拟态物 航母舰载机 Lv2",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466081,
+		3466086,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466077] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 2240,
+	icon = "unknownV_bhr_feiji",
+	id = 3466077,
+	max_hp = 120,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】R型拟态物 航母舰载机 Lv3",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466082,
+		3466087,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466078] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 2520,
+	icon = "unknownV_bhr_feiji",
+	id = 3466078,
+	max_hp = 150,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】R型拟态物 航母舰载机 Lv4",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466083,
+		3466088,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466079] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 2800,
+	icon = "unknownV_bhr_feiji",
+	id = 3466079,
+	max_hp = 180,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】R型拟态物 航母舰载机 Lv5",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466084,
+		3466089,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
 _G.pg.base.aircraft_template[3456080] = {
 	ACC_growth = 0,
 	AP_growth = 2000,
@@ -294797,6 +295361,386 @@ _G.pg.base.aircraft_template[3456084] = {
 	weapon_ID = {
 		3456089,
 		3456094,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466140] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 1680,
+	icon = "unknownV_bhr_feiji",
+	id = 3466140,
+	max_hp = 60,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】精英 R型拟态物 航母舰载机 Lv1",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466080,
+		3466085,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466141] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 1960,
+	icon = "unknownV_bhr_feiji",
+	id = 3466141,
+	max_hp = 90,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】精英 R型拟态物 航母舰载机 Lv2",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466081,
+		3466086,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466142] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 2240,
+	icon = "unknownV_bhr_feiji",
+	id = 3466142,
+	max_hp = 120,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】精英 R型拟态物 航母舰载机 Lv3",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466082,
+		3466087,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466143] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 2520,
+	icon = "unknownV_bhr_feiji",
+	id = 3466143,
+	max_hp = 150,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】精英 R型拟态物 航母舰载机 Lv4",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466083,
+		3466088,
+	},
+	position_offset = {
+		0,
+		5,
+		0,
+	},
+	cld_box = {
+		1,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.56,
+				-0.76,
+				0,
+			},
+			{
+				0.48,
+				0.99,
+				0,
+			},
+		},
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+		{
+			0,
+			0,
+			0,
+		},
+	},
+}
+_G.pg.base.aircraft_template[3466144] = {
+	ACC_growth = 0,
+	AP_growth = 2000,
+	accuracy = 23,
+	attack_power = 2,
+	crash_DMG = 10,
+	dodge = 1,
+	dodge_limit = 0,
+	funnel_behavior = "",
+	hp_growth = 2800,
+	icon = "unknownV_bhr_feiji",
+	id = 3466144,
+	max_hp = 180,
+	model_ID = "unknownV_bhr_feiji",
+	name = "【2026诺曼底活动】精英 R型拟态物 航母舰载机 Lv5",
+	nationality = 3,
+	scale = 0.75,
+	spawn_brownian = 1,
+	speed = 40,
+	type = 1,
+	weapon_ID = {
+		3466084,
+		3466089,
 	},
 	position_offset = {
 		0,

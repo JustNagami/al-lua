@@ -287,6 +287,16 @@ end
 temp()
 
 function temp()
+	var_0_1.空 = {
+		想 = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+function temp()
 	var_0_1.吉 = {
 		尚 = {
 			this = true
@@ -307,6 +317,25 @@ function temp()
 						}
 					}
 				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.喬 = {
+		治 = {
+			· = {
+				萊 = {
+					格 = {
+						this = true
+					}
+				}
+			},
+			亞 = {
+				this = true
 			}
 		}
 	}
@@ -417,34 +446,6 @@ function temp()
 							}
 						}
 					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.敦 = {
-		克 = {
-			爾 = {
-				克 = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.讓 = {
-		· = {
-			巴 = {
-				爾 = {
-					this = true
 				}
 			}
 		}

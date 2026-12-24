@@ -155,6 +155,9 @@ function temp()
 						this = true
 					}
 				}
+			},
+			爾 = {
+				this = true
 			}
 		},
 		律 = {
@@ -349,6 +352,17 @@ function temp()
 							排 = {
 								） = {
 									this = true
+								}
+							}
+						}
+					},
+					· = {
+						M = {
+							E = {
+								T = {
+									A = {
+										this = true
+									}
 								}
 							}
 						}

@@ -1339,6 +1339,24 @@ pg.activity_template.all = {
 	51412,
 	51413,
 	51689,
+	51211,
+	51212,
+	51213,
+	51214,
+	51215,
+	51216,
+	51217,
+	51218,
+	51219,
+	51220,
+	51221,
+	51222,
+	51223,
+	51224,
+	51225,
+	51226,
+	51227,
+	51228,
 	51690,
 	51692,
 	51693,
@@ -1348,6 +1366,9 @@ pg.activity_template.all = {
 	51697,
 	51698,
 	51699,
+	51701,
+	51703,
+	51704,
 	7000,
 	7104,
 	7305,
@@ -2751,6 +2772,7 @@ pg.activity_template.get_id_list_by_type = {
 		51147,
 		51612,
 		51401,
+		51214,
 		40189,
 		40214,
 		40230,
@@ -2904,6 +2926,7 @@ pg.activity_template.get_id_list_by_type = {
 		50436,
 		50615,
 		51148,
+		51223,
 		41336,
 		41370,
 		41371,
@@ -3010,6 +3033,8 @@ pg.activity_template.get_id_list_by_type = {
 		51141,
 		51142,
 		51601,
+		51211,
+		51212,
 		40162,
 		40173,
 		40180,
@@ -3375,8 +3400,12 @@ pg.activity_template.get_id_list_by_type = {
 		51406,
 		51409,
 		51689,
+		51215,
+		51221,
+		51227,
 		51690,
 		51696,
+		51701,
 		1103,
 		1104,
 		1105,
@@ -3691,6 +3720,7 @@ pg.activity_template.get_id_list_by_type = {
 		51132,
 		51136,
 		51608,
+		51216,
 		40160,
 		40186,
 		40213,
@@ -3751,6 +3781,7 @@ pg.activity_template.get_id_list_by_type = {
 		50832,
 		51022,
 		51012,
+		51228,
 		45094
 	},
 	[16] = {
@@ -3821,6 +3852,7 @@ pg.activity_template.get_id_list_by_type = {
 		51157,
 		51603,
 		51407,
+		51218,
 		40175,
 		40184,
 		40207,
@@ -4279,6 +4311,7 @@ pg.activity_template.get_id_list_by_type = {
 		51610,
 		51614,
 		51408,
+		51222,
 		40190,
 		40215,
 		40221,
@@ -4420,6 +4453,7 @@ pg.activity_template.get_id_list_by_type = {
 		51107,
 		51139,
 		51604,
+		51219,
 		40183,
 		40206,
 		40226,
@@ -4663,6 +4697,7 @@ pg.activity_template.get_id_list_by_type = {
 		50617,
 		51090,
 		51115,
+		51213,
 		40211,
 		40229,
 		40232,
@@ -5266,6 +5301,8 @@ pg.activity_template.get_id_list_by_type = {
 		50412,
 		50662,
 		51412,
+		51703,
+		51704,
 		41180,
 		41308
 	},
@@ -5410,6 +5447,7 @@ pg.activity_template.get_id_list_by_type = {
 		51615,
 		51302,
 		51410,
+		51225,
 		41271
 	},
 	[104] = {
@@ -5444,6 +5482,7 @@ pg.activity_template.get_id_list_by_type = {
 		50291,
 		50623,
 		51155,
+		51220,
 		1000053,
 		1000093,
 		1000133
@@ -5474,6 +5513,7 @@ pg.activity_template.get_id_list_by_type = {
 		50284,
 		50608,
 		51134,
+		51226,
 		1000056,
 		1000096,
 		1000136
@@ -5548,6 +5588,8 @@ pg.activity_template.get_id_list_by_type = {
 	[174] = {
 		51607,
 		51404,
+		51217,
+		51224,
 		1000001,
 		1000021,
 		1000041,
@@ -65604,15 +65646,14 @@ end)()
 	}
 	pg.base.activity_template[51413] = {
 		mark = 20261203,
-		page_info = "",
 		type = 21,
 		login_pop = 0,
 		config_id = 3,
-		is_show = 0,
+		is_show = 8,
 		config_client = "",
-		title_res_tag = "",
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_10",
 		id = 51413,
-		page_core = "",
+		page_core = "BlackSunCoreActivityUI",
 		config_data = {
 			68771,
 			68772,
@@ -65645,6 +65686,10 @@ end)()
 					59
 				}
 			}
+		},
+		page_info = {
+			class_name = "EasterEggActivityPage",
+			ui_name = "EasterEggActivityPage"
 		}
 	}
 	pg.base.activity_template[51689] = {
@@ -65680,6 +65725,1019 @@ end)()
 					2026,
 					12,
 					16
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51211] = {
+		mark = 20261224,
+		type = 12,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 1,
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_7",
+		id = 51211,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {
+			2080001,
+			2080002,
+			2080003,
+			2080021,
+			2080022,
+			2080023
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackSunMainPage",
+			ui_name = "BlackSunMainPage"
+		},
+		config_client = {
+			shopItemID = 71431,
+			PT_ACT = 51217,
+			task_id = 27873,
+			entrance_bg = "activitybanner/temp10",
+			medalGroupId = 51227
+		}
+	}
+	pg.base.activity_template[51212] = {
+		mark = 20261224,
+		page_info = "",
+		type = 12,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		title_res_tag = "",
+		id = 51212,
+		page_core = "",
+		config_data = {
+			2080004,
+			2080005,
+			2080006,
+			2080024,
+			2080025,
+			2080026,
+			2080041,
+			2080051,
+			2080052
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		config_client = {
+			entrance_bg = "activitybanner/temp10",
+			task_id = 27542
+		}
+	}
+	pg.base.activity_template[51213] = {
+		mark = 20261224,
+		type = 57,
+		login_pop = 0,
+		config_id = 80,
+		is_show = 5,
+		config_client = "",
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_6",
+		id = 51213,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "CarRacingGamePage",
+			ui_name = "CarRacingGamePage"
+		}
+	}
+	pg.base.activity_template[51214] = {
+		mark = 20261224,
+		page_info = "",
+		type = 1,
+		login_pop = 0,
+		config_id = 10,
+		is_show = 0,
+		title_res_tag = "",
+		id = 51214,
+		page_core = "",
+		config_data = {
+			{
+				805041,
+				10000
+			},
+			{
+				802051,
+				200
+			},
+			{
+				9705111,
+				50
+			},
+			{
+				901151,
+				250
+			}
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		config_client = {
+			id = 10,
+			bg = "loadingbg/bg_build_4_act",
+			buildship_tip = "每累計建造200次可獲得海上傳奇艦船 諾曼第(最多4次)",
+			rate_tip = {
+				"<color=#ff5e39>海上傳奇艦船</color>：1.2%",
+				"<color=#ffde38>超稀有艦船</color>：7%",
+				"<color=#d797ff>精銳艦船</color>：12%",
+				"<color=#3dc6ff>稀有艦船</color>：51%",
+				"普通艦船：28.8%",
+				" ",
+				"<color=#ff5e39>諾曼第</color>：1.2%(<color=#92fc63>up!</color>)",
+				" ",
+				"<color=#ffde38>喬治·萊格</color>：2.0%(<color=#92fc63>up!</color>)",
+				" ",
+				"<color=#ffde38>克里蒙梭·META</color>：0.5%",
+				" ",
+				"<color=#d797ff>卡薩爾</color>：2.5%(<color=#92fc63>up!</color>)"
+			}
+		}
+	}
+	pg.base.activity_template[51215] = {
+		mark = 20261224,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51215,
+		page_core = "",
+		config_data = {
+			27831,
+			27832,
+			27833,
+			27834,
+			27835,
+			27836,
+			27837,
+			27838,
+			27839,
+			27840,
+			27841,
+			27842,
+			27843,
+			27844,
+			27845,
+			27846,
+			27847,
+			27849,
+			27850,
+			27851,
+			27852,
+			27873
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51216] = {
+		mark = 20261224,
+		page_info = "",
+		type = 14,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		title_res_tag = "",
+		id = 51216,
+		page_core = "",
+		config_data = {
+			4501,
+			4502,
+			4503,
+			4504,
+			4505,
+			4506,
+			4507,
+			4508,
+			4509,
+			4510,
+			4511,
+			4512,
+			4513,
+			4514,
+			4515,
+			4516,
+			4517,
+			4518,
+			4519,
+			4520,
+			4521,
+			4522,
+			4523,
+			4524,
+			4525,
+			4526,
+			4527,
+			4528,
+			4529,
+			4530,
+			4531,
+			4532,
+			4533,
+			4534,
+			4535
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		config_client = {
+			"commonbg/bg_pt_lumei",
+			{
+				1,
+				1,
+				1,
+				1
+			},
+			PT_ACT = 51217,
+			use_secretary = false,
+			painting = "kongxiang_pt",
+			bgm = "theme-clemenceau"
+		}
+	}
+	pg.base.activity_template[51217] = {
+		mark = 20261224,
+		type = 174,
+		login_pop = 0,
+		config_id = 51217,
+		is_show = 2,
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_5",
+		id = 51217,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackSunPtPage",
+			ui_name = "BlackSunPtPage"
+		},
+		config_client = {
+			shopLinkActID = 51216,
+			highValueItemSort = {
+				25,
+				33,
+				41,
+				45
+			}
+		}
+	}
+	pg.base.activity_template[51218] = {
+		mark = 20261224,
+		page_info = "",
+		type = 16,
+		login_pop = 0,
+		config_id = 66141,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51218,
+		page_core = "",
+		config_data = {
+			8,
+			100
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					27
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51219] = {
+		mark = 20261224,
+		page_info = "",
+		type = 36,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51219,
+		page_core = "",
+		config_data = {
+			2085002,
+			5000,
+			50,
+			0.36,
+			0.6,
+			10
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					27
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51220] = {
+		mark = 20261224,
+		page_info = "",
+		type = 110,
+		login_pop = 0,
+		config_id = 17,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51220,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51221] = {
+		mark = 20261224,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51221,
+		page_core = "",
+		config_data = {
+			27868,
+			27869,
+			27870,
+			27871,
+			27872
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51222] = {
+		mark = 20261224,
+		page_info = "",
+		type = 27,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51222,
+		page_core = "",
+		config_data = {
+			{
+				31915,
+				100
+			}
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51223] = {
+		mark = 20261224,
+		page_info = "",
+		type = 10,
+		login_pop = 0,
+		config_id = 51214,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51223,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51224] = {
+		mark = 20261224,
+		page_info = "",
+		type = 174,
+		login_pop = 0,
+		config_id = 51224,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51224,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51225] = {
+		mark = 20261224,
+		type = 103,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 6,
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_8",
+		id = 51225,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackSunCollectPage",
+			ui_name = "BlackSunCollectPage",
+			sub_ui = {
+				"BlackSunCollectMsgBox"
+			}
+		},
+		config_client = {
+			furniture_theme_link = {
+				2,
+				{
+					"scene court yard",
+					{}
+				}
+			},
+			medal_link = {
+				2,
+				{
+					"scene task"
+				}
+			},
+			equipskin_box_link = {
+				drop_type = 2,
+				drop_id = 30391,
+				list = {
+					{
+						2,
+						{
+							"scene shop",
+							{
+								warp = "shopstreet"
+							}
+						},
+						"軍需商店兌換"
+					}
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51226] = {
+		mark = 20261224,
+		type = 115,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 3,
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_9",
+		id = 51226,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackSunURExchangePage",
+			ui_name = "BlackSunURExchangePage"
+		},
+		config_client = {
+			expedition = 9810,
+			activitytime = 51215,
+			PT_ACT_UR = 51224,
+			PT_ACT = 51217,
+			shopId = 51216,
+			taskConfig = {
+				{
+					1,
+					"SP首次通關",
+					{
+						27840
+					}
+				},
+				{
+					2,
+					"每日SP通關",
+					{
+						2080041
+					}
+				},
+				{
+					3,
+					"每日隨機進階任務",
+					{
+						27853,
+						27854,
+						27855,
+						27856,
+						27857,
+						27858,
+						27859,
+						27860,
+						27861,
+						27862,
+						27863,
+						27864,
+						27865,
+						27866,
+						27867
+					}
+				},
+				{
+					4,
+					"挑戰型任務",
+					{
+						27868,
+						27869,
+						27870,
+						27871,
+						27872
+					}
+				},
+				{
+					5,
+					"參與小遊戲",
+					{
+						91
+					}
+				},
+				{
+					6,
+					"Pt商店購買",
+					{
+						4504
+					}
+				}
+			},
+			goodsId = {
+				4501,
+				4502
+			}
+		}
+	}
+	pg.base.activity_template[51227] = {
+		mark = 20261224,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51227,
+		page_core = "",
+		config_data = {
+			25757,
+			25758,
+			25759,
+			25760,
+			25761,
+			25762,
+			25763,
+			25764,
+			25765,
+			25766
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51228] = {
+		mark = 20261224,
+		page_info = "",
+		type = 15,
+		login_pop = 0,
+		config_id = 801101,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51228,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
 				},
 				{
 					23,
@@ -66309,7 +67367,7 @@ end)()
 		type = 18,
 		login_pop = 0,
 		config_id = 3,
-		is_show = 3,
+		is_show = 7,
 		title_res_tag = "BlackSunCoreActivityUI_subtitle_3",
 		id = 51695,
 		page_core = "BlackSunCoreActivityUI",
@@ -66498,7 +67556,7 @@ end)()
 		type = 87,
 		login_pop = 0,
 		config_id = 42,
-		is_show = 4,
+		is_show = 8,
 		config_client = "",
 		title_res_tag = "BlackSunCoreActivityUI_subtitle_4",
 		id = 51698,
@@ -66574,6 +67632,167 @@ end)()
 					59
 				}
 			}
+		}
+	}
+	pg.base.activity_template[51701] = {
+		mark = 20261224,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51701,
+		page_core = "",
+		config_data = {
+			29215
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51703] = {
+		mark = 20261224,
+		type = 86,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 4,
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_11",
+		id = 51703,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {
+			28881,
+			28882,
+			28883,
+			28884,
+			28885
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackSunSkinMagazinePage",
+			ui_name = "BlackSunSkinMagazinePage"
+		},
+		config_client = {
+			end_story = "JINTIANQINGZHUIRUZHECHANGLANGMAN2",
+			first_story = "JINTIANQINGZHUIRUZHECHANGLANGMAN1",
+			sub_act_id = 51704,
+			story = {
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN7"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN6"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN8"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN5"
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51704] = {
+		mark = 20261224,
+		page_info = "",
+		time = "stop",
+		type = 86,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 4,
+		title_res_tag = "",
+		id = 51704,
+		page_core = "",
+		config_data = {
+			25084,
+			25085,
+			25086,
+			25087,
+			25087
+		},
+		config_client = {
+			story = {
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN5"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN6"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN7"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN8"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+				},
+				{
+					"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+				}
+			},
+			first_story = ”JINTIANQINGZHUIRUZHECHANGLANGMAN1”,
+			end_story = ”JINTIANQINGZHUIRUZHECHANGLANGMAN2”
 		}
 	}
 	pg.base.activity_template[7000] = {
@@ -68545,6 +69764,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[1106] = {
 		mark = 20251211,
 		page_info = "",
@@ -69454,8 +70675,6 @@ end)()
 			{}
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[2013] = {
 		mark = 20180726,
 		page_info = "",
@@ -71966,6 +73185,8 @@ end)()
 		id = 40175,
 		page_core = ""
 	}
+end)()
+;(function()
 	pg.base.activity_template[40176] = {
 		mark = 20201105,
 		page_info = "",
@@ -72439,8 +73660,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[40197] = {
 		mark = 20201210,
 		page_info = "",
@@ -74646,6 +75865,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[40276] = {
 		mark = 20210325,
 		page_info = "",
@@ -75253,8 +76474,6 @@ end)()
 		id = 40296,
 		page_core = ""
 	}
-end)()
-;(function()
 	pg.base.activity_template[40297] = {
 		mark = 20210429,
 		page_info = "",
@@ -77944,6 +79163,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+;(function()
 	pg.base.activity_template[40377] = {
 		mark = 20210729,
 		page_info = "",
@@ -78651,8 +79872,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-;(function()
 	pg.base.activity_template[40398] = {
 		mark = 20210909,
 		time = "stop",
@@ -82017,6 +83236,8 @@ end)()
 			linkActID = 40482
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[40483] = {
 		mark = 20211214,
 		page_info = "",
@@ -82840,8 +84061,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[40505] = {
 		mark = 20211230,
 		page_info = "",
@@ -85587,6 +86806,8 @@ end)()
 			linkActID = 40583
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[40586] = {
 		mark = 20220324,
 		page_info = "",
@@ -86251,8 +87472,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[40613] = {
 		mark = 20220505,
 		page_info = "",
@@ -88602,6 +89821,8 @@ end)()
 			ui_name = "HMSHunterPTPage"
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[40776] = {
 		mark = 20201112,
 		page_info = "",
@@ -89169,8 +90390,6 @@ end)()
 		id = 40758,
 		page_core = ""
 	}
-end)()
-;(function()
 	pg.base.activity_template[40759] = {
 		mark = 20210121,
 		page_info = "",
@@ -91014,6 +92233,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[40938] = {
 		mark = 20221117,
 		page_info = "",
@@ -91762,8 +92983,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[40959] = {
 		mark = 20221201,
 		page_info = "",
@@ -94064,6 +95283,8 @@ end)()
 			10
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[41077] = {
 		mark = 20230216,
 		page_info = "",
@@ -94784,8 +96005,6 @@ end)()
 			ui_name = "JapanesePTPage"
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[41100] = {
 		mark = 20230309,
 		page_info = "",
@@ -97493,6 +98712,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[41218] = {
 		mark = 20220428,
 		page_info = "",
@@ -98202,8 +99423,6 @@ end)()
 			entrance_bg = "activitybanner/temp10"
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[41247] = {
 		mark = 20230727,
 		type = 74,
@@ -101866,6 +103085,8 @@ end)()
 			ui_name = "NeihuadaSkinPage"
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[41340] = {
 		mark = 20230928,
 		time = "stop",
@@ -102591,8 +103812,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[41361] = {
 		mark = 20231019,
 		page_info = "",
@@ -105407,6 +106626,8 @@ end)()
 			trimRed = true
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[45063] = {
 		mark = 20250430,
 		type = 13,
@@ -106461,8 +107682,6 @@ end)()
 			ui_name = "ShipTaskLotteryPage"
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[45084] = {
 		mark = 20250919,
 		page_info = "",
@@ -111023,6 +112242,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.activity_template[999901] = {
 		mark = 20250929,
 		page_info = "",
@@ -111706,8 +112927,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.activity_template[1000028] = {
 		mark = 20261022,
 		time = "stop",

@@ -7,6 +7,46 @@ var_0_0.word_legal_template_14 = {}
 local var_0_1 = var_0_0.word_legal_template_14
 
 function temp()
+	var_0_1.瓦 = {
+		爾 = {
+			帕 = {
+				萊 = {
+					索 = {
+						this = true
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.暴 = {
+		風 = {
+			雨 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
+	var_0_1.幻 = {
+		想 = {
+			號 = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
 	var_0_1.珍 = {
 		珠 = {
 			號 = {
@@ -452,18 +492,6 @@ function temp()
 	var_0_1.出 = {
 		雲 = {
 			this = true
-		}
-	}
-end
-
-temp()
-
-function temp()
-	var_0_1.喬 = {
-		治 = {
-			亞 = {
-				this = true
-			}
 		}
 	}
 end
