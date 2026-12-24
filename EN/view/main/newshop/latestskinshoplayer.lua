@@ -1017,6 +1017,12 @@ function var_0_0.UpdateMainView(arg_54_0, arg_54_1)
 end
 
 function var_0_0.FlushBuySkinGiveGiftTag(arg_55_0)
+	if arg_55_0.mode ~= var_0_0.MODE_OVERVIEW then
+		setActive(arg_55_0.buySkinGiveGiftTag, false)
+
+		return
+	end
+
 	local var_55_0 = false
 
 	for iter_55_0, iter_55_1 in ipairs(getProxy(ActivityProxy):getActivitiesByType(ActivityConst.ACTIVITY_TYPE_BUY_SKIN_GIVE_GIFT)) do

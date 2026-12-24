@@ -602,163 +602,157 @@ function var_0_0.GenBattleData(arg_36_0)
 
 	if pg.battle_cost_template[var_36_1].global_buff_effected > 0 then
 		local var_36_2 = BuffHelper.GetBattleBuffs(var_36_1)
+		local var_36_3 = {}
 
-		var_36_0.GlobalBuffIDs = underscore.filter(var_36_2, function(arg_37_0)
-			local var_37_0
-			local var_37_1 = {
-				"dungeon"
-			}
+		for iter_36_0, iter_36_1 in ipairs(var_36_2) do
+			local var_36_4 = ActivityBuff.GetBenefitCondition(iter_36_1:getConfig("benefit_condition"))
+			local var_36_5 = true
 
-			if var_36_1 == SYSTEM_SCENARIO then
-				table.insert(var_37_1, "chapter")
+			if var_36_4 and var_36_4[1] == "dungeon" then
+				var_36_5 = table.contains(var_36_4[2], arg_36_0.contextData.stageId)
+			elseif var_36_4 and var_36_4[1] == "chapter" and var_36_1 == SYSTEM_SCENARIO then
+				local var_36_6 = getProxy(ChapterProxy):getActiveChapter().id
 
-				var_37_0 = getProxy(ChapterProxy):getActiveChapter().id
+				var_36_5 = table.contains(var_36_4[2], var_36_6)
 			end
 
-			return underscore.all(var_37_1, function(arg_38_0)
-				return switch(arg_38_0, {
-					chapter = function()
-						return arg_37_0:checkChaper(var_37_0)
-					end,
-					dungeon = function()
-						return arg_37_0:checkDungeon(arg_36_0.contextData.stageId)
-					end
-				}, function()
-					return false
-				end)
-			end)
-		end)
-	end
-
-	local var_36_3 = pg.battle_cost_template[var_36_1]
-	local var_36_4 = getProxy(BayProxy)
-	local var_36_5 = {}
-
-	if var_36_1 == SYSTEM_SCENARIO then
-		local var_36_6 = getProxy(ChapterProxy)
-		local var_36_7 = var_36_6:getActiveChapter()
-
-		var_36_0.RepressInfo = var_36_7:getRepressInfo()
-
-		arg_36_0.viewComponent:setChapter(var_36_7)
-
-		local var_36_8 = var_36_7.fleet
-
-		var_36_0.KizunaJamming = var_36_7:getExtraFlags()
-		var_36_0.DefeatCount = var_36_8:getDefeatCount()
-		var_36_0.ChapterBuffIDs, var_36_0.CommanderList = var_36_7:getFleetBattleBuffs(var_36_8)
-		var_36_0.StageWaveFlags = var_36_7:GetStageFlags()
-		var_36_0.ChapterWeatherIDS = var_36_7:GetWeather(var_36_8.line.row, var_36_8.line.column)
-		var_36_0.MapAuraSkills = var_36_6.GetChapterAuraBuffs(var_36_7)
-		var_36_0.MapAidSkills = {}
-		var_36_0.ChapterType = var_36_7:getPlayType()
-
-		local var_36_9 = var_36_6.GetChapterAidBuffs(var_36_7)
-
-		for iter_36_0, iter_36_1 in pairs(var_36_9) do
-			local var_36_10 = var_36_7:getFleetByShipVO(iter_36_0)
-			local var_36_11 = _.values(var_36_10:getCommanders())
-			local var_36_12 = var_0_1(var_36_1, iter_36_0, var_36_11)
-
-			table.insert(var_36_0.AidUnitList, var_36_12)
-
-			for iter_36_2, iter_36_3 in ipairs(iter_36_1) do
-				table.insert(var_36_0.MapAidSkills, iter_36_3)
+			if var_36_5 then
+				table.insert(var_36_3, iter_36_1:getConfig("benefit_effect"))
 			end
 		end
 
-		local var_36_13 = var_36_8:getShipsByTeam(TeamType.Main, false)
-		local var_36_14 = var_36_8:getShipsByTeam(TeamType.Vanguard, false)
-		local var_36_15 = {}
-		local var_36_16 = _.values(var_36_8:getCommanders())
-		local var_36_17 = {}
-		local var_36_18, var_36_19 = var_36_6.getSubAidFlag(var_36_7, arg_36_0.contextData.stageId)
+		var_36_0.GlobalBuffIDs = var_36_3
+	end
 
-		if var_36_18 == true or var_36_18 > 0 then
+	local var_36_7 = pg.battle_cost_template[var_36_1]
+	local var_36_8 = getProxy(BayProxy)
+	local var_36_9 = {}
+
+	if var_36_1 == SYSTEM_SCENARIO then
+		local var_36_10 = getProxy(ChapterProxy)
+		local var_36_11 = var_36_10:getActiveChapter()
+
+		var_36_0.RepressInfo = var_36_11:getRepressInfo()
+
+		arg_36_0.viewComponent:setChapter(var_36_11)
+
+		local var_36_12 = var_36_11.fleet
+
+		var_36_0.KizunaJamming = var_36_11:getExtraFlags()
+		var_36_0.DefeatCount = var_36_12:getDefeatCount()
+		var_36_0.ChapterBuffIDs, var_36_0.CommanderList = var_36_11:getFleetBattleBuffs(var_36_12)
+		var_36_0.StageWaveFlags = var_36_11:GetStageFlags()
+		var_36_0.ChapterWeatherIDS = var_36_11:GetWeather(var_36_12.line.row, var_36_12.line.column)
+		var_36_0.MapAuraSkills = var_36_10.GetChapterAuraBuffs(var_36_11)
+		var_36_0.MapAidSkills = {}
+		var_36_0.ChapterType = var_36_11:getPlayType()
+
+		local var_36_13 = var_36_10.GetChapterAidBuffs(var_36_11)
+
+		for iter_36_2, iter_36_3 in pairs(var_36_13) do
+			local var_36_14 = var_36_11:getFleetByShipVO(iter_36_2)
+			local var_36_15 = _.values(var_36_14:getCommanders())
+			local var_36_16 = var_0_1(var_36_1, iter_36_2, var_36_15)
+
+			table.insert(var_36_0.AidUnitList, var_36_16)
+
+			for iter_36_4, iter_36_5 in ipairs(iter_36_3) do
+				table.insert(var_36_0.MapAidSkills, iter_36_5)
+			end
+		end
+
+		local var_36_17 = var_36_12:getShipsByTeam(TeamType.Main, false)
+		local var_36_18 = var_36_12:getShipsByTeam(TeamType.Vanguard, false)
+		local var_36_19 = {}
+		local var_36_20 = _.values(var_36_12:getCommanders())
+		local var_36_21 = {}
+		local var_36_22, var_36_23 = var_36_10.getSubAidFlag(var_36_11, arg_36_0.contextData.stageId)
+
+		if var_36_22 == true or var_36_22 > 0 then
 			var_36_0.SubFlag = 1
 			var_36_0.TotalSubAmmo = 1
-			var_36_15 = var_36_19:getShipsByTeam(TeamType.Submarine, false)
-			var_36_17 = _.values(var_36_19:getCommanders())
+			var_36_19 = var_36_23:getShipsByTeam(TeamType.Submarine, false)
+			var_36_21 = _.values(var_36_23:getCommanders())
 
-			local var_36_20, var_36_21 = var_36_7:getFleetBattleBuffs(var_36_19)
+			local var_36_24, var_36_25 = var_36_11:getFleetBattleBuffs(var_36_23)
 
-			var_36_0.SubCommanderList = var_36_21
+			var_36_0.SubCommanderList = var_36_25
 		else
-			var_36_0.SubFlag = var_36_18
+			var_36_0.SubFlag = var_36_22
 
-			if var_36_18 ~= ys.Battle.BattleConst.SubAidFlag.AID_EMPTY then
+			if var_36_22 ~= ys.Battle.BattleConst.SubAidFlag.AID_EMPTY then
 				var_36_0.TotalSubAmmo = 0
 			end
 		end
 
 		arg_36_0.mainShips = {}
 
-		local function var_36_22(arg_42_0, arg_42_1, arg_42_2)
-			local var_42_0 = arg_42_0.id
-			local var_42_1 = arg_42_0.hpRant * 0.0001
+		local function var_36_26(arg_37_0, arg_37_1, arg_37_2)
+			local var_37_0 = arg_37_0.id
+			local var_37_1 = arg_37_0.hpRant * 0.0001
 
-			if table.contains(var_36_5, var_42_0) then
+			if table.contains(var_36_9, var_37_0) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = var_42_0
+			var_36_9[#var_36_9 + 1] = var_37_0
 
-			local var_42_2 = var_0_1(var_36_1, arg_42_0, arg_42_1)
+			local var_37_2 = var_0_1(var_36_1, arg_37_0, arg_37_1)
 
-			var_42_2.initHPRate = var_42_1
+			var_37_2.initHPRate = var_37_1
 
-			table.insert(arg_36_0.mainShips, arg_42_0)
-			table.insert(arg_42_2, var_42_2)
+			table.insert(arg_36_0.mainShips, arg_37_0)
+			table.insert(arg_37_2, var_37_2)
 		end
 
-		for iter_36_4, iter_36_5 in ipairs(var_36_13) do
-			var_36_22(iter_36_5, var_36_16, var_36_0.MainUnitList)
+		for iter_36_6, iter_36_7 in ipairs(var_36_17) do
+			var_36_26(iter_36_7, var_36_20, var_36_0.MainUnitList)
 		end
 
-		for iter_36_6, iter_36_7 in ipairs(var_36_14) do
-			var_36_22(iter_36_7, var_36_16, var_36_0.VanguardUnitList)
+		for iter_36_8, iter_36_9 in ipairs(var_36_18) do
+			var_36_26(iter_36_9, var_36_20, var_36_0.VanguardUnitList)
 		end
 
-		for iter_36_8, iter_36_9 in ipairs(var_36_15) do
-			var_36_22(iter_36_9, var_36_17, var_36_0.SubUnitList)
+		for iter_36_10, iter_36_11 in ipairs(var_36_19) do
+			var_36_26(iter_36_11, var_36_21, var_36_0.SubUnitList)
 		end
 
-		local var_36_23 = var_36_7:getChapterSupportFleet()
+		local var_36_27 = var_36_11:getChapterSupportFleet()
 
-		if var_36_23 then
-			local var_36_24 = var_36_23:getShips()
+		if var_36_27 then
+			local var_36_28 = var_36_27:getShips()
 
-			for iter_36_10, iter_36_11 in pairs(var_36_24) do
-				var_36_22(iter_36_11, {}, var_36_0.SupportUnitList)
+			for iter_36_12, iter_36_13 in pairs(var_36_28) do
+				var_36_26(iter_36_13, {}, var_36_0.SupportUnitList)
 			end
 		end
 
-		arg_36_0.viewComponent:setFleet(var_36_13, var_36_14, var_36_15)
+		arg_36_0.viewComponent:setFleet(var_36_17, var_36_18, var_36_19)
 	elseif var_36_1 == SYSTEM_CHALLENGE then
-		local var_36_25 = arg_36_0.contextData.mode
-		local var_36_26 = getProxy(ChallengeProxy):getUserChallengeInfo(var_36_25)
+		local var_36_29 = arg_36_0.contextData.mode
+		local var_36_30 = getProxy(ChallengeProxy):getUserChallengeInfo(var_36_29)
 
-		var_36_0.ChallengeInfo = var_36_26
+		var_36_0.ChallengeInfo = var_36_30
 
-		arg_36_0.viewComponent:setChapter(var_36_26)
+		arg_36_0.viewComponent:setChapter(var_36_30)
 
-		local var_36_27 = var_36_26:getRegularFleet()
+		local var_36_31 = var_36_30:getRegularFleet()
 
-		var_36_0.CommanderList = var_36_27:buildBattleBuffList()
+		var_36_0.CommanderList = var_36_31:buildBattleBuffList()
 
-		local var_36_28 = _.values(var_36_27:getCommanders())
-		local var_36_29 = {}
-		local var_36_30 = var_36_27:getShipsByTeam(TeamType.Main, false)
-		local var_36_31 = var_36_27:getShipsByTeam(TeamType.Vanguard, false)
-		local var_36_32 = {}
-		local var_36_33 = var_36_26:getSubmarineFleet()
-		local var_36_34 = var_36_33:getShipsByTeam(TeamType.Submarine, false)
+		local var_36_32 = _.values(var_36_31:getCommanders())
+		local var_36_33 = {}
+		local var_36_34 = var_36_31:getShipsByTeam(TeamType.Main, false)
+		local var_36_35 = var_36_31:getShipsByTeam(TeamType.Vanguard, false)
+		local var_36_36 = {}
+		local var_36_37 = var_36_30:getSubmarineFleet()
+		local var_36_38 = var_36_37:getShipsByTeam(TeamType.Submarine, false)
 
-		if #var_36_34 > 0 then
+		if #var_36_38 > 0 then
 			var_36_0.SubFlag = 1
 			var_36_0.TotalSubAmmo = 1
-			var_36_29 = _.values(var_36_33:getCommanders())
-			var_36_0.SubCommanderList = var_36_33:buildBattleBuffList()
+			var_36_33 = _.values(var_36_37:getCommanders())
+			var_36_0.SubCommanderList = var_36_37:buildBattleBuffList()
 		else
 			var_36_0.SubFlag = 0
 			var_36_0.TotalSubAmmo = 0
@@ -766,42 +760,42 @@ function var_0_0.GenBattleData(arg_36_0)
 
 		arg_36_0.mainShips = {}
 
-		local function var_36_35(arg_43_0, arg_43_1, arg_43_2)
-			local var_43_0 = arg_43_0.id
-			local var_43_1 = arg_43_0.hpRant * 0.0001
+		local function var_36_39(arg_38_0, arg_38_1, arg_38_2)
+			local var_38_0 = arg_38_0.id
+			local var_38_1 = arg_38_0.hpRant * 0.0001
 
-			if table.contains(var_36_5, var_43_0) then
+			if table.contains(var_36_9, var_38_0) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = var_43_0
+			var_36_9[#var_36_9 + 1] = var_38_0
 
-			local var_43_2 = var_0_1(var_36_1, arg_43_0, arg_43_1)
+			local var_38_2 = var_0_1(var_36_1, arg_38_0, arg_38_1)
 
-			var_43_2.initHPRate = var_43_1
+			var_38_2.initHPRate = var_38_1
 
-			table.insert(arg_36_0.mainShips, arg_43_0)
-			table.insert(arg_43_2, var_43_2)
+			table.insert(arg_36_0.mainShips, arg_38_0)
+			table.insert(arg_38_2, var_38_2)
 		end
 
-		for iter_36_12, iter_36_13 in ipairs(var_36_30) do
-			var_36_35(iter_36_13, var_36_28, var_36_0.MainUnitList)
+		for iter_36_14, iter_36_15 in ipairs(var_36_34) do
+			var_36_39(iter_36_15, var_36_32, var_36_0.MainUnitList)
 		end
 
-		for iter_36_14, iter_36_15 in ipairs(var_36_31) do
-			var_36_35(iter_36_15, var_36_28, var_36_0.VanguardUnitList)
+		for iter_36_16, iter_36_17 in ipairs(var_36_35) do
+			var_36_39(iter_36_17, var_36_32, var_36_0.VanguardUnitList)
 		end
 
-		for iter_36_16, iter_36_17 in ipairs(var_36_34) do
-			var_36_35(iter_36_17, var_36_29, var_36_0.SubUnitList)
+		for iter_36_18, iter_36_19 in ipairs(var_36_38) do
+			var_36_39(iter_36_19, var_36_33, var_36_0.SubUnitList)
 		end
 
-		arg_36_0.viewComponent:setFleet(var_36_30, var_36_31, var_36_34)
+		arg_36_0.viewComponent:setFleet(var_36_34, var_36_35, var_36_38)
 	elseif var_36_1 == SYSTEM_WORLD then
-		local var_36_36 = nowWorld()
-		local var_36_37 = var_36_36:GetActiveMap()
-		local var_36_38 = var_36_37:GetFleet()
-		local var_36_39 = var_36_37:GetCell(var_36_38.row, var_36_38.column):GetStageEnemy()
+		local var_36_40 = nowWorld()
+		local var_36_41 = var_36_40:GetActiveMap()
+		local var_36_42 = var_36_41:GetFleet()
+		local var_36_43 = var_36_41:GetCell(var_36_42.row, var_36_42.column):GetStageEnemy()
 
 		if arg_36_0.contextData.hpRate then
 			var_36_0.RepressInfo = {
@@ -809,136 +803,136 @@ function var_0_0.GenBattleData(arg_36_0)
 			}
 		end
 
-		var_36_0.AffixBuffList = table.mergeArray(var_36_39:GetBattleLuaBuffs(), var_36_37:GetBattleLuaBuffs(WorldMap.FactionEnemy, var_36_39))
+		var_36_0.AffixBuffList = table.mergeArray(var_36_43:GetBattleLuaBuffs(), var_36_41:GetBattleLuaBuffs(WorldMap.FactionEnemy, var_36_43))
 
-		local function var_36_40(arg_44_0)
-			local var_44_0 = {}
+		local function var_36_44(arg_39_0)
+			local var_39_0 = {}
 
-			for iter_44_0, iter_44_1 in ipairs(arg_44_0) do
-				local var_44_1 = {
-					id = ys.Battle.BattleDataFunction.SkillTranform(var_36_1, iter_44_1.id),
-					level = iter_44_1.level
+			for iter_39_0, iter_39_1 in ipairs(arg_39_0) do
+				local var_39_1 = {
+					id = ys.Battle.BattleDataFunction.SkillTranform(var_36_1, iter_39_1.id),
+					level = iter_39_1.level
 				}
 
-				table.insert(var_44_0, var_44_1)
+				table.insert(var_39_0, var_39_1)
 			end
 
-			return var_44_0
+			return var_39_0
 		end
 
-		var_36_0.DefeatCount = var_36_38:getDefeatCount()
-		var_36_0.ChapterBuffIDs, var_36_0.CommanderList = var_36_37:getFleetBattleBuffs(var_36_38, true)
-		var_36_0.MapAuraSkills = var_36_37:GetChapterAuraBuffs()
-		var_36_0.MapAuraSkills = var_36_40(var_36_0.MapAuraSkills)
+		var_36_0.DefeatCount = var_36_42:getDefeatCount()
+		var_36_0.ChapterBuffIDs, var_36_0.CommanderList = var_36_41:getFleetBattleBuffs(var_36_42, true)
+		var_36_0.MapAuraSkills = var_36_41:GetChapterAuraBuffs()
+		var_36_0.MapAuraSkills = var_36_44(var_36_0.MapAuraSkills)
 		var_36_0.MapAidSkills = {}
 
-		local var_36_41 = var_36_37:GetChapterAidBuffs()
+		local var_36_45 = var_36_41:GetChapterAidBuffs()
 
-		for iter_36_18, iter_36_19 in pairs(var_36_41) do
-			local var_36_42 = var_36_37:GetFleet(iter_36_18.fleetId)
-			local var_36_43 = _.values(var_36_42:getCommanders(true))
-			local var_36_44 = var_0_1(var_36_1, WorldConst.FetchShipVO(iter_36_18.id), var_36_43)
+		for iter_36_20, iter_36_21 in pairs(var_36_45) do
+			local var_36_46 = var_36_41:GetFleet(iter_36_20.fleetId)
+			local var_36_47 = _.values(var_36_46:getCommanders(true))
+			local var_36_48 = var_0_1(var_36_1, WorldConst.FetchShipVO(iter_36_20.id), var_36_47)
 
-			table.insert(var_36_0.AidUnitList, var_36_44)
+			table.insert(var_36_0.AidUnitList, var_36_48)
 
-			var_36_0.MapAidSkills = table.mergeArray(var_36_0.MapAidSkills, var_36_40(iter_36_19))
+			var_36_0.MapAidSkills = table.mergeArray(var_36_0.MapAidSkills, var_36_44(iter_36_21))
 		end
 
-		local var_36_45 = var_36_38:GetTeamShipVOs(TeamType.Main, false)
-		local var_36_46 = var_36_38:GetTeamShipVOs(TeamType.Vanguard, false)
-		local var_36_47 = {}
-		local var_36_48 = _.values(var_36_38:getCommanders(true))
-		local var_36_49 = {}
-		local var_36_50 = var_36_36:GetSubAidFlag()
+		local var_36_49 = var_36_42:GetTeamShipVOs(TeamType.Main, false)
+		local var_36_50 = var_36_42:GetTeamShipVOs(TeamType.Vanguard, false)
+		local var_36_51 = {}
+		local var_36_52 = _.values(var_36_42:getCommanders(true))
+		local var_36_53 = {}
+		local var_36_54 = var_36_40:GetSubAidFlag()
 
-		if var_36_50 == true then
-			local var_36_51 = var_36_37:GetSubmarineFleet()
+		if var_36_54 == true then
+			local var_36_55 = var_36_41:GetSubmarineFleet()
 
 			var_36_0.SubFlag = 1
 			var_36_0.TotalSubAmmo = 1
-			var_36_47 = var_36_51:GetTeamShipVOs(TeamType.Submarine, false)
-			var_36_49 = _.values(var_36_51:getCommanders(true))
+			var_36_51 = var_36_55:GetTeamShipVOs(TeamType.Submarine, false)
+			var_36_53 = _.values(var_36_55:getCommanders(true))
 
-			local var_36_52, var_36_53 = var_36_37:getFleetBattleBuffs(var_36_51, true)
+			local var_36_56, var_36_57 = var_36_41:getFleetBattleBuffs(var_36_55, true)
 
-			var_36_0.SubCommanderList = var_36_53
+			var_36_0.SubCommanderList = var_36_57
 		else
 			var_36_0.SubFlag = 0
 
-			if var_36_50 ~= ys.Battle.BattleConst.SubAidFlag.AID_EMPTY then
+			if var_36_54 ~= ys.Battle.BattleConst.SubAidFlag.AID_EMPTY then
 				var_36_0.TotalSubAmmo = 0
 			end
 		end
 
 		arg_36_0.mainShips = {}
 
-		for iter_36_20, iter_36_21 in ipairs(var_36_45) do
-			local var_36_54 = iter_36_21.id
-			local var_36_55 = WorldConst.FetchWorldShip(iter_36_21.id).hpRant * 0.0001
+		for iter_36_22, iter_36_23 in ipairs(var_36_49) do
+			local var_36_58 = iter_36_23.id
+			local var_36_59 = WorldConst.FetchWorldShip(iter_36_23.id).hpRant * 0.0001
 
-			if table.contains(var_36_5, var_36_54) then
+			if table.contains(var_36_9, var_36_58) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = var_36_54
+			var_36_9[#var_36_9 + 1] = var_36_58
 
-			local var_36_56 = var_0_1(var_36_1, iter_36_21, var_36_48)
+			local var_36_60 = var_0_1(var_36_1, iter_36_23, var_36_52)
 
-			var_36_56.initHPRate = var_36_55
-
-			table.insert(arg_36_0.mainShips, iter_36_21)
-			table.insert(var_36_0.MainUnitList, var_36_56)
-		end
-
-		for iter_36_22, iter_36_23 in ipairs(var_36_46) do
-			local var_36_57 = iter_36_23.id
-			local var_36_58 = WorldConst.FetchWorldShip(iter_36_23.id).hpRant * 0.0001
-
-			if table.contains(var_36_5, var_36_57) then
-				BattleVertify.cloneShipVertiry = true
-			end
-
-			var_36_5[#var_36_5 + 1] = var_36_57
-
-			local var_36_59 = var_0_1(var_36_1, iter_36_23, var_36_48)
-
-			var_36_59.initHPRate = var_36_58
+			var_36_60.initHPRate = var_36_59
 
 			table.insert(arg_36_0.mainShips, iter_36_23)
-			table.insert(var_36_0.VanguardUnitList, var_36_59)
+			table.insert(var_36_0.MainUnitList, var_36_60)
 		end
 
-		for iter_36_24, iter_36_25 in ipairs(var_36_47) do
-			local var_36_60 = iter_36_25.id
-			local var_36_61 = WorldConst.FetchWorldShip(iter_36_25.id).hpRant * 0.0001
+		for iter_36_24, iter_36_25 in ipairs(var_36_50) do
+			local var_36_61 = iter_36_25.id
+			local var_36_62 = WorldConst.FetchWorldShip(iter_36_25.id).hpRant * 0.0001
 
-			if table.contains(var_36_5, var_36_60) then
+			if table.contains(var_36_9, var_36_61) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = var_36_60
+			var_36_9[#var_36_9 + 1] = var_36_61
 
-			local var_36_62 = var_0_1(var_36_1, iter_36_25, var_36_49)
+			local var_36_63 = var_0_1(var_36_1, iter_36_25, var_36_52)
 
-			var_36_62.initHPRate = var_36_61
+			var_36_63.initHPRate = var_36_62
 
 			table.insert(arg_36_0.mainShips, iter_36_25)
-			table.insert(var_36_0.SubUnitList, var_36_62)
+			table.insert(var_36_0.VanguardUnitList, var_36_63)
 		end
 
-		arg_36_0.viewComponent:setFleet(var_36_45, var_36_46, var_36_47)
+		for iter_36_26, iter_36_27 in ipairs(var_36_51) do
+			local var_36_64 = iter_36_27.id
+			local var_36_65 = WorldConst.FetchWorldShip(iter_36_27.id).hpRant * 0.0001
 
-		local var_36_63 = pg.expedition_data_template[arg_36_0.contextData.stageId]
+			if table.contains(var_36_9, var_36_64) then
+				BattleVertify.cloneShipVertiry = true
+			end
 
-		if var_36_63.difficulty == ys.Battle.BattleConst.Difficulty.WORLD then
-			var_36_0.WorldMapId = var_36_37.config.expedition_map_id
-			var_36_0.WorldLevel = WorldConst.WorldLevelCorrect(var_36_37.config.expedition_level, var_36_63.type)
+			var_36_9[#var_36_9 + 1] = var_36_64
+
+			local var_36_66 = var_0_1(var_36_1, iter_36_27, var_36_53)
+
+			var_36_66.initHPRate = var_36_65
+
+			table.insert(arg_36_0.mainShips, iter_36_27)
+			table.insert(var_36_0.SubUnitList, var_36_66)
+		end
+
+		arg_36_0.viewComponent:setFleet(var_36_49, var_36_50, var_36_51)
+
+		local var_36_67 = pg.expedition_data_template[arg_36_0.contextData.stageId]
+
+		if var_36_67.difficulty == ys.Battle.BattleConst.Difficulty.WORLD then
+			var_36_0.WorldMapId = var_36_41.config.expedition_map_id
+			var_36_0.WorldLevel = WorldConst.WorldLevelCorrect(var_36_41.config.expedition_level, var_36_67.type)
 		end
 	elseif var_36_1 == SYSTEM_WORLD_BOSS then
-		local var_36_64 = nowWorld():GetBossProxy()
-		local var_36_65 = arg_36_0.contextData.bossId
-		local var_36_66 = var_36_64:GetFleet(var_36_65)
-		local var_36_67 = var_36_64:GetBossById(var_36_65)
+		local var_36_68 = nowWorld():GetBossProxy()
+		local var_36_69 = arg_36_0.contextData.bossId
+		local var_36_70 = var_36_68:GetFleet(var_36_69)
+		local var_36_71 = var_36_68:GetBossById(var_36_69)
 
 		if arg_36_0.contextData.hpRate then
 			var_36_0.RepressInfo = {
@@ -946,785 +940,785 @@ function var_0_0.GenBattleData(arg_36_0)
 			}
 		end
 
-		local var_36_68 = _.values(var_36_66:getCommanders())
+		local var_36_72 = _.values(var_36_70:getCommanders())
 
-		var_36_0.CommanderList = var_36_66:buildBattleBuffList()
-		arg_36_0.mainShips = var_36_4:getShipsByFleet(var_36_66)
+		var_36_0.CommanderList = var_36_70:buildBattleBuffList()
+		arg_36_0.mainShips = var_36_8:getShipsByFleet(var_36_70)
 
-		local var_36_69 = {}
-		local var_36_70 = {}
-		local var_36_71 = {}
-		local var_36_72 = var_36_66:getTeamByName(TeamType.Main)
+		local var_36_73 = {}
+		local var_36_74 = {}
+		local var_36_75 = {}
+		local var_36_76 = var_36_70:getTeamByName(TeamType.Main)
 
-		for iter_36_26, iter_36_27 in ipairs(var_36_72) do
-			if table.contains(var_36_5, iter_36_27) then
+		for iter_36_28, iter_36_29 in ipairs(var_36_76) do
+			if table.contains(var_36_9, iter_36_29) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = iter_36_27
+			var_36_9[#var_36_9 + 1] = iter_36_29
 
-			local var_36_73 = var_36_4:getShipById(iter_36_27)
-			local var_36_74 = var_0_1(var_36_1, var_36_73, var_36_68)
+			local var_36_77 = var_36_8:getShipById(iter_36_29)
+			local var_36_78 = var_0_1(var_36_1, var_36_77, var_36_72)
 
-			table.insert(var_36_69, var_36_73)
-			table.insert(var_36_0.MainUnitList, var_36_74)
+			table.insert(var_36_73, var_36_77)
+			table.insert(var_36_0.MainUnitList, var_36_78)
 		end
 
-		local var_36_75 = var_36_66:getTeamByName(TeamType.Vanguard)
+		local var_36_79 = var_36_70:getTeamByName(TeamType.Vanguard)
 
-		for iter_36_28, iter_36_29 in ipairs(var_36_75) do
-			if table.contains(var_36_5, iter_36_29) then
+		for iter_36_30, iter_36_31 in ipairs(var_36_79) do
+			if table.contains(var_36_9, iter_36_31) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = iter_36_29
+			var_36_9[#var_36_9 + 1] = iter_36_31
 
-			local var_36_76 = var_36_4:getShipById(iter_36_29)
-			local var_36_77 = var_0_1(var_36_1, var_36_76, var_36_68)
+			local var_36_80 = var_36_8:getShipById(iter_36_31)
+			local var_36_81 = var_0_1(var_36_1, var_36_80, var_36_72)
 
-			table.insert(var_36_70, var_36_76)
-			table.insert(var_36_0.VanguardUnitList, var_36_77)
+			table.insert(var_36_74, var_36_80)
+			table.insert(var_36_0.VanguardUnitList, var_36_81)
 		end
 
-		arg_36_0.viewComponent:setFleet(var_36_69, var_36_70, var_36_71)
+		arg_36_0.viewComponent:setFleet(var_36_73, var_36_74, var_36_75)
 
 		var_36_0.MapAidSkills = {}
 
-		if var_36_67 and var_36_67:IsSelf() then
-			local var_36_78, var_36_79, var_36_80 = var_36_64.GetSupportValue()
+		if var_36_71 and var_36_71:IsSelf() then
+			local var_36_82, var_36_83, var_36_84 = var_36_68.GetSupportValue()
 
-			if var_36_78 then
+			if var_36_82 then
 				table.insert(var_36_0.MapAidSkills, {
 					level = 1,
-					id = var_36_80
+					id = var_36_84
 				})
 			end
 		end
 	elseif var_36_1 == SYSTEM_HP_SHARE_ACT_BOSS or var_36_1 == SYSTEM_ACT_BOSS or var_36_1 == SYSTEM_ACT_BOSS_SP or var_36_1 == SYSTEM_BOSS_EXPERIMENT then
 		if arg_36_0.contextData.mainFleetId then
-			local var_36_81 = getProxy(FleetProxy):getActivityFleets()[arg_36_0.contextData.actId]
-			local var_36_82 = var_36_81[arg_36_0.contextData.mainFleetId]
-			local var_36_83 = _.values(var_36_82:getCommanders())
+			local var_36_85 = getProxy(FleetProxy):getActivityFleets()[arg_36_0.contextData.actId]
+			local var_36_86 = var_36_85[arg_36_0.contextData.mainFleetId]
+			local var_36_87 = _.values(var_36_86:getCommanders())
 
-			var_36_0.CommanderList = var_36_82:buildBattleBuffList()
+			var_36_0.CommanderList = var_36_86:buildBattleBuffList()
 			arg_36_0.mainShips = {}
 
-			local var_36_84 = {}
-			local var_36_85 = {}
-			local var_36_86 = {}
+			local var_36_88 = {}
+			local var_36_89 = {}
+			local var_36_90 = {}
 
-			local function var_36_87(arg_45_0, arg_45_1, arg_45_2, arg_45_3)
-				if table.contains(var_36_5, arg_45_0) then
+			local function var_36_91(arg_40_0, arg_40_1, arg_40_2, arg_40_3)
+				if table.contains(var_36_9, arg_40_0) then
 					BattleVertify.cloneShipVertiry = true
 				end
 
-				var_36_5[#var_36_5 + 1] = arg_45_0
+				var_36_9[#var_36_9 + 1] = arg_40_0
 
-				local var_45_0 = var_36_4:getShipById(arg_45_0)
-				local var_45_1 = var_0_1(var_36_1, var_45_0, arg_45_1)
+				local var_40_0 = var_36_8:getShipById(arg_40_0)
+				local var_40_1 = var_0_1(var_36_1, var_40_0, arg_40_1)
 
-				table.insert(arg_36_0.mainShips, var_45_0)
-				table.insert(arg_45_3, var_45_0)
-				table.insert(arg_45_2, var_45_1)
+				table.insert(arg_36_0.mainShips, var_40_0)
+				table.insert(arg_40_3, var_40_0)
+				table.insert(arg_40_2, var_40_1)
 			end
 
-			local var_36_88 = var_36_82:getTeamByName(TeamType.Main)
-			local var_36_89 = var_36_82:getTeamByName(TeamType.Vanguard)
+			local var_36_92 = var_36_86:getTeamByName(TeamType.Main)
+			local var_36_93 = var_36_86:getTeamByName(TeamType.Vanguard)
 
-			for iter_36_30, iter_36_31 in ipairs(var_36_88) do
-				var_36_87(iter_36_31, var_36_83, var_36_0.MainUnitList, var_36_84)
+			for iter_36_32, iter_36_33 in ipairs(var_36_92) do
+				var_36_91(iter_36_33, var_36_87, var_36_0.MainUnitList, var_36_88)
 			end
 
-			for iter_36_32, iter_36_33 in ipairs(var_36_89) do
-				var_36_87(iter_36_33, var_36_83, var_36_0.VanguardUnitList, var_36_85)
+			for iter_36_34, iter_36_35 in ipairs(var_36_93) do
+				var_36_91(iter_36_35, var_36_87, var_36_0.VanguardUnitList, var_36_89)
 			end
 
-			local var_36_90 = var_36_81[arg_36_0.contextData.mainFleetId + 10]
-			local var_36_91 = _.values(var_36_90:getCommanders())
-			local var_36_92 = var_36_90:getTeamByName(TeamType.Submarine)
+			local var_36_94 = var_36_85[arg_36_0.contextData.mainFleetId + 10]
+			local var_36_95 = _.values(var_36_94:getCommanders())
+			local var_36_96 = var_36_94:getTeamByName(TeamType.Submarine)
 
-			for iter_36_34, iter_36_35 in ipairs(var_36_92) do
-				var_36_87(iter_36_35, var_36_91, var_36_0.SubUnitList, var_36_86)
+			for iter_36_36, iter_36_37 in ipairs(var_36_96) do
+				var_36_91(iter_36_37, var_36_95, var_36_0.SubUnitList, var_36_90)
 			end
 
-			local var_36_93 = getProxy(PlayerProxy):getRawData()
-			local var_36_94 = getProxy(ActivityProxy):getActivityById(arg_36_0.contextData.actId)
-			local var_36_95 = var_36_94:getConfig("config_id")
-			local var_36_96 = pg.activity_event_worldboss[var_36_95].use_oil_limit[arg_36_0.contextData.mainFleetId]
-			local var_36_97 = var_36_94:IsOilLimit(arg_36_0.contextData.stageId)
-			local var_36_98 = 0
-			local var_36_99 = var_36_3.oil_cost > 0
+			local var_36_97 = getProxy(PlayerProxy):getRawData()
+			local var_36_98 = getProxy(ActivityProxy):getActivityById(arg_36_0.contextData.actId)
+			local var_36_99 = var_36_98:getConfig("config_id")
+			local var_36_100 = pg.activity_event_worldboss[var_36_99].use_oil_limit[arg_36_0.contextData.mainFleetId]
+			local var_36_101 = var_36_98:IsOilLimit(arg_36_0.contextData.stageId)
+			local var_36_102 = 0
+			local var_36_103 = var_36_7.oil_cost > 0
 
-			local function var_36_100(arg_46_0, arg_46_1)
-				if var_36_99 then
-					local var_46_0 = arg_46_0:getEndCost().oil
+			local function var_36_104(arg_41_0, arg_41_1)
+				if var_36_103 then
+					local var_41_0 = arg_41_0:getEndCost().oil
 
-					if arg_46_1 > 0 then
-						local var_46_1 = arg_46_0:getStartCost().oil
+					if arg_41_1 > 0 then
+						local var_41_1 = arg_41_0:getStartCost().oil
 
-						cost = math.clamp(arg_46_1 - var_46_1, 0, var_46_0)
+						cost = math.clamp(arg_41_1 - var_41_1, 0, var_41_0)
 					end
 
-					var_36_98 = var_36_98 + var_46_0
+					var_36_102 = var_36_102 + var_41_0
 				end
 			end
 
 			if var_36_1 == SYSTEM_ACT_BOSS_SP then
-				local var_36_101 = getProxy(ActivityProxy):GetActivityBossRuntime(arg_36_0.contextData.actId).buffIds
-				local var_36_102 = _.map(var_36_101, function(arg_47_0)
+				local var_36_105 = getProxy(ActivityProxy):GetActivityBossRuntime(arg_36_0.contextData.actId).buffIds
+				local var_36_106 = _.map(var_36_105, function(arg_42_0)
 					return ActivityBossBuff.New({
-						configId = arg_47_0
+						configId = arg_42_0
 					})
 				end)
 
-				var_36_0.ExtraBuffList = _.map(_.select(var_36_102, function(arg_48_0)
-					return arg_48_0:CastOnEnemy()
-				end), function(arg_49_0)
-					return arg_49_0:GetBuffID()
+				var_36_0.ExtraBuffList = _.map(_.select(var_36_106, function(arg_43_0)
+					return arg_43_0:CastOnEnemy()
+				end), function(arg_44_0)
+					return arg_44_0:GetBuffID()
 				end)
-				var_36_0.ChapterBuffIDs = _.map(_.select(var_36_102, function(arg_50_0)
-					return not arg_50_0:CastOnEnemy()
-				end), function(arg_51_0)
-					return arg_51_0:GetBuffID()
+				var_36_0.ChapterBuffIDs = _.map(_.select(var_36_106, function(arg_45_0)
+					return not arg_45_0:CastOnEnemy()
+				end), function(arg_46_0)
+					return arg_46_0:GetBuffID()
 				end)
 			else
-				var_36_100(var_36_82, var_36_97 and var_36_96[1] or 0)
-				var_36_100(var_36_90, var_36_97 and var_36_96[2] or 0)
+				var_36_104(var_36_86, var_36_101 and var_36_100[1] or 0)
+				var_36_104(var_36_94, var_36_101 and var_36_100[2] or 0)
 			end
 
-			if var_36_90:isLegalToFight() == true and (var_36_1 == SYSTEM_BOSS_EXPERIMENT or var_36_98 <= var_36_93.oil) then
+			if var_36_94:isLegalToFight() == true and (var_36_1 == SYSTEM_BOSS_EXPERIMENT or var_36_102 <= var_36_97.oil) then
 				var_36_0.SubFlag = 1
 				var_36_0.TotalSubAmmo = 1
 			end
 
-			var_36_0.SubCommanderList = var_36_90:buildBattleBuffList()
+			var_36_0.SubCommanderList = var_36_94:buildBattleBuffList()
 
-			arg_36_0.viewComponent:setFleet(var_36_84, var_36_85, var_36_86)
+			arg_36_0.viewComponent:setFleet(var_36_88, var_36_89, var_36_90)
 		end
 	elseif var_36_1 == SYSTEM_GUILD then
-		local var_36_103 = getProxy(GuildProxy):getRawData():GetActiveEvent():GetBossMission()
-		local var_36_104 = var_36_103:GetMainFleet()
-		local var_36_105 = _.values(var_36_104:getCommanders())
+		local var_36_107 = getProxy(GuildProxy):getRawData():GetActiveEvent():GetBossMission()
+		local var_36_108 = var_36_107:GetMainFleet()
+		local var_36_109 = _.values(var_36_108:getCommanders())
 
-		var_36_0.CommanderList = var_36_104:BuildBattleBuffList()
+		var_36_0.CommanderList = var_36_108:BuildBattleBuffList()
 		arg_36_0.mainShips = {}
-
-		local var_36_106 = {}
-		local var_36_107 = {}
-		local var_36_108 = {}
-
-		local function var_36_109(arg_52_0, arg_52_1, arg_52_2, arg_52_3)
-			local var_52_0 = var_0_1(var_36_1, arg_52_0, arg_52_1)
-
-			table.insert(arg_36_0.mainShips, arg_52_0)
-			table.insert(arg_52_3, arg_52_0)
-			table.insert(arg_52_2, var_52_0)
-		end
 
 		local var_36_110 = {}
 		local var_36_111 = {}
-		local var_36_112 = var_36_104:GetShips()
+		local var_36_112 = {}
 
-		for iter_36_36, iter_36_37 in pairs(var_36_112) do
-			local var_36_113 = iter_36_37.ship
+		local function var_36_113(arg_47_0, arg_47_1, arg_47_2, arg_47_3)
+			local var_47_0 = var_0_1(var_36_1, arg_47_0, arg_47_1)
 
-			if var_36_113:getTeamType() == TeamType.Main then
-				table.insert(var_36_110, var_36_113)
-			elseif var_36_113:getTeamType() == TeamType.Vanguard then
-				table.insert(var_36_111, var_36_113)
+			table.insert(arg_36_0.mainShips, arg_47_0)
+			table.insert(arg_47_3, arg_47_0)
+			table.insert(arg_47_2, var_47_0)
+		end
+
+		local var_36_114 = {}
+		local var_36_115 = {}
+		local var_36_116 = var_36_108:GetShips()
+
+		for iter_36_38, iter_36_39 in pairs(var_36_116) do
+			local var_36_117 = iter_36_39.ship
+
+			if var_36_117:getTeamType() == TeamType.Main then
+				table.insert(var_36_114, var_36_117)
+			elseif var_36_117:getTeamType() == TeamType.Vanguard then
+				table.insert(var_36_115, var_36_117)
 			end
 		end
 
-		for iter_36_38, iter_36_39 in ipairs(var_36_110) do
-			var_36_109(iter_36_39, var_36_105, var_36_0.MainUnitList, var_36_106)
+		for iter_36_40, iter_36_41 in ipairs(var_36_114) do
+			var_36_113(iter_36_41, var_36_109, var_36_0.MainUnitList, var_36_110)
 		end
 
-		for iter_36_40, iter_36_41 in ipairs(var_36_111) do
-			var_36_109(iter_36_41, var_36_105, var_36_0.VanguardUnitList, var_36_107)
+		for iter_36_42, iter_36_43 in ipairs(var_36_115) do
+			var_36_113(iter_36_43, var_36_109, var_36_0.VanguardUnitList, var_36_111)
 		end
 
-		local var_36_114 = var_36_103:GetSubFleet()
-		local var_36_115 = _.values(var_36_114:getCommanders())
-		local var_36_116 = {}
-		local var_36_117 = var_36_114:GetShips()
+		local var_36_118 = var_36_107:GetSubFleet()
+		local var_36_119 = _.values(var_36_118:getCommanders())
+		local var_36_120 = {}
+		local var_36_121 = var_36_118:GetShips()
 
-		for iter_36_42, iter_36_43 in pairs(var_36_117) do
-			local var_36_118 = iter_36_43.ship
+		for iter_36_44, iter_36_45 in pairs(var_36_121) do
+			local var_36_122 = iter_36_45.ship
 
-			if var_36_118:getTeamType() == TeamType.Submarine then
-				table.insert(var_36_116, var_36_118)
+			if var_36_122:getTeamType() == TeamType.Submarine then
+				table.insert(var_36_120, var_36_122)
 			end
 		end
 
-		for iter_36_44, iter_36_45 in ipairs(var_36_116) do
-			var_36_109(iter_36_45, var_36_115, var_36_0.SubUnitList, var_36_108)
+		for iter_36_46, iter_36_47 in ipairs(var_36_120) do
+			var_36_113(iter_36_47, var_36_119, var_36_0.SubUnitList, var_36_112)
 		end
 
-		if #var_36_108 > 0 then
+		if #var_36_112 > 0 then
 			var_36_0.SubFlag = 1
 			var_36_0.TotalSubAmmo = 1
 		end
 
-		var_36_0.SubCommanderList = var_36_114:BuildBattleBuffList()
+		var_36_0.SubCommanderList = var_36_118:BuildBattleBuffList()
 
-		arg_36_0.viewComponent:setFleet(var_36_106, var_36_107, var_36_108)
+		arg_36_0.viewComponent:setFleet(var_36_110, var_36_111, var_36_112)
 	elseif var_36_1 == SYSTEM_BOSS_RUSH or var_36_1 == SYSTEM_BOSS_RUSH_EX or var_36_1 == SYSTEM_BOSS_RUSH_COLLABRATE then
-		local var_36_119 = getProxy(ActivityProxy):getActivityById(arg_36_0.contextData.actId):GetSeriesData()
+		local var_36_123 = getProxy(ActivityProxy):getActivityById(arg_36_0.contextData.actId):GetSeriesData()
 
-		assert(var_36_119)
+		assert(var_36_123)
 
-		local var_36_120 = var_36_119:GetStaegLevel() + 1
-		local var_36_121 = var_36_119:GetMode()
-		local var_36_122, var_36_123 = var_36_119:GetStageFleets(var_36_121, var_36_120)
-		local var_36_124 = getProxy(FleetProxy):getActivityFleets()[arg_36_0.contextData.actId]
+		local var_36_124 = var_36_123:GetStaegLevel() + 1
+		local var_36_125 = var_36_123:GetMode()
+		local var_36_126, var_36_127 = var_36_123:GetStageFleets(var_36_125, var_36_124)
+		local var_36_128 = getProxy(FleetProxy):getActivityFleets()[arg_36_0.contextData.actId]
 
 		arg_36_0.mainShips = {}
 
-		local var_36_125 = {}
-		local var_36_126 = {}
-		local var_36_127 = {}
+		local var_36_129 = {}
+		local var_36_130 = {}
+		local var_36_131 = {}
 
-		local function var_36_128(arg_53_0, arg_53_1, arg_53_2, arg_53_3)
-			if table.contains(var_36_5, arg_53_0) then
+		local function var_36_132(arg_48_0, arg_48_1, arg_48_2, arg_48_3)
+			if table.contains(var_36_9, arg_48_0) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = arg_53_0
+			var_36_9[#var_36_9 + 1] = arg_48_0
 
-			local var_53_0 = var_36_4:getShipById(arg_53_0)
-			local var_53_1 = var_0_1(var_36_1, var_53_0, arg_53_1)
+			local var_48_0 = var_36_8:getShipById(arg_48_0)
+			local var_48_1 = var_0_1(var_36_1, var_48_0, arg_48_1)
 
-			table.insert(arg_36_0.mainShips, var_53_0)
-			table.insert(arg_53_3, var_53_0)
-			table.insert(arg_53_2, var_53_1)
+			table.insert(arg_36_0.mainShips, var_48_0)
+			table.insert(arg_48_3, var_48_0)
+			table.insert(arg_48_2, var_48_1)
 		end
 
-		local var_36_129 = var_36_124[var_36_122]
-		local var_36_130 = _.values(var_36_129:getCommanders())
-
-		var_36_0.CommanderList = var_36_129:buildBattleBuffList()
-
-		local var_36_131 = var_36_129:getTeamByName(TeamType.Main)
-		local var_36_132 = var_36_129:getTeamByName(TeamType.Vanguard)
-
-		for iter_36_46, iter_36_47 in ipairs(var_36_131) do
-			var_36_128(iter_36_47, var_36_130, var_36_0.MainUnitList, var_36_125)
-		end
-
-		for iter_36_48, iter_36_49 in ipairs(var_36_132) do
-			var_36_128(iter_36_49, var_36_130, var_36_0.VanguardUnitList, var_36_126)
-		end
-
-		local var_36_133 = var_36_124[var_36_123]
+		local var_36_133 = var_36_128[var_36_126]
 		local var_36_134 = _.values(var_36_133:getCommanders())
 
-		var_36_0.SubCommanderList = var_36_133:buildBattleBuffList()
+		var_36_0.CommanderList = var_36_133:buildBattleBuffList()
 
-		local var_36_135 = var_36_133:getTeamByName(TeamType.Submarine)
+		local var_36_135 = var_36_133:getTeamByName(TeamType.Main)
+		local var_36_136 = var_36_133:getTeamByName(TeamType.Vanguard)
 
-		for iter_36_50, iter_36_51 in ipairs(var_36_135) do
-			var_36_128(iter_36_51, var_36_134, var_36_0.SubUnitList, var_36_127)
+		for iter_36_48, iter_36_49 in ipairs(var_36_135) do
+			var_36_132(iter_36_49, var_36_134, var_36_0.MainUnitList, var_36_129)
 		end
 
-		local var_36_136 = getProxy(PlayerProxy):getRawData()
-		local var_36_137 = 0
-		local var_36_138 = var_36_119:GetOilLimit()
-		local var_36_139 = var_36_3.oil_cost > 0
+		for iter_36_50, iter_36_51 in ipairs(var_36_136) do
+			var_36_132(iter_36_51, var_36_134, var_36_0.VanguardUnitList, var_36_130)
+		end
 
-		local function var_36_140(arg_54_0, arg_54_1)
-			local var_54_0 = 0
+		local var_36_137 = var_36_128[var_36_127]
+		local var_36_138 = _.values(var_36_137:getCommanders())
 
-			if var_36_139 then
-				local var_54_1 = arg_54_0:getStartCost().oil
-				local var_54_2 = arg_54_0:getEndCost().oil
+		var_36_0.SubCommanderList = var_36_137:buildBattleBuffList()
 
-				var_54_0 = var_54_2
+		local var_36_139 = var_36_137:getTeamByName(TeamType.Submarine)
 
-				if arg_54_1 > 0 then
-					var_54_0 = math.clamp(arg_54_1 - var_54_1, 0, var_54_2)
+		for iter_36_52, iter_36_53 in ipairs(var_36_139) do
+			var_36_132(iter_36_53, var_36_138, var_36_0.SubUnitList, var_36_131)
+		end
+
+		local var_36_140 = getProxy(PlayerProxy):getRawData()
+		local var_36_141 = 0
+		local var_36_142 = var_36_123:GetOilLimit()
+		local var_36_143 = var_36_7.oil_cost > 0
+
+		local function var_36_144(arg_49_0, arg_49_1)
+			local var_49_0 = 0
+
+			if var_36_143 then
+				local var_49_1 = arg_49_0:getStartCost().oil
+				local var_49_2 = arg_49_0:getEndCost().oil
+
+				var_49_0 = var_49_2
+
+				if arg_49_1 > 0 then
+					var_49_0 = math.clamp(arg_49_1 - var_49_1, 0, var_49_2)
 				end
 			end
 
-			return var_54_0
+			return var_49_0
 		end
 
-		local var_36_141 = var_36_137 + var_36_140(var_36_129, var_36_138[1]) + var_36_140(var_36_133, var_36_138[2])
+		local var_36_145 = var_36_141 + var_36_144(var_36_133, var_36_142[1]) + var_36_144(var_36_137, var_36_142[2])
 
-		if var_36_133:isLegalToFight() == true and var_36_141 <= var_36_136.oil then
+		if var_36_137:isLegalToFight() == true and var_36_145 <= var_36_140.oil then
 			var_36_0.SubFlag = 1
 			var_36_0.TotalSubAmmo = 1
 		end
 
-		arg_36_0.viewComponent:setFleet(var_36_125, var_36_126, var_36_127)
+		arg_36_0.viewComponent:setFleet(var_36_129, var_36_130, var_36_131)
 
 		if var_36_1 == SYSTEM_BOSS_RUSH_COLLABRATE then
 			var_36_0.ChapterBuffIDs = {}
 			var_36_0.DALAidBuffIDs = {}
 
-			local var_36_142 = var_36_119:getConfig("aid_buff")
+			local var_36_146 = var_36_123:getConfig("aid_buff")
 
-			if var_36_119:GetBossHpRate() <= var_36_142[1] then
-				table.insert(var_36_0.DALAidBuffIDs, var_36_142[2])
+			if var_36_123:GetBossHpRate() <= var_36_146[1] then
+				table.insert(var_36_0.DALAidBuffIDs, var_36_146[2])
 			end
 		end
 	elseif var_36_1 == SYSTEM_LIMIT_CHALLENGE then
-		local var_36_143 = LimitChallengeConst.GetChallengeIDByStageID(arg_36_0.contextData.stageId)
+		local var_36_147 = LimitChallengeConst.GetChallengeIDByStageID(arg_36_0.contextData.stageId)
 
-		var_36_0.ExtraBuffList = AcessWithinNull(pg.expedition_constellation_challenge_template[var_36_143], "buff_id")
+		var_36_0.ExtraBuffList = AcessWithinNull(pg.expedition_constellation_challenge_template[var_36_147], "buff_id")
 
-		local var_36_144 = FleetProxy.CHALLENGE_FLEET_ID
-		local var_36_145 = FleetProxy.CHALLENGE_SUB_FLEET_ID
-		local var_36_146 = getProxy(FleetProxy)
-		local var_36_147 = var_36_146:getFleetById(var_36_144)
-		local var_36_148 = var_36_146:getFleetById(var_36_145)
+		local var_36_148 = FleetProxy.CHALLENGE_FLEET_ID
+		local var_36_149 = FleetProxy.CHALLENGE_SUB_FLEET_ID
+		local var_36_150 = getProxy(FleetProxy)
+		local var_36_151 = var_36_150:getFleetById(var_36_148)
+		local var_36_152 = var_36_150:getFleetById(var_36_149)
 
 		arg_36_0.mainShips = {}
 
-		local var_36_149 = {}
-		local var_36_150 = {}
-		local var_36_151 = {}
+		local var_36_153 = {}
+		local var_36_154 = {}
+		local var_36_155 = {}
 
-		local function var_36_152(arg_55_0, arg_55_1, arg_55_2, arg_55_3)
-			if table.contains(var_36_5, arg_55_0) then
+		local function var_36_156(arg_50_0, arg_50_1, arg_50_2, arg_50_3)
+			if table.contains(var_36_9, arg_50_0) then
 				BattleVertify.cloneShipVertiry = true
 			end
 
-			var_36_5[#var_36_5 + 1] = arg_55_0
+			var_36_9[#var_36_9 + 1] = arg_50_0
 
-			local var_55_0 = var_36_4:getShipById(arg_55_0)
-			local var_55_1 = var_0_1(var_36_1, var_55_0, arg_55_1)
+			local var_50_0 = var_36_8:getShipById(arg_50_0)
+			local var_50_1 = var_0_1(var_36_1, var_50_0, arg_50_1)
 
-			table.insert(arg_36_0.mainShips, var_55_0)
-			table.insert(arg_55_3, var_55_0)
-			table.insert(arg_55_2, var_55_1)
+			table.insert(arg_36_0.mainShips, var_50_0)
+			table.insert(arg_50_3, var_50_0)
+			table.insert(arg_50_2, var_50_1)
 		end
 
-		local var_36_153 = _.values(var_36_147:getCommanders())
+		local var_36_157 = _.values(var_36_151:getCommanders())
 
-		var_36_0.CommanderList = var_36_147:buildBattleBuffList()
+		var_36_0.CommanderList = var_36_151:buildBattleBuffList()
 
-		local var_36_154 = var_36_147:getTeamByName(TeamType.Main)
-		local var_36_155 = var_36_147:getTeamByName(TeamType.Vanguard)
+		local var_36_158 = var_36_151:getTeamByName(TeamType.Main)
+		local var_36_159 = var_36_151:getTeamByName(TeamType.Vanguard)
 
-		for iter_36_52, iter_36_53 in ipairs(var_36_154) do
-			var_36_152(iter_36_53, var_36_153, var_36_0.MainUnitList, var_36_149)
+		for iter_36_54, iter_36_55 in ipairs(var_36_158) do
+			var_36_156(iter_36_55, var_36_157, var_36_0.MainUnitList, var_36_153)
 		end
 
-		for iter_36_54, iter_36_55 in ipairs(var_36_155) do
-			var_36_152(iter_36_55, var_36_153, var_36_0.VanguardUnitList, var_36_150)
+		for iter_36_56, iter_36_57 in ipairs(var_36_159) do
+			var_36_156(iter_36_57, var_36_157, var_36_0.VanguardUnitList, var_36_154)
 		end
 
-		local var_36_156 = _.values(var_36_148:getCommanders())
+		local var_36_160 = _.values(var_36_152:getCommanders())
 
-		var_36_0.SubCommanderList = var_36_148:buildBattleBuffList()
+		var_36_0.SubCommanderList = var_36_152:buildBattleBuffList()
 
-		local var_36_157 = var_36_148:getTeamByName(TeamType.Submarine)
+		local var_36_161 = var_36_152:getTeamByName(TeamType.Submarine)
 
-		for iter_36_56, iter_36_57 in ipairs(var_36_157) do
-			var_36_152(iter_36_57, var_36_156, var_36_0.SubUnitList, var_36_151)
+		for iter_36_58, iter_36_59 in ipairs(var_36_161) do
+			var_36_156(iter_36_59, var_36_160, var_36_0.SubUnitList, var_36_155)
 		end
 
-		local var_36_158 = getProxy(PlayerProxy):getRawData()
-		local var_36_159 = 0
-		local var_36_160 = var_36_3.oil_cost > 0
+		local var_36_162 = getProxy(PlayerProxy):getRawData()
+		local var_36_163 = 0
+		local var_36_164 = var_36_7.oil_cost > 0
 
-		local function var_36_161(arg_56_0, arg_56_1)
-			local var_56_0 = 0
+		local function var_36_165(arg_51_0, arg_51_1)
+			local var_51_0 = 0
 
-			if var_36_160 then
-				local var_56_1 = arg_56_0:getStartCost().oil
-				local var_56_2 = arg_56_0:getEndCost().oil
+			if var_36_164 then
+				local var_51_1 = arg_51_0:getStartCost().oil
+				local var_51_2 = arg_51_0:getEndCost().oil
 
-				var_56_0 = var_56_2
+				var_51_0 = var_51_2
 
-				if arg_56_1 > 0 then
-					var_56_0 = math.clamp(arg_56_1 - var_56_1, 0, var_56_2)
+				if arg_51_1 > 0 then
+					var_51_0 = math.clamp(arg_51_1 - var_51_1, 0, var_51_2)
 				end
 			end
 
-			return var_56_0
+			return var_51_0
 		end
 
-		local var_36_162 = var_36_159 + var_36_161(var_36_147, 0) + var_36_161(var_36_148, 0)
+		local var_36_166 = var_36_163 + var_36_165(var_36_151, 0) + var_36_165(var_36_152, 0)
 
-		if var_36_148:isLegalToFight() == true and var_36_162 <= var_36_158.oil then
+		if var_36_152:isLegalToFight() == true and var_36_166 <= var_36_162.oil then
 			var_36_0.SubFlag = 1
 			var_36_0.TotalSubAmmo = 1
 		end
 
-		arg_36_0.viewComponent:setFleet(var_36_149, var_36_150, var_36_151)
+		arg_36_0.viewComponent:setFleet(var_36_153, var_36_154, var_36_155)
 	elseif var_36_1 == SYSTEM_CARDPUZZLE then
-		local var_36_163 = {}
-		local var_36_164 = {}
-		local var_36_165 = arg_36_0.contextData.relics
+		local var_36_167 = {}
+		local var_36_168 = {}
+		local var_36_169 = arg_36_0.contextData.relics
 
-		for iter_36_58, iter_36_59 in ipairs(arg_36_0.contextData.cardPuzzleFleet) do
-			local var_36_166 = var_0_2(iter_36_59, var_36_165)
-			local var_36_167 = var_36_166.fleetIndex
+		for iter_36_60, iter_36_61 in ipairs(arg_36_0.contextData.cardPuzzleFleet) do
+			local var_36_170 = var_0_2(iter_36_61, var_36_169)
+			local var_36_171 = var_36_170.fleetIndex
 
-			if var_36_167 == 1 then
-				table.insert(var_36_164, var_36_166)
-				table.insert(var_36_0.VanguardUnitList, var_36_166)
-			elseif var_36_167 == 2 then
-				table.insert(var_36_163, var_36_166)
-				table.insert(var_36_0.MainUnitList, var_36_166)
+			if var_36_171 == 1 then
+				table.insert(var_36_168, var_36_170)
+				table.insert(var_36_0.VanguardUnitList, var_36_170)
+			elseif var_36_171 == 2 then
+				table.insert(var_36_167, var_36_170)
+				table.insert(var_36_0.MainUnitList, var_36_170)
 			end
 		end
 
 		var_36_0.CardPuzzleCardIDList = arg_36_0.contextData.cards
 		var_36_0.CardPuzzleCommonHPValue = arg_36_0.contextData.hp
-		var_36_0.CardPuzzleRelicList = var_36_165
+		var_36_0.CardPuzzleRelicList = var_36_169
 		var_36_0.CardPuzzleCombatID = arg_36_0.contextData.puzzleCombatID
 	elseif var_36_1 == SYSTEM_BOSS_SINGLE or var_36_1 == SYSTEM_BOSS_SINGLE_VARIABLE then
 		if arg_36_0.contextData.mainFleetId then
-			local var_36_168 = getProxy(FleetProxy):getActivityFleets()[arg_36_0.contextData.actId]
-			local var_36_169 = var_36_168[arg_36_0.contextData.mainFleetId]
-			local var_36_170 = _.values(var_36_169:getCommanders())
+			local var_36_172 = getProxy(FleetProxy):getActivityFleets()[arg_36_0.contextData.actId]
+			local var_36_173 = var_36_172[arg_36_0.contextData.mainFleetId]
+			local var_36_174 = _.values(var_36_173:getCommanders())
 
-			var_36_0.CommanderList = var_36_169:buildBattleBuffList()
+			var_36_0.CommanderList = var_36_173:buildBattleBuffList()
 			arg_36_0.mainShips = {}
 
-			local var_36_171 = {}
-			local var_36_172 = {}
-			local var_36_173 = {}
+			local var_36_175 = {}
+			local var_36_176 = {}
+			local var_36_177 = {}
 
-			local function var_36_174(arg_57_0, arg_57_1, arg_57_2, arg_57_3)
-				if table.contains(var_36_5, arg_57_0) then
+			local function var_36_178(arg_52_0, arg_52_1, arg_52_2, arg_52_3)
+				if table.contains(var_36_9, arg_52_0) then
 					BattleVertify.cloneShipVertiry = true
 				end
 
-				var_36_5[#var_36_5 + 1] = arg_57_0
+				var_36_9[#var_36_9 + 1] = arg_52_0
 
-				local var_57_0 = var_36_4:getShipById(arg_57_0)
-				local var_57_1 = var_0_1(var_36_1, var_57_0, arg_57_1)
+				local var_52_0 = var_36_8:getShipById(arg_52_0)
+				local var_52_1 = var_0_1(var_36_1, var_52_0, arg_52_1)
 
-				table.insert(arg_36_0.mainShips, var_57_0)
-				table.insert(arg_57_3, var_57_0)
-				table.insert(arg_57_2, var_57_1)
+				table.insert(arg_36_0.mainShips, var_52_0)
+				table.insert(arg_52_3, var_52_0)
+				table.insert(arg_52_2, var_52_1)
 			end
 
-			local var_36_175 = var_36_169:getTeamByName(TeamType.Main)
-			local var_36_176 = var_36_169:getTeamByName(TeamType.Vanguard)
+			local var_36_179 = var_36_173:getTeamByName(TeamType.Main)
+			local var_36_180 = var_36_173:getTeamByName(TeamType.Vanguard)
 
-			for iter_36_60, iter_36_61 in ipairs(var_36_175) do
-				var_36_174(iter_36_61, var_36_170, var_36_0.MainUnitList, var_36_171)
+			for iter_36_62, iter_36_63 in ipairs(var_36_179) do
+				var_36_178(iter_36_63, var_36_174, var_36_0.MainUnitList, var_36_175)
 			end
 
-			for iter_36_62, iter_36_63 in ipairs(var_36_176) do
-				var_36_174(iter_36_63, var_36_170, var_36_0.VanguardUnitList, var_36_172)
+			for iter_36_64, iter_36_65 in ipairs(var_36_180) do
+				var_36_178(iter_36_65, var_36_174, var_36_0.VanguardUnitList, var_36_176)
 			end
 
-			local var_36_177 = var_36_1 == SYSTEM_BOSS_SINGLE_VARIABLE and 100 or 10
-			local var_36_178 = var_36_168[arg_36_0.contextData.mainFleetId + var_36_177]
+			local var_36_181 = var_36_1 == SYSTEM_BOSS_SINGLE_VARIABLE and 100 or 10
+			local var_36_182 = var_36_172[arg_36_0.contextData.mainFleetId + var_36_181]
 
-			if var_36_178 then
-				local var_36_179 = _.values(var_36_178:getCommanders())
-				local var_36_180 = var_36_178:getTeamByName(TeamType.Submarine)
+			if var_36_182 then
+				local var_36_183 = _.values(var_36_182:getCommanders())
+				local var_36_184 = var_36_182:getTeamByName(TeamType.Submarine)
 
-				for iter_36_64, iter_36_65 in ipairs(var_36_180) do
-					var_36_174(iter_36_65, var_36_179, var_36_0.SubUnitList, var_36_173)
+				for iter_36_66, iter_36_67 in ipairs(var_36_184) do
+					var_36_178(iter_36_67, var_36_183, var_36_0.SubUnitList, var_36_177)
 				end
 			end
 
-			local var_36_181 = getProxy(PlayerProxy):getRawData()
-			local var_36_182 = getProxy(ActivityProxy):getActivityById(arg_36_0.contextData.actId)
+			local var_36_185 = getProxy(PlayerProxy):getRawData()
+			local var_36_186 = getProxy(ActivityProxy):getActivityById(arg_36_0.contextData.actId)
 
-			var_36_0.ChapterBuffIDs = var_36_182:GetBuffIdsByStageId(arg_36_0.contextData.stageId)
+			var_36_0.ChapterBuffIDs = var_36_186:GetBuffIdsByStageId(arg_36_0.contextData.stageId)
 
-			local var_36_183 = pg.strategy_data_template
+			local var_36_187 = pg.strategy_data_template
 
 			if arg_36_0.contextData.variableBuffList then
-				for iter_36_66, iter_36_67 in ipairs(arg_36_0.contextData.variableBuffList) do
-					table.insert(var_36_0.ChapterBuffIDs, var_36_183[iter_36_67].buff_id)
+				for iter_36_68, iter_36_69 in ipairs(arg_36_0.contextData.variableBuffList) do
+					table.insert(var_36_0.ChapterBuffIDs, var_36_187[iter_36_69].buff_id)
 				end
 			end
 
-			local var_36_184 = var_36_182:GetEnemyDataByStageId(arg_36_0.contextData.stageId):GetOilLimit()
-			local var_36_185 = 0
-			local var_36_186 = var_36_3.oil_cost > 0
+			local var_36_188 = var_36_186:GetEnemyDataByStageId(arg_36_0.contextData.stageId):GetOilLimit()
+			local var_36_189 = 0
+			local var_36_190 = var_36_7.oil_cost > 0
 
-			local function var_36_187(arg_58_0, arg_58_1)
-				if var_36_186 then
-					local var_58_0 = arg_58_0:getEndCost().oil
+			local function var_36_191(arg_53_0, arg_53_1)
+				if var_36_190 then
+					local var_53_0 = arg_53_0:getEndCost().oil
 
-					if arg_58_1 > 0 then
-						local var_58_1 = arg_58_0:getStartCost().oil
+					if arg_53_1 > 0 then
+						local var_53_1 = arg_53_0:getStartCost().oil
 
-						cost = math.clamp(arg_58_1 - var_58_1, 0, var_58_0)
+						cost = math.clamp(arg_53_1 - var_53_1, 0, var_53_0)
 					end
 
-					var_36_185 = var_36_185 + var_58_0
+					var_36_189 = var_36_189 + var_53_0
 				end
 			end
 
-			var_36_187(var_36_169, var_36_184[1] or 0)
+			var_36_191(var_36_173, var_36_188[1] or 0)
 
-			if var_36_178 then
-				var_36_187(var_36_178, var_36_184[2] or 0)
+			if var_36_182 then
+				var_36_191(var_36_182, var_36_188[2] or 0)
 
-				if var_36_178:isLegalToFight() == true and var_36_185 <= var_36_181.oil then
+				if var_36_182:isLegalToFight() == true and var_36_189 <= var_36_185.oil then
 					var_36_0.SubFlag = 1
 					var_36_0.TotalSubAmmo = 1
 				end
 
-				var_36_0.SubCommanderList = var_36_178:buildBattleBuffList()
+				var_36_0.SubCommanderList = var_36_182:buildBattleBuffList()
 			end
 
-			arg_36_0.viewComponent:setFleet(var_36_171, var_36_172, var_36_173)
+			arg_36_0.viewComponent:setFleet(var_36_175, var_36_176, var_36_177)
 		end
 	elseif var_36_1 == SYSTEM_SCENARIO_SUB_STRIKE then
-		local var_36_188 = {}
+		local var_36_192 = {}
 
 		arg_36_0.mainShips = {}
 
-		local function var_36_189(arg_59_0, arg_59_1, arg_59_2)
-			for iter_59_0, iter_59_1 in ipairs(arg_59_0) do
-				if table.contains(var_36_5, iter_59_1) then
+		local function var_36_193(arg_54_0, arg_54_1, arg_54_2)
+			for iter_54_0, iter_54_1 in ipairs(arg_54_0) do
+				if table.contains(var_36_9, iter_54_1) then
 					BattleVertify.cloneShipVertiry = true
 				end
 
-				var_36_5[#var_36_5 + 1] = iter_59_1
+				var_36_9[#var_36_9 + 1] = iter_54_1
 
-				local var_59_0 = var_36_4:getShipById(iter_59_1)
-				local var_59_1 = var_0_1(var_36_1, var_59_0, nil)
+				local var_54_0 = var_36_8:getShipById(iter_54_1)
+				local var_54_1 = var_0_1(var_36_1, var_54_0, nil)
 
-				table.insert(arg_59_1, var_59_0)
-				table.insert(arg_36_0.mainShips, var_59_0)
-				table.insert(arg_59_2, var_59_1)
+				table.insert(arg_54_1, var_54_0)
+				table.insert(arg_36_0.mainShips, var_54_0)
+				table.insert(arg_54_2, var_54_1)
 			end
 		end
 
-		local var_36_190 = getProxy(ChapterProxy):getActiveChapter()
+		local var_36_194 = getProxy(ChapterProxy):getActiveChapter()
 
-		arg_36_0.viewComponent:setChapter(var_36_190)
-		arg_36_0.viewComponent:setFleet(nil, nil, var_36_188)
+		arg_36_0.viewComponent:setChapter(var_36_194)
+		arg_36_0.viewComponent:setFleet(nil, nil, var_36_192)
 
-		local var_36_191 = var_36_190:getChapterSupportFleet():getTeamByName(TeamType.Submarine)
+		local var_36_195 = var_36_194:getChapterSupportFleet():getTeamByName(TeamType.Submarine)
 
-		var_36_189(var_36_191, var_36_188, var_36_0.SubUnitList)
+		var_36_193(var_36_195, var_36_192, var_36_0.SubUnitList)
 	elseif arg_36_0.contextData.mainFleetId then
-		local var_36_192 = var_36_1 == SYSTEM_DUEL
-		local var_36_193 = getProxy(FleetProxy)
-		local var_36_194
-		local var_36_195
-		local var_36_196 = var_36_193:getFleetById(arg_36_0.contextData.mainFleetId)
+		local var_36_196 = var_36_1 == SYSTEM_DUEL
+		local var_36_197 = getProxy(FleetProxy)
+		local var_36_198
+		local var_36_199
+		local var_36_200 = var_36_197:getFleetById(arg_36_0.contextData.mainFleetId)
 
-		arg_36_0.mainShips = var_36_4:getShipsByFleet(var_36_196)
+		arg_36_0.mainShips = var_36_8:getShipsByFleet(var_36_200)
 
-		local var_36_197 = {}
-		local var_36_198 = {}
-		local var_36_199 = {}
+		local var_36_201 = {}
+		local var_36_202 = {}
+		local var_36_203 = {}
 
-		local function var_36_200(arg_60_0, arg_60_1, arg_60_2)
-			for iter_60_0, iter_60_1 in ipairs(arg_60_0) do
-				if table.contains(var_36_5, iter_60_1) then
+		local function var_36_204(arg_55_0, arg_55_1, arg_55_2)
+			for iter_55_0, iter_55_1 in ipairs(arg_55_0) do
+				if table.contains(var_36_9, iter_55_1) then
 					BattleVertify.cloneShipVertiry = true
 				end
 
-				var_36_5[#var_36_5 + 1] = iter_60_1
+				var_36_9[#var_36_9 + 1] = iter_55_1
 
-				local var_60_0 = var_36_4:getShipById(iter_60_1)
-				local var_60_1 = var_0_1(var_36_1, var_60_0, nil, var_36_192)
+				local var_55_0 = var_36_8:getShipById(iter_55_1)
+				local var_55_1 = var_0_1(var_36_1, var_55_0, nil, var_36_196)
 
-				table.insert(arg_60_1, var_60_0)
-				table.insert(arg_60_2, var_60_1)
+				table.insert(arg_55_1, var_55_0)
+				table.insert(arg_55_2, var_55_1)
 			end
 		end
 
-		local var_36_201 = var_36_196:getTeamByName(TeamType.Main)
-		local var_36_202 = var_36_196:getTeamByName(TeamType.Vanguard)
-		local var_36_203 = var_36_196:getTeamByName(TeamType.Submarine)
+		local var_36_205 = var_36_200:getTeamByName(TeamType.Main)
+		local var_36_206 = var_36_200:getTeamByName(TeamType.Vanguard)
+		local var_36_207 = var_36_200:getTeamByName(TeamType.Submarine)
 
-		var_36_200(var_36_201, var_36_197, var_36_0.MainUnitList)
-		var_36_200(var_36_202, var_36_198, var_36_0.VanguardUnitList)
-		var_36_200(var_36_203, var_36_199, var_36_0.SubUnitList)
-		arg_36_0.viewComponent:setFleet(var_36_197, var_36_198, var_36_199)
+		var_36_204(var_36_205, var_36_201, var_36_0.MainUnitList)
+		var_36_204(var_36_206, var_36_202, var_36_0.VanguardUnitList)
+		var_36_204(var_36_207, var_36_203, var_36_0.SubUnitList)
+		arg_36_0.viewComponent:setFleet(var_36_201, var_36_202, var_36_203)
 
 		if BATTLE_DEBUG and BATTLE_FREE_SUBMARINE then
-			local var_36_204 = var_36_193:getFleetById(11)
-			local var_36_205 = var_36_204:getTeamByName(TeamType.Submarine)
+			local var_36_208 = var_36_197:getFleetById(11)
+			local var_36_209 = var_36_208:getTeamByName(TeamType.Submarine)
 
-			if #var_36_205 > 0 then
+			if #var_36_209 > 0 then
 				var_36_0.SubFlag = 1
 				var_36_0.TotalSubAmmo = 1
 
-				local var_36_206 = _.values(var_36_204:getCommanders())
+				local var_36_210 = _.values(var_36_208:getCommanders())
 
-				var_36_0.SubCommanderList = var_36_204:buildBattleBuffList()
+				var_36_0.SubCommanderList = var_36_208:buildBattleBuffList()
 
-				for iter_36_68, iter_36_69 in ipairs(var_36_205) do
-					local var_36_207 = var_36_4:getShipById(iter_36_69)
-					local var_36_208 = var_0_1(var_36_1, var_36_207, var_36_206, var_36_192)
+				for iter_36_70, iter_36_71 in ipairs(var_36_209) do
+					local var_36_211 = var_36_8:getShipById(iter_36_71)
+					local var_36_212 = var_0_1(var_36_1, var_36_211, var_36_210, var_36_196)
 
-					table.insert(var_36_199, var_36_207)
-					table.insert(var_36_0.SubUnitList, var_36_208)
+					table.insert(var_36_203, var_36_211)
+					table.insert(var_36_0.SubUnitList, var_36_212)
 				end
 			end
 		end
 	end
 
 	if var_36_1 == SYSTEM_WORLD then
-		local var_36_209 = nowWorld()
-		local var_36_210 = var_36_209:GetActiveMap()
-		local var_36_211 = var_36_210:GetFleet()
-		local var_36_212 = var_36_210:GetCell(var_36_211.row, var_36_211.column):GetStageEnemy()
-		local var_36_213 = pg.world_expedition_data[arg_36_0.contextData.stageId]
-		local var_36_214 = var_36_209:GetWorldMapDifficultyBuffLevel()
+		local var_36_213 = nowWorld()
+		local var_36_214 = var_36_213:GetActiveMap()
+		local var_36_215 = var_36_214:GetFleet()
+		local var_36_216 = var_36_214:GetCell(var_36_215.row, var_36_215.column):GetStageEnemy()
+		local var_36_217 = pg.world_expedition_data[arg_36_0.contextData.stageId]
+		local var_36_218 = var_36_213:GetWorldMapDifficultyBuffLevel()
 
 		var_36_0.EnemyMapRewards = {
-			var_36_214[1] * (1 + var_36_213.expedition_sairenvalueA / 10000),
-			var_36_214[2] * (1 + var_36_213.expedition_sairenvalueB / 10000),
-			var_36_214[3] * (1 + var_36_213.expedition_sairenvalueC / 10000)
+			var_36_218[1] * (1 + var_36_217.expedition_sairenvalueA / 10000),
+			var_36_218[2] * (1 + var_36_217.expedition_sairenvalueB / 10000),
+			var_36_218[3] * (1 + var_36_217.expedition_sairenvalueC / 10000)
 		}
-		var_36_0.FleetMapRewards = var_36_209:GetWorldMapBuffLevel()
+		var_36_0.FleetMapRewards = var_36_213:GetWorldMapBuffLevel()
 	end
 
 	var_36_0.RivalMainUnitList, var_36_0.RivalVanguardUnitList = {}, {}
 
-	local var_36_215
+	local var_36_219
 
 	if var_36_1 == SYSTEM_DUEL and arg_36_0.contextData.rivalId then
-		local var_36_216 = getProxy(MilitaryExerciseProxy)
+		local var_36_220 = getProxy(MilitaryExerciseProxy)
 
-		var_36_215 = var_36_216:getRivalById(arg_36_0.contextData.rivalId)
-		arg_36_0.oldRank = var_36_216:getSeasonInfo()
+		var_36_219 = var_36_220:getRivalById(arg_36_0.contextData.rivalId)
+		arg_36_0.oldRank = var_36_220:getSeasonInfo()
 	end
 
-	if var_36_215 then
-		var_36_0.RivalVO = var_36_215
+	if var_36_219 then
+		var_36_0.RivalVO = var_36_219
 
-		local var_36_217 = 0
+		local var_36_221 = 0
 
-		for iter_36_70, iter_36_71 in ipairs(var_36_215.mainShips) do
-			var_36_217 = var_36_217 + iter_36_71.level
+		for iter_36_72, iter_36_73 in ipairs(var_36_219.mainShips) do
+			var_36_221 = var_36_221 + iter_36_73.level
 		end
 
-		for iter_36_72, iter_36_73 in ipairs(var_36_215.vanguardShips) do
-			var_36_217 = var_36_217 + iter_36_73.level
+		for iter_36_74, iter_36_75 in ipairs(var_36_219.vanguardShips) do
+			var_36_221 = var_36_221 + iter_36_75.level
 		end
 
 		BattleVertify = BattleVertify or {}
-		BattleVertify.rivalLevel = var_36_217
+		BattleVertify.rivalLevel = var_36_221
 
-		for iter_36_74, iter_36_75 in ipairs(var_36_215.mainShips) do
-			if not iter_36_75.hpRant or iter_36_75.hpRant > 0 then
-				local var_36_218 = var_0_1(var_36_1, iter_36_75, nil, true)
-
-				if iter_36_75.hpRant then
-					var_36_218.initHPRate = iter_36_75.hpRant * 0.0001
-				end
-
-				table.insert(var_36_0.RivalMainUnitList, var_36_218)
-			end
-		end
-
-		for iter_36_76, iter_36_77 in ipairs(var_36_215.vanguardShips) do
+		for iter_36_76, iter_36_77 in ipairs(var_36_219.mainShips) do
 			if not iter_36_77.hpRant or iter_36_77.hpRant > 0 then
-				local var_36_219 = var_0_1(var_36_1, iter_36_77, nil, true)
+				local var_36_222 = var_0_1(var_36_1, iter_36_77, nil, true)
 
 				if iter_36_77.hpRant then
-					var_36_219.initHPRate = iter_36_77.hpRant * 0.0001
+					var_36_222.initHPRate = iter_36_77.hpRant * 0.0001
 				end
 
-				table.insert(var_36_0.RivalVanguardUnitList, var_36_219)
+				table.insert(var_36_0.RivalMainUnitList, var_36_222)
+			end
+		end
+
+		for iter_36_78, iter_36_79 in ipairs(var_36_219.vanguardShips) do
+			if not iter_36_79.hpRant or iter_36_79.hpRant > 0 then
+				local var_36_223 = var_0_1(var_36_1, iter_36_79, nil, true)
+
+				if iter_36_79.hpRant then
+					var_36_223.initHPRate = iter_36_79.hpRant * 0.0001
+				end
+
+				table.insert(var_36_0.RivalVanguardUnitList, var_36_223)
 			end
 		end
 	end
 
-	local var_36_220 = arg_36_0.contextData.prefabFleet.main_unitList
-	local var_36_221 = arg_36_0.contextData.prefabFleet.vanguard_unitList
-	local var_36_222 = arg_36_0.contextData.prefabFleet.submarine_unitList
+	local var_36_224 = arg_36_0.contextData.prefabFleet.main_unitList
+	local var_36_225 = arg_36_0.contextData.prefabFleet.vanguard_unitList
+	local var_36_226 = arg_36_0.contextData.prefabFleet.submarine_unitList
 
-	if var_36_220 then
-		for iter_36_78, iter_36_79 in ipairs(var_36_220) do
-			local var_36_223 = {}
-
-			for iter_36_80, iter_36_81 in ipairs(iter_36_79.equipment) do
-				var_36_223[#var_36_223 + 1] = {
-					skin = 0,
-					id = iter_36_81
-				}
-			end
-
-			local var_36_224 = {
-				id = iter_36_79.id,
-				tmpID = iter_36_79.configId,
-				skinId = iter_36_79.skinId,
-				level = iter_36_79.level,
-				equipment = var_36_223,
-				properties = iter_36_79.properties,
-				baseProperties = iter_36_79.properties,
-				proficiency = {
-					1,
-					1,
-					1
-				},
-				skills = iter_36_79.skills
-			}
-
-			table.insert(var_36_0.MainUnitList, var_36_224)
-		end
-	end
-
-	if var_36_221 then
-		for iter_36_82, iter_36_83 in ipairs(var_36_221) do
-			local var_36_225 = {}
-
-			for iter_36_84, iter_36_85 in ipairs(iter_36_83.equipment) do
-				var_36_225[#var_36_225 + 1] = {
-					skin = 0,
-					id = iter_36_85
-				}
-			end
-
-			local var_36_226 = {
-				id = iter_36_83.id,
-				tmpID = iter_36_83.configId,
-				skinId = iter_36_83.skinId,
-				level = iter_36_83.level,
-				equipment = var_36_225,
-				properties = iter_36_83.properties,
-				baseProperties = iter_36_83.properties,
-				proficiency = {
-					1,
-					1,
-					1
-				},
-				skills = iter_36_83.skills
-			}
-
-			table.insert(var_36_0.VanguardUnitList, var_36_226)
-		end
-	end
-
-	if var_36_222 then
-		for iter_36_86, iter_36_87 in ipairs(var_36_222) do
+	if var_36_224 then
+		for iter_36_80, iter_36_81 in ipairs(var_36_224) do
 			local var_36_227 = {}
 
-			for iter_36_88, iter_36_89 in ipairs(iter_36_87.equipment) do
+			for iter_36_82, iter_36_83 in ipairs(iter_36_81.equipment) do
 				var_36_227[#var_36_227 + 1] = {
 					skin = 0,
-					id = iter_36_89
+					id = iter_36_83
 				}
 			end
 
 			local var_36_228 = {
-				id = iter_36_87.id,
-				tmpID = iter_36_87.configId,
-				skinId = iter_36_87.skinId,
-				level = iter_36_87.level,
+				id = iter_36_81.id,
+				tmpID = iter_36_81.configId,
+				skinId = iter_36_81.skinId,
+				level = iter_36_81.level,
 				equipment = var_36_227,
-				properties = iter_36_87.properties,
-				baseProperties = iter_36_87.properties,
+				properties = iter_36_81.properties,
+				baseProperties = iter_36_81.properties,
 				proficiency = {
 					1,
 					1,
 					1
 				},
-				skills = iter_36_87.skills
+				skills = iter_36_81.skills
 			}
 
-			table.insert(var_36_0.SubUnitList, var_36_228)
+			table.insert(var_36_0.MainUnitList, var_36_228)
+		end
+	end
+
+	if var_36_225 then
+		for iter_36_84, iter_36_85 in ipairs(var_36_225) do
+			local var_36_229 = {}
+
+			for iter_36_86, iter_36_87 in ipairs(iter_36_85.equipment) do
+				var_36_229[#var_36_229 + 1] = {
+					skin = 0,
+					id = iter_36_87
+				}
+			end
+
+			local var_36_230 = {
+				id = iter_36_85.id,
+				tmpID = iter_36_85.configId,
+				skinId = iter_36_85.skinId,
+				level = iter_36_85.level,
+				equipment = var_36_229,
+				properties = iter_36_85.properties,
+				baseProperties = iter_36_85.properties,
+				proficiency = {
+					1,
+					1,
+					1
+				},
+				skills = iter_36_85.skills
+			}
+
+			table.insert(var_36_0.VanguardUnitList, var_36_230)
+		end
+	end
+
+	if var_36_226 then
+		for iter_36_88, iter_36_89 in ipairs(var_36_226) do
+			local var_36_231 = {}
+
+			for iter_36_90, iter_36_91 in ipairs(iter_36_89.equipment) do
+				var_36_231[#var_36_231 + 1] = {
+					skin = 0,
+					id = iter_36_91
+				}
+			end
+
+			local var_36_232 = {
+				id = iter_36_89.id,
+				tmpID = iter_36_89.configId,
+				skinId = iter_36_89.skinId,
+				level = iter_36_89.level,
+				equipment = var_36_231,
+				properties = iter_36_89.properties,
+				baseProperties = iter_36_89.properties,
+				proficiency = {
+					1,
+					1,
+					1
+				},
+				skills = iter_36_89.skills
+			}
+
+			table.insert(var_36_0.SubUnitList, var_36_232)
 
 			if var_36_1 == SYSTEM_SIMULATION and #var_36_0.SubUnitList > 0 then
 				var_36_0.SubFlag = 1
@@ -1734,7 +1728,7 @@ function var_0_0.GenBattleData(arg_36_0)
 	end
 end
 
-function var_0_0.listNotificationInterests(arg_61_0)
+function var_0_0.listNotificationInterests(arg_56_0)
 	return {
 		GAME.FINISH_STAGE_DONE,
 		GAME.FINISH_STAGE_ERROR,
@@ -1751,133 +1745,133 @@ function var_0_0.listNotificationInterests(arg_61_0)
 	}
 end
 
-function var_0_0.handleNotification(arg_62_0, arg_62_1)
-	local var_62_0 = arg_62_1:getName()
-	local var_62_1 = arg_62_1:getBody()
-	local var_62_2 = ys.Battle.BattleState.GetInstance()
-	local var_62_3 = arg_62_0.contextData.system
+function var_0_0.handleNotification(arg_57_0, arg_57_1)
+	local var_57_0 = arg_57_1:getName()
+	local var_57_1 = arg_57_1:getBody()
+	local var_57_2 = ys.Battle.BattleState.GetInstance()
+	local var_57_3 = arg_57_0.contextData.system
 
-	if var_62_0 == GAME.FINISH_STAGE_DONE then
+	if var_57_0 == GAME.FINISH_STAGE_DONE then
 		pg.MsgboxMgr.GetInstance():hide()
 
-		local var_62_4 = var_62_1.system
+		local var_57_4 = var_57_1.system
 
-		if var_62_4 == SYSTEM_PROLOGUE then
+		if var_57_4 == SYSTEM_PROLOGUE then
 			ys.Battle.BattleState.GetInstance():Deactive()
-			arg_62_0:sendNotification(GAME.CHANGE_SCENE, SCENE.CREATE_PLAYER)
-		elseif var_62_4 == SYSTEM_PERFORM or var_62_4 == SYSTEM_SIMULATION then
+			arg_57_0:sendNotification(GAME.CHANGE_SCENE, SCENE.CREATE_PLAYER)
+		elseif var_57_4 == SYSTEM_PERFORM or var_57_4 == SYSTEM_SIMULATION then
 			ys.Battle.BattleState.GetInstance():Deactive()
-			arg_62_0.viewComponent:exitBattle()
+			arg_57_0.viewComponent:exitBattle()
 
-			if var_62_1.exitCallback then
-				var_62_1.exitCallback()
+			if var_57_1.exitCallback then
+				var_57_1.exitCallback()
 			end
 		else
-			local var_62_5 = BattleResultMediator.GetResultView(var_62_4)
-			local var_62_6 = {}
+			local var_57_5 = BattleResultMediator.GetResultView(var_57_4)
+			local var_57_6 = {}
 
-			if var_62_4 == SYSTEM_SCENARIO then
-				var_62_6 = getProxy(ChapterProxy):getActiveChapter().operationBuffList
+			if var_57_4 == SYSTEM_SCENARIO then
+				var_57_6 = getProxy(ChapterProxy):getActiveChapter().operationBuffList
 			end
 
-			arg_62_0:addSubLayers(Context.New({
+			arg_57_0:addSubLayers(Context.New({
 				mediator = NewBattleResultMediator,
 				viewComponent = NewBattleResultScene,
 				data = {
-					system = var_62_4,
-					rivalId = arg_62_0.contextData.rivalId,
-					mainFleetId = arg_62_0.contextData.mainFleetId,
-					stageId = arg_62_0.contextData.stageId,
-					oldMainShips = arg_62_0.mainShips or {},
-					oldPlayer = arg_62_0.player,
-					oldRank = arg_62_0.oldRank,
-					statistics = var_62_1.statistics,
-					score = var_62_1.score,
-					drops = var_62_1.drops,
-					bossId = var_62_1.bossId,
-					name = var_62_1.name,
-					prefabFleet = var_62_1.prefabFleet,
-					commanderExps = var_62_1.commanderExps,
-					actId = arg_62_0.contextData.actId,
-					result = var_62_1.result,
-					extraDrops = var_62_1.extraDrops,
-					extraBuffList = var_62_6,
-					isLastBonus = var_62_1.isLastBonus,
-					continuousBattleTimes = arg_62_0.contextData.continuousBattleTimes,
-					totalBattleTimes = arg_62_0.contextData.totalBattleTimes,
-					mode = arg_62_0.contextData.mode,
-					cmdArgs = arg_62_0.contextData.cmdArgs,
-					variableBuffList = arg_62_0.contextData.variableBuffList,
-					useVariableTicket = arg_62_0.contextData.useVariableTicket
+					system = var_57_4,
+					rivalId = arg_57_0.contextData.rivalId,
+					mainFleetId = arg_57_0.contextData.mainFleetId,
+					stageId = arg_57_0.contextData.stageId,
+					oldMainShips = arg_57_0.mainShips or {},
+					oldPlayer = arg_57_0.player,
+					oldRank = arg_57_0.oldRank,
+					statistics = var_57_1.statistics,
+					score = var_57_1.score,
+					drops = var_57_1.drops,
+					bossId = var_57_1.bossId,
+					name = var_57_1.name,
+					prefabFleet = var_57_1.prefabFleet,
+					commanderExps = var_57_1.commanderExps,
+					actId = arg_57_0.contextData.actId,
+					result = var_57_1.result,
+					extraDrops = var_57_1.extraDrops,
+					extraBuffList = var_57_6,
+					isLastBonus = var_57_1.isLastBonus,
+					continuousBattleTimes = arg_57_0.contextData.continuousBattleTimes,
+					totalBattleTimes = arg_57_0.contextData.totalBattleTimes,
+					mode = arg_57_0.contextData.mode,
+					cmdArgs = arg_57_0.contextData.cmdArgs,
+					variableBuffList = arg_57_0.contextData.variableBuffList,
+					useVariableTicket = arg_57_0.contextData.useVariableTicket
 				}
 			}))
 		end
-	elseif var_62_0 == GAME.STORY_BEGIN then
-		var_62_2:Pause()
-	elseif var_62_0 == GAME.STORY_END then
-		var_62_2:Resume()
-	elseif var_62_0 == GAME.START_GUIDE then
-		var_62_2:Pause()
-	elseif var_62_0 == GAME.END_GUIDE then
-		var_62_2:Resume()
-	elseif var_62_0 == GAME.PAUSE_BATTLE then
-		if not var_62_2:IsPause() then
-			arg_62_0:onPauseBtn()
+	elseif var_57_0 == GAME.STORY_BEGIN then
+		var_57_2:Pause()
+	elseif var_57_0 == GAME.STORY_END then
+		var_57_2:Resume()
+	elseif var_57_0 == GAME.START_GUIDE then
+		var_57_2:Pause()
+	elseif var_57_0 == GAME.END_GUIDE then
+		var_57_2:Resume()
+	elseif var_57_0 == GAME.PAUSE_BATTLE then
+		if not var_57_2:IsPause() then
+			arg_57_0:onPauseBtn()
 		end
-	elseif var_62_0 == GAME.RESUME_BATTLE then
-		var_62_2:Resume()
-	elseif var_62_0 == GAME.FINISH_STAGE_ERROR then
-		local var_62_7 = getProxy(ContextProxy)
-		local var_62_8 = var_62_7:getContextByMediator(DailyLevelMediator)
-		local var_62_9 = var_62_7:getContextByMediator(LevelMediator2)
-		local var_62_10 = var_62_7:getContextByMediator(ChallengeMainMediator)
-		local var_62_11 = var_62_7:getContextByMediator(ActivityBossMediatorTemplate)
+	elseif var_57_0 == GAME.RESUME_BATTLE then
+		var_57_2:Resume()
+	elseif var_57_0 == GAME.FINISH_STAGE_ERROR then
+		local var_57_7 = getProxy(ContextProxy)
+		local var_57_8 = var_57_7:getContextByMediator(DailyLevelMediator)
+		local var_57_9 = var_57_7:getContextByMediator(LevelMediator2)
+		local var_57_10 = var_57_7:getContextByMediator(ChallengeMainMediator)
+		local var_57_11 = var_57_7:getContextByMediator(ActivityBossMediatorTemplate)
 
-		if var_62_8 then
-			local var_62_12 = var_62_8:getContextByMediator(PreCombatMediator)
+		if var_57_8 then
+			local var_57_12 = var_57_8:getContextByMediator(PreCombatMediator)
 
-			var_62_8:removeChild(var_62_12)
-		elseif var_62_10 then
-			local var_62_13 = var_62_10:getContextByMediator(ChallengePreCombatMediator)
+			var_57_8:removeChild(var_57_12)
+		elseif var_57_10 then
+			local var_57_13 = var_57_10:getContextByMediator(ChallengePreCombatMediator)
 
-			var_62_10:removeChild(var_62_13)
-		elseif var_62_9 then
-			if var_62_3 == SYSTEM_DUEL then
+			var_57_10:removeChild(var_57_13)
+		elseif var_57_9 then
+			if var_57_3 == SYSTEM_DUEL then
 				-- block empty
-			elseif var_62_3 == SYSTEM_SCENARIO then
-				local var_62_14 = var_62_9:getContextByMediator(ChapterPreCombatMediator)
+			elseif var_57_3 == SYSTEM_SCENARIO then
+				local var_57_14 = var_57_9:getContextByMediator(ChapterPreCombatMediator)
 
-				var_62_9:removeChild(var_62_14)
-			elseif var_62_3 ~= SYSTEM_PERFORM and var_62_3 ~= SYSTEM_SIMULATION then
-				local var_62_15 = var_62_9:getContextByMediator(PreCombatMediator)
+				var_57_9:removeChild(var_57_14)
+			elseif var_57_3 ~= SYSTEM_PERFORM and var_57_3 ~= SYSTEM_SIMULATION then
+				local var_57_15 = var_57_9:getContextByMediator(PreCombatMediator)
 
-				if var_62_15 then
-					var_62_9:removeChild(var_62_15)
+				if var_57_15 then
+					var_57_9:removeChild(var_57_15)
 				end
 			end
-		elseif var_62_11 then
-			local var_62_16 = var_62_11:getContextByMediator(PreCombatMediator)
+		elseif var_57_11 then
+			local var_57_16 = var_57_11:getContextByMediator(PreCombatMediator)
 
-			if var_62_16 then
-				var_62_11:removeChild(var_62_16)
+			if var_57_16 then
+				var_57_11:removeChild(var_57_16)
 			end
 		end
 
-		arg_62_0:sendNotification(GAME.GO_BACK)
-	elseif var_62_0 == var_0_0.CLOSE_CHAT then
-		arg_62_0.viewComponent:OnCloseChat()
-	elseif var_62_0 == var_0_0.HIDE_ALL_BUTTONS then
+		arg_57_0:sendNotification(GAME.GO_BACK)
+	elseif var_57_0 == var_0_0.CLOSE_CHAT then
+		arg_57_0.viewComponent:OnCloseChat()
+	elseif var_57_0 == var_0_0.HIDE_ALL_BUTTONS then
 		ys.Battle.BattleState.GetInstance():GetProxyByName(ys.Battle.BattleDataProxy.__name):DispatchEvent(ys.Event.New(ys.Battle.BattleEvent.HIDE_INTERACTABLE_BUTTONS, {
-			isActive = var_62_1
+			isActive = var_57_1
 		}))
-	elseif var_62_0 == GAME.QUIT_BATTLE then
-		var_62_2:Stop()
-	elseif var_62_0 == var_0_0.UPDATE_AUTO_COUNT then
-		arg_62_0:updateAutoCount(var_62_1)
+	elseif var_57_0 == GAME.QUIT_BATTLE then
+		var_57_2:Stop()
+	elseif var_57_0 == var_0_0.UPDATE_AUTO_COUNT then
+		arg_57_0:updateAutoCount(var_57_1)
 	end
 end
 
-function var_0_0.remove(arg_63_0)
+function var_0_0.remove(arg_58_0)
 	pg.BrightnessMgr.GetInstance():SetScreenNeverSleep(false)
 end
 

@@ -8009,7 +8009,7 @@ _G.pg.base.gametip.commander_skill_point_noengough = {
 	tip = "This Meowfficer does not have any Talent Points.",
 }
 _G.pg.base.gametip.buildship_new_tip = {
-	tip = "Get Azuchi guaranteed with every 200 event builds (can be done up to 4 times)!",
+	tip = "Get Normandie guaranteed with every 200 event builds (can be done up to 4 times)!",
 }
 _G.pg.base.gametip.buildship_heavy_tip = {
 	tip = "Unzen and Owari added to standard build pool!",

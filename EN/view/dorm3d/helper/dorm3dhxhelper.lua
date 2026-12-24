@@ -341,16 +341,21 @@ end
 function var_0_0.GetHolyLightScreenShotInfo(arg_22_0)
 	local var_22_0 = {}
 	local var_22_1 = {}
+	local var_22_2 = not SystemInfo.graphicsUVStartsAtTop
 
 	for iter_22_0 = 0, arg_22_0.childCount - 1 do
-		local var_22_2 = arg_22_0:GetChild(iter_22_0).gameObject
+		local var_22_3 = arg_22_0:GetChild(iter_22_0).gameObject
 
-		if isActive(var_22_2) then
-			local var_22_3, var_22_4, var_22_5 = var_22_2:GetComponent(typeof(HolyLightController)):GetScreenShotInfo(nil, nil)
+		if isActive(var_22_3) then
+			local var_22_4, var_22_5, var_22_6 = var_22_3:GetComponent(typeof(HolyLightController)):GetScreenShotInfo(nil, nil)
 
-			if var_22_3 then
-				table.insert(var_22_0, var_22_4)
-				table.insert(var_22_1, var_22_5)
+			if var_22_4 then
+				if var_22_2 then
+					var_22_5.w = 1 - var_22_5.w - var_22_5.y
+				end
+
+				table.insert(var_22_0, var_22_5)
+				table.insert(var_22_1, var_22_6)
 			end
 		end
 	end

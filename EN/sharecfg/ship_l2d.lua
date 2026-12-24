@@ -3097,6 +3097,7 @@ pg.ship_l2d.all = {
 	30510382,
 	30510383,
 	30510384,
+	30510385,
 	30510386,
 	10720101,
 	10720102,
@@ -4111,10 +4112,6 @@ pg.ship_l2d.all = {
 	20607474,
 	20607475,
 	20607476,
-	20607477,
-	20607478,
-	20607479,
-	20607480,
 	80110101,
 	80110102,
 	80110103,
@@ -4313,6 +4310,7 @@ pg.ship_l2d.all = {
 	129901163,
 	129901164,
 	129901165,
+	129901166,
 	49911101,
 	49911102,
 	49911103,
@@ -176132,11 +176130,9 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			4
 		},
 		action_trigger = {
-			circle = true,
-			target = 1,
 			type = 2
 		}
 	}
@@ -176173,7 +176169,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			4
 		},
 		react_condition = {
 			idle_on = {
@@ -176193,6 +176189,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}
@@ -180634,7 +180631,7 @@ end)()
 		shop_action = 0,
 		id = 30510383,
 		offset_y = 0,
-		revert_smooth = 0,
+		revert_smooth = 100,
 		limit_time = 0.2,
 		parts_data = "",
 		relation_parameter = "",
@@ -180642,31 +180639,22 @@ end)()
 		gyro = 0,
 		gyro_x = 0,
 		ignore_action = 1,
-		parameter = "touch_drag7",
+		parameter = "empty",
 		save_parameter = 0,
 		revert_idle_index = "",
 		gyro_z = 0,
-		smooth = 0,
+		smooth = 100,
 		start_value = 0,
 		range_abs = 1,
 		offset_circle = "",
 		range = {
-			1,
-			3
+			0,
+			999
 		},
 		action_trigger = {
-			type = 2,
-			action_list = {
-				{
-					target = 1
-				},
-				{
-					target = 2
-				},
-				{
-					target = 3
-				}
-			}
+			circle = true,
+			target = 1,
+			type = 2
 		}
 	}
 	pg.base.ship_l2d[30510384] = {
@@ -180710,6 +180698,58 @@ end)()
 			circle = true,
 			target = 1,
 			type = 2
+		}
+	}
+	pg.base.ship_l2d[30510385] = {
+		offset_x = 0,
+		gyro_y = 0,
+		action_trigger_active = "",
+		drag_direct = 0,
+		react_condition = "",
+		revert_action_index = 0,
+		draw_able_name = "",
+		ship_skin_id = 305103,
+		mode = 1,
+		react_pos_y = 0,
+		revert = -1,
+		react_pos_x = 0,
+		shop_action = 0,
+		id = 30510385,
+		offset_y = 0,
+		revert_smooth = 100,
+		limit_time = 0.2,
+		parts_data = "",
+		relation_parameter = "",
+		ignore_react = 1,
+		gyro = 0,
+		gyro_x = 0,
+		ignore_action = 1,
+		parameter = "touch_drag7",
+		save_parameter = 0,
+		revert_idle_index = "",
+		gyro_z = 0,
+		smooth = 100,
+		start_value = 0,
+		range_abs = 1,
+		offset_circle = "",
+		range = {
+			0,
+			999
+		},
+		listener_data = {
+			type = 2,
+			change = {
+				{
+					1,
+					{
+						"TouchDrag7"
+					},
+					1
+				}
+			}
+		},
+		action_trigger = {
+			type = 7
 		}
 	}
 	pg.base.ship_l2d[30510386] = {
@@ -180946,6 +180986,8 @@ end)()
 			type = 2
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[10720105] = {
 		listener_data = "",
 		offset_x = 0,
@@ -180988,8 +181030,6 @@ end)()
 			type = 2
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[10720106] = {
 		listener_data = "",
 		offset_x = 0,
@@ -186305,6 +186345,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[20712235] = {
 		listener_data = "",
 		offset_x = 0,
@@ -186351,8 +186393,6 @@ end)()
 			ignore = {}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[20712236] = {
 		listener_data = "",
 		offset_x = 0,
@@ -191665,6 +191705,8 @@ end)()
 			type = 2
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[40314305] = {
 		listener_data = "",
 		offset_x = 0,
@@ -191707,8 +191749,6 @@ end)()
 			type = 2
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[40314306] = {
 		listener_data = "",
 		offset_x = 0,
@@ -197004,6 +197044,8 @@ end)()
 			type = 7
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[40314405] = {
 		offset_x = 0,
 		gyro_y = 0,
@@ -197065,8 +197107,6 @@ end)()
 			type = 7
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[40314406] = {
 		offset_x = 0,
 		gyro_y = 0,
@@ -202212,6 +202252,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[30409127] = {
 		listener_data = "",
 		offset_x = 0,
@@ -202271,8 +202313,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[30409128] = {
 		listener_data = "",
 		offset_x = 0,
@@ -207691,6 +207731,8 @@ end)()
 			ignore = {}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[960003262] = {
 		listener_data = "",
 		offset_x = 0,
@@ -207753,8 +207795,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[960003263] = {
 		offset_x = 0,
 		gyro_y = 0,
@@ -212856,6 +212896,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[29903535] = {
 		listener_data = "",
 		offset_x = 0,
@@ -212915,8 +212957,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[29903536] = {
 		listener_data = "",
 		offset_x = 0,
@@ -216017,7 +216057,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -216032,6 +216072,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}
@@ -216069,7 +216110,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -216084,6 +216125,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}
@@ -218306,6 +218348,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[960019142] = {
 		listener_data = "",
 		offset_x = 0,
@@ -218365,8 +218409,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[960019143] = {
 		listener_data = "",
 		offset_x = 0,
@@ -223763,6 +223805,8 @@ end)()
 			1
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[69902201] = {
 		listener_data = "",
 		offset_x = 0,
@@ -223810,8 +223854,6 @@ end)()
 			type = 2
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[69902202] = {
 		listener_data = "",
 		offset_x = 0,
@@ -229018,6 +229060,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[70213140] = {
 		listener_data = "",
 		offset_x = 0,
@@ -229077,8 +229121,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[70213141] = {
 		listener_data = "",
 		offset_x = 0,
@@ -234453,6 +234495,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[20607468] = {
 		listener_data = "",
 		offset_x = 0,
@@ -234499,8 +234543,6 @@ end)()
 			ignore = {}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[20607469] = {
 		listener_data = "",
 		offset_x = 0,
@@ -234849,12 +234891,12 @@ end)()
 		ship_skin_id = 206074,
 		mode = 1,
 		react_pos_y = 0,
-		revert = 100,
+		revert = 10,
 		react_pos_x = 0,
 		shop_action = 0,
 		id = 20607475,
 		offset_y = -250,
-		revert_smooth = 100,
+		revert_smooth = 10,
 		limit_time = 0.1,
 		parts_data = "",
 		relation_parameter = "",
@@ -234972,162 +235014,6 @@ end)()
 		},
 		action_trigger = {
 			type = 7
-		}
-	}
-	pg.base.ship_l2d[20607477] = {
-		listener_data = "",
-		offset_x = 0,
-		gyro_y = 0,
-		action_trigger_active = "",
-		drag_direct = 0,
-		react_condition = "",
-		revert_action_index = 0,
-		draw_able_name = "",
-		ship_skin_id = 206074,
-		mode = 2,
-		react_pos_y = 0,
-		action_trigger = "",
-		revert = -1,
-		react_pos_x = 10,
-		shop_action = 0,
-		id = 20607477,
-		offset_y = 0,
-		revert_smooth = 0,
-		limit_time = 0,
-		parts_data = "",
-		relation_parameter = "",
-		ignore_react = 0,
-		gyro = 0,
-		gyro_x = 0,
-		ignore_action = 0,
-		parameter = "Param500",
-		save_parameter = 0,
-		revert_idle_index = "",
-		gyro_z = 0,
-		smooth = 250,
-		start_value = 0,
-		range_abs = 0,
-		offset_circle = "",
-		range = {
-			-30,
-			30
-		}
-	}
-	pg.base.ship_l2d[20607478] = {
-		listener_data = "",
-		offset_x = 0,
-		gyro_y = 0,
-		action_trigger_active = "",
-		drag_direct = 0,
-		react_condition = "",
-		revert_action_index = 0,
-		draw_able_name = "",
-		ship_skin_id = 206074,
-		mode = 2,
-		react_pos_y = 10,
-		action_trigger = "",
-		revert = -1,
-		react_pos_x = 0,
-		shop_action = 0,
-		id = 20607478,
-		offset_y = 0,
-		revert_smooth = 0,
-		limit_time = 0,
-		parts_data = "",
-		relation_parameter = "",
-		ignore_react = 0,
-		gyro = 0,
-		gyro_x = 0,
-		ignore_action = 0,
-		parameter = "Param501",
-		save_parameter = 0,
-		revert_idle_index = "",
-		gyro_z = 0,
-		smooth = 250,
-		start_value = 0,
-		range_abs = 0,
-		offset_circle = "",
-		range = {
-			-30,
-			30
-		}
-	}
-	pg.base.ship_l2d[20607479] = {
-		listener_data = "",
-		offset_x = 0,
-		gyro_y = 0,
-		action_trigger_active = "",
-		drag_direct = 0,
-		react_condition = "",
-		revert_action_index = 0,
-		draw_able_name = "",
-		ship_skin_id = 206074,
-		mode = 2,
-		react_pos_y = 0,
-		action_trigger = "",
-		revert = -1,
-		react_pos_x = 10,
-		shop_action = 0,
-		id = 20607479,
-		offset_y = 0,
-		revert_smooth = 0,
-		limit_time = 0,
-		parts_data = "",
-		relation_parameter = "",
-		ignore_react = 0,
-		gyro = 0,
-		gyro_x = 0,
-		ignore_action = 0,
-		parameter = "Param504",
-		save_parameter = 0,
-		revert_idle_index = "",
-		gyro_z = 0,
-		smooth = 250,
-		start_value = 0,
-		range_abs = 0,
-		offset_circle = "",
-		range = {
-			-30,
-			30
-		}
-	}
-	pg.base.ship_l2d[20607480] = {
-		listener_data = "",
-		offset_x = 0,
-		gyro_y = 0,
-		action_trigger_active = "",
-		drag_direct = 0,
-		react_condition = "",
-		revert_action_index = 0,
-		draw_able_name = "",
-		ship_skin_id = 206074,
-		mode = 2,
-		react_pos_y = 10,
-		action_trigger = "",
-		revert = -1,
-		react_pos_x = 0,
-		shop_action = 0,
-		id = 20607480,
-		offset_y = 0,
-		revert_smooth = 0,
-		limit_time = 0,
-		parts_data = "",
-		relation_parameter = "",
-		ignore_react = 0,
-		gyro = 0,
-		gyro_x = 0,
-		ignore_action = 0,
-		parameter = "Param505",
-		save_parameter = 0,
-		revert_idle_index = "",
-		gyro_z = 0,
-		smooth = 250,
-		start_value = 0,
-		range_abs = 0,
-		offset_circle = "",
-		range = {
-			-30,
-			30
 		}
 	}
 	pg.base.ship_l2d[80110101] = {
@@ -239846,8 +239732,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[8050427] = {
 		listener_data = "",
 		offset_x = 0,
@@ -240025,6 +239909,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[8050430] = {
 		listener_data = "",
 		offset_x = 0,
@@ -242437,7 +242323,7 @@ end)()
 		id = 8050471,
 		offset_y = 0,
 		revert_smooth = 100,
-		limit_time = 1,
+		limit_time = 0.1,
 		parts_data = "",
 		relation_parameter = "",
 		ignore_react = 1,
@@ -243025,7 +242911,7 @@ end)()
 			1
 		},
 		action_trigger = {
-			action = "touch_drag14",
+			action = "touch_drag12",
 			type = 2
 		}
 	}
@@ -245386,8 +245272,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[129901156] = {
 		listener_data = "",
 		offset_x = 0,
@@ -245567,6 +245451,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[129901159] = {
 		listener_data = "",
 		offset_x = 0,
@@ -245791,6 +245677,52 @@ end)()
 		}
 	}
 	pg.base.ship_l2d[129901163] = {
+		listener_data = "",
+		offset_x = 0,
+		gyro_y = 0,
+		drag_direct = 0,
+		react_condition = "",
+		revert_action_index = 0,
+		draw_able_name = "TouchIdle31",
+		ship_skin_id = 1299011,
+		mode = 1,
+		react_pos_y = 0,
+		revert = -1,
+		react_pos_x = 0,
+		shop_action = 0,
+		id = 129901163,
+		offset_y = 0,
+		revert_smooth = 100,
+		limit_time = 0.1,
+		parts_data = "",
+		relation_parameter = "",
+		ignore_react = 1,
+		gyro = 0,
+		gyro_x = 0,
+		ignore_action = 1,
+		parameter = "Paramtouch_idle31",
+		save_parameter = 0,
+		revert_idle_index = "",
+		gyro_z = 0,
+		smooth = 100,
+		start_value = 0,
+		range_abs = 1,
+		offset_circle = "",
+		range = {
+			0,
+			1
+		},
+		action_trigger = {
+			action = "touch_idle31",
+			type = 2
+		},
+		action_trigger_active = {
+			idle = 0,
+			enable = {},
+			ignore = {}
+		}
+	}
+	pg.base.ship_l2d[129901164] = {
 		offset_x = 0,
 		gyro_y = 0,
 		action_trigger_active = "",
@@ -245799,12 +245731,12 @@ end)()
 		revert_action_index = 0,
 		draw_able_name = "",
 		ship_skin_id = 1299011,
-		mode = 2,
+		mode = 1,
 		react_pos_y = 0,
 		revert = -1,
 		react_pos_x = 0,
 		shop_action = 0,
-		id = 129901163,
+		id = 129901164,
 		offset_y = 0,
 		revert_smooth = 100,
 		limit_time = 0.1,
@@ -245832,9 +245764,17 @@ end)()
 				{
 					1,
 					{
+						"TouchDrag18",
+						"TouchDrag19"
+					},
+					0.5
+				},
+				{
+					1,
+					{
 						"TouchDrag16"
 					},
-					0.2
+					-0.5
 				},
 				{
 					2,
@@ -245849,7 +245789,7 @@ end)()
 			type = 7
 		}
 	}
-	pg.base.ship_l2d[129901164] = {
+	pg.base.ship_l2d[129901165] = {
 		offset_x = 0,
 		gyro_y = 0,
 		action_trigger_active = "",
@@ -245863,7 +245803,7 @@ end)()
 		revert = -1,
 		react_pos_x = 0,
 		shop_action = 0,
-		id = 129901164,
+		id = 129901165,
 		offset_y = 0,
 		revert_smooth = 100,
 		limit_time = 0.1,
@@ -245901,7 +245841,7 @@ end)()
 			type = 7
 		}
 	}
-	pg.base.ship_l2d[129901165] = {
+	pg.base.ship_l2d[129901166] = {
 		offset_x = 0,
 		gyro_y = 0,
 		action_trigger_active = "",
@@ -245915,7 +245855,7 @@ end)()
 		revert = -1,
 		react_pos_x = 0,
 		shop_action = 0,
-		id = 129901165,
+		id = 129901166,
 		offset_y = 0,
 		revert_smooth = 100,
 		limit_time = 0.1,
@@ -247127,7 +247067,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -250122,7 +250062,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -250137,6 +250077,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}
@@ -250168,7 +250109,7 @@ end)()
 		save_parameter = 0,
 		revert_idle_index = "",
 		gyro_z = 0,
-		smooth = 1500,
+		smooth = 1300,
 		start_value = 0,
 		range_abs = 1,
 		offset_circle = "",
@@ -250229,7 +250170,7 @@ end)()
 		save_parameter = 0,
 		revert_idle_index = "",
 		gyro_z = 0,
-		smooth = 1500,
+		smooth = 1300,
 		start_value = 0,
 		range_abs = 1,
 		offset_circle = "",
@@ -250290,7 +250231,7 @@ end)()
 		save_parameter = 0,
 		revert_idle_index = "",
 		gyro_z = 0,
-		smooth = 1500,
+		smooth = 1300,
 		start_value = 0,
 		range_abs = 1,
 		offset_circle = "",
@@ -250351,7 +250292,7 @@ end)()
 		save_parameter = 0,
 		revert_idle_index = "",
 		gyro_z = 0,
-		smooth = 1500,
+		smooth = 1300,
 		start_value = 0,
 		range_abs = 1,
 		offset_circle = "",
@@ -250762,8 +250703,6 @@ end)()
 			type = 2
 		}
 	}
-end)()
-;(function()
 	pg.base.ship_l2d[80503310] = {
 		listener_data = "",
 		offset_x = 0,
@@ -250848,6 +250787,8 @@ end)()
 			type = 2
 		}
 	}
+end)()
+;(function()
 	pg.base.ship_l2d[80503312] = {
 		listener_data = "",
 		offset_x = 0,
@@ -252363,10 +252304,12 @@ end)()
 			1
 		},
 		action_trigger = {
-			action = "touch_idle10",
+			target = 0,
+			action = "idle",
 			type = 2
 		},
 		action_trigger_active = {
+			idle_focus = 1,
 			idle = 10,
 			enable = {},
 			ignore = {
