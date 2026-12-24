@@ -1027,6 +1027,13 @@ function var_0_0.setParameterValue(arg_50_0, arg_50_1, arg_50_2)
 	if arg_50_2 then
 		arg_50_0.parameterSmooth = arg_50_2
 	end
+
+	if arg_50_0.actionTrigger.max_reset and arg_50_0.actionTrigger.max_reset == 1 and arg_50_0.parameterValue == arg_50_0.range[2] then
+		arg_50_0.parameterValue = arg_50_0.startValue
+		arg_50_0.parameterTargetValue = arg_50_0.startValue
+
+		print("达到最大值，参数重设为" .. arg_50_0.startValue)
+	end
 end
 
 function var_0_0.updateActiveState(arg_51_0)
