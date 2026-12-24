@@ -319,22 +319,58 @@ function var_0_0.DelDir(arg_20_0)
 	end
 end
 
-function var_0_0.GetDelRoomSize(arg_21_0, arg_21_1)
-	local var_21_0 = 0
-
-	for iter_21_0, iter_21_1 in ipairs(arg_21_1) do
-		local var_21_1 = var_0_1[iter_21_1] .. arg_21_0
-		local var_21_2 = var_0_0.GetFilePathList(var_21_1)
-
-		var_21_0 = var_21_0 + var_0_0.GetDormMgr():GetCacheFileSize(var_21_2)
+local function var_0_4(arg_21_0, arg_21_1)
+	if not arg_21_1 or #arg_21_1 == 0 then
+		return 0
 	end
 
-	return HashUtil.BytesToString(var_21_0)
+	local var_21_0 = arg_21_0.cachedHashPath
+
+	if not var_21_0 or not PathMgr.FileExists(var_21_0) then
+		return 0
+	end
+
+	local var_21_1 = {}
+	local var_21_2 = PathMgr.ReadAllLines(var_21_0):ToTable()
+
+	for iter_21_0, iter_21_1 in ipairs(var_21_2) do
+		local var_21_3, var_21_4 = string.match(iter_21_1, "^([^,]+),([^,]+)")
+
+		if var_21_3 then
+			local var_21_5 = tonumber(var_21_4)
+
+			if var_21_5 then
+				var_21_1[var_21_3] = var_21_5
+			end
+		end
+	end
+
+	local var_21_6 = 0
+
+	for iter_21_2, iter_21_3 in ipairs(arg_21_1) do
+		var_21_6 = var_21_6 + (var_21_1[iter_21_3] or 0)
+	end
+
+	return var_21_6
 end
 
-function var_0_0.DelRoom(arg_22_0, arg_22_1)
+function var_0_0.GetDelRoomSize(arg_22_0, arg_22_1)
+	local var_22_0 = 0
+	local var_22_1 = var_0_0.GetDormMgr()
+
 	for iter_22_0, iter_22_1 in ipairs(arg_22_1) do
-		var_0_0.DelDir(var_0_1[iter_22_1] .. arg_22_0)
+		local var_22_2 = var_0_1[iter_22_1] .. arg_22_0
+		local var_22_3 = var_0_0.GetFilePathList(var_22_2)
+
+		var_22_0 = var_22_0 + var_0_4(var_22_1, var_22_3)
+	end
+
+	return HashUtil.BytesToString(var_22_0)
+end
+
+function var_0_0.DelRoom(arg_23_0, arg_23_1)
+	for iter_23_0, iter_23_1 in ipairs(arg_23_1) do
+		var_0_0.DelDir(var_0_1[iter_23_1] .. arg_23_0)
 	end
 end
 

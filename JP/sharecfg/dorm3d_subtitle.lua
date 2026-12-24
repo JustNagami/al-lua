@@ -1586,7 +1586,7 @@ end)()
 	}
 	pg.base.dorm3d_subtitle[23010] = {
 		id = 23010,
-		subtitle = "指揮官様にもたれかかって、この曲を最後まで聴いても……いいかしら？"
+		subtitle = "指揮官様にもたれかかって、この曲を最後まで聴いても……"
 	}
 	pg.base.dorm3d_subtitle[23011] = {
 		id = 23011,
@@ -1698,6 +1698,6 @@ end)()
 	}
 	pg.base.dorm3d_subtitle[23042] = {
 		id = 23042,
-		subtitle = "いいの？"
+		subtitle = "いいかしら？"
 	}
 end)()
