@@ -476,6 +476,18 @@ function var_0_7.HandleWallCldWithBullet(arg_19_0, arg_19_1, arg_19_2)
 		if var_19_1.type == var_0_2.CldType.BULLET and var_19_1.Active == true and var_19_1.ImmuneCLD == false then
 			local var_19_2 = arg_19_0:GetBullet(var_19_1.UID)
 
+			if not var_19_2 and not arg_19_1._missingBulletTraceLogged then
+				arg_19_1._missingBulletTraceLogged = true
+
+				local var_19_3 = arg_19_2[iter_19_0]
+				local var_19_4 = arg_19_1:GetHost()
+				local var_19_5 = arg_19_0._proxy:GetWallList()
+				local var_19_6 = arg_19_0._proxy:GetBulletList()
+
+				originalPrint(string.format("[WallBulletTrace] frame=%s wallUID=%s wall=%s host=%s hostType=%s buff=%s effect=%s remaining=%s wallMatch=%s bulletUID=%s bullet=%s node=%s nodeData=%s area=%s active=%s immune=%s iff=%s index=%s count=%s cldSystem=%s proxy=%s bulletList=%s", tostring(Time.frameCount), tostring(arg_19_1:GetUniqueID()), tostring(arg_19_1), tostring(var_19_4), tostring(var_19_4 and var_19_4.__name), tostring(var_19_4 and var_19_4._buffID), tostring(var_19_4 and var_19_4._tempData and var_19_4._tempData.id), tostring(var_19_4 and var_19_4._count), tostring(var_19_5 and var_19_5[arg_19_1:GetUniqueID()] == arg_19_1), tostring(var_19_1.UID), tostring(var_19_2), tostring(var_19_3), tostring(var_19_1), tostring(var_19_3.area), tostring(var_19_1.Active), tostring(var_19_1.ImmuneCLD), tostring(var_19_1.IFF), tostring(iter_19_0), tostring(var_19_0), tostring(arg_19_0), tostring(arg_19_0._proxy), tostring(var_19_6)))
+				originalPrint(debug.traceback("[WallBulletTrace] active node without bullet", 2))
+			end
+
 			if not arg_19_0._proxy:HandleWallHitByBullet(arg_19_1, var_19_2) then
 				return
 			end

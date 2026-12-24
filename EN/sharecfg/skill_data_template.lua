@@ -396,6 +396,7 @@ pg.skill_data_template.all = {
 	61170,
 	61180,
 	61190,
+	61200,
 	7000,
 	9010,
 	9020,
@@ -14115,6 +14116,20 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[61200] = {
+		desc_get = "",
+		name = "Takeoff and Landing Training",
+		type = 0,
+		max_level = 0,
+		desc = "At the start of battle: increases the efficiency of all the equipper's aircraft by 5.0% (this effect does not stack; only the highest value is applied).",
+		id = 61200,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[7000] = {
 		desc_get = "",
 		name = "Rhine Drill",
@@ -14213,6 +14228,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[9036] = {
 		desc_get = "",
 		name = "Ultra Rainbow Hammer!",
@@ -14227,8 +14244,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[9037] = {
 		desc_get = "",
 		name = "Shining Ultra Rainbow Hammer!",
@@ -21185,6 +21200,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[10870] = {
 		desc_get = "",
 		name = "2nd Torpedo Squadron",
@@ -21246,8 +21263,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[10880] = {
 		desc_get = "",
 		name = "Lucky Lou",
@@ -29571,6 +29586,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[11860] = {
 		desc_get = "",
 		name = "Mark of Sirius",
@@ -29677,8 +29694,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[11870] = {
 		desc_get = "10s after the battle begins and every 35s (15s when fully upgraded) after that: fires a special guaranteed Critical Hit barrage towards the enemy farthest away from this ship. When your Royal Navy ships automatically fire their Main Guns, they have a higher chance of targetting the enemy hit by this barrage. The first time each battle the barrage is fired, its damage is increased by 80.0% (130.0% when fully upgraded.)",
 		name = "Divine Marksman ®",
@@ -39056,6 +39071,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[12930] = {
 		desc_get = "",
 		name = "Dido's Aria",
@@ -39117,8 +39134,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[12940] = {
 		desc_get = "",
 		name = "For the Queen",
@@ -48495,6 +48510,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[13930] = {
 		desc_get = "",
 		name = "Westward Trident",
@@ -48639,8 +48656,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[13940] = {
 		desc_get = "",
 		name = "Wolf Pack Formation - U-37",
@@ -59885,6 +59900,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[14940] = {
 		desc_get = "",
 		name = "I'll Give You A Head Start~",
@@ -60027,8 +60044,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[14950] = {
 		desc_get = "",
 		name = "Templar's Holy Advance",
@@ -71635,6 +71650,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[15940] = {
 		desc_get = "",
 		name = "Unstoppable Love",
@@ -71786,8 +71803,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[15950] = {
 		desc_get = "",
 		name = "Urd's Fate-Piercer",
@@ -83310,6 +83325,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[16950] = {
 		desc_get = "",
 		name = "Leyte Gulf's Witness",
@@ -83416,8 +83433,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[16960] = {
 		desc_get = "",
 		name = "Will of the Tribunal",
@@ -94685,6 +94700,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[150010] = {
 		desc_get = "",
 		name = "Sword of a New Era",
@@ -94782,8 +94799,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[150020] = {
 		desc_get = "",
 		name = "Attack Command: Holy Judgment",
@@ -106038,6 +106053,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[151000] = {
 		desc_get = "",
 		name = "Rule of Cool!",
@@ -106144,8 +106161,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[151010] = {
 		desc_get = "",
 		name = "Bad Girls in the House!",
@@ -117637,6 +117652,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[152090] = {
 		desc_get = "",
 		name = "Brilliance Through Refinement",
@@ -117779,8 +117796,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[152120] = {
 		desc_get = "",
 		name = "Dazzling Fan Dance",
@@ -129417,6 +129432,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[153030] = {
 		desc_get = "",
 		name = "Superheavy Firepower Network+",
@@ -129604,8 +129621,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[153060] = {
 		desc_get = "",
 		name = "Explosions are my Art",
@@ -139652,6 +139667,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[19370] = {
 		desc_get = "",
 		name = "Future Content ",
@@ -139666,8 +139683,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[19380] = {
 		desc_get = "",
 		name = "Sky-Rending Retribution",
@@ -147874,6 +147889,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[20221] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -147888,8 +147905,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[20222] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -149276,6 +149291,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[22221] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -149290,8 +149307,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[22222] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -150678,6 +150693,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[26122] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -150692,8 +150709,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[26211] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -152080,6 +152095,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[29311] = {
 		desc_get = "",
 		name = "All Out Assault Ⅰ",
@@ -152094,8 +152111,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[29312] = {
 		desc_get = "",
 		name = "All Out Assault Ⅱ",
@@ -153490,6 +153505,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[29822] = {
 		desc_get = "",
 		name = "All Out Assault II ",
@@ -153504,8 +153521,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[29831] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -154892,6 +154907,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[30352] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -154906,8 +154923,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[30361] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -157504,6 +157519,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[104010] = {
 		desc_get = "",
 		name = "Kizuna Beam",
@@ -157556,8 +157573,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[104020] = {
 		desc_get = "",
 		name = "Crisis Prevention!",
@@ -166474,6 +166489,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[108010] = {
 		desc_get = "",
 		name = "Grid Beam",
@@ -166580,8 +166597,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[108020] = {
 		desc_get = "",
 		name = "Slash & Circus",
@@ -174399,6 +174414,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[110370] = {
 		desc_get = "",
 		name = "Tachis - Hankane",
@@ -174413,8 +174430,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[111010] = {
 		desc_get = "",
 		name = "Go Go Vacuum-Kun!",
@@ -183472,6 +183487,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[180000] = {
 		desc_get = "",
 		name = "Steelsurge Concerto+",
@@ -183659,8 +183676,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[190000] = {
 		desc_get = "",
 		name = "Steelsurge Concerto",
@@ -189181,6 +189196,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[800510] = {
 		desc_get = "",
 		name = "Fury of Shattered Dreams",
@@ -189287,8 +189304,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[800520] = {
 		desc_get = "",
 		name = "Bulwark of Shattered Dreams",
@@ -194398,6 +194413,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[801052] = {
 		desc_get = "",
 		name = "Cinders of Hope - Kirov",
@@ -194414,8 +194431,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[801055] = {
 		desc_get = "",
 		name = "Cinders of Hope - Kirov",
@@ -199789,6 +199804,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[801597] = {
 		desc_get = "",
 		name = "Cinders of Hope - Bolzano II",
@@ -199805,8 +199822,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[801600] = {
 		desc_get = "",
 		name = "Shadow of Eternal Night",
@@ -205254,6 +205269,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[802160] = {
 		desc_get = "",
 		name = "Firepower Assessment",
@@ -205351,8 +205368,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[802171] = {
 		desc_get = "",
 		name = "Cinders of Hope - Köln I",
@@ -209422,6 +209437,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[902300] = {
 		desc_get = "",
 		name = "Torpedo Boost - Critical",
@@ -209436,8 +209453,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[902310] = {
 		desc_get = "",
 		name = "A Royal's Glory",
@@ -221046,6 +221061,8 @@ end)()
 			}
 		}
 	}
+end)()
+;(function()
 	pg.base.skill_data_template[1011250] = {
 		desc_get = "",
 		name = "Leyte Gulf's Blitz+",
@@ -221233,8 +221250,6 @@ end)()
 			}
 		}
 	}
-end)()
-;(function()
 	pg.base.skill_data_template[1010790] = {
 		desc_get = "",
 		name = "Fifth Carrier Division+",

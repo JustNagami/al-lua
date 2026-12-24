@@ -109,14 +109,17 @@ function var_0_0.getIcon(arg_9_0)
 		end,
 		[DROP_TYPE_ISLAND_SKIN] = function()
 			return arg_9_0:getConfig("icon_normal")
+		end,
+		[DROP_TYPE_CG] = function()
+			return "squareicon/" .. arg_9_0:getConfig("prefab")
 		end
 	}, function()
 		return arg_9_0:getConfig("icon")
 	end)
 end
 
-function var_0_0.getDefaultIcon(arg_24_0)
-	return switch(arg_24_0.type, {
+function var_0_0.getDefaultIcon(arg_25_0)
+	return switch(arg_25_0.type, {
 		[DROP_TYPE_DORM3D_FURNITURE] = function()
 			return "props/missing_icon_dorm"
 		end,
@@ -167,16 +170,16 @@ function var_0_0.getDefaultIcon(arg_24_0)
 	end)
 end
 
-function var_0_0.getIslandRarity(arg_41_0)
-	return switch(arg_41_0.type, {
+function var_0_0.getIslandRarity(arg_42_0)
+	return switch(arg_42_0.type, {
 		[DROP_TYPE_ISLAND_ITEM] = function()
-			return arg_41_0:getConfig("rarity")
+			return arg_42_0:getConfig("rarity")
 		end,
 		[DROP_TYPE_ISLAND_FURNITURE] = function()
-			return arg_41_0:getConfig("rarity")
+			return arg_42_0:getConfig("rarity")
 		end,
 		[DROP_TYPE_ISLAND_SPEEDUP_TICKET] = function()
-			return arg_41_0:getConfig("rarity")
+			return arg_42_0:getConfig("rarity")
 		end,
 		[DROP_TYPE_ISLAND_DRESS] = function()
 			return IslandItemRarity.ORANGE
@@ -195,143 +198,128 @@ function var_0_0.getIslandRarity(arg_41_0)
 	end)
 end
 
-function var_0_0.getCount(arg_50_0)
-	if arg_50_0.type == DROP_TYPE_OPERATION or arg_50_0.type == DROP_TYPE_LOVE_LETTER or arg_50_0.type == DROP_TYPE_GALLERY or MallActivity.IsStaffDrop(arg_50_0) then
+function var_0_0.getCount(arg_51_0)
+	if arg_51_0.type == DROP_TYPE_OPERATION or arg_51_0.type == DROP_TYPE_LOVE_LETTER or arg_51_0.type == DROP_TYPE_GALLERY or arg_51_0.type == DROP_TYPE_CG or MallActivity.IsStaffDrop(arg_51_0) then
 		return 1
 	else
-		return arg_50_0.count
+		return arg_51_0.count
 	end
 end
 
-function var_0_0.isLoveLetter(arg_51_0)
-	return arg_51_0.type == DROP_TYPE_LOVE_LETTER or arg_51_0.type == DROP_TYPE_ITEM and arg_51_0:getConfig("type") == Item.LOVE_LETTER_TYPE
+function var_0_0.isLoveLetter(arg_52_0)
+	return arg_52_0.type == DROP_TYPE_LOVE_LETTER or arg_52_0.type == DROP_TYPE_ITEM and arg_52_0:getConfig("type") == Item.LOVE_LETTER_TYPE
 end
 
-function var_0_0.getOwnedCount(arg_52_0)
-	return switch(arg_52_0.type, var_0_0.CountCase, var_0_0.CountDefault, arg_52_0)
+function var_0_0.getOwnedCount(arg_53_0)
+	return switch(arg_53_0.type, var_0_0.CountCase, var_0_0.CountDefault, arg_53_0)
 end
 
-function var_0_0.getOwnedLimit(arg_53_0)
-	return switch(arg_53_0.type, var_0_0.LimitCase, var_0_0.LimitDefault, arg_53_0)
+function var_0_0.getOwnedLimit(arg_54_0)
+	return switch(arg_54_0.type, var_0_0.LimitCase, var_0_0.LimitDefault, arg_54_0)
 end
 
-function var_0_0.getSubClass(arg_54_0)
-	return switch(arg_54_0.type, var_0_0.SubClassCase, var_0_0.SubClassDefault, arg_54_0)
+function var_0_0.getSubClass(arg_55_0)
+	return switch(arg_55_0.type, var_0_0.SubClassCase, var_0_0.SubClassDefault, arg_55_0)
 end
 
-function var_0_0.getDropRarity(arg_55_0)
-	return switch(arg_55_0.type, var_0_0.RarityCase, var_0_0.RarityDefault, arg_55_0)
+function var_0_0.getDropRarity(arg_56_0)
+	return switch(arg_56_0.type, var_0_0.RarityCase, var_0_0.RarityDefault, arg_56_0)
 end
 
-function var_0_0.getDropRarityDorm(arg_56_0)
-	return switch(arg_56_0.type, var_0_0.RarityCase, var_0_0.RarityDefaultDorm, arg_56_0)
+function var_0_0.getDropRarityDorm(arg_57_0)
+	return switch(arg_57_0.type, var_0_0.RarityCase, var_0_0.RarityDefaultDorm, arg_57_0)
 end
 
-function var_0_0.DropTrans(arg_57_0, ...)
-	return switch(arg_57_0.type, var_0_0.TransCase, var_0_0.TransDefault, arg_57_0, ...)
+function var_0_0.DropTrans(arg_58_0, ...)
+	return switch(arg_58_0.type, var_0_0.TransCase, var_0_0.TransDefault, arg_58_0, ...)
 end
 
-function var_0_0.AddItemOperation(arg_58_0)
-	return switch(arg_58_0.type, var_0_0.AddItemCase, var_0_0.AddItemDefault, arg_58_0)
+function var_0_0.AddItemOperation(arg_59_0)
+	return switch(arg_59_0.type, var_0_0.AddItemCase, var_0_0.AddItemDefault, arg_59_0)
 end
 
-function var_0_0.MsgboxIntroSet(arg_59_0, ...)
-	return switch(arg_59_0.type, var_0_0.MsgboxIntroCase, var_0_0.MsgboxIntroDefault, arg_59_0, ...)
+function var_0_0.MsgboxIntroSet(arg_60_0, ...)
+	return switch(arg_60_0.type, var_0_0.MsgboxIntroCase, var_0_0.MsgboxIntroDefault, arg_60_0, ...)
 end
 
-function var_0_0.UpdateDropTpl(arg_60_0, ...)
-	return switch(arg_60_0.type, var_0_0.UpdateDropCase, var_0_0.UpdateDropDefault, arg_60_0, ...)
+function var_0_0.UpdateDropTpl(arg_61_0, ...)
+	return switch(arg_61_0.type, var_0_0.UpdateDropCase, var_0_0.UpdateDropDefault, arg_61_0, ...)
 end
 
-function var_0_0.UpdateCustomDropTpl(arg_61_0, ...)
-	return switch(arg_61_0.type, var_0_0.UpdateCustomDropCase, var_0_0.UpdateCustomDropDefault, arg_61_0, ...)
+function var_0_0.UpdateCustomDropTpl(arg_62_0, ...)
+	return switch(arg_62_0.type, var_0_0.UpdateCustomDropCase, var_0_0.UpdateCustomDropDefault, arg_62_0, ...)
 end
 
 function var_0_0.InitSwitch()
 	var_0_0.inited = true
 	var_0_0.ConfigCase = {
-		[DROP_TYPE_RESOURCE] = function(arg_63_0)
-			local var_63_0 = Item.getConfigData(id2ItemId(arg_63_0.id))
-
-			arg_63_0.desc = var_63_0.display
-
-			return var_63_0
-		end,
-		[DROP_TYPE_ITEM] = function(arg_64_0)
-			local var_64_0 = Item.getConfigData(arg_64_0.id)
+		[DROP_TYPE_RESOURCE] = function(arg_64_0)
+			local var_64_0 = Item.getConfigData(id2ItemId(arg_64_0.id))
 
 			arg_64_0.desc = var_64_0.display
 
-			if var_64_0.type == Item.LOVE_LETTER_TYPE then
-				arg_64_0.desc = string.gsub(arg_64_0.desc, "$1", ShipGroup.getDefaultShipNameByGroupID(arg_64_0.extra))
-			end
-
 			return var_64_0
 		end,
-		[DROP_TYPE_VITEM] = function(arg_65_0)
+		[DROP_TYPE_ITEM] = function(arg_65_0)
 			local var_65_0 = Item.getConfigData(arg_65_0.id)
-
-			assert(var_65_0, arg_65_0.id)
 
 			arg_65_0.desc = var_65_0.display
 
+			if var_65_0.type == Item.LOVE_LETTER_TYPE then
+				arg_65_0.desc = string.gsub(arg_65_0.desc, "$1", ShipGroup.getDefaultShipNameByGroupID(arg_65_0.extra))
+			end
+
 			return var_65_0
 		end,
-		[DROP_TYPE_LOVE_LETTER] = function(arg_66_0)
+		[DROP_TYPE_VITEM] = function(arg_66_0)
 			local var_66_0 = Item.getConfigData(arg_66_0.id)
 
-			arg_66_0.desc = string.gsub(var_66_0.display, "$1", ShipGroup.getDefaultShipNameByGroupID(arg_66_0.count))
+			assert(var_66_0, arg_66_0.id)
+
+			arg_66_0.desc = var_66_0.display
 
 			return var_66_0
 		end,
-		[DROP_TYPE_EQUIP] = function(arg_67_0)
-			local var_67_0 = Equipment.getConfigData(arg_67_0.id)
+		[DROP_TYPE_LOVE_LETTER] = function(arg_67_0)
+			local var_67_0 = Item.getConfigData(arg_67_0.id)
 
-			arg_67_0.desc = var_67_0.descrip
+			arg_67_0.desc = string.gsub(var_67_0.display, "$1", ShipGroup.getDefaultShipNameByGroupID(arg_67_0.count))
 
 			return var_67_0
 		end,
-		[DROP_TYPE_SHIP] = function(arg_68_0)
-			local var_68_0 = pg.ship_data_statistics[arg_68_0.id]
-			local var_68_1, var_68_2, var_68_3 = ShipWordHelper.GetWordAndCV(var_68_0.skin_id, ShipWordHelper.WORD_TYPE_DROP)
+		[DROP_TYPE_EQUIP] = function(arg_68_0)
+			local var_68_0 = Equipment.getConfigData(arg_68_0.id)
 
-			arg_68_0.desc = var_68_3 or i18n("ship_drop_desc_default")
-			arg_68_0.ship = Ship.New({
-				configId = arg_68_0.id,
-				skin_id = arg_68_0.skinId,
-				propose = arg_68_0.propose
-			})
-			arg_68_0.ship.remoulded = arg_68_0.remoulded
-			arg_68_0.ship.virgin = arg_68_0.virgin
+			arg_68_0.desc = var_68_0.descrip
 
 			return var_68_0
 		end,
-		[DROP_TYPE_FURNITURE] = function(arg_69_0)
-			local var_69_0 = pg.furniture_data_template[arg_69_0.id]
+		[DROP_TYPE_SHIP] = function(arg_69_0)
+			local var_69_0 = pg.ship_data_statistics[arg_69_0.id]
+			local var_69_1, var_69_2, var_69_3 = ShipWordHelper.GetWordAndCV(var_69_0.skin_id, ShipWordHelper.WORD_TYPE_DROP)
 
-			arg_69_0.desc = var_69_0.describe
+			arg_69_0.desc = var_69_3 or i18n("ship_drop_desc_default")
+			arg_69_0.ship = Ship.New({
+				configId = arg_69_0.id,
+				skin_id = arg_69_0.skinId,
+				propose = arg_69_0.propose
+			})
+			arg_69_0.ship.remoulded = arg_69_0.remoulded
+			arg_69_0.ship.virgin = arg_69_0.virgin
 
 			return var_69_0
 		end,
-		[DROP_TYPE_SKIN] = function(arg_70_0)
-			local var_70_0 = pg.ship_skin_template[arg_70_0.id]
+		[DROP_TYPE_FURNITURE] = function(arg_70_0)
+			local var_70_0 = pg.furniture_data_template[arg_70_0.id]
 
-			if var_70_0.skin_type == ShipSkin.SKIN_TYPE_TB then
-				local var_70_1, var_70_2, var_70_3 = EducateCharWordHelper.GetWordAndCV(NewEducateHelper.GetSecIdBySkinId(arg_70_0.id), EducateCharWordHelper.WORD_KEY_LOGIN)
-
-				arg_70_0.desc = var_70_3
-			else
-				local var_70_4, var_70_5, var_70_6 = ShipWordHelper.GetWordAndCV(arg_70_0.id, ShipWordHelper.WORD_TYPE_DROP)
-
-				arg_70_0.desc = var_70_6
-			end
+			arg_70_0.desc = var_70_0.describe
 
 			return var_70_0
 		end,
-		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_71_0)
+		[DROP_TYPE_SKIN] = function(arg_71_0)
 			local var_71_0 = pg.ship_skin_template[arg_71_0.id]
 
-			if var_71_0.skin_type == ShipSKin.SKIN_TYPE_TB then
+			if var_71_0.skin_type == ShipSkin.SKIN_TYPE_TB then
 				local var_71_1, var_71_2, var_71_3 = EducateCharWordHelper.GetWordAndCV(NewEducateHelper.GetSecIdBySkinId(arg_71_0.id), EducateCharWordHelper.WORD_KEY_LOGIN)
 
 				arg_71_0.desc = var_71_3
@@ -343,331 +331,356 @@ function var_0_0.InitSwitch()
 
 			return var_71_0
 		end,
-		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_72_0)
-			local var_72_0 = pg.equip_skin_template[arg_72_0.id]
+		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_72_0)
+			local var_72_0 = pg.ship_skin_template[arg_72_0.id]
 
-			arg_72_0.desc = var_72_0.desc
+			if var_72_0.skin_type == ShipSKin.SKIN_TYPE_TB then
+				local var_72_1, var_72_2, var_72_3 = EducateCharWordHelper.GetWordAndCV(NewEducateHelper.GetSecIdBySkinId(arg_72_0.id), EducateCharWordHelper.WORD_KEY_LOGIN)
+
+				arg_72_0.desc = var_72_3
+			else
+				local var_72_4, var_72_5, var_72_6 = ShipWordHelper.GetWordAndCV(arg_72_0.id, ShipWordHelper.WORD_TYPE_DROP)
+
+				arg_72_0.desc = var_72_6
+			end
 
 			return var_72_0
 		end,
-		[DROP_TYPE_WORLD_ITEM] = function(arg_73_0)
-			local var_73_0 = pg.world_item_data_template[arg_73_0.id]
+		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_73_0)
+			local var_73_0 = pg.equip_skin_template[arg_73_0.id]
 
-			arg_73_0.desc = var_73_0.display
+			arg_73_0.desc = var_73_0.desc
 
 			return var_73_0
 		end,
-		[DROP_TYPE_ICON_FRAME] = function(arg_74_0)
-			local var_74_0 = pg.item_data_frame[arg_74_0.id]
+		[DROP_TYPE_WORLD_ITEM] = function(arg_74_0)
+			local var_74_0 = pg.world_item_data_template[arg_74_0.id]
 
-			arg_74_0.desc = var_74_0.desc
+			arg_74_0.desc = var_74_0.display
 
 			return var_74_0
 		end,
-		[DROP_TYPE_CHAT_FRAME] = function(arg_75_0)
-			return pg.item_data_chat[arg_75_0.id]
+		[DROP_TYPE_ICON_FRAME] = function(arg_75_0)
+			local var_75_0 = pg.item_data_frame[arg_75_0.id]
+
+			arg_75_0.desc = var_75_0.desc
+
+			return var_75_0
 		end,
-		[DROP_TYPE_SPWEAPON] = function(arg_76_0)
-			local var_76_0 = pg.spweapon_data_statistics[arg_76_0.id]
-
-			arg_76_0.desc = var_76_0.descrip
-
-			return var_76_0
+		[DROP_TYPE_CHAT_FRAME] = function(arg_76_0)
+			return pg.item_data_chat[arg_76_0.id]
 		end,
-		[DROP_TYPE_RYZA_DROP] = function(arg_77_0)
-			local var_77_0 = pg.activity_ryza_item[arg_77_0.id]
+		[DROP_TYPE_SPWEAPON] = function(arg_77_0)
+			local var_77_0 = pg.spweapon_data_statistics[arg_77_0.id]
 
-			arg_77_0.item = AtelierMaterial.New({
-				configId = arg_77_0.id
-			})
-			arg_77_0.desc = arg_77_0.item:GetDesc()
+			arg_77_0.desc = var_77_0.descrip
 
 			return var_77_0
 		end,
-		[DROP_TYPE_OPERATION] = function(arg_78_0)
-			arg_78_0.ship = getProxy(BayProxy):getShipById(arg_78_0.count)
+		[DROP_TYPE_RYZA_DROP] = function(arg_78_0)
+			local var_78_0 = pg.activity_ryza_item[arg_78_0.id]
 
-			local var_78_0 = pg.ship_data_statistics[arg_78_0.ship.configId]
-			local var_78_1, var_78_2, var_78_3 = ShipWordHelper.GetWordAndCV(var_78_0.skin_id, ShipWordHelper.WORD_TYPE_DROP)
-
-			arg_78_0.desc = var_78_3 or i18n("ship_drop_desc_default")
+			arg_78_0.item = AtelierMaterial.New({
+				configId = arg_78_0.id
+			})
+			arg_78_0.desc = arg_78_0.item:GetDesc()
 
 			return var_78_0
 		end,
-		[DROP_TYPE_STRATEGY] = function(arg_79_0)
-			return arg_79_0.isWorldBuff and pg.world_SLGbuff_data[arg_79_0.id] or pg.strategy_data_template[arg_79_0.id]
+		[DROP_TYPE_OPERATION] = function(arg_79_0)
+			arg_79_0.ship = getProxy(BayProxy):getShipById(arg_79_0.count)
+
+			local var_79_0 = pg.ship_data_statistics[arg_79_0.ship.configId]
+			local var_79_1, var_79_2, var_79_3 = ShipWordHelper.GetWordAndCV(var_79_0.skin_id, ShipWordHelper.WORD_TYPE_DROP)
+
+			arg_79_0.desc = var_79_3 or i18n("ship_drop_desc_default")
+
+			return var_79_0
 		end,
-		[DROP_TYPE_EMOJI] = function(arg_80_0)
-			local var_80_0 = pg.emoji_template[arg_80_0.id]
-
-			arg_80_0.name = var_80_0.item_name
-			arg_80_0.desc = var_80_0.item_desc
-
-			return var_80_0
+		[DROP_TYPE_STRATEGY] = function(arg_80_0)
+			return arg_80_0.isWorldBuff and pg.world_SLGbuff_data[arg_80_0.id] or pg.strategy_data_template[arg_80_0.id]
 		end,
-		[DROP_TYPE_WORLD_COLLECTION] = function(arg_81_0)
-			local var_81_0 = WorldCollectionProxy.GetCollectionTemplate(arg_81_0.id)
+		[DROP_TYPE_EMOJI] = function(arg_81_0)
+			local var_81_0 = pg.emoji_template[arg_81_0.id]
 
-			arg_81_0.desc = var_81_0.name
+			arg_81_0.name = var_81_0.item_name
+			arg_81_0.desc = var_81_0.item_desc
 
 			return var_81_0
 		end,
-		[DROP_TYPE_META_PT] = function(arg_82_0)
-			local var_82_0 = pg.ship_strengthen_meta[arg_82_0.id]
-			local var_82_1 = Item.getConfigData(var_82_0.itemid)
+		[DROP_TYPE_WORLD_COLLECTION] = function(arg_82_0)
+			local var_82_0 = WorldCollectionProxy.GetCollectionTemplate(arg_82_0.id)
 
-			arg_82_0.desc = var_82_1.display
+			arg_82_0.desc = var_82_0.name
 
-			return var_82_1
+			return var_82_0
 		end,
-		[DROP_TYPE_WORKBENCH_DROP] = function(arg_83_0)
-			local var_83_0 = pg.activity_workbench_item[arg_83_0.id]
+		[DROP_TYPE_META_PT] = function(arg_83_0)
+			local var_83_0 = pg.ship_strengthen_meta[arg_83_0.id]
+			local var_83_1 = Item.getConfigData(var_83_0.itemid)
 
-			arg_83_0.item = WorkBenchItem.New({
-				configId = arg_83_0.id
+			arg_83_0.desc = var_83_1.display
+
+			return var_83_1
+		end,
+		[DROP_TYPE_WORKBENCH_DROP] = function(arg_84_0)
+			local var_84_0 = pg.activity_workbench_item[arg_84_0.id]
+
+			arg_84_0.item = WorkBenchItem.New({
+				configId = arg_84_0.id
 			})
-			arg_83_0.desc = arg_83_0.item:GetDesc()
-
-			return var_83_0
-		end,
-		[DROP_TYPE_BUFF] = function(arg_84_0)
-			local var_84_0 = pg.benefit_buff_template[arg_84_0.id]
-
-			arg_84_0.desc = var_84_0.desc
+			arg_84_0.desc = arg_84_0.item:GetDesc()
 
 			return var_84_0
 		end,
-		[DROP_TYPE_COMMANDER_CAT] = function(arg_85_0)
-			local var_85_0 = pg.commander_data_template[arg_85_0.id]
+		[DROP_TYPE_BUFF] = function(arg_85_0)
+			local var_85_0 = pg.benefit_buff_template[arg_85_0.id]
 
 			arg_85_0.desc = var_85_0.desc
 
 			return var_85_0
 		end,
-		[DROP_TYPE_ISLAND_ITEM] = function(arg_86_0)
-			local var_86_0 = pg.island_item_data_template[arg_86_0.id]
+		[DROP_TYPE_COMMANDER_CAT] = function(arg_86_0)
+			local var_86_0 = pg.commander_data_template[arg_86_0.id]
 
 			arg_86_0.desc = var_86_0.desc
 
 			return var_86_0
 		end,
-		[DROP_TYPE_ISLAND_ABILITY] = function(arg_87_0)
-			local var_87_0 = pg.island_ability_template[arg_87_0.id]
+		[DROP_TYPE_ISLAND_ITEM] = function(arg_87_0)
+			local var_87_0 = pg.island_item_data_template[arg_87_0.id]
 
-			arg_87_0.desc = ""
+			arg_87_0.desc = var_87_0.desc
 
 			return var_87_0
 		end,
-		[DROP_TYPE_ISLAND_INVITATION] = function(arg_88_0)
-			local var_88_0 = pg.island_chara_template[arg_88_0.id]
-			local var_88_1 = var_88_0.invite_item
+		[DROP_TYPE_ISLAND_ABILITY] = function(arg_88_0)
+			local var_88_0 = pg.island_ability_template[arg_88_0.id]
 
-			arg_88_0.desc = pg.island_item_data_template[var_88_1].desc
+			arg_88_0.desc = ""
 
 			return var_88_0
 		end,
-		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_89_0)
-			local var_89_0 = pg.island_furniture_template[arg_89_0.id]
+		[DROP_TYPE_ISLAND_INVITATION] = function(arg_89_0)
+			local var_89_0 = pg.island_chara_template[arg_89_0.id]
+			local var_89_1 = var_89_0.invite_item
 
-			arg_89_0.desc = var_89_0.describe
+			arg_89_0.desc = pg.island_item_data_template[var_89_1].desc
 
 			return var_89_0
 		end,
-		[DROP_TYPE_ISLAND_DRESS] = function(arg_90_0)
-			local var_90_0 = pg.island_dress_template[arg_90_0.id]
+		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_90_0)
+			local var_90_0 = pg.island_furniture_template[arg_90_0.id]
 
-			arg_90_0.desc = var_90_0.desc
+			arg_90_0.desc = var_90_0.describe
 
 			return var_90_0
 		end,
-		[DROP_TYPE_ISLAND_SKIN] = function(arg_91_0)
-			local var_91_0 = pg.island_skin_template[arg_91_0.id]
+		[DROP_TYPE_ISLAND_DRESS] = function(arg_91_0)
+			local var_91_0 = pg.island_dress_template[arg_91_0.id]
 
 			arg_91_0.desc = var_91_0.desc
 
 			return var_91_0
 		end,
-		[DROP_TYPE_ISLAND_ACTION] = function(arg_92_0)
-			local var_92_0 = pg.island_action[arg_92_0.id]
+		[DROP_TYPE_ISLAND_SKIN] = function(arg_92_0)
+			local var_92_0 = pg.island_skin_template[arg_92_0.id]
 
 			arg_92_0.desc = var_92_0.desc
 
 			return var_92_0
 		end,
-		[DROP_TYPE_ISLAND_SPEEDUP_TICKET] = function(arg_93_0)
-			local var_93_0 = pg.island_speedup_ticket[arg_93_0.id]
+		[DROP_TYPE_ISLAND_ACTION] = function(arg_93_0)
+			local var_93_0 = pg.island_action[arg_93_0.id]
 
 			arg_93_0.desc = var_93_0.desc
 
 			return var_93_0
 		end,
-		[DROP_TYPE_ISLAND_CARD_DIY] = function(arg_94_0)
-			local var_94_0 = pg.island_card_diy[arg_94_0.id]
+		[DROP_TYPE_ISLAND_SPEEDUP_TICKET] = function(arg_94_0)
+			local var_94_0 = pg.island_speedup_ticket[arg_94_0.id]
 
 			arg_94_0.desc = var_94_0.desc
 
 			return var_94_0
 		end,
-		[DROP_TYPE_TRANS_ITEM] = function(arg_95_0)
-			return pg.drop_data_restore[arg_95_0.id]
+		[DROP_TYPE_ISLAND_CARD_DIY] = function(arg_95_0)
+			local var_95_0 = pg.island_card_diy[arg_95_0.id]
+
+			arg_95_0.desc = var_95_0.desc
+
+			return var_95_0
 		end,
-		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_96_0)
-			local var_96_0 = pg.dorm3d_furniture_template[arg_96_0.id]
-
-			arg_96_0.desc = var_96_0.desc
-
-			return var_96_0
+		[DROP_TYPE_TRANS_ITEM] = function(arg_96_0)
+			return pg.drop_data_restore[arg_96_0.id]
 		end,
-		[DROP_TYPE_DORM3D_GIFT] = function(arg_97_0)
-			local var_97_0 = pg.dorm3d_gift[arg_97_0.id]
+		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_97_0)
+			local var_97_0 = pg.dorm3d_furniture_template[arg_97_0.id]
 
-			arg_97_0.desc = var_97_0.display
+			arg_97_0.desc = var_97_0.desc
 
 			return var_97_0
 		end,
-		[DROP_TYPE_DORM3D_SKIN] = function(arg_98_0)
-			local var_98_0 = pg.dorm3d_resource[arg_98_0.id]
+		[DROP_TYPE_DORM3D_GIFT] = function(arg_98_0)
+			local var_98_0 = pg.dorm3d_gift[arg_98_0.id]
 
-			arg_98_0.desc = ""
+			arg_98_0.desc = var_98_0.display
 
 			return var_98_0
 		end,
-		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_99_0)
-			local var_99_0 = pg.livingarea_cover[arg_99_0.id]
+		[DROP_TYPE_DORM3D_SKIN] = function(arg_99_0)
+			local var_99_0 = pg.dorm3d_resource[arg_99_0.id]
 
-			arg_99_0.desc = var_99_0.desc
+			arg_99_0.desc = ""
 
 			return var_99_0
 		end,
-		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_100_0)
-			return pg.item_data_battleui[arg_100_0.id]
+		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_100_0)
+			local var_100_0 = pg.livingarea_cover[arg_100_0.id]
+
+			arg_100_0.desc = var_100_0.desc
+
+			return var_100_0
 		end,
-		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_101_0)
-			local var_101_0 = pg.activity_medal_template[arg_101_0.id].item
-
-			return pg.item_virtual_data_statistics[var_101_0]
+		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_101_0)
+			return pg.item_data_battleui[arg_101_0.id]
 		end,
-		[DROP_TYPE_GALLERY] = function(arg_102_0)
-			local var_102_0 = pg.gallery_config[arg_102_0.id]
+		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_102_0)
+			local var_102_0 = pg.activity_medal_template[arg_102_0.id].item
 
-			assert(var_102_0, arg_102_0.id)
-
-			arg_102_0.desc = var_102_0.illustrate
-
-			return var_102_0
+			return pg.item_virtual_data_statistics[var_102_0]
 		end,
-		[DROP_TYPE_HOLIDAY_VILLA] = function(arg_103_0)
-			local var_103_0 = Item.getConfigData(arg_103_0.id)
+		[DROP_TYPE_CG] = function(arg_103_0)
+			local var_103_0 = pg.ship_skin_illustration[arg_103_0.id]
 
 			assert(var_103_0, arg_103_0.id)
 
-			arg_103_0.desc = var_103_0.display
+			arg_103_0.name = var_103_0.name
+			arg_103_0.desc = var_103_0.name_illustration
 
 			return var_103_0
 		end,
-		[DROP_TYPE_ISLAND_COLLECTION] = function(arg_104_0)
-			return pg.island_collection[arg_104_0.id]
+		[DROP_TYPE_GALLERY] = function(arg_104_0)
+			local var_104_0 = pg.gallery_config[arg_104_0.id]
+
+			assert(var_104_0, arg_104_0.id)
+
+			arg_104_0.desc = var_104_0.illustrate
+
+			return var_104_0
 		end,
-		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_105_0)
-			local var_105_0 = pg.island_set.season_pt_show.key_value_int
-			local var_105_1 = pg.island_item_data_template[var_105_0]
+		[DROP_TYPE_HOLIDAY_VILLA] = function(arg_105_0)
+			local var_105_0 = Item.getConfigData(arg_105_0.id)
 
-			arg_105_0.desc = var_105_1.desc
+			assert(var_105_0, arg_105_0.id)
 
-			return var_105_1
+			arg_105_0.desc = var_105_0.display
+
+			return var_105_0
+		end,
+		[DROP_TYPE_ISLAND_COLLECTION] = function(arg_106_0)
+			return pg.island_collection[arg_106_0.id]
+		end,
+		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_107_0)
+			local var_107_0 = pg.island_set.season_pt_show.key_value_int
+			local var_107_1 = pg.island_item_data_template[var_107_0]
+
+			arg_107_0.desc = var_107_1.desc
+
+			return var_107_1
 		end
 	}
 
-	function var_0_0.ConfigDefault(arg_106_0)
-		local var_106_0 = arg_106_0.type
+	function var_0_0.ConfigDefault(arg_108_0)
+		local var_108_0 = arg_108_0.type
 
-		if tonumber(var_106_0) and var_106_0 > DROP_TYPE_USE_ACTIVITY_DROP then
-			local var_106_1 = pg.activity_drop_type[var_106_0].relevance
+		if tonumber(var_108_0) and var_108_0 > DROP_TYPE_USE_ACTIVITY_DROP then
+			local var_108_1 = pg.activity_drop_type[var_108_0].relevance
 
-			return var_106_1 and pg[var_106_1][arg_106_0.id]
+			return var_108_1 and pg[var_108_1][arg_108_0.id]
 		end
 	end
 
 	var_0_0.CountCase = {
-		[DROP_TYPE_RESOURCE] = function(arg_107_0)
-			return getProxy(PlayerProxy):getRawData():getResById(arg_107_0.id), true
+		[DROP_TYPE_RESOURCE] = function(arg_109_0)
+			return getProxy(PlayerProxy):getRawData():getResById(arg_109_0.id), true
 		end,
-		[DROP_TYPE_ITEM] = function(arg_108_0)
-			local var_108_0 = getProxy(BagProxy):getItemCountById(arg_108_0.id)
+		[DROP_TYPE_ITEM] = function(arg_110_0)
+			local var_110_0 = getProxy(BagProxy):getItemCountById(arg_110_0.id)
 
-			if arg_108_0:getConfig("type") == Item.LOVE_LETTER_TYPE then
-				return math.min(var_108_0, 1), true
+			if arg_110_0:getConfig("type") == Item.LOVE_LETTER_TYPE then
+				return math.min(var_110_0, 1), true
 			else
-				return var_108_0, true
+				return var_110_0, true
 			end
 		end,
-		[DROP_TYPE_EQUIP] = function(arg_109_0)
-			local var_109_0 = arg_109_0:getConfig("group")
+		[DROP_TYPE_EQUIP] = function(arg_111_0)
+			local var_111_0 = arg_111_0:getConfig("group")
 
-			assert(pg.equip_data_template.get_id_list_by_group[var_109_0], "equip groupId not exist")
+			assert(pg.equip_data_template.get_id_list_by_group[var_111_0], "equip groupId not exist")
 
-			local var_109_1 = pg.equip_data_template.get_id_list_by_group[var_109_0]
+			local var_111_1 = pg.equip_data_template.get_id_list_by_group[var_111_0]
 
-			return underscore.reduce(var_109_1, 0, function(arg_110_0, arg_110_1)
-				local var_110_0 = getProxy(EquipmentProxy):getEquipmentById(arg_110_1)
+			return underscore.reduce(var_111_1, 0, function(arg_112_0, arg_112_1)
+				local var_112_0 = getProxy(EquipmentProxy):getEquipmentById(arg_112_1)
 
-				return arg_110_0 + (var_110_0 and var_110_0.count or 0) + getProxy(BayProxy):GetEquipCountInShips(arg_110_1)
+				return arg_112_0 + (var_112_0 and var_112_0.count or 0) + getProxy(BayProxy):GetEquipCountInShips(arg_112_1)
 			end)
 		end,
-		[DROP_TYPE_SHIP] = function(arg_111_0)
-			return getProxy(BayProxy):getConfigShipCount(arg_111_0.id)
+		[DROP_TYPE_SHIP] = function(arg_113_0)
+			return getProxy(BayProxy):getConfigShipCount(arg_113_0.id)
 		end,
-		[DROP_TYPE_FURNITURE] = function(arg_112_0)
-			return getProxy(DormProxy):getRawData():GetOwnFurnitureCount(arg_112_0.id)
+		[DROP_TYPE_FURNITURE] = function(arg_114_0)
+			return getProxy(DormProxy):getRawData():GetOwnFurnitureCount(arg_114_0.id)
 		end,
-		[DROP_TYPE_STRATEGY] = function(arg_113_0)
-			return arg_113_0.count, tobool(arg_113_0.count)
+		[DROP_TYPE_STRATEGY] = function(arg_115_0)
+			return arg_115_0.count, tobool(arg_115_0.count)
 		end,
-		[DROP_TYPE_SKIN] = function(arg_114_0)
-			return getProxy(ShipSkinProxy):getSkinCountById(arg_114_0.id)
+		[DROP_TYPE_SKIN] = function(arg_116_0)
+			return getProxy(ShipSkinProxy):getSkinCountById(arg_116_0.id)
 		end,
-		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_115_0)
-			return getProxy(ShipSkinProxy):getSkinCountById(arg_115_0.id)
+		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_117_0)
+			return getProxy(ShipSkinProxy):getSkinCountById(arg_117_0.id)
 		end,
-		[DROP_TYPE_VITEM] = function(arg_116_0)
-			local var_116_0 = arg_116_0:getConfig("album_config")
+		[DROP_TYPE_VITEM] = function(arg_118_0)
+			local var_118_0 = arg_118_0:getConfig("album_config")
 
-			if type(var_116_0) == "table" and (var_116_0[1] == Task.MEDAL_TYPE_TROPHY or var_116_0[1] == Task.MEDAL_TYPE_ACT) then
+			if type(var_118_0) == "table" and (var_118_0[1] == Task.MEDAL_TYPE_TROPHY or var_118_0[1] == Task.MEDAL_TYPE_ACT) then
 				return Task.OwnSpAward({
-					arg_116_0.type,
-					arg_116_0.id,
-					arg_116_0.count
+					arg_118_0.type,
+					arg_118_0.id,
+					arg_118_0.count
 				}) and 1 or 0
 			end
 
-			local var_116_1 = arg_116_0:getConfig("virtual_type")
+			local var_118_1 = arg_118_0:getConfig("virtual_type")
 
-			return switch(var_116_1, {
+			return switch(var_118_1, {
 				[22] = function()
-					local var_117_0 = getProxy(ActivityProxy):getActivityById(arg_116_0:getConfig("link_id"))
+					local var_119_0 = getProxy(ActivityProxy):getActivityById(arg_118_0:getConfig("link_id"))
 
-					return var_117_0 and var_117_0.data1 or 0, true
+					return var_119_0 and var_119_0.data1 or 0, true
 				end,
 				[101] = function()
-					local var_118_0 = getProxy(ActivityProxy):getActivityById(arg_116_0:getConfig("link_id"))
+					local var_120_0 = getProxy(ActivityProxy):getActivityById(arg_118_0:getConfig("link_id"))
 
-					return var_118_0 and var_118_0.data1 or 0
+					return var_120_0 and var_120_0.data1 or 0
 				end,
 				[103] = function()
-					local var_119_0 = getProxy(ActivityProxy):getActivityById(arg_116_0:getConfig("link_id"))
+					local var_121_0 = getProxy(ActivityProxy):getActivityById(arg_118_0:getConfig("link_id"))
 
-					return switch(var_119_0:getConfig("type"), {
+					return switch(var_121_0:getConfig("type"), {
 						[ActivityConst.ACTIVITY_TYPE_PT_BUFF_MARK2] = function()
-							return var_119_0.data4
+							return var_121_0.data4
 						end
 					}, function()
 						assert(false)
 					end)
 				end,
 				[104] = function()
-					local var_122_0 = getProxy(CollectionProxy):GetTrophyById(arg_116_0:getConfig("link_id"))
+					local var_124_0 = getProxy(CollectionProxy):GetTrophyById(arg_118_0:getConfig("link_id"))
 
-					if var_122_0 and (var_122_0:canClaimed() or var_122_0:isClaimed()) then
+					if var_124_0 and (var_124_0:canClaimed() or var_124_0:isClaimed()) then
 						return 1
 					else
 						return 0
@@ -677,151 +690,109 @@ function var_0_0.InitSwitch()
 				return nil
 			end)
 		end,
-		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_124_0)
-			local var_124_0 = getProxy(EquipmentProxy):getEquipmnentSkinById(arg_124_0.id)
+		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_126_0)
+			local var_126_0 = getProxy(EquipmentProxy):getEquipmnentSkinById(arg_126_0.id)
 
-			return (var_124_0 and var_124_0.count or 0) + getProxy(BayProxy):GetEquipSkinCountInShips(arg_124_0.id)
+			return (var_126_0 and var_126_0.count or 0) + getProxy(BayProxy):GetEquipSkinCountInShips(arg_126_0.id)
 		end,
-		[DROP_TYPE_RYZA_DROP] = function(arg_125_0)
-			local var_125_0 = getProxy(ActivityProxy):getActivityById(pg.activity_drop_type[arg_125_0.type].activity_id)
+		[DROP_TYPE_RYZA_DROP] = function(arg_127_0)
+			local var_127_0 = getProxy(ActivityProxy):getActivityById(pg.activity_drop_type[arg_127_0.type].activity_id)
 
-			if not var_125_0 then
+			if not var_127_0 then
 				return 0
 			end
 
-			local var_125_1 = var_125_0:GetItemById(arg_125_0.id)
+			local var_127_1 = var_127_0:GetItemById(arg_127_0.id)
 
-			return var_125_1 and var_125_1.count or 0
+			return var_127_1 and var_127_1.count or 0
 		end,
-		[DROP_TYPE_ICON_FRAME] = function(arg_126_0)
-			local var_126_0 = getProxy(AttireProxy):getAttireFrame(AttireConst.TYPE_ICON_FRAME, arg_126_0.id)
+		[DROP_TYPE_ICON_FRAME] = function(arg_128_0)
+			local var_128_0 = getProxy(AttireProxy):getAttireFrame(AttireConst.TYPE_ICON_FRAME, arg_128_0.id)
 
-			return var_126_0 and var_126_0:isOwned() and 1 or 0
+			return var_128_0 and var_128_0:isOwned() and 1 or 0
 		end,
-		[DROP_TYPE_CHAT_FRAME] = function(arg_127_0)
-			local var_127_0 = getProxy(AttireProxy):getAttireFrame(AttireConst.TYPE_CHAT_FRAME, arg_127_0.id)
+		[DROP_TYPE_CHAT_FRAME] = function(arg_129_0)
+			local var_129_0 = getProxy(AttireProxy):getAttireFrame(AttireConst.TYPE_CHAT_FRAME, arg_129_0.id)
 
-			return var_127_0 and var_127_0:isOwned() and 1 or 0
+			return var_129_0 and var_129_0:isOwned() and 1 or 0
 		end,
-		[DROP_TYPE_WORLD_ITEM] = function(arg_128_0)
-			local var_128_0 = nowWorld()
+		[DROP_TYPE_WORLD_ITEM] = function(arg_130_0)
+			local var_130_0 = nowWorld()
 
-			if var_128_0.type ~= World.TypeFull then
+			if var_130_0.type ~= World.TypeFull then
 				assert(false)
 
 				return 0, false
 			else
-				return var_128_0:GetInventoryProxy():GetItemCount(arg_128_0.id), false
+				return var_130_0:GetInventoryProxy():GetItemCount(arg_130_0.id), false
 			end
 		end,
-		[DROP_TYPE_COMMANDER_CAT] = function(arg_129_0)
-			return getProxy(CommanderProxy):GetSameConfigIdCommanderCount(arg_129_0.id)
+		[DROP_TYPE_COMMANDER_CAT] = function(arg_131_0)
+			return getProxy(CommanderProxy):GetSameConfigIdCommanderCount(arg_131_0.id)
 		end,
-		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_130_0)
-			local var_130_0 = getProxy(LivingAreaCoverProxy):GetCover(arg_130_0.id)
+		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_132_0)
+			local var_132_0 = getProxy(LivingAreaCoverProxy):GetCover(arg_132_0.id)
 
-			return var_130_0 and var_130_0:IsUnlock() and 1 or 0
+			return var_132_0 and var_132_0:IsUnlock() and 1 or 0
 		end,
-		[DROP_TYPE_DORM3D_GIFT] = function(arg_131_0)
-			return getProxy(ApartmentProxy):getGiftCount(arg_131_0.id), true
+		[DROP_TYPE_DORM3D_GIFT] = function(arg_133_0)
+			return getProxy(ApartmentProxy):getGiftCount(arg_133_0.id), true
 		end,
-		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_132_0)
-			local var_132_0 = getProxy(AttireProxy):getAttireFrame(AttireConst.TYPE_COMBAT_UI_STYLE, arg_132_0.id)
+		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_134_0)
+			local var_134_0 = getProxy(AttireProxy):getAttireFrame(AttireConst.TYPE_COMBAT_UI_STYLE, arg_134_0.id)
 
 			return 1
 		end,
-		[DROP_TYPE_ISLAND_ITEM] = function(arg_133_0)
-			local var_133_0 = 0
-			local var_133_1 = getProxy(IslandProxy):GetIsland()
+		[DROP_TYPE_ISLAND_ITEM] = function(arg_135_0)
+			local var_135_0 = 0
+			local var_135_1 = getProxy(IslandProxy):GetIsland()
 
-			if var_133_1 then
-				var_133_0 = var_133_1:GetInventoryAgency():GetOwnCount(arg_133_0.id)
+			if var_135_1 then
+				var_135_0 = var_135_1:GetInventoryAgency():GetOwnCount(arg_135_0.id)
 			end
 
-			return var_133_0
+			return var_135_0
 		end,
-		[DROP_TYPE_ISLAND_ABILITY] = function(arg_134_0)
+		[DROP_TYPE_ISLAND_ABILITY] = function(arg_136_0)
 			return 0
 		end,
-		[DROP_TYPE_ISLAND_INVITATION] = function(arg_135_0)
+		[DROP_TYPE_ISLAND_INVITATION] = function(arg_137_0)
 			return 0
 		end,
-		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_136_0)
-			local var_136_0 = getProxy(IslandProxy):GetIsland()
+		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_138_0)
+			local var_138_0 = getProxy(IslandProxy):GetIsland()
 
-			if var_136_0 then
-				local var_136_1 = var_136_0:GetAgoraAgency():GetFurnitures()
+			if var_138_0 then
+				local var_138_1 = var_138_0:GetAgoraAgency():GetFurnitures()
 
-				for iter_136_0, iter_136_1 in ipairs(var_136_1) do
-					if iter_136_1.id == arg_136_0.id then
-						return iter_136_1.count
+				for iter_138_0, iter_138_1 in ipairs(var_138_1) do
+					if iter_138_1.id == arg_138_0.id then
+						return iter_138_1.count
 					end
 				end
 			end
 
 			return 0
 		end,
-		[DROP_TYPE_ISLAND_DRESS] = function(arg_137_0)
-			local var_137_0 = getProxy(IslandProxy):GetIsland()
+		[DROP_TYPE_CG] = function(arg_139_0)
+			return getProxy(PlayerProxy):getRawData():ExistCgId(arg_139_0.id) and 1 or 0, true
+		end,
+		[DROP_TYPE_ISLAND_DRESS] = function(arg_140_0)
+			local var_140_0 = getProxy(IslandProxy):GetIsland()
 
-			if var_137_0 then
-				local var_137_1 = arg_137_0:getConfig("belongto")
+			if var_140_0 then
+				local var_140_1 = arg_140_0:getConfig("belongto")
 
-				if var_137_1 == 1 then
-					return var_137_0:GetDressUpAgency():CheckOwnDress(arg_137_0.id) and 1 or 0
-				elseif var_137_1 == 2 then
-					return var_137_0:GetCharacterAgency():GetDressIdRealCount(arg_137_0.id)
+				if var_140_1 == 1 then
+					return var_140_0:GetDressUpAgency():CheckOwnDress(arg_140_0.id) and 1 or 0
+				elseif var_140_1 == 2 then
+					return var_140_0:GetCharacterAgency():GetDressIdRealCount(arg_140_0.id)
 				end
 			end
 
 			return 0
 		end,
-		[DROP_TYPE_ISLAND_SKIN] = function(arg_138_0)
-			local var_138_0 = getProxy(IslandProxy)
-
-			if not var_138_0 then
-				return 0
-			end
-
-			local var_138_1 = var_138_0:GetIsland()
-
-			if var_138_1 then
-				return var_138_1:GetCharacterAgency():CheckSkinIsOwned(arg_138_0.id) and 1 or 0
-			end
-
-			return 0
-		end,
-		[DROP_TYPE_ISLAND_ACTION] = function(arg_139_0)
-			local var_139_0 = getProxy(IslandProxy)
-
-			if not var_139_0 then
-				return 0
-			end
-
-			local var_139_1 = var_139_0:GetIsland()
-
-			if var_139_1 then
-				return var_139_1:GetActionAgency():ExistAction(arg_139_0.id) and 1 or 0
-			end
-
-			return 0
-		end,
-		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_140_0)
-			local var_140_0 = getProxy(IslandProxy)
-
-			if not var_140_0 then
-				return 0
-			end
-
-			local var_140_1 = var_140_0:GetIsland()
-
-			if var_140_1 then
-				return var_140_1:GetSeasonAgency():GetSeason():GetPt()
-			end
-
-			return 0
-		end,
-		[DROP_TYPE_ISLAND_CARD_DIY] = function(arg_141_0)
+		[DROP_TYPE_ISLAND_SKIN] = function(arg_141_0)
 			local var_141_0 = getProxy(IslandProxy)
 
 			if not var_141_0 then
@@ -831,697 +802,753 @@ function var_0_0.InitSwitch()
 			local var_141_1 = var_141_0:GetIsland()
 
 			if var_141_1 then
-				return var_141_1:GetCardDiyAgency():GetIdCount(arg_141_0.id)
+				return var_141_1:GetCharacterAgency():CheckSkinIsOwned(arg_141_0.id) and 1 or 0
 			end
 
 			return 0
 		end,
-		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_142_0)
-			local var_142_0 = getProxy(PlayerProxy):getRawData()
+		[DROP_TYPE_ISLAND_ACTION] = function(arg_142_0)
+			local var_142_0 = getProxy(IslandProxy)
 
-			return var_142_0 and var_142_0:getActivityMedalExist(arg_142_0.id) and 1 or 0
+			if not var_142_0 then
+				return 0
+			end
+
+			local var_142_1 = var_142_0:GetIsland()
+
+			if var_142_1 then
+				return var_142_1:GetActionAgency():ExistAction(arg_142_0.id) and 1 or 0
+			end
+
+			return 0
 		end,
-		[DROP_TYPE_GALLERY] = function(arg_143_0)
-			return GalleryConst.isUnlocked(arg_143_0.id) and 1 or 0, true
+		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_143_0)
+			local var_143_0 = getProxy(IslandProxy)
+
+			if not var_143_0 then
+				return 0
+			end
+
+			local var_143_1 = var_143_0:GetIsland()
+
+			if var_143_1 then
+				return var_143_1:GetSeasonAgency():GetSeason():GetPt()
+			end
+
+			return 0
+		end,
+		[DROP_TYPE_ISLAND_CARD_DIY] = function(arg_144_0)
+			local var_144_0 = getProxy(IslandProxy)
+
+			if not var_144_0 then
+				return 0
+			end
+
+			local var_144_1 = var_144_0:GetIsland()
+
+			if var_144_1 then
+				return var_144_1:GetCardDiyAgency():GetIdCount(arg_144_0.id)
+			end
+
+			return 0
+		end,
+		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_145_0)
+			local var_145_0 = getProxy(PlayerProxy):getRawData()
+
+			return var_145_0 and var_145_0:getActivityMedalExist(arg_145_0.id) and 1 or 0
+		end,
+		[DROP_TYPE_GALLERY] = function(arg_146_0)
+			return GalleryConst.isUnlocked(arg_146_0.id) and 1 or 0, true
 		end
 	}
 
-	function var_0_0.CountDefault(arg_144_0)
-		local var_144_0 = arg_144_0.type
+	function var_0_0.CountDefault(arg_147_0)
+		local var_147_0 = arg_147_0.type
 
-		if var_144_0 > DROP_TYPE_USE_ACTIVITY_DROP then
-			return getProxy(ActivityProxy):getActivityById(pg.activity_drop_type[var_144_0].activity_id):getVitemNumber(arg_144_0.id)
+		if var_147_0 > DROP_TYPE_USE_ACTIVITY_DROP then
+			return getProxy(ActivityProxy):getActivityById(pg.activity_drop_type[var_147_0].activity_id):getVitemNumber(arg_147_0.id)
 		else
 			return 0, false
 		end
 	end
 
 	var_0_0.LimitCase = {
-		[DROP_TYPE_FURNITURE] = function(arg_145_0)
-			return arg_145_0:getConfig("count")
+		[DROP_TYPE_FURNITURE] = function(arg_148_0)
+			return arg_148_0:getConfig("count")
 		end,
-		[DROP_TYPE_ICON_FRAME] = function(arg_146_0)
+		[DROP_TYPE_ICON_FRAME] = function(arg_149_0)
 			return 1
 		end,
-		[DROP_TYPE_CHAT_FRAME] = function(arg_147_0)
+		[DROP_TYPE_CHAT_FRAME] = function(arg_150_0)
 			return 1
 		end,
-		[DROP_TYPE_SKIN] = function(arg_148_0)
+		[DROP_TYPE_SKIN] = function(arg_151_0)
+			return 1
+		end,
+		[DROP_TYPE_CG] = function(arg_152_0)
 			return 1
 		end
 	}
 
-	function var_0_0.LimitDefault(arg_149_0)
+	function var_0_0.LimitDefault(arg_153_0)
 		return 0
 	end
 
 	var_0_0.SubClassCase = {
-		[DROP_TYPE_RESOURCE] = function(arg_150_0)
+		[DROP_TYPE_RESOURCE] = function(arg_154_0)
 			return
 		end,
-		[DROP_TYPE_ITEM] = function(arg_151_0)
-			return Item.New(arg_151_0)
+		[DROP_TYPE_ITEM] = function(arg_155_0)
+			return Item.New(arg_155_0)
 		end,
-		[DROP_TYPE_VITEM] = function(arg_152_0)
-			return Item.New(arg_152_0)
+		[DROP_TYPE_VITEM] = function(arg_156_0)
+			return Item.New(arg_156_0)
 		end,
-		[DROP_TYPE_EQUIP] = function(arg_153_0)
-			return Equipment.New(arg_153_0)
+		[DROP_TYPE_EQUIP] = function(arg_157_0)
+			return Equipment.New(arg_157_0)
 		end,
-		[DROP_TYPE_LOVE_LETTER] = function(arg_154_0)
+		[DROP_TYPE_LOVE_LETTER] = function(arg_158_0)
 			return Item.New({
 				count = 1,
-				id = arg_154_0.id,
-				extra = arg_154_0.count
+				id = arg_158_0.id,
+				extra = arg_158_0.count
 			})
 		end,
-		[DROP_TYPE_WORLD_ITEM] = function(arg_155_0)
-			return WorldItem.New(arg_155_0)
+		[DROP_TYPE_WORLD_ITEM] = function(arg_159_0)
+			return WorldItem.New(arg_159_0)
 		end
 	}
 
-	function var_0_0.SubClassDefault(arg_156_0)
-		assert(false, string.format("drop type %d without subClass", arg_156_0.type))
+	function var_0_0.SubClassDefault(arg_160_0)
+		assert(false, string.format("drop type %d without subClass", arg_160_0.type))
 	end
 
 	var_0_0.RarityCase = {
-		[DROP_TYPE_RESOURCE] = function(arg_157_0)
-			return arg_157_0:getConfig("rarity")
-		end,
-		[DROP_TYPE_ITEM] = function(arg_158_0)
-			return arg_158_0:getConfig("rarity")
-		end,
-		[DROP_TYPE_EQUIP] = function(arg_159_0)
-			return arg_159_0:getConfig("rarity") - 1
-		end,
-		[DROP_TYPE_SHIP] = function(arg_160_0)
-			return arg_160_0:getConfig("rarity") - 1
-		end,
-		[DROP_TYPE_FURNITURE] = function(arg_161_0)
+		[DROP_TYPE_RESOURCE] = function(arg_161_0)
 			return arg_161_0:getConfig("rarity")
 		end,
-		[DROP_TYPE_SKIN] = function(arg_162_0)
-			return ItemRarity.Gold
+		[DROP_TYPE_ITEM] = function(arg_162_0)
+			return arg_162_0:getConfig("rarity")
 		end,
-		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_163_0)
-			return ItemRarity.Gold
+		[DROP_TYPE_EQUIP] = function(arg_163_0)
+			return arg_163_0:getConfig("rarity") - 1
 		end,
-		[DROP_TYPE_VITEM] = function(arg_164_0)
-			return arg_164_0:getConfig("rarity")
+		[DROP_TYPE_SHIP] = function(arg_164_0)
+			return arg_164_0:getConfig("rarity") - 1
 		end,
-		[DROP_TYPE_WORLD_ITEM] = function(arg_165_0)
+		[DROP_TYPE_FURNITURE] = function(arg_165_0)
 			return arg_165_0:getConfig("rarity")
 		end,
-		[DROP_TYPE_BUFF] = function(arg_166_0)
-			return ItemRarity.Purple
+		[DROP_TYPE_SKIN] = function(arg_166_0)
+			return ItemRarity.Gold
 		end,
-		[DROP_TYPE_COMMANDER_CAT] = function(arg_167_0)
-			return arg_167_0:getConfig("rarity") - 1
+		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_167_0)
+			return ItemRarity.Gold
 		end,
-		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_168_0)
+		[DROP_TYPE_VITEM] = function(arg_168_0)
 			return arg_168_0:getConfig("rarity")
 		end,
-		[DROP_TYPE_DORM3D_SKIN] = function(arg_169_0)
-			return ItemRarity.Gold
+		[DROP_TYPE_WORLD_ITEM] = function(arg_169_0)
+			return arg_169_0:getConfig("rarity")
 		end,
-		[DROP_TYPE_WORLD_COLLECTION] = function(arg_170_0)
-			return ItemRarity.Gold
+		[DROP_TYPE_BUFF] = function(arg_170_0)
+			return ItemRarity.Purple
 		end,
-		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_171_0)
-			return arg_171_0:getConfig("rare")
+		[DROP_TYPE_COMMANDER_CAT] = function(arg_171_0)
+			return arg_171_0:getConfig("rarity") - 1
 		end,
-		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_172_0)
+		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_172_0)
 			return arg_172_0:getConfig("rarity")
 		end,
-		[DROP_TYPE_ISLAND_ITEM] = function(arg_173_0)
-			return arg_173_0:getConfig("rarity")
-		end,
-		[DROP_TYPE_ISLAND_ABILITY] = function(arg_174_0)
+		[DROP_TYPE_DORM3D_SKIN] = function(arg_173_0)
 			return ItemRarity.Gold
 		end,
-		[DROP_TYPE_ISLAND_INVITATION] = function(arg_175_0)
+		[DROP_TYPE_WORLD_COLLECTION] = function(arg_174_0)
 			return ItemRarity.Gold
 		end,
-		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_176_0)
+		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_175_0)
+			return arg_175_0:getConfig("rare")
+		end,
+		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_176_0)
 			return arg_176_0:getConfig("rarity")
 		end,
-		[DROP_TYPE_ISLAND_DRESS] = function(arg_177_0)
+		[DROP_TYPE_ISLAND_ITEM] = function(arg_177_0)
+			return arg_177_0:getConfig("rarity")
+		end,
+		[DROP_TYPE_ISLAND_ABILITY] = function(arg_178_0)
 			return ItemRarity.Gold
 		end,
-		[DROP_TYPE_ISLAND_SKIN] = function(arg_178_0)
+		[DROP_TYPE_ISLAND_INVITATION] = function(arg_179_0)
 			return ItemRarity.Gold
 		end,
-		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_179_0)
+		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_180_0)
+			return arg_180_0:getConfig("rarity")
+		end,
+		[DROP_TYPE_ISLAND_DRESS] = function(arg_181_0)
 			return ItemRarity.Gold
 		end,
-		[DROP_TYPE_GALLERY] = function(arg_180_0)
+		[DROP_TYPE_ISLAND_SKIN] = function(arg_182_0)
+			return ItemRarity.Gold
+		end,
+		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_183_0)
+			return ItemRarity.Gold
+		end,
+		[DROP_TYPE_GALLERY] = function(arg_184_0)
+			return ItemRarity.Gold
+		end,
+		[DROP_TYPE_CG] = function(arg_185_0)
 			return ItemRarity.Gold
 		end
 	}
 
-	function var_0_0.RarityDefault(arg_181_0)
-		return arg_181_0:getConfig("rarity") or ItemRarity.Gray
+	function var_0_0.RarityDefault(arg_186_0)
+		return arg_186_0:getConfig("rarity") or ItemRarity.Gray
 	end
 
-	function var_0_0.RarityDefaultDorm(arg_182_0)
-		return arg_182_0:getConfig("rarity") or ItemRarity.Purple
+	function var_0_0.RarityDefaultDorm(arg_187_0)
+		return arg_187_0:getConfig("rarity") or ItemRarity.Purple
 	end
 
 	var_0_0.TransCase = {
-		[DROP_TYPE_TRANS_ITEM] = function(arg_183_0)
-			local var_183_0 = Drop.New({
-				type = arg_183_0:getConfig("type"),
-				id = arg_183_0:getConfig("resource_type"),
-				count = arg_183_0:getConfig("resource_num") * arg_183_0.count
+		[DROP_TYPE_TRANS_ITEM] = function(arg_188_0)
+			local var_188_0 = Drop.New({
+				type = arg_188_0:getConfig("type"),
+				id = arg_188_0:getConfig("resource_type"),
+				count = arg_188_0:getConfig("resource_num") * arg_188_0.count
 			})
-			local var_183_1 = Drop.New({
-				type = arg_183_0:getConfig("target_type"),
-				id = arg_183_0:getConfig("target_id"),
-				count = arg_183_0.count
+			local var_188_1 = Drop.New({
+				type = arg_188_0:getConfig("target_type"),
+				id = arg_188_0:getConfig("target_id"),
+				count = arg_188_0.count
 			})
 
 			PlayerConst.UpdateLinkActivity({
-				var_183_1
+				var_188_1
 			})
 
-			var_183_0.name = string.format("%s(%s)", var_183_0:getName(), var_183_1:getName())
+			var_188_0.name = string.format("%s(%s)", var_188_0:getName(), var_188_1:getName())
 
-			return var_183_0
+			return var_188_0
 		end,
-		[DROP_TYPE_RESOURCE] = function(arg_184_0)
-			for iter_184_0, iter_184_1 in ipairs(getProxy(ActivityProxy):getActivitiesByType(ActivityConst.ACTIVITY_TYPE_PT_CRUSING)) do
-				if pg.battlepass_event_pt[iter_184_1.id].pt == arg_184_0.id then
-					return nil, arg_184_0
+		[DROP_TYPE_RESOURCE] = function(arg_189_0)
+			for iter_189_0, iter_189_1 in ipairs(getProxy(ActivityProxy):getActivitiesByType(ActivityConst.ACTIVITY_TYPE_PT_CRUSING)) do
+				if pg.battlepass_event_pt[iter_189_1.id].pt == arg_189_0.id then
+					return nil, arg_189_0
 				end
 			end
 
-			for iter_184_2, iter_184_3 in ipairs(getProxy(ActivityProxy):getActivitiesByType(ActivityConst.ACTIVITY_TYPE_PT_HEI5)) do
-				if pg.black_friday_battlepass_event_pt[iter_184_3.id].pt == arg_184_0.id then
-					return nil, arg_184_0
+			for iter_189_2, iter_189_3 in ipairs(getProxy(ActivityProxy):getActivitiesByType(ActivityConst.ACTIVITY_TYPE_PT_HEI5)) do
+				if pg.black_friday_battlepass_event_pt[iter_189_3.id].pt == arg_189_0.id then
+					return nil, arg_189_0
 				end
 			end
 
-			return arg_184_0
+			return arg_189_0
 		end,
-		[DROP_TYPE_OPERATION] = function(arg_185_0)
-			if arg_185_0.id ~= 3 then
+		[DROP_TYPE_OPERATION] = function(arg_190_0)
+			if arg_190_0.id ~= 3 then
 				return nil
 			end
 
-			return arg_185_0
+			return arg_190_0
 		end,
-		[DROP_TYPE_EMOJI] = function(arg_186_0)
-			return nil, arg_186_0
+		[DROP_TYPE_EMOJI] = function(arg_191_0)
+			return nil, arg_191_0
 		end,
-		[DROP_TYPE_VITEM] = function(arg_187_0, arg_187_1, arg_187_2)
-			assert(arg_187_0:getConfig("type") == 0, "item type error:must be virtual type from " .. arg_187_0.id)
+		[DROP_TYPE_VITEM] = function(arg_192_0, arg_192_1, arg_192_2)
+			assert(arg_192_0:getConfig("type") == 0, "item type error:must be virtual type from " .. arg_192_0.id)
 
-			return switch(arg_187_0:getConfig("virtual_type"), {
+			return switch(arg_192_0:getConfig("virtual_type"), {
 				function()
-					if arg_187_0:getConfig("link_id") == ActivityConst.LINLK_DUNHUANG_ACT then
-						return nil, arg_187_0
+					if arg_192_0:getConfig("link_id") == ActivityConst.LINLK_DUNHUANG_ACT then
+						return nil, arg_192_0
 					end
 
-					return arg_187_0
+					return arg_192_0
 				end,
 				[6] = function()
-					local var_189_0 = arg_187_2.taskId
-					local var_189_1 = getProxy(ActivityProxy)
-					local var_189_2 = var_189_1:getActivityByType(ActivityConst.ACTIVITY_TYPE_REFLUX)
+					local var_194_0 = arg_192_2.taskId
+					local var_194_1 = getProxy(ActivityProxy)
+					local var_194_2 = var_194_1:getActivityByType(ActivityConst.ACTIVITY_TYPE_REFLUX)
 
-					if var_189_2 then
-						local var_189_3 = var_189_2.data1KeyValueList[1]
+					if var_194_2 then
+						local var_194_3 = var_194_2.data1KeyValueList[1]
 
-						var_189_3[var_189_0] = defaultValue(var_189_3[var_189_0], 0) + arg_187_0.count
+						var_194_3[var_194_0] = defaultValue(var_194_3[var_194_0], 0) + arg_192_0.count
 
-						var_189_1:updateActivity(var_189_2)
+						var_194_1:updateActivity(var_194_2)
 					end
 
-					return nil, arg_187_0
+					return nil, arg_192_0
 				end,
 				[13] = function()
-					local var_190_0 = arg_187_0:getName()
-					local var_190_1 = getProxy(ActivityProxy):getActivityById(arg_187_0:getConfig("link_id"))
+					local var_195_0 = arg_192_0:getName()
+					local var_195_1 = getProxy(ActivityProxy):getActivityById(arg_192_0:getConfig("link_id"))
 
-					if not var_190_1 or var_190_1:isEnd() then
-						pg.TipsMgr.GetInstance():ShowTips(i18n("coupon_timeout_tip", var_190_0))
+					if not var_195_1 or var_195_1:isEnd() then
+						pg.TipsMgr.GetInstance():ShowTips(i18n("coupon_timeout_tip", var_195_0))
 
 						return nil
-					elseif var_190_1:IsMaxCnt() then
-						pg.TipsMgr.GetInstance():ShowTips(i18n("coupon_repeat_tip", var_190_0))
+					elseif var_195_1:IsMaxCnt() then
+						pg.TipsMgr.GetInstance():ShowTips(i18n("coupon_repeat_tip", var_195_0))
 
 						return nil
 					else
-						return arg_187_0, nil
+						return arg_192_0, nil
 					end
 				end,
 				[17] = function()
-					local var_191_0 = getProxy(ActivityProxy):getActivityById(arg_187_0:getConfig("link_id"))
+					local var_196_0 = getProxy(ActivityProxy):getActivityById(arg_192_0:getConfig("link_id"))
 
-					if var_191_0.data1 < 1 then
+					if var_196_0.data1 < 1 then
 						return Drop.New({
 							count = 1,
 							type = DROP_TYPE_SHIP,
-							id = var_191_0:getConfig("config_id")
-						}), arg_187_0
+							id = var_196_0:getConfig("config_id")
+						}), arg_192_0
 					else
 						return Drop.New({
 							id = 3,
 							type = DROP_TYPE_OPERATION,
-							count = var_191_0.data2
-						}), arg_187_0
+							count = var_196_0.data2
+						}), arg_192_0
 					end
 				end,
 				[21] = function()
-					return nil, arg_187_0
+					return nil, arg_192_0
 				end,
 				[28] = function()
-					local var_193_0 = Drop.New({
-						type = arg_187_0.type,
-						id = arg_187_0.id,
-						count = math.floor(arg_187_0.count / 1000)
+					local var_198_0 = Drop.New({
+						type = arg_192_0.type,
+						id = arg_192_0.id,
+						count = math.floor(arg_192_0.count / 1000)
 					})
-					local var_193_1 = Drop.New({
-						type = arg_187_0.type,
-						id = arg_187_0.id,
-						count = arg_187_0.count - math.floor(arg_187_0.count / 1000)
+					local var_198_1 = Drop.New({
+						type = arg_192_0.type,
+						id = arg_192_0.id,
+						count = arg_192_0.count - math.floor(arg_192_0.count / 1000)
 					})
 
-					return var_193_0, var_193_1
+					return var_198_0, var_198_1
 				end
 			}, function()
-				return arg_187_0
+				return arg_192_0
 			end)
 		end,
-		[DROP_TYPE_SHIP] = function(arg_195_0, arg_195_1)
-			if Ship.isMetaShipByConfigID(arg_195_0.id) and Player.isMetaShipNeedToTrans(arg_195_0.id) then
-				local var_195_0 = table.indexof(arg_195_1, arg_195_0.id, 1)
+		[DROP_TYPE_SHIP] = function(arg_200_0, arg_200_1)
+			if Ship.isMetaShipByConfigID(arg_200_0.id) and Player.isMetaShipNeedToTrans(arg_200_0.id) then
+				local var_200_0 = table.indexof(arg_200_1, arg_200_0.id, 1)
 
-				if var_195_0 then
-					table.remove(arg_195_1, var_195_0)
+				if var_200_0 then
+					table.remove(arg_200_1, var_200_0)
 				else
-					local var_195_1 = Player.metaShip2Res(arg_195_0.id)
-					local var_195_2 = Drop.New(var_195_1[1])
+					local var_200_1 = Player.metaShip2Res(arg_200_0.id)
+					local var_200_2 = Drop.New(var_200_1[1])
 
-					getProxy(BayProxy):addMetaTransItemMap(arg_195_0.id, var_195_2)
+					getProxy(BayProxy):addMetaTransItemMap(arg_200_0.id, var_200_2)
 
-					return arg_195_0, var_195_2
+					return arg_200_0, var_200_2
 				end
 			end
 
-			return arg_195_0
+			return arg_200_0
 		end,
-		[DROP_TYPE_SKIN] = function(arg_196_0)
-			arg_196_0.isNew = not getProxy(ShipSkinProxy):hasNonLimitSkin(arg_196_0.id)
+		[DROP_TYPE_SKIN] = function(arg_201_0)
+			arg_201_0.isNew = not getProxy(ShipSkinProxy):hasNonLimitSkin(arg_201_0.id)
 
-			return arg_196_0
+			return arg_201_0
 		end,
-		[DROP_TYPE_BUFF] = function(arg_197_0)
-			return nil, arg_197_0
+		[DROP_TYPE_BUFF] = function(arg_202_0)
+			return nil, arg_202_0
+		end,
+		[DROP_TYPE_CG] = function(arg_203_0)
+			arg_203_0.isNew = not getProxy(PlayerProxy):getRawData():ExistCgId(arg_203_0.id)
+
+			return arg_203_0
 		end
 	}
 
-	function var_0_0.TransDefault(arg_198_0)
-		return arg_198_0
+	function var_0_0.TransDefault(arg_204_0)
+		return arg_204_0
 	end
 
 	var_0_0.AddItemCase = {
-		[DROP_TYPE_RESOURCE] = function(arg_199_0)
-			local var_199_0 = id2res(arg_199_0.id)
+		[DROP_TYPE_RESOURCE] = function(arg_205_0)
+			local var_205_0 = id2res(arg_205_0.id)
 
-			assert(var_199_0, "res should be defined: " .. arg_199_0.id)
+			assert(var_205_0, "res should be defined: " .. arg_205_0.id)
 
-			local var_199_1 = getProxy(PlayerProxy)
-			local var_199_2 = var_199_1:getData()
+			local var_205_1 = getProxy(PlayerProxy)
+			local var_205_2 = var_205_1:getData()
 
-			var_199_2:addResources({
-				[var_199_0] = arg_199_0.count
+			var_205_2:addResources({
+				[var_205_0] = arg_205_0.count
 			})
-			var_199_1:updatePlayer(var_199_2)
+			var_205_1:updatePlayer(var_205_2)
 		end,
-		[DROP_TYPE_ITEM] = function(arg_200_0)
-			if arg_200_0:getConfig("type") == Item.EXP_BOOK_TYPE then
-				local var_200_0 = getProxy(BagProxy):getItemCountById(arg_200_0.id)
-				local var_200_1 = math.min(arg_200_0:getConfig("max_num") - var_200_0, arg_200_0.count)
+		[DROP_TYPE_ITEM] = function(arg_206_0)
+			if arg_206_0:getConfig("type") == Item.EXP_BOOK_TYPE then
+				local var_206_0 = getProxy(BagProxy):getItemCountById(arg_206_0.id)
+				local var_206_1 = math.min(arg_206_0:getConfig("max_num") - var_206_0, arg_206_0.count)
 
-				if var_200_1 > 0 then
-					getProxy(BagProxy):addItemById(arg_200_0.id, var_200_1)
+				if var_206_1 > 0 then
+					getProxy(BagProxy):addItemById(arg_206_0.id, var_206_1)
 				end
 			else
-				getProxy(BagProxy):addItemById(arg_200_0.id, arg_200_0.count, arg_200_0.extra)
+				getProxy(BagProxy):addItemById(arg_206_0.id, arg_206_0.count, arg_206_0.extra)
 			end
 		end,
-		[DROP_TYPE_LOVE_LETTER] = function(arg_201_0)
-			local var_201_0 = arg_201_0:getSubClass()
+		[DROP_TYPE_LOVE_LETTER] = function(arg_207_0)
+			local var_207_0 = arg_207_0:getSubClass()
 
-			getProxy(BagProxy):addItemById(var_201_0.id, var_201_0.count, var_201_0.extra)
+			getProxy(BagProxy):addItemById(var_207_0.id, var_207_0.count, var_207_0.extra)
 		end,
-		[DROP_TYPE_EQUIP] = function(arg_202_0)
-			getProxy(EquipmentProxy):addEquipmentById(arg_202_0.id, arg_202_0.count)
+		[DROP_TYPE_EQUIP] = function(arg_208_0)
+			getProxy(EquipmentProxy):addEquipmentById(arg_208_0.id, arg_208_0.count)
 		end,
-		[DROP_TYPE_SHIP] = function(arg_203_0)
+		[DROP_TYPE_SHIP] = function(arg_209_0)
 			return
 		end,
-		[DROP_TYPE_FURNITURE] = function(arg_204_0)
-			local var_204_0 = getProxy(DormProxy)
-			local var_204_1 = Furniture.New({
-				id = arg_204_0.id,
-				count = arg_204_0.count
+		[DROP_TYPE_FURNITURE] = function(arg_210_0)
+			local var_210_0 = getProxy(DormProxy)
+			local var_210_1 = Furniture.New({
+				id = arg_210_0.id,
+				count = arg_210_0.count
 			})
 
-			if var_204_1:isRecordTime() then
-				var_204_1.date = pg.TimeMgr.GetInstance():GetServerTime()
+			if var_210_1:isRecordTime() then
+				var_210_1.date = pg.TimeMgr.GetInstance():GetServerTime()
 			end
 
-			local var_204_2 = var_204_0:getRawData()
+			local var_210_2 = var_210_0:getRawData()
 
-			var_204_2:AddFurniture(var_204_1)
-			var_204_0:updateDrom(var_204_2, BackYardConst.DORM_UPDATE_TYPE_FURNITURE)
+			var_210_2:AddFurniture(var_210_1)
+			var_210_0:updateDrom(var_210_2, BackYardConst.DORM_UPDATE_TYPE_FURNITURE)
 		end,
-		[DROP_TYPE_SKIN] = function(arg_205_0)
-			local var_205_0 = getProxy(ShipSkinProxy)
-			local var_205_1 = ShipSkin.New({
-				id = arg_205_0.id
+		[DROP_TYPE_SKIN] = function(arg_211_0)
+			local var_211_0 = getProxy(ShipSkinProxy)
+			local var_211_1 = ShipSkin.New({
+				id = arg_211_0.id
 			})
 
-			var_205_0:addSkin(var_205_1)
+			var_211_0:addSkin(var_211_1)
 		end,
-		[DROP_TYPE_VITEM] = function(arg_206_0)
-			arg_206_0 = arg_206_0:getSubClass()
+		[DROP_TYPE_VITEM] = function(arg_212_0)
+			arg_212_0 = arg_212_0:getSubClass()
 
-			assert(arg_206_0:isVirtualItem(), "item type error(virtual item)>>" .. arg_206_0.id)
-			switch(arg_206_0:getConfig("virtual_type"), {
+			assert(arg_212_0:isVirtualItem(), "item type error(virtual item)>>" .. arg_212_0.id)
+			switch(arg_212_0:getConfig("virtual_type"), {
 				[0] = function()
-					getProxy(ActivityProxy):addVitemById(arg_206_0.id, arg_206_0.count)
+					getProxy(ActivityProxy):addVitemById(arg_212_0.id, arg_212_0.count)
 				end,
 				function()
-					local var_208_0 = getProxy(ActivityProxy)
-					local var_208_1 = arg_206_0:getConfig("link_id")
-					local var_208_2
+					local var_214_0 = getProxy(ActivityProxy)
+					local var_214_1 = arg_212_0:getConfig("link_id")
+					local var_214_2
 
-					if var_208_1 > 0 then
-						var_208_2 = var_208_0:getActivityById(var_208_1)
+					if var_214_1 > 0 then
+						var_214_2 = var_214_0:getActivityById(var_214_1)
 					else
-						var_208_2 = var_208_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_PUZZLA)
+						var_214_2 = var_214_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_PUZZLA)
 					end
 
-					if var_208_2 and not var_208_2:isEnd() then
-						if not table.contains(var_208_2.data1_list, arg_206_0.id) then
-							table.insert(var_208_2.data1_list, arg_206_0.id)
+					if var_214_2 and not var_214_2:isEnd() then
+						if not table.contains(var_214_2.data1_list, arg_212_0.id) then
+							table.insert(var_214_2.data1_list, arg_212_0.id)
 						end
 
-						var_208_0:updateActivity(var_208_2)
+						var_214_0:updateActivity(var_214_2)
 					end
 				end,
 				function()
-					local var_209_0 = getProxy(ActivityProxy)
-					local var_209_1 = var_209_0:getActivitiesByType(ActivityConst.ACTIVITY_TYPE_VOTE)
+					local var_215_0 = getProxy(ActivityProxy)
+					local var_215_1 = var_215_0:getActivitiesByType(ActivityConst.ACTIVITY_TYPE_VOTE)
 
-					for iter_209_0, iter_209_1 in ipairs(var_209_1) do
-						iter_209_1.data1 = iter_209_1.data1 + arg_206_0.count
+					for iter_215_0, iter_215_1 in ipairs(var_215_1) do
+						iter_215_1.data1 = iter_215_1.data1 + arg_212_0.count
 
-						local var_209_2 = iter_209_1:getConfig("config_id")
-						local var_209_3 = pg.activity_vote[var_209_2]
+						local var_215_2 = iter_215_1:getConfig("config_id")
+						local var_215_3 = pg.activity_vote[var_215_2]
 
-						if var_209_3 and var_209_3.ticket_id_period == arg_206_0.id then
-							iter_209_1.data3 = iter_209_1.data3 + arg_206_0.count
+						if var_215_3 and var_215_3.ticket_id_period == arg_212_0.id then
+							iter_215_1.data3 = iter_215_1.data3 + arg_212_0.count
 						end
 
-						var_209_0:updateActivity(iter_209_1)
+						var_215_0:updateActivity(iter_215_1)
 						pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_VOTE, {
-							ptId = arg_206_0.id,
-							ptCount = arg_206_0.count
+							ptId = arg_212_0.id,
+							ptCount = arg_212_0.count
 						})
 					end
 				end,
 				[4] = function()
-					local var_210_0 = getProxy(ColoringProxy):getColorItems()
+					local var_216_0 = getProxy(ColoringProxy):getColorItems()
 
-					var_210_0[arg_206_0.id] = (var_210_0[arg_206_0.id] or 0) + arg_206_0.count
+					var_216_0[arg_212_0.id] = (var_216_0[arg_212_0.id] or 0) + arg_212_0.count
 				end,
 				[6] = function()
-					local var_211_0 = getProxy(ActivityProxy)
-					local var_211_1 = var_211_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_REFLUX)
+					local var_217_0 = getProxy(ActivityProxy)
+					local var_217_1 = var_217_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_REFLUX)
 
-					if var_211_1 then
-						var_211_1.data3 = var_211_1.data3 + arg_206_0.count
+					if var_217_1 then
+						var_217_1.data3 = var_217_1.data3 + arg_212_0.count
 
-						var_211_0:updateActivity(var_211_1)
+						var_217_0:updateActivity(var_217_1)
 					end
 				end,
 				[7] = function()
-					local var_212_0 = getProxy(ChapterProxy)
+					local var_218_0 = getProxy(ChapterProxy)
 
-					var_212_0:updateRemasterTicketsNum(math.min(var_212_0.remasterTickets + arg_206_0.count, pg.gameset.reactivity_ticket_max.key_value))
+					var_218_0:updateRemasterTicketsNum(math.min(var_218_0.remasterTickets + arg_212_0.count, pg.gameset.reactivity_ticket_max.key_value))
 				end,
 				[9] = function()
-					local var_213_0 = getProxy(ActivityProxy)
-					local var_213_1 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_MONOPOLY)
+					local var_219_0 = getProxy(ActivityProxy)
+					local var_219_1 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_MONOPOLY)
 
-					if var_213_1 then
-						var_213_1.data1_list[1] = var_213_1.data1_list[1] + arg_206_0.count
+					if var_219_1 then
+						var_219_1.data1_list[1] = var_219_1.data1_list[1] + arg_212_0.count
 
-						var_213_0:updateActivity(var_213_1)
+						var_219_0:updateActivity(var_219_1)
 					end
 				end,
 				[11] = function()
-					local var_214_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_RED_PACKETS)
+					local var_220_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_RED_PACKETS)
 
-					if var_214_0 and not var_214_0:isEnd() then
-						var_214_0.data1 = var_214_0.data1 + arg_206_0.count
+					if var_220_0 and not var_220_0:isEnd() then
+						var_220_0.data1 = var_220_0.data1 + arg_212_0.count
 					end
 				end,
 				[12] = function()
-					local var_215_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_BUILDING_BUFF)
+					local var_221_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_BUILDING_BUFF)
 
-					if var_215_0 and not var_215_0:isEnd() then
-						var_215_0.data1KeyValueList[1][arg_206_0.id] = (var_215_0.data1KeyValueList[1][arg_206_0.id] or 0) + arg_206_0.count
+					if var_221_0 and not var_221_0:isEnd() then
+						var_221_0.data1KeyValueList[1][arg_212_0.id] = (var_221_0.data1KeyValueList[1][arg_212_0.id] or 0) + arg_212_0.count
 					end
 				end,
 				[13] = function()
-					local var_216_0 = getProxy(ActivityProxy):getActivityById(arg_206_0:getConfig("link_id"))
+					local var_222_0 = getProxy(ActivityProxy):getActivityById(arg_212_0:getConfig("link_id"))
 
-					if var_216_0:IsMaxCnt() then
+					if var_222_0:IsMaxCnt() then
 						pg.TipsMgr.GetInstance():ShowTips(i18n("common_already owned"))
 
 						return
 					end
 
-					var_216_0.data1 = var_216_0.data1 + arg_206_0.count
+					var_222_0.data1 = var_222_0.data1 + arg_212_0.count
 
-					getProxy(ActivityProxy):updateActivity(var_216_0)
+					getProxy(ActivityProxy):updateActivity(var_222_0)
 				end,
 				[14] = function()
-					local var_217_0 = nowWorld():GetBossProxy()
+					local var_223_0 = nowWorld():GetBossProxy()
 
-					if WorldBossConst.WORLD_BOSS_ITEM_ID == arg_206_0.id then
-						var_217_0:AddSummonPt(arg_206_0.count)
-					elseif WorldBossConst.WORLD_PAST_BOSS_ITEM_ID == arg_206_0.id then
-						var_217_0:AddSummonPtOld(arg_206_0.count)
+					if WorldBossConst.WORLD_BOSS_ITEM_ID == arg_212_0.id then
+						var_223_0:AddSummonPt(arg_212_0.count)
+					elseif WorldBossConst.WORLD_PAST_BOSS_ITEM_ID == arg_212_0.id then
+						var_223_0:AddSummonPtOld(arg_212_0.count)
 					end
 				end,
 				[15] = function()
-					local var_218_0 = getProxy(ActivityProxy)
-					local var_218_1 = var_218_0:getActivityById(arg_206_0:getConfig("link_id"))
+					local var_224_0 = getProxy(ActivityProxy)
+					local var_224_1 = var_224_0:getActivityById(arg_212_0:getConfig("link_id"))
 
-					if not var_218_1 or var_218_1:isEnd() then
+					if not var_224_1 or var_224_1:isEnd() then
 						return
 					end
 
-					if var_218_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_WORLDINPICTURE then
-						local var_218_2 = pg.activity_event_grid[var_218_1.data1]
+					if var_224_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_WORLDINPICTURE then
+						local var_224_2 = pg.activity_event_grid[var_224_1.data1]
 
-						if arg_206_0.id == var_218_2.ticket_item then
-							var_218_1.data2 = var_218_1.data2 + arg_206_0.count
-						elseif arg_206_0.id == var_218_2.explore_item then
-							var_218_1.data3 = var_218_1.data3 + arg_206_0.count
+						if arg_212_0.id == var_224_2.ticket_item then
+							var_224_1.data2 = var_224_1.data2 + arg_212_0.count
+						elseif arg_212_0.id == var_224_2.explore_item then
+							var_224_1.data3 = var_224_1.data3 + arg_212_0.count
 						end
-					elseif var_218_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_EXPEDITION then
-						var_218_1.data3 = var_218_1.data3 + arg_206_0.count
+					elseif var_224_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_EXPEDITION then
+						var_224_1.data3 = var_224_1.data3 + arg_212_0.count
 					end
 
-					var_218_0:updateActivity(var_218_1)
+					var_224_0:updateActivity(var_224_1)
 				end,
 				[16] = function()
-					local var_219_0 = getProxy(ActivityProxy)
-					local var_219_1 = var_219_0:getActivitiesByType(ActivityConst.ACTIVITY_TYPE_SHAKE_BEADS)
+					local var_225_0 = getProxy(ActivityProxy)
+					local var_225_1 = var_225_0:getActivitiesByType(ActivityConst.ACTIVITY_TYPE_SHAKE_BEADS)
 
-					for iter_219_0, iter_219_1 in pairs(var_219_1) do
-						if iter_219_1 and not iter_219_1:isEnd() and arg_206_0.id == iter_219_1:getConfig("config_id") then
-							iter_219_1.data1 = iter_219_1.data1 + arg_206_0.count
+					for iter_225_0, iter_225_1 in pairs(var_225_1) do
+						if iter_225_1 and not iter_225_1:isEnd() and arg_212_0.id == iter_225_1:getConfig("config_id") then
+							iter_225_1.data1 = iter_225_1.data1 + arg_212_0.count
 
-							var_219_0:updateActivity(iter_219_1)
+							var_225_0:updateActivity(iter_225_1)
 						end
 					end
 				end,
 				[17] = function()
-					local var_220_0 = getProxy(ActivityProxy)
-					local var_220_1 = var_220_0:getActivityById(arg_206_0:getConfig("link_id"))
+					local var_226_0 = getProxy(ActivityProxy)
+					local var_226_1 = var_226_0:getActivityById(arg_212_0:getConfig("link_id"))
 
-					if not var_220_1 or var_220_1:isEnd() then
+					if not var_226_1 or var_226_1:isEnd() then
 						return
 					end
 
-					var_220_1.data1 = 2
+					var_226_1.data1 = 2
 
-					var_220_0:updateActivity(var_220_1)
+					var_226_0:updateActivity(var_226_1)
 				end,
 				[20] = function()
-					local var_221_0 = getProxy(BagProxy)
-					local var_221_1 = pg.gameset.urpt_chapter_max.description
-					local var_221_2 = var_221_1[1]
-					local var_221_3 = var_221_1[2]
-					local var_221_4 = var_221_0:GetLimitCntById(var_221_2)
-					local var_221_5 = math.min(var_221_3 - var_221_4, arg_206_0.count)
+					local var_227_0 = getProxy(BagProxy)
+					local var_227_1 = pg.gameset.urpt_chapter_max.description
+					local var_227_2 = var_227_1[1]
+					local var_227_3 = var_227_1[2]
+					local var_227_4 = var_227_0:GetLimitCntById(var_227_2)
+					local var_227_5 = math.min(var_227_3 - var_227_4, arg_212_0.count)
 
-					if var_221_5 > 0 then
-						var_221_0:addItemById(var_221_2, var_221_5)
-						var_221_0:AddLimitCnt(var_221_2, var_221_5)
+					if var_227_5 > 0 then
+						var_227_0:addItemById(var_227_2, var_227_5)
+						var_227_0:AddLimitCnt(var_227_2, var_227_5)
 					end
 				end,
 				[21] = function()
-					local var_222_0 = getProxy(ActivityProxy)
-					local var_222_1 = var_222_0:getActivityById(arg_206_0:getConfig("link_id"))
+					local var_228_0 = getProxy(ActivityProxy)
+					local var_228_1 = var_228_0:getActivityById(arg_212_0:getConfig("link_id"))
 
-					if var_222_1 and not var_222_1:isEnd() then
-						var_222_1.data2 = 1
+					if var_228_1 and not var_228_1:isEnd() then
+						var_228_1.data2 = 1
 
-						var_222_0:updateActivity(var_222_1)
+						var_228_0:updateActivity(var_228_1)
 					end
 				end,
 				[22] = function()
-					local var_223_0 = getProxy(ActivityProxy)
-					local var_223_1 = var_223_0:getActivityById(arg_206_0:getConfig("link_id"))
+					local var_229_0 = getProxy(ActivityProxy)
+					local var_229_1 = var_229_0:getActivityById(arg_212_0:getConfig("link_id"))
 
-					if var_223_1 and not var_223_1:isEnd() then
-						var_223_1.data1 = var_223_1.data1 + arg_206_0.count
+					if var_229_1 and not var_229_1:isEnd() then
+						var_229_1.data1 = var_229_1.data1 + arg_212_0.count
 
-						var_223_0:updateActivity(var_223_1)
+						var_229_0:updateActivity(var_229_1)
 					end
 				end,
 				[23] = function()
-					local var_224_0 = (function()
-						for iter_225_0, iter_225_1 in ipairs(pg.gameset.package_lv.description) do
-							if arg_206_0.id == iter_225_1[1] then
-								return iter_225_1[2]
+					local var_230_0 = (function()
+						for iter_231_0, iter_231_1 in ipairs(pg.gameset.package_lv.description) do
+							if arg_212_0.id == iter_231_1[1] then
+								return iter_231_1[2]
 							end
 						end
 					end)()
 
-					assert(var_224_0)
+					assert(var_230_0)
 
-					local var_224_1 = getProxy(PlayerProxy)
-					local var_224_2 = var_224_1:getData()
+					local var_230_1 = getProxy(PlayerProxy)
+					local var_230_2 = var_230_1:getData()
 
-					var_224_2:addExpToLevel(var_224_0)
-					var_224_1:updatePlayer(var_224_2)
+					var_230_2:addExpToLevel(var_230_0)
+					var_230_1:updatePlayer(var_230_2)
 				end,
 				[24] = function()
-					local var_226_0 = arg_206_0:getConfig("link_id")
-					local var_226_1 = getProxy(ActivityProxy):getActivityById(var_226_0)
+					local var_232_0 = arg_212_0:getConfig("link_id")
+					local var_232_1 = getProxy(ActivityProxy):getActivityById(var_232_0)
 
-					if var_226_1 and not var_226_1:isEnd() and var_226_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_HOTSPRING then
-						var_226_1.data2 = var_226_1.data2 + arg_206_0.count
+					if var_232_1 and not var_232_1:isEnd() and var_232_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_HOTSPRING then
+						var_232_1.data2 = var_232_1.data2 + arg_212_0.count
 
-						getProxy(ActivityProxy):updateActivity(var_226_1)
+						getProxy(ActivityProxy):updateActivity(var_232_1)
 					end
 				end,
 				[25] = function()
-					local var_227_0 = getProxy(ActivityProxy)
-					local var_227_1 = var_227_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_FIREWORK)
+					local var_233_0 = getProxy(ActivityProxy)
+					local var_233_1 = var_233_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_FIREWORK)
 
-					if var_227_1 and not var_227_1:isEnd() then
-						var_227_1.data1 = var_227_1.data1 - 1
+					if var_233_1 and not var_233_1:isEnd() then
+						var_233_1.data1 = var_233_1.data1 - 1
 
-						if not table.contains(var_227_1.data1_list, arg_206_0.id) then
-							table.insert(var_227_1.data1_list, arg_206_0.id)
+						if not table.contains(var_233_1.data1_list, arg_212_0.id) then
+							table.insert(var_233_1.data1_list, arg_212_0.id)
 						end
 
-						var_227_0:updateActivity(var_227_1)
+						var_233_0:updateActivity(var_233_1)
 
-						local var_227_2 = arg_206_0:getConfig("link_id")
+						local var_233_2 = arg_212_0:getConfig("link_id")
 
-						if var_227_2 > 0 then
-							local var_227_3 = var_227_0:getActivityById(var_227_2)
+						if var_233_2 > 0 then
+							local var_233_3 = var_233_0:getActivityById(var_233_2)
 
-							if var_227_3 and not var_227_3:isEnd() then
-								var_227_3.data1 = var_227_3.data1 + 1
+							if var_233_3 and not var_233_3:isEnd() then
+								var_233_3.data1 = var_233_3.data1 + 1
 
-								var_227_0:updateActivity(var_227_3)
+								var_233_0:updateActivity(var_233_3)
 							end
 						end
 					end
 				end,
 				[26] = function()
-					local var_228_0 = getProxy(ActivityProxy)
-					local var_228_1 = Clone(var_228_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_PT_CRUSING))
+					local var_234_0 = getProxy(ActivityProxy)
+					local var_234_1 = Clone(var_234_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_PT_CRUSING))
 
-					if var_228_1 and not var_228_1:isEnd() then
-						var_228_1.data1 = var_228_1.data1 + arg_206_0.count
+					if var_234_1 and not var_234_1:isEnd() then
+						var_234_1.data1 = var_234_1.data1 + arg_212_0.count
 
-						var_228_0:updateActivity(var_228_1)
+						var_234_0:updateActivity(var_234_1)
 					end
 				end,
 				[27] = function()
-					local var_229_0 = getProxy(ActivityProxy)
-					local var_229_1 = Clone(var_229_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_TOWN))
+					local var_235_0 = getProxy(ActivityProxy)
+					local var_235_1 = Clone(var_235_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_TOWN))
 
-					if var_229_1 and not var_229_1:isEnd() then
-						var_229_1:AddExp(arg_206_0.count)
-						var_229_0:updateActivity(var_229_1)
+					if var_235_1 and not var_235_1:isEnd() then
+						var_235_1:AddExp(arg_212_0.count)
+						var_235_0:updateActivity(var_235_1)
 					end
 				end,
 				[28] = function()
-					local var_230_0 = getProxy(ActivityProxy)
-					local var_230_1 = Clone(var_230_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_TOWN))
+					local var_236_0 = getProxy(ActivityProxy)
+					local var_236_1 = Clone(var_236_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_TOWN))
 
-					if var_230_1 and not var_230_1:isEnd() then
-						var_230_1:AddGold(arg_206_0.count)
-						var_230_0:updateActivity(var_230_1)
+					if var_236_1 and not var_236_1:isEnd() then
+						var_236_1:AddGold(arg_212_0.count)
+						var_236_0:updateActivity(var_236_1)
 					end
 				end,
 				[29] = function()
-					local var_231_0 = getProxy(ActivityProxy)
-					local var_231_1 = Clone(var_231_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_PT_HEI5))
+					local var_237_0 = getProxy(ActivityProxy)
+					local var_237_1 = Clone(var_237_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_PT_HEI5))
 
-					if var_231_1 and not var_231_1:isEnd() then
-						var_231_1.data1 = var_231_1.data1 + arg_206_0.count
+					if var_237_1 and not var_237_1:isEnd() then
+						var_237_1.data1 = var_237_1.data1 + arg_212_0.count
 
-						var_231_0:updateActivity(var_231_1)
+						var_237_0:updateActivity(var_237_1)
 					end
 				end,
 				[30] = function()
-					local var_232_0 = arg_206_0:getConfig("link_id")
-					local var_232_1 = getProxy(ActivityProxy):getActivityById(var_232_0)
+					local var_238_0 = arg_212_0:getConfig("link_id")
+					local var_238_1 = getProxy(ActivityProxy):getActivityById(var_238_0)
 
-					if not var_232_1 or var_232_1:isEnd() then
+					if not var_238_1 or var_238_1:isEnd() then
 						return
 					end
 
-					local var_232_2 = arg_206_0.count
+					local var_238_2 = arg_212_0.count
 
-					if var_232_1:IsLimitExpItem(arg_206_0.id) then
-						var_232_2 = var_232_1:FilterExp(var_232_2)
-						var_232_2 = getProxy(LoveLetterProxy):AddLoveLetterExp(var_232_1:GetTargetGroupId(), var_232_2)
+					if var_238_1:IsLimitExpItem(arg_212_0.id) then
+						var_238_2 = var_238_1:FilterExp(var_238_2)
+						var_238_2 = getProxy(LoveLetterProxy):AddLoveLetterExp(var_238_1:GetTargetGroupId(), var_238_2)
 
-						var_232_1:AddDailyProgress(var_232_2)
+						var_238_1:AddDailyProgress(var_238_2)
 					else
-						local var_232_3 = getProxy(LoveLetterProxy):AddLoveLetterExp(var_232_1:GetTargetGroupId(), var_232_2)
+						local var_238_3 = getProxy(LoveLetterProxy):AddLoveLetterExp(var_238_1:GetTargetGroupId(), var_238_2)
 					end
 
-					getProxy(ActivityProxy):updateActivity(var_232_1)
+					getProxy(ActivityProxy):updateActivity(var_238_1)
 				end,
 				[31] = function()
-					getProxy(AuctionGameBaseProxy):AddGold(arg_206_0.count)
+					getProxy(AuctionGameBaseProxy):AddGold(arg_212_0.count)
 				end,
 				[32] = function()
-					getProxy(ChapterAutoProxy):AddTicketByItem(ChapterAutoTicket.TYPE.WORLD, arg_206_0)
+					getProxy(ChapterAutoProxy):AddTicketByItem(ChapterAutoTicket.TYPE.WORLD, arg_212_0)
 				end,
 				[33] = function()
-					getProxy(ChapterAutoProxy):AddTicketByItem(ChapterAutoTicket.TYPE.TIME, arg_206_0)
+					getProxy(ChapterAutoProxy):AddTicketByItem(ChapterAutoTicket.TYPE.TIME, arg_212_0)
 				end,
 				[34] = function()
-					getProxy(ChapterAutoProxy):AddTicketByItem(ChapterAutoTicket.TYPE.MAIN, arg_206_0)
+					getProxy(ChapterAutoProxy):AddTicketByItem(ChapterAutoTicket.TYPE.MAIN, arg_212_0)
 				end,
 				[99] = function()
 					return
@@ -1530,98 +1557,98 @@ function var_0_0.InitSwitch()
 					return
 				end,
 				[101] = function()
-					local var_239_0 = arg_206_0:getConfig("link_id")
-					local var_239_1 = getProxy(ActivityProxy):getActivityById(var_239_0)
+					local var_245_0 = arg_212_0:getConfig("link_id")
+					local var_245_1 = getProxy(ActivityProxy):getActivityById(var_245_0)
 
-					if var_239_1 and not var_239_1:isEnd() then
-						var_239_1.data1 = var_239_1.data1 + arg_206_0.count
+					if var_245_1 and not var_245_1:isEnd() then
+						var_245_1.data1 = var_245_1.data1 + arg_212_0.count
 
-						getProxy(ActivityProxy):updateActivity(var_239_1)
+						getProxy(ActivityProxy):updateActivity(var_245_1)
 					end
 				end,
 				[102] = function()
-					local var_240_0 = arg_206_0:getConfig("link_id")
-					local var_240_1 = pg.activity_template[var_240_0].type
+					local var_246_0 = arg_212_0:getConfig("link_id")
+					local var_246_1 = pg.activity_template[var_246_0].type
 
-					switch(var_240_1, {
+					switch(var_246_1, {
 						[ActivityConst.ACTIVITY_TYPE_CITY_REBUILD] = function()
-							getProxy(CityRebuildProxy):AddPt(var_240_0, arg_206_0.count)
+							getProxy(CityRebuildProxy):AddPt(var_246_0, arg_212_0.count)
 						end
 					})
 				end,
 				[103] = function()
-					local var_242_0 = arg_206_0:getConfig("link_id")
-					local var_242_1 = getProxy(ActivityProxy):getActivityById(var_242_0)
+					local var_248_0 = arg_212_0:getConfig("link_id")
+					local var_248_1 = getProxy(ActivityProxy):getActivityById(var_248_0)
 
-					if not var_242_1 or var_242_1:isEnd() then
+					if not var_248_1 or var_248_1:isEnd() then
 						return
 					end
 
-					local var_242_2 = var_242_1:getConfig("type")
+					local var_248_2 = var_248_1:getConfig("type")
 
-					switch(var_242_2, {
+					switch(var_248_2, {
 						[ActivityConst.ACTIVITY_TYPE_TOWN2] = function()
-							local var_243_0 = getProxy(ActivityProxy)
-							local var_243_1 = Clone(var_243_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_TOWN2))
+							local var_249_0 = getProxy(ActivityProxy)
+							local var_249_1 = Clone(var_249_0:getActivityByType(ActivityConst.ACTIVITY_TYPE_TOWN2))
 
-							if arg_206_0:getConfig("id") == pg.activity_town_2[var_243_1.id].bubble_drop[1][2] then
-								var_243_1:AddGold(arg_206_0.count)
-								var_243_1:AddAllGold(arg_206_0.count)
+							if arg_212_0:getConfig("id") == pg.activity_town_2[var_249_1.id].bubble_drop[1][2] then
+								var_249_1:AddGold(arg_212_0.count)
+								var_249_1:AddAllGold(arg_212_0.count)
 							else
-								var_243_1:AddGold2(arg_206_0.count)
+								var_249_1:AddGold2(arg_212_0.count)
 							end
 
-							var_243_0:updateActivity(var_243_1)
+							var_249_0:updateActivity(var_249_1)
 						end,
 						[ActivityConst.ACTIVITY_TYPE_MALL] = function()
-							local var_244_0 = var_242_1:getConfig("config_data")[1]
-							local var_244_1 = arg_206_0.id ~= var_244_0
+							local var_250_0 = var_248_1:getConfig("config_data")[1]
+							local var_250_1 = arg_212_0.id ~= var_250_0
 
-							if var_244_1 then
-								var_242_1:AddStaff(arg_206_0.id, arg_206_0.count)
+							if var_250_1 then
+								var_248_1:AddStaff(arg_212_0.id, arg_212_0.count)
 							else
-								var_242_1:AddGold(arg_206_0.count)
+								var_248_1:AddGold(arg_212_0.count)
 							end
 
-							getProxy(ActivityProxy):updateActivity(var_242_1)
+							getProxy(ActivityProxy):updateActivity(var_248_1)
 
-							if var_244_1 then
+							if var_250_1 then
 								pg.m02:sendNotification(GAME.ACTIVITY_MALL_OP, {
-									activity_id = var_242_1.id,
+									activity_id = var_248_1.id,
 									cmd = ActivityMallOPCommand.CMD.GET_STAFF_DATA,
-									arg1 = arg_206_0.count
+									arg1 = arg_212_0.count
 								})
 							end
 						end,
 						[ActivityConst.ACTIVITY_TYPE_PT_BUFF] = function()
-							assert(var_242_1:getDataConfig("pt") == arg_206_0.id, "error drop id for pt_buff")
+							assert(var_248_1:getDataConfig("pt") == arg_212_0.id, "error drop id for pt_buff")
 
-							if var_242_1:getDataConfig("type") == 8 then
-								var_242_1.data1 = var_242_1.data1 + arg_206_0.count
+							if var_248_1:getDataConfig("type") == 8 then
+								var_248_1.data1 = var_248_1.data1 + arg_212_0.count
 
-								getProxy(ActivityProxy):updateActivity(var_242_1)
+								getProxy(ActivityProxy):updateActivity(var_248_1)
 							end
 						end,
 						[ActivityConst.ACTIVITY_TYPE_PT_BUFF_MARK2] = function()
-							assert(var_242_1:getDataConfig("pt") == arg_206_0.id, "error drop id for pt_buff_mark2")
+							assert(var_248_1:getDataConfig("pt") == arg_212_0.id, "error drop id for pt_buff_mark2")
 
-							if var_242_1:getDataConfig("type") == 8 then
-								var_242_1.data1 = var_242_1.data1 + arg_206_0.count
+							if var_248_1:getDataConfig("type") == 8 then
+								var_248_1.data1 = var_248_1.data1 + arg_212_0.count
 							end
 
-							var_242_1.data4 = var_242_1.data4 + arg_206_0.count
+							var_248_1.data4 = var_248_1.data4 + arg_212_0.count
 
 							getProxy(ActivityProxy):UpdatePTRank({
 								Drop.New({
 									type = DROP_TYPE_VITEM,
-									id = arg_206_0.id,
-									count = arg_206_0.count
+									id = arg_212_0.id,
+									count = arg_212_0.count
 								})
 							})
-							getProxy(ActivityProxy):updateActivity(var_242_1)
+							getProxy(ActivityProxy):updateActivity(var_248_1)
 						end
 					}, function()
-						assert(var_242_1 .. "对应" .. var_242_2 .. "错误")
+						assert(var_248_1 .. "对应" .. var_248_2 .. "错误")
 					end)
 				end,
 				[104] = function()
@@ -1629,566 +1656,573 @@ function var_0_0.InitSwitch()
 				end
 			})
 		end,
-		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_249_0)
-			getProxy(EquipmentProxy):addEquipmentSkin(arg_249_0.id, arg_249_0.count)
+		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_255_0)
+			getProxy(EquipmentProxy):addEquipmentSkin(arg_255_0.id, arg_255_0.count)
 		end,
-		[DROP_TYPE_OPERATION] = function(arg_250_0)
-			local var_250_0 = getProxy(BayProxy)
-			local var_250_1 = var_250_0:getShipById(arg_250_0.count)
+		[DROP_TYPE_OPERATION] = function(arg_256_0)
+			local var_256_0 = getProxy(BayProxy)
+			local var_256_1 = var_256_0:getShipById(arg_256_0.count)
 
-			if var_250_1 then
-				var_250_1:unlockActivityNpc(0)
-				var_250_0:updateShip(var_250_1)
-				getProxy(CollectionProxy):flushCollection(var_250_1)
+			if var_256_1 then
+				var_256_1:unlockActivityNpc(0)
+				var_256_0:updateShip(var_256_1)
+				getProxy(CollectionProxy):flushCollection(var_256_1)
 			end
 		end,
-		[DROP_TYPE_WORLD_ITEM] = function(arg_251_0)
-			nowWorld():GetInventoryProxy():AddItem(arg_251_0.id, arg_251_0.count)
+		[DROP_TYPE_WORLD_ITEM] = function(arg_257_0)
+			nowWorld():GetInventoryProxy():AddItem(arg_257_0.id, arg_257_0.count)
 		end,
-		[DROP_TYPE_ICON_FRAME] = function(arg_252_0)
-			local var_252_0 = getProxy(AttireProxy)
-			local var_252_1 = pg.TimeMgr.GetInstance():GetServerTime()
-			local var_252_2 = IconFrame.New({
-				id = arg_252_0.id
+		[DROP_TYPE_ICON_FRAME] = function(arg_258_0)
+			local var_258_0 = getProxy(AttireProxy)
+			local var_258_1 = pg.TimeMgr.GetInstance():GetServerTime()
+			local var_258_2 = IconFrame.New({
+				id = arg_258_0.id
 			})
-			local var_252_3 = var_252_1 + var_252_2:getConfig("time_second")
+			local var_258_3 = var_258_1 + var_258_2:getConfig("time_second")
 
-			var_252_2:updateData({
+			var_258_2:updateData({
 				isNew = true,
-				end_time = var_252_3
+				end_time = var_258_3
 			})
-			var_252_0:addAttireFrame(var_252_2)
-			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_ATTIRE, var_252_2)
+			var_258_0:addAttireFrame(var_258_2)
+			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_ATTIRE, var_258_2)
 		end,
-		[DROP_TYPE_CHAT_FRAME] = function(arg_253_0)
-			local var_253_0 = getProxy(AttireProxy)
-			local var_253_1 = pg.TimeMgr.GetInstance():GetServerTime()
-			local var_253_2 = ChatFrame.New({
-				id = arg_253_0.id
+		[DROP_TYPE_CHAT_FRAME] = function(arg_259_0)
+			local var_259_0 = getProxy(AttireProxy)
+			local var_259_1 = pg.TimeMgr.GetInstance():GetServerTime()
+			local var_259_2 = ChatFrame.New({
+				id = arg_259_0.id
 			})
-			local var_253_3 = var_253_1 + var_253_2:getConfig("time_second")
+			local var_259_3 = var_259_1 + var_259_2:getConfig("time_second")
 
-			var_253_2:updateData({
+			var_259_2:updateData({
 				isNew = true,
-				end_time = var_253_3
+				end_time = var_259_3
 			})
-			var_253_0:addAttireFrame(var_253_2)
-			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_ATTIRE, var_253_2)
+			var_259_0:addAttireFrame(var_259_2)
+			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_ATTIRE, var_259_2)
 		end,
-		[DROP_TYPE_EMOJI] = function(arg_254_0)
-			getProxy(EmojiProxy):addNewEmojiID(arg_254_0.id)
-			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_EMOJI, arg_254_0:getConfigTable())
+		[DROP_TYPE_EMOJI] = function(arg_260_0)
+			getProxy(EmojiProxy):addNewEmojiID(arg_260_0.id)
+			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_EMOJI, arg_260_0:getConfigTable())
 		end,
-		[DROP_TYPE_WORLD_COLLECTION] = function(arg_255_0)
-			nowWorld():GetCollectionProxy():Unlock(arg_255_0.id)
+		[DROP_TYPE_WORLD_COLLECTION] = function(arg_261_0)
+			nowWorld():GetCollectionProxy():Unlock(arg_261_0.id)
 		end,
-		[DROP_TYPE_META_PT] = function(arg_256_0)
-			getProxy(MetaCharacterProxy):getMetaProgressVOByID(arg_256_0.id):addPT(arg_256_0.count)
+		[DROP_TYPE_META_PT] = function(arg_262_0)
+			getProxy(MetaCharacterProxy):getMetaProgressVOByID(arg_262_0.id):addPT(arg_262_0.count)
 		end,
-		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_257_0)
-			local var_257_0 = arg_257_0.id
-			local var_257_1 = arg_257_0.count
-			local var_257_2 = getProxy(ShipSkinProxy)
-			local var_257_3 = var_257_2:getSkinById(var_257_0)
+		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_263_0)
+			local var_263_0 = arg_263_0.id
+			local var_263_1 = arg_263_0.count
+			local var_263_2 = getProxy(ShipSkinProxy)
+			local var_263_3 = var_263_2:getSkinById(var_263_0)
 
-			if var_257_3 and var_257_3:isExpireType() then
-				local var_257_4 = var_257_1 + var_257_3.endTime
-				local var_257_5 = ShipSkin.New({
-					id = var_257_0,
-					end_time = var_257_4
+			if var_263_3 and var_263_3:isExpireType() then
+				local var_263_4 = var_263_1 + var_263_3.endTime
+				local var_263_5 = ShipSkin.New({
+					id = var_263_0,
+					end_time = var_263_4
 				})
 
-				var_257_2:addSkin(var_257_5)
-			elseif not var_257_3 then
-				local var_257_6 = var_257_1 + pg.TimeMgr.GetInstance():GetServerTime()
-				local var_257_7 = ShipSkin.New({
-					id = var_257_0,
-					end_time = var_257_6
+				var_263_2:addSkin(var_263_5)
+			elseif not var_263_3 then
+				local var_263_6 = var_263_1 + pg.TimeMgr.GetInstance():GetServerTime()
+				local var_263_7 = ShipSkin.New({
+					id = var_263_0,
+					end_time = var_263_6
 				})
 
-				var_257_2:addSkin(var_257_7)
+				var_263_2:addSkin(var_263_7)
 			end
 		end,
-		[DROP_TYPE_BUFF] = function(arg_258_0)
-			local var_258_0 = arg_258_0.id
-			local var_258_1 = pg.benefit_buff_template[var_258_0]
+		[DROP_TYPE_BUFF] = function(arg_264_0)
+			local var_264_0 = arg_264_0.id
+			local var_264_1 = pg.benefit_buff_template[var_264_0]
 
-			assert(var_258_1 and var_258_1.act_id > 0, "should exist act id")
+			assert(var_264_1 and var_264_1.act_id > 0, "should exist act id")
 
-			local var_258_2 = getProxy(ActivityProxy):getActivityById(var_258_1.act_id)
+			local var_264_2 = getProxy(ActivityProxy):getActivityById(var_264_1.act_id)
 
-			if var_258_2 and not var_258_2:isEnd() then
-				local var_258_3 = var_258_1.max_time
-				local var_258_4 = pg.TimeMgr.GetInstance():GetServerTime() + var_258_3
+			if var_264_2 and not var_264_2:isEnd() then
+				local var_264_3 = var_264_1.max_time
+				local var_264_4 = pg.TimeMgr.GetInstance():GetServerTime() + var_264_3
 
-				var_258_2:AddBuff(ActivityBuff.New(var_258_2.id, var_258_0, var_258_4))
-				getProxy(ActivityProxy):updateActivity(var_258_2)
+				var_264_2:AddBuff(ActivityBuff.New(var_264_2.id, var_264_0, var_264_4))
+				getProxy(ActivityProxy):updateActivity(var_264_2)
 			end
 		end,
-		[DROP_TYPE_COMMANDER_CAT] = function(arg_259_0)
+		[DROP_TYPE_COMMANDER_CAT] = function(arg_265_0)
 			return
 		end,
-		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_260_0)
-			getProxy(ApartmentProxy):ModifyRoom(arg_260_0:getConfig("room_id"), function(arg_261_0)
-				arg_261_0:AddFurnitureByID(arg_260_0.id)
+		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_266_0)
+			getProxy(ApartmentProxy):ModifyRoom(arg_266_0:getConfig("room_id"), function(arg_267_0)
+				arg_267_0:AddFurnitureByID(arg_266_0.id)
 			end)
 		end,
-		[DROP_TYPE_DORM3D_GIFT] = function(arg_262_0)
-			getProxy(ApartmentProxy):changeGiftCount(arg_262_0.id, arg_262_0.count)
+		[DROP_TYPE_DORM3D_GIFT] = function(arg_268_0)
+			getProxy(ApartmentProxy):changeGiftCount(arg_268_0.id, arg_268_0.count)
 		end,
-		[DROP_TYPE_DORM3D_SKIN] = function(arg_263_0)
-			getProxy(ApartmentProxy):ModifyApartment(arg_263_0:getConfig("ship_group"), function(arg_264_0)
-				arg_264_0:addSkin(arg_263_0.id)
+		[DROP_TYPE_DORM3D_SKIN] = function(arg_269_0)
+			getProxy(ApartmentProxy):ModifyApartment(arg_269_0:getConfig("ship_group"), function(arg_270_0)
+				arg_270_0:addSkin(arg_269_0.id)
 			end)
 		end,
-		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_265_0)
-			local var_265_0 = getProxy(LivingAreaCoverProxy)
-			local var_265_1 = LivingAreaCover.New({
+		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_271_0)
+			local var_271_0 = getProxy(LivingAreaCoverProxy)
+			local var_271_1 = LivingAreaCover.New({
 				isNew = true,
 				unlock = true,
-				id = arg_265_0.id
+				id = arg_271_0.id
 			})
 
-			var_265_0:UpdateCover(var_265_1)
-			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_COVER, var_265_1)
-			pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataCover(arg_265_0.id, 1))
+			var_271_0:UpdateCover(var_271_1)
+			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_COVER, var_271_1)
+			pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataCover(arg_271_0.id, 1))
 		end,
-		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_266_0)
-			local var_266_0 = getProxy(AttireProxy)
-			local var_266_1 = pg.TimeMgr.GetInstance():GetServerTime()
-			local var_266_2 = CombatUIStyle.New({
-				id = arg_266_0.id
+		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_272_0)
+			local var_272_0 = getProxy(AttireProxy)
+			local var_272_1 = pg.TimeMgr.GetInstance():GetServerTime()
+			local var_272_2 = CombatUIStyle.New({
+				id = arg_272_0.id
 			})
 
-			var_266_2:setUnlock()
-			var_266_2:setNew()
-			var_266_0:addAttireFrame(var_266_2)
-			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_COMBAT_UI, var_266_2)
+			var_272_2:setUnlock()
+			var_272_2:setNew()
+			var_272_0:addAttireFrame(var_272_2)
+			pg.ToastMgr.GetInstance():ShowToast(pg.ToastMgr.TYPE_COMBAT_UI, var_272_2)
 		end,
-		[DROP_TYPE_ISLAND_ITEM] = function(arg_267_0)
-			local var_267_0 = getProxy(IslandProxy):GetIsland()
+		[DROP_TYPE_ISLAND_ITEM] = function(arg_273_0)
+			local var_273_0 = getProxy(IslandProxy):GetIsland()
 
-			if not var_267_0 then
+			if not var_273_0 then
 				return
 			end
 
-			var_267_0:GetInventoryAgency():AddItem(IslandItem.New({
-				id = arg_267_0.id,
-				num = arg_267_0.count
+			var_273_0:GetInventoryAgency():AddItem(IslandItem.New({
+				id = arg_273_0.id,
+				num = arg_273_0.count
 			}))
 		end,
-		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_268_0)
-			local var_268_0 = getProxy(PlayerProxy):getRawData()
-			local var_268_1 = pg.TimeMgr.GetInstance():GetServerTime()
+		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_274_0)
+			local var_274_0 = getProxy(PlayerProxy):getRawData()
+			local var_274_1 = pg.TimeMgr.GetInstance():GetServerTime()
 
-			var_268_0:updateMedalList({
+			var_274_0:updateMedalList({
 				{
-					key = arg_268_0.id,
-					value = var_268_1
+					key = arg_274_0.id,
+					value = var_274_1
 				}
 			})
 		end,
-		[DROP_TYPE_GALLERY] = function(arg_269_0)
-			getProxy(AppreciateProxy):addPicIDToUnlockList(arg_269_0.id)
-			getProxy(LoadingPicProxy):addGalleryDropNewID(arg_269_0.id)
+		[DROP_TYPE_GALLERY] = function(arg_275_0)
+			getProxy(AppreciateProxy):addPicIDToUnlockList(arg_275_0.id)
+			getProxy(LoadingPicProxy):addGalleryDropNewID(arg_275_0.id)
+		end,
+		[DROP_TYPE_CG] = function(arg_276_0)
+			local var_276_0 = getProxy(PlayerProxy)
+			local var_276_1 = var_276_0:getRawData()
+
+			var_276_1:AddCgChar(arg_276_0.id)
+			var_276_0:updatePlayer(var_276_1)
 		end
 	}
 
-	function var_0_0.AddItemDefault(arg_270_0)
-		if arg_270_0.type > DROP_TYPE_USE_ACTIVITY_DROP then
-			local var_270_0 = getProxy(ActivityProxy):getActivityById(pg.activity_drop_type[arg_270_0.type].activity_id)
+	function var_0_0.AddItemDefault(arg_277_0)
+		if arg_277_0.type > DROP_TYPE_USE_ACTIVITY_DROP then
+			local var_277_0 = getProxy(ActivityProxy):getActivityById(pg.activity_drop_type[arg_277_0.type].activity_id)
 
-			if arg_270_0.type == DROP_TYPE_RYZA_DROP then
-				if var_270_0 and not var_270_0:isEnd() then
-					var_270_0:AddItem(AtelierMaterial.New({
-						configId = arg_270_0.id,
-						count = arg_270_0.count
+			if arg_277_0.type == DROP_TYPE_RYZA_DROP then
+				if var_277_0 and not var_277_0:isEnd() then
+					var_277_0:AddItem(AtelierMaterial.New({
+						configId = arg_277_0.id,
+						count = arg_277_0.count
 					}))
-					getProxy(ActivityProxy):updateActivity(var_270_0)
+					getProxy(ActivityProxy):updateActivity(var_277_0)
 				end
-			elseif var_270_0 and not var_270_0:isEnd() then
-				var_270_0:addVitemNumber(arg_270_0.id, arg_270_0.count)
-				getProxy(ActivityProxy):updateActivity(var_270_0)
+			elseif var_277_0 and not var_277_0:isEnd() then
+				var_277_0:addVitemNumber(arg_277_0.id, arg_277_0.count)
+				getProxy(ActivityProxy):updateActivity(var_277_0)
 			end
-		elseif arg_270_0.type >= DROP_TYPE_ISLAND_ITEM and arg_270_0.type <= DROP_TYPE_ISLAND_CARD_DIY then
+		elseif arg_277_0.type >= DROP_TYPE_ISLAND_ITEM and arg_277_0.type <= DROP_TYPE_ISLAND_CARD_DIY then
 			if not getProxy(IslandProxy):GetIsland() then
 				return
 			end
 
-			local var_270_1 = {}
+			local var_277_1 = {}
 
-			table.insert(var_270_1, {
-				type = arg_270_0.type,
-				id = arg_270_0.id,
-				number = arg_270_0.count
+			table.insert(var_277_1, {
+				type = arg_277_0.type,
+				id = arg_277_0.id,
+				number = arg_277_0.count
 			})
 			IslandDropHelper.AddItems({
-				drop_list = var_270_1
+				drop_list = var_277_1
 			})
 		else
-			print("can not handle this type>>" .. arg_270_0.type)
+			print("can not handle this type>>" .. arg_277_0.type)
 		end
 	end
 
 	var_0_0.MsgboxIntroCase = {
-		[DROP_TYPE_RESOURCE] = function(arg_271_0, arg_271_1, arg_271_2)
-			setText(arg_271_2, arg_271_0:getConfig("display"))
+		[DROP_TYPE_RESOURCE] = function(arg_278_0, arg_278_1, arg_278_2)
+			setText(arg_278_2, arg_278_0:getConfig("display"))
 		end,
-		[DROP_TYPE_ITEM] = function(arg_272_0, arg_272_1, arg_272_2)
-			local var_272_0 = arg_272_0:getConfig("display")
+		[DROP_TYPE_ITEM] = function(arg_279_0, arg_279_1, arg_279_2)
+			local var_279_0 = arg_279_0:getConfig("display")
 
-			if arg_272_0:getConfig("type") == Item.LOVE_LETTER_TYPE then
-				var_272_0 = string.gsub(var_272_0, "$1", ShipGroup.getDefaultShipNameByGroupID(arg_272_0.extra))
-			elseif arg_272_0:getConfig("combination_display") ~= nil then
-				local var_272_1 = arg_272_0:getConfig("combination_display")
+			if arg_279_0:getConfig("type") == Item.LOVE_LETTER_TYPE then
+				var_279_0 = string.gsub(var_279_0, "$1", ShipGroup.getDefaultShipNameByGroupID(arg_279_0.extra))
+			elseif arg_279_0:getConfig("combination_display") ~= nil then
+				local var_279_1 = arg_279_0:getConfig("combination_display")
 
-				if var_272_1 and #var_272_1 > 0 then
-					var_272_0 = Item.StaticCombinationDisplay(var_272_1)
+				if var_279_1 and #var_279_1 > 0 then
+					var_279_0 = Item.StaticCombinationDisplay(var_279_1)
 				end
 			end
 
-			setText(arg_272_2, SwitchSpecialChar(var_272_0, true))
+			setText(arg_279_2, SwitchSpecialChar(var_279_0, true))
 		end,
-		[DROP_TYPE_FURNITURE] = function(arg_273_0, arg_273_1, arg_273_2)
-			setText(arg_273_2, arg_273_0:getConfig("describe"))
+		[DROP_TYPE_FURNITURE] = function(arg_280_0, arg_280_1, arg_280_2)
+			setText(arg_280_2, arg_280_0:getConfig("describe"))
 		end,
-		[DROP_TYPE_SHIP] = function(arg_274_0, arg_274_1, arg_274_2)
-			local var_274_0 = arg_274_0:getConfig("skin_id")
-			local var_274_1, var_274_2, var_274_3 = ShipWordHelper.GetWordAndCV(var_274_0, ShipWordHelper.WORD_TYPE_DROP, nil, PLATFORM_CODE ~= PLATFORM_US)
+		[DROP_TYPE_SHIP] = function(arg_281_0, arg_281_1, arg_281_2)
+			local var_281_0 = arg_281_0:getConfig("skin_id")
+			local var_281_1, var_281_2, var_281_3 = ShipWordHelper.GetWordAndCV(var_281_0, ShipWordHelper.WORD_TYPE_DROP, nil, PLATFORM_CODE ~= PLATFORM_US)
 
-			setText(arg_274_2, var_274_3 or i18n("ship_drop_desc_default"))
+			setText(arg_281_2, var_281_3 or i18n("ship_drop_desc_default"))
 		end,
-		[DROP_TYPE_OPERATION] = function(arg_275_0, arg_275_1, arg_275_2)
-			local var_275_0 = arg_275_0:getConfig("skin_id")
-			local var_275_1, var_275_2, var_275_3 = ShipWordHelper.GetWordAndCV(var_275_0, ShipWordHelper.WORD_TYPE_DROP, nil, PLATFORM_CODE ~= PLATFORM_US)
+		[DROP_TYPE_OPERATION] = function(arg_282_0, arg_282_1, arg_282_2)
+			local var_282_0 = arg_282_0:getConfig("skin_id")
+			local var_282_1, var_282_2, var_282_3 = ShipWordHelper.GetWordAndCV(var_282_0, ShipWordHelper.WORD_TYPE_DROP, nil, PLATFORM_CODE ~= PLATFORM_US)
 
-			setText(arg_275_2, var_275_3 or i18n("ship_drop_desc_default"))
+			setText(arg_282_2, var_282_3 or i18n("ship_drop_desc_default"))
 		end,
-		[DROP_TYPE_EQUIP] = function(arg_276_0, arg_276_1, arg_276_2)
-			setText(arg_276_2, arg_276_1.name or arg_276_0:getConfig("name") or "")
+		[DROP_TYPE_EQUIP] = function(arg_283_0, arg_283_1, arg_283_2)
+			setText(arg_283_2, arg_283_1.name or arg_283_0:getConfig("name") or "")
 		end,
-		[DROP_TYPE_STRATEGY] = function(arg_277_0, arg_277_1, arg_277_2)
-			local var_277_0 = arg_277_0:getConfig("desc")
+		[DROP_TYPE_STRATEGY] = function(arg_284_0, arg_284_1, arg_284_2)
+			local var_284_0 = arg_284_0:getConfig("desc")
 
-			for iter_277_0, iter_277_1 in ipairs({
-				arg_277_0.count
+			for iter_284_0, iter_284_1 in ipairs({
+				arg_284_0.count
 			}) do
-				var_277_0 = string.gsub(var_277_0, "$" .. iter_277_0, iter_277_1)
+				var_284_0 = string.gsub(var_284_0, "$" .. iter_284_0, iter_284_1)
 			end
 
-			setText(arg_277_2, var_277_0)
+			setText(arg_284_2, var_284_0)
 		end,
-		[DROP_TYPE_SKIN] = function(arg_278_0, arg_278_1, arg_278_2)
-			setText(arg_278_2, arg_278_0:getConfig("desc"))
+		[DROP_TYPE_SKIN] = function(arg_285_0, arg_285_1, arg_285_2)
+			setText(arg_285_2, arg_285_0:getConfig("desc"))
 		end,
-		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_279_0, arg_279_1, arg_279_2)
-			setText(arg_279_2, arg_279_0:getConfig("desc"))
-		end,
-		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_280_0, arg_280_1, arg_280_2)
-			local var_280_0 = arg_280_0:getConfig("desc")
-			local var_280_1 = _.map(arg_280_0:getConfig("equip_type"), function(arg_281_0)
-				return EquipType.Type2Name2(arg_281_0)
-			end)
-
-			setText(arg_280_2, var_280_0 .. "\n\n" .. i18n("word_fit") .. ": " .. table.concat(var_280_1, ","))
-		end,
-		[DROP_TYPE_VITEM] = function(arg_282_0, arg_282_1, arg_282_2)
-			if arg_282_0:getConfig("virtual_type") == VIRTUAL_DROP_TYPE_SKIN_COUPON then
-				setText(arg_282_2, arg_282_0:getConfig("display"))
-			else
-				setText(arg_282_2, arg_282_0:getConfig("display"))
-			end
-		end,
-		[DROP_TYPE_WORLD_ITEM] = function(arg_283_0, arg_283_1, arg_283_2)
-			setText(arg_283_2, arg_283_0:getConfig("display"))
-		end,
-		[DROP_TYPE_WORLD_COLLECTION] = function(arg_284_0, arg_284_1, arg_284_2, arg_284_3)
-			local var_284_0 = WorldCollectionProxy.GetCollectionType(arg_284_0.id) == WorldCollectionProxy.WorldCollectionType.FILE and "file" or "record"
-
-			setText(arg_284_2, i18n("world_" .. var_284_0 .. "_desc", arg_284_0:getConfig("name")))
-			setText(arg_284_3, i18n("world_" .. var_284_0 .. "_name", arg_284_0:getConfig("name")))
-		end,
-		[DROP_TYPE_ICON_FRAME] = function(arg_285_0, arg_285_1, arg_285_2)
-			setText(arg_285_2, arg_285_0.desc and arg_285_0.desc or arg_285_0:getConfig("desc"))
-		end,
-		[DROP_TYPE_CHAT_FRAME] = function(arg_286_0, arg_286_1, arg_286_2)
+		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_286_0, arg_286_1, arg_286_2)
 			setText(arg_286_2, arg_286_0:getConfig("desc"))
 		end,
-		[DROP_TYPE_EMOJI] = function(arg_287_0, arg_287_1, arg_287_2)
-			setText(arg_287_2, arg_287_0:getConfig("item_desc"))
-		end,
-		[DROP_TYPE_LOVE_LETTER] = function(arg_288_0, arg_288_1, arg_288_2)
-			local var_288_0 = string.gsub(arg_288_0:getConfig("display"), "$1", ShipGroup.getDefaultShipNameByGroupID(arg_288_0.count))
+		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_287_0, arg_287_1, arg_287_2)
+			local var_287_0 = arg_287_0:getConfig("desc")
+			local var_287_1 = _.map(arg_287_0:getConfig("equip_type"), function(arg_288_0)
+				return EquipType.Type2Name2(arg_288_0)
+			end)
 
-			setText(arg_288_2, SwitchSpecialChar(var_288_0, true))
+			setText(arg_287_2, var_287_0 .. "\n\n" .. i18n("word_fit") .. ": " .. table.concat(var_287_1, ","))
 		end,
-		[DROP_TYPE_META_PT] = function(arg_289_0, arg_289_1, arg_289_2)
-			setText(arg_289_2, arg_289_0:getConfig("display"))
+		[DROP_TYPE_VITEM] = function(arg_289_0, arg_289_1, arg_289_2)
+			if arg_289_0:getConfig("virtual_type") == VIRTUAL_DROP_TYPE_SKIN_COUPON then
+				setText(arg_289_2, arg_289_0:getConfig("display"))
+			else
+				setText(arg_289_2, arg_289_0:getConfig("display"))
+			end
 		end,
-		[DROP_TYPE_BUFF] = function(arg_290_0, arg_290_1, arg_290_2)
-			setText(arg_290_2, arg_290_0:getConfig("desc"))
+		[DROP_TYPE_WORLD_ITEM] = function(arg_290_0, arg_290_1, arg_290_2)
+			setText(arg_290_2, arg_290_0:getConfig("display"))
 		end,
-		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_291_0, arg_291_1, arg_291_2)
-			setText(arg_291_2, arg_291_0:getConfig("desc"))
+		[DROP_TYPE_WORLD_COLLECTION] = function(arg_291_0, arg_291_1, arg_291_2, arg_291_3)
+			local var_291_0 = WorldCollectionProxy.GetCollectionType(arg_291_0.id) == WorldCollectionProxy.WorldCollectionType.FILE and "file" or "record"
+
+			setText(arg_291_2, i18n("world_" .. var_291_0 .. "_desc", arg_291_0:getConfig("name")))
+			setText(arg_291_3, i18n("world_" .. var_291_0 .. "_name", arg_291_0:getConfig("name")))
 		end,
-		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_292_0, arg_292_1, arg_292_2)
-			setText(arg_292_2, arg_292_0:getConfig("display"))
+		[DROP_TYPE_ICON_FRAME] = function(arg_292_0, arg_292_1, arg_292_2)
+			setText(arg_292_2, arg_292_0.desc and arg_292_0.desc or arg_292_0:getConfig("desc"))
 		end,
-		[DROP_TYPE_GALLERY] = function(arg_293_0, arg_293_1, arg_293_2)
-			setText(arg_293_2, arg_293_0:getConfig("illustrate"))
+		[DROP_TYPE_CHAT_FRAME] = function(arg_293_0, arg_293_1, arg_293_2)
+			setText(arg_293_2, arg_293_0:getConfig("desc"))
 		end,
-		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_294_0, arg_294_1, arg_294_2)
-			setText(arg_294_2, arg_294_0:getConfig("desc"))
+		[DROP_TYPE_EMOJI] = function(arg_294_0, arg_294_1, arg_294_2)
+			setText(arg_294_2, arg_294_0:getConfig("item_desc"))
 		end,
-		[DROP_TYPE_ISLAND_ITEM] = function(arg_295_0, arg_295_1, arg_295_2)
-			setText(arg_295_2, arg_295_0:getConfig("desc"))
+		[DROP_TYPE_LOVE_LETTER] = function(arg_295_0, arg_295_1, arg_295_2)
+			local var_295_0 = string.gsub(arg_295_0:getConfig("display"), "$1", ShipGroup.getDefaultShipNameByGroupID(arg_295_0.count))
+
+			setText(arg_295_2, SwitchSpecialChar(var_295_0, true))
 		end,
-		[DROP_TYPE_ISLAND_ABILITY] = function(arg_296_0, arg_296_1, arg_296_2)
-			setText(arg_296_2, "")
+		[DROP_TYPE_META_PT] = function(arg_296_0, arg_296_1, arg_296_2)
+			setText(arg_296_2, arg_296_0:getConfig("display"))
 		end,
-		[DROP_TYPE_ISLAND_INVITATION] = function(arg_297_0, arg_297_1, arg_297_2)
-			setText(arg_297_2, arg_297_0.desc)
+		[DROP_TYPE_BUFF] = function(arg_297_0, arg_297_1, arg_297_2)
+			setText(arg_297_2, arg_297_0:getConfig("desc"))
 		end,
-		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_298_0, arg_298_1, arg_298_2)
-			setText(arg_298_2, arg_298_0.desc)
+		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_298_0, arg_298_1, arg_298_2)
+			setText(arg_298_2, arg_298_0:getConfig("desc"))
 		end,
-		[DROP_TYPE_ISLAND_DRESS] = function(arg_299_0, arg_299_1, arg_299_2)
-			setText(arg_299_2, arg_299_0.desc)
+		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_299_0, arg_299_1, arg_299_2)
+			setText(arg_299_2, arg_299_0:getConfig("display"))
 		end,
-		[DROP_TYPE_ISLAND_SKIN] = function(arg_300_0, arg_300_1, arg_300_2)
-			setText(arg_300_2, arg_300_0.desc)
+		[DROP_TYPE_GALLERY] = function(arg_300_0, arg_300_1, arg_300_2)
+			setText(arg_300_2, arg_300_0:getConfig("illustrate"))
+		end,
+		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_301_0, arg_301_1, arg_301_2)
+			setText(arg_301_2, arg_301_0:getConfig("desc"))
+		end,
+		[DROP_TYPE_ISLAND_ITEM] = function(arg_302_0, arg_302_1, arg_302_2)
+			setText(arg_302_2, arg_302_0:getConfig("desc"))
+		end,
+		[DROP_TYPE_ISLAND_ABILITY] = function(arg_303_0, arg_303_1, arg_303_2)
+			setText(arg_303_2, "")
+		end,
+		[DROP_TYPE_ISLAND_INVITATION] = function(arg_304_0, arg_304_1, arg_304_2)
+			setText(arg_304_2, arg_304_0.desc)
+		end,
+		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_305_0, arg_305_1, arg_305_2)
+			setText(arg_305_2, arg_305_0.desc)
+		end,
+		[DROP_TYPE_ISLAND_DRESS] = function(arg_306_0, arg_306_1, arg_306_2)
+			setText(arg_306_2, arg_306_0.desc)
+		end,
+		[DROP_TYPE_ISLAND_SKIN] = function(arg_307_0, arg_307_1, arg_307_2)
+			setText(arg_307_2, arg_307_0.desc)
 		end
 	}
 
-	function var_0_0.MsgboxIntroDefault(arg_301_0, arg_301_1, arg_301_2)
-		if arg_301_0.type > DROP_TYPE_USE_ACTIVITY_DROP then
-			setText(arg_301_2, arg_301_0:getConfig("display"))
+	function var_0_0.MsgboxIntroDefault(arg_308_0, arg_308_1, arg_308_2)
+		if arg_308_0.type > DROP_TYPE_USE_ACTIVITY_DROP then
+			setText(arg_308_2, arg_308_0:getConfig("display"))
 		else
-			setText(arg_301_2, arg_301_0.desc or "")
+			setText(arg_308_2, arg_308_0.desc or "")
 		end
 	end
 
 	var_0_0.UpdateDropCase = {
-		[DROP_TYPE_RESOURCE] = function(arg_302_0, arg_302_1, arg_302_2)
-			if arg_302_0.id == PlayerConst.ResStoreGold or arg_302_0.id == PlayerConst.ResStoreOil then
-				arg_302_2 = arg_302_2 or {}
-				arg_302_2.frame = "frame_store"
+		[DROP_TYPE_RESOURCE] = function(arg_309_0, arg_309_1, arg_309_2)
+			if arg_309_0.id == PlayerConst.ResStoreGold or arg_309_0.id == PlayerConst.ResStoreOil then
+				arg_309_2 = arg_309_2 or {}
+				arg_309_2.frame = "frame_store"
 			end
 
-			updateItem(arg_302_1, Item.New({
-				id = id2ItemId(arg_302_0.id)
-			}), arg_302_2)
-		end,
-		[DROP_TYPE_ITEM] = function(arg_303_0, arg_303_1, arg_303_2)
-			updateItem(arg_303_1, arg_303_0:getSubClass(), arg_303_2)
-		end,
-		[DROP_TYPE_EQUIP] = function(arg_304_0, arg_304_1, arg_304_2)
-			updateEquipment(arg_304_1, arg_304_0:getSubClass(), arg_304_2)
-		end,
-		[DROP_TYPE_SHIP] = function(arg_305_0, arg_305_1, arg_305_2)
-			updateShip(arg_305_1, arg_305_0.ship, arg_305_2)
-		end,
-		[DROP_TYPE_OPERATION] = function(arg_306_0, arg_306_1, arg_306_2)
-			updateShip(arg_306_1, arg_306_0.ship, arg_306_2)
-		end,
-		[DROP_TYPE_FURNITURE] = function(arg_307_0, arg_307_1, arg_307_2)
-			updateFurniture(arg_307_1, arg_307_0, arg_307_2)
-		end,
-		[DROP_TYPE_STRATEGY] = function(arg_308_0, arg_308_1, arg_308_2)
-			arg_308_2.isWorldBuff = arg_308_0.isWorldBuff
-
-			updateStrategy(arg_308_1, arg_308_0, arg_308_2)
-		end,
-		[DROP_TYPE_SKIN] = function(arg_309_0, arg_309_1, arg_309_2)
-			arg_309_2.isSkin = true
-			arg_309_2.isNew = arg_309_0.isNew
-
-			updateShip(arg_309_1, Ship.New({
-				configId = tonumber(arg_309_0:getConfig("ship_group") .. "1"),
-				skin_id = arg_309_0.id
+			updateItem(arg_309_1, Item.New({
+				id = id2ItemId(arg_309_0.id)
 			}), arg_309_2)
 		end,
-		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_310_0, arg_310_1, arg_310_2)
-			local var_310_0 = setmetatable({
-				count = arg_310_0.count
+		[DROP_TYPE_ITEM] = function(arg_310_0, arg_310_1, arg_310_2)
+			updateItem(arg_310_1, arg_310_0:getSubClass(), arg_310_2)
+		end,
+		[DROP_TYPE_EQUIP] = function(arg_311_0, arg_311_1, arg_311_2)
+			updateEquipment(arg_311_1, arg_311_0:getSubClass(), arg_311_2)
+		end,
+		[DROP_TYPE_SHIP] = function(arg_312_0, arg_312_1, arg_312_2)
+			updateShip(arg_312_1, arg_312_0.ship, arg_312_2)
+		end,
+		[DROP_TYPE_OPERATION] = function(arg_313_0, arg_313_1, arg_313_2)
+			updateShip(arg_313_1, arg_313_0.ship, arg_313_2)
+		end,
+		[DROP_TYPE_FURNITURE] = function(arg_314_0, arg_314_1, arg_314_2)
+			updateFurniture(arg_314_1, arg_314_0, arg_314_2)
+		end,
+		[DROP_TYPE_STRATEGY] = function(arg_315_0, arg_315_1, arg_315_2)
+			arg_315_2.isWorldBuff = arg_315_0.isWorldBuff
+
+			updateStrategy(arg_315_1, arg_315_0, arg_315_2)
+		end,
+		[DROP_TYPE_SKIN] = function(arg_316_0, arg_316_1, arg_316_2)
+			arg_316_2.isSkin = true
+			arg_316_2.isNew = arg_316_0.isNew
+
+			updateShip(arg_316_1, Ship.New({
+				configId = tonumber(arg_316_0:getConfig("ship_group") .. "1"),
+				skin_id = arg_316_0.id
+			}), arg_316_2)
+		end,
+		[DROP_TYPE_EQUIPMENT_SKIN] = function(arg_317_0, arg_317_1, arg_317_2)
+			local var_317_0 = setmetatable({
+				count = arg_317_0.count
 			}, {
-				__index = arg_310_0:getConfigTable()
+				__index = arg_317_0:getConfigTable()
 			})
 
-			updateEquipmentSkin(arg_310_1, var_310_0, arg_310_2)
+			updateEquipmentSkin(arg_317_1, var_317_0, arg_317_2)
 		end,
-		[DROP_TYPE_VITEM] = function(arg_311_0, arg_311_1, arg_311_2)
-			updateItem(arg_311_1, Item.New({
-				id = arg_311_0.id
-			}), arg_311_2)
-		end,
-		[DROP_TYPE_WORLD_ITEM] = function(arg_312_0, arg_312_1, arg_312_2)
-			updateWorldItem(arg_312_1, WorldItem.New({
-				id = arg_312_0.id
-			}), arg_312_2)
-		end,
-		[DROP_TYPE_WORLD_COLLECTION] = function(arg_313_0, arg_313_1, arg_313_2)
-			updateWorldCollection(arg_313_1, arg_313_0, arg_313_2)
-		end,
-		[DROP_TYPE_CHAT_FRAME] = function(arg_314_0, arg_314_1, arg_314_2)
-			updateAttire(arg_314_1, AttireConst.TYPE_CHAT_FRAME, arg_314_0:getConfigTable(), arg_314_2)
-		end,
-		[DROP_TYPE_ICON_FRAME] = function(arg_315_0, arg_315_1, arg_315_2)
-			updateAttire(arg_315_1, AttireConst.TYPE_ICON_FRAME, arg_315_0:getConfigTable(), arg_315_2)
-		end,
-		[DROP_TYPE_EMOJI] = function(arg_316_0, arg_316_1, arg_316_2)
-			updateEmoji(arg_316_1, arg_316_0:getConfigTable(), arg_316_2)
-		end,
-		[DROP_TYPE_LOVE_LETTER] = function(arg_317_0, arg_317_1, arg_317_2)
-			arg_317_2.count = 1
-
-			updateItem(arg_317_1, arg_317_0:getSubClass(), arg_317_2)
-		end,
-		[DROP_TYPE_SPWEAPON] = function(arg_318_0, arg_318_1, arg_318_2)
-			updateSpWeapon(arg_318_1, SpWeapon.New({
+		[DROP_TYPE_VITEM] = function(arg_318_0, arg_318_1, arg_318_2)
+			updateItem(arg_318_1, Item.New({
 				id = arg_318_0.id
 			}), arg_318_2)
 		end,
-		[DROP_TYPE_META_PT] = function(arg_319_0, arg_319_1, arg_319_2)
-			updateItem(arg_319_1, Item.New({
-				id = arg_319_0:getConfig("id")
+		[DROP_TYPE_WORLD_ITEM] = function(arg_319_0, arg_319_1, arg_319_2)
+			updateWorldItem(arg_319_1, WorldItem.New({
+				id = arg_319_0.id
 			}), arg_319_2)
 		end,
-		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_320_0, arg_320_1, arg_320_2)
-			arg_320_2.isSkin = true
-			arg_320_2.isTimeLimit = true
-			arg_320_2.count = 1
+		[DROP_TYPE_WORLD_COLLECTION] = function(arg_320_0, arg_320_1, arg_320_2)
+			updateWorldCollection(arg_320_1, arg_320_0, arg_320_2)
+		end,
+		[DROP_TYPE_CHAT_FRAME] = function(arg_321_0, arg_321_1, arg_321_2)
+			updateAttire(arg_321_1, AttireConst.TYPE_CHAT_FRAME, arg_321_0:getConfigTable(), arg_321_2)
+		end,
+		[DROP_TYPE_ICON_FRAME] = function(arg_322_0, arg_322_1, arg_322_2)
+			updateAttire(arg_322_1, AttireConst.TYPE_ICON_FRAME, arg_322_0:getConfigTable(), arg_322_2)
+		end,
+		[DROP_TYPE_EMOJI] = function(arg_323_0, arg_323_1, arg_323_2)
+			updateEmoji(arg_323_1, arg_323_0:getConfigTable(), arg_323_2)
+		end,
+		[DROP_TYPE_LOVE_LETTER] = function(arg_324_0, arg_324_1, arg_324_2)
+			arg_324_2.count = 1
 
-			updateShip(arg_320_1, Ship.New({
-				configId = tonumber(arg_320_0:getConfig("ship_group") .. "1"),
-				skin_id = arg_320_0.id
-			}), arg_320_2)
+			updateItem(arg_324_1, arg_324_0:getSubClass(), arg_324_2)
 		end,
-		[DROP_TYPE_RYZA_DROP] = function(arg_321_0, arg_321_1, arg_321_2)
-			AtelierMaterial.UpdateRyzaItem(arg_321_1, arg_321_0.item, arg_321_2)
+		[DROP_TYPE_SPWEAPON] = function(arg_325_0, arg_325_1, arg_325_2)
+			updateSpWeapon(arg_325_1, SpWeapon.New({
+				id = arg_325_0.id
+			}), arg_325_2)
 		end,
-		[DROP_TYPE_WORKBENCH_DROP] = function(arg_322_0, arg_322_1, arg_322_2)
-			WorkBenchItem.UpdateDrop(arg_322_1, arg_322_0.item, arg_322_2)
+		[DROP_TYPE_META_PT] = function(arg_326_0, arg_326_1, arg_326_2)
+			updateItem(arg_326_1, Item.New({
+				id = arg_326_0:getConfig("id")
+			}), arg_326_2)
 		end,
-		[DROP_TYPE_FEAST_DROP] = function(arg_323_0, arg_323_1, arg_323_2)
-			WorkBenchItem.UpdateDrop(arg_323_1, WorkBenchItem.New({
-				configId = arg_323_0.id,
-				count = arg_323_0.count
-			}), arg_323_2)
+		[DROP_TYPE_SKIN_TIMELIMIT] = function(arg_327_0, arg_327_1, arg_327_2)
+			arg_327_2.isSkin = true
+			arg_327_2.isTimeLimit = true
+			arg_327_2.count = 1
+
+			updateShip(arg_327_1, Ship.New({
+				configId = tonumber(arg_327_0:getConfig("ship_group") .. "1"),
+				skin_id = arg_327_0.id
+			}), arg_327_2)
 		end,
-		[DROP_TYPE_BUFF] = function(arg_324_0, arg_324_1, arg_324_2)
-			updateBuff(arg_324_1, arg_324_0.id, arg_324_2)
+		[DROP_TYPE_RYZA_DROP] = function(arg_328_0, arg_328_1, arg_328_2)
+			AtelierMaterial.UpdateRyzaItem(arg_328_1, arg_328_0.item, arg_328_2)
 		end,
-		[DROP_TYPE_COMMANDER_CAT] = function(arg_325_0, arg_325_1, arg_325_2)
-			updateCommander(arg_325_1, arg_325_0, arg_325_2)
+		[DROP_TYPE_WORKBENCH_DROP] = function(arg_329_0, arg_329_1, arg_329_2)
+			WorkBenchItem.UpdateDrop(arg_329_1, arg_329_0.item, arg_329_2)
 		end,
-		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_326_0, arg_326_1, arg_326_2)
-			updateCover(arg_326_1, arg_326_0, arg_326_2)
+		[DROP_TYPE_FEAST_DROP] = function(arg_330_0, arg_330_1, arg_330_2)
+			WorkBenchItem.UpdateDrop(arg_330_1, WorkBenchItem.New({
+				configId = arg_330_0.id,
+				count = arg_330_0.count
+			}), arg_330_2)
 		end,
-		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_327_0, arg_327_1, arg_327_2)
-			updateAttireCombatUI(arg_327_1, AttireConst.TYPE_ICON_FRAME, arg_327_0:getConfigTable(), arg_327_2)
+		[DROP_TYPE_BUFF] = function(arg_331_0, arg_331_1, arg_331_2)
+			updateBuff(arg_331_1, arg_331_0.id, arg_331_2)
 		end,
-		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_328_0, arg_328_1, arg_328_2)
-			updateActivityMedal(arg_328_1, arg_328_0:getConfigTable(), arg_328_2)
+		[DROP_TYPE_COMMANDER_CAT] = function(arg_332_0, arg_332_1, arg_332_2)
+			updateCommander(arg_332_1, arg_332_0, arg_332_2)
 		end,
-		[DROP_TYPE_GALLERY] = function(arg_329_0, arg_329_1, arg_329_2)
-			updateGallery(arg_329_1, arg_329_0, arg_329_2)
+		[DROP_TYPE_LIVINGAREA_COVER] = function(arg_333_0, arg_333_1, arg_333_2)
+			updateCover(arg_333_1, arg_333_0, arg_333_2)
+		end,
+		[DROP_TYPE_COMBAT_UI_STYLE] = function(arg_334_0, arg_334_1, arg_334_2)
+			updateAttireCombatUI(arg_334_1, AttireConst.TYPE_ICON_FRAME, arg_334_0:getConfigTable(), arg_334_2)
+		end,
+		[DROP_TYPE_ACTIVITY_MEDAL] = function(arg_335_0, arg_335_1, arg_335_2)
+			updateActivityMedal(arg_335_1, arg_335_0:getConfigTable(), arg_335_2)
+		end,
+		[DROP_TYPE_GALLERY] = function(arg_336_0, arg_336_1, arg_336_2)
+			updateGallery(arg_336_1, arg_336_0, arg_336_2)
 		end
 	}
 
-	function var_0_0.UpdateDropDefault(arg_330_0, arg_330_1, arg_330_2)
-		updateDefaultIconTpl(arg_330_1, arg_330_0, arg_330_2)
+	function var_0_0.UpdateDropDefault(arg_337_0, arg_337_1, arg_337_2)
+		updateDefaultIconTpl(arg_337_1, arg_337_0, arg_337_2)
 	end
 
 	var_0_0.UpdateCustomDropCase = {
-		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_331_0, arg_331_1, arg_331_2)
-			updateDorm3dIcon(arg_331_1, arg_331_0, arg_331_2)
+		[DROP_TYPE_DORM3D_FURNITURE] = function(arg_338_0, arg_338_1, arg_338_2)
+			updateDorm3dIcon(arg_338_1, arg_338_0, arg_338_2)
 		end,
-		[DROP_TYPE_DORM3D_GIFT] = function(arg_332_0, arg_332_1, arg_332_2)
-			updateDorm3dIcon(arg_332_1, arg_332_0, arg_332_2)
+		[DROP_TYPE_DORM3D_GIFT] = function(arg_339_0, arg_339_1, arg_339_2)
+			updateDorm3dIcon(arg_339_1, arg_339_0, arg_339_2)
 		end,
-		[DROP_TYPE_DORM3D_SKIN] = function(arg_333_0, arg_333_1, arg_333_2)
-			updateDorm3dIcon(arg_333_1, arg_333_0, arg_333_2)
+		[DROP_TYPE_DORM3D_SKIN] = function(arg_340_0, arg_340_1, arg_340_2)
+			updateDorm3dIcon(arg_340_1, arg_340_0, arg_340_2)
 		end,
-		[DROP_TYPE_ISLAND_ITEM] = function(arg_334_0, arg_334_1, arg_334_2)
-			updateIslandItem(arg_334_1, arg_334_0, arg_334_2)
+		[DROP_TYPE_ISLAND_ITEM] = function(arg_341_0, arg_341_1, arg_341_2)
+			updateIslandItem(arg_341_1, arg_341_0, arg_341_2)
 		end,
-		[DROP_TYPE_ISLAND_ABILITY] = function(arg_335_0, arg_335_1, arg_335_2)
-			updateIslandUnlock(arg_335_1, arg_335_0, arg_335_2)
+		[DROP_TYPE_ISLAND_ABILITY] = function(arg_342_0, arg_342_1, arg_342_2)
+			updateIslandUnlock(arg_342_1, arg_342_0, arg_342_2)
 		end,
-		[DROP_TYPE_ISLAND_INVITATION] = function(arg_336_0, arg_336_1, arg_336_2)
-			updateIslandInvitation(arg_336_1, arg_336_0, arg_336_2)
+		[DROP_TYPE_ISLAND_INVITATION] = function(arg_343_0, arg_343_1, arg_343_2)
+			updateIslandInvitation(arg_343_1, arg_343_0, arg_343_2)
 		end,
-		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_337_0, arg_337_1, arg_337_2)
-			updateIslandSeasonPt(arg_337_1, arg_337_0, arg_337_2)
+		[VIRTUAL_DROP_TYPE_ISLAND_SEASON_PT] = function(arg_344_0, arg_344_1, arg_344_2)
+			updateIslandSeasonPt(arg_344_1, arg_344_0, arg_344_2)
 		end,
-		[DROP_TYPE_ISLAND_COLLECTION] = function(arg_338_0, arg_338_1, arg_338_2)
-			updateIslandWatherCollect(arg_338_1, arg_338_0, arg_338_2)
+		[DROP_TYPE_ISLAND_COLLECTION] = function(arg_345_0, arg_345_1, arg_345_2)
+			updateIslandWatherCollect(arg_345_1, arg_345_0, arg_345_2)
 		end,
-		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_339_0, arg_339_1, arg_339_2)
-			updateIslandFurniture(arg_339_1, arg_339_0, arg_339_2)
+		[DROP_TYPE_ISLAND_FURNITURE] = function(arg_346_0, arg_346_1, arg_346_2)
+			updateIslandFurniture(arg_346_1, arg_346_0, arg_346_2)
 		end,
-		[DROP_TYPE_ISLAND_CARD_DIY] = function(arg_340_0, arg_340_1, arg_340_2)
-			updateIslandCardDiy(arg_340_1, arg_340_0, arg_340_2)
+		[DROP_TYPE_ISLAND_CARD_DIY] = function(arg_347_0, arg_347_1, arg_347_2)
+			updateIslandCardDiy(arg_347_1, arg_347_0, arg_347_2)
 		end,
-		[DROP_TYPE_ISLAND_SPEEDUP_TICKET] = function(arg_341_0, arg_341_1, arg_341_2)
-			updateIslandSpeedupTicket(arg_341_1, arg_341_0, arg_341_2)
+		[DROP_TYPE_ISLAND_SPEEDUP_TICKET] = function(arg_348_0, arg_348_1, arg_348_2)
+			updateIslandSpeedupTicket(arg_348_1, arg_348_0, arg_348_2)
 		end,
-		[DROP_TYPE_HOLIDAY_VILLA] = function(arg_342_0, arg_342_1, arg_342_2)
-			updateItem(arg_342_1, Item.New({
-				id = arg_342_0.id
-			}), arg_342_2)
+		[DROP_TYPE_HOLIDAY_VILLA] = function(arg_349_0, arg_349_1, arg_349_2)
+			updateItem(arg_349_1, Item.New({
+				id = arg_349_0.id
+			}), arg_349_2)
 		end,
-		[DROP_TYPE_ISLAND_SKIN] = function(arg_343_0, arg_343_1, arg_343_2)
-			updateIslandSkin(arg_343_1, arg_343_0, arg_343_2)
+		[DROP_TYPE_ISLAND_SKIN] = function(arg_350_0, arg_350_1, arg_350_2)
+			updateIslandSkin(arg_350_1, arg_350_0, arg_350_2)
 		end,
-		[DROP_TYPE_ISLAND_DRESS] = function(arg_344_0, arg_344_1, arg_344_2)
-			updateIslandDress(arg_344_1, arg_344_0, arg_344_2)
+		[DROP_TYPE_ISLAND_DRESS] = function(arg_351_0, arg_351_1, arg_351_2)
+			updateIslandDress(arg_351_1, arg_351_0, arg_351_2)
 		end
 	}
 
-	function var_0_0.UpdateCustomDropDefault(arg_345_0, arg_345_1, arg_345_2)
-		if arg_345_2.style == "dorm" then
-			updateDorm3dIcon(arg_345_1, arg_345_0, arg_345_2)
-		elseif arg_345_2.style == "island" then
-			updateIslandDefaultIconTpl(arg_345_1, arg_345_0, arg_345_2)
+	function var_0_0.UpdateCustomDropDefault(arg_352_0, arg_352_1, arg_352_2)
+		if arg_352_2.style == "dorm" then
+			updateDorm3dIcon(arg_352_1, arg_352_0, arg_352_2)
+		elseif arg_352_2.style == "island" then
+			updateIslandDefaultIconTpl(arg_352_1, arg_352_0, arg_352_2)
 		else
-			warning(string.format("without dropType %d in updateCustomDrop", arg_345_0.type))
+			warning(string.format("without dropType %d in updateCustomDrop", arg_352_0.type))
 		end
 	end
 end
 
-function var_0_0.GetSkinCouponDesc(arg_346_0, arg_346_1)
-	local var_346_0 = arg_346_1:getConfig("display") .. i18n("shop_new_coupon_tip1")
-	local var_346_1 = arg_346_1.id
+function var_0_0.GetSkinCouponDesc(arg_353_0, arg_353_1)
+	local var_353_0 = arg_353_1:getConfig("display") .. i18n("shop_new_coupon_tip1")
+	local var_353_1 = arg_353_1.id
 
-	warning("itemID" .. var_346_1)
+	warning("itemID" .. var_353_1)
 
-	local var_346_2 = arg_346_1:getConfig("link_id")
+	local var_353_2 = arg_353_1:getConfig("link_id")
 
-	warning(var_346_2)
+	warning(var_353_2)
 
-	local var_346_3 = pg.activity_event_shop_discount[var_346_2]
+	local var_353_3 = pg.activity_event_shop_discount[var_353_2]
 
-	for iter_346_0, iter_346_1 in ipairs(var_346_3.shop_list) do
-		local var_346_4 = pg.shop_template[iter_346_1].effect_args[1]
-		local var_346_5 = pg.ship_skin_template[var_346_4]
-		local var_346_6
+	for iter_353_0, iter_353_1 in ipairs(var_353_3.shop_list) do
+		local var_353_4 = pg.shop_template[iter_353_1].effect_args[1]
+		local var_353_5 = pg.ship_skin_template[var_353_4]
+		local var_353_6
 
-		if var_346_5.skin_type == ShipSkin.SKIN_TYPE_TB then
-			var_346_6 = NewEducateHelper.GetShipNameBySecId(NewEducateHelper.GetSecIdBySkinId(var_346_4))
+		if var_353_5.skin_type == ShipSkin.SKIN_TYPE_TB then
+			var_353_6 = NewEducateHelper.GetShipNameBySecId(NewEducateHelper.GetSecIdBySkinId(var_353_4))
 		else
-			var_346_6 = ShipGroup.getDefaultShipConfig(var_346_5.ship_group).name
+			var_353_6 = ShipGroup.getDefaultShipConfig(var_353_5.ship_group).name
 		end
 
-		var_346_0 = var_346_0 .. i18n("shop_new_coupon_tip2", var_346_6, var_346_5.name)
+		var_353_0 = var_353_0 .. i18n("shop_new_coupon_tip2", var_353_6, var_353_5.name)
 	end
 
-	return var_346_0
+	return var_353_0
 end
 
-function var_0_0.IsSkinCoupon(arg_347_0, arg_347_1)
-	return arg_347_1.type == DROP_TYPE_VITEM and arg_347_1:getConfig("virtual_type") == VIRTUAL_DROP_TYPE_SKIN_COUPON
+function var_0_0.IsSkinCoupon(arg_354_0, arg_354_1)
+	return arg_354_1.type == DROP_TYPE_VITEM and arg_354_1:getConfig("virtual_type") == VIRTUAL_DROP_TYPE_SKIN_COUPON
 end
 
 return var_0_0

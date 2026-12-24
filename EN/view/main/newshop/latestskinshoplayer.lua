@@ -176,6 +176,10 @@ function var_0_0.init(arg_11_0)
 	arg_11_0.showOwnBtn = arg_11_0.adapt:Find("bottom/showOwnBtn")
 	arg_11_0.filterBtn = arg_11_0.adapt:Find("bottom/filterBtn")
 	arg_11_0.search = arg_11_0.adapt:Find("bottom/search")
+	arg_11_0.buySkinGiveGiftTag = arg_11_0.adapt:Find("bottom/buy_skin_give_gift_tag")
+
+	setActive(arg_11_0.buySkinGiveGiftTag, false)
+
 	arg_11_0.scrollrect = arg_11_0.adapt:Find("bottom/scroll/content"):GetComponent("LScrollRect")
 	arg_11_0.sdTg = arg_11_0.adapt:Find("right/sdTg")
 	arg_11_0.hideUITg = arg_11_0.adapt:Find("right/hideUITg")
@@ -1001,6 +1005,7 @@ function var_0_0.UpdateMainView(arg_54_0, arg_54_1)
 	arg_54_0:SwitchPreview(arg_54_1, arg_54_0.isPreviewFurniture)
 	arg_54_0:FlushPaintingToggle(arg_54_1)
 	arg_54_0:FlushTag()
+	arg_54_0:FlushBuySkinGiveGiftTag()
 	arg_54_0:FlushBG(arg_54_1)
 	arg_54_0:FlushPainting(arg_54_1)
 	arg_54_0:FlushPrice(arg_54_1)
@@ -1011,660 +1016,743 @@ function var_0_0.UpdateMainView(arg_54_0, arg_54_1)
 	arg_54_0.showingCommodity = arg_54_1
 end
 
-function var_0_0.FlushChangeSkin(arg_55_0, arg_55_1)
-	local var_55_0 = ShipSkin.GetChangeSkinGroupId(arg_55_0.skinId)
-	local var_55_1 = ShipSkin.GetChangeSkinCustomDataId(arg_55_0.skinId, "hide_shop")
-	local var_55_2 = pg.gameset.changeskin_switch_block
-	local var_55_3 = false
-	local var_55_4 = false
-	local var_55_5 = arg_55_0.changeSkinToggle:IsAsmrSkin() and true or false
+function var_0_0.FlushBuySkinGiveGiftTag(arg_55_0)
+	local var_55_0 = false
 
-	if var_55_2 and var_55_2.description then
-		local var_55_6 = var_55_2.description
+	for iter_55_0, iter_55_1 in ipairs(getProxy(ActivityProxy):getActivitiesByType(ActivityConst.ACTIVITY_TYPE_BUY_SKIN_GIVE_GIFT)) do
+		if arg_55_0.skinId and iter_55_1:ShouldShowSkinTag(arg_55_0.skinId) then
+			var_55_0 = true
 
-		if table.contains(var_55_6, var_55_0) and HXSet.isHx() then
-			var_55_4 = true
+			setText(arg_55_0.buySkinGiveGiftTag:Find("Text"), i18n("main_buy_skin_give_gift_tip", iter_55_1:GetOwnedSkinCount(), iter_55_1:GetTargetCount()))
+
+			break
 		end
 	end
 
-	if var_55_1 and var_55_1 == 1 then
-		var_55_3 = true
+	setActive(arg_55_0.buySkinGiveGiftTag, var_55_0)
+end
+
+function var_0_0.FlushChangeSkin(arg_56_0, arg_56_1)
+	local var_56_0 = ShipSkin.GetChangeSkinGroupId(arg_56_0.skinId)
+	local var_56_1 = ShipSkin.GetChangeSkinCustomDataId(arg_56_0.skinId, "hide_shop")
+	local var_56_2 = pg.gameset.changeskin_switch_block
+	local var_56_3 = false
+	local var_56_4 = false
+	local var_56_5 = arg_56_0.changeSkinToggle:IsAsmrSkin() and true or false
+
+	if var_56_2 and var_56_2.description then
+		local var_56_6 = var_56_2.description
+
+		if table.contains(var_56_6, var_56_0) and HXSet.isHx() then
+			var_56_4 = true
+		end
 	end
 
-	if not arg_55_0.changeSkinId then
-		arg_55_0.changeSkinId = arg_55_0.skinId
-	elseif ShipSkin.GetChangeSkinGroupId(arg_55_0.changeSkinId) == var_55_0 then
-		arg_55_0.skinId = arg_55_0.changeSkinId
-	else
-		arg_55_0.changeSkinId = arg_55_0.skinId
+	if var_56_1 and var_56_1 == 1 then
+		var_56_3 = true
 	end
 
-	arg_55_0.changeSkinToggle:setSkinData(arg_55_0.skinId)
-
-	if var_55_3 or var_55_4 or var_55_5 then
-		setActive(arg_55_0.changeSkin, false)
+	if not arg_56_0.changeSkinId then
+		arg_56_0.changeSkinId = arg_56_0.skinId
+	elseif ShipSkin.GetChangeSkinGroupId(arg_56_0.changeSkinId) == var_56_0 then
+		arg_56_0.skinId = arg_56_0.changeSkinId
 	else
-		setActive(arg_55_0.changeSkin, true)
+		arg_56_0.changeSkinId = arg_56_0.skinId
+	end
+
+	arg_56_0.changeSkinToggle:setSkinData(arg_56_0.skinId)
+
+	if var_56_3 or var_56_4 or var_56_5 then
+		setActive(arg_56_0.changeSkin, false)
+	else
+		setActive(arg_56_0.changeSkin, true)
 	end
 end
 
-function var_0_0.FlushName(arg_56_0)
-	local var_56_0 = pg.ship_skin_template[arg_56_0.skinId]
+function var_0_0.FlushName(arg_57_0)
+	local var_57_0 = pg.ship_skin_template[arg_57_0.skinId]
 
-	setScrollText(arg_56_0.skinName, SwitchSpecialChar(var_56_0.name, true))
+	setScrollText(arg_57_0.skinName, SwitchSpecialChar(var_57_0.name, true))
 
-	if var_56_0.skin_type == ShipSkin.SKIN_TYPE_TB then
-		setScrollText(arg_56_0.shipName, NewEducateHelper.GetShipNameBySecId(NewEducateHelper.GetSecIdBySkinId(arg_56_0.skinId)))
+	if var_57_0.skin_type == ShipSkin.SKIN_TYPE_TB then
+		setScrollText(arg_57_0.shipName, NewEducateHelper.GetShipNameBySecId(NewEducateHelper.GetSecIdBySkinId(arg_57_0.skinId)))
 	else
-		local var_56_1 = ShipGroup.getDefaultShipConfig(var_56_0.ship_group)
+		local var_57_1 = ShipGroup.getDefaultShipConfig(var_57_0.ship_group)
 
-		setScrollText(arg_56_0.shipName, var_56_1.name)
+		setScrollText(arg_57_0.shipName, var_57_1.name)
 	end
 end
 
-function var_0_0.FlushPreviewBtn(arg_57_0, arg_57_1)
-	local var_57_0 = Goods.ExistFurniture(arg_57_1.id)
+function var_0_0.FlushPreviewBtn(arg_58_0, arg_58_1)
+	local var_58_0 = Goods.ExistFurniture(arg_58_1.id)
 
-	removeOnButton(arg_57_0.switchPreviewBtn)
+	removeOnButton(arg_58_0.switchPreviewBtn)
 
-	if not var_57_0 and arg_57_0.isPreviewFurniture then
-		arg_57_0.isPreviewFurniture = false
+	if not var_58_0 and arg_58_0.isPreviewFurniture then
+		arg_58_0.isPreviewFurniture = false
 	end
 
-	setActive(arg_57_0.switchPreviewBtn, var_57_0)
+	setActive(arg_58_0.switchPreviewBtn, var_58_0)
 
-	if var_57_0 then
-		onButton(arg_57_0, arg_57_0.switchPreviewBtn, function()
-			arg_57_0.isPreviewFurniture = not arg_57_0.isPreviewFurniture
+	if var_58_0 then
+		onButton(arg_58_0, arg_58_0.switchPreviewBtn, function()
+			arg_58_0.isPreviewFurniture = not arg_58_0.isPreviewFurniture
 
-			arg_57_0:SwitchPreview(arg_57_1, arg_57_0.isPreviewFurniture)
-			arg_57_0:FlushPrice(arg_57_1)
-			arg_57_0:FlushObtainBtn(arg_57_1)
+			arg_58_0:SwitchPreview(arg_58_1, arg_58_0.isPreviewFurniture)
+			arg_58_0:FlushPrice(arg_58_1)
+			arg_58_0:FlushObtainBtn(arg_58_1)
 		end, SFX_PANEL)
 	end
 end
 
-function var_0_0.SwitchPreview(arg_59_0, arg_59_1, arg_59_2)
-	local var_59_0 = arg_59_0.skinId
+function var_0_0.SwitchPreview(arg_60_0, arg_60_1, arg_60_2)
+	local var_60_0 = arg_60_0.skinId
 
-	if pg.ship_skin_template[var_59_0].skin_type == ShipSkin.SKIN_TYPE_TB then
-		setActive(arg_59_0.charContainer, false)
+	if pg.ship_skin_template[var_60_0].skin_type == ShipSkin.SKIN_TYPE_TB then
+		setActive(arg_60_0.charContainer, false)
 
 		return
 	end
 
-	local var_59_1 = getProxy(PlayerProxy):getRawData().id
+	local var_60_1 = getProxy(PlayerProxy):getRawData().id
 
-	setActive(arg_59_0.charContainer, PlayerPrefs.GetInt("LatestSkinShopLayerSdTg" .. var_59_1, 0) == 1)
-	setActive(arg_59_0.charTf, not arg_59_2)
-	setActive(arg_59_0.furnitureContainer, arg_59_2)
+	setActive(arg_60_0.charContainer, PlayerPrefs.GetInt("LatestSkinShopLayerSdTg" .. var_60_1, 0) == 1)
+	setActive(arg_60_0.charTf, not arg_60_2)
+	setActive(arg_60_0.furnitureContainer, arg_60_2)
 
-	if not arg_59_2 then
-		local var_59_2 = pg.ship_skin_template[var_59_0]
+	if not arg_60_2 then
+		local var_60_2 = pg.ship_skin_template[var_60_0]
 
-		arg_59_0:FlushChar(var_59_2.prefab, var_59_2.id)
-		GetImageSpriteFromAtlasAsync("qicon/" .. var_59_2.painting, "", arg_59_0.backChara)
+		arg_60_0:FlushChar(var_60_2.prefab, var_60_2.id)
+		GetImageSpriteFromAtlasAsync("qicon/" .. var_60_2.painting, "", arg_60_0.backChara)
 	else
-		local var_59_3 = Goods.Id2FurnitureId(arg_59_1.id)
-		local var_59_4 = Goods.GetFurnitureConfig(arg_59_1.id)
+		local var_60_3 = Goods.Id2FurnitureId(arg_60_1.id)
+		local var_60_4 = Goods.GetFurnitureConfig(arg_60_1.id)
 
-		arg_59_0.interactionPreview:Flush(var_59_0, var_59_3, var_59_4.scale[2] or 1, var_59_4.position[2])
+		arg_60_0.interactionPreview:Flush(var_60_0, var_60_3, var_60_4.scale[2] or 1, var_60_4.position[2])
 	end
 end
 
-function var_0_0.FlushChar(arg_60_0, arg_60_1, arg_60_2)
-	if arg_60_0.prefabName and arg_60_0.prefabName == arg_60_1 then
+function var_0_0.FlushChar(arg_61_0, arg_61_1, arg_61_2)
+	if arg_61_0.prefabName and arg_61_0.prefabName == arg_61_1 then
 		return
 	end
 
-	arg_60_0:ReturnChar()
+	arg_61_0:ReturnChar()
 
-	arg_60_0.prefabName = arg_60_1
+	arg_61_0.prefabName = arg_61_1
 
-	local var_60_0 = SpineAnimChar.New()
+	local var_61_0 = SpineAnimChar.New()
 
-	var_60_0:SetPaint(arg_60_1)
-	var_60_0:Load(true, function(arg_61_0)
-		if arg_60_0.prefabName ~= arg_60_1 then
-			arg_61_0:Dispose()
+	var_61_0:SetPaint(arg_61_1)
+	var_61_0:Load(true, function(arg_62_0)
+		if arg_61_0.prefabName ~= arg_61_1 then
+			arg_62_0:Dispose()
 
 			return
 		end
 
-		arg_60_0.spineChar = arg_61_0
+		arg_61_0.spineChar = arg_62_0
 
-		local var_61_0 = pg.skinshop_spine_scale[arg_60_2]
+		local var_62_0 = pg.skinshop_spine_scale[arg_61_2]
 
-		if var_61_0 then
-			arg_60_0.spineChar:SetLocalScale(Vector3(var_61_0.skinshop_scale, var_61_0.skinshop_scale, 1))
+		if var_62_0 then
+			arg_61_0.spineChar:SetLocalScale(Vector3(var_62_0.skinshop_scale, var_62_0.skinshop_scale, 1))
 		else
-			arg_60_0.spineChar:SetLocalScale(Vector3(0.9, 0.9, 1))
+			arg_61_0.spineChar:SetLocalScale(Vector3(0.9, 0.9, 1))
 		end
 
-		arg_60_0.spineChar:SetLocalPosition(Vector3(0, 0, 0))
-		arg_60_0.spineChar:SetLayer(Layer.UI)
-		arg_60_0.spineChar:SetParent(arg_60_0.charTf)
-		arg_60_0.spineChar:SetAction("normal", 0)
+		arg_61_0.spineChar:SetLocalPosition(Vector3(0, 0, 0))
+		arg_61_0.spineChar:SetLayer(Layer.UI)
+		arg_61_0.spineChar:SetParent(arg_61_0.charTf)
+		arg_61_0.spineChar:SetAction("normal", 0)
 	end)
 end
 
-function var_0_0.ReturnChar(arg_62_0)
-	if arg_62_0.spineChar then
-		arg_62_0.spineChar:Dispose()
+function var_0_0.ReturnChar(arg_63_0)
+	if arg_63_0.spineChar then
+		arg_63_0.spineChar:Dispose()
 
-		arg_62_0.spineChar = nil
-		arg_62_0.prefabName = nil
+		arg_63_0.spineChar = nil
+		arg_63_0.prefabName = nil
 	end
 end
 
-function var_0_0.ClearCards(arg_63_0)
-	if not arg_63_0.cards then
+function var_0_0.ClearCards(arg_64_0)
+	if not arg_64_0.cards then
 		return
 	end
 
-	for iter_63_0, iter_63_1 in pairs(arg_63_0.cards) do
-		iter_63_1:Dispose()
+	for iter_64_0, iter_64_1 in pairs(arg_64_0.cards) do
+		iter_64_1:Dispose()
 	end
 
-	arg_63_0.cards = nil
+	arg_64_0.cards = nil
 end
 
-function var_0_0.FlushTimeLimit(arg_64_0, arg_64_1)
-	local var_64_0 = arg_64_0.skinId
-	local var_64_1 = false
-	local var_64_2
+function var_0_0.FlushTimeLimit(arg_65_0, arg_65_1)
+	local var_65_0 = arg_65_0.skinId
+	local var_65_1 = false
+	local var_65_2
 
-	if arg_64_1:IsActivityExtra() and arg_64_1:ShowMaintenanceTime() then
-		local var_64_3, var_64_4 = arg_64_1:GetMaintenanceMonthAndDay()
+	if arg_65_1:IsActivityExtra() and arg_65_1:ShowMaintenanceTime() then
+		local var_65_3, var_65_4 = arg_65_1:GetMaintenanceMonthAndDay()
 
-		function var_64_2()
-			return i18n("limit_skin_time_before_maintenance", var_64_3, var_64_4)
+		function var_65_2()
+			return i18n("limit_skin_time_before_maintenance", var_65_3, var_65_4)
 		end
 
-		var_64_1 = true
-	elseif arg_64_1:getConfig("genre") == ShopArgs.SkinShopTimeLimit then
-		local var_64_5 = getProxy(ShipSkinProxy):getSkinById(var_64_0)
+		var_65_1 = true
+	elseif arg_65_1:getConfig("genre") == ShopArgs.SkinShopTimeLimit then
+		local var_65_5 = getProxy(ShipSkinProxy):getSkinById(var_65_0)
 
-		var_64_1 = var_64_5 and var_64_5:isExpireType() and not var_64_5:isExpired()
+		var_65_1 = var_65_5 and var_65_5:isExpireType() and not var_65_5:isExpired()
 
-		if var_64_1 then
-			function var_64_2()
-				return skinTimeStamp(var_64_5:getRemainTime())
+		if var_65_1 then
+			function var_65_2()
+				return skinTimeStamp(var_65_5:getRemainTime())
 			end
 		end
 	else
-		local var_64_6, var_64_7 = pg.TimeMgr.GetInstance():inTime(arg_64_1:getConfig("time"))
+		local var_65_6, var_65_7 = pg.TimeMgr.GetInstance():inTime(arg_65_1:getConfig("time"))
 
-		var_64_1 = var_64_7
+		var_65_1 = var_65_7
 
-		if var_64_1 then
-			local var_64_8 = pg.TimeMgr.GetInstance():Table2ServerTime(var_64_7)
+		if var_65_1 then
+			local var_65_8 = pg.TimeMgr.GetInstance():Table2ServerTime(var_65_7)
 
-			function var_64_2()
-				return skinCommdityTimeStamp(var_64_8)
+			function var_65_2()
+				return skinCommdityTimeStamp(var_65_8)
 			end
 		end
 	end
 
-	setActive(arg_64_0.top:Find("title/limit_time"), var_64_1)
-	arg_64_0:ClearTimer()
+	setActive(arg_65_0.top:Find("title/limit_time"), var_65_1)
+	arg_65_0:ClearTimer()
 
-	if var_64_1 then
-		arg_64_0:AddTimer(var_64_2)
+	if var_65_1 then
+		arg_65_0:AddTimer(var_65_2)
 	end
 end
 
-function var_0_0.AddTimer(arg_68_0, arg_68_1)
-	arg_68_0.timer = Timer.New(function()
-		setText(arg_68_0.limitTime, arg_68_1())
+function var_0_0.AddTimer(arg_69_0, arg_69_1)
+	arg_69_0.timer = Timer.New(function()
+		setText(arg_69_0.limitTime, arg_69_1())
 	end, 1, -1)
 
-	arg_68_0.timer.func()
-	arg_68_0.timer:Start()
+	arg_69_0.timer.func()
+	arg_69_0.timer:Start()
 end
 
-function var_0_0.ClearTimer(arg_70_0)
-	if arg_70_0.timer then
-		arg_70_0.timer:Stop()
+function var_0_0.ClearTimer(arg_71_0)
+	if arg_71_0.timer then
+		arg_71_0.timer:Stop()
 
-		arg_70_0.timer = nil
+		arg_71_0.timer = nil
 	end
 end
 
-function var_0_0.FlushPaintingToggle(arg_71_0, arg_71_1)
-	removeOnToggle(arg_71_0.dynamicToggle)
-	removeOnToggle(arg_71_0.showBgToggle)
+function var_0_0.FlushPaintingToggle(arg_72_0, arg_72_1)
+	removeOnToggle(arg_72_0.dynamicToggle)
+	removeOnToggle(arg_72_0.showBgToggle)
 
-	local var_71_0 = checkABExist("painting/" .. arg_71_0.shipSkin:getConfig("painting") .. "_n")
+	local var_72_0 = checkABExist("painting/" .. arg_72_0.shipSkin:getConfig("painting") .. "_n")
 
-	if arg_71_0.isToggleShowBg and not var_71_0 then
-		triggerToggle(arg_71_0.showBgToggle, false)
+	if arg_72_0.isToggleShowBg and not var_72_0 then
+		triggerToggle(arg_72_0.showBgToggle, false)
 
-		arg_71_0.isToggleShowBg = false
-	elseif var_71_0 then
-		triggerToggle(arg_71_0.showBgToggle, true)
+		arg_72_0.isToggleShowBg = false
+	elseif var_72_0 then
+		triggerToggle(arg_72_0.showBgToggle, true)
 
-		arg_71_0.isToggleShowBg = true
+		arg_72_0.isToggleShowBg = true
 	end
 
-	local var_71_1 = arg_71_0.shipSkin:IsSpine() or arg_71_0.shipSkin:IsLive2d() or arg_71_0.shipSkin:IsSpinePlus() or arg_71_0.shipSkin:IsLive2dPlus()
-	local var_71_2 = arg_71_0.shipSkin:IsHxDynamicPreview()
+	local var_72_1 = arg_72_0.shipSkin:IsSpine() or arg_72_0.shipSkin:IsLive2d() or arg_72_0.shipSkin:IsSpinePlus() or arg_72_0.shipSkin:IsLive2dPlus()
+	local var_72_2 = arg_72_0.shipSkin:IsHxDynamicPreview()
 
-	if var_71_1 and not var_71_2 and PlayerPrefs.GetInt("skinShop#l2dPreViewToggle" .. getProxy(PlayerProxy):getRawData().id, 0) == 1 then
-		arg_71_0.isToggleDynamic = true
+	if var_72_1 and not var_72_2 and PlayerPrefs.GetInt("skinShop#l2dPreViewToggle" .. getProxy(PlayerProxy):getRawData().id, 0) == 1 then
+		arg_72_0.isToggleDynamic = true
 	end
 
-	if var_71_1 then
-		local var_71_3 = 0
+	if var_72_1 then
+		local var_72_3 = 0
 
-		if arg_71_0.shipSkin:IsSpine() then
-			var_71_3 = 6
-		elseif arg_71_0.shipSkin:IsLive2d() then
-			var_71_3 = 1
-		elseif arg_71_0.shipSkin:IsSpinePlus() then
-			var_71_3 = 7
-		elseif arg_71_0.shipSkin:IsLive2dPlus() then
-			var_71_3 = 9
+		if arg_72_0.shipSkin:IsSpine() then
+			var_72_3 = 6
+		elseif arg_72_0.shipSkin:IsLive2d() then
+			var_72_3 = 1
+		elseif arg_72_0.shipSkin:IsSpinePlus() then
+			var_72_3 = 7
+		elseif arg_72_0.shipSkin:IsLive2dPlus() then
+			var_72_3 = 9
 		end
 
-		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(var_71_3) .. "_off", arg_71_0.dynamicToggle)
-		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(var_71_3), arg_71_0.dynamicToggle:Find("select"))
+		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(var_72_3) .. "_off", arg_72_0.dynamicToggle)
+		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(var_72_3), arg_72_0.dynamicToggle:Find("select"))
 	end
 
-	if var_71_2 and arg_71_0.isToggleDynamic then
-		triggerToggle(arg_71_0.dynamicToggle, false)
+	if var_72_2 and arg_72_0.isToggleDynamic then
+		triggerToggle(arg_72_0.dynamicToggle, false)
 
-		arg_71_0.isToggleDynamic = false
+		arg_72_0.isToggleDynamic = false
 	end
 
-	if arg_71_0.isToggleDynamic and not var_71_1 then
-		triggerToggle(arg_71_0.dynamicToggle, false)
+	if arg_72_0.isToggleDynamic and not var_72_1 then
+		triggerToggle(arg_72_0.dynamicToggle, false)
 
-		arg_71_0.isToggleDynamic = false
-	elseif arg_71_0.isToggleDynamic and not arg_71_0.dynamicToggle:GetComponent(typeof(Toggle)).isOn then
-		if (arg_71_0.shipSkin:IsLive2d() or arg_71_0.shipSkin:IsLive2dPlus()) and Live2dConst.GetLive2DArm32MatchAble() then
-			arg_71_0.isToggleDynamic = false
+		arg_72_0.isToggleDynamic = false
+	elseif arg_72_0.isToggleDynamic and not arg_72_0.dynamicToggle:GetComponent(typeof(Toggle)).isOn then
+		if (arg_72_0.shipSkin:IsLive2d() or arg_72_0.shipSkin:IsLive2dPlus()) and Live2dConst.GetLive2DArm32MatchAble() then
+			arg_72_0.isToggleDynamic = false
 
-			local var_71_4 = getProxy(PlayerProxy):getRawData().id
+			local var_72_4 = getProxy(PlayerProxy):getRawData().id
 
-			PlayerPrefs.SetInt("skinShop#l2dPreViewToggle" .. var_71_4, 0)
+			PlayerPrefs.SetInt("skinShop#l2dPreViewToggle" .. var_72_4, 0)
 			PlayerPrefs.Save()
-			triggerToggle(arg_71_0.dynamicToggle, false)
+			triggerToggle(arg_72_0.dynamicToggle, false)
 		else
-			triggerToggle(arg_71_0.dynamicToggle, true)
+			triggerToggle(arg_72_0.dynamicToggle, true)
 
-			arg_71_0.isToggleDynamic = true
+			arg_72_0.isToggleDynamic = true
 		end
 	end
 
-	if var_71_0 then
-		onToggle(arg_71_0, arg_71_0.showBgToggle, function(arg_72_0)
-			arg_71_0.isToggleShowBg = arg_72_0
+	if var_72_0 then
+		onToggle(arg_72_0, arg_72_0.showBgToggle, function(arg_73_0)
+			arg_72_0.isToggleShowBg = arg_73_0
 
-			arg_71_0:FlushPainting(arg_71_1)
-			arg_71_0:FlushBG(arg_71_1)
+			arg_72_0:FlushPainting(arg_72_1)
+			arg_72_0:FlushBG(arg_72_1)
 		end, SFX_PANEL)
 	end
 
-	if arg_71_0.shipSkin:IsSpine() or arg_71_0.shipSkin:IsLive2d() or arg_71_0.shipSkin:IsSpinePlus() or arg_71_0.shipSkin:IsLive2dPlus() then
-		onToggle(arg_71_0, arg_71_0.dynamicToggle, function(arg_73_0)
-			local var_73_0 = arg_71_0.shipSkin:IsHxDynamicPreview()
+	if arg_72_0.shipSkin:IsSpine() or arg_72_0.shipSkin:IsLive2d() or arg_72_0.shipSkin:IsSpinePlus() or arg_72_0.shipSkin:IsLive2dPlus() then
+		onToggle(arg_72_0, arg_72_0.dynamicToggle, function(arg_74_0)
+			local var_74_0 = arg_72_0.shipSkin:IsHxDynamicPreview()
 
-			if arg_73_0 and var_73_0 then
+			if arg_74_0 and var_74_0 then
 				pg.TipsMgr.GetInstance():ShowTips(i18n("shop_tag_control_tip"))
-				triggerToggle(arg_71_0.dynamicToggle, false)
-				setActive(arg_71_0.dynamicResToggle, false)
+				triggerToggle(arg_72_0.dynamicToggle, false)
+				setActive(arg_72_0.dynamicResToggle, false)
 
 				return
 			end
 
-			if arg_73_0 and Live2dConst.GetLive2DArm32MatchAble() and (arg_71_0.shipSkin:IsLive2d() or arg_71_0.shipSkin:IsLive2dPlus()) then
+			if arg_74_0 and Live2dConst.GetLive2DArm32MatchAble() and (arg_72_0.shipSkin:IsLive2d() or arg_72_0.shipSkin:IsLive2dPlus()) then
 				Live2dConst.ShowLive2DArm32Tips()
-				triggerToggle(arg_71_0.dynamicToggle, false)
+				triggerToggle(arg_72_0.dynamicToggle, false)
 
 				return
 			end
 
-			arg_71_0.isToggleDynamic = arg_73_0
+			arg_72_0.isToggleDynamic = arg_74_0
 
-			setActive(arg_71_0.showBgToggle, not arg_73_0 and var_71_0)
-			arg_71_0:FlushPainting(arg_71_1)
-			arg_71_0:FlushDynamicPaintingResState(arg_71_1)
-			arg_71_0:RecordFlag(arg_73_0)
+			setActive(arg_72_0.showBgToggle, not arg_74_0 and var_72_0)
+			arg_72_0:FlushPainting(arg_72_1)
+			arg_72_0:FlushDynamicPaintingResState(arg_72_1)
+			arg_72_0:RecordFlag(arg_74_0)
 		end, SFX_PANEL)
 	end
 
-	setActive(arg_71_0.dynamicIcon, true)
+	setActive(arg_72_0.dynamicIcon, true)
 
-	if arg_71_0.isToggleDynamic then
-		arg_71_0:FlushDynamicPaintingResState(arg_71_1)
-	elseif var_71_2 then
-		setActive(arg_71_0.dynamicResToggle, false)
-		setActive(arg_71_0.dynamicIcon, false)
+	if arg_72_0.isToggleDynamic then
+		arg_72_0:FlushDynamicPaintingResState(arg_72_1)
+	elseif var_72_2 then
+		setActive(arg_72_0.dynamicResToggle, false)
+		setActive(arg_72_0.dynamicIcon, false)
 	end
 
-	setActive(arg_71_0.dynamicToggle, var_71_1)
-	setActive(arg_71_0.showBgToggle, not arg_71_0.isToggleDynamic and var_71_0)
+	setActive(arg_72_0.dynamicToggle, var_72_1)
+	setActive(arg_72_0.showBgToggle, not arg_72_0.isToggleDynamic and var_72_0)
 end
 
-function var_0_0.FlushTag(arg_74_0)
-	local var_74_0 = arg_74_0.skinId
-	local var_74_1 = pg.ship_skin_template[var_74_0]
-	local var_74_2 = Clone(var_74_1.tag)
-	local var_74_3 = false
+function var_0_0.FlushTag(arg_75_0)
+	local var_75_0 = arg_75_0.skinId
+	local var_75_1 = pg.ship_skin_template[var_75_0]
+	local var_75_2 = Clone(var_75_1.tag)
+	local var_75_3 = false
 
-	for iter_74_0 = #var_74_2, 1, -1 do
-		local var_74_4 = var_74_2[iter_74_0]
+	for iter_75_0 = #var_75_2, 1, -1 do
+		local var_75_4 = var_75_2[iter_75_0]
 
-		if var_74_4 == 1 or var_74_4 == 6 or var_74_4 == 7 or var_74_4 == 9 then
-			local var_74_5 = true
+		if var_75_4 == 1 or var_75_4 == 6 or var_75_4 == 7 or var_75_4 == 9 then
+			local var_75_5 = true
 
-			table.remove(var_74_2, iter_74_0)
+			table.remove(var_75_2, iter_75_0)
 		end
 	end
 
-	local var_74_6 = checkABExist("painting/" .. arg_74_0.shipSkin:getConfig("painting") .. "_n")
+	local var_75_6 = checkABExist("painting/" .. arg_75_0.shipSkin:getConfig("painting") .. "_n")
 
-	arg_74_0.tagList:make(function(arg_75_0, arg_75_1, arg_75_2)
-		if arg_75_0 == UIItemList.EventUpdate then
-			local var_75_0 = var_74_2[arg_75_1 + 1]
+	arg_75_0.tagList:make(function(arg_76_0, arg_76_1, arg_76_2)
+		if arg_76_0 == UIItemList.EventUpdate then
+			local var_76_0 = var_75_2[arg_76_1 + 1]
 
-			LoadSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(var_74_2[arg_75_1 + 1]), function(arg_76_0)
-				if arg_74_0.exited then
+			LoadSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(var_75_2[arg_76_1 + 1]), function(arg_77_0)
+				if arg_75_0.exited then
 					return
 				end
 
-				arg_75_2:GetComponent(typeof(Image)).sprite = arg_76_0
+				arg_76_2:GetComponent(typeof(Image)).sprite = arg_77_0
 			end)
 		end
 	end)
-	setActive(arg_74_0.adapt:Find("right/functionsAndTags/tags"), #var_74_2 > 0)
-	arg_74_0.tagList:align(#var_74_2)
+	setActive(arg_75_0.adapt:Find("right/functionsAndTags/tags"), #var_75_2 > 0)
+	arg_75_0.tagList:align(#var_75_2)
 end
 
-function var_0_0.FlushPainting(arg_77_0, arg_77_1)
-	local var_77_0 = arg_77_0:GetPaintingState(arg_77_1)
-	local var_77_1 = pg.ship_skin_template[arg_77_0.skinId].painting
-	local var_77_2 = ShipSkin.GetChangeSkinData(arg_77_0.skinId) and true or false
+function var_0_0.FlushPainting(arg_78_0, arg_78_1)
+	local var_78_0 = arg_78_0:GetPaintingState(arg_78_1)
+	local var_78_1 = pg.ship_skin_template[arg_78_0.skinId].painting
+	local var_78_2 = ShipSkin.GetChangeSkinData(arg_78_0.skinId) and true or false
 
-	if var_77_0 == var_0_2 and not arg_77_0:ExistL2dRes(var_77_1) or var_77_0 == var_0_3 and not arg_77_0:ExistSpineRes(var_77_1) then
-		var_77_0 = var_0_1
+	if var_78_0 == var_0_2 and not arg_78_0:ExistL2dRes(var_78_1) or var_78_0 == var_0_3 and not arg_78_0:ExistSpineRes(var_78_1) then
+		var_78_0 = var_0_1
 	end
 
-	if arg_77_0.paintingState and arg_77_0.paintingState.state == var_77_0 and arg_77_0.paintingState.id == arg_77_1.id and arg_77_0.paintingState.showBg == arg_77_0.isToggleShowBg and arg_77_0.paintingState.purchaseFlag == arg_77_1.buyCount and not var_77_2 then
+	if arg_78_0.paintingState and arg_78_0.paintingState.state == var_78_0 and arg_78_0.paintingState.id == arg_78_1.id and arg_78_0.paintingState.showBg == arg_78_0.isToggleShowBg and arg_78_0.paintingState.purchaseFlag == arg_78_1.buyCount and not var_78_2 then
 		return
 	end
 
-	arg_77_0:ClearPainting()
+	arg_78_0:ClearPainting()
 
-	if var_77_0 == var_0_1 then
-		arg_77_0:LoadMeshPainting(arg_77_1, arg_77_0.isToggleShowBg)
-	elseif var_77_0 == var_0_2 then
-		arg_77_0:LoadL2dPainting(arg_77_1)
-	elseif var_77_0 == var_0_3 then
-		arg_77_0:LoadSpinePainting(arg_77_1)
+	if var_78_0 == var_0_1 then
+		arg_78_0:LoadMeshPainting(arg_78_1, arg_78_0.isToggleShowBg)
+	elseif var_78_0 == var_0_2 then
+		arg_78_0:LoadL2dPainting(arg_78_1)
+	elseif var_78_0 == var_0_3 then
+		arg_78_0:LoadSpinePainting(arg_78_1)
 	end
 
-	arg_77_0.paintingState = {
-		state = var_77_0,
-		id = arg_77_1.id,
-		showBg = arg_77_0.isToggleShowBg,
-		purchaseFlag = arg_77_1.buyCount
+	arg_78_0.paintingState = {
+		state = var_78_0,
+		id = arg_78_1.id,
+		showBg = arg_78_0.isToggleShowBg,
+		purchaseFlag = arg_78_1.buyCount
 	}
 
-	arg_77_0:AdjustPainting(false)
+	arg_78_0:AdjustPainting(false)
 end
 
-function var_0_0.ClearPainting(arg_78_0, arg_78_1)
-	local var_78_0 = arg_78_0.paintingState
+function var_0_0.ClearPainting(arg_79_0, arg_79_1)
+	local var_79_0 = arg_79_0.paintingState
 
-	if not var_78_0 then
+	if not var_79_0 then
 		return
 	end
 
-	if var_78_0.state == var_0_1 then
-		arg_78_0:ClearMeshPainting(arg_78_1)
-	elseif var_78_0.state == var_0_2 then
-		arg_78_0:ClearL2dPainting(arg_78_1)
-	elseif var_78_0.state == var_0_3 then
-		arg_78_0:ClearSpinePainting(arg_78_1)
+	if var_79_0.state == var_0_1 then
+		arg_79_0:ClearMeshPainting(arg_79_1)
+	elseif var_79_0.state == var_0_2 then
+		arg_79_0:ClearL2dPainting(arg_79_1)
+	elseif var_79_0.state == var_0_3 then
+		arg_79_0:ClearSpinePainting(arg_79_1)
 	end
 
-	arg_78_0.paintingState = nil
+	arg_79_0.paintingState = nil
 end
 
-function var_0_0.LoadMeshPainting(arg_79_0, arg_79_1, arg_79_2)
-	local var_79_0 = findTF(arg_79_0.paintingTF, "fitter")
-	local var_79_1 = GetOrAddComponent(var_79_0, "PaintingScaler")
+function var_0_0.LoadMeshPainting(arg_80_0, arg_80_1, arg_80_2)
+	local var_80_0 = findTF(arg_80_0.paintingTF, "fitter")
+	local var_80_1 = GetOrAddComponent(var_80_0, "PaintingScaler")
 
-	var_79_1.FrameName = "chuanwu"
-	var_79_1.Tween = 1
+	var_80_1.FrameName = "chuanwu"
+	var_80_1.Tween = 1
 
-	if arg_79_0._paintingManager then
-		arg_79_0._paintingManager:SetMeshPaintingFillter("chuanwu")
+	if arg_80_0._paintingManager then
+		arg_80_0._paintingManager:SetMeshPaintingFillter("chuanwu")
 	end
 
-	local var_79_2 = pg.ship_skin_template[arg_79_0.skinId].painting
-	local var_79_3 = var_79_2
+	local var_80_2 = pg.ship_skin_template[arg_80_0.skinId].painting
+	local var_80_3 = var_80_2
 
-	if not arg_79_2 and checkABExist("painting/" .. var_79_2 .. "_n") then
-		var_79_2 = var_79_2 .. "_n"
+	if not arg_80_2 and checkABExist("painting/" .. var_80_2 .. "_n") then
+		var_80_2 = var_80_2 .. "_n"
 	end
 
-	if not checkABExist("painting/" .. var_79_2) then
+	if not checkABExist("painting/" .. var_80_2) then
 		return
 	end
 
-	if PLATFORM_CODE == PLATFORM_CH and checkABExist("painting/" .. var_79_2 .. "_shop") then
-		var_79_2 = var_79_2 .. "_shop"
+	if PLATFORM_CODE == PLATFORM_CH and checkABExist("painting/" .. var_80_2 .. "_shop") then
+		var_80_2 = var_80_2 .. "_shop"
+	end
+
+	local var_80_4 = true
+
+	local function var_80_5()
+		if not var_80_4 then
+			return
+		end
+
+		var_80_4 = false
+
+		pg.UIMgr.GetInstance():LoadingOff()
 	end
 
 	pg.UIMgr.GetInstance():LoadingOn()
-	assert(not arg_79_0.requestPaint)
 
-	arg_79_0.requestPaint = arg_79_0._loader:GetPainting(var_79_2, true, function(arg_80_0)
-		pg.UIMgr.GetInstance():LoadingOff()
-		setParent(arg_80_0, var_79_0, false)
-		ShipExpressionHelper.SetExpression(arg_80_0, var_79_3)
+	arg_80_0.requestPaintStop = var_80_5
 
-		arg_79_0.paintingName = var_79_2
+	assert(not arg_80_0.requestPaint)
 
-		if arg_79_0.paintingState and arg_79_0.paintingState.id ~= arg_79_1.id then
-			arg_79_0:ClearMeshPainting()
+	arg_80_0.requestPaint = arg_80_0._loader:GetPainting(var_80_2, true, function(arg_82_0)
+		var_80_5()
+		setParent(arg_82_0, var_80_0, false)
+		ShipExpressionHelper.SetExpression(arg_82_0, var_80_3)
+
+		arg_80_0.paintingName = var_80_2
+
+		if arg_80_0.paintingState and arg_80_0.paintingState.id ~= arg_80_1.id then
+			arg_80_0:ClearMeshPainting()
+
+			return
 		end
 
-		local var_80_0 = arg_80_0.transform:Find("shop_hx")
+		local var_82_0 = arg_82_0.transform:Find("shop_hx")
 
-		arg_79_0:CheckShowShopHx(var_80_0)
+		arg_80_0:CheckShowShopHx(var_82_0)
 
-		local var_80_1 = pg.SdkMgr.GetInstance():GetChannelUIDIncludeHarmony()
-		local var_80_2 = arg_80_0.transform:Find("shop_hx_ch" .. var_80_1)
+		local var_82_1 = pg.SdkMgr.GetInstance():GetChannelUIDIncludeHarmony()
+		local var_82_2 = arg_82_0.transform:Find("shop_hx_ch" .. var_82_1)
 
-		arg_79_0:CheckShowShopHx(var_80_2)
+		arg_80_0:CheckShowShopHx(var_82_2)
 
-		if arg_79_0._paintingManager then
-			arg_79_0._paintingManager:SetOpacityPainting(arg_80_0, var_79_0, PaintingFadeManager.PAINTING_TYPE.MESH)
-			arg_79_0._paintingManager:RevertPaintingContainer()
-			arg_79_0._paintingManager:SetPaintingAlpha(1)
+		if arg_80_0._paintingManager then
+			arg_80_0._paintingManager:SetOpacityPainting(arg_82_0, var_80_0, PaintingFadeManager.PAINTING_TYPE.MESH)
+			arg_80_0._paintingManager:RevertPaintingContainer()
+			arg_80_0._paintingManager:SetPaintingAlpha(1)
 		end
 	end)
 end
 
-function var_0_0.ClearMeshPainting(arg_81_0, arg_81_1)
-	local function var_81_0()
-		local var_82_0 = arg_81_0.paintingTF:Find("fitter")
+function var_0_0.ClearMeshPainting(arg_83_0, arg_83_1)
+	local function var_83_0()
+		local var_84_0 = arg_83_0.paintingTF:Find("fitter")
 
-		if arg_81_0.paintingName and var_82_0.childCount > 0 then
-			local var_82_1 = var_82_0:GetChild(0).gameObject.transform:Find("shop_hx")
+		if arg_83_0.paintingName and var_84_0.childCount > 0 then
+			local var_84_1 = var_84_0:GetChild(0).gameObject.transform:Find("shop_hx")
 
-			arg_81_0:RevertShopHx(var_82_1)
+			arg_83_0:RevertShopHx(var_84_1)
 		end
 
-		arg_81_0.paintingName = nil
+		arg_83_0.paintingName = nil
 
-		if arg_81_0.requestPaint then
-			arg_81_0._loader:CancelRequest(arg_81_0.requestPaint)
+		if arg_83_0.requestPaint then
+			if arg_83_0.requestPaintStop then
+				arg_83_0.requestPaintStop()
 
-			arg_81_0.requestPaint = nil
+				arg_83_0.requestPaintStop = nil
+			end
+
+			arg_83_0._loader:CancelRequest(arg_83_0.requestPaint)
+
+			arg_83_0.requestPaint = nil
 		end
 	end
 
-	if arg_81_1 and arg_81_0._paintingManager then
-		arg_81_0._paintingManager:SetPaintingFadeOut(function()
-			var_81_0()
+	if arg_83_1 and arg_83_0._paintingManager then
+		arg_83_0._paintingManager:SetPaintingFadeOut(function()
+			var_83_0()
 		end)
 	else
-		if arg_81_0._paintingManager then
-			arg_81_0._paintingManager:SetPaintingAlpha(0)
+		if arg_83_0._paintingManager then
+			arg_83_0._paintingManager:SetPaintingAlpha(0)
 		end
 
-		var_81_0()
+		var_83_0()
 	end
 end
 
-function var_0_0.LoadL2dPainting(arg_84_0, arg_84_1)
-	local var_84_0 = arg_84_0.skinId
-	local var_84_1 = pg.ship_skin_template[var_84_0].skin_type
-	local var_84_2
+function var_0_0.LoadL2dPainting(arg_86_0, arg_86_1)
+	local var_86_0 = arg_86_0.skinId
+	local var_86_1 = pg.ship_skin_template[var_86_0].skin_type
+	local var_86_2
 
-	if var_84_1 == ShipSkin.SKIN_TYPE_TB then
-		var_84_2 = VirtualEducateCharShip.New(NewEducateHelper.GetSecIdBySkinId(var_84_0))
+	if var_86_1 == ShipSkin.SKIN_TYPE_TB then
+		var_86_2 = VirtualEducateCharShip.New(NewEducateHelper.GetSecIdBySkinId(var_86_0))
 	else
-		local var_84_3 = pg.ship_skin_template[var_84_0].ship_group
-		local var_84_4 = ShipGroup.getDefaultShipConfig(var_84_3)
+		local var_86_3 = pg.ship_skin_template[var_86_0].ship_group
+		local var_86_4 = ShipGroup.getDefaultShipConfig(var_86_3)
 
-		var_84_2 = Ship.New({
+		var_86_2 = Ship.New({
 			noChangeSkin = true,
-			configId = var_84_4.id,
-			skin_id = var_84_0
+			configId = var_86_4.id,
+			skin_id = var_86_0
 		})
 	end
 
-	local var_84_5 = Live2DPainting.GenerateData({
-		ship = var_84_2,
+	local var_86_5 = Live2DPainting.GenerateData({
+		ship = var_86_2,
 		position = Vector3(0, 0, -1),
-		parent = arg_84_0.live2dContainer,
-		offset = var_84_2:GetSkinConfig().shop_offset
+		parent = arg_86_0.live2dContainer,
+		offset = var_86_2:GetSkinConfig().shop_offset
 	})
 
-	var_84_5.shopPreView = true
+	var_86_5.shopPreView = true
+
+	local var_86_6 = true
+
+	local function var_86_7()
+		if not var_86_6 then
+			return
+		end
+
+		var_86_6 = false
+
+		pg.UIMgr.GetInstance():LoadingOff()
+	end
 
 	pg.UIMgr.GetInstance():LoadingOn()
 
-	arg_84_0.live2dChar = Live2DPainting.New(var_84_5, function(arg_85_0)
-		arg_85_0:IgonreReactPos(true)
-		arg_84_0:CheckShowShopHxForL2d(arg_85_0, arg_84_1)
+	arg_86_0.l2dLoadingStop = var_86_7
+	arg_86_0.live2dChar = Live2DPainting.New(var_86_5, function(arg_88_0)
+		arg_88_0:IgonreReactPos(true)
+		arg_86_0:CheckShowShopHxForL2d(arg_88_0, arg_86_1)
 
-		if arg_84_0.paintingState and arg_84_0.paintingState.id ~= arg_84_1.id then
-			arg_84_0:ClearL2dPainting()
+		if arg_86_0.paintingState and arg_86_0.paintingState.id ~= arg_86_1.id then
+			arg_86_0:ClearL2dPainting()
+			var_86_7()
+
+			return
 		end
 
-		arg_85_0:setSortingLayer(LayerWeightConst.L2D_DEFAULT_LAYER)
-		pg.UIMgr.GetInstance():LoadingOff()
+		arg_88_0:setSortingLayer(LayerWeightConst.L2D_DEFAULT_LAYER)
+		var_86_7()
 
-		if arg_84_0._paintingManager then
-			arg_84_0._paintingManager:SetOpacityPainting(arg_85_0:GetLive2dTransform(), arg_84_0.live2dContainer, PaintingFadeManager.PAINTING_TYPE.LIVE2D)
-			arg_84_0._paintingManager:SetPaintingFadeIn()
+		if arg_86_0._paintingManager then
+			arg_86_0._paintingManager:SetOpacityPainting(arg_88_0:GetLive2dTransform(), arg_86_0.live2dContainer, PaintingFadeManager.PAINTING_TYPE.LIVE2D)
+			arg_86_0._paintingManager:SetPaintingFadeIn()
 		end
 	end)
 end
 
-function var_0_0.ClearL2dPainting(arg_86_0, arg_86_1)
-	local function var_86_0()
-		if arg_86_0.live2dChar then
-			arg_86_0:RevertShopHxForL2d(arg_86_0.live2dChar)
-			arg_86_0.live2dChar:Dispose()
+function var_0_0.ClearL2dPainting(arg_89_0, arg_89_1)
+	local function var_89_0()
+		if arg_89_0.live2dChar then
+			if arg_89_0.l2dLoadingStop then
+				arg_89_0.l2dLoadingStop()
 
-			arg_86_0.live2dChar = nil
+				arg_89_0.l2dLoadingStop = nil
+			end
+
+			arg_89_0:RevertShopHxForL2d(arg_89_0.live2dChar)
+			arg_89_0.live2dChar:Dispose()
+
+			arg_89_0.live2dChar = nil
 		end
 	end
 
-	if arg_86_1 and arg_86_0._paintingManager then
-		arg_86_0._paintingManager:SetPaintingFadeOut(var_86_0)
+	if arg_89_1 and arg_89_0._paintingManager then
+		arg_89_0._paintingManager:SetPaintingFadeOut(var_89_0)
 	else
-		var_86_0()
+		var_89_0()
 	end
 end
 
-function var_0_0.LoadSpinePainting(arg_88_0, arg_88_1)
-	local var_88_0 = arg_88_0.skinId
-	local var_88_1 = pg.ship_skin_template[var_88_0].skin_type
-	local var_88_2
+function var_0_0.LoadSpinePainting(arg_91_0, arg_91_1)
+	local var_91_0 = arg_91_0.skinId
+	local var_91_1 = pg.ship_skin_template[var_91_0].skin_type
+	local var_91_2
 
-	if var_88_1 == ShipSkin.SKIN_TYPE_TB then
-		var_88_2 = VirtualEducateCharShip.New(NewEducateHelper.GetSecIdBySkinId(var_88_0))
+	if var_91_1 == ShipSkin.SKIN_TYPE_TB then
+		var_91_2 = VirtualEducateCharShip.New(NewEducateHelper.GetSecIdBySkinId(var_91_0))
 	else
-		local var_88_3 = pg.ship_skin_template[var_88_0].ship_group
-		local var_88_4 = ShipGroup.getDefaultShipConfig(var_88_3)
+		local var_91_3 = pg.ship_skin_template[var_91_0].ship_group
+		local var_91_4 = ShipGroup.getDefaultShipConfig(var_91_3)
 
-		var_88_2 = Ship.New({
+		var_91_2 = Ship.New({
 			noChangeSkin = true,
-			configId = var_88_4.id,
-			skin_id = var_88_0
+			configId = var_91_4.id,
+			skin_id = var_91_0
 		})
 	end
 
-	local var_88_5 = SpinePainting.GenerateData({
-		ship = var_88_2,
+	local var_91_5 = SpinePainting.GenerateData({
+		ship = var_91_2,
 		position = Vector3(0, 0, 0),
-		parent = arg_88_0.spTF,
-		effectParent = arg_88_0.spBg,
-		offset = var_88_2:GetSkinConfig().shop_offset
+		parent = arg_91_0.spTF,
+		effectParent = arg_91_0.spBg,
+		offset = var_91_2:GetSkinConfig().shop_offset
 	})
+	local var_91_6 = true
+
+	local function var_91_7()
+		if not var_91_6 then
+			return
+		end
+
+		var_91_6 = false
+
+		pg.UIMgr.GetInstance():LoadingOff()
+	end
 
 	pg.UIMgr.GetInstance():LoadingOn()
 
-	arg_88_0.spinePainting = SpinePainting.New(var_88_5, function(arg_89_0)
-		arg_89_0:SetShopHx(true)
+	arg_91_0.spineLoadingStop = var_91_7
+	arg_91_0.spinePainting = SpinePainting.New(var_91_5, function(arg_93_0)
+		var_91_7()
 
-		if arg_88_0.paintingState and arg_88_0.paintingState.id ~= arg_88_1.id then
-			arg_88_0:ClearSpinePainting()
+		if arg_91_0.paintingState and arg_91_0.paintingState.id ~= arg_91_1.id then
+			arg_91_0:ClearSpinePainting()
+
+			return
 		end
 
-		local var_89_0 = arg_89_0._tf:Find("shop_hx")
+		arg_93_0:SetShopHx(true)
 
-		arg_88_0:CheckShowShopHx(var_89_0)
+		local var_93_0 = arg_93_0._tf:Find("shop_hx")
 
-		local var_89_1 = pg.SdkMgr.GetInstance():GetChannelUIDIncludeHarmony()
-		local var_89_2 = arg_89_0._tf:Find("shop_hx_ch" .. var_89_1)
+		arg_91_0:CheckShowShopHx(var_93_0)
 
-		arg_88_0:CheckShowShopHx(var_89_2)
-		pg.UIMgr.GetInstance():LoadingOff()
+		local var_93_1 = pg.SdkMgr.GetInstance():GetChannelUIDIncludeHarmony()
+		local var_93_2 = arg_93_0._tf:Find("shop_hx_ch" .. var_93_1)
 
-		if arg_88_0._paintingManager then
-			arg_88_0._paintingManager:SetOpacityPainting(arg_89_0:GetSpineTransform(), arg_88_0.spTF, PaintingFadeManager.PAINTING_TYPE.SPINE)
-			arg_88_0._paintingManager:SetPaintingFadeIn(function()
-				arg_89_0:UpdateGraphic()
+		arg_91_0:CheckShowShopHx(var_93_2)
+
+		if arg_91_0._paintingManager then
+			arg_91_0._paintingManager:SetOpacityPainting(arg_93_0:GetSpineTransform(), arg_91_0.spTF, PaintingFadeManager.PAINTING_TYPE.SPINE)
+			arg_91_0._paintingManager:SetPaintingFadeIn(function()
+				arg_93_0:UpdateGraphic()
 			end)
 		end
 	end)
 end
 
-function var_0_0.ClearSpinePainting(arg_91_0, arg_91_1)
-	local function var_91_0()
-		if arg_91_0.spinePainting and arg_91_0.spinePainting._tf then
-			local var_92_0 = arg_91_0.spinePainting._tf:Find("shop_hx")
+function var_0_0.ClearSpinePainting(arg_95_0, arg_95_1)
+	local function var_95_0()
+		if arg_95_0.spinePainting then
+			if arg_95_0.spineLoadingStop then
+				arg_95_0.spineLoadingStop()
 
-			arg_91_0:RevertShopHx(arg_91_0.shopHx)
-			arg_91_0.spinePainting:Dispose()
+				arg_95_0.spineLoadingStop = nil
+			end
 
-			arg_91_0.spinePainting = nil
+			if arg_95_0.spinePainting._tf then
+				arg_95_0:RevertShopHx(arg_95_0.shopHx)
+			end
+
+			arg_95_0.spinePainting:Dispose()
+
+			arg_95_0.spinePainting = nil
 		end
 	end
 
-	if arg_91_1 and arg_91_0._paintingManager then
-		arg_91_0._paintingManager:SetPaintingFadeOut(var_91_0)
+	if arg_95_1 and arg_95_0._paintingManager then
+		arg_95_0._paintingManager:SetPaintingFadeOut(var_95_0)
 	else
-		var_91_0()
+		var_95_0()
 	end
 end
 
-function var_0_0.CheckShowShopHx(arg_93_0, arg_93_1)
-	if IsNil(arg_93_1) then
+function var_0_0.CheckShowShopHx(arg_97_0, arg_97_1)
+	if IsNil(arg_97_1) then
 		return
 	end
 
-	setActive(arg_93_1, false)
+	setActive(arg_97_1, false)
 
 	if PLATFORM_CODE ~= PLATFORM_CH then
 		return
@@ -1674,16 +1762,16 @@ function var_0_0.CheckShowShopHx(arg_93_0, arg_93_1)
 		return
 	end
 
-	setActive(arg_93_1, true)
+	setActive(arg_97_1, true)
 end
 
-function var_0_0.RevertShopHx(arg_94_0, arg_94_1)
-	if not IsNil(arg_94_1) then
-		setActive(arg_94_1, false)
+function var_0_0.RevertShopHx(arg_98_0, arg_98_1)
+	if not IsNil(arg_98_1) then
+		setActive(arg_98_1, false)
 	end
 end
 
-function var_0_0.CheckShowShopHxForL2d(arg_95_0, arg_95_1, arg_95_2)
+function var_0_0.CheckShowShopHxForL2d(arg_99_0, arg_99_1, arg_99_2)
 	if PLATFORM_CODE ~= PLATFORM_CH then
 		return
 	end
@@ -1692,139 +1780,139 @@ function var_0_0.CheckShowShopHxForL2d(arg_95_0, arg_95_1, arg_95_2)
 		return
 	end
 
-	local var_95_0 = 1
+	local var_99_0 = 1
 
-	arg_95_1:changeParamaterValue("shop_hx", var_95_0)
+	arg_99_1:changeParamaterValue("shop_hx", var_99_0)
 end
 
-function var_0_0.RevertShopHxForL2d(arg_96_0, arg_96_1)
-	arg_96_1:changeParamaterValue("shop_hx", 0)
+function var_0_0.RevertShopHxForL2d(arg_100_0, arg_100_1)
+	arg_100_1:changeParamaterValue("shop_hx", 0)
 end
 
-function var_0_0.AdjustPainting(arg_97_0, arg_97_1)
-	local var_97_0 = arg_97_0.paintingTF
-	local var_97_1 = pg.ship_skin_newmainui_shift[arg_97_0.skinId]
+function var_0_0.AdjustPainting(arg_101_0, arg_101_1)
+	local var_101_0 = arg_101_0.paintingTF
+	local var_101_1 = pg.ship_skin_newmainui_shift[arg_101_0.skinId]
 
-	if var_97_1 then
-		local var_97_2 = var_97_1.skin_shop_shift
+	if var_101_1 then
+		local var_101_2 = var_101_1.skin_shop_shift
 
-		if arg_97_1 then
-			var_97_0.anchoredPosition = Vector2(var_97_2[1] - 440, var_97_2[2] + arg_97_0.defaultPaintingPosition.y)
+		if arg_101_1 then
+			var_101_0.anchoredPosition = Vector2(var_101_2[1] - 440, var_101_2[2] + arg_101_0.defaultPaintingPosition.y)
 		else
-			var_97_0.anchoredPosition = Vector2(var_97_2[1] + arg_97_0.defaultPaintingPosition.x, var_97_2[2] + arg_97_0.defaultPaintingPosition.y)
+			var_101_0.anchoredPosition = Vector2(var_101_2[1] + arg_101_0.defaultPaintingPosition.x, var_101_2[2] + arg_101_0.defaultPaintingPosition.y)
 		end
 
-		local var_97_3 = var_97_2[4]
+		local var_101_3 = var_101_2[4]
 
-		var_97_0.localScale = Vector3(var_97_3, var_97_3, 1)
+		var_101_0.localScale = Vector3(var_101_3, var_101_3, 1)
 	else
-		var_97_0.anchoredPosition = Vector2(arg_97_0.defaultPaintingPosition.x, arg_97_0.defaultPaintingPosition.y)
-		var_97_0.localScale = arg_97_0.defaultPaintingScale
+		var_101_0.anchoredPosition = Vector2(arg_101_0.defaultPaintingPosition.x, arg_101_0.defaultPaintingPosition.y)
+		var_101_0.localScale = arg_101_0.defaultPaintingScale
 	end
 end
 
-function var_0_0.FlushBG(arg_98_0, arg_98_1, arg_98_2)
-	local var_98_0 = arg_98_0.skinId
-	local var_98_1 = pg.ship_skin_template[var_98_0]
-	local var_98_2
+function var_0_0.FlushBG(arg_102_0, arg_102_1, arg_102_2)
+	local var_102_0 = arg_102_0.skinId
+	local var_102_1 = pg.ship_skin_template[var_102_0]
+	local var_102_2
 
-	if var_98_1.skin_type == ShipSkin.SKIN_TYPE_TB then
-		var_98_2 = VirtualEducateCharShip.New(NewEducateHelper.GetSecIdBySkinId(var_98_0))
+	if var_102_1.skin_type == ShipSkin.SKIN_TYPE_TB then
+		var_102_2 = VirtualEducateCharShip.New(NewEducateHelper.GetSecIdBySkinId(var_102_0))
 	else
-		local var_98_3 = ShipGroup.getDefaultShipConfig(var_98_1.ship_group)
+		local var_102_3 = ShipGroup.getDefaultShipConfig(var_102_1.ship_group)
 
-		var_98_2 = Ship.New({
+		var_102_2 = Ship.New({
 			id = 999,
-			configId = var_98_3.id,
-			skin_id = var_98_0
+			configId = var_102_3.id,
+			skin_id = var_102_0
 		})
 	end
 
-	local var_98_4 = var_98_2:getShipBgPrint(true)
-	local var_98_5 = pg.ship_skin_template[var_98_0].painting
+	local var_102_4 = var_102_2:getShipBgPrint(true)
+	local var_102_5 = pg.ship_skin_template[var_102_0].painting
 
-	if (arg_98_0.isToggleShowBg or not checkABExist("painting/" .. var_98_5 .. "_n")) and var_98_1.bg_sp ~= "" then
-		var_98_4 = var_98_1.bg_sp
+	if (arg_102_0.isToggleShowBg or not checkABExist("painting/" .. var_102_5 .. "_n")) and var_102_1.bg_sp ~= "" then
+		var_102_4 = var_102_1.bg_sp
 	end
 
-	local var_98_6 = var_98_4 ~= var_98_2:rarity2bgPrintForGet()
+	local var_102_6 = var_102_4 ~= var_102_2:rarity2bgPrintForGet()
 
-	if var_98_6 then
-		pg.DynamicBgMgr.GetInstance():LoadBg(arg_98_0, var_98_4, arg_98_0.bgs:Find("diffBg"), arg_98_0.bgs:Find("diffBg/bg"), function(arg_99_0)
-			if arg_98_2 then
-				arg_98_2()
+	if var_102_6 then
+		pg.DynamicBgMgr.GetInstance():LoadBg(arg_102_0, var_102_4, arg_102_0.bgs:Find("diffBg"), arg_102_0.bgs:Find("diffBg/bg"), function(arg_103_0)
+			if arg_102_2 then
+				arg_102_2()
 			end
-		end, function(arg_100_0)
-			if arg_98_2 then
-				arg_98_2()
+		end, function(arg_104_0)
+			if arg_102_2 then
+				arg_102_2()
 			end
 		end)
 	else
-		pg.DynamicBgMgr.GetInstance():ClearBg(arg_98_0:getUIName())
+		pg.DynamicBgMgr.GetInstance():ClearBg(arg_102_0:getUIName())
 
-		if arg_98_2 then
-			arg_98_2()
+		if arg_102_2 then
+			arg_102_2()
 		end
 	end
 
-	setActive(arg_98_0.bgs:Find("diffBg"), var_98_6)
-	setActive(arg_98_0.bgs:Find("default"), not var_98_6)
+	setActive(arg_102_0.bgs:Find("diffBg"), var_102_6)
+	setActive(arg_102_0.bgs:Find("default"), not var_102_6)
 end
 
-function var_0_0.FlushDynamicPaintingResState(arg_101_0, arg_101_1)
-	if not arg_101_0.isToggleDynamic then
+function var_0_0.FlushDynamicPaintingResState(arg_105_0, arg_105_1)
+	if not arg_105_0.isToggleDynamic then
 		return
 	end
 
-	local var_101_0 = arg_101_0:GetPaintingState(arg_101_1)
-	local var_101_1 = false
-	local var_101_2 = ""
-	local var_101_3 = pg.ship_skin_template[arg_101_0.skinId].painting
+	local var_105_0 = arg_105_0:GetPaintingState(arg_105_1)
+	local var_105_1 = false
+	local var_105_2 = ""
+	local var_105_3 = pg.ship_skin_template[arg_105_0.skinId].painting
 
-	if var_0_2 == var_101_0 then
-		var_101_1, var_101_2 = arg_101_0:ExistL2dRes(var_101_3)
-	elseif var_0_3 == var_101_0 then
-		var_101_1, var_101_2 = arg_101_0:ExistSpineRes(var_101_3)
+	if var_0_2 == var_105_0 then
+		var_105_1, var_105_2 = arg_105_0:ExistL2dRes(var_105_3)
+	elseif var_0_3 == var_105_0 then
+		var_105_1, var_105_2 = arg_105_0:ExistSpineRes(var_105_3)
 	end
 
-	setActive(arg_101_0.dynamicResToggle, not var_101_1)
-	removeOnButton(arg_101_0.dynamicResToggle)
+	setActive(arg_105_0.dynamicResToggle, not var_105_1)
+	removeOnButton(arg_105_0.dynamicResToggle)
 
-	if not var_101_1 and var_101_2 ~= "" then
-		onButton(arg_101_0, arg_101_0.dynamicResToggle, function()
-			arg_101_0:DownloadDynamicPainting(var_101_2, arg_101_1)
+	if not var_105_1 and var_105_2 ~= "" then
+		onButton(arg_105_0, arg_105_0.dynamicResToggle, function()
+			arg_105_0:DownloadDynamicPainting(var_105_2, arg_105_1)
 		end, SFX_PANEL)
 	end
 end
 
-function var_0_0.DownloadDynamicPainting(arg_103_0, arg_103_1, arg_103_2)
-	local var_103_0 = arg_103_0.skinId
+function var_0_0.DownloadDynamicPainting(arg_107_0, arg_107_1, arg_107_2)
+	local var_107_0 = arg_107_0.skinId
 
-	if arg_103_0.downloads[var_103_0] then
+	if arg_107_0.downloads[var_107_0] then
 		return
 	end
 
-	local var_103_1 = SkinShopDownloadRequest.New()
+	local var_107_1 = SkinShopDownloadRequest.New()
 
-	arg_103_0.downloads[var_103_0] = var_103_1
+	arg_107_0.downloads[var_107_0] = var_107_1
 
-	var_103_1:Start(arg_103_1, function(arg_104_0)
-		if arg_104_0 and arg_103_0.paintingState and arg_103_0.paintingState.id == arg_103_2.id then
-			arg_103_0:FlushPainting(arg_103_2)
-			arg_103_0:FlushDynamicPaintingResState(arg_103_2)
+	var_107_1:Start(arg_107_1, function(arg_108_0)
+		if arg_108_0 and arg_107_0.paintingState and arg_107_0.paintingState.id == arg_107_2.id then
+			arg_107_0:FlushPainting(arg_107_2)
+			arg_107_0:FlushDynamicPaintingResState(arg_107_2)
 		end
 
-		var_103_1:Dispose()
+		var_107_1:Dispose()
 
-		arg_103_0.downloads[var_103_0] = nil
+		arg_107_0.downloads[var_107_0] = nil
 	end)
 end
 
-function var_0_0.GetPaintingState(arg_105_0, arg_105_1)
-	if arg_105_0.isToggleDynamic and (arg_105_0.shipSkin:IsLive2d() or arg_105_0.shipSkin:IsLive2dPlus()) then
+function var_0_0.GetPaintingState(arg_109_0, arg_109_1)
+	if arg_109_0.isToggleDynamic and (arg_109_0.shipSkin:IsLive2d() or arg_109_0.shipSkin:IsLive2dPlus()) then
 		return var_0_2
-	elseif arg_105_0.isToggleDynamic and (arg_105_0.shipSkin:IsSpine() or arg_105_0.shipSkin:IsSpinePlus()) then
-		if arg_105_0.shipSkin:getConfig("spine_use_live2d") == 1 then
+	elseif arg_109_0.isToggleDynamic and (arg_109_0.shipSkin:IsSpine() or arg_109_0.shipSkin:IsSpinePlus()) then
+		if arg_109_0.shipSkin:getConfig("spine_use_live2d") == 1 then
 			return var_0_2
 		end
 
@@ -1834,432 +1922,432 @@ function var_0_0.GetPaintingState(arg_105_0, arg_105_1)
 	end
 end
 
-function var_0_0.ExistL2dRes(arg_106_0, arg_106_1)
-	local var_106_0 = "live2d/" .. string.lower(arg_106_1)
-	local var_106_1 = HXSet.autoHxShiftPath(var_106_0, nil, true)
+function var_0_0.ExistL2dRes(arg_110_0, arg_110_1)
+	local var_110_0 = "live2d/" .. string.lower(arg_110_1)
+	local var_110_1 = HXSet.autoHxShiftPath(var_110_0, nil, true)
 
-	return checkABExist(var_106_1), var_106_1
+	return checkABExist(var_110_1), var_110_1
 end
 
-function var_0_0.ExistSpineRes(arg_107_0, arg_107_1)
-	local var_107_0 = "SpinePainting/" .. string.lower(arg_107_1)
-	local var_107_1 = HXSet.autoHxShiftPath(var_107_0, nil, true)
+function var_0_0.ExistSpineRes(arg_111_0, arg_111_1)
+	local var_111_0 = "SpinePainting/" .. string.lower(arg_111_1)
+	local var_111_1 = HXSet.autoHxShiftPath(var_111_0, nil, true)
 
-	return checkABExist(var_107_1), var_107_1
+	return checkABExist(var_111_1), var_111_1
 end
 
-function var_0_0.RecordFlag(arg_108_0, arg_108_1)
-	local var_108_0 = getProxy(PlayerProxy):getRawData().id
+function var_0_0.RecordFlag(arg_112_0, arg_112_1)
+	local var_112_0 = getProxy(PlayerProxy):getRawData().id
 
-	PlayerPrefs.SetInt("skinShop#l2dPreViewToggle" .. var_108_0, arg_108_1 and 1 or 0)
+	PlayerPrefs.SetInt("skinShop#l2dPreViewToggle" .. var_112_0, arg_112_1 and 1 or 0)
 	PlayerPrefs.Save()
-	arg_108_0:emit(LatestSkinShopMediator.ON_RECORD_ANIM_PREVIEW_BTN, arg_108_1)
+	arg_112_0:emit(LatestSkinShopMediator.ON_RECORD_ANIM_PREVIEW_BTN, arg_112_1)
 end
 
-function var_0_0.FlushPrice(arg_109_0, arg_109_1)
-	local var_109_0 = arg_109_1:getConfig("genre") == ShopArgs.SkinShopTimeLimit
-	local var_109_1 = arg_109_1.type == Goods.TYPE_ACTIVITY or arg_109_1.type == Goods.TYPE_ACTIVITY_EXTRA
+function var_0_0.FlushPrice(arg_113_0, arg_113_1)
+	local var_113_0 = arg_113_1:getConfig("genre") == ShopArgs.SkinShopTimeLimit
+	local var_113_1 = arg_113_1.type == Goods.TYPE_ACTIVITY or arg_113_1.type == Goods.TYPE_ACTIVITY_EXTRA
 
-	if var_109_0 then
-		if arg_109_0.mode == NewSkinShopScene.MODE_EXPERIENCE_FOR_ITEM then
-			arg_109_0:UpdateExperiencePrice4Item(arg_109_1)
+	if var_113_0 then
+		if arg_113_0.mode == NewSkinShopScene.MODE_EXPERIENCE_FOR_ITEM then
+			arg_113_0:UpdateExperiencePrice4Item(arg_113_1)
 		else
-			arg_109_0:UpdateExperiencePrice(arg_109_1)
+			arg_113_0:UpdateExperiencePrice(arg_113_1)
 		end
-	elseif arg_109_0.isPreviewFurniture then
-		arg_109_0:UpdateFurniturePrice(arg_109_1)
-	elseif var_109_1 then
+	elseif arg_113_0.isPreviewFurniture then
+		arg_113_0:UpdateFurniturePrice(arg_113_1)
+	elseif var_113_1 then
 		-- block empty
 	else
-		arg_109_0:UpdateCommodityPrice(arg_109_1)
+		arg_113_0:UpdateCommodityPrice(arg_113_1)
 	end
 
-	local var_109_2 = arg_109_1.type == Goods.TYPE_SKIN
+	local var_113_2 = arg_113_1.type == Goods.TYPE_SKIN
 
-	setActive(arg_109_0.price:Find("timeLimit"), var_109_0 and not var_109_1)
-	setActive(arg_109_0.price:Find("normal/consume"), var_109_2 and not var_109_0 and not var_109_1)
+	setActive(arg_113_0.price:Find("timeLimit"), var_113_0 and not var_113_1)
+	setActive(arg_113_0.price:Find("normal/consume"), var_113_2 and not var_113_0 and not var_113_1)
 end
 
-function var_0_0.UpdateExperiencePrice4Item(arg_110_0, arg_110_1)
-	local var_110_0 = arg_110_1:getConfig("resource_num")
-	local var_110_1 = getProxy(BagProxy):GetSkinExperienceItems()
-	local var_110_2 = _.detect(var_110_1, function(arg_111_0)
-		return arg_111_0:CanUseForShop(arg_110_1.id)
+function var_0_0.UpdateExperiencePrice4Item(arg_114_0, arg_114_1)
+	local var_114_0 = arg_114_1:getConfig("resource_num")
+	local var_114_1 = getProxy(BagProxy):GetSkinExperienceItems()
+	local var_114_2 = _.detect(var_114_1, function(arg_115_0)
+		return arg_115_0:CanUseForShop(arg_114_1.id)
 	end)
-	local var_110_3 = var_110_2 and var_110_2.count or 0
-	local var_110_4 = (var_110_3 < var_110_0 and "<color=" .. COLOR_RED .. ">" or "") .. var_110_3 .. (var_110_3 < var_110_0 and "</color>" or "")
+	local var_114_3 = var_114_2 and var_114_2.count or 0
+	local var_114_4 = (var_114_3 < var_114_0 and "<color=" .. COLOR_RED .. ">" or "") .. var_114_3 .. (var_114_3 < var_114_0 and "</color>" or "")
 
-	setText(arg_110_0.price:Find("timeLimit/consume/Text"), var_110_4 .. "/" .. var_110_0)
+	setText(arg_114_0.price:Find("timeLimit/consume/Text"), var_114_4 .. "/" .. var_114_0)
 end
 
-function var_0_0.UpdateExperiencePrice(arg_112_0, arg_112_1)
-	local var_112_0 = arg_112_1:getConfig("resource_num")
-	local var_112_1 = getProxy(PlayerProxy):getRawData():getSkinTicket()
-	local var_112_2 = (var_112_1 < var_112_0 and "<color=" .. COLOR_RED .. ">" or "") .. var_112_1 .. (var_112_1 < var_112_0 and "</color>" or "")
+function var_0_0.UpdateExperiencePrice(arg_116_0, arg_116_1)
+	local var_116_0 = arg_116_1:getConfig("resource_num")
+	local var_116_1 = getProxy(PlayerProxy):getRawData():getSkinTicket()
+	local var_116_2 = (var_116_1 < var_116_0 and "<color=" .. COLOR_RED .. ">" or "") .. var_116_1 .. (var_116_1 < var_116_0 and "</color>" or "")
 
-	setText(arg_112_0.price:Find("timeLimit/consume/Text"), var_112_2 .. "/" .. var_112_0)
+	setText(arg_116_0.price:Find("timeLimit/consume/Text"), var_116_2 .. "/" .. var_116_0)
 end
 
-function var_0_0.UpdateCommodityPrice(arg_113_0, arg_113_1)
-	local var_113_0 = arg_113_1:GetPrice()
-	local var_113_1 = arg_113_1:getConfig("resource_num")
+function var_0_0.UpdateCommodityPrice(arg_117_0, arg_117_1)
+	local var_117_0 = arg_117_1:GetPrice()
+	local var_117_1 = arg_117_1:getConfig("resource_num")
 
-	setText(arg_113_0.price:Find("normal/consume/Text"), var_113_0)
-	setText(arg_113_0.price:Find("normal/consume/originalprice/Text"), var_113_1)
-	setActive(arg_113_0.price:Find("normal/consume/originalprice"), var_113_0 ~= var_113_1)
+	setText(arg_117_0.price:Find("normal/consume/Text"), var_117_0)
+	setText(arg_117_0.price:Find("normal/consume/originalprice/Text"), var_117_1)
+	setActive(arg_117_0.price:Find("normal/consume/originalprice"), var_117_0 ~= var_117_1)
 end
 
-function var_0_0.UpdateFurniturePrice(arg_114_0, arg_114_1)
-	local var_114_0 = Goods.Id2FurnitureId(arg_114_1.id)
-	local var_114_1 = Furniture.New({
-		id = var_114_0
+function var_0_0.UpdateFurniturePrice(arg_118_0, arg_118_1)
+	local var_118_0 = Goods.Id2FurnitureId(arg_118_1.id)
+	local var_118_1 = Furniture.New({
+		id = var_118_0
 	})
-	local var_114_2 = var_114_1:getConfig("gem_price")
+	local var_118_2 = var_118_1:getConfig("gem_price")
 
-	setText(arg_114_0.price:Find("normal/consume/originalprice/Text"), var_114_2)
+	setText(arg_118_0.price:Find("normal/consume/originalprice/Text"), var_118_2)
 
-	local var_114_3 = var_114_1:getPrice(PlayerConst.ResDiamond)
+	local var_118_3 = var_118_1:getPrice(PlayerConst.ResDiamond)
 
-	setText(arg_114_0.price:Find("normal/consume/Text"), var_114_3)
-	setActive(arg_114_0.price:Find("normal/consume/originalprice"), var_114_2 ~= var_114_3)
+	setText(arg_118_0.price:Find("normal/consume/Text"), var_118_3)
+	setActive(arg_118_0.price:Find("normal/consume/originalprice"), var_118_2 ~= var_118_3)
 end
 
-local function var_0_21(arg_115_0, arg_115_1)
-	if arg_115_0 == var_0_6 or arg_115_0 == var_0_9 or arg_115_0 == var_0_8 then
+local function var_0_21(arg_119_0, arg_119_1)
+	if arg_119_0 == var_0_6 or arg_119_0 == var_0_9 or arg_119_0 == var_0_8 then
 		return false
 	end
 
-	local var_115_0 = arg_115_1:getSkinId()
+	local var_119_0 = arg_119_1:getSkinId()
 
-	return getProxy(ShopsProxy):CanPurchasedByCharge(var_115_0)
+	return getProxy(ShopsProxy):CanPurchasedByCharge(var_119_0)
 end
 
-function var_0_0.UpdateChargeView(arg_116_0, arg_116_1, arg_116_2, arg_116_3)
-	local var_116_0 = arg_116_1 == var_0_4
-	local var_116_1 = arg_116_0.btnsList[2]
+function var_0_0.UpdateChargeView(arg_120_0, arg_120_1, arg_120_2, arg_120_3)
+	local var_120_0 = arg_120_1 == var_0_4
+	local var_120_1 = arg_120_0.btnsList[2]
 
-	setActive(var_116_1:Find("buy_charge"), not var_116_0)
+	setActive(var_120_1:Find("buy_charge"), not var_120_0)
 
-	local var_116_2 = pg.pay_data_display[arg_116_3]
+	local var_120_2 = pg.pay_data_display[arg_120_3]
 
-	assert(var_116_2, "pay_data_display>>>>>>>>>>>>>" .. arg_116_3)
+	assert(var_120_2, "pay_data_display>>>>>>>>>>>>>" .. arg_120_3)
 
-	local var_116_3 = GetMoneySymbol() .. GetChargePrice(var_116_2.money)
+	local var_120_3 = GetMoneySymbol() .. GetChargePrice(var_120_2.money)
 
-	setText(arg_116_0.btnsList[2]:Find("buy_charge/value"), var_116_3)
+	setText(arg_120_0.btnsList[2]:Find("buy_charge/value"), var_120_3)
 
-	local var_116_4 = var_116_1.parent:Find("consume")
-	local var_116_5 = var_116_1.parent:Find("rmb")
+	local var_120_4 = var_120_1.parent:Find("consume")
+	local var_120_5 = var_120_1.parent:Find("rmb")
 
-	setText(var_116_5:Find("Text"), var_116_3)
-	setActive(var_116_5:Find("originalprice"), var_116_2.cash_show > var_116_2.money)
-	setText(var_116_5:Find("originalprice/Text"), GetChargePrice(var_116_2.cash_show))
+	setText(var_120_5:Find("Text"), var_120_3)
+	setActive(var_120_5:Find("originalprice"), var_120_2.cash_show > var_120_2.money)
+	setText(var_120_5:Find("originalprice/Text"), GetChargePrice(var_120_2.cash_show))
 
-	local var_116_6 = arg_116_2:GetPrice()
-	local var_116_7 = arg_116_2:getConfig("resource_num")
+	local var_120_6 = arg_120_2:GetPrice()
+	local var_120_7 = arg_120_2:getConfig("resource_num")
 
-	setActive(var_116_4:Find("originalprice"), var_116_6 ~= var_116_7)
-	setText(var_116_4:Find("Text"), var_116_6)
-	setText(var_116_4:Find("originalprice/Text"), var_116_7)
+	setActive(var_120_4:Find("originalprice"), var_120_6 ~= var_120_7)
+	setText(var_120_4:Find("Text"), var_120_6)
+	setText(var_120_4:Find("originalprice/Text"), var_120_7)
 end
 
-function var_0_0.FlushObtainBtn(arg_117_0, arg_117_1)
-	local var_117_0 = arg_117_0:GetObtainBtnState(arg_117_1)
-	local var_117_1 = var_0_19(var_117_0)
-	local var_117_2, var_117_3 = var_0_21(var_117_0, arg_117_1)
+function var_0_0.FlushObtainBtn(arg_121_0, arg_121_1)
+	local var_121_0 = arg_121_0:GetObtainBtnState(arg_121_1)
+	local var_121_1 = var_0_19(var_121_0)
+	local var_121_2, var_121_3 = var_0_21(var_121_0, arg_121_1)
 
-	setActive(arg_117_0.btnsList[1].parent, not var_117_2)
-	setActive(arg_117_0.btnsList[2].parent, var_117_2)
+	setActive(arg_121_0.btnsList[1].parent, not var_121_2)
+	setActive(arg_121_0.btnsList[2].parent, var_121_2)
 
-	local var_117_4 = var_117_2 and arg_117_0.btnsList[2] or arg_117_0.btnsList[1]
+	local var_121_4 = var_121_2 and arg_121_0.btnsList[2] or arg_121_0.btnsList[1]
 
-	for iter_117_0 = 0, var_117_4.childCount - 1 do
-		local var_117_5 = var_117_4:GetChild(iter_117_0)
+	for iter_121_0 = 0, var_121_4.childCount - 1 do
+		local var_121_5 = var_121_4:GetChild(iter_121_0)
 
-		setActive(var_117_5, var_117_5.name == var_117_1)
+		setActive(var_121_5, var_121_5.name == var_121_1)
 	end
 
-	if var_117_2 then
-		arg_117_0:UpdateChargeView(var_117_0, arg_117_1, var_117_3)
+	if var_121_2 then
+		arg_121_0:UpdateChargeView(var_121_0, arg_121_1, var_121_3)
 	end
 
-	setActive(arg_117_0.price:Find("btn_charge"), var_117_2 and var_117_0 ~= var_0_4)
-	setActive(arg_117_0.price:Find("btn/item"), var_117_0 == var_0_11)
-	setActive(arg_117_0.price:Find("btn/tag"), var_117_0 == var_0_11)
+	setActive(arg_121_0.price:Find("btn_charge"), var_121_2 and var_121_0 ~= var_0_4)
+	setActive(arg_121_0.price:Find("btn/item"), var_121_0 == var_0_11)
+	setActive(arg_121_0.price:Find("btn/tag"), var_121_0 == var_0_11)
 
-	if var_117_0 == var_0_11 then
-		arg_117_0:FlushGift(arg_117_1)
+	if var_121_0 == var_0_11 then
+		arg_121_0:FlushGift(arg_121_1)
 	end
 
-	onButton(arg_117_0, arg_117_0.price:Find("btn_charge"), function()
-		if not var_117_2 then
+	onButton(arg_121_0, arg_121_0.price:Find("btn_charge"), function()
+		if not var_121_2 then
 			return
 		end
 
-		arg_117_0:OpenChargePanel(var_117_3)
+		arg_121_0:OpenChargePanel(var_121_3)
 	end, SFX_PANEL)
-	onButton(arg_117_0, arg_117_0.price:Find("btn"), function()
-		local var_119_0 = {}
-		local var_119_1 = SkinCouponActivity.StaticEncoreActTip(arg_117_1.id)
+	onButton(arg_121_0, arg_121_0.price:Find("btn"), function()
+		local var_123_0 = {}
+		local var_123_1 = SkinCouponActivity.StaticEncoreActTip(arg_121_1.id)
 
-		if tobool(var_119_1) then
-			table.insert(var_119_0, function(arg_120_0)
+		if tobool(var_123_1) then
+			table.insert(var_123_0, function(arg_124_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
 					content = i18n("SkinDiscount_Hint"),
 					onYes = function()
-						if var_119_1 and not var_119_1:isEnd() then
-							arg_117_0:emit(LatestSkinShopMediator.OPEN_ACTIVITY, var_119_1.id)
+						if var_123_1 and not var_123_1:isEnd() then
+							arg_121_0:emit(LatestSkinShopMediator.OPEN_ACTIVITY, var_123_1.id)
 						end
 					end,
-					onNo = arg_120_0
+					onNo = arg_124_0
 				})
 			end)
 		end
 
-		if arg_117_1:getConfig("genre") == ShopArgs.SkinShop and not arg_117_1:IsItemDiscountType() and #SkinCouponActivity.GetOvercountEncoreActs(arg_117_1.id) > 0 then
-			table.insert(var_119_0, function(arg_122_0)
+		if arg_121_1:getConfig("genre") == ShopArgs.SkinShop and not arg_121_1:IsItemDiscountType() and #SkinCouponActivity.GetOvercountEncoreActs(arg_121_1.id) > 0 then
+			table.insert(var_123_0, function(arg_126_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
 					content = i18n("SkinDiscount_Last_Coupon"),
-					onYes = arg_122_0
+					onYes = arg_126_0
 				})
 			end)
 		end
 
-		seriesAsync(var_119_0, function()
-			if var_117_0 == var_0_5 or var_117_0 == var_0_7 or var_117_0 == var_0_11 then
-				arg_117_0.purchaseView:ExecuteAction("Show", arg_117_1)
+		seriesAsync(var_123_0, function()
+			if var_121_0 == var_0_5 or var_121_0 == var_0_7 or var_121_0 == var_0_11 then
+				arg_121_0.purchaseView:ExecuteAction("Show", arg_121_1)
 			else
-				arg_117_0:OnClickBtn(var_117_0, arg_117_1)
+				arg_121_0:OnClickBtn(var_121_0, arg_121_1)
 			end
 		end)
 	end, SFX_PANEL)
 end
 
-function var_0_0.OpenChargePanel(arg_124_0, arg_124_1)
-	local var_124_0 = Goods.Create({
-		shop_id = arg_124_1
+function var_0_0.OpenChargePanel(arg_128_0, arg_128_1)
+	local var_128_0 = Goods.Create({
+		shop_id = arg_128_1
 	}, Goods.TYPE_CHARGE)
 
 	if ChargeConst.isNeedSetBirth() then
-		arg_124_0:emit(LatestSkinShopMediator.OPEN_CHARGE_BIRTHDAY)
+		arg_128_0:emit(LatestSkinShopMediator.OPEN_CHARGE_BIRTHDAY)
 	else
 		pg.m02:sendNotification(GAME.CHARGE_OPERATION, {
-			shopId = var_124_0.id
+			shopId = var_128_0.id
 		})
 	end
 end
 
-function var_0_0.GetObtainBtnState(arg_125_0, arg_125_1)
-	if arg_125_1:getConfig("genre") == ShopArgs.SkinShopTimeLimit then
+function var_0_0.GetObtainBtnState(arg_129_0, arg_129_1)
+	if arg_129_1:getConfig("genre") == ShopArgs.SkinShopTimeLimit then
 		return var_0_9
-	elseif arg_125_0.isPreviewFurniture then
-		if getProxy(DormProxy):getRawData():HasFurniture(Goods.Id2FurnitureId(arg_125_1.id)) then
+	elseif arg_129_0.isPreviewFurniture then
+		if getProxy(DormProxy):getRawData():HasFurniture(Goods.Id2FurnitureId(arg_129_1.id)) then
 			return var_0_4
 		else
 			return var_0_8
 		end
-	elseif arg_125_1.type == Goods.TYPE_ACTIVITY or arg_125_1.type == Goods.TYPE_ACTIVITY_EXTRA then
+	elseif arg_129_1.type == Goods.TYPE_ACTIVITY or arg_129_1.type == Goods.TYPE_ACTIVITY_EXTRA then
 		return var_0_6
-	elseif arg_125_1.buyCount > 0 then
+	elseif arg_129_1.buyCount > 0 then
 		return var_0_4
-	elseif arg_125_1:isDisCount() and arg_125_1:IsItemDiscountType() then
+	elseif arg_129_1:isDisCount() and arg_129_1:IsItemDiscountType() then
 		return var_0_7
-	elseif arg_125_1:CanUseVoucherType() or arg_125_1:ExistExclusiveDiscountItem() or arg_125_1:ExistMeshImageSkinExchangeItem() then
+	elseif arg_129_1:CanUseVoucherType() or arg_129_1:ExistExclusiveDiscountItem() or arg_129_1:ExistMeshImageSkinExchangeItem() then
 		return var_0_10
-	elseif #arg_125_1:GetGiftList() > 0 then
+	elseif #arg_129_1:GetGiftList() > 0 then
 		return var_0_11
 	else
 		return var_0_5
 	end
 end
 
-function var_0_0.FlushGift(arg_126_0, arg_126_1)
-	local var_126_0 = arg_126_1:GetGiftList()[1]
+function var_0_0.FlushGift(arg_130_0, arg_130_1)
+	local var_130_0 = arg_130_1:GetGiftList()[1]
 
-	updateDrop(arg_126_0.price:Find("btn/item/mask/item"), {
-		type = var_126_0.type,
-		id = var_126_0.id,
-		count = var_126_0.count
+	updateDrop(arg_130_0.price:Find("btn/item/mask/item"), {
+		type = var_130_0.type,
+		id = var_130_0.id,
+		count = var_130_0.count
 	})
 end
 
-function var_0_0.OnClickBtn(arg_127_0, arg_127_1, arg_127_2)
-	if arg_127_1 == var_0_5 or arg_127_1 == var_0_7 or arg_127_1 == var_0_11 then
-		arg_127_0:OnPurchase(arg_127_2)
-	elseif arg_127_1 == var_0_10 then
-		arg_127_0:OnItemPurchase(arg_127_2)
-	elseif arg_127_1 == var_0_6 then
-		arg_127_0:OnActivity(arg_127_2)
-	elseif arg_127_1 == var_0_8 then
-		arg_127_0:OnBackyard(arg_127_2)
-	elseif arg_127_1 == var_0_9 then
-		if arg_127_0.mode == NewSkinShopScene.MODE_EXPERIENCE_FOR_ITEM then
-			arg_127_0:OnExperience4Item(arg_127_2)
+function var_0_0.OnClickBtn(arg_131_0, arg_131_1, arg_131_2)
+	if arg_131_1 == var_0_5 or arg_131_1 == var_0_7 or arg_131_1 == var_0_11 then
+		arg_131_0:OnPurchase(arg_131_2)
+	elseif arg_131_1 == var_0_10 then
+		arg_131_0:OnItemPurchase(arg_131_2)
+	elseif arg_131_1 == var_0_6 then
+		arg_131_0:OnActivity(arg_131_2)
+	elseif arg_131_1 == var_0_8 then
+		arg_131_0:OnBackyard(arg_131_2)
+	elseif arg_131_1 == var_0_9 then
+		if arg_131_0.mode == NewSkinShopScene.MODE_EXPERIENCE_FOR_ITEM then
+			arg_131_0:OnExperience4Item(arg_131_2)
 		else
-			arg_127_0:OnExperience(arg_127_2)
+			arg_131_0:OnExperience(arg_131_2)
 		end
 	end
 end
 
-function var_0_0.FlushGifgPackBtn(arg_128_0, arg_128_1)
-	local var_128_0 = false
-	local var_128_1
-	local var_128_2
-	local var_128_3
+function var_0_0.FlushGifgPackBtn(arg_132_0, arg_132_1)
+	local var_132_0 = false
+	local var_132_1
+	local var_132_2
+	local var_132_3
 
-	for iter_128_0, iter_128_1 in pairs(arg_128_0.giftSkinCommodities) do
-		for iter_128_2, iter_128_3 in ipairs(iter_128_1) do
-			if iter_128_3.id == arg_128_1.id then
-				var_128_0 = true
+	for iter_132_0, iter_132_1 in pairs(arg_132_0.giftSkinCommodities) do
+		for iter_132_2, iter_132_3 in ipairs(iter_132_1) do
+			if iter_132_3.id == arg_132_1.id then
+				var_132_0 = true
 
 				break
 			end
 		end
 
-		if var_128_0 then
-			var_128_1 = arg_128_0.giftPackCommodities[iter_128_0]
-			var_128_2 = arg_128_0.giftSkinCommodities[iter_128_0]
-			var_128_3 = arg_128_0.giftSkinProbabilitys[iter_128_0]
+		if var_132_0 then
+			var_132_1 = arg_132_0.giftPackCommodities[iter_132_0]
+			var_132_2 = arg_132_0.giftSkinCommodities[iter_132_0]
+			var_132_3 = arg_132_0.giftSkinProbabilitys[iter_132_0]
 
 			break
 		end
 	end
 
-	if var_128_0 then
-		setText(arg_128_0.giftPackBtn:Find("title"), i18n("skinshop_on_sale_tip_2"))
-		onButton(arg_128_0, arg_128_0.giftPackBtn, function()
-			if not var_128_1:isChargeType() then
+	if var_132_0 then
+		setText(arg_132_0.giftPackBtn:Find("title"), i18n("skinshop_on_sale_tip_2"))
+		onButton(arg_132_0, arg_132_0.giftPackBtn, function()
+			if not var_132_1:isChargeType() then
 				return
 			end
 
-			local var_129_0 = var_128_1:GetSkinProbability()
-			local var_129_1 = getProxy(ShipSkinProxy):GetProbabilitySkins(var_129_0)
+			local var_133_0 = var_132_1:GetSkinProbability()
+			local var_133_1 = getProxy(ShipSkinProxy):GetProbabilitySkins(var_133_0)
 
-			if #var_129_0 <= 0 or #var_129_0 ~= #var_129_1 then
-				arg_128_0:emit(LatestSkinShopMediator.OPEN_SCENE, {
+			if #var_133_0 <= 0 or #var_133_0 ~= #var_133_1 then
+				arg_132_0:emit(LatestSkinShopMediator.OPEN_SCENE, {
 					SCENE.CHARGE,
 					{
 						wrap = ChargeScene.TYPE_PICK
 					}
 				})
 			else
-				arg_128_0:emit(LatestSkinShopMediator.OPEN_GIFT_PACK_LAYER, var_128_1, var_128_2, var_128_3)
+				arg_132_0:emit(LatestSkinShopMediator.OPEN_GIFT_PACK_LAYER, var_132_1, var_132_2, var_132_3)
 			end
 		end, SFX_PANEL)
 	else
-		var_128_0 = getProxy(ActivityProxy):GetFakeGiftPackActivity(arg_128_1)
+		var_132_0 = getProxy(ActivityProxy):GetFakeGiftPackActivity(arg_132_1)
 
-		if var_128_0 then
-			setText(arg_128_0.giftPackBtn:Find("title"), i18n("skinshop_on_sale_tip"))
-			onButton(arg_128_0, arg_128_0.giftPackBtn, function()
-				arg_128_0:emit(LatestSkinShopMediator.OPEN_GIFT_ACT_LAYER, var_128_0.id)
+		if var_132_0 then
+			setText(arg_132_0.giftPackBtn:Find("title"), i18n("skinshop_on_sale_tip"))
+			onButton(arg_132_0, arg_132_0.giftPackBtn, function()
+				arg_132_0:emit(LatestSkinShopMediator.OPEN_GIFT_ACT_LAYER, var_132_0.id)
 			end, SFX_PANEL)
 		end
 	end
 
-	setActive(arg_128_0.giftPackBtn, var_128_0)
+	setActive(arg_132_0.giftPackBtn, var_132_0)
 end
 
-function var_0_0.SetGiftPackLayer(arg_131_0)
+function var_0_0.SetGiftPackLayer(arg_135_0)
 	return
 end
 
-function var_0_0.OnPurchase(arg_132_0, arg_132_1)
-	if arg_132_1.type ~= Goods.TYPE_SKIN then
+function var_0_0.OnPurchase(arg_136_0, arg_136_1)
+	if arg_136_1.type ~= Goods.TYPE_SKIN then
 		return
 	end
 
-	if arg_132_1:isDisCount() and arg_132_1:IsItemDiscountType() then
-		arg_132_0:emit(LatestSkinShopMediator.ON_SHOPPING_BY_ACT, arg_132_1.id, 1)
+	if arg_136_1:isDisCount() and arg_136_1:IsItemDiscountType() then
+		arg_136_0:emit(LatestSkinShopMediator.ON_SHOPPING_BY_ACT, arg_136_1.id, 1)
 	else
-		arg_132_0:emit(LatestSkinShopMediator.ON_SHOPPING, arg_132_1.id, 1)
+		arg_136_0:emit(LatestSkinShopMediator.ON_SHOPPING, arg_136_1.id, 1)
 	end
 end
 
-function var_0_0.OnItemPurchase(arg_133_0, arg_133_1)
-	if arg_133_1.type ~= Goods.TYPE_SKIN then
+function var_0_0.OnItemPurchase(arg_137_0, arg_137_1)
+	if arg_137_1.type ~= Goods.TYPE_SKIN then
 		return
 	end
 
-	local var_133_0 = arg_133_1:GetVoucherIdList()
-	local var_133_1 = getProxy(BagProxy):GetExclusiveDiscountItem4Shop(arg_133_1.id)
-	local var_133_2 = arg_133_1:GetMeshImageSkinExchangeItems()
+	local var_137_0 = arg_137_1:GetVoucherIdList()
+	local var_137_1 = getProxy(BagProxy):GetExclusiveDiscountItem4Shop(arg_137_1.id)
+	local var_137_2 = arg_137_1:GetMeshImageSkinExchangeItems()
 
-	if #var_133_0 <= 0 and #var_133_1 <= 0 and #var_133_2 <= 0 then
+	if #var_137_0 <= 0 and #var_137_1 <= 0 and #var_137_2 <= 0 then
 		return
 	end
 
-	local var_133_3 = {}
+	local var_137_3 = {}
 
-	for iter_133_0, iter_133_1 in ipairs(var_133_0) do
-		table.insert(var_133_3, iter_133_1)
+	for iter_137_0, iter_137_1 in ipairs(var_137_0) do
+		table.insert(var_137_3, iter_137_1)
 	end
 
-	for iter_133_2, iter_133_3 in ipairs(var_133_1) do
-		table.insert(var_133_3, iter_133_3.id)
+	for iter_137_2, iter_137_3 in ipairs(var_137_1) do
+		table.insert(var_137_3, iter_137_3.id)
 	end
 
-	local var_133_4 = {}
+	local var_137_4 = {}
 
-	for iter_133_4, iter_133_5 in ipairs(var_133_2) do
-		table.insert(var_133_4, iter_133_5.id)
+	for iter_137_4, iter_137_5 in ipairs(var_137_2) do
+		table.insert(var_137_4, iter_137_5.id)
 	end
 
-	local var_133_5 = arg_133_0.skinId
-	local var_133_6 = pg.ship_skin_template[var_133_5]
-	local var_133_7 = SwitchSpecialChar(var_133_6.name, true)
+	local var_137_5 = arg_137_0.skinId
+	local var_137_6 = pg.ship_skin_template[var_137_5]
+	local var_137_7 = SwitchSpecialChar(var_137_6.name, true)
 
-	arg_133_0:ShowVoucherMsgBox(var_133_3, var_133_4, var_133_5, var_133_7, arg_133_1)
+	arg_137_0:ShowVoucherMsgBox(var_137_3, var_137_4, var_137_5, var_137_7, arg_137_1)
 end
 
-function var_0_0.ShowVoucherMsgBox(arg_134_0, arg_134_1, arg_134_2, arg_134_3, arg_134_4, arg_134_5)
-	if #arg_134_1 <= 0 and #arg_134_2 <= 0 then
+function var_0_0.ShowVoucherMsgBox(arg_138_0, arg_138_1, arg_138_2, arg_138_3, arg_138_4, arg_138_5)
+	if #arg_138_1 <= 0 and #arg_138_2 <= 0 then
 		return
 	end
 
-	local var_134_0 = {
-		itemList = arg_134_1,
-		meshImageItemList = arg_134_2,
-		skinId = arg_134_3,
-		skinName = arg_134_4,
-		price = arg_134_5:GetPrice(),
-		onYes = function(arg_135_0)
-			if arg_135_0 then
+	local var_138_0 = {
+		itemList = arg_138_1,
+		meshImageItemList = arg_138_2,
+		skinId = arg_138_3,
+		skinName = arg_138_4,
+		price = arg_138_5:GetPrice(),
+		onYes = function(arg_139_0)
+			if arg_139_0 then
 				if Item.New({
-					id = arg_135_0
+					id = arg_139_0
 				}):IsMeshImageSkinExchangeType() then
-					arg_134_0:emit(LatestSkinShopMediator.ON_ITEM_PURCHASE_4_MESHIMAGE, arg_135_0, arg_134_3, arg_134_5.id)
+					arg_138_0:emit(LatestSkinShopMediator.ON_ITEM_PURCHASE_4_MESHIMAGE, arg_139_0, arg_138_3, arg_138_5.id)
 				else
-					arg_134_0:emit(LatestSkinShopMediator.ON_ITEM_PURCHASE, arg_135_0, arg_134_5.id)
+					arg_138_0:emit(LatestSkinShopMediator.ON_ITEM_PURCHASE, arg_139_0, arg_138_5.id)
 				end
 			else
-				arg_134_0:emit(LatestSkinShopMediator.ON_SHOPPING, arg_134_5.id, 1)
+				arg_138_0:emit(LatestSkinShopMediator.ON_SHOPPING, arg_138_5.id, 1)
 			end
 		end
 	}
 
-	if #arg_134_1 > 0 and #arg_134_2 > 0 then
-		arg_134_0.voucherMulOpMsgBox:ExecuteAction("Show", var_134_0)
+	if #arg_138_1 > 0 and #arg_138_2 > 0 then
+		arg_138_0.voucherMulOpMsgBox:ExecuteAction("Show", var_138_0)
 	else
-		arg_134_0.voucherMsgBox:ExecuteAction("Show", var_134_0)
+		arg_138_0.voucherMsgBox:ExecuteAction("Show", var_138_0)
 	end
 end
 
-function var_0_0.OnActivity(arg_136_0, arg_136_1)
-	local var_136_0 = arg_136_1:getConfig("time")
-	local var_136_1 = arg_136_1:getConfig("activity")
-	local var_136_2 = getProxy(ActivityProxy):getActivityById(var_136_1)
+function var_0_0.OnActivity(arg_140_0, arg_140_1)
+	local var_140_0 = arg_140_1:getConfig("time")
+	local var_140_1 = arg_140_1:getConfig("activity")
+	local var_140_2 = getProxy(ActivityProxy):getActivityById(var_140_1)
 
-	if var_136_1 == 0 and pg.TimeMgr.GetInstance():inTime(var_136_0) or var_136_2 and not var_136_2:isEnd() then
-		if arg_136_1.type == Goods.TYPE_ACTIVITY then
-			arg_136_0:emit(LatestSkinShopMediator.GO_SHOPS_LAYER, arg_136_1:getConfig("activity"))
-		elseif arg_136_1.type == Goods.TYPE_ACTIVITY_EXTRA then
-			local var_136_3 = arg_136_1:getConfig("scene")
+	if var_140_1 == 0 and pg.TimeMgr.GetInstance():inTime(var_140_0) or var_140_2 and not var_140_2:isEnd() then
+		if arg_140_1.type == Goods.TYPE_ACTIVITY then
+			arg_140_0:emit(LatestSkinShopMediator.GO_SHOPS_LAYER, arg_140_1:getConfig("activity"))
+		elseif arg_140_1.type == Goods.TYPE_ACTIVITY_EXTRA then
+			local var_140_3 = arg_140_1:getConfig("scene")
 
-			if var_136_3 and #var_136_3 > 0 then
-				arg_136_0:emit(LatestSkinShopMediator.OPEN_SCENE, var_136_3)
+			if var_140_3 and #var_140_3 > 0 then
+				arg_140_0:emit(LatestSkinShopMediator.OPEN_SCENE, var_140_3)
 			else
-				arg_136_0:emit(LatestSkinShopMediator.OPEN_ACTIVITY, var_136_1)
+				arg_140_0:emit(LatestSkinShopMediator.OPEN_ACTIVITY, var_140_1)
 			end
 		end
 	else
@@ -2267,130 +2355,81 @@ function var_0_0.OnActivity(arg_136_0, arg_136_1)
 	end
 end
 
-function var_0_0.OnBackyard(arg_137_0, arg_137_1)
+function var_0_0.OnBackyard(arg_141_0, arg_141_1)
 	if not pg.SystemOpenMgr.GetInstance():isOpenSystem(getProxy(PlayerProxy):getRawData().level, "BackYardMediator") then
-		local var_137_0 = pg.open_systems_limited[1]
+		local var_141_0 = pg.open_systems_limited[1]
 
-		pg.TipsMgr.GetInstance():ShowTips(i18n("no_open_system_tip", var_137_0.name, var_137_0.level))
+		pg.TipsMgr.GetInstance():ShowTips(i18n("no_open_system_tip", var_141_0.name, var_141_0.level))
 
 		return
 	end
 
-	arg_137_0:emit(LatestSkinShopMediator.ON_BACKYARD_SHOP)
+	arg_141_0:emit(LatestSkinShopMediator.ON_BACKYARD_SHOP)
 end
 
-function var_0_0.OnExperience(arg_138_0, arg_138_1)
-	local var_138_0 = arg_138_0.skinId
-	local var_138_1 = getProxy(ShipSkinProxy):getSkinById(var_138_0)
+function var_0_0.OnExperience(arg_142_0, arg_142_1)
+	local var_142_0 = arg_142_0.skinId
+	local var_142_1 = getProxy(ShipSkinProxy):getSkinById(var_142_0)
 
-	if var_138_1 and not var_138_1:isExpireType() then
+	if var_142_1 and not var_142_1:isExpireType() then
 		pg.TipsMgr.GetInstance():ShowTips(i18n("already_have_the_skin"))
 
 		return
 	end
 
-	local var_138_2 = arg_138_1:getConfig("resource_num")
-	local var_138_3 = arg_138_1:getConfig("time_second") * var_138_2
-	local var_138_4, var_138_5, var_138_6, var_138_7 = pg.TimeMgr.GetInstance():parseTimeFrom(var_138_3)
-	local var_138_8 = pg.ship_skin_template[arg_138_0.skinId].name
+	local var_142_2 = arg_142_1:getConfig("resource_num")
+	local var_142_3 = arg_142_1:getConfig("time_second") * var_142_2
+	local var_142_4, var_142_5, var_142_6, var_142_7 = pg.TimeMgr.GetInstance():parseTimeFrom(var_142_3)
+	local var_142_8 = pg.ship_skin_template[arg_142_0.skinId].name
 
 	pg.MsgboxMgr.GetInstance():ShowMsgBox({
-		content = i18n("exchange_limit_skin_tip", var_138_2, var_138_8, var_138_4, var_138_5),
+		content = i18n("exchange_limit_skin_tip", var_142_2, var_142_8, var_142_4, var_142_5),
 		onYes = function()
-			if getProxy(PlayerProxy):getRawData():getSkinTicket() < var_138_2 then
+			if getProxy(PlayerProxy):getRawData():getSkinTicket() < var_142_2 then
 				pg.TipsMgr.GetInstance():ShowTips(i18n("common_no_item_1"))
 
 				return
 			end
 
-			arg_138_0:emit(LatestSkinShopMediator.ON_SHOPPING, arg_138_1.id, 1)
+			arg_142_0:emit(LatestSkinShopMediator.ON_SHOPPING, arg_142_1.id, 1)
 		end
 	})
 end
 
-function var_0_0.OnExperience4Item(arg_140_0, arg_140_1)
-	local var_140_0 = arg_140_0.skinId
-	local var_140_1 = getProxy(ShipSkinProxy):getSkinById(var_140_0)
+function var_0_0.OnExperience4Item(arg_144_0, arg_144_1)
+	local var_144_0 = arg_144_0.skinId
+	local var_144_1 = getProxy(ShipSkinProxy):getSkinById(var_144_0)
 
-	if var_140_1 and not var_140_1:isExpireType() then
+	if var_144_1 and not var_144_1:isExpireType() then
 		pg.TipsMgr.GetInstance():ShowTips(i18n("already_have_the_skin"))
 
 		return
 	end
 
-	local var_140_2 = arg_140_1:getConfig("resource_num")
-	local var_140_3 = arg_140_1:getConfig("time_second") * var_140_2
-	local var_140_4, var_140_5, var_140_6, var_140_7 = pg.TimeMgr.GetInstance():parseTimeFrom(var_140_3)
-	local var_140_8 = pg.ship_skin_template[arg_140_0.skinId].name
-	local var_140_9 = getProxy(BagProxy):GetSkinExperienceItems()
-	local var_140_10 = _.detect(var_140_9, function(arg_141_0)
-		return arg_141_0:CanUseForShop(arg_140_1.id)
+	local var_144_2 = arg_144_1:getConfig("resource_num")
+	local var_144_3 = arg_144_1:getConfig("time_second") * var_144_2
+	local var_144_4, var_144_5, var_144_6, var_144_7 = pg.TimeMgr.GetInstance():parseTimeFrom(var_144_3)
+	local var_144_8 = pg.ship_skin_template[arg_144_0.skinId].name
+	local var_144_9 = getProxy(BagProxy):GetSkinExperienceItems()
+	local var_144_10 = _.detect(var_144_9, function(arg_145_0)
+		return arg_145_0:CanUseForShop(arg_144_1.id)
 	end)
 
 	pg.MsgboxMgr.GetInstance():ShowMsgBox({
-		content = i18n("exchange_limit_skin_tip", var_140_2, var_140_8, var_140_4, var_140_5),
+		content = i18n("exchange_limit_skin_tip", var_144_2, var_144_8, var_144_4, var_144_5),
 		onYes = function()
-			if not var_140_10 or var_140_10.count < var_140_2 then
+			if not var_144_10 or var_144_10.count < var_144_2 then
 				pg.TipsMgr.GetInstance():ShowTips(i18n("common_no_item_1"))
 
 				return
 			end
 
-			arg_140_0:emit(LatestSkinShopMediator.ON_ITEM_EXPERIENCE, var_140_10.id, arg_140_1.id, 1)
+			arg_144_0:emit(LatestSkinShopMediator.ON_ITEM_EXPERIENCE, var_144_10.id, arg_144_1.id, 1)
 		end
 	})
 end
 
-function var_0_0.SetFilterPanel(arg_143_0)
-	local var_143_0 = arg_143_0.filterContent:Find("own/options")
-	local var_143_1 = arg_143_0.filterContent:Find("type/options")
-	local var_143_2 = arg_143_0.filterContent:Find("shipHave/options")
-	local var_143_3 = arg_143_0.filterContent:Find("camp/options")
-	local var_143_4 = arg_143_0.filterContent:Find("rarity/options")
-	local var_143_5 = arg_143_0.filterContent:Find("shipType/options")
-	local var_143_6 = arg_143_0.filterContent:Find("themeType/options")
-	local var_143_7 = arg_143_0.filterContent:Find("tag/options")
-
-	arg_143_0:SetOptionList(var_143_3, ShipIndexConst.CampNames, true)
-	arg_143_0:SetOptionList(var_143_4, ShipIndexConst.RarityNames, true)
-	arg_143_0:SetOptionList(var_143_5, ShipIndexConst.TypeNames, true)
-	arg_143_0:SetOptionList(var_143_6, arg_143_0.classifyNames)
-	arg_143_0:SetSingleOptions(var_143_0, "ownType")
-	arg_143_0:SetMultiOptions(var_143_1, "typeType")
-	arg_143_0:SetSingleOptions(var_143_2, "shipHaveType")
-	arg_143_0:SetMultiOptions(var_143_3, "campType")
-	arg_143_0:SetMultiOptions(var_143_4, "rarityType")
-	arg_143_0:SetMultiOptions(var_143_5, "shipType")
-	arg_143_0:SetMultiOptions(var_143_6, "themeType")
-	arg_143_0:SetMultiOptions(var_143_7, "tagType")
-	arg_143_0:HideEmptyOptions()
-	onButton(arg_143_0, arg_143_0.filterUI:Find("bg"), function()
-		for iter_144_0, iter_144_1 in pairs(arg_143_0.filterValues) do
-			arg_143_0.filterValuesTemp[iter_144_0] = Clone(arg_143_0.filterValues[iter_144_0])
-		end
-
-		setActive(arg_143_0.filterUI, false)
-	end, SFX_PANEL)
-	onButton(arg_143_0, arg_143_0.filterUI:Find("panelMask/panel/closeBtn"), function()
-		for iter_145_0, iter_145_1 in pairs(arg_143_0.filterValues) do
-			arg_143_0.filterValuesTemp[iter_145_0] = Clone(arg_143_0.filterValues[iter_145_0])
-		end
-
-		setActive(arg_143_0.filterUI, false)
-	end, SFX_PANEL)
-	onButton(arg_143_0, arg_143_0.filterUI:Find("panelMask/panel/bottom/ok"), function()
-		for iter_146_0, iter_146_1 in pairs(arg_143_0.filterValues) do
-			arg_143_0.filterValues[iter_146_0] = Clone(arg_143_0.filterValuesTemp[iter_146_0])
-		end
-
-		setActive(arg_143_0.filterUI, false)
-		arg_143_0:Refresh(true)
-	end, SFX_PANEL)
-end
-
-function var_0_0.OpenFilterPanel(arg_147_0)
-	setActive(arg_147_0.filterUI, true)
-
+function var_0_0.SetFilterPanel(arg_147_0)
 	local var_147_0 = arg_147_0.filterContent:Find("own/options")
 	local var_147_1 = arg_147_0.filterContent:Find("type/options")
 	local var_147_2 = arg_147_0.filterContent:Find("shipHave/options")
@@ -2400,100 +2439,149 @@ function var_0_0.OpenFilterPanel(arg_147_0)
 	local var_147_6 = arg_147_0.filterContent:Find("themeType/options")
 	local var_147_7 = arg_147_0.filterContent:Find("tag/options")
 
-	arg_147_0:SetSingleOptions(var_147_0, "ownType", true)
-	arg_147_0:SetMultiOptions(var_147_1, "typeType", true)
-	arg_147_0:SetSingleOptions(var_147_2, "shipHaveType", true)
-	arg_147_0:SetMultiOptions(var_147_3, "campType", true)
-	arg_147_0:SetMultiOptions(var_147_4, "rarityType", true)
-	arg_147_0:SetMultiOptions(var_147_5, "shipType", true)
-	arg_147_0:SetMultiOptions(var_147_6, "themeType", true)
-	arg_147_0:SetMultiOptions(var_147_7, "tagType", true)
+	arg_147_0:SetOptionList(var_147_3, ShipIndexConst.CampNames, true)
+	arg_147_0:SetOptionList(var_147_4, ShipIndexConst.RarityNames, true)
+	arg_147_0:SetOptionList(var_147_5, ShipIndexConst.TypeNames, true)
+	arg_147_0:SetOptionList(var_147_6, arg_147_0.classifyNames)
+	arg_147_0:SetSingleOptions(var_147_0, "ownType")
+	arg_147_0:SetMultiOptions(var_147_1, "typeType")
+	arg_147_0:SetSingleOptions(var_147_2, "shipHaveType")
+	arg_147_0:SetMultiOptions(var_147_3, "campType")
+	arg_147_0:SetMultiOptions(var_147_4, "rarityType")
+	arg_147_0:SetMultiOptions(var_147_5, "shipType")
+	arg_147_0:SetMultiOptions(var_147_6, "themeType")
+	arg_147_0:SetMultiOptions(var_147_7, "tagType")
+	arg_147_0:HideEmptyOptions()
+	onButton(arg_147_0, arg_147_0.filterUI:Find("bg"), function()
+		for iter_148_0, iter_148_1 in pairs(arg_147_0.filterValues) do
+			arg_147_0.filterValuesTemp[iter_148_0] = Clone(arg_147_0.filterValues[iter_148_0])
+		end
+
+		setActive(arg_147_0.filterUI, false)
+	end, SFX_PANEL)
+	onButton(arg_147_0, arg_147_0.filterUI:Find("panelMask/panel/closeBtn"), function()
+		for iter_149_0, iter_149_1 in pairs(arg_147_0.filterValues) do
+			arg_147_0.filterValuesTemp[iter_149_0] = Clone(arg_147_0.filterValues[iter_149_0])
+		end
+
+		setActive(arg_147_0.filterUI, false)
+	end, SFX_PANEL)
+	onButton(arg_147_0, arg_147_0.filterUI:Find("panelMask/panel/bottom/ok"), function()
+		for iter_150_0, iter_150_1 in pairs(arg_147_0.filterValues) do
+			arg_147_0.filterValues[iter_150_0] = Clone(arg_147_0.filterValuesTemp[iter_150_0])
+		end
+
+		setActive(arg_147_0.filterUI, false)
+		arg_147_0:Refresh(true)
+	end, SFX_PANEL)
 end
 
-function var_0_0.SetOptionList(arg_148_0, arg_148_1, arg_148_2, arg_148_3)
-	local var_148_0 = UIItemList.New(arg_148_1, arg_148_1:GetChild(0))
+function var_0_0.OpenFilterPanel(arg_151_0)
+	setActive(arg_151_0.filterUI, true)
 
-	var_148_0:make(function(arg_149_0, arg_149_1, arg_149_2)
-		if arg_149_0 == UIItemList.EventUpdate then
-			local var_149_0 = arg_148_2[arg_149_1 + 1]
+	local var_151_0 = arg_151_0.filterContent:Find("own/options")
+	local var_151_1 = arg_151_0.filterContent:Find("type/options")
+	local var_151_2 = arg_151_0.filterContent:Find("shipHave/options")
+	local var_151_3 = arg_151_0.filterContent:Find("camp/options")
+	local var_151_4 = arg_151_0.filterContent:Find("rarity/options")
+	local var_151_5 = arg_151_0.filterContent:Find("shipType/options")
+	local var_151_6 = arg_151_0.filterContent:Find("themeType/options")
+	local var_151_7 = arg_151_0.filterContent:Find("tag/options")
 
-			if arg_148_3 then
-				var_149_0 = i18n(var_149_0)
+	arg_151_0:SetSingleOptions(var_151_0, "ownType", true)
+	arg_151_0:SetMultiOptions(var_151_1, "typeType", true)
+	arg_151_0:SetSingleOptions(var_151_2, "shipHaveType", true)
+	arg_151_0:SetMultiOptions(var_151_3, "campType", true)
+	arg_151_0:SetMultiOptions(var_151_4, "rarityType", true)
+	arg_151_0:SetMultiOptions(var_151_5, "shipType", true)
+	arg_151_0:SetMultiOptions(var_151_6, "themeType", true)
+	arg_151_0:SetMultiOptions(var_151_7, "tagType", true)
+end
+
+function var_0_0.SetOptionList(arg_152_0, arg_152_1, arg_152_2, arg_152_3)
+	local var_152_0 = UIItemList.New(arg_152_1, arg_152_1:GetChild(0))
+
+	var_152_0:make(function(arg_153_0, arg_153_1, arg_153_2)
+		if arg_153_0 == UIItemList.EventUpdate then
+			local var_153_0 = arg_152_2[arg_153_1 + 1]
+
+			if arg_152_3 then
+				var_153_0 = i18n(var_153_0)
 			end
 
-			arg_149_2.name = arg_149_1
+			arg_153_2.name = arg_153_1
 
-			setScrollText(arg_149_2:Find("mask/Text"), var_149_0)
+			setScrollText(arg_153_2:Find("mask/Text"), var_153_0)
 		end
 	end)
-	var_148_0:align(#arg_148_2)
+	var_152_0:align(#arg_152_2)
 end
 
-function var_0_0.SetSingleOptions(arg_150_0, arg_150_1, arg_150_2, arg_150_3)
-	for iter_150_0 = 0, arg_150_1.childCount - 1 do
-		local var_150_0 = arg_150_1:GetChild(iter_150_0)
+function var_0_0.SetSingleOptions(arg_154_0, arg_154_1, arg_154_2, arg_154_3)
+	for iter_154_0 = 0, arg_154_1.childCount - 1 do
+		local var_154_0 = arg_154_1:GetChild(iter_154_0)
 
-		arg_150_0:SetOptionSelect(arg_150_1:GetChild(iter_150_0), iter_150_0 == arg_150_0.filterValuesTemp[arg_150_2])
+		arg_154_0:SetOptionSelect(arg_154_1:GetChild(iter_154_0), iter_154_0 == arg_154_0.filterValuesTemp[arg_154_2])
 
-		if not arg_150_3 then
-			onButton(arg_150_0, var_150_0, function()
-				arg_150_0.filterValuesTemp[arg_150_2] = iter_150_0
+		if not arg_154_3 then
+			onButton(arg_154_0, var_154_0, function()
+				arg_154_0.filterValuesTemp[arg_154_2] = iter_154_0
 
-				for iter_151_0 = 0, arg_150_1.childCount - 1 do
-					arg_150_0:SetOptionSelect(arg_150_1:GetChild(iter_151_0), iter_151_0 == iter_150_0)
+				for iter_155_0 = 0, arg_154_1.childCount - 1 do
+					arg_154_0:SetOptionSelect(arg_154_1:GetChild(iter_155_0), iter_155_0 == iter_154_0)
 				end
 			end, SFX_PANEL)
 		end
 	end
 end
 
-function var_0_0.SetMultiOptions(arg_152_0, arg_152_1, arg_152_2, arg_152_3)
-	for iter_152_0 = 0, arg_152_1.childCount - 1 do
-		local var_152_0 = arg_152_1:GetChild(iter_152_0)
+function var_0_0.SetMultiOptions(arg_156_0, arg_156_1, arg_156_2, arg_156_3)
+	for iter_156_0 = 0, arg_156_1.childCount - 1 do
+		local var_156_0 = arg_156_1:GetChild(iter_156_0)
 
-		arg_152_0:SetOptionSelect(arg_152_1:GetChild(iter_152_0), table.contains(arg_152_0.filterValuesTemp[arg_152_2], iter_152_0))
+		arg_156_0:SetOptionSelect(arg_156_1:GetChild(iter_156_0), table.contains(arg_156_0.filterValuesTemp[arg_156_2], iter_156_0))
 
-		if not arg_152_3 then
-			onButton(arg_152_0, var_152_0, function()
-				if iter_152_0 == 0 then
-					arg_152_0.filterValuesTemp[arg_152_2] = {
+		if not arg_156_3 then
+			onButton(arg_156_0, var_156_0, function()
+				if iter_156_0 == 0 then
+					arg_156_0.filterValuesTemp[arg_156_2] = {
 						0
 					}
 
-					for iter_153_0 = 0, arg_152_1.childCount - 1 do
-						arg_152_0:SetOptionSelect(arg_152_1:GetChild(iter_153_0), iter_153_0 == 0)
+					for iter_157_0 = 0, arg_156_1.childCount - 1 do
+						arg_156_0:SetOptionSelect(arg_156_1:GetChild(iter_157_0), iter_157_0 == 0)
 					end
 				else
-					table.removebyvalue(arg_152_0.filterValuesTemp[arg_152_2], 0)
+					table.removebyvalue(arg_156_0.filterValuesTemp[arg_156_2], 0)
 
-					if table.contains(arg_152_0.filterValuesTemp[arg_152_2], iter_152_0) then
-						table.removebyvalue(arg_152_0.filterValuesTemp[arg_152_2], iter_152_0)
+					if table.contains(arg_156_0.filterValuesTemp[arg_156_2], iter_156_0) then
+						table.removebyvalue(arg_156_0.filterValuesTemp[arg_156_2], iter_156_0)
 					else
-						table.insert(arg_152_0.filterValuesTemp[arg_152_2], iter_152_0)
+						table.insert(arg_156_0.filterValuesTemp[arg_156_2], iter_156_0)
 					end
 
-					local var_153_0 = true
+					local var_157_0 = true
 
-					for iter_153_1 = 1, arg_152_1.childCount - 1 do
-						if not table.contains(arg_152_0.filterValuesTemp[arg_152_2], iter_153_1) and arg_152_1:GetChild(iter_153_1).gameObject.activeSelf then
-							var_153_0 = false
+					for iter_157_1 = 1, arg_156_1.childCount - 1 do
+						if not table.contains(arg_156_0.filterValuesTemp[arg_156_2], iter_157_1) and arg_156_1:GetChild(iter_157_1).gameObject.activeSelf then
+							var_157_0 = false
 
 							break
 						end
 					end
 
-					if #arg_152_0.filterValuesTemp[arg_152_2] == 0 then
-						var_153_0 = true
+					if #arg_156_0.filterValuesTemp[arg_156_2] == 0 then
+						var_157_0 = true
 					end
 
-					if var_153_0 and arg_152_2 ~= "tagType" then
-						arg_152_0.filterValuesTemp[arg_152_2] = {
+					if var_157_0 and arg_156_2 ~= "tagType" then
+						arg_156_0.filterValuesTemp[arg_156_2] = {
 							0
 						}
 					end
 
-					for iter_153_2 = 0, arg_152_1.childCount - 1 do
-						arg_152_0:SetOptionSelect(arg_152_1:GetChild(iter_153_2), table.contains(arg_152_0.filterValuesTemp[arg_152_2], iter_153_2))
+					for iter_157_2 = 0, arg_156_1.childCount - 1 do
+						arg_156_0:SetOptionSelect(arg_156_1:GetChild(iter_157_2), table.contains(arg_156_0.filterValuesTemp[arg_156_2], iter_157_2))
 					end
 				end
 			end, SFX_PANEL)
@@ -2501,26 +2589,26 @@ function var_0_0.SetMultiOptions(arg_152_0, arg_152_1, arg_152_2, arg_152_3)
 	end
 end
 
-function var_0_0.SetOptionSelect(arg_154_0, arg_154_1, arg_154_2)
-	setActive(arg_154_1:Find("selectedFrame"), arg_154_2)
+function var_0_0.SetOptionSelect(arg_158_0, arg_158_1, arg_158_2)
+	setActive(arg_158_1:Find("selectedFrame"), arg_158_2)
 
-	local var_154_0
+	local var_158_0
 
-	if IsNil(arg_154_1:Find("Text")) then
-		var_154_0 = arg_154_1:Find("mask/Text"):GetComponent(typeof(Text))
+	if IsNil(arg_158_1:Find("Text")) then
+		var_158_0 = arg_158_1:Find("mask/Text"):GetComponent(typeof(Text))
 	else
-		var_154_0 = arg_154_1:Find("Text"):GetComponent(typeof(Text))
+		var_158_0 = arg_158_1:Find("Text"):GetComponent(typeof(Text))
 	end
 
-	if arg_154_2 then
-		var_154_0.color = Color.New(1, 1, 1, 1)
+	if arg_158_2 then
+		var_158_0.color = Color.New(1, 1, 1, 1)
 	else
-		var_154_0.color = Color.New(0, 0, 0, 0.5)
+		var_158_0.color = Color.New(0, 0, 0, 0.5)
 	end
 end
 
-function var_0_0.HideEmptyOptions(arg_155_0, arg_155_1, arg_155_2)
-	local var_155_0 = {
+function var_0_0.HideEmptyOptions(arg_159_0, arg_159_1, arg_159_2)
+	local var_159_0 = {
 		typeType = {
 			0
 		},
@@ -2541,137 +2629,137 @@ function var_0_0.HideEmptyOptions(arg_155_0, arg_155_1, arg_155_2)
 		}
 	}
 
-	for iter_155_0, iter_155_1 in ipairs(arg_155_0.commodities) do
-		local var_155_1 = iter_155_1:getSkinId()
-		local var_155_2 = ShipSkin.New({
-			id = var_155_1
+	for iter_159_0, iter_159_1 in ipairs(arg_159_0.commodities) do
+		local var_159_1 = iter_159_1:getSkinId()
+		local var_159_2 = ShipSkin.New({
+			id = var_159_1
 		})
-		local var_155_3 = arg_155_0:GetSkinType(var_155_2)
+		local var_159_3 = arg_159_0:GetSkinType(var_159_2)
 
-		for iter_155_2, iter_155_3 in ipairs(var_155_3) do
-			if not table.keyof(var_155_0.typeType, iter_155_3) then
-				table.insert(var_155_0.typeType, iter_155_3)
+		for iter_159_2, iter_159_3 in ipairs(var_159_3) do
+			if not table.keyof(var_159_0.typeType, iter_159_3) then
+				table.insert(var_159_0.typeType, iter_159_3)
 			end
 		end
 
-		local var_155_4 = arg_155_0:GetShipHave(var_155_2)
+		local var_159_4 = arg_159_0:GetShipHave(var_159_2)
 
-		if not table.keyof(var_155_0.shipHaveType, var_155_4) then
-			table.insert(var_155_0.shipHaveType, var_155_4)
+		if not table.keyof(var_159_0.shipHaveType, var_159_4) then
+			table.insert(var_159_0.shipHaveType, var_159_4)
 		end
 
-		local var_155_5 = arg_155_0:GetCampType(var_155_2)
+		local var_159_5 = arg_159_0:GetCampType(var_159_2)
 
-		if not table.keyof(var_155_0.campType, var_155_5) then
-			table.insert(var_155_0.campType, var_155_5)
+		if not table.keyof(var_159_0.campType, var_159_5) then
+			table.insert(var_159_0.campType, var_159_5)
 		end
 
-		local var_155_6 = arg_155_0:GetRarityType(var_155_2)
+		local var_159_6 = arg_159_0:GetRarityType(var_159_2)
 
-		if not table.keyof(var_155_0.rarityType, var_155_6) then
-			table.insert(var_155_0.rarityType, var_155_6)
+		if not table.keyof(var_159_0.rarityType, var_159_6) then
+			table.insert(var_159_0.rarityType, var_159_6)
 		end
 
-		local var_155_7 = arg_155_0:GetShipType(var_155_2)
+		local var_159_7 = arg_159_0:GetShipType(var_159_2)
 
-		if not table.keyof(var_155_0.shipType, var_155_7) then
-			table.insert(var_155_0.shipType, var_155_7)
+		if not table.keyof(var_159_0.shipType, var_159_7) then
+			table.insert(var_159_0.shipType, var_159_7)
 		end
 
-		local var_155_8 = arg_155_0:GetTagType(iter_155_1)
+		local var_159_8 = arg_159_0:GetTagType(iter_159_1)
 
-		if not table.keyof(var_155_0.tagType, var_155_8) then
-			table.insert(var_155_0.tagType, var_155_8)
+		if not table.keyof(var_159_0.tagType, var_159_8) then
+			table.insert(var_159_0.tagType, var_159_8)
 		end
 	end
 
-	for iter_155_4, iter_155_5 in pairs(var_155_0) do
-		table.sort(iter_155_5, function(arg_156_0, arg_156_1)
-			return arg_156_0 < arg_156_1
+	for iter_159_4, iter_159_5 in pairs(var_159_0) do
+		table.sort(iter_159_5, function(arg_160_0, arg_160_1)
+			return arg_160_0 < arg_160_1
 		end)
 	end
 
-	for iter_155_6 = 1, arg_155_0.uiTypeOptions.childCount - 1 do
-		setActive(arg_155_0.uiTypeOptions:GetChild(iter_155_6), table.contains(var_155_0.typeType, iter_155_6))
+	for iter_159_6 = 1, arg_159_0.uiTypeOptions.childCount - 1 do
+		setActive(arg_159_0.uiTypeOptions:GetChild(iter_159_6), table.contains(var_159_0.typeType, iter_159_6))
 	end
 
-	for iter_155_7 = 1, arg_155_0.uiShipHaveOptions.childCount - 1 do
-		setActive(arg_155_0.uiShipHaveOptions:GetChild(iter_155_7), table.contains(var_155_0.shipHaveType, iter_155_7))
+	for iter_159_7 = 1, arg_159_0.uiShipHaveOptions.childCount - 1 do
+		setActive(arg_159_0.uiShipHaveOptions:GetChild(iter_159_7), table.contains(var_159_0.shipHaveType, iter_159_7))
 	end
 
-	for iter_155_8 = 1, arg_155_0.uiCampOptions.childCount - 1 do
-		setActive(arg_155_0.uiCampOptions:GetChild(iter_155_8), table.contains(var_155_0.campType, iter_155_8))
+	for iter_159_8 = 1, arg_159_0.uiCampOptions.childCount - 1 do
+		setActive(arg_159_0.uiCampOptions:GetChild(iter_159_8), table.contains(var_159_0.campType, iter_159_8))
 	end
 
-	for iter_155_9 = 1, arg_155_0.uiRrarityOptions.childCount - 1 do
-		setActive(arg_155_0.uiRrarityOptions:GetChild(iter_155_9), table.contains(var_155_0.rarityType, iter_155_9))
+	for iter_159_9 = 1, arg_159_0.uiRrarityOptions.childCount - 1 do
+		setActive(arg_159_0.uiRrarityOptions:GetChild(iter_159_9), table.contains(var_159_0.rarityType, iter_159_9))
 	end
 
-	for iter_155_10 = 1, arg_155_0.uiShipTypeOptions.childCount - 1 do
-		setActive(arg_155_0.uiShipTypeOptions:GetChild(iter_155_10), table.contains(var_155_0.shipType, iter_155_10))
+	for iter_159_10 = 1, arg_159_0.uiShipTypeOptions.childCount - 1 do
+		setActive(arg_159_0.uiShipTypeOptions:GetChild(iter_159_10), table.contains(var_159_0.shipType, iter_159_10))
 	end
 
-	for iter_155_11 = 1, arg_155_0.uiTagTypeOptions.childCount - 1 do
-		setActive(arg_155_0.uiTagTypeOptions:GetChild(iter_155_11), table.contains(var_155_0.tagType, iter_155_11))
+	for iter_159_11 = 1, arg_159_0.uiTagTypeOptions.childCount - 1 do
+		setActive(arg_159_0.uiTagTypeOptions:GetChild(iter_159_11), table.contains(var_159_0.tagType, iter_159_11))
 	end
 end
 
-function var_0_0.GetSkinType(arg_157_0, arg_157_1)
-	local var_157_0 = {}
+function var_0_0.GetSkinType(arg_161_0, arg_161_1)
+	local var_161_0 = {}
 
-	if arg_157_1:IsLive2d() or arg_157_1:IsLive2dPlus() then
-		table.insert(var_157_0, 1)
+	if arg_161_1:IsLive2d() or arg_161_1:IsLive2dPlus() then
+		table.insert(var_161_0, 1)
 	end
 
-	if not arg_157_1:IsLive2d() and not arg_157_1:IsLive2dPlus() and not arg_157_1:IsSpine() and not arg_157_1:IsSpinePlus() then
-		table.insert(var_157_0, 2)
+	if not arg_161_1:IsLive2d() and not arg_161_1:IsLive2dPlus() and not arg_161_1:IsSpine() and not arg_161_1:IsSpinePlus() then
+		table.insert(var_161_0, 2)
 	end
 
-	if arg_157_1:IsSpine() or arg_157_1:IsSpinePlus() then
-		table.insert(var_157_0, 3)
+	if arg_161_1:IsSpine() or arg_161_1:IsSpinePlus() then
+		table.insert(var_161_0, 3)
 	end
 
-	if arg_157_1:IsBG() then
-		table.insert(var_157_0, 4)
+	if arg_161_1:IsBG() then
+		table.insert(var_161_0, 4)
 	end
 
-	if arg_157_1:IsDbg() then
-		table.insert(var_157_0, 5)
+	if arg_161_1:IsDbg() then
+		table.insert(var_161_0, 5)
 	end
 
-	if arg_157_1:isBgm() then
-		table.insert(var_157_0, 6)
+	if arg_161_1:isBgm() then
+		table.insert(var_161_0, 6)
 	end
 
-	return var_157_0
+	return var_161_0
 end
 
-function var_0_0.GetShipHave(arg_158_0, arg_158_1)
-	if arg_158_1:CantUse() then
+function var_0_0.GetShipHave(arg_162_0, arg_162_1)
+	if arg_162_1:CantUse() then
 		return 2
 	else
 		return 1
 	end
 end
 
-function var_0_0.GetCampType(arg_159_0, arg_159_1)
-	local var_159_0 = arg_159_1:GetDefaultShipConfig()
+function var_0_0.GetCampType(arg_163_0, arg_163_1)
+	local var_163_0 = arg_163_1:GetDefaultShipConfig()
 
-	if not var_159_0 then
+	if not var_163_0 then
 		return 0
 	end
 
-	local var_159_1 = arg_159_0:ToVShip(var_159_0):getNation()
-	local var_159_2 = ShipIndexCfg.camp
+	local var_163_1 = arg_163_0:ToVShip(var_163_0):getNation()
+	local var_163_2 = ShipIndexCfg.camp
 
-	for iter_159_0, iter_159_1 in ipairs(var_159_2) do
-		for iter_159_2, iter_159_3 in ipairs(iter_159_1.types) do
-			if iter_159_3 == Nation.LINK then
-				if var_159_1 >= Nation.LINK then
-					return iter_159_0 - 1
+	for iter_163_0, iter_163_1 in ipairs(var_163_2) do
+		for iter_163_2, iter_163_3 in ipairs(iter_163_1.types) do
+			if iter_163_3 == Nation.LINK then
+				if var_163_1 >= Nation.LINK then
+					return iter_163_0 - 1
 				end
-			elseif var_159_1 == iter_159_3 then
-				return iter_159_0 - 1
+			elseif var_163_1 == iter_163_3 then
+				return iter_163_0 - 1
 			end
 		end
 	end
@@ -2679,39 +2767,39 @@ function var_0_0.GetCampType(arg_159_0, arg_159_1)
 	return 0
 end
 
-function var_0_0.GetRarityType(arg_160_0, arg_160_1)
-	local var_160_0 = arg_160_1:GetDefaultShipConfig()
+function var_0_0.GetRarityType(arg_164_0, arg_164_1)
+	local var_164_0 = arg_164_1:GetDefaultShipConfig()
 
-	if not var_160_0 then
+	if not var_164_0 then
 		return 0
 	end
 
-	local var_160_1 = arg_160_0:ToVShip(var_160_0):getRarity()
-	local var_160_2 = ShipIndexCfg.rarity
+	local var_164_1 = arg_164_0:ToVShip(var_164_0):getRarity()
+	local var_164_2 = ShipIndexCfg.rarity
 
-	for iter_160_0, iter_160_1 in ipairs(var_160_2) do
-		if table.contains(iter_160_1.types, var_160_1) then
-			return iter_160_0 - 1
+	for iter_164_0, iter_164_1 in ipairs(var_164_2) do
+		if table.contains(iter_164_1.types, var_164_1) then
+			return iter_164_0 - 1
 		end
 	end
 
 	return 0
 end
 
-function var_0_0.GetShipType(arg_161_0, arg_161_1)
-	local var_161_0 = arg_161_1:GetDefaultShipConfig()
+function var_0_0.GetShipType(arg_165_0, arg_165_1)
+	local var_165_0 = arg_165_1:GetDefaultShipConfig()
 
-	if not var_161_0 then
+	if not var_165_0 then
 		return 0
 	end
 
-	local var_161_1 = arg_161_0:ToVShip(var_161_0):getShipType()
-	local var_161_2 = ShipIndexCfg.type
+	local var_165_1 = arg_165_0:ToVShip(var_165_0):getShipType()
+	local var_165_2 = ShipIndexCfg.type
 
-	for iter_161_0, iter_161_1 in ipairs(var_161_2) do
-		for iter_161_2, iter_161_3 in pairs(iter_161_1) do
-			if table.keyof(iter_161_3, var_161_1) then
-				return iter_161_0 - 1
+	for iter_165_0, iter_165_1 in ipairs(var_165_2) do
+		for iter_165_2, iter_165_3 in pairs(iter_165_1) do
+			if table.keyof(iter_165_3, var_165_1) then
+				return iter_165_0 - 1
 			end
 		end
 	end
@@ -2719,224 +2807,218 @@ function var_0_0.GetShipType(arg_161_0, arg_161_1)
 	return 0
 end
 
-function var_0_0.GetTagType(arg_162_0, arg_162_1)
-	local var_162_0 = table.contains(arg_162_0.returnSkins, arg_162_1.id)
-	local var_162_1 = NewShopSkinCard.GetTagId(arg_162_1, var_162_0)
+function var_0_0.GetTagType(arg_166_0, arg_166_1)
+	local var_166_0 = table.contains(arg_166_0.returnSkins, arg_166_1.id)
+	local var_166_1 = NewShopSkinCard.GetTagId(arg_166_1, var_166_0)
 
-	if var_162_1 > 0 then
-		return var_162_1
+	if var_166_1 > 0 then
+		return var_166_1
 	else
 		return 0
 	end
 end
 
-function var_0_0.GetSkinClassify(arg_163_0)
-	arg_163_0.classifyIds = {}
-	arg_163_0.classifyNames = {}
+function var_0_0.GetSkinClassify(arg_167_0)
+	arg_167_0.classifyIds = {}
+	arg_167_0.classifyNames = {}
 
-	local var_163_0 = {}
-	local var_163_1 = {}
+	local var_167_0 = {}
+	local var_167_1 = {}
 
-	for iter_163_0, iter_163_1 in ipairs(arg_163_0.commodities) do
-		local var_163_2 = arg_163_0:GetShopTypeIdBySkinId(iter_163_1:getSkinId())
-		local var_163_3 = var_163_2 == 0 and var_0_16 or var_163_2
+	for iter_167_0, iter_167_1 in ipairs(arg_167_0.commodities) do
+		local var_167_2 = arg_167_0:GetShopTypeIdBySkinId(iter_167_1:getSkinId())
+		local var_167_3 = var_167_2 == 0 and var_0_16 or var_167_2
 
-		var_163_1[var_163_3] = (var_163_1[var_163_3] or 0) + 1
+		var_167_1[var_167_3] = (var_167_1[var_167_3] or 0) + 1
 	end
 
-	local var_163_4 = {}
+	local var_167_4 = {}
 
-	for iter_163_2, iter_163_3 in ipairs(arg_163_0.returnSkins) do
-		var_163_4[iter_163_3] = true
+	for iter_167_2, iter_167_3 in ipairs(arg_167_0.returnSkins) do
+		var_167_4[iter_167_3] = true
 	end
 
-	if underscore.any(arg_163_0.commodities, function(arg_164_0)
-		return var_163_4[arg_164_0.id]
+	if underscore.any(arg_167_0.commodities, function(arg_168_0)
+		return var_167_4[arg_168_0.id]
 	end) then
-		table.insert(var_163_0, var_0_14)
+		table.insert(var_167_0, var_0_14)
 	end
 
-	for iter_163_4, iter_163_5 in ipairs(pg.skin_page_template.all) do
-		if iter_163_5 ~= var_0_17 and iter_163_5 ~= var_0_18 and (var_163_1[iter_163_5] or 0) > 0 then
-			table.insert(var_163_0, iter_163_5)
+	for iter_167_4, iter_167_5 in ipairs(pg.skin_page_template.all) do
+		if iter_167_5 ~= var_0_17 and iter_167_5 ~= var_0_18 and (var_167_1[iter_167_5] or 0) > 0 then
+			table.insert(var_167_0, iter_167_5)
 		end
 	end
 
-	if arg_163_0.mode == var_0_0.MODE_EXPERIENCE then
-		table.insert(var_163_0, 1, var_0_13)
+	if arg_167_0.mode == var_0_0.MODE_EXPERIENCE then
+		table.insert(var_167_0, 1, var_0_13)
 	end
 
-	if arg_163_0.mode == var_0_0.MODE_EXPERIENCE_FOR_ITEM then
-		table.insert(var_163_0, 1, var_0_15)
+	if arg_167_0.mode == var_0_0.MODE_EXPERIENCE_FOR_ITEM then
+		table.insert(var_167_0, 1, var_0_15)
 	end
 
-	table.insert(var_163_0, 1, var_0_12)
+	table.insert(var_167_0, 1, var_0_12)
 
-	arg_163_0.classifyIds = var_163_0
+	arg_167_0.classifyIds = var_167_0
 
-	for iter_163_6, iter_163_7 in ipairs(arg_163_0.classifyIds) do
-		if iter_163_7 == var_0_12 then
-			table.insert(arg_163_0.classifyNames, i18n("shop_filter_all"))
-		elseif iter_163_7 == var_0_13 or iter_163_7 == var_0_15 then
-			table.insert(arg_163_0.classifyNames, i18n("shop_filter_trial"))
-		elseif iter_163_7 == var_0_14 then
-			table.insert(arg_163_0.classifyNames, i18n("shop_filter_retro"))
+	for iter_167_6, iter_167_7 in ipairs(arg_167_0.classifyIds) do
+		if iter_167_7 == var_0_12 then
+			table.insert(arg_167_0.classifyNames, i18n("shop_filter_all"))
+		elseif iter_167_7 == var_0_13 or iter_167_7 == var_0_15 then
+			table.insert(arg_167_0.classifyNames, i18n("shop_filter_trial"))
+		elseif iter_167_7 == var_0_14 then
+			table.insert(arg_167_0.classifyNames, i18n("shop_filter_retro"))
 		else
-			table.insert(arg_163_0.classifyNames, pg.skin_page_template[iter_163_7].name)
+			table.insert(arg_167_0.classifyNames, pg.skin_page_template[iter_167_7].name)
 		end
 	end
 end
 
-function var_0_0.GetShopTypeIdBySkinId(arg_165_0, arg_165_1)
-	local var_165_0 = pg.ship_skin_template.get_id_list_by_shop_type_id
+function var_0_0.GetShopTypeIdBySkinId(arg_169_0, arg_169_1)
+	local var_169_0 = pg.ship_skin_template.get_id_list_by_shop_type_id
 
-	if not arg_165_0.shopTypeIdList then
-		arg_165_0.shopTypeIdList = {}
+	if not arg_169_0.shopTypeIdList then
+		arg_169_0.shopTypeIdList = {}
 	end
 
-	if arg_165_0.shopTypeIdList[arg_165_1] then
-		return arg_165_0.shopTypeIdList[arg_165_1]
+	if arg_169_0.shopTypeIdList[arg_169_1] then
+		return arg_169_0.shopTypeIdList[arg_169_1]
 	end
 
-	for iter_165_0, iter_165_1 in pairs(var_165_0) do
-		for iter_165_2, iter_165_3 in ipairs(iter_165_1) do
-			arg_165_0.shopTypeIdList[iter_165_3] = iter_165_0
+	for iter_169_0, iter_169_1 in pairs(var_169_0) do
+		for iter_169_2, iter_169_3 in ipairs(iter_169_1) do
+			arg_169_0.shopTypeIdList[iter_169_3] = iter_169_0
 
-			if iter_165_3 == arg_165_1 then
-				return iter_165_0
+			if iter_169_3 == arg_169_1 then
+				return iter_169_0
 			end
 		end
 	end
 end
 
-function var_0_0.OnShopping(arg_166_0, arg_166_1)
-	if not arg_166_0.showingCommodity then
+function var_0_0.OnShopping(arg_170_0, arg_170_1)
+	if not arg_170_0.showingCommodity then
 		return
 	end
 
-	if arg_166_0.purchaseView and arg_166_0.purchaseView:GetLoaded() then
-		arg_166_0.purchaseView:Hide()
+	if arg_170_0.purchaseView and arg_170_0.purchaseView:GetLoaded() then
+		arg_170_0.purchaseView:Hide()
 	end
 
-	if arg_166_0.showingCommodity.id == arg_166_1 then
-		arg_166_0.pendingSelectId = arg_166_0:GetNextCommodityIndex(arg_166_1)
+	if arg_170_0.showingCommodity.id == arg_170_1 then
+		arg_170_0.pendingSelectId = arg_170_0:GetNextCommodityIndex(arg_170_1)
 
-		arg_166_0:GetAllCommodities()
-		arg_166_0:Refresh(false)
+		arg_170_0:GetAllCommodities()
+		arg_170_0:Refresh(false)
 	end
 end
 
-function var_0_0.OnFurnitureUpdate(arg_167_0, arg_167_1)
-	if not arg_167_0.showingCommodity then
+function var_0_0.OnFurnitureUpdate(arg_171_0, arg_171_1)
+	if not arg_171_0.showingCommodity then
 		return
 	end
 
-	local var_167_0 = arg_167_0.showingCommodity.id
+	local var_171_0 = arg_171_0.showingCommodity.id
 
-	if Goods.ExistFurniture(var_167_0) and Goods.Id2FurnitureId(var_167_0) == arg_167_1 then
-		arg_167_0:GetAllCommodities()
-		arg_167_0:Refresh(true)
+	if Goods.ExistFurniture(var_171_0) and Goods.Id2FurnitureId(var_171_0) == arg_171_1 then
+		arg_171_0:GetAllCommodities()
+		arg_171_0:Refresh(true)
 	end
 end
 
-function var_0_0.CheckDownloadSkinList(arg_168_0, arg_168_1)
-	local var_168_0 = {}
+function var_0_0.CheckDownloadSkinList(arg_172_0, arg_172_1)
+	local var_172_0 = {}
 
-	if not arg_168_0.commodities then
-		arg_168_0.commodities = {}
+	if not arg_172_0.commodities then
+		arg_172_0.commodities = {}
 	end
 
-	for iter_168_0, iter_168_1 in ipairs(arg_168_0.commodities) do
-		PaintingGroupConst.AddPaintingNameBySkinID(var_168_0, iter_168_1:getSkinId())
+	for iter_172_0, iter_172_1 in ipairs(arg_172_0.commodities) do
+		PaintingGroupConst.AddPaintingNameBySkinID(var_172_0, iter_172_1:getSkinId())
 	end
 
-	local var_168_1 = {
+	local var_172_1 = {
 		showMask = true,
 		isShowBox = true,
-		paintingNameList = var_168_0,
-		finishFunc = arg_168_1
+		paintingNameList = var_172_0,
+		finishFunc = arg_172_1
 	}
 
-	PaintingGroupConst.PaintingDownload(var_168_1)
+	PaintingGroupConst.PaintingDownload(var_172_1)
 end
 
-function var_0_0.willExit(arg_169_0)
-	arg_169_0:ClearCards()
+function var_0_0.willExit(arg_173_0)
+	arg_173_0:ClearCards()
 
-	arg_169_0.spriteCache = nil
+	arg_173_0.spriteCache = nil
 
-	ClearLScrollrect(arg_169_0.scrollrect)
-	pg.DynamicBgMgr.GetInstance():ClearBg(arg_169_0:getUIName())
+	ClearLScrollrect(arg_173_0.scrollrect)
+	pg.DynamicBgMgr.GetInstance():ClearBg(arg_173_0:getUIName())
 
-	if arg_169_0.live2dChar then
-		arg_169_0.live2dChar:Dispose()
+	if arg_173_0.voucherMsgBox then
+		arg_173_0.voucherMsgBox:Destroy()
 
-		arg_169_0.live2dChar = nil
+		arg_173_0.voucherMsgBox = nil
 	end
 
-	if arg_169_0.voucherMsgBox then
-		arg_169_0.voucherMsgBox:Destroy()
+	if arg_173_0.voucherMulOpMsgBox then
+		arg_173_0.voucherMulOpMsgBox:Destroy()
 
-		arg_169_0.voucherMsgBox = nil
+		arg_173_0.voucherMulOpMsgBox = nil
 	end
 
-	if arg_169_0.voucherMulOpMsgBox then
-		arg_169_0.voucherMulOpMsgBox:Destroy()
+	if arg_173_0.skinCouponMultiMsgBox then
+		arg_173_0.skinCouponMultiMsgBox:Destroy()
 
-		arg_169_0.voucherMulOpMsgBox = nil
+		arg_173_0.skinCouponMultiMsgBox = nil
 	end
 
-	if arg_169_0.skinCouponMultiMsgBox then
-		arg_169_0.skinCouponMultiMsgBox:Destroy()
+	if arg_173_0.purchaseView then
+		arg_173_0.purchaseView:Destroy()
 
-		arg_169_0.skinCouponMultiMsgBox = nil
+		arg_173_0.purchaseView = nil
 	end
 
-	if arg_169_0.purchaseView then
-		arg_169_0.purchaseView:Destroy()
-
-		arg_169_0.purchaseView = nil
+	for iter_173_0, iter_173_1 in pairs(arg_173_0.downloads) do
+		iter_173_1:Dispose()
 	end
 
-	for iter_169_0, iter_169_1 in pairs(arg_169_0.downloads) do
-		iter_169_1:Dispose()
+	arg_173_0.downloads = {}
+
+	arg_173_0:ClearPainting()
+
+	if arg_173_0._paintingManager then
+		arg_173_0._paintingManager:Dispose()
+
+		arg_173_0._paintingManager = nil
 	end
 
-	arg_169_0.downloads = {}
+	if arg_173_0.interactionPreview then
+		arg_173_0.interactionPreview:Dispose()
 
-	arg_169_0:ClearPainting()
-
-	if arg_169_0._paintingManager then
-		arg_169_0._paintingManager:Dispose()
-
-		arg_169_0._paintingManager = nil
+		arg_173_0.interactionPreview = nil
 	end
 
-	if arg_169_0.interactionPreview then
-		arg_169_0.interactionPreview:Dispose()
-
-		arg_169_0.interactionPreview = nil
-	end
-
-	arg_169_0:disposeEvent()
-	arg_169_0:ClearTimer()
-	arg_169_0:ReturnChar()
-	arg_169_0:UnOverlay()
+	arg_173_0:disposeEvent()
+	arg_173_0:ClearTimer()
+	arg_173_0:ReturnChar()
+	arg_173_0:UnOverlay()
 end
 
-function var_0_0.GetNextCommodityIndex(arg_170_0, arg_170_1)
-	for iter_170_0, iter_170_1 in ipairs(arg_170_0.displays) do
-		if iter_170_1.id == arg_170_1 then
-			if iter_170_0 == #arg_170_0.displays then
-				return arg_170_1
+function var_0_0.GetNextCommodityIndex(arg_174_0, arg_174_1)
+	for iter_174_0, iter_174_1 in ipairs(arg_174_0.displays) do
+		if iter_174_1.id == arg_174_1 then
+			if iter_174_0 == #arg_174_0.displays then
+				return arg_174_1
 			end
 
-			return arg_170_0.displays[iter_170_0 + 1].id
+			return arg_174_0.displays[iter_174_0 + 1].id
 		end
 	end
 end
 
-function var_0_0.onBackPressed(arg_171_0)
+function var_0_0.onBackPressed(arg_175_0)
 	pg.m02:sendNotification(NewShopMainScene.CLOSE_VIEW)
 end
 

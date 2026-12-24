@@ -29,6 +29,10 @@ function var_0_3.AddModel(arg_3_0, arg_3_1)
 end
 
 function var_0_3.Update(arg_4_0)
+	if not arg_4_0._go or IsNil(arg_4_0._go) then
+		return
+	end
+
 	arg_4_0:UpdateMatrix()
 	arg_4_0:UpdateUIComponentPosition()
 	arg_4_0:UpdateHPPop()
@@ -54,8 +58,12 @@ function var_0_3.RemoveUnitEvent(arg_6_0)
 	arg_6_0._unitData:UnregisterEventListener(arg_6_0, var_0_1.AIR_STRIKE_STATE_CHANGE)
 end
 
-function var_0_3.onStrikeStateChange(arg_7_0)
+function var_0_3.SyncStrikeState(arg_7_0)
 	local var_7_0 = arg_7_0._unitData:GetStrikeState()
+
+	if not arg_7_0._tf or IsNil(arg_7_0._tf) then
+		return
+	end
 
 	if var_7_0 == var_0_2.STRIKE_STATE_FLY then
 		local var_7_1 = (12 / (arg_7_0._unitData:GetFormationIndex() + 3) + 1) * arg_7_0._unitData:GetSize()
@@ -64,29 +72,31 @@ function var_0_3.onStrikeStateChange(arg_7_0)
 
 		arg_7_0._tf.localScale = arg_7_0._scaleVector
 
-		arg_7_0._shadow:SetActive(false)
-	elseif var_7_0 == var_0_2.STRIKE_STATE_BACK then
+		if arg_7_0._HPBar and not IsNil(arg_7_0._HPBar) then
+			arg_7_0._HPBar:SetActive(false)
+		end
+
+		if arg_7_0._shadow and not IsNil(arg_7_0._shadow) then
+			arg_7_0._shadow:SetActive(false)
+		end
+	else
 		local var_7_2 = arg_7_0._unitData:GetSize()
+		local var_7_3 = (var_7_0 == var_0_2.STRIKE_STATE_BACKWARD or var_7_0 == var_0_2.STRIKE_STATE_RECYCLE) and 1 or -1
 
-		arg_7_0._scaleVector:Set(-var_7_2, var_7_2, var_7_2)
-
-		arg_7_0._tf.localScale = arg_7_0._scaleVector
-
-		arg_7_0._HPBar:SetActive(true)
-		arg_7_0._shadow:SetActive(true)
-	elseif var_7_0 == var_0_2.STRIKE_STATE_DOWN then
-		-- block empty
-	elseif var_7_0 == var_0_2.STRIKE_STATE_ATTACK then
-		-- block empty
-	elseif var_7_0 == var_0_2.STRIKE_STATE_UP then
-		-- block empty
-	elseif var_7_0 == var_0_2.STRIKE_STATE_FREE then
-		-- block empty
-	elseif var_7_0 == var_0_2.STRIKE_STATE_BACKWARD then
-		local var_7_3 = arg_7_0._unitData:GetSize()
-
-		arg_7_0._scaleVector:Set(var_7_3, var_7_3, var_7_3)
+		arg_7_0._scaleVector:Set(var_7_3 * var_7_2, var_7_2, var_7_2)
 
 		arg_7_0._tf.localScale = arg_7_0._scaleVector
+
+		if arg_7_0._HPBar and not IsNil(arg_7_0._HPBar) then
+			arg_7_0._HPBar:SetActive(true)
+		end
+
+		if arg_7_0._shadow and not IsNil(arg_7_0._shadow) then
+			arg_7_0._shadow:SetActive(true)
+		end
 	end
+end
+
+function var_0_3.onStrikeStateChange(arg_8_0)
+	arg_8_0:SyncStrikeState()
 end

@@ -88,6 +88,10 @@ function var_0_5.Update(arg_7_0, arg_7_1)
 end
 
 function var_0_5.ChangeShrapnelState(arg_8_0, arg_8_1)
+	if arg_8_0._disposed then
+		return
+	end
+
 	local var_8_0 = var_0_5.STATE_PRIORITY[arg_8_0._currentState]
 
 	if var_8_0 and var_8_0 >= var_0_5.STATE_PRIORITY[arg_8_1] then
