@@ -23,7 +23,7 @@ return {
 				}
 			},
 			location = {
-				"鸢尾旧土·波尔多地区",
+				"鳶尾舊土·波爾多地區",
 				3
 			}
 		},
@@ -49,7 +49,7 @@ return {
 		},
 		{
 			portrait = "shizuiji666",
-			actorName = "噬罪机666",
+			actorName = "噬罪機666",
 			bgName = "bg_zhuiluo_2",
 			side = 2,
 			nameColor = "#FF9B93",

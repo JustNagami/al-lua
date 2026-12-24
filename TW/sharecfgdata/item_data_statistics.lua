@@ -50763,7 +50763,7 @@ _G.pg.base.item_data_statistics[40092] = {
 }
 _G.pg.base.item_data_statistics[40093] = {
 	compose_number = 0,
-	display = "購買禮包可獲得戰鬥界面主題 巧遇心意*1,1000物資",
+	display = "購買禮包可獲得戰鬥介面主題 巧遇心意*1,1000物資",
 	display_effect = "OpenBox",
 	icon = "ChargeIcon/ui13",
 	id = 40093,
@@ -50803,7 +50803,7 @@ _G.pg.base.item_data_statistics[40093] = {
 }
 _G.pg.base.item_data_statistics[40094] = {
 	compose_number = 0,
-	display = "購買禮包可獲得戰鬥界面主題 巧遇心意*1,3060鑽石",
+	display = "購買禮包可獲得戰鬥介面主題 巧遇心意*1,3060鑽石",
 	display_effect = "OpenBox",
 	icon = "ChargeIcon/ui13",
 	id = 40094,

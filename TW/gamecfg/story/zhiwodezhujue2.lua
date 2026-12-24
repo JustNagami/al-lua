@@ -450,14 +450,14 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "再說妳看嘛，那追的金色穹頂，漂亮得像提前升起的太陽一樣！",
+			say = "再說妳看嘛，那邊的金色穹頂，漂亮得像提前升起的太陽一樣！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_story_shengmixieer_2",
 			hidePaintObj = true,
@@ -527,7 +527,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_story_shengmixieer_2",
 			nameColor = "#A9F548FF",
@@ -611,7 +611,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_story_shengmixieer_2",
 			hidePaintObj = true,
@@ -986,7 +986,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_story_shengmixieer_2",
 			bgm = "theme-normandy",
@@ -1116,7 +1116,7 @@ return {
 			hideOther = true,
 			dir = 1,
 			actor = 901150,
-			actorName = "卡萨尔&骑士保罗",
+			actorName = "卡薩爾&騎士保羅",
 			hidePaintObj = true,
 			say = "明白~\n遵命！",
 			typewriter = {
@@ -1292,7 +1292,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_story_shengmixieer_2",
 			hidePaintObj = true,
@@ -1607,7 +1607,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_story_shengmixieer_2",
 			nameColor = "#A9F548FF",

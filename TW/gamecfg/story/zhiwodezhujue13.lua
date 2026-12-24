@@ -1007,7 +1007,7 @@ return {
 				}
 			},
 			location = {
-				"NY港·办公室",
+				"NY港·辦公室",
 				3
 			}
 		},
@@ -1031,7 +1031,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "餘燼的{namecode:94:飞龙}在NA海域大漩渦中駐守吧……",
+			say = "餘燼的{namecode:94:飞龙}應該還在NA海域大漩渦中駐守吧……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

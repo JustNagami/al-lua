@@ -19234,7 +19234,7 @@ _G.pg.base.gametip.commander_unsel_lock_flag_tip = {
 	tip = "目前未勾選詢問鎖定選項，指揮喵訓練完成時將不會詢問是否鎖定指揮喵",
 }
 _G.pg.base.gametip.skin_discount_timelimit = {
-	tip = "道具$1將於$2維護後到期，請即時前往換裝商店使用",
+	tip = "道具$1將於$2 23:59後到期，請即時前往換裝商店使用",
 }
 _G.pg.base.gametip.shan_luan_task_progress_tip = {
 	tip = "已達成: $1",
@@ -21960,7 +21960,7 @@ _G.pg.base.gametip.help_starLightAlbum = {
 			info = "紀念手冊：",
 		},
 		{
-			info = "1. 回憶頁面內新增「紀念手冊」系統入口。\n2. 活動期間，指揮官可通過完成活動任務收集對應<color=#92fc63>「紀念貼紙」</color>兌換獲得活動勳章。\n ※ 活動進行時，指揮官可在<color=#92fc63>活動頁面或回憶介面</color>通過指定入口進入「紀念貼紙」收集頁面；\n ※ 活動結束後指揮官將只能通過<color=#92fc63>回憶介面</color>指定入口進入「紀念貼紙」收集頁面；\n ※ 「紀念貼紙」可以通過完成對應活動任務獲取；\n ※ 獎勵領取介面將延長至12月23日24時；",
+			info = "1. 回憶頁面內新增「紀念手冊」系統入口。\n2. 活動期間，指揮官可通過完成活動任務收集對應<color=#92fc63>「紀念貼紙」</color>兌換獲得活動勳章。\n ※ 活動進行時，指揮官可在<color=#92fc63>活動頁面或回憶介面</color>通過指定入口進入「紀念貼紙」收集頁面；\n ※ 活動結束後指揮官將只能通過<color=#92fc63>回憶介面</color>指定入口進入「紀念貼紙」收集頁面；\n ※ 「紀念貼紙」可以通過完成對應活動任務獲取；\n ※ 獎勵領取介面將延長至27年1月20日24時；",
 		},
 	},
 }
@@ -30683,10 +30683,10 @@ _G.pg.base.gametip.cg_skin_shop_buy_time_out = {
 	tip = "影像造型不在販賣時間中",
 }
 _G.pg.base.gametip.cg_skin_toggle_item = {
-	tip = "映像",
+	tip = "影像",
 }
 _G.pg.base.gametip.cg_skin_title = {
-	tip = "映像",
+	tip = "影像",
 }
 _G.pg.base.gametip.chapter_tip_change_special_on = {
 	tip = "切換特殊陣型：$1",

@@ -120,7 +120,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "bg_holyiris_4",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "戰場態勢已明晰。與擬態物集群進行消耗戰沒有意義。",
 			typewriter = {
 				speed = 0.05,
@@ -132,7 +132,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "bg_holyiris_4",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "建議立即撤退。等待主機塔修復完畢後，呼叫戰略級武裝，對該片區域進行整體淨化。",
 			typewriter = {
 				speed = 0.05,
@@ -397,7 +397,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "bg_holyiris_4",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "贊同。",
 			typewriter = {
 				speed = 0.05,
@@ -447,7 +447,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "bg_holyiris_4",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "警告：R型擬態物集群的戰鬥參數正在持續上升。",
 			typewriter = {
 				speed = 0.05,
@@ -459,7 +459,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "bg_holyiris_4",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "異常確認：執行者艦隊正被R型擬態物侵蝕、重組並轉化。",
 			typewriter = {
 				speed = 0.05,
@@ -549,7 +549,7 @@ return {
 			hideOther = true,
 			dir = 1,
 			actor = 900219,
-			actorName = "清除者&测试者",
+			actorName = "清除者&測試者",
 			hidePaintObj = true,
 			say = "明白。是。",
 			typewriter = {

@@ -116,7 +116,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
@@ -815,7 +815,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 202370,
-			actorName = "华丽&格里芬",
+			actorName = "華麗&格里芬",
 			hidePaintObj = true,
 			say = "如您所願，總督大人。\n遵命！",
 			typewriter = {
@@ -882,7 +882,7 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actorName = "克利奥佩特拉",
+			actorName = "克麗奧佩脫拉",
 			dir = 1,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,

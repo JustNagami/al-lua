@@ -61,7 +61,7 @@ pg.base.activity_secret_template = {}
 		effect = "maozhuatexiao",
 		resource = "caidantexiao",
 		id = 68771,
-		page = "出击界面"
+		page = "出擊介面"
 	}
 	pg.base.activity_secret_template[68772] = {
 		resource_transform = {
@@ -112,7 +112,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68772,
-		page = "仓库界面"
+		page = "倉庫介面"
 	}
 	pg.base.activity_secret_template[68773] = {
 		resource_transform = {
@@ -163,7 +163,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68773,
-		page = "JUUs界面"
+		page = "JUUs介面"
 	}
 	pg.base.activity_secret_template[68774] = {
 		resource_transform = {
@@ -214,6 +214,6 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68774,
-		page = "回忆界面"
+		page = "回憶介面"
 	}
 end)()

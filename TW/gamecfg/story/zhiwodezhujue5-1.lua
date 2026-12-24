@@ -257,7 +257,7 @@ return {
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "克利奥佩特拉",
+			actorName = "克麗奧佩脫拉",
 			say = "上次剛進去的時候……我們可是被打得很慘呢。",
 			typewriter = {
 				speed = 0.05,
@@ -382,7 +382,7 @@ return {
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "勇气",
+			actorName = "勇氣",
 			say = "不好了，總督大人！雷達發現大量敵方訊號！",
 			typewriter = {
 				speed = 0.05,
@@ -395,7 +395,7 @@ return {
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "勇气",
+			actorName = "勇氣",
 			say = "方位——四面八方！數量——極多！而且正在向我們的位置高速接近！",
 			typewriter = {
 				speed = 0.05,

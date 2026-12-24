@@ -149,7 +149,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",

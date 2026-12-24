@@ -544,7 +544,7 @@ return {
 			}
 		},
 		{
-			actorName = "光芒中的声音",
+			actorName = "光芒中的聲音",
 			side = 2,
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,
@@ -556,7 +556,7 @@ return {
 			}
 		},
 		{
-			actorName = "光芒中的声音",
+			actorName = "光芒中的聲音",
 			side = 2,
 			bgName = "star_level_bg_490",
 			hidePaintObj = true,

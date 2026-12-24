@@ -130,7 +130,7 @@ return {
 			bgName = "bg_yuhui_2",
 			hidePaintObj = true,
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "……沒想到我們也能有被人夾道歡迎的一天。",
 			typewriter = {
 				speed = 0.05,
@@ -246,7 +246,7 @@ return {
 			bgName = "bg_yuhui_2",
 			hidePaintObj = true,
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "……果然，我還是習慣不了這種氛圍。",
 			typewriter = {
 				speed = 0.05,
@@ -259,7 +259,7 @@ return {
 			bgName = "bg_yuhui_2",
 			hidePaintObj = true,
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "我去做正事了，先看看周邊有沒有能夠立刻接手的生產設施好了。",
 			typewriter = {
 				speed = 0.05,
@@ -332,7 +332,7 @@ return {
 				}
 			},
 			location = {
-				"总部大楼·首领办公室",
+				"總部大樓·首領辦公室",
 				3
 			}
 		},

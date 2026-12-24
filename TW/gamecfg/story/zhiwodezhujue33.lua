@@ -578,7 +578,7 @@ return {
 				}
 			},
 			location = {
-				"指挥舰·会议室",
+				"指揮艦·會議室",
 				3
 			}
 		},
@@ -960,7 +960,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 9707080,
-			actorName = "<color=#C3ABFF>约克城·META</color><color=#000000>&</color><color=#FFC960>克莱蒙梭·META</color>",
+			actorName = "<color=#C3ABFF>約克鎮·META</color><color=#000000>&</color><color=#FFC960>克里蒙梭·META</color>",
 			hidePaintObj = true,
 			say = "……………………",
 			typewriter = {
@@ -988,7 +988,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 9707080,
-			actorName = "<color=#C3ABFF>约克城·META</color><color=#000000>&</color><color=#FFC960>克莱蒙梭·META</color>",
+			actorName = "<color=#C3ABFF>約克鎮·META</color><color=#000000>&</color><color=#FFC960>克里蒙梭·META</color>",
 			hidePaintObj = true,
 			say = "噗…………",
 			typewriter = {

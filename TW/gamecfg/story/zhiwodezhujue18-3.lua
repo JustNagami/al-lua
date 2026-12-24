@@ -24,7 +24,7 @@ return {
 				}
 			},
 			location = {
-				"鸢尾旧土·鲁昂地区",
+				"鳶尾舊土·盧昂地區",
 				3
 			},
 			flashN = {
@@ -159,7 +159,7 @@ return {
 			bgName = "bg_holyiris_cg_1",
 			side = 2,
 			dir = 1,
-			actorName = "骑士保罗",
+			actorName = "騎士保羅",
 			say = "抵擋有效，敵方攻擊未能突破防禦。",
 			typewriter = {
 				speed = 0.05,
@@ -172,7 +172,7 @@ return {
 			bgName = "bg_holyiris_cg_1",
 			side = 2,
 			dir = 1,
-			actorName = "卡萨尔",
+			actorName = "卡薩爾",
 			say = "辛苦啦~接下來換我繼續佯攻！",
 			typewriter = {
 				speed = 0.05,
@@ -261,7 +261,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			bgName = "bg_holyiris_cg_1",
-			actorName = "卡萨尔",
+			actorName = "卡薩爾",
 			say = "怎麼說呢，她居然完全沒發現自己已經落入陷阱了嗎……",
 			typewriter = {
 				speed = 0.05,
@@ -291,7 +291,7 @@ return {
 			bgName = "bg_holyiris_cg_1",
 			side = 2,
 			dir = 1,
-			actorName = "卡萨尔",
+			actorName = "卡薩爾",
 			say = "META化……會降低智力？",
 			typewriter = {
 				speed = 0.05,
@@ -304,7 +304,7 @@ return {
 			bgName = "bg_holyiris_cg_1",
 			side = 2,
 			dir = 1,
-			actorName = "骑士保罗",
+			actorName = "騎士保羅",
 			say = "這句話最好別讓可怖閣下聽到喔……",
 			typewriter = {
 				speed = 0.05,
@@ -318,7 +318,7 @@ return {
 			nameColor = "#A9F548FF",
 			dir = 1,
 			fontsize = 24,
-			actorName = "卡萨尔",
+			actorName = "卡薩爾",
 			say = "我亂說的，我亂說的……（小聲）",
 			typewriter = {
 				speed = 0.05,
@@ -331,7 +331,7 @@ return {
 			bgName = "bg_holyiris_cg_1",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "诺曼底",
+			actorName = "諾曼第",
 			say = "我確實還不夠了解META化。不過，我已經充分了解眼前的敵人。",
 			typewriter = {
 				speed = 0.05,
@@ -344,7 +344,7 @@ return {
 			bgName = "bg_holyiris_cg_1",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "诺曼底",
+			actorName = "諾曼第",
 			say = "諸位，堅持到此處辛苦了。",
 			typewriter = {
 				speed = 0.05,
@@ -357,7 +357,7 @@ return {
 			bgName = "bg_holyiris_cg_1",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "诺曼底",
+			actorName = "諾曼第",
 			say = "我們，能贏。",
 			typewriter = {
 				speed = 0.05,
@@ -403,7 +403,7 @@ return {
 			}
 		},
 		{
-			actorName = "诺曼底",
+			actorName = "諾曼第",
 			side = 2,
 			bgName = "bg_holyiris_cg_3",
 			nameColor = "#A9F548FF",
@@ -415,7 +415,7 @@ return {
 			}
 		},
 		{
-			actorName = "诺曼底",
+			actorName = "諾曼第",
 			side = 2,
 			bgName = "bg_holyiris_cg_3",
 			nameColor = "#A9F548FF",
@@ -427,7 +427,7 @@ return {
 			}
 		},
 		{
-			actorName = "诺曼底",
+			actorName = "諾曼第",
 			side = 2,
 			bgName = "bg_holyiris_cg_3",
 			nameColor = "#A9F548FF",
@@ -439,7 +439,7 @@ return {
 			}
 		},
 		{
-			actorName = "诺曼底",
+			actorName = "諾曼第",
 			side = 2,
 			bgName = "bg_holyiris_cg_3",
 			nameColor = "#A9F548FF",
@@ -466,7 +466,7 @@ return {
 			bgName = "bg_holyiris_cg_3",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "卡萨尔",
+			actorName = "卡薩爾",
 			say = "哇塞……聖靈晶還能這麼用嗎！",
 			typewriter = {
 				speed = 0.05,
@@ -479,7 +479,7 @@ return {
 			bgName = "bg_holyiris_cg_3",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "骑士保罗",
+			actorName = "騎士保羅",
 			say = "……諾曼第閣下是打算速戰速決了。那我也要全力守護好她的背後才行！",
 			typewriter = {
 				speed = 0.05,

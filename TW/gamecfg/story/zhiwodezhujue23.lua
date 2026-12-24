@@ -47,7 +47,7 @@ return {
 				}
 			},
 			location = {
-				"皇家旧土·LD港周边",
+				"皇家舊土·LD港週邊",
 				3
 			}
 		},
@@ -201,7 +201,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 201150,
-			actorName = "格里芬&勇气",
+			actorName = "格里芬&勇氣",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -230,7 +230,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 202370,
-			actorName = "克利奥佩特拉&华丽",
+			actorName = "克麗奧佩脫拉&華麗",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -316,7 +316,7 @@ return {
 			hideOther = true,
 			say = "…………",
 			actor = 205160,
-			actorName = "狮&虎",
+			actorName = "獅&虎",
 			hidePaintObj = true,
 			actorPosition = {
 				x = 300,

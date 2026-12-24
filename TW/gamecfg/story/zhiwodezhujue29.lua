@@ -613,7 +613,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "空想，既然你將我當作主角。",
+			say = "空想，既然妳將我當作主角。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

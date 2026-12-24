@@ -560,7 +560,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "咳~那你回到家，是希望愛情侶準備好料理、熱水還是傾心陪伴？",
+			say = "咳~那你回到家，是希望愛情伴侶準備好料理、熱水還是傾心陪伴？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

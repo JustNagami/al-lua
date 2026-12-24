@@ -51,7 +51,7 @@ return {
 				}
 			},
 			location = {
-				"指挥舰·船舱",
+				"指揮艦·船艙",
 				3
 			}
 		},
@@ -1085,7 +1085,7 @@ return {
 			bgName = "star_level_bg_147",
 			nameColor = "#A9F548FF",
 			actor = 900479,
-			actorName = "好人理查德？",
+			actorName = "好人理察？",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -1099,7 +1099,7 @@ return {
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			side = 2,
-			actorName = "好人理查德？",
+			actorName = "好人理察？",
 			say = "嗯，我知道了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -1112,7 +1112,7 @@ return {
 			bgName = "star_level_bg_147",
 			nameColor = "#A9F548FF",
 			actor = 900479,
-			actorName = "好人理查德？",
+			actorName = "好人理察？",
 			hidePaintObj = true,
 			say = "謝謝你，老師。",
 			typewriter = {

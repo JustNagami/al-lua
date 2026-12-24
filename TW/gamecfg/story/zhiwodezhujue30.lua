@@ -143,7 +143,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_holyiris_5",
 			hidePaintObj = true,
@@ -378,7 +378,7 @@ return {
 			hideOther = true,
 			dir = 1,
 			actor = 205160,
-			actorName = "狮&瑟堡",
+			actorName = "獅&瑟堡",
 			hidePaintObj = true,
 			say = "都聽你的~\n聖鳶尾教國明白。",
 			typewriter = {
@@ -399,7 +399,7 @@ return {
 			}
 		},
 		{
-			actorName = "通讯器",
+			actorName = "通訊器",
 			side = 2,
 			bgName = "bg_holyiris_5",
 			hidePaintObj = true,

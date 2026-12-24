@@ -438,7 +438,7 @@ return {
 			}
 		},
 		{
-			actorName = "梦境中的猫",
+			actorName = "夢境中的貓",
 			side = 2,
 			bgName = "star_level_bg_582",
 			hidePaintObj = true,
@@ -451,7 +451,7 @@ return {
 			}
 		},
 		{
-			actorName = "梦境中的猫",
+			actorName = "夢境中的貓",
 			side = 2,
 			bgName = "star_level_bg_582",
 			hidePaintObj = true,
@@ -464,7 +464,7 @@ return {
 			}
 		},
 		{
-			actorName = "梦境中的猫",
+			actorName = "夢境中的貓",
 			side = 2,
 			bgName = "star_level_bg_582",
 			hidePaintObj = true,
@@ -574,7 +574,7 @@ return {
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			bgName = "star_level_bg_182",
-			say = "海變成了湖面，山崖變成了城堡。遊樂場的天空上，煙火正在盛裝。",
+			say = "海變成了湖面，山崖變成了城堡。遊樂場的天空上，煙火正在盛放。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

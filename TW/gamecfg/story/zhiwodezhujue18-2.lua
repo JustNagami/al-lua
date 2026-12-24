@@ -47,7 +47,7 @@ return {
 				}
 			},
 			location = {
-				"鸢尾旧土·塞纳河",
+				"鳶尾舊土·塞納河",
 				3
 			}
 		},
@@ -735,7 +735,7 @@ return {
 			hideOther = true,
 			dir = 1,
 			actor = 901160,
-			actorName = "骑士保罗&卡萨尔",
+			actorName = "騎士保羅&卡薩爾",
 			hidePaintObj = true,
 			say = "遵命！",
 			typewriter = {

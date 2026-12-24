@@ -47,7 +47,7 @@ return {
 				}
 			},
 			location = {
-				"铁血公国·易北河口",
+				"鐵血公國·易北河口",
 				3
 			}
 		},
@@ -78,7 +78,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "明白，正在掃描週邊環境參數。",
 			typewriter = {
 				speed = 0.05,
@@ -90,7 +90,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "目前區域汙染程度：低。",
 			typewriter = {
 				speed = 0.05,
@@ -102,7 +102,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "警告，偵測到未知敵方汙染物集群，正在標記座標。",
 			typewriter = {
 				speed = 0.05,
@@ -176,7 +176,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "敵方目標反應消失，開始採集環境中的殘留樣本——",
 			typewriter = {
 				speed = 0.05,
@@ -188,7 +188,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "樣本採集完成，進入分析流程——",
 			typewriter = {
 				speed = 0.05,
@@ -212,7 +212,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "分析顯示，該類外觀呈現紅黑色的新擬態物，其汙染性與第二類擬態物，即該實驗場所稱的天外之獸接近。",
 			typewriter = {
 				speed = 0.05,
@@ -224,7 +224,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "但其戰鬥表現顯著弱化，綜合威脅等級低於第二類擬態物。",
 			typewriter = {
 				speed = 0.05,
@@ -236,7 +236,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "因其結構中保留有明顯的執行者系列識別特徵。",
 			typewriter = {
 				speed = 0.05,
@@ -248,7 +248,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "推測其成因為：第二類擬態物在高濃度汙染環境催化下，吞噬並重組了過去實驗機關遺留在海域中的艦隊殘骸，進而變化——",
 			typewriter = {
 				speed = 0.05,
@@ -260,7 +260,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "——抑或是劣化而成的一類衍生擬態物。考慮到其可能來源，建議將其命名為R型擬態物。",
 			typewriter = {
 				speed = 0.05,
@@ -283,7 +283,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "根據現有樣本與交戰數據，該推論成立。",
 			typewriter = {
 				speed = 0.05,
@@ -308,7 +308,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "接下來，根據預定計劃，我們將在鐵血公國境內建立塞壬於實驗場SQ-3770的作戰中樞，並以此為中心向全球輻射。",
 			typewriter = {
 				speed = 0.05,
@@ -320,7 +320,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "沿途修復前一批實驗機關的遺留設施、清理敵方目標、救援倖存者，並恢復可用交通與通訊節點。",
 			typewriter = {
 				speed = 0.05,
@@ -356,7 +356,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "……不客氣。我們只是在執行任務。",
 			typewriter = {
 				speed = 0.05,
@@ -454,7 +454,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			side = 2,
-			actorName = "测试者",
+			actorName = "測試者",
 			say = "情況異常。建議立刻派遣偵察單位進入，確認海域內部情報。",
 			typewriter = {
 				speed = 0.05,
