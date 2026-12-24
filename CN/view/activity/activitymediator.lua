@@ -497,321 +497,326 @@ end
 
 function var_0_0.initNotificationHandleDic(arg_63_0)
 	arg_63_0.handleDic = {
-		[GAME.SURVEY_DONE] = function(arg_64_0, arg_64_1)
+		[GAME.BUY_SKIN_GIVE_GIFT_DONE] = function(arg_64_0, arg_64_1)
 			local var_64_0 = arg_64_1:getBody()
 
-			arg_64_0.viewComponent:removeActivity(var_64_0.id)
+			arg_64_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_64_0.awards)
 		end,
-		[ActivityProxy.ACTIVITY_ADDED] = function(arg_65_0, arg_65_1)
+		[GAME.SURVEY_DONE] = function(arg_65_0, arg_65_1)
 			local var_65_0 = arg_65_1:getBody()
 
-			if var_65_0:getConfig("type") == ActivityConst.ACTIVITY_TYPE_LOTTERY then
+			arg_65_0.viewComponent:removeActivity(var_65_0.id)
+		end,
+		[ActivityProxy.ACTIVITY_ADDED] = function(arg_66_0, arg_66_1)
+			local var_66_0 = arg_66_1:getBody()
+
+			if var_66_0:getConfig("type") == ActivityConst.ACTIVITY_TYPE_LOTTERY then
 				return
 			end
 
-			arg_65_0.viewComponent:updateActivity(var_65_0)
+			arg_66_0.viewComponent:updateActivity(var_66_0)
 
-			if ActivityConst.AOERLIANG_TASK_ID == var_65_0.id then
-				arg_65_0.viewComponent:update_task_list_auto_aoerliang(var_65_0)
+			if ActivityConst.AOERLIANG_TASK_ID == var_66_0.id then
+				arg_66_0.viewComponent:update_task_list_auto_aoerliang(var_66_0)
 			end
 		end,
 		[ActivityProxy.ACTIVITY_UPDATED] = function(...)
 			arg_63_0.handleDic[ActivityProxy.ACTIVITY_ADDED](...)
 		end,
-		[ActivityProxy.ACTIVITY_DELETED] = function(arg_67_0, arg_67_1)
-			local var_67_0 = arg_67_1:getBody()
+		[ActivityProxy.ACTIVITY_DELETED] = function(arg_68_0, arg_68_1)
+			local var_68_0 = arg_68_1:getBody()
 
-			arg_67_0.viewComponent:removeActivity(var_67_0)
+			arg_68_0.viewComponent:removeActivity(var_68_0)
 		end,
-		[ActivityPageSyncCommand.PAGE_ADD] = function(arg_68_0, arg_68_1)
-			local var_68_0 = getProxy(ActivityProxy)
-
-			for iter_68_0, iter_68_1 in ipairs(arg_68_1:getBody()) do
-				local var_68_1 = var_68_0:getActivityById(iter_68_1)
-
-				if var_68_1 then
-					arg_68_0.viewComponent:updateActivity(var_68_1)
-				end
-			end
-		end,
-		[ActivityPageSyncCommand.PAGE_REMOVE] = function(arg_69_0, arg_69_1)
+		[ActivityPageSyncCommand.PAGE_ADD] = function(arg_69_0, arg_69_1)
 			local var_69_0 = getProxy(ActivityProxy)
-			local var_69_1 = {}
 
 			for iter_69_0, iter_69_1 in ipairs(arg_69_1:getBody()) do
-				local var_69_2 = ActivityConst.PageIdLink[iter_69_1] or iter_69_1
-				local var_69_3 = var_69_0:getActivityById(var_69_2)
+				local var_69_1 = var_69_0:getActivityById(iter_69_1)
 
-				if not var_69_3 or not var_69_3:isShow() then
-					table.insert(var_69_1, var_69_2)
+				if var_69_1 then
+					arg_69_0.viewComponent:updateActivity(var_69_1)
+				end
+			end
+		end,
+		[ActivityPageSyncCommand.PAGE_REMOVE] = function(arg_70_0, arg_70_1)
+			local var_70_0 = getProxy(ActivityProxy)
+			local var_70_1 = {}
+
+			for iter_70_0, iter_70_1 in ipairs(arg_70_1:getBody()) do
+				local var_70_2 = ActivityConst.PageIdLink[iter_70_1] or iter_70_1
+				local var_70_3 = var_70_0:getActivityById(var_70_2)
+
+				if not var_70_3 or not var_70_3:isShow() then
+					table.insert(var_70_1, var_70_2)
 				end
 			end
 
-			local var_69_4 = arg_69_0.viewComponent.activities or {}
-			local var_69_5 = underscore.reduce(var_69_4, 0, function(arg_70_0, arg_70_1)
-				return table.contains(var_69_1, arg_70_1.id) and arg_70_0 or arg_70_0 + 1
+			local var_70_4 = arg_70_0.viewComponent.activities or {}
+			local var_70_5 = underscore.reduce(var_70_4, 0, function(arg_71_0, arg_71_1)
+				return table.contains(var_70_1, arg_71_1.id) and arg_71_0 or arg_71_0 + 1
 			end)
 
-			if #var_69_4 > 0 and var_69_5 == 0 then
-				arg_69_0:sendNotification(GAME.FORCE_RETURN_HOME)
+			if #var_70_4 > 0 and var_70_5 == 0 then
+				arg_70_0:sendNotification(GAME.FORCE_RETURN_HOME)
 
 				return
 			end
 
-			for iter_69_2, iter_69_3 in ipairs(var_69_1) do
-				arg_69_0.viewComponent:removeActivity(iter_69_3)
+			for iter_70_2, iter_70_3 in ipairs(var_70_1) do
+				arg_70_0.viewComponent:removeActivity(iter_70_3)
 			end
 		end,
-		[ActivityProxy.ACTIVITY_OPERATION_DONE] = function(arg_71_0, arg_71_1)
-			local var_71_0 = arg_71_1:getBody()
-			local var_71_1 = getProxy(ActivityProxy):getActivityById(var_71_0)
+		[ActivityProxy.ACTIVITY_OPERATION_DONE] = function(arg_72_0, arg_72_1)
+			local var_72_0 = arg_72_1:getBody()
+			local var_72_1 = getProxy(ActivityProxy):getActivityById(var_72_0)
 
-			if var_71_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_HOTSPRING_2 then
-				arg_71_0.viewComponent:updateActivity()
+			if var_72_1:getConfig("type") == ActivityConst.ACTIVITY_TYPE_HOTSPRING_2 then
+				arg_72_0.viewComponent:updateActivity()
 			end
 
-			if MonthSignPage.ShouldPlaySpEffect(var_71_1) then
-				local var_71_2 = arg_71_0.viewComponent.pageDic[var_71_1.id]
+			if MonthSignPage.ShouldPlaySpEffect(var_72_1) then
+				local var_72_2 = arg_72_0.viewComponent.pageDic[var_72_1.id]
 
-				if var_71_2 then
-					var_71_2:ActionInvoke("TryShowSpEffect", function()
-						arg_71_0:showNextActivity(var_71_1:getConfig("page_core"))
+				if var_72_2 then
+					var_72_2:ActionInvoke("TryShowSpEffect", function()
+						arg_72_0:showNextActivity(var_72_1:getConfig("page_core"))
 					end)
 
 					return
 				end
 			end
 
-			if ActivityConst.AOERLIANG_TASK_ID == var_71_0 then
+			if ActivityConst.AOERLIANG_TASK_ID == var_72_0 then
 				return
 			end
 
-			arg_71_0:showNextActivity(var_71_1:getConfig("page_core"))
+			arg_72_0:showNextActivity(var_72_1:getConfig("page_core"))
 		end,
-		[ActivityProxy.ACTIVITY_SHOW_AWARDS] = function(arg_73_0, arg_73_1)
-			local var_73_0 = arg_73_1:getBody()
-			local var_73_1 = var_73_0.awards
+		[ActivityProxy.ACTIVITY_SHOW_AWARDS] = function(arg_74_0, arg_74_1)
+			local var_74_0 = arg_74_1:getBody()
+			local var_74_1 = var_74_0.awards
 
-			if arg_73_0.nextDisplayAwards and #arg_73_0.nextDisplayAwards > 0 then
-				for iter_73_0 = 1, #arg_73_0.nextDisplayAwards do
-					table.insert(var_73_1, arg_73_0.nextDisplayAwards[iter_73_0])
+			if arg_74_0.nextDisplayAwards and #arg_74_0.nextDisplayAwards > 0 then
+				for iter_74_0 = 1, #arg_74_0.nextDisplayAwards do
+					table.insert(var_74_1, arg_74_0.nextDisplayAwards[iter_74_0])
 				end
 			end
 
-			arg_73_0.nextDisplayAwards = {}
+			arg_74_0.nextDisplayAwards = {}
 
-			arg_73_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_73_1, var_73_0.callback)
+			arg_74_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_74_1, var_74_0.callback)
 		end,
-		[ActivityProxy.ACTIVITY_SHOW_BB_RESULT] = function(arg_74_0, arg_74_1)
-			local var_74_0 = arg_74_1:getBody()
-
-			arg_74_0.viewComponent:emit(ActivityMediator.ON_BOBING_RESULT, var_74_0)
-		end,
-		[ActivityProxy.ACTIVITY_SHOW_LOTTERY_AWARD_RESULT] = function(arg_75_0, arg_75_1)
+		[ActivityProxy.ACTIVITY_SHOW_BB_RESULT] = function(arg_75_0, arg_75_1)
 			local var_75_0 = arg_75_1:getBody()
-			local var_75_1 = var_75_0.activityID
 
-			arg_75_0.viewComponent.pageDic[var_75_1]:showLotteryAwardResult(var_75_0.awards, var_75_0.number, var_75_0.callback)
+			arg_75_0.viewComponent:emit(ActivityMediator.ON_BOBING_RESULT, var_75_0)
 		end,
-		[ActivityProxy.ACTIVITY_SHOW_SHAKE_BEADS_RESULT] = function(arg_76_0, arg_76_1)
+		[ActivityProxy.ACTIVITY_SHOW_LOTTERY_AWARD_RESULT] = function(arg_76_0, arg_76_1)
 			local var_76_0 = arg_76_1:getBody()
+			local var_76_1 = var_76_0.activityID
 
-			arg_76_0.viewComponent:emit(ActivityMediator.ON_SHAKE_BEADS_RESULT, var_76_0)
+			arg_76_0.viewComponent.pageDic[var_76_1]:showLotteryAwardResult(var_76_0.awards, var_76_0.number, var_76_0.callback)
 		end,
-		[GAME.SUBMIT_TASK_DONE] = function(arg_77_0, arg_77_1)
+		[ActivityProxy.ACTIVITY_SHOW_SHAKE_BEADS_RESULT] = function(arg_77_0, arg_77_1)
 			local var_77_0 = arg_77_1:getBody()
 
-			arg_77_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_77_0, function()
-				arg_77_0.viewComponent:updateTaskLayers()
+			arg_77_0.viewComponent:emit(ActivityMediator.ON_SHAKE_BEADS_RESULT, var_77_0)
+		end,
+		[GAME.SUBMIT_TASK_DONE] = function(arg_78_0, arg_78_1)
+			local var_78_0 = arg_78_1:getBody()
+
+			arg_78_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_78_0, function()
+				arg_78_0.viewComponent:updateTaskLayers()
 			end)
 		end,
-		[GAME.SUBMIT_ACTIVITY_TASK_DONE] = function(arg_79_0, arg_79_1)
-			local var_79_0 = arg_79_1:getBody()
+		[GAME.SUBMIT_ACTIVITY_TASK_DONE] = function(arg_80_0, arg_80_1)
+			local var_80_0 = arg_80_1:getBody()
 
-			arg_79_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_79_0.awards, function()
-				arg_79_0.viewComponent:checkAutoHideActivity()
-				arg_79_0.viewComponent:updateTaskLayers()
-				existCall(var_79_0.callback)
+			arg_80_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_80_0.awards, function()
+				arg_80_0.viewComponent:checkAutoHideActivity()
+				arg_80_0.viewComponent:updateTaskLayers()
+				existCall(var_80_0.callback)
 			end)
 		end,
-		[GAME.ACT_NEW_PT_DONE] = function(arg_81_0, arg_81_1)
-			local var_81_0 = arg_81_1:getBody()
+		[GAME.ACT_NEW_PT_DONE] = function(arg_82_0, arg_82_1)
+			local var_82_0 = arg_82_1:getBody()
 
-			arg_81_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_81_0.awards, function()
-				arg_81_0.viewComponent:updateTaskLayers()
-				existCall(var_81_0.callback)
+			arg_82_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_82_0.awards, function()
+				arg_82_0.viewComponent:updateTaskLayers()
+				existCall(var_82_0.callback)
 			end)
 		end,
-		[GAME.BEGIN_STAGE_DONE] = function(arg_83_0, arg_83_1)
-			local var_83_0 = arg_83_1:getBody()
-
-			arg_83_0:sendNotification(GAME.GO_SCENE, SCENE.COMBATLOAD, var_83_0)
-		end,
-		[GAME.RETURN_AWARD_OP_DONE] = function(arg_84_0, arg_84_1)
+		[GAME.BEGIN_STAGE_DONE] = function(arg_84_0, arg_84_1)
 			local var_84_0 = arg_84_1:getBody()
 
-			arg_84_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_84_0.awards)
+			arg_84_0:sendNotification(GAME.GO_SCENE, SCENE.COMBATLOAD, var_84_0)
 		end,
-		[VoteProxy.VOTE_ORDER_BOOK_DELETE] = function(arg_85_0, arg_85_1)
+		[GAME.RETURN_AWARD_OP_DONE] = function(arg_85_0, arg_85_1)
+			local var_85_0 = arg_85_1:getBody()
+
+			arg_85_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_85_0.awards)
+		end,
+		[VoteProxy.VOTE_ORDER_BOOK_DELETE] = function(arg_86_0, arg_86_1)
 			return
 		end,
 		[VoteProxy.VOTE_ORDER_BOOK_UPDATE] = function(...)
 			arg_63_0.handleDic[VoteProxy.VOTE_ORDER_BOOK_DELETE](...)
 		end,
-		[GAME.REMOVE_LAYERS] = function(arg_87_0, arg_87_1)
-			if arg_87_1:getBody().context.mediator == VoteFameHallMediator then
-				arg_87_0.viewComponent:updateEntrances()
+		[GAME.REMOVE_LAYERS] = function(arg_88_0, arg_88_1)
+			if arg_88_1:getBody().context.mediator == VoteFameHallMediator then
+				arg_88_0.viewComponent:updateEntrances()
 			end
 		end,
-		[GAME.MONOPOLY_AWARD_DONE] = function(arg_88_0, arg_88_1)
-			local var_88_0 = arg_88_1:getBody()
-			local var_88_1 = arg_88_0.viewComponent.pageDic[arg_88_0.viewComponent.activity.id]
-
-			if var_88_1 and var_88_1.activity:getConfig("type") == ActivityConst.ACTIVITY_TYPE_MONOPOLY and var_88_1.onAward then
-				var_88_1:onAward(var_88_0.awards, var_88_0.callback)
-			elseif var_88_0.autoFlag then
-				arg_88_0.viewComponent:emit(BaseUI.ON_ACHIEVE_AUTO, var_88_0.awards, 1, var_88_0.callback)
-			else
-				arg_88_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_88_0.awards, var_88_0.callback)
-			end
-		end,
-		[GAME.SEND_MINI_GAME_OP_DONE] = function(arg_89_0, arg_89_1)
+		[GAME.MONOPOLY_AWARD_DONE] = function(arg_89_0, arg_89_1)
 			local var_89_0 = arg_89_1:getBody()
-			local var_89_1 = {
-				function(arg_90_0)
-					local var_90_0 = var_89_0.awards
+			local var_89_1 = arg_89_0.viewComponent.pageDic[arg_89_0.viewComponent.activity.id]
 
-					if #var_90_0 > 0 then
-						if arg_89_0.viewComponent then
-							arg_89_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_90_0, arg_90_0)
+			if var_89_1 and var_89_1.activity:getConfig("type") == ActivityConst.ACTIVITY_TYPE_MONOPOLY and var_89_1.onAward then
+				var_89_1:onAward(var_89_0.awards, var_89_0.callback)
+			elseif var_89_0.autoFlag then
+				arg_89_0.viewComponent:emit(BaseUI.ON_ACHIEVE_AUTO, var_89_0.awards, 1, var_89_0.callback)
+			else
+				arg_89_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_89_0.awards, var_89_0.callback)
+			end
+		end,
+		[GAME.SEND_MINI_GAME_OP_DONE] = function(arg_90_0, arg_90_1)
+			local var_90_0 = arg_90_1:getBody()
+			local var_90_1 = {
+				function(arg_91_0)
+					local var_91_0 = var_90_0.awards
+
+					if #var_91_0 > 0 then
+						if arg_90_0.viewComponent then
+							arg_90_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_91_0, arg_91_0)
 						else
-							arg_89_0:emit(BaseUI.ON_ACHIEVE, var_90_0, arg_90_0)
+							arg_90_0:emit(BaseUI.ON_ACHIEVE, var_91_0, arg_91_0)
 						end
 					else
-						arg_90_0()
+						arg_91_0()
 					end
 				end
 			}
 
-			seriesAsync(var_89_1, function()
-				arg_89_0.viewComponent:updateTaskLayers()
+			seriesAsync(var_90_1, function()
+				arg_90_0.viewComponent:updateTaskLayers()
 			end)
 		end,
-		[GAME.ACTIVITY_PERMANENT_START_DONE] = function(arg_92_0, arg_92_1)
-			local var_92_0 = arg_92_1:getBody()
-
-			if not getProxy(ActivityPermanentProxy):IsNormalActivityId(var_92_0.id) then
-				return
-			end
-
-			arg_92_0.viewComponent:verifyTabs(var_92_0.id)
-		end,
-		[GAME.ACTIVITY_PERMANENT_FINISH_DONE] = function(arg_93_0, arg_93_1)
+		[GAME.ACTIVITY_PERMANENT_START_DONE] = function(arg_93_0, arg_93_1)
 			local var_93_0 = arg_93_1:getBody()
 
-			if not getProxy(ActivityPermanentProxy):IsNormalActivityId(var_93_0.activity_id) then
+			if not getProxy(ActivityPermanentProxy):IsNormalActivityId(var_93_0.id) then
 				return
 			end
 
-			arg_93_0.viewComponent:emit(ActivityMediator.ACTIVITY_PERMANENT, var_93_0.activity_id)
+			arg_93_0.viewComponent:verifyTabs(var_93_0.id)
 		end,
-		[GAME.MEMORYBOOK_UNLOCK_AWARD_DONE] = function(arg_94_0, arg_94_1)
+		[GAME.ACTIVITY_PERMANENT_FINISH_DONE] = function(arg_94_0, arg_94_1)
 			local var_94_0 = arg_94_1:getBody()
 
-			arg_94_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_94_0.awards)
+			if not getProxy(ActivityPermanentProxy):IsNormalActivityId(var_94_0.activity_id) then
+				return
+			end
+
+			arg_94_0.viewComponent:emit(ActivityMediator.ACTIVITY_PERMANENT, var_94_0.activity_id)
 		end,
-		[GAME.CHARGE_SUCCESS] = function(arg_95_0, arg_95_1)
+		[GAME.MEMORYBOOK_UNLOCK_AWARD_DONE] = function(arg_95_0, arg_95_1)
 			local var_95_0 = arg_95_1:getBody()
 
-			arg_95_0.viewComponent:updateTaskLayers()
-
-			local var_95_1 = Goods.Create({
-				shop_id = var_95_0.shopId
-			}, Goods.TYPE_CHARGE)
-
-			arg_95_0.viewComponent:OnChargeSuccess(var_95_1)
+			arg_95_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_95_0.awards)
 		end,
-		[GAME.SHOPPING_DONE] = function(arg_96_0, arg_96_1)
+		[GAME.CHARGE_SUCCESS] = function(arg_96_0, arg_96_1)
 			local var_96_0 = arg_96_1:getBody()
 
-			arg_96_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_96_0.awards, function()
-				arg_96_0.viewComponent:updateTaskLayers()
+			arg_96_0.viewComponent:updateTaskLayers()
+
+			local var_96_1 = Goods.Create({
+				shop_id = var_96_0.shopId
+			}, Goods.TYPE_CHARGE)
+
+			arg_96_0.viewComponent:OnChargeSuccess(var_96_1)
+		end,
+		[GAME.SHOPPING_DONE] = function(arg_97_0, arg_97_1)
+			local var_97_0 = arg_97_1:getBody()
+
+			arg_97_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_97_0.awards, function()
+				arg_97_0.viewComponent:updateTaskLayers()
 			end)
 		end,
-		[GAME.ACT_MANUAL_SIGN_DONE] = function(arg_98_0, arg_98_1)
-			local var_98_0 = arg_98_1:getBody()
-
-			arg_98_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_98_0.awards)
-		end,
-		[ActivityProxy.ACTIVITY_SHOP_SHOW_AWARDS] = function(arg_99_0, arg_99_1)
+		[GAME.ACT_MANUAL_SIGN_DONE] = function(arg_99_0, arg_99_1)
 			local var_99_0 = arg_99_1:getBody()
 
-			arg_99_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_99_0.awards, function()
-				local var_100_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_UR_EXCHANGE)
+			arg_99_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_99_0.awards)
+		end,
+		[ActivityProxy.ACTIVITY_SHOP_SHOW_AWARDS] = function(arg_100_0, arg_100_1)
+			local var_100_0 = arg_100_1:getBody()
 
-				if var_100_0 and not var_100_0:isShow() and var_100_0:isCorePage(arg_99_0.contextData.coreName) then
-					arg_99_0.viewComponent:removeActivity(var_100_0.id)
+			arg_100_0.viewComponent:emit(BaseUI.ON_ACHIEVE, var_100_0.awards, function()
+				local var_101_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_UR_EXCHANGE)
+
+				if var_101_0 and not var_101_0:isShow() and var_101_0:isCorePage(arg_100_0.contextData.coreName) then
+					arg_100_0.viewComponent:removeActivity(var_101_0.id)
 				end
 
-				arg_99_0.viewComponent:updateTaskLayers()
-				existCall(var_99_0.callback)
+				arg_100_0.viewComponent:updateTaskLayers()
+				existCall(var_100_0.callback)
 			end)
 		end
 	}
 end
 
-function var_0_0.showNextActivity(arg_101_0, arg_101_1)
-	local var_101_0 = getProxy(ActivityProxy)
+function var_0_0.showNextActivity(arg_102_0, arg_102_1)
+	local var_102_0 = getProxy(ActivityProxy)
 
-	if not var_101_0 then
+	if not var_102_0 then
 		return
 	end
 
-	local var_101_1 = var_101_0:findNextAutoActivity(arg_101_1)
+	local var_102_1 = var_102_0:findNextAutoActivity(arg_102_1)
 
-	if var_101_1 then
-		if var_101_1.id == ActivityConst.BLACK_FRIDAY_SIGNIN_ACT_ID then
-			arg_101_0.contextData.showByNextAct = true
+	if var_102_1 then
+		if var_102_1.id == ActivityConst.BLACK_FRIDAY_SIGNIN_ACT_ID then
+			arg_102_0.contextData.showByNextAct = true
 
-			arg_101_0.viewComponent:verifyTabs(ActivityConst.BLACK_FRIDAY_ACT_ID)
+			arg_102_0.viewComponent:verifyTabs(ActivityConst.BLACK_FRIDAY_ACT_ID)
 		else
-			arg_101_0.viewComponent:verifyTabs(var_101_1.id)
+			arg_102_0.viewComponent:verifyTabs(var_102_1.id)
 		end
 
-		local var_101_2 = var_101_1:getConfig("type")
+		local var_102_2 = var_102_1:getConfig("type")
 
-		if var_101_2 == ActivityConst.ACTIVITY_TYPE_7DAYSLOGIN then
-			arg_101_0:sendNotification(GAME.ACTIVITY_OPERATION, {
+		if var_102_2 == ActivityConst.ACTIVITY_TYPE_7DAYSLOGIN then
+			arg_102_0:sendNotification(GAME.ACTIVITY_OPERATION, {
 				cmd = 1,
-				activity_id = var_101_1.id
+				activity_id = var_102_1.id
 			})
-		elseif var_101_2 == ActivityConst.ACTIVITY_TYPE_MONTHSIGN then
-			local var_101_3 = var_101_1:getSpecialData("reMonthSignDay") ~= nil and 3 or 1
+		elseif var_102_2 == ActivityConst.ACTIVITY_TYPE_MONTHSIGN then
+			local var_102_3 = var_102_1:getSpecialData("reMonthSignDay") ~= nil and 3 or 1
 
-			arg_101_0:sendNotification(GAME.ACTIVITY_OPERATION, {
-				activity_id = var_101_1.id,
-				cmd = var_101_3,
-				arg1 = var_101_1:getSpecialData("reMonthSignDay")
+			arg_102_0:sendNotification(GAME.ACTIVITY_OPERATION, {
+				activity_id = var_102_1.id,
+				cmd = var_102_3,
+				arg1 = var_102_1:getSpecialData("reMonthSignDay")
 			})
-		elseif var_101_2 == ActivityConst.ACTIVITY_TYPE_PROGRESSLOGIN then
-			arg_101_0:sendNotification(GAME.ACTIVITY_OPERATION, {
-				activity_id = var_101_1.id,
-				cmd = var_101_1.data1 < 7 and 1 or 2
+		elseif var_102_2 == ActivityConst.ACTIVITY_TYPE_PROGRESSLOGIN then
+			arg_102_0:sendNotification(GAME.ACTIVITY_OPERATION, {
+				activity_id = var_102_1.id,
+				cmd = var_102_1.data1 < 7 and 1 or 2
 			})
-		elseif var_101_1.id == ActivityConst.SHADOW_PLAY_ID then
-			var_101_1.clientData1 = 1
+		elseif var_102_1.id == ActivityConst.SHADOW_PLAY_ID then
+			var_102_1.clientData1 = 1
 
-			arg_101_0:showNextActivity(arg_101_1)
+			arg_102_0:showNextActivity(arg_102_1)
 		end
-	elseif not arg_101_0.viewComponent.activity then
-		local var_101_4 = arg_101_0:getDisplayActivity()
-		local var_101_5 = arg_101_0.contextData.id or arg_101_0.contextData.type and checkExist(_.detect(var_101_4, function(arg_102_0)
-			return arg_102_0:getConfig("type") == arg_101_0.contextData.type
+	elseif not arg_102_0.viewComponent.activity then
+		local var_102_4 = arg_102_0:getDisplayActivity()
+		local var_102_5 = arg_102_0.contextData.id or arg_102_0.contextData.type and checkExist(_.detect(var_102_4, function(arg_103_0)
+			return arg_103_0:getConfig("type") == arg_102_0.contextData.type
 		end), {
 			"id"
 		}) or 0
 
-		arg_101_0.viewComponent:verifyTabs(var_101_5)
+		arg_102_0.viewComponent:verifyTabs(var_102_5)
 	end
 end
 

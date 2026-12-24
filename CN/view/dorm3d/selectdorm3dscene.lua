@@ -409,7 +409,7 @@ function var_0_0.ShowIconTipWindow(arg_49_0, arg_49_1, arg_49_2)
 	})
 	local var_49_1, var_49_2 = var_49_0:getDownloadNeedSize()
 
-	setText(arg_49_0.rtIconTip:Find("window/Text"), i18n("dorm3d_role_assets_download", ShipGroup.getDefaultShipNameByGroupID(var_49_0:getPersonalGroupId()), var_49_0:needDownload() and var_49_2 or "0B"))
+	setText(arg_49_0.rtIconTip:Find("window/Text"), i18n("dorm3d_role_assets_download", Apartment.GetName(var_49_0:getPersonalGroupId()), var_49_0:needDownload() and var_49_2 or "0B"))
 	onButton(arg_49_0, arg_49_0.rtIconTip:Find("window/btn_confirm"), function()
 		arg_49_0:emit(SelectDorm3DMediator.ON_UNLOCK_DORM_ROOM, arg_49_1)
 	end, SFX_CONFIRM)

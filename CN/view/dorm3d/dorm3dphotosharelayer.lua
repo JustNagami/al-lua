@@ -172,42 +172,56 @@ function var_0_0.LoadFrame(arg_13_0, arg_13_1, arg_13_2, arg_13_3)
 		return
 	end
 
-	if arg_13_0.loadingDic[arg_13_0.selectFrameId] then
+	local var_13_5 = arg_13_0.selectFrameId
+
+	if arg_13_0.loadingDic[var_13_5] then
+		arg_13_0.loadingDic[var_13_5] = var_13_3
+
 		return
 	end
 
-	local var_13_5 = arg_13_0.selectFrameId
+	arg_13_0.loadingDic[var_13_5] = var_13_3
 
-	LoadAnyAsync("ui/" .. var_13_0.frameTfName, "", nil, function(arg_15_0)
-		arg_13_0.loadingDic[var_13_5] = false
+	Dorm3dLoader.LoadFrameInstance("ui/" .. var_13_0.frameTfName, function(arg_15_0)
+		local var_15_0 = arg_13_0.loadingDic[var_13_5]
+
+		arg_13_0.loadingDic[var_13_5] = nil
+
+		if IsNil(arg_15_0) then
+			return
+		end
+
+		if arg_13_0.exited then
+			Object.Destroy(arg_15_0)
+
+			return
+		end
 
 		setParent(arg_15_0, arg_13_0.photoAdapter)
 
-		local var_15_0 = arg_15_0.transform
+		local var_15_1 = arg_15_0.transform
 
-		arg_13_0.frameDic[var_13_5] = var_15_0
+		arg_13_0.frameDic[var_13_5] = var_15_1
 
 		if arg_13_0.selectFrameId == var_13_5 then
-			var_13_3(var_15_0)
+			var_15_0(var_15_1)
 		else
-			setActive(var_15_0, false)
+			setActive(var_15_1, false)
 		end
 
-		var_15_0:Find("mask/realImage"):GetComponent(typeof(ScrollRect)).enabled = false
-		var_15_0:Find("mask/realImage"):GetComponent(typeof(PinchZoom)).enabled = false
+		var_15_1:Find("mask/realImage"):GetComponent(typeof(ScrollRect)).enabled = false
+		var_15_1:Find("mask/realImage"):GetComponent(typeof(PinchZoom)).enabled = false
 
-		local var_15_1 = var_15_0:Find("mask_up/realImage")
-		local var_15_2 = var_15_0:Find("mask_down/realImage")
-
-		if var_15_1 then
-			var_15_1:GetComponent(typeof(PinchZoom)).enabled = false
-		end
+		local var_15_2 = var_15_1:Find("mask_up/realImage")
+		local var_15_3 = var_15_1:Find("mask_down/realImage")
 
 		if var_15_2 then
 			var_15_2:GetComponent(typeof(PinchZoom)).enabled = false
 		end
 
-		var_13_3(var_15_0)
+		if var_15_3 then
+			var_15_3:GetComponent(typeof(PinchZoom)).enabled = false
+		end
 	end)
 end
 

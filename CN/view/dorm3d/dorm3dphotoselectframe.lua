@@ -134,8 +134,18 @@ function var_0_0.init(arg_2_0)
 
 			arg_2_0.loadingDic[arg_5_1] = true
 
-			LoadAnyAsync("ui/" .. var_5_0.frameTfName, "", nil, function(arg_8_0)
-				arg_2_0.loadingDic[arg_5_1] = false
+			Dorm3dLoader.LoadFrameInstance("ui/" .. var_5_0.frameTfName, function(arg_8_0)
+				arg_2_0.loadingDic[arg_5_1] = nil
+
+				if IsNil(arg_8_0) then
+					return
+				end
+
+				if arg_2_0.exited then
+					Object.Destroy(arg_8_0)
+
+					return
+				end
 
 				setParent(arg_8_0, arg_2_0.frameAdapter)
 
@@ -257,6 +267,10 @@ function var_0_0.didEnter(arg_15_0)
 		arg_15_0:closeView()
 	end, SFX_CANCEL)
 	onButton(arg_15_0, arg_15_0.confirmBtnTrans, function()
+		if not arg_15_0.frameDic[arg_15_0.selectIndex] then
+			return
+		end
+
 		arg_15_0:SelectFrame()
 		arg_15_0:closeView()
 	end, SFX_CANCEL)

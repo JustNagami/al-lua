@@ -182,7 +182,7 @@ end
 
 function var_0_0.InitCharacterEffects(arg_20_0)
 	local function var_20_0(arg_21_0, arg_21_1, arg_21_2)
-		arg_20_0:Get("_loader"):GetPrefab(arg_21_0, arg_21_1, true, function(arg_22_0)
+		arg_20_0:Get("dormLoader"):GetPrefab(arg_21_0, arg_21_1, true, function(arg_22_0)
 			arg_22_0.name = arg_21_2
 			arg_20_0[arg_21_2] = tf(arg_22_0)
 
@@ -376,42 +376,36 @@ function var_0_0.PlaySingleAction(arg_39_0, arg_39_1, arg_39_2, arg_39_3)
 			end
 
 			local var_41_0 = string.lower("dorm3d/furniture/item/" .. var_39_5.item_prefab)
+			local var_41_1 = arg_39_0:Get("dormLoader")
+			local var_41_2
 
-			if arg_39_0.requestAnimExtraItem then
-				arg_39_0:Get("_loader"):CancelRequest(arg_39_0.requestAnimExtraItem)
+			function arg_39_0.animExtraItemCallback()
+				if var_41_2 then
+					var_41_1:CancelRequest(var_41_2)
+				end
 
-				arg_39_0.requestAnimExtraItem = nil
+				for iter_42_0, iter_42_1 in pairs(var_39_6 or {}) do
+					setActive(arg_39_0:Get("modelRoot"):Find(iter_42_0), iter_42_1)
+				end
 			end
 
-			arg_39_0.requestAnimExtraItem = arg_39_0:Get("_loader"):GetPrefab(var_41_0, "", true, function(arg_42_0)
-				setParent(arg_42_0, arg_39_0.lady)
+			var_41_2 = var_41_1:GetPrefab(var_41_0, "", true, function(arg_43_0, arg_43_1)
+				var_41_2 = arg_43_1
+
+				setParent(arg_43_0, arg_39_0.lady)
 
 				if var_39_5.item_shield ~= "" then
 					var_39_6 = {}
 
-					for iter_42_0, iter_42_1 in ipairs(var_39_5.item_shield) do
-						local var_42_0 = arg_39_0:Get("modelRoot"):Find(iter_42_1)
+					for iter_43_0, iter_43_1 in ipairs(var_39_5.item_shield) do
+						local var_43_0 = arg_39_0:Get("modelRoot"):Find(iter_43_1)
 
-						if not var_42_0 then
-							warning(string.format("dorm3d_anim_extraitem:%d without hide item:%s", var_39_5.id, iter_42_1))
+						if not var_43_0 then
+							warning(string.format("dorm3d_anim_extraitem:%d without hide item:%s", var_39_5.id, iter_43_1))
 						else
-							var_39_6[iter_42_1] = isActive(var_42_0)
+							var_39_6[iter_43_1] = isActive(var_43_0)
 
-							setActive(var_42_0, false)
-						end
-					end
-				end
-
-				function arg_39_0.animExtraItemCallback()
-					if arg_39_0.requestAnimExtraItem then
-						arg_39_0:Get("_loader"):CancelRequest(arg_39_0.requestAnimExtraItem)
-
-						arg_39_0.requestAnimExtraItem = nil
-					end
-
-					if var_39_6 then
-						for iter_43_0, iter_43_1 in pairs(var_39_6) do
-							setActive(arg_39_0:Get("modelRoot"):Find(iter_43_0), iter_43_1)
+							setActive(var_43_0, false)
 						end
 					end
 				end

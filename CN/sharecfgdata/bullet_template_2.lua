@@ -293,6 +293,75 @@ _G.pg.base.bullet_template_2[1517] = {
 		},
 	},
 }
+_G.pg.base.bullet_template_2[1518] = {
+	alert_fx = "AlertArea",
+	ammo_type = 2,
+	antisub_enhancement = 0,
+	effect_type = 1,
+	hit_fx = "ShellHit",
+	hit_sfx = "battle/torpedo-hit",
+	id = 1518,
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	modle_ID = "kuasheAP",
+	out_bound = 0,
+	pierce_count = 0,
+	random_damage_rate = 0,
+	range = 80,
+	range_offset = 20,
+	type = 2,
+	velocity = 12,
+	damage_type = {
+		0.45,
+		1.4,
+		1.35,
+	},
+	DMG_font = {
+		{
+			4,
+			0.7,
+		},
+		{
+			2,
+			1.3,
+		},
+		{
+			2,
+			1.3,
+		},
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	hit_type = {
+		range = 15,
+		time = -1,
+	},
+	attach_buff = {
+		{
+			buff_id = 400,
+			group_level = 1,
+			rant = 2500,
+		},
+	},
+	extra_param = {
+		accuracy = "chargeBulletAccuracy",
+		gravity = -0.05,
+		randomOffsetX = 19,
+		randomOffsetZ = 19,
+		diveFilter = {
+			2,
+		},
+	},
+}
 _G.pg.base.bullet_template_2[1844] = {
 	alert_fx = "TorAlert",
 	ammo_type = 4,
@@ -588,6 +657,131 @@ _G.pg.base.bullet_template_2[2149] = {
 	},
 	hit_type = {
 		range = 10,
+		time = -1,
+	},
+	attach_buff = {},
+	extra_param = {
+		diveFilter = {
+			2,
+		},
+	},
+}
+_G.pg.base.bullet_template_2[2150] = {
+	alert_fx = "AlertArea",
+	ammo_type = 6,
+	antisub_enhancement = 0,
+	effect_type = 1,
+	hit_fx = "CAHit",
+	hit_sfx = "battle/hit",
+	id = 2150,
+	miss_fx = "ShellMissBig",
+	miss_sfx = "",
+	modle_ID = "Bomberbomb500",
+	out_bound = 0,
+	pierce_count = 0,
+	random_damage_rate = 0,
+	range = 200,
+	range_offset = 20,
+	type = 2,
+	velocity = 1.5,
+	damage_type = {
+		0.8,
+		1.2,
+		0.9,
+	},
+	DMG_font = {
+		{
+			3,
+			0.9,
+		},
+		{
+			3,
+			1.1,
+		},
+		{
+			3,
+			1,
+		},
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	hit_type = {
+		range = 19,
+		time = -1,
+	},
+	attach_buff = {},
+	extra_param = {
+		airdrop = true,
+		gravity = -0.05,
+		launchVrtSpeed = -3,
+		offsetX = -5,
+		offsetY = 60,
+		randomOffsetX = 30,
+		randomOffsetZ = 30,
+		diveFilter = {
+			2,
+		},
+	},
+}
+_G.pg.base.bullet_template_2[2151] = {
+	alert_fx = "TorAlert",
+	ammo_type = 4,
+	antisub_enhancement = 0,
+	effect_type = 1,
+	hit_fx = "TorpedoHit3",
+	hit_sfx = "battle/torpedo-hit",
+	id = 2151,
+	miss_fx = "",
+	miss_sfx = "",
+	modle_ID = "Torpedoairjp",
+	out_bound = 0,
+	pierce_count = 0,
+	random_damage_rate = 0,
+	range = 100,
+	range_offset = 20,
+	type = 3,
+	velocity = 3,
+	damage_type = {
+		0.8,
+		1.3,
+		1.1,
+	},
+	DMG_font = {
+		{
+			3,
+			1,
+		},
+		{
+			3,
+			1.4,
+		},
+		{
+			3,
+			1,
+		},
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1,
+	},
+	cld_offset = {
+		0,
+		0,
+		0,
+	},
+	hit_type = {
+		range = 3,
 		time = -1,
 	},
 	attach_buff = {},

@@ -138,13 +138,22 @@ function var_0_0.LoadTransitionAsset(arg_12_0, arg_12_1, arg_12_2)
 	local var_12_1 = var_0_0.DEFAULT_TRANSITION_ASSETS[arg_12_1.type]
 
 	assert(var_12_1, "CarWash transition asset path is nil: " .. tostring(arg_12_1.type))
-	arg_12_0:GetLoader():GetAsset(var_12_1, "", typeof(UnityEngine.Playables.PlayableAsset), true, function(arg_13_0)
+
+	local var_12_2 = false
+	local var_12_3 = arg_12_0:GetLoader():GetAsset(var_12_1, "", typeof(UnityEngine.Playables.PlayableAsset), true, function(arg_13_0)
+		var_12_2 = true
+		arg_12_0.transitionLoad = nil
+
 		assert(arg_13_0, "CarWash transition asset load failed: " .. tostring(var_12_1))
 
 		arg_12_0.transitionAssets[var_12_0] = arg_13_0
 
 		existCall(arg_12_2, arg_13_0)
 	end)
+
+	if not var_12_2 then
+		arg_12_0.transitionLoad = var_12_3
+	end
 end
 
 function var_0_0.OnTransitionSignal(arg_14_0, arg_14_1)
@@ -220,6 +229,12 @@ function var_0_0.OnTransitionEnd(arg_17_0, arg_17_1)
 end
 
 function var_0_0.StopTransition(arg_18_0)
+	if arg_18_0.transitionLoad then
+		arg_18_0:GetLoader():CancelRequest(arg_18_0.transitionLoad)
+
+		arg_18_0.transitionLoad = nil
+	end
+
 	if arg_18_0.transitionPlayer then
 		arg_18_0.transitionPlayer:SetSpeed(1)
 		arg_18_0.transitionPlayer:Stop()
