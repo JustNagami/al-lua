@@ -259238,6 +259238,7 @@ _G.pg.base.ship_skin_template[805033] = {
 		"home",
 		"mail",
 		"touch_body",
+		"touch_special",
 		"touch_head",
 	},
 	l2d_voice_calibrate = {
@@ -380348,6 +380349,7 @@ _G.pg.base.ship_skin_template[499111] = {
 		"home",
 		"mail",
 		"touch_body",
+		"touch_special",
 		"touch_head",
 	},
 	l2d_voice_calibrate = {
@@ -380741,6 +380743,7 @@ _G.pg.base.ship_skin_template[1299011] = {
 		"home",
 		"mail",
 		"touch_body",
+		"touch_special",
 		"touch_head",
 	},
 	l2d_voice_calibrate = {
