@@ -120,7 +120,7 @@ pg.base.shop_banner_template = {}
 				{
 					2027,
 					1,
-					6
+					13
 				},
 				{
 					23,
@@ -160,7 +160,7 @@ pg.base.shop_banner_template = {}
 				{
 					2027,
 					1,
-					6
+					13
 				},
 				{
 					23,
