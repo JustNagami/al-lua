@@ -1159,45 +1159,46 @@ function var_0_0.DoTalk(arg_134_0, arg_134_1, arg_134_2)
 		table.insert(var_134_2, function(arg_140_0)
 			arg_134_0:emit(arg_134_0.HIDE_BLOCK)
 
+			local function var_140_0()
+				arg_134_0:emit(DormIkShortTimelineSystem.STOP)
+				onDelayTick(arg_140_0, 0.001)
+			end
+
 			if arg_134_0.contextData.isVideoTalk then
-				arg_134_0.videoPlayer:ExecuteAction("Play", var_134_3.story, function()
-					onDelayTick(arg_140_0, 0.001)
-				end)
+				arg_134_0.videoPlayer:ExecuteAction("Play", var_134_3.story, var_140_0)
 			else
-				pg.NewStoryMgr.GetInstance():ForceManualPlay(var_134_3.story, function()
-					onDelayTick(arg_140_0, 0.001)
-				end, true)
+				pg.NewStoryMgr.GetInstance():ForceManualPlay(var_134_3.story, var_140_0, true)
 			end
 		end)
 	elseif var_134_3.performance_type == 1 then
-		table.insert(var_134_2, function(arg_143_0)
+		table.insert(var_134_2, function(arg_142_0)
 			arg_134_0:emit(arg_134_0.HIDE_BLOCK)
-			arg_134_0:PerformanceQueue(var_134_3.story, arg_143_0)
+			arg_134_0:PerformanceQueue(var_134_3.story, arg_142_0)
 		end)
 	else
 		assert(false)
 	end
 
-	table.insert(var_134_2, function(arg_144_0)
+	table.insert(var_134_2, function(arg_143_0)
 		arg_134_0:emit(arg_134_0.SHOW_BLOCK)
-		arg_144_0()
+		arg_143_0()
 	end)
-	table.insert(var_134_2, function(arg_145_0)
-		local var_145_0 = pg.NewStoryMgr.GetInstance():StoryName2StoryId(var_134_3.story)
+	table.insert(var_134_2, function(arg_144_0)
+		local var_144_0 = pg.NewStoryMgr.GetInstance():StoryName2StoryId(var_134_3.story)
 
-		if var_145_0 then
-			local var_145_1 = "1"
+		if var_144_0 then
+			local var_144_1 = "1"
 
-			pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataStory(var_145_0, var_145_1))
+			pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataStory(var_144_0, var_144_1))
 		end
 
 		if var_134_5 and #var_134_5 > 0 then
-			arg_134_0:emit(Dorm3dRoomMediator.OPEN_DROP_LAYER, var_134_5, arg_145_0)
+			arg_134_0:emit(Dorm3dRoomMediator.OPEN_DROP_LAYER, var_134_5, arg_144_0)
 		else
-			arg_145_0()
+			arg_144_0()
 		end
 	end)
-	table.insert(var_134_2, function(arg_146_0)
+	table.insert(var_134_2, function(arg_145_0)
 		if pg.NewGuideMgr.GetInstance():IsPause() then
 			pg.NewGuideMgr.GetInstance():Resume()
 		end
@@ -1205,10 +1206,10 @@ function var_0_0.DoTalk(arg_134_0, arg_134_1, arg_134_2)
 		arg_134_0:emit(arg_134_0.HIDE_BLOCK)
 
 		if arg_134_0.contextData.isVideoTalk then
-			existCall(arg_146_0)
+			existCall(arg_145_0)
 		else
 			arg_134_0:SetBlackboardValue(var_134_1, var_134_4 and "inPerformance" or "inTalking", false)
-			arg_134_0:SetUI(arg_146_0, "back")
+			arg_134_0:SetUI(arg_145_0, "back")
 		end
 	end)
 	seriesAsync(var_134_2, function()
@@ -1220,175 +1221,175 @@ function var_0_0.DoTalk(arg_134_0, arg_134_1, arg_134_2)
 	end)
 end
 
-function var_0_0.DoTalkTouchOption(arg_148_0, arg_148_1, arg_148_2, arg_148_3)
-	local var_148_0 = arg_148_0.rtExtraScreen:Find("TalkTouchOption")
-	local var_148_1
-	local var_148_2 = var_148_0:Find("content")
+function var_0_0.DoTalkTouchOption(arg_147_0, arg_147_1, arg_147_2, arg_147_3)
+	local var_147_0 = arg_147_0.rtExtraScreen:Find("TalkTouchOption")
+	local var_147_1
+	local var_147_2 = var_147_0:Find("content")
 
-	UIItemList.StaticAlign(var_148_2, var_148_2:Find("clickTpl"), #arg_148_1.options, function(arg_149_0, arg_149_1, arg_149_2)
-		arg_149_1 = arg_149_1 + 1
+	UIItemList.StaticAlign(var_147_2, var_147_2:Find("clickTpl"), #arg_147_1.options, function(arg_148_0, arg_148_1, arg_148_2)
+		arg_148_1 = arg_148_1 + 1
 
-		if arg_149_0 == UIItemList.EventUpdate then
-			local var_149_0 = arg_148_1.options[arg_149_1]
+		if arg_148_0 == UIItemList.EventUpdate then
+			local var_148_0 = arg_147_1.options[arg_148_1]
 
-			setAnchoredPosition(arg_149_2, NewPos(unpack(var_149_0.pos)))
-			onButton(arg_148_0, arg_149_2, function()
-				var_148_1(var_149_0.flag)
+			setAnchoredPosition(arg_148_2, NewPos(unpack(var_148_0.pos)))
+			onButton(arg_147_0, arg_148_2, function()
+				var_147_1(var_148_0.flag)
 			end, SFX_CONFIRM)
-			setActive(arg_149_2, not table.contains(arg_148_2, var_149_0.flag))
+			setActive(arg_148_2, not table.contains(arg_147_2, var_148_0.flag))
 		end
 	end)
-	setActive(var_148_0, true)
+	setActive(var_147_0, true)
 
-	function var_148_1(arg_151_0)
-		setActive(var_148_0, false)
-		arg_148_3(arg_151_0)
+	function var_147_1(arg_150_0)
+		setActive(var_147_0, false)
+		arg_147_3(arg_150_0)
 	end
 end
 
-function var_0_0.DoTimelineOption(arg_152_0, arg_152_1, arg_152_2)
-	local var_152_0 = arg_152_0.rtTimelineScreen:Find("TimelineOption")
-	local var_152_1
-	local var_152_2 = var_152_0:Find("content")
+function var_0_0.DoTimelineOption(arg_151_0, arg_151_1, arg_151_2)
+	local var_151_0 = arg_151_0.rtTimelineScreen:Find("TimelineOption")
+	local var_151_1
+	local var_151_2 = var_151_0:Find("content")
 
-	UIItemList.StaticAlign(var_152_2, var_152_2:Find("clickTpl"), #arg_152_1, function(arg_153_0, arg_153_1, arg_153_2)
-		arg_153_1 = arg_153_1 + 1
+	UIItemList.StaticAlign(var_151_2, var_151_2:Find("clickTpl"), #arg_151_1, function(arg_152_0, arg_152_1, arg_152_2)
+		arg_152_1 = arg_152_1 + 1
 
-		if arg_153_0 == UIItemList.EventUpdate then
-			local var_153_0 = arg_152_1[arg_153_1]
+		if arg_152_0 == UIItemList.EventUpdate then
+			local var_152_0 = arg_151_1[arg_152_1]
 
-			setText(arg_153_2:Find("Text"), HXSet.hxLan(var_153_0.content))
-			onButton(arg_152_0, arg_153_2, function()
-				var_152_1(arg_153_1)
+			setText(arg_152_2:Find("Text"), HXSet.hxLan(var_152_0.content))
+			onButton(arg_151_0, arg_152_2, function()
+				var_151_1(arg_152_1)
 			end, SFX_CONFIRM)
 		end
 	end)
-	setActive(var_152_0, true)
+	setActive(var_151_0, true)
 
-	function var_152_1(arg_155_0)
-		setActive(var_152_0, false)
-		arg_152_2(arg_155_0)
+	function var_151_1(arg_154_0)
+		setActive(var_151_0, false)
+		arg_151_2(arg_154_0)
 	end
 end
 
-function var_0_0.DoTimelineTouch(arg_156_0, arg_156_1, arg_156_2)
-	local var_156_0 = arg_156_0.rtTimelineScreen:Find("TimelineTouch")
-	local var_156_1
-	local var_156_2 = var_156_0:Find("content")
+function var_0_0.DoTimelineTouch(arg_155_0, arg_155_1, arg_155_2)
+	local var_155_0 = arg_155_0.rtTimelineScreen:Find("TimelineTouch")
+	local var_155_1
+	local var_155_2 = var_155_0:Find("content")
 
-	UIItemList.StaticAlign(var_156_2, var_156_2:Find("clickTpl"), #arg_156_1, function(arg_157_0, arg_157_1, arg_157_2)
-		arg_157_1 = arg_157_1 + 1
+	UIItemList.StaticAlign(var_155_2, var_155_2:Find("clickTpl"), #arg_155_1, function(arg_156_0, arg_156_1, arg_156_2)
+		arg_156_1 = arg_156_1 + 1
 
-		if arg_157_0 == UIItemList.EventUpdate then
-			local var_157_0 = arg_156_1[arg_157_1]
+		if arg_156_0 == UIItemList.EventUpdate then
+			local var_156_0 = arg_155_1[arg_156_1]
 
-			setAnchoredPosition(arg_157_2, NewPos(unpack(var_157_0.pos)))
-			onButton(arg_156_0, arg_157_2, function()
-				var_156_1(arg_157_1)
+			setAnchoredPosition(arg_156_2, NewPos(unpack(var_156_0.pos)))
+			onButton(arg_155_0, arg_156_2, function()
+				var_155_1(arg_156_1)
 			end, SFX_CONFIRM)
 
-			if arg_156_0.firstTimelineTouch then
-				arg_156_0.firstTimelineTouch = nil
+			if arg_155_0.firstTimelineTouch then
+				arg_155_0.firstTimelineTouch = nil
 
-				setActive(arg_157_2:Find("finger"), true)
+				setActive(arg_156_2:Find("finger"), true)
 			end
 		end
 	end)
-	setActive(var_156_0, true)
+	setActive(var_155_0, true)
 
-	function var_156_1(arg_159_0)
-		setActive(var_156_0, false)
-		arg_156_2(arg_159_0)
+	function var_155_1(arg_158_0)
+		setActive(var_155_0, false)
+		arg_155_2(arg_158_0)
 	end
 end
 
-function var_0_0.DoShortWait(arg_160_0, arg_160_1)
-	local var_160_0 = arg_160_0.ladyDict[arg_160_1]
-	local var_160_1 = getProxy(ApartmentProxy):getApartment(arg_160_1)
-	local var_160_2 = arg_160_0.room:getApartmentZoneConfig(arg_160_0:GetLadyBaseZone(arg_160_1), "special_action", arg_160_1)
-	local var_160_3 = var_160_2 and var_160_2[math.random(#var_160_2)] or nil
+function var_0_0.DoShortWait(arg_159_0, arg_159_1)
+	local var_159_0 = arg_159_0.ladyDict[arg_159_1]
+	local var_159_1 = getProxy(ApartmentProxy):getApartment(arg_159_1)
+	local var_159_2 = arg_159_0.room:getApartmentZoneConfig(arg_159_0:GetLadyBaseZone(arg_159_1), "special_action", arg_159_1)
+	local var_159_3 = var_159_2 and var_159_2[math.random(#var_159_2)] or nil
 
-	if not var_160_3 then
+	if not var_159_3 then
 		return
 	end
 
-	arg_160_0:PlaySingleAction(var_160_0, var_160_3)
+	arg_159_0:PlaySingleAction(var_159_0, var_159_3)
 end
 
-function var_0_0.OutOfLazy(arg_161_0, arg_161_1, arg_161_2)
-	local var_161_0 = arg_161_0.ladyDict[arg_161_1]
-	local var_161_1 = {}
+function var_0_0.OutOfLazy(arg_160_0, arg_160_1, arg_160_2)
+	local var_160_0 = arg_160_0.ladyDict[arg_160_1]
+	local var_160_1 = {}
 
-	if arg_161_0:GetBlackboardValue(var_161_0, "inPending") then
-		table.insert(var_161_1, function(arg_162_0)
-			arg_161_0.shiftLady = arg_161_1
+	if arg_160_0:GetBlackboardValue(var_160_0, "inPending") then
+		table.insert(var_160_1, function(arg_161_0)
+			arg_160_0.shiftLady = arg_160_1
 
-			arg_161_0:ShiftZone(arg_161_0:GetLadyBaseZone(arg_161_1), arg_162_0)
+			arg_160_0:ShiftZone(arg_160_0:GetLadyBaseZone(arg_160_1), arg_161_0)
 		end)
 	end
 
-	seriesAsync(var_161_1, arg_161_2)
+	seriesAsync(var_160_1, arg_160_2)
 end
 
-function var_0_0.OutOfPending(arg_163_0, arg_163_1, arg_163_2)
-	local var_163_0 = arg_163_0.pendingStateDic[arg_163_1]
+function var_0_0.OutOfPending(arg_162_0, arg_162_1, arg_162_2)
+	local var_162_0 = arg_162_0.pendingStateDic[arg_162_1]
 
-	assert(var_163_0 and var_163_0.talkId)
+	assert(var_162_0 and var_162_0.talkId)
 
-	local var_163_1 = var_163_0.talkId
+	local var_162_1 = var_162_0.talkId
 
 	seriesAsync({
+		function(arg_163_0)
+			arg_162_0:SetUI(arg_163_0, "blank")
+		end,
 		function(arg_164_0)
-			arg_163_0:SetUI(arg_164_0, "blank")
+			arg_162_0.shiftLady = arg_162_1
+
+			local var_164_0 = arg_162_0.ladyDict[arg_162_1]
+
+			arg_162_0:ShiftZone(arg_162_0:GetLadyBaseZone(arg_162_1), arg_164_0)
 		end,
 		function(arg_165_0)
-			arg_163_0.shiftLady = arg_163_1
-
-			local var_165_0 = arg_163_0.ladyDict[arg_163_1]
-
-			arg_163_0:ShiftZone(arg_163_0:GetLadyBaseZone(arg_163_1), arg_165_0)
-		end,
-		function(arg_166_0)
-			arg_163_0:DoTalk(var_163_1, arg_166_0)
+			arg_162_0:DoTalk(var_162_1, arg_165_0)
 		end
 	}, function()
-		arg_163_0:SetUIStore(arg_163_2, "back")
+		arg_162_0:SetUIStore(arg_162_2, "back")
 	end)
 end
 
-function var_0_0.ChangeCanWatchState(arg_168_0, arg_168_1)
-	local var_168_0
+function var_0_0.ChangeCanWatchState(arg_167_0, arg_167_1)
+	local var_167_0
 
-	if arg_168_0:GetBlackboardValue(arg_168_1, "inPending") then
-		var_168_0 = tobool(arg_168_0:GetBlackboardValue(arg_168_1, "inDistance"))
+	if arg_167_0:GetBlackboardValue(arg_167_1, "inPending") then
+		var_167_0 = tobool(arg_167_0:GetBlackboardValue(arg_167_1, "inDistance"))
 	else
-		local var_168_1 = arg_168_0:GetBlackboardValue(arg_168_1, "groupId")
+		local var_167_1 = arg_167_0:GetBlackboardValue(arg_167_1, "groupId")
 
-		var_168_0 = tobool(arg_168_0.activeLady[var_168_1] and pg.NodeCanvasMgr.GetInstance():GetBlackboradValue("canWatch", arg_168_1.ladyBlackboard))
+		var_167_0 = tobool(arg_167_0.activeLady[var_167_1] and pg.NodeCanvasMgr.GetInstance():GetBlackboradValue("canWatch", arg_167_1.ladyBlackboard))
 	end
 
-	if arg_168_1.blockCanWatch then
-		var_168_0 = false
+	if arg_167_1.blockCanWatch then
+		var_167_0 = false
 	end
 
-	if (not arg_168_1.nowCanWatchState or arg_168_1.nowCanWatchState ~= var_168_0) and arg_168_1.ladyWatchFloat then
-		arg_168_1.nowCanWatchState = var_168_0
+	if (not arg_167_1.nowCanWatchState or arg_167_1.nowCanWatchState ~= var_167_0) and arg_167_1.ladyWatchFloat then
+		arg_167_1.nowCanWatchState = var_167_0
 
-		arg_168_0:ShowOrHideCanWatchMark(arg_168_1, arg_168_1.nowCanWatchState)
+		arg_167_0:ShowOrHideCanWatchMark(arg_167_1, arg_167_1.nowCanWatchState)
 	end
 end
 
-function var_0_0.HandleGameNotification(arg_169_0, arg_169_1, arg_169_2)
-	local var_169_0 = arg_169_0:GetCurrentLadyEnv()
+function var_0_0.HandleGameNotification(arg_168_0, arg_168_1, arg_168_2)
+	local var_168_0 = arg_168_0:GetCurrentLadyEnv()
 
-	switch(arg_169_1, {
+	switch(arg_168_1, {
 		[Dorm3dMiniGameMediator.OPERATION] = function()
-			local var_170_0 = arg_169_2.miniGameId
+			local var_169_0 = arg_168_2.miniGameId
 
-			switch(arg_169_2.miniGameId, {
+			switch(arg_168_2.miniGameId, {
 				[67] = function()
-					if arg_169_2.operationCode == "GAME_HIT_AREA" then
-						local var_171_0 = {
+					if arg_168_2.operationCode == "GAME_HIT_AREA" then
+						local var_170_0 = {
 							{
 								"Face_XYX_1",
 								"zhongji"
@@ -1402,66 +1403,66 @@ function var_0_0.HandleGameNotification(arg_169_0, arg_169_1, arg_169_2)
 								"miss"
 							}
 						}
-						local var_171_1, var_171_2 = unpack(var_171_0[arg_169_2.index])
+						local var_170_1, var_170_2 = unpack(var_170_0[arg_168_2.index])
 
-						arg_169_0:PlayFaceAnim(var_169_0, var_171_1)
+						arg_168_0:PlayFaceAnim(var_168_0, var_170_1)
 
-						if arg_169_0.tfCutIn then
-							quickPlayAnimator(arg_169_0.modelCutIn.lady, var_171_2)
-							quickPlayAnimator(arg_169_0.modelCutIn.player, var_171_2)
+						if arg_168_0.tfCutIn then
+							quickPlayAnimator(arg_168_0.modelCutIn.lady, var_170_2)
+							quickPlayAnimator(arg_168_0.modelCutIn.player, var_170_2)
 						end
-					elseif arg_169_2.operationCode == "GAME_RESULT" then
-						if arg_169_2.win then
-							arg_169_0:PlayFaceAnim(var_169_0, "Face_XYX_victory")
-							arg_169_0:PlaySingleAction(var_169_0, "minigame_win")
+					elseif arg_168_2.operationCode == "GAME_RESULT" then
+						if arg_168_2.win then
+							arg_168_0:PlayFaceAnim(var_168_0, "Face_XYX_victory")
+							arg_168_0:PlaySingleAction(var_168_0, "minigame_win")
 						else
-							arg_169_0:PlayFaceAnim(var_169_0, "Face_XYX_lose")
-							arg_169_0:PlaySingleAction(var_169_0, "minigame_lose")
+							arg_168_0:PlayFaceAnim(var_168_0, "Face_XYX_lose")
+							arg_168_0:PlaySingleAction(var_168_0, "minigame_lose")
 						end
 
-						setActive(arg_169_0.rtExtraScreen:Find("MiniGameCutIn"), false)
+						setActive(arg_168_0.rtExtraScreen:Find("MiniGameCutIn"), false)
 					end
 				end,
 				[70] = function()
-					if arg_169_2.operationCode == "GAME_READY" then
-						arg_169_0.cameras[var_0_0.CAMERA.TALK].Follow = nil
-						arg_169_0.cameras[var_0_0.CAMERA.TALK].LookAt = nil
+					if arg_168_2.operationCode == "GAME_READY" then
+						arg_168_0.cameras[var_0_0.CAMERA.TALK].Follow = nil
+						arg_168_0.cameras[var_0_0.CAMERA.TALK].LookAt = nil
 
-						arg_169_0:PlaySingleAction(var_169_0, "shuohua_sikao")
-					elseif arg_169_2.operationCode == "ROUND_RESULT" then
-						local var_172_0
+						arg_168_0:PlaySingleAction(var_168_0, "shuohua_sikao")
+					elseif arg_168_2.operationCode == "ROUND_RESULT" then
+						local var_171_0
 
-						if arg_169_2.success then
-							var_172_0 = {
+						if arg_168_2.success then
+							var_171_0 = {
 								"shuohua_wenhou",
 								"shuohua_sikao"
 							}
 						else
-							var_172_0 = {
+							var_171_0 = {
 								"shuohua_yaotou",
 								"shuohua_sikao"
 							}
 						end
 
-						seriesAsync(underscore.map(var_172_0, function(arg_173_0)
-							return function(arg_174_0)
-								arg_169_0:PlaySingleAction(var_169_0, arg_173_0, arg_174_0)
+						seriesAsync(underscore.map(var_171_0, function(arg_172_0)
+							return function(arg_173_0)
+								arg_168_0:PlaySingleAction(var_168_0, arg_172_0, arg_173_0)
 							end
 						end), function()
 							return
 						end)
-					elseif arg_169_2.operationCode == "GAME_RESULT" then
-						local var_172_1 = arg_169_0.cameras[var_0_0.CAMERA.TALK].transform
+					elseif arg_168_2.operationCode == "GAME_RESULT" then
+						local var_171_1 = arg_168_0.cameras[var_0_0.CAMERA.TALK].transform
 
-						var_172_1.position = var_172_1.position + var_172_1.right * 0.11
+						var_171_1.position = var_171_1.position + var_171_1.right * 0.11
 
-						local var_172_2 = {
+						local var_171_2 = {
 							"shuohua_gandong"
 						}
 
-						seriesAsync(underscore.map(var_172_2, function(arg_176_0)
-							return function(arg_177_0)
-								arg_169_0:PlaySingleAction(var_169_0, arg_176_0, arg_177_0)
+						seriesAsync(underscore.map(var_171_2, function(arg_175_0)
+							return function(arg_176_0)
+								arg_168_0:PlaySingleAction(var_168_0, arg_175_0, arg_176_0)
 							end
 						end), function()
 							return
@@ -1469,237 +1470,237 @@ function var_0_0.HandleGameNotification(arg_169_0, arg_169_1, arg_169_2)
 					end
 				end,
 				[75] = function()
-					if arg_169_2.operationCode == "BEFORE_OPEN_GAME" then
-						arg_169_0.cameras[var_0_0.CAMERA.TALK].Follow = nil
-						arg_169_0.cameras[var_0_0.CAMERA.TALK].LookAt = nil
-					elseif arg_169_2.operationCode == "GAME_RPS_RESULT" then
-						if arg_169_2.index == 1 then
-							arg_169_0:PlaySingleAction(var_169_0, "ab_shuohua_lianxuyaotou_01")
-							arg_169_0:PlayFaceAnim(var_169_0, "Face_weixiao")
-						elseif arg_169_2.index == 2 then
-							arg_169_0:PlaySingleAction(var_169_0, "ab_shuohua_lianxudiantou_01")
-							arg_169_0:PlayFaceAnim(var_169_0, "Face_kaixin")
+					if arg_168_2.operationCode == "BEFORE_OPEN_GAME" then
+						arg_168_0.cameras[var_0_0.CAMERA.TALK].Follow = nil
+						arg_168_0.cameras[var_0_0.CAMERA.TALK].LookAt = nil
+					elseif arg_168_2.operationCode == "GAME_RPS_RESULT" then
+						if arg_168_2.index == 1 then
+							arg_168_0:PlaySingleAction(var_168_0, "ab_shuohua_lianxuyaotou_01")
+							arg_168_0:PlayFaceAnim(var_168_0, "Face_weixiao")
+						elseif arg_168_2.index == 2 then
+							arg_168_0:PlaySingleAction(var_168_0, "ab_shuohua_lianxudiantou_01")
+							arg_168_0:PlayFaceAnim(var_168_0, "Face_kaixin")
 						end
-					elseif arg_169_2.operationCode == "GAME_RESULT" then
-						if not arg_169_2.win then
-							arg_169_0:PlaySingleAction(var_169_0, "ab_shuohua_taibangle_01")
+					elseif arg_168_2.operationCode == "GAME_RESULT" then
+						if not arg_168_2.win then
+							arg_168_0:PlaySingleAction(var_168_0, "ab_shuohua_taibangle_01")
 						end
 
-						arg_169_0:PlayFaceAnim(var_169_0, "Face_kaixin")
+						arg_168_0:PlayFaceAnim(var_168_0, "Face_kaixin")
 					end
 				end
 			}, function()
-				warning("without miniGameId:" .. arg_169_2.miniGameId)
+				warning("without miniGameId:" .. arg_168_2.miniGameId)
 			end)
 
-			if arg_169_2.operationCode == "BEFORE_OPEN_GAME" then
-				local var_170_1 = getProxy(PlayerProxy):getPlayerId()
-				local var_170_2 = 0
+			if arg_168_2.operationCode == "BEFORE_OPEN_GAME" then
+				local var_169_1 = getProxy(PlayerProxy):getPlayerId()
+				local var_169_2 = 0
 
-				if var_170_0 == 67 or var_170_0 == 70 then
-					var_170_2 = PlayerPrefs.GetInt("mg_new_score_" .. tostring(var_170_1) .. "_" .. arg_169_2.miniGameId, 0)
+				if var_169_0 == 67 or var_169_0 == 70 then
+					var_169_2 = PlayerPrefs.GetInt("mg_new_score_" .. tostring(var_169_1) .. "_" .. arg_168_2.miniGameId, 0)
 				else
-					var_170_2 = PlayerPrefs.GetInt("mg_score_" .. tostring(var_170_1) .. "_" .. arg_169_2.miniGameId, 0)
+					var_169_2 = PlayerPrefs.GetInt("mg_score_" .. tostring(var_169_1) .. "_" .. arg_168_2.miniGameId, 0)
 				end
 
-				arg_169_0.highScore = var_170_2
-			elseif arg_169_2.operationCode == "GAME_RESULT" then
-				local var_170_3 = arg_169_2.score
-				local var_170_4 = getProxy(PlayerProxy):getPlayerId()
+				arg_168_0.highScore = var_169_2
+			elseif arg_168_2.operationCode == "GAME_RESULT" then
+				local var_169_3 = arg_168_2.score
+				local var_169_4 = getProxy(PlayerProxy):getPlayerId()
 
-				if var_170_3 > arg_169_0.highScore then
-					if var_170_0 == 67 or var_170_0 == 70 then
-						PlayerPrefs.SetInt("mg_new_score_" .. tostring(var_170_4) .. "_" .. arg_169_2.miniGameId, var_170_3)
+				if var_169_3 > arg_168_0.highScore then
+					if var_169_0 == 67 or var_169_0 == 70 then
+						PlayerPrefs.SetInt("mg_new_score_" .. tostring(var_169_4) .. "_" .. arg_168_2.miniGameId, var_169_3)
 					end
 
 					getProxy(Dorm3dChatProxy):TriggerEvent({
 						{
 							event_type = 159,
-							value = var_170_3,
-							ship_id = arg_169_0.apartment:GetConfigID()
+							value = var_169_3,
+							ship_id = arg_168_0.apartment:GetConfigID()
 						}
 					})
 				end
 
-				pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataMiniGame(2, arg_169_2.score))
-			elseif arg_169_2.operationCode == "GAME_CLOSE" and arg_169_2.doTrack == false then
+				pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataMiniGame(2, arg_168_2.score))
+			elseif arg_168_2.operationCode == "GAME_CLOSE" and arg_168_2.doTrack == false then
 				pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataMiniGame(3))
 			end
 		end
 	})
 end
 
-function var_0_0.PerformanceQueue(arg_181_0, arg_181_1, arg_181_2)
-	local var_181_0, var_181_1 = pcall(function()
-		return require("GameCfg.dorm." .. arg_181_1)
+function var_0_0.PerformanceQueue(arg_180_0, arg_180_1, arg_180_2)
+	local var_180_0, var_180_1 = pcall(function()
+		return require("GameCfg.dorm." .. arg_180_1)
 	end)
 
-	if not var_181_0 then
-		errorMsg("不存在表演ID对应的Lua:" .. arg_181_1)
-		existCall(arg_181_2)
+	if not var_180_0 then
+		errorMsg("不存在表演ID对应的Lua:" .. arg_180_1)
+		existCall(arg_180_2)
 
 		return
 	end
 
-	warning(arg_181_1)
+	warning(arg_180_1)
 
-	arg_181_0.performanceInfo = {
-		name = arg_181_1
+	arg_180_0.performanceInfo = {
+		name = arg_180_1
 	}
 
-	local var_181_2 = {}
+	local var_180_2 = {}
 
-	table.insert(var_181_2, function(arg_183_0)
-		arg_181_0:SetUI(arg_183_0, "blank")
+	table.insert(var_180_2, function(arg_182_0)
+		arg_180_0:SetUI(arg_182_0, "blank")
 	end)
-	table.insertto(var_181_2, underscore.map(var_181_1, function(arg_184_0)
-		return switch(arg_184_0.type, {
+	table.insertto(var_180_2, underscore.map(var_180_1, function(arg_183_0)
+		return switch(arg_183_0.type, {
 			function()
-				return function(arg_186_0)
-					local var_186_0 = unpack(arg_184_0.params)
+				return function(arg_185_0)
+					local var_185_0 = unpack(arg_183_0.params)
 
-					arg_181_0:DoTalk(var_186_0, arg_186_0, true)
+					arg_180_0:DoTalk(var_185_0, arg_185_0, true)
 				end
 			end,
 			function()
-				return function(arg_188_0)
-					arg_181_0:emit(RoomTouchSystem.SET_TOUCH_EXIT_CALL, arg_188_0)
-					arg_181_0:emit(RoomTouchSystem.ENTER_TOUCH_MODE)
+				return function(arg_187_0)
+					arg_180_0:emit(RoomTouchSystem.SET_TOUCH_EXIT_CALL, arg_187_0)
+					arg_180_0:emit(RoomTouchSystem.ENTER_TOUCH_MODE)
 				end
 			end,
 			function()
-				return function(arg_190_0)
-					local var_190_0 = arg_181_0:GetCurrentLadyEnv()
+				return function(arg_189_0)
+					local var_189_0 = arg_180_0:GetCurrentLadyEnv()
 
-					arg_181_0:PlaySingleAction(var_190_0, arg_184_0.name, arg_190_0)
+					arg_180_0:PlaySingleAction(var_189_0, arg_183_0.name, arg_189_0)
 				end
 			end,
 			function()
-				return function(arg_192_0)
-					arg_181_0:emit(arg_181_0.PLAY_EXPRESSION, arg_184_0)
-					arg_192_0()
+				return function(arg_191_0)
+					arg_180_0:emit(arg_180_0.PLAY_EXPRESSION, arg_183_0)
+					arg_191_0()
 				end
 			end,
 			function()
-				return function(arg_194_0)
-					arg_181_0:ShiftZone(arg_184_0.name, arg_194_0)
+				return function(arg_193_0)
+					arg_180_0:ShiftZone(arg_183_0.name, arg_193_0)
 				end
 			end,
 			function()
-				return function(arg_196_0)
-					arg_181_0.contextData.timeIndex = arg_184_0.params[1]
+				return function(arg_195_0)
+					arg_180_0.contextData.timeIndex = arg_183_0.params[1]
 
-					local var_196_0 = arg_184_0.params[2] or false
+					local var_195_0 = arg_183_0.params[2] or false
 
-					if Dorm3dSceneMgr.IsSameSceneInfo(arg_181_0.dormSceneMgr.artSceneInfo, arg_181_0.dormSceneMgr.sceneInfo) then
-						arg_181_0:SwitchDayNight(arg_181_0.contextData.timeIndex)
+					if Dorm3dSceneMgr.IsSameSceneInfo(arg_180_0.dormSceneMgr.artSceneInfo, arg_180_0.dormSceneMgr.sceneInfo) then
+						arg_180_0:SwitchDayNight(arg_180_0.contextData.timeIndex)
 
-						if var_196_0 then
+						if var_195_0 then
 							onNextTick(function()
-								arg_181_0:RefreshSlots()
+								arg_180_0:RefreshSlots()
 							end)
 						end
 					end
 
-					arg_181_0:emit(CollectionSystem.UPDATE_CONTACT_STATE, arg_181_0.contextData.timeIndex)
-					onNextTick(arg_196_0)
+					arg_180_0:emit(CollectionSystem.UPDATE_CONTACT_STATE, arg_180_0.contextData.timeIndex)
+					onNextTick(arg_195_0)
 				end
 			end,
 			function()
-				return function(arg_199_0)
-					if arg_184_0.name then
-						arg_181_0:ActiveCameraByName(arg_184_0.name)
-						existCall(arg_199_0)
+				return function(arg_198_0)
+					if arg_183_0.name then
+						arg_180_0:ActiveCameraByName(arg_183_0.name)
+						existCall(arg_198_0)
 					else
-						arg_181_0:ActiveStateCamera(arg_184_0.params[1], arg_199_0)
+						arg_180_0:ActiveStateCamera(arg_183_0.params[1], arg_198_0)
 					end
 				end
 			end,
 			function()
-				return function(arg_201_0)
-					if arg_184_0.name == "base" then
-						arg_181_0:RevertArtScene(arg_181_0.dormSceneMgr.sceneInfo, arg_201_0)
+				return function(arg_200_0)
+					if arg_183_0.name == "base" then
+						arg_180_0:RevertArtScene(arg_180_0.dormSceneMgr.sceneInfo, arg_200_0)
 					else
-						local var_201_0 = arg_184_0.params.scene
-						local var_201_1 = arg_184_0.params.sceneRoot
+						local var_200_0 = arg_183_0.params.scene
+						local var_200_1 = arg_183_0.params.sceneRoot
 
-						arg_181_0:ChangeArtScene(var_201_0 .. "|" .. var_201_1, arg_201_0)
+						arg_180_0:ChangeArtScene(var_200_0 .. "|" .. var_200_1, arg_200_0)
 					end
 				end
 			end,
 			function()
-				return function(arg_203_0)
-					local var_203_0 = arg_184_0.params.name
+				return function(arg_202_0)
+					local var_202_0 = arg_183_0.params.name
 
-					if arg_184_0.name == "load" then
-						local var_203_1 = tobool(arg_184_0.params.wait_timeline) and function(arg_204_0)
-							arg_181_0.waitForTimeline = arg_204_0
+					if arg_183_0.name == "load" then
+						local var_202_1 = tobool(arg_183_0.params.wait_timeline) and function(arg_203_0)
+							arg_180_0.waitForTimeline = arg_203_0
 						end
 
-						arg_181_0:LoadTimelineScene(var_203_0, true, var_203_1, arg_203_0)
-					elseif arg_184_0.name == "unload" then
-						arg_181_0:UnloadTimelineScene(var_203_0, true, arg_203_0)
+						arg_180_0:LoadTimelineScene(var_202_0, true, var_202_1, arg_202_0)
+					elseif arg_183_0.name == "unload" then
+						arg_180_0:UnloadTimelineScene(var_202_0, true, arg_202_0)
 					else
 						assert(false)
 					end
 				end
 			end,
 			function()
-				return function(arg_206_0)
-					setActive(arg_181_0.uiContainer:Find("walk/btn_back"), false)
+				return function(arg_205_0)
+					setActive(arg_180_0.uiContainer:Find("walk/btn_back"), false)
 
-					local var_206_0 = arg_181_0:GetCurrentLadyEnv()
+					local var_205_0 = arg_180_0:GetCurrentLadyEnv()
 
-					if arg_184_0.name == "change" then
-						local var_206_1 = arg_184_0.params.scene
-						local var_206_2 = arg_184_0.params.sceneRoot
+					if arg_183_0.name == "change" then
+						local var_205_1 = arg_183_0.params.scene
+						local var_205_2 = arg_183_0.params.sceneRoot
 
-						var_206_0.walkBornPoint = arg_184_0.params.point or "Default"
+						var_205_0.walkBornPoint = arg_183_0.params.point or "Default"
 
-						arg_181_0:ChangeWalkScene(arg_184_0.name, var_206_1 .. "|" .. var_206_2, arg_206_0)
-					elseif arg_184_0.name == "back" then
-						var_206_0.walkBornPoint = nil
+						arg_180_0:ChangeWalkScene(arg_183_0.name, var_205_1 .. "|" .. var_205_2, arg_205_0)
+					elseif arg_183_0.name == "back" then
+						var_205_0.walkBornPoint = nil
 
-						arg_181_0:ChangeWalkScene(arg_184_0.name, arg_181_0.dormSceneMgr.sceneInfo, arg_206_0)
-					elseif arg_184_0.name == "set" then
-						local function var_206_3()
-							local var_207_0 = arg_206_0
+						arg_180_0:ChangeWalkScene(arg_183_0.name, arg_180_0.dormSceneMgr.sceneInfo, arg_205_0)
+					elseif arg_183_0.name == "set" then
+						local function var_205_3()
+							local var_206_0 = arg_205_0
 
-							arg_206_0 = nil
+							arg_205_0 = nil
 
-							return existCall(var_207_0)
+							return existCall(var_206_0)
 						end
 
-						for iter_206_0, iter_206_1 in pairs(arg_184_0.params) do
-							switch(iter_206_0, {
-								back_button_trigger = function(arg_208_0)
-									onButton(arg_181_0, arg_181_0.uiContainer:Find("walk/btn_back"), var_206_3, SFX_DORM_BACK)
-									setActive(arg_181_0.uiContainer:Find("walk/btn_back"), IsUnityEditor and arg_208_0)
+						for iter_205_0, iter_205_1 in pairs(arg_183_0.params) do
+							switch(iter_205_0, {
+								back_button_trigger = function(arg_207_0)
+									onButton(arg_180_0, arg_180_0.uiContainer:Find("walk/btn_back"), var_205_3, SFX_DORM_BACK)
+									setActive(arg_180_0.uiContainer:Find("walk/btn_back"), IsUnityEditor and arg_207_0)
 								end,
-								near_trigger = function(arg_209_0)
-									if arg_209_0 == true then
-										arg_209_0 = 1.5
+								near_trigger = function(arg_208_0)
+									if arg_208_0 == true then
+										arg_208_0 = 1.5
 									end
 
-									if arg_209_0 then
-										function arg_181_0.walkNearCallback(arg_210_0)
-											if arg_210_0 < arg_209_0 then
-												arg_181_0.walkNearCallback = nil
+									if arg_208_0 then
+										function arg_180_0.walkNearCallback(arg_209_0)
+											if arg_209_0 < arg_208_0 then
+												arg_180_0.walkNearCallback = nil
 
-												var_206_3()
+												var_205_3()
 											end
 										end
 									else
-										arg_181_0.walkNearCallback = nil
+										arg_180_0.walkNearCallback = nil
 									end
 								end
-							}, nil, iter_206_1)
+							}, nil, iter_205_1)
 						end
 
-						if arg_181_0.firstMoveGuide then
-							setActive(arg_181_0.povLayer:Find("Guide"), arg_181_0.firstMoveGuide)
+						if arg_180_0.firstMoveGuide then
+							setActive(arg_180_0.povLayer:Find("Guide"), arg_180_0.firstMoveGuide)
 
-							arg_181_0.firstMoveGuide = nil
+							arg_180_0.firstMoveGuide = nil
 						end
 					else
 						assert(false)
@@ -1707,14 +1708,14 @@ function var_0_0.PerformanceQueue(arg_181_0, arg_181_1, arg_181_2)
 				end
 			end,
 			function()
-				return function(arg_212_0)
-					if arg_184_0.name == "set" then
-						arg_181_0:emit(Dorm3dIKView.SET_BACK_BUTTON_ACTIVE, not arg_184_0.params.hide_back)
-						arg_181_0:emit(RoomIKSystem.SET_IK_SPECIAL_CALL, arg_212_0)
-						arg_181_0:emit(RoomIKSystem.ENTER_IK, arg_184_0.params.state)
-					elseif arg_184_0.name == "back" then
-						arg_181_0:emit(RoomIKSystem.EXIT_IK_WITH_RETURN, arg_184_0.params, function()
-							existCall(arg_212_0)
+				return function(arg_211_0)
+					if arg_183_0.name == "set" then
+						arg_180_0:emit(Dorm3dIKView.SET_BACK_BUTTON_ACTIVE, not arg_183_0.params.hide_back)
+						arg_180_0:emit(RoomIKSystem.SET_IK_SPECIAL_CALL, arg_211_0)
+						arg_180_0:emit(RoomIKSystem.ENTER_IK, arg_183_0.params.state)
+					elseif arg_183_0.name == "back" then
+						arg_180_0:emit(RoomIKSystem.EXIT_IK_WITH_RETURN, arg_183_0.params, function()
+							existCall(arg_211_0)
 						end)
 					else
 						assert(false)
@@ -1722,225 +1723,222 @@ function var_0_0.PerformanceQueue(arg_181_0, arg_181_1, arg_181_2)
 				end
 			end,
 			function()
-				return function(arg_215_0)
-					arg_181_0.blackSceneInfo = setmetatable(arg_184_0.params or {}, {
+				return function(arg_214_0)
+					arg_180_0.blackSceneInfo = setmetatable(arg_183_0.params or {}, {
 						__index = {
 							color = "#000000",
 							time = 0.3,
-							delay = arg_184_0.name == "show" and 0 or 0.5
+							delay = arg_183_0.name == "show" and 0 or 0.5
 						}
 					})
 
-					if arg_184_0.name == "show" then
-						arg_181_0:ShowBlackScreen(true, arg_215_0)
-					elseif arg_184_0.name == "hide" then
-						arg_181_0:ShowBlackScreen(false, arg_215_0)
+					if arg_183_0.name == "show" then
+						arg_180_0:ShowBlackScreen(true, arg_214_0)
+					elseif arg_183_0.name == "hide" then
+						arg_180_0:ShowBlackScreen(false, arg_214_0)
 					else
 						assert(false)
 					end
 
-					arg_181_0.blackSceneInfo = nil
+					arg_180_0.blackSceneInfo = nil
 				end
 			end,
 			function()
-				return function(arg_217_0)
-					local var_217_0 = arg_181_0:GetCurrentLadyEnv()
+				return function(arg_216_0)
+					local var_216_0 = arg_180_0:GetCurrentLadyEnv()
 
-					if arg_184_0.name == "set" then
-						arg_181_0:emit(Dorm3dStockingMgr.SET_STOCKING_STATUS, arg_184_0.params)
-					elseif arg_184_0.name == "exit" then
-						arg_181_0:emit(Dorm3dStockingMgr.EXIT_STOCKING_STATUS)
+					if arg_183_0.name == "set" then
+						arg_180_0:emit(Dorm3dStockingMgr.SET_STOCKING_STATUS, arg_183_0.params)
+					elseif arg_183_0.name == "exit" then
+						arg_180_0:emit(Dorm3dStockingMgr.EXIT_STOCKING_STATUS)
 					end
 				end
 			end
 		})
 	end))
-	table.insert(var_181_2, function(arg_218_0)
-		arg_181_0:SetUI(arg_218_0, "back")
+	table.insert(var_180_2, function(arg_217_0)
+		arg_180_0:SetUI(arg_217_0, "back")
 
-		arg_181_0.performanceInfo = nil
+		arg_180_0.performanceInfo = nil
 	end)
-	seriesAsync(var_181_2, arg_181_2)
+	seriesAsync(var_180_2, arg_180_2)
 end
 
-function var_0_0.UpdateFavorDisplay(arg_219_0)
-	local var_219_0, var_219_1 = getProxy(ApartmentProxy):getStamina()
+function var_0_0.UpdateFavorDisplay(arg_218_0)
+	local var_218_0, var_218_1 = getProxy(ApartmentProxy):getStamina()
 
-	setText(arg_219_0.rtStaminaDisplay:Find("Text"), string.format("%d/%d", var_219_0, var_219_1))
-	setActive(arg_219_0.rtStaminaDisplay, false)
+	setText(arg_218_0.rtStaminaDisplay:Find("Text"), string.format("%d/%d", var_218_0, var_218_1))
+	setActive(arg_218_0.rtStaminaDisplay, false)
 
-	if arg_219_0.apartment then
-		setText(arg_219_0.rtFavorLevel:Find("rank/Text"), arg_219_0.apartment.level)
+	if arg_218_0.apartment then
+		setText(arg_218_0.rtFavorLevel:Find("rank/Text"), arg_218_0.apartment.level)
 
-		local var_219_2, var_219_3 = arg_219_0.apartment:getFavor()
-		local var_219_4 = arg_219_0.apartment:isMaxFavor()
+		local var_218_2, var_218_3 = arg_218_0.apartment:getFavor()
+		local var_218_4 = arg_218_0.apartment:isMaxFavor()
 
-		setActive(arg_219_0.rtFavorLevel:Find("Max"), var_219_4)
-		setActive(arg_219_0.rtFavorLevel:Find("Text"), not var_219_4)
-		setText(arg_219_0.rtFavorLevel:Find("Text"), string.format("<color=#ff6698>%d</color>/%d", var_219_2, var_219_3))
+		setActive(arg_218_0.rtFavorLevel:Find("Max"), var_218_4)
+		setActive(arg_218_0.rtFavorLevel:Find("Text"), not var_218_4)
+		setText(arg_218_0.rtFavorLevel:Find("Text"), string.format("<color=#ff6698>%d</color>/%d", var_218_2, var_218_3))
 	end
 
-	setActive(arg_219_0.rtFavorLevel:Find("red"), Dorm3dLevelLayer.IsShowRed())
+	setActive(arg_218_0.rtFavorLevel:Find("red"), Dorm3dLevelLayer.IsShowRed())
 end
 
-function var_0_0.UpdateBtnState(arg_220_0)
-	local var_220_0 = not arg_220_0.room:isPersonalRoom() or arg_220_0:CheckSystemOpen("Furniture")
-	local var_220_1 = Dorm3dFurniture.IsTimelimitShopTip(arg_220_0.room:GetConfigID())
+function var_0_0.UpdateBtnState(arg_219_0)
+	local var_219_0 = not arg_219_0.room:isPersonalRoom() or arg_219_0:CheckSystemOpen("Furniture")
+	local var_219_1 = Dorm3dFurniture.IsTimelimitShopTip(arg_219_0.room:GetConfigID())
 
-	setActive(arg_220_0.uiContainer:Find("base/left/btn_furniture/tipTimelimit"), var_220_0 and var_220_1)
+	setActive(arg_219_0.uiContainer:Find("base/left/btn_furniture/tipTimelimit"), var_219_0 and var_219_1)
 
-	local var_220_2 = Dorm3dFurniture.NeedViewTip(arg_220_0.room:GetConfigID())
+	local var_219_2 = Dorm3dFurniture.NeedViewTip(arg_219_0.room:GetConfigID())
 
-	setActive(arg_220_0.uiContainer:Find("base/left/btn_furniture/tip"), var_220_0 and not var_220_1 and var_220_2)
-	setActive(arg_220_0.uiContainer:Find("base/btn_back/main"), underscore(getProxy(ApartmentProxy):getRawData()):chain():values():filter(function(arg_221_0)
-		return tobool(arg_221_0)
-	end):any(function(arg_222_0)
-		return #arg_222_0:getSpecialTalking() > 0 or arg_222_0:getIconTip() == "main"
+	setActive(arg_219_0.uiContainer:Find("base/left/btn_furniture/tip"), var_219_0 and not var_219_1 and var_219_2)
+	setActive(arg_219_0.uiContainer:Find("base/btn_back/main"), underscore(getProxy(ApartmentProxy):getRawData()):chain():values():filter(function(arg_220_0)
+		return tobool(arg_220_0)
+	end):any(function(arg_221_0)
+		return #arg_221_0:getSpecialTalking() > 0 or arg_221_0:getIconTip() == "main"
 	end):value())
-	setActive(arg_220_0.uiContainer:Find("base/left/btn_collection/tip"), PlayerPrefs.GetInt("apartment_collection_item", 0) > 0 or PlayerPrefs.GetInt("apartment_collection_recall", 0) > 0)
+	setActive(arg_219_0.uiContainer:Find("base/left/btn_collection/tip"), PlayerPrefs.GetInt("apartment_collection_item", 0) > 0 or PlayerPrefs.GetInt("apartment_collection_recall", 0) > 0)
 end
 
-function var_0_0.AddUnlockDisplay(arg_223_0, arg_223_1)
-	table.insert(arg_223_0.unlockList, arg_223_1)
+function var_0_0.AddUnlockDisplay(arg_222_0, arg_222_1)
+	table.insert(arg_222_0.unlockList, arg_222_1)
 
-	if not isActive(arg_223_0.rtFavorUp) then
-		setText(arg_223_0.rtFavorUp:Find("Text"), table.remove(arg_223_0.unlockList, 1))
-		setActive(arg_223_0.rtFavorUp, true)
+	if not isActive(arg_222_0.rtFavorUp) then
+		setText(arg_222_0.rtFavorUp:Find("Text"), table.remove(arg_222_0.unlockList, 1))
+		setActive(arg_222_0.rtFavorUp, true)
 	end
 end
 
-function var_0_0.PopFavorTrigger(arg_224_0, arg_224_1)
-	local var_224_0 = arg_224_1.triggerId
-	local var_224_1 = arg_224_1.delta
-	local var_224_2 = arg_224_1.cost
-	local var_224_3 = arg_224_1.apartment
-	local var_224_4 = pg.dorm3d_favor_trigger[var_224_0]
+function var_0_0.PopFavorTrigger(arg_223_0, arg_223_1)
+	local var_223_0 = arg_223_1.triggerId
+	local var_223_1 = arg_223_1.delta
+	local var_223_2 = arg_223_1.cost
+	local var_223_3 = arg_223_1.apartment
+	local var_223_4 = pg.dorm3d_favor_trigger[var_223_0]
 
-	if var_224_4.is_repeat == 0 then
-		if var_224_0 == getDorm3dGameset("drom3d_favir_trigger_onwer")[1] then
-			arg_224_0:AddUnlockDisplay(i18n("dorm3d_own_favor"))
-		elseif var_224_0 == getDorm3dGameset("drom3d_favir_trigger_propose")[1] then
-			arg_224_0:AddUnlockDisplay(i18n("dorm3d_pledge_favor"))
+	if var_223_4.is_repeat == 0 then
+		if var_223_0 == getDorm3dGameset("drom3d_favir_trigger_onwer")[1] then
+			arg_223_0:AddUnlockDisplay(i18n("dorm3d_own_favor"))
+		elseif var_223_0 == getDorm3dGameset("drom3d_favir_trigger_propose")[1] then
+			arg_223_0:AddUnlockDisplay(i18n("dorm3d_pledge_favor"))
 		else
-			arg_224_0:AddUnlockDisplay(string.format("unknow favor trigger:%d unlock", var_224_0))
+			arg_223_0:AddUnlockDisplay(string.format("unknow favor trigger:%d unlock", var_223_0))
 		end
-	elseif arg_224_1.delta > 0 then
-		local var_224_5, var_224_6 = var_224_3:getFavor()
-		local var_224_7 = var_224_5 + var_224_1
+	elseif arg_223_1.delta > 0 then
+		local var_223_5, var_223_6 = var_223_3:getFavor()
+		local var_223_7 = var_223_5 + var_223_1
 
-		setText(arg_224_0.rtFavorUpDaily:Find("bg/Text"), string.format("<size=48>+%d</size>", math.min(9999, var_224_1)))
-		setSlider(arg_224_0.rtFavorUpDaily:Find("bg/slider"), 0, var_224_6, var_224_5)
-		setAnchoredPosition(arg_224_0.rtFavorUpDaily:Find("bg"), arg_224_1.isGift and NewPos(-354, 223) or NewPos(-208, 105))
+		setText(arg_223_0.rtFavorUpDaily:Find("bg/Text"), string.format("<size=48>+%d</size>", math.min(9999, var_223_1)))
+		setSlider(arg_223_0.rtFavorUpDaily:Find("bg/slider"), 0, var_223_6, var_223_5)
+		setAnchoredPosition(arg_223_0.rtFavorUpDaily:Find("bg"), arg_223_1.isGift and NewPos(-354, 223) or NewPos(-208, 105))
 
-		local var_224_8 = {}
-		local var_224_9 = arg_224_0.rtFavorUpDaily:Find("bg/effect")
+		local var_223_8 = {}
+		local var_223_9 = arg_223_0.rtFavorUpDaily:Find("bg/effect")
 
-		eachChild(var_224_9, function(arg_225_0)
-			setActive(arg_225_0, false)
+		eachChild(var_223_9, function(arg_224_0)
+			setActive(arg_224_0, false)
 		end)
 
-		local var_224_10
+		local var_223_10
 
-		if var_224_4.effect and var_224_4.effect ~= "" then
-			var_224_10 = var_224_9:Find(var_224_4.effect .. "(Clone)")
+		if var_223_4.effect and var_223_4.effect ~= "" then
+			local var_223_11 = var_223_9:Find(var_223_4.effect .. "(Clone)")
 
-			if not var_224_10 then
-				table.insert(var_224_8, function(arg_226_0)
-					LoadAnyAsync("Dorm3D/Effect/Prefab/ExpressionUI/uifx_dorm3d_yinfu01", "", typeof(GameObject), function(arg_227_0)
-						setParent(arg_227_0, var_224_9)
-
-						var_224_10 = tf(arg_227_0)
-
-						arg_226_0()
+			if not var_223_11 then
+				table.insert(var_223_8, function(arg_225_0)
+					arg_223_0.dormLoader:GetPrefab("Dorm3D/Effect/Prefab/ExpressionUI/" .. var_223_4.effect, "", true, function(arg_226_0)
+						setParent(arg_226_0, var_223_9)
+						arg_225_0()
 					end)
 				end)
 			else
-				setActive(var_224_10, true)
+				setActive(var_223_11, true)
 			end
 		end
 
-		local var_224_11 = arg_224_0.rtFavorUpDaily:GetComponent("DftAniEvent")
+		local var_223_12 = arg_223_0.rtFavorUpDaily:GetComponent("DftAniEvent")
 
-		var_224_11:SetTriggerEvent(function(arg_228_0)
-			local var_228_0 = GetComponent(arg_224_0.rtFavorUpDaily:Find("bg/slider"), typeof(Slider))
+		var_223_12:SetTriggerEvent(function(arg_227_0)
+			local var_227_0 = GetComponent(arg_223_0.rtFavorUpDaily:Find("bg/slider"), typeof(Slider))
 
-			LeanTween.value(var_224_5, var_224_7, 0.5):setOnUpdate(System.Action_float(function(arg_229_0)
-				var_228_0.value = arg_229_0
+			LeanTween.value(var_223_5, var_223_7, 0.5):setOnUpdate(System.Action_float(function(arg_228_0)
+				var_227_0.value = arg_228_0
 			end)):setEase(LeanTweenType.easeInOutQuad):setDelay(0.165):setOnComplete(System.Action(function()
 				LeanTween.delayedCall(0.165, System.Action(function()
-					if arg_224_0.exited then
+					if arg_223_0.exited then
 						return
 					end
 
-					quickPlayAnimator(arg_224_0.rtFavorUpDaily, "favor_out")
+					quickPlayAnimator(arg_223_0.rtFavorUpDaily, "favor_out")
 				end))
 			end))
 			pg.CriMgr.GetInstance():PlaySE_V3("ui-dorm_progaress_bar")
 		end)
-		var_224_11:SetEndEvent(function(arg_232_0)
-			setActive(arg_224_0.rtFavorUpDaily, false)
+		var_223_12:SetEndEvent(function(arg_231_0)
+			setActive(arg_223_0.rtFavorUpDaily, false)
 		end)
-		seriesAsync(var_224_8, function()
-			local var_233_0 = arg_224_0.ladyDict[var_224_3:GetConfigID()]
+		seriesAsync(var_223_8, function()
+			local var_232_0 = arg_223_0.ladyDict[var_223_3:GetConfigID()]
 
-			setLocalPosition(arg_224_0.rtFavorUpDaily, arg_224_0:GetLocalPosition(arg_224_0:GetScreenPosition(var_233_0.ladyHeadCenter.position), arg_224_0.rtFavorUpDaily.parent))
-			setActive(arg_224_0.rtFavorUpDaily, true)
-			SetCompomentEnabled(arg_224_0.rtFavorUpDaily, typeof(Animator), true)
-			quickPlayAnimator(arg_224_0.rtFavorUpDaily, "favor_open")
+			setLocalPosition(arg_223_0.rtFavorUpDaily, arg_223_0:GetLocalPosition(arg_223_0:GetScreenPosition(var_232_0.ladyHeadCenter.position), arg_223_0.rtFavorUpDaily.parent))
+			setActive(arg_223_0.rtFavorUpDaily, true)
+			SetCompomentEnabled(arg_223_0.rtFavorUpDaily, typeof(Animator), true)
+			quickPlayAnimator(arg_223_0.rtFavorUpDaily, "favor_open")
 
-			if var_224_2 > 0 then
-				local var_233_1, var_233_2 = getProxy(ApartmentProxy):getStamina()
+			if var_223_2 > 0 then
+				local var_232_1, var_232_2 = getProxy(ApartmentProxy):getStamina()
 
-				setText(arg_224_0.rtStaminaPop:Find("Text/Text (1)"), "-" .. var_224_2)
-				setText(arg_224_0.rtStaminaPop:Find("Text"), string.format("%d/%d", var_233_1 + var_224_2, var_233_2))
-				setActive(arg_224_0.rtStaminaPop, true)
+				setText(arg_223_0.rtStaminaPop:Find("Text/Text (1)"), "-" .. var_223_2)
+				setText(arg_223_0.rtStaminaPop:Find("Text"), string.format("%d/%d", var_232_1 + var_223_2, var_232_2))
+				setActive(arg_223_0.rtStaminaPop, true)
 			end
 		end)
 	end
 end
 
-function var_0_0.PopFavorLevelUp(arg_234_0, arg_234_1, arg_234_2, arg_234_3)
-	arg_234_0.isLock = true
+function var_0_0.PopFavorLevelUp(arg_233_0, arg_233_1, arg_233_2, arg_233_3)
+	arg_233_0.isLock = true
 
 	LeanTween.delayedCall(0.33, System.Action(function()
-		arg_234_0.isLock = false
+		arg_233_0.isLock = false
 	end))
 
-	local var_234_0 = math.floor(arg_234_1.level / 10)
-	local var_234_1 = math.fmod(arg_234_1.level, 10)
+	local var_233_0 = math.floor(arg_233_1.level / 10)
+	local var_233_1 = math.fmod(arg_233_1.level, 10)
 
-	GetImageSpriteFromAtlasAsync("ui/favor_atlas", var_234_1, arg_234_0.rtLevelUpWindow:Find("panel/bg/item1/mark/level/digit2"))
-	GetImageSpriteFromAtlasAsync("ui/favor_atlas", var_234_0, arg_234_0.rtLevelUpWindow:Find("panel/bg/item1/mark/level/digit1"))
-	setActive(arg_234_0.rtLevelUpWindow:Find("panel/bg/item1/mark/level/digit1"), var_234_0 > 0)
+	GetImageSpriteFromAtlasAsync("ui/favor_atlas", var_233_1, arg_233_0.rtLevelUpWindow:Find("panel/bg/item1/mark/level/digit2"))
+	GetImageSpriteFromAtlasAsync("ui/favor_atlas", var_233_0, arg_233_0.rtLevelUpWindow:Find("panel/bg/item1/mark/level/digit1"))
+	setActive(arg_233_0.rtLevelUpWindow:Find("panel/bg/item1/mark/level/digit1"), var_233_0 > 0)
 
-	local var_234_2
-	local var_234_3
+	local var_233_2
+	local var_233_3
 
-	arg_234_0.clientAward, var_234_3 = Dorm3dIconHelper.SplitStory(arg_234_1:getFavorConfig("levelup_client_item", arg_234_1.level))
-	arg_234_0.serverAward = arg_234_2
+	arg_233_0.clientAward, var_233_3 = Dorm3dIconHelper.SplitStory(arg_233_1:getFavorConfig("levelup_client_item", arg_233_1.level))
+	arg_233_0.serverAward = arg_233_2
 
-	local var_234_4 = arg_234_0.rtLevelUpWindow:Find("panel/info/content/itemContent")
+	local var_233_4 = arg_233_0.rtLevelUpWindow:Find("panel/info/content/itemContent")
 
-	if not arg_234_0.levelItemList then
-		arg_234_0.levelItemList = UIItemList.New(var_234_4, var_234_4:Find("tpl"))
+	if not arg_233_0.levelItemList then
+		arg_233_0.levelItemList = UIItemList.New(var_233_4, var_233_4:Find("tpl"))
 
-		arg_234_0.levelItemList:make(function(arg_236_0, arg_236_1, arg_236_2)
-			local var_236_0 = arg_236_1 + 1
+		arg_233_0.levelItemList:make(function(arg_235_0, arg_235_1, arg_235_2)
+			local var_235_0 = arg_235_1 + 1
 
-			if arg_236_0 == UIItemList.EventUpdate then
-				if arg_236_1 < #arg_234_0.serverAward then
-					updateDorm3dIcon(arg_236_2, arg_234_0.serverAward[var_236_0])
-					onButton(arg_234_0, arg_236_2, function()
-						arg_234_0:emit(BaseUI.ON_NEW_DROP, {
+			if arg_235_0 == UIItemList.EventUpdate then
+				if arg_235_1 < #arg_233_0.serverAward then
+					updateDorm3dIcon(arg_235_2, arg_233_0.serverAward[var_235_0])
+					onButton(arg_233_0, arg_235_2, function()
+						arg_233_0:emit(BaseUI.ON_NEW_DROP, {
 							style = "dorm",
-							drop = arg_234_0.serverAward[var_236_0]
+							drop = arg_233_0.serverAward[var_235_0]
 						})
 					end, SFX_PANEL)
 				else
-					Dorm3dIconHelper.UpdateDorm3dIcon(arg_236_2, arg_234_0.clientAward[var_236_0 - #arg_234_0.serverAward])
-					onButton(arg_234_0, arg_236_2, function()
-						arg_234_0:emit(Dorm3dRoomMediator.ON_DROP_CLIENT, {
-							data = arg_234_0.clientAward[var_236_0 - #arg_234_0.serverAward]
+					Dorm3dIconHelper.UpdateDorm3dIcon(arg_235_2, arg_233_0.clientAward[var_235_0 - #arg_233_0.serverAward])
+					onButton(arg_233_0, arg_235_2, function()
+						arg_233_0:emit(Dorm3dRoomMediator.ON_DROP_CLIENT, {
+							data = arg_233_0.clientAward[var_235_0 - #arg_233_0.serverAward]
 						})
 					end, SFX_PANEL)
 				end
@@ -1948,222 +1946,221 @@ function var_0_0.PopFavorLevelUp(arg_234_0, arg_234_1, arg_234_2, arg_234_3)
 		end)
 	end
 
-	arg_234_0.levelItemList:align(#arg_234_0.serverAward + #arg_234_0.clientAward)
-	setActive(arg_234_0.rtLevelUpWindow, true)
+	arg_233_0.levelItemList:align(#arg_233_0.serverAward + #arg_233_0.clientAward)
+	setActive(arg_233_0.rtLevelUpWindow, true)
 	pg.CriMgr.GetInstance():PlaySE_V3("ui-dorm_upgrade")
-	arg_234_0:OverlayPanel(arg_234_0.rtLevelUpWindow)
+	arg_233_0:OverlayPanel(arg_233_0.rtLevelUpWindow)
 
-	function arg_234_0.levelUpCallback()
-		arg_234_0.levelUpCallback = nil
+	function arg_233_0.levelUpCallback()
+		arg_233_0.levelUpCallback = nil
 
-		if var_234_3 then
-			arg_234_0:PopNewStoryTip(var_234_3)
+		if var_233_3 then
+			arg_233_0:PopNewStoryTip(var_233_3)
 		end
 
-		existCall(arg_234_3)
+		existCall(arg_233_3)
 	end
 end
 
-function var_0_0.PopNewStoryTip(arg_240_0, arg_240_1, arg_240_2)
-	local var_240_0 = arg_240_0.uiContainer:Find("base/top/story_tip")
+function var_0_0.PopNewStoryTip(arg_239_0, arg_239_1, arg_239_2)
+	local var_239_0 = arg_239_0.uiContainer:Find("base/top/story_tip")
 
-	setActive(var_240_0, true)
+	setActive(var_239_0, true)
 	LeanTween.delayedCall(1, System.Action(function()
-		setActive(var_240_0, false)
+		setActive(var_239_0, false)
 	end))
-	setText(var_240_0:Find("Text"), i18n("dorm3d_story_unlock_tip", pg.dorm3d_recall[arg_240_1[2]].name))
-	existCall(arg_240_2)
+	setText(var_239_0:Find("Text"), i18n("dorm3d_story_unlock_tip", pg.dorm3d_recall[arg_239_1[2]].name))
+	existCall(arg_239_2)
 end
 
-function var_0_0.UpdateZoneList(arg_242_0)
-	local var_242_0
+function var_0_0.UpdateZoneList(arg_241_0)
+	local var_241_0
 
-	if arg_242_0.room:isPersonalRoom() then
-		var_242_0 = arg_242_0:GetLadyBaseZone(arg_242_0.apartment:GetConfigID())
+	if arg_241_0.room:isPersonalRoom() then
+		var_241_0 = arg_241_0:GetLadyBaseZone(arg_241_0.apartment:GetConfigID())
 	else
-		var_242_0 = arg_242_0:GetCurrentZoneNodeName()
+		var_241_0 = arg_241_0:GetCurrentZoneNodeName()
 	end
 
-	for iter_242_0, iter_242_1 in ipairs(arg_242_0.zoneDatas) do
-		if iter_242_1:GetWatchCameraName() == var_242_0 then
-			setText(arg_242_0.btnZone:Find("Text"), iter_242_1:GetName())
-			setTextColor(arg_242_0.rtZoneList:GetChild(iter_242_0 - 1):Find("Name"), Color.NewHex("5CCAFF"))
+	for iter_241_0, iter_241_1 in ipairs(arg_241_0.zoneDatas) do
+		if iter_241_1:GetWatchCameraName() == var_241_0 then
+			setText(arg_241_0.btnZone:Find("Text"), iter_241_1:GetName())
+			setTextColor(arg_241_0.rtZoneList:GetChild(iter_241_0 - 1):Find("Name"), Color.NewHex("5CCAFF"))
 		else
-			setTextColor(arg_242_0.rtZoneList:GetChild(iter_242_0 - 1):Find("Name"), Color.NewHex("FFFFFF99"))
+			setTextColor(arg_241_0.rtZoneList:GetChild(iter_241_0 - 1):Find("Name"), Color.NewHex("FFFFFF99"))
 		end
 	end
 end
 
-function var_0_0.TalkingEventHandle(arg_243_0, arg_243_1)
-	local var_243_0 = {}
-	local var_243_1 = {}
-	local var_243_2 = arg_243_1.data
+function var_0_0.TalkingEventHandle(arg_242_0, arg_242_1)
+	local var_242_0 = {}
+	local var_242_1 = {}
+	local var_242_2 = arg_242_1.data
 
-	if var_243_2.op_list then
-		for iter_243_0, iter_243_1 in ipairs(var_243_2.op_list) do
-			table.insert(var_243_0, function(arg_244_0)
-				local function var_244_0()
-					local var_245_0 = arg_244_0
+	if var_242_2.op_list then
+		for iter_242_0, iter_242_1 in ipairs(var_242_2.op_list) do
+			table.insert(var_242_0, function(arg_243_0)
+				local function var_243_0()
+					local var_244_0 = arg_243_0
 
-					arg_244_0 = nil
+					arg_243_0 = nil
 
-					return existCall(var_245_0)
+					return existCall(var_244_0)
 				end
 
-				switch(iter_243_1.type, {
+				switch(iter_242_1.type, {
+					timeline_prefab = function()
+						arg_242_0:emit(DormIkShortTimelineSystem.PLAY, iter_242_1.name, var_243_0)
+					end,
+					effect = function()
+						arg_242_0:emit(DormEffectSystem.PLAY_EFFECT, iter_242_1.data)
+						var_243_0()
+					end,
 					action = function()
-						local var_246_0 = arg_243_0:GetCurrentLadyEnv()
+						local var_247_0 = arg_242_0:GetCurrentLadyEnv()
 
-						arg_243_0:PlaySingleAction(var_246_0, iter_243_1.name, var_244_0)
+						arg_242_0:PlaySingleAction(var_247_0, iter_242_1.name, var_243_0)
 					end,
 					item_action = function()
-						arg_243_0:PlaySceneItemAnim(iter_243_1.id, iter_243_1.name)
-						var_244_0()
+						arg_242_0:PlaySceneItemAnim(iter_242_1.id, iter_242_1.name)
+						var_243_0()
 					end,
 					extra_item_action = function()
-						local var_248_0 = arg_243_0.extraItems and arg_243_0.extraItems[iter_243_1.name]
+						local var_249_0 = arg_242_0.extraItems and arg_242_0.extraItems[iter_242_1.name]
 
-						warning(iter_243_1.name)
+						warning(iter_242_1.name)
 
-						if var_248_0 then
-							warning(var_248_0.trans)
-							var_248_0.trans:GetComponent(typeof(Animator)):PlayInFixedTime(iter_243_1.param)
+						if var_249_0 then
+							warning(var_249_0.trans)
+							var_249_0.trans:GetComponent(typeof(Animator)):PlayInFixedTime(iter_242_1.param)
 						end
 
-						var_244_0()
+						var_243_0()
 					end,
 					timeline = function()
-						local var_249_0 = {}
+						arg_242_0:emit(RoomTouchSystem.SUSPEND_TOUCH_PANEL)
+						arg_242_0:PlayTimeline(iter_242_1, function(arg_251_0, arg_251_1)
+							arg_242_0:emit(RoomTouchSystem.RESUME_TOUCH_PANEL)
 
-						arg_243_0:emit(RoomTouchSystem.GET_TOUCH_GAME_STATE, var_249_0)
+							var_242_1.notifiCallback = arg_251_1
 
-						if var_249_0.inTouchGame then
-							arg_243_0:emit(RoomTouchSystem.UPDATE_TOUCH_PANEL, false)
-						end
-
-						arg_243_0:PlayTimeline(iter_243_1, function(arg_250_0, arg_250_1)
-							arg_243_0:emit(RoomTouchSystem.GET_TOUCH_GAME_STATE, var_249_0)
-							arg_243_0:emit(RoomTouchSystem.UPDATE_TOUCH_PANEL, var_249_0.inTouchGame)
-
-							var_243_1.notifiCallback = arg_250_1
-
-							var_244_0()
+							var_243_0()
 						end)
 					end,
 					clickOption = function()
-						arg_243_0:DoTalkTouchOption(iter_243_1, arg_243_1.flags, function(arg_252_0)
-							var_243_1.optionIndex = arg_252_0
+						arg_242_0:DoTalkTouchOption(iter_242_1, arg_242_1.flags, function(arg_253_0)
+							var_242_1.optionIndex = arg_253_0
 
-							var_244_0()
+							var_243_0()
 						end)
 					end,
 					wait = function()
-						arg_243_0.LTs = arg_243_0.LTs or {}
+						arg_242_0.LTs = arg_242_0.LTs or {}
 
-						table.insert(arg_243_0.LTs, LeanTween.delayedCall(iter_243_1.time, System.Action(var_244_0)).uniqueId)
+						table.insert(arg_242_0.LTs, LeanTween.delayedCall(iter_242_1.time, System.Action(var_243_0)).uniqueId)
 					end,
 					expression = function()
-						arg_243_0:emit(arg_243_0.PLAY_EXPRESSION, iter_243_1)
-						var_244_0()
+						arg_242_0:emit(arg_242_0.PLAY_EXPRESSION, iter_242_1)
+						var_243_0()
 					end,
 					blackscreen = function()
-						arg_243_0.LTs = arg_243_0.LTs or {}
+						arg_242_0.LTs = arg_242_0.LTs or {}
 
-						arg_243_0:ShowBlackScreen(true, function()
-							table.insert(arg_243_0.LTs, LeanTween.delayedCall(iter_243_1.time, System.Action(function()
-								arg_243_0:ShowBlackScreen(false)
-								var_244_0()
+						arg_242_0:ShowBlackScreen(true, function()
+							table.insert(arg_242_0.LTs, LeanTween.delayedCall(iter_242_1.time, System.Action(function()
+								arg_242_0:ShowBlackScreen(false)
+								var_243_0()
 							end)).uniqueId)
 						end)
 					end
 				}, function()
-					assert(false, "op type error:", iter_243_1.type)
+					assert(false, "op type error:", iter_242_1.type)
 				end)
 
-				if iter_243_1.skip then
-					var_244_0()
+				if iter_242_1.skip then
+					var_243_0()
 				end
 			end)
 		end
 	end
 
-	seriesAsync(var_243_0, function()
-		if arg_243_1.callbackData then
-			arg_243_0:emit(Dorm3dRoomMediator.TALKING_EVENT_FINISH, arg_243_1.callbackData.name, var_243_1)
+	seriesAsync(var_242_0, function()
+		if arg_242_1.callbackData then
+			arg_242_0:emit(Dorm3dRoomMediator.TALKING_EVENT_FINISH, arg_242_1.callbackData.name, var_242_1)
 		end
 	end)
 end
 
-function var_0_0.CheckQueue(arg_260_0)
-	if arg_260_0.inGuide or arg_260_0.uiState ~= "base" then
+function var_0_0.CheckQueue(arg_261_0)
+	if arg_261_0.inGuide or arg_261_0.uiState ~= "base" then
 		return
 	end
 
-	if arg_260_0.room:GetConfigID() == 1 and arg_260_0:CheckGuide() then
+	if arg_261_0.room:GetConfigID() == 1 and arg_261_0:CheckGuide() then
 		-- block empty
-	elseif arg_260_0.room:isPersonalRoom() and arg_260_0:CheckLevelUp() then
+	elseif arg_261_0.room:isPersonalRoom() and arg_261_0:CheckLevelUp() then
 		-- block empty
-	elseif arg_260_0.apartment and arg_260_0:CheckEnterDeal() then
+	elseif arg_261_0.apartment and arg_261_0:CheckEnterDeal() then
 		-- block empty
-	elseif arg_260_0.apartment and arg_260_0:CheckGiftExpireSoon() then
+	elseif arg_261_0.apartment and arg_261_0:CheckGiftExpireSoon() then
 		-- block empty
-	elseif arg_260_0.apartment and arg_260_0:CheckActiveTalk() then
+	elseif arg_261_0.apartment and arg_261_0:CheckActiveTalk() then
 		-- block empty
-	elseif arg_260_0.apartment then
-		arg_260_0:CheckFavorTrigger()
+	elseif arg_261_0.apartment then
+		arg_261_0:CheckFavorTrigger()
 	end
 
-	arg_260_0.contextData.hasEnterCheck = true
+	arg_261_0.contextData.hasEnterCheck = true
 end
 
-function var_0_0.didEnterCheck(arg_261_0)
-	local var_261_0
+function var_0_0.didEnterCheck(arg_262_0)
+	local var_262_0
 
-	if arg_261_0.contextData.specialId then
-		var_261_0 = arg_261_0.contextData.specialId
-		arg_261_0.contextData.specialId = nil
+	if arg_262_0.contextData.specialId then
+		var_262_0 = arg_262_0.contextData.specialId
+		arg_262_0.contextData.specialId = nil
 
-		arg_261_0:DoTalk(var_261_0, function()
-			arg_261_0:closeView()
+		arg_262_0:DoTalk(var_262_0, function()
+			arg_262_0:closeView()
 		end)
 
-		if arg_261_0.contextData.isVideoTalk then
-			arg_261_0.contextData.hasEnterCheck = true
+		if arg_262_0.contextData.isVideoTalk then
+			arg_262_0.contextData.hasEnterCheck = true
 		end
-	elseif not arg_261_0.contextData.hasEnterCheck and arg_261_0.apartment then
-		for iter_261_0, iter_261_1 in ipairs(arg_261_0.apartment:getForceEnterTalking(arg_261_0.room:GetConfigID())) do
-			var_261_0 = iter_261_1
+	elseif not arg_262_0.contextData.hasEnterCheck and arg_262_0.apartment then
+		for iter_262_0, iter_262_1 in ipairs(arg_262_0.apartment:getForceEnterTalking(arg_262_0.room:GetConfigID())) do
+			var_262_0 = iter_262_1
 
-			arg_261_0:DoTalk(iter_261_1)
+			arg_262_0:DoTalk(iter_262_1)
 
 			break
 		end
 	end
 
-	if var_261_0 and pg.dorm3d_dialogue_group[var_261_0].extend_loading > 0 then
-		arg_261_0.contextData.hasEnterCheck = true
+	if var_262_0 and pg.dorm3d_dialogue_group[var_262_0].extend_loading > 0 then
+		arg_262_0.contextData.hasEnterCheck = true
 
 		pg.SceneAnimMgr.GetInstance():RegisterDormNextCall(function()
-			arg_261_0:FinishEnterResume()
+			arg_262_0:FinishEnterResume()
 		end)
 	else
-		if arg_261_0.apartment and arg_261_0.contextData.pendingDic[arg_261_0.apartment:GetConfigID()] then
-			arg_261_0.contextData.hasEnterCheck = true
+		if arg_262_0.apartment and arg_262_0.contextData.pendingDic[arg_262_0.apartment:GetConfigID()] then
+			arg_262_0.contextData.hasEnterCheck = true
 		end
 
-		for iter_261_2, iter_261_3 in pairs(arg_261_0.contextData.pendingDic) do
-			arg_261_0:SetInPending(arg_261_0.ladyDict[iter_261_2], iter_261_3)
+		for iter_262_2, iter_262_3 in pairs(arg_262_0.contextData.pendingDic) do
+			arg_262_0:SetInPending(arg_262_0.ladyDict[iter_262_2], iter_262_3)
 		end
 
-		arg_261_0.contextData.pendingDic = {}
+		arg_262_0.contextData.pendingDic = {}
 
-		arg_261_0:FinishEnterResume()
-		arg_261_0:CheckQueue()
+		arg_262_0:FinishEnterResume()
+		arg_262_0:CheckQueue()
 	end
 end
 
-function var_0_0.CheckGuide(arg_264_0)
-	if arg_264_0:GetBlackboardValue(arg_264_0:GetCurrentLadyEnv(), "inPending") then
+function var_0_0.CheckGuide(arg_265_0)
+	if arg_265_0:GetBlackboardValue(arg_265_0:GetCurrentLadyEnv(), "inPending") then
 		return
 	end
 
@@ -2171,7 +2168,7 @@ function var_0_0.CheckGuide(arg_264_0)
 		return false
 	end
 
-	for iter_264_0, iter_264_1 in ipairs({
+	for iter_265_0, iter_265_1 in ipairs({
 		{
 			name = "DORM3D_GUIDE_03",
 			active = function()
@@ -2187,29 +2184,29 @@ function var_0_0.CheckGuide(arg_264_0)
 		{
 			name = "DORM3D_GUIDE_05",
 			active = function()
-				return arg_264_0:CheckSystemOpen("Furniture")
+				return arg_265_0:CheckSystemOpen("Furniture")
 			end
 		},
 		{
 			name = "DORM3D_GUIDE_07",
 			active = function()
-				return arg_264_0:CheckSystemOpen("DayNight")
+				return arg_265_0:CheckSystemOpen("DayNight")
 			end
 		}
 	}) do
-		if not pg.NewStoryMgr.GetInstance():IsPlayed(iter_264_1.name) and iter_264_1.active() then
-			arg_264_0:SetAllBlackbloardValue("inGuide", true)
+		if not pg.NewStoryMgr.GetInstance():IsPlayed(iter_265_1.name) and iter_265_1.active() then
+			arg_265_0:SetAllBlackbloardValue("inGuide", true)
 
-			local function var_264_0()
-				pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataGuide(2, pg.NewStoryMgr.GetInstance():StoryName2StoryId(iter_264_1.name)))
-				arg_264_0:SetAllBlackbloardValue("inGuide", false)
+			local function var_265_0()
+				pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataGuide(2, pg.NewStoryMgr.GetInstance():StoryName2StoryId(iter_265_1.name)))
+				arg_265_0:SetAllBlackbloardValue("inGuide", false)
 			end
 
 			pg.m02:sendNotification(GAME.STORY_UPDATE, {
-				storyId = iter_264_1.name
+				storyId = iter_265_1.name
 			})
-			pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataGuide(1, pg.NewStoryMgr.GetInstance():StoryName2StoryId(iter_264_1.name)))
-			pg.NewGuideMgr.GetInstance():Play(iter_264_1.name, nil, var_264_0, var_264_0)
+			pg.m02:sendNotification(GAME.APARTMENT_TRACK, Dorm3dTrackCommand.BuildDataGuide(1, pg.NewStoryMgr.GetInstance():StoryName2StoryId(iter_265_1.name)))
+			pg.NewGuideMgr.GetInstance():Play(iter_265_1.name, nil, var_265_0, var_265_0)
 
 			return true
 		end
@@ -2218,23 +2215,23 @@ function var_0_0.CheckGuide(arg_264_0)
 	return false
 end
 
-function var_0_0.CheckGiftExpireSoon(arg_270_0)
-	if not arg_270_0.room:isPersonalRoom() then
+function var_0_0.CheckGiftExpireSoon(arg_271_0)
+	if not arg_271_0.room:isPersonalRoom() then
 		return false
 	end
 
-	local var_270_0 = getProxy(ApartmentProxy):GetShipGroupGiftExpireSoonTipIds(arg_270_0.apartment:GetConfigID())
+	local var_271_0 = getProxy(ApartmentProxy):GetShipGroupGiftExpireSoonTipIds(arg_271_0.apartment:GetConfigID())
 
-	if #var_270_0 <= 0 then
+	if #var_271_0 <= 0 then
 		return false
 	end
 
-	_.each(var_270_0, function(arg_271_0)
-		Dorm3dGift.SetExpireSoonTipFlag(arg_271_0)
+	_.each(var_271_0, function(arg_272_0)
+		Dorm3dGift.SetExpireSoonTipFlag(arg_272_0)
 	end)
 
-	local function var_270_1()
-		arg_270_0:CheckQueue()
+	local function var_271_1()
+		arg_271_0:CheckQueue()
 	end
 
 	pg.NewStyleMsgboxMgr.GetInstance():Show(pg.NewStyleMsgboxMgr.TYPE_MSGBOX, {
@@ -2244,79 +2241,79 @@ function var_0_0.CheckGiftExpireSoon(arg_270_0)
 			{
 				type = pg.NewStyleMsgboxMgr.BUTTON_TYPE.confirm,
 				name = i18n("msgbox_text_confirm"),
-				func = var_270_1,
+				func = var_271_1,
 				sound = SFX_CONFIRM
 			}
 		},
-		onClose = var_270_1
+		onClose = var_271_1
 	})
 
 	return true
 end
 
-function var_0_0.CheckFavorTrigger(arg_273_0)
-	for iter_273_0, iter_273_1 in ipairs({
+function var_0_0.CheckFavorTrigger(arg_274_0)
+	for iter_274_0, iter_274_1 in ipairs({
 		{
 			triggerId = getDorm3dGameset("drom3d_favir_trigger_onwer")[1],
 			active = function()
-				local var_274_0 = getProxy(CollectionProxy):getShipGroup(arg_273_0.apartment.configId)
+				local var_275_0 = getProxy(CollectionProxy):getShipGroup(arg_274_0.apartment.configId)
 
-				return tobool(var_274_0)
+				return tobool(var_275_0)
 			end
 		},
 		{
 			triggerId = getDorm3dGameset("drom3d_favir_trigger_propose")[1],
 			active = function()
-				local var_275_0 = getProxy(CollectionProxy):getShipGroup(arg_273_0.apartment.configId)
+				local var_276_0 = getProxy(CollectionProxy):getShipGroup(arg_274_0.apartment.configId)
 
-				return var_275_0 and var_275_0.married > 0
+				return var_276_0 and var_276_0.married > 0
 			end
 		}
 	}) do
-		if arg_273_0.apartment.triggerCountDic[iter_273_1.triggerId] == 0 and iter_273_1.active() then
-			arg_273_0:emit(Dorm3dRoomMediator.TRIGGER_FAVOR, arg_273_0.apartment.configId, iter_273_1.triggerId)
+		if arg_274_0.apartment.triggerCountDic[iter_274_1.triggerId] == 0 and iter_274_1.active() then
+			arg_274_0:emit(Dorm3dRoomMediator.TRIGGER_FAVOR, arg_274_0.apartment.configId, iter_274_1.triggerId)
 		end
 	end
 end
 
-function var_0_0.CheckEnterDeal(arg_276_0)
-	if arg_276_0.contextData.hasEnterCheck then
+function var_0_0.CheckEnterDeal(arg_277_0)
+	if arg_277_0.contextData.hasEnterCheck then
 		return false
 	end
 
-	local var_276_0 = arg_276_0.apartment:GetConfigID()
-	local var_276_1 = "dorm3d_enter_count_" .. var_276_0
-	local var_276_2 = pg.TimeMgr.GetInstance():CurrentSTimeDesc("%Y/%m/%d")
+	local var_277_0 = arg_277_0.apartment:GetConfigID()
+	local var_277_1 = "dorm3d_enter_count_" .. var_277_0
+	local var_277_2 = pg.TimeMgr.GetInstance():CurrentSTimeDesc("%Y/%m/%d")
 
-	if PlayerPrefs.GetString("dorm3d_enter_count_day") ~= var_276_2 then
-		PlayerPrefs.SetString("dorm3d_enter_count_day", var_276_2)
-		PlayerPrefs.SetInt(var_276_1, 1)
+	if PlayerPrefs.GetString("dorm3d_enter_count_day") ~= var_277_2 then
+		PlayerPrefs.SetString("dorm3d_enter_count_day", var_277_2)
+		PlayerPrefs.SetInt(var_277_1, 1)
 	else
-		PlayerPrefs.SetInt(var_276_1, PlayerPrefs.GetInt(var_276_1, 0) + 1)
+		PlayerPrefs.SetInt(var_277_1, PlayerPrefs.GetInt(var_277_1, 0) + 1)
 	end
 
-	local var_276_3 = arg_276_0.apartment:getEnterTalking(arg_276_0.room:GetConfigID())
+	local var_277_3 = arg_277_0.apartment:getEnterTalking(arg_277_0.room:GetConfigID())
 
 	PlayerPrefs.SetString("DORM3D_DAILY_ENTER", pg.TimeMgr.GetInstance():CurrentSTimeDesc("%Y/%m/%d"))
 
-	if #var_276_3 > 0 then
-		arg_276_0:DoTalk(var_276_3[math.random(#var_276_3)])
+	if #var_277_3 > 0 then
+		arg_277_0:DoTalk(var_277_3[math.random(#var_277_3)])
 
 		return true
 	end
 end
 
-function var_0_0.CheckActiveTalk(arg_277_0)
-	local var_277_0 = arg_277_0:GetCurrentLadyEnv()
+function var_0_0.CheckActiveTalk(arg_278_0)
+	local var_278_0 = arg_278_0:GetCurrentLadyEnv()
 
-	if arg_277_0:GetBlackboardValue(var_277_0, "inPending") then
+	if arg_278_0:GetBlackboardValue(var_278_0, "inPending") then
 		return false
 	end
 
-	local var_277_1 = arg_277_0.apartment:getZoneTalking(arg_277_0.room:GetConfigID(), arg_277_0:GetLadyBaseZone(arg_277_0.apartment:GetConfigID()))
+	local var_278_1 = arg_278_0.apartment:getZoneTalking(arg_278_0.room:GetConfigID(), arg_278_0:GetLadyBaseZone(arg_278_0.apartment:GetConfigID()))
 
-	if #var_277_1 > 0 then
-		arg_277_0:DoTalk(var_277_1[1])
+	if #var_278_1 > 0 then
+		arg_278_0:DoTalk(var_278_1[1])
 
 		return true
 	else
@@ -2324,70 +2321,70 @@ function var_0_0.CheckActiveTalk(arg_277_0)
 	end
 end
 
-function var_0_0.CheckDistanceTalk(arg_278_0, arg_278_1, arg_278_2)
-	local var_278_0 = arg_278_0:GetLadyBaseZone(arg_278_1)
-	local var_278_1 = getProxy(ApartmentProxy):getApartment(arg_278_1)
+function var_0_0.CheckDistanceTalk(arg_279_0, arg_279_1, arg_279_2)
+	local var_279_0 = arg_279_0:GetLadyBaseZone(arg_279_1)
+	local var_279_1 = getProxy(ApartmentProxy):getApartment(arg_279_1)
 
-	for iter_278_0, iter_278_1 in ipairs(var_278_1:getDistanceTalking(arg_278_0.room:GetConfigID(), var_278_0)) do
-		arg_278_0:DoTalk(iter_278_1)
+	for iter_279_0, iter_279_1 in ipairs(var_279_1:getDistanceTalking(arg_279_0.room:GetConfigID(), var_279_0)) do
+		arg_279_0:DoTalk(iter_279_1)
 
 		return
 	end
 end
 
-function var_0_0.CheckSystemOpen(arg_279_0, arg_279_1)
-	if arg_279_0.room:isPersonalRoom() then
-		return switch(arg_279_1, {
+function var_0_0.CheckSystemOpen(arg_280_0, arg_280_1)
+	if arg_280_0.room:isPersonalRoom() then
+		return switch(arg_280_1, {
 			Talk = function()
-				local var_280_0 = 1
+				local var_281_0 = 1
 
-				return var_280_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_280_0)
+				return var_281_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_281_0)
 			end,
 			Touch = function()
-				local var_281_0 = getDorm3dGameset("drom3d_touch_dialogue")[1]
+				local var_282_0 = getDorm3dGameset("drom3d_touch_dialogue")[1]
 
-				return var_281_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_281_0)
+				return var_282_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_282_0)
 			end,
 			Gift = function()
-				local var_282_0 = getDorm3dGameset("drom3d_gift_dialogue")[1]
+				local var_283_0 = getDorm3dGameset("drom3d_gift_dialogue")[1]
 
-				return var_282_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_282_0)
+				return var_283_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_283_0)
 			end,
 			PublicGame = function()
 				return false
 			end,
 			Photo = function()
-				local var_284_0 = getDorm3dGameset("drom3d_photograph_unlock")[1]
+				local var_285_0 = getDorm3dGameset("drom3d_photograph_unlock")[1]
 
-				return var_284_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_284_0)
+				return var_285_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_285_0)
 			end,
 			Collection = function()
-				local var_285_0 = getDorm3dGameset("drom3d_recall_unlock")[1]
+				local var_286_0 = getDorm3dGameset("drom3d_recall_unlock")[1]
 
-				return var_285_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_285_0)
+				return var_286_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_286_0)
 			end,
 			Furniture = function()
-				local var_286_0 = getDorm3dGameset("drom3d_furniture_unlock")[1]
+				local var_287_0 = getDorm3dGameset("drom3d_furniture_unlock")[1]
 
-				return var_286_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_286_0)
+				return var_287_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_287_0)
 			end,
 			DayNight = function()
-				local var_287_0 = getDorm3dGameset("drom3d_time_unlock")[1]
+				local var_288_0 = getDorm3dGameset("drom3d_time_unlock")[1]
 
-				return var_287_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_287_0)
+				return var_288_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_288_0)
 			end,
 			Accompany = function()
-				local var_288_0 = 1
-
-				return var_288_0 <= arg_279_0.apartment.level, i18n("apartment_level_unenough", var_288_0)
-			end,
-			MiniGame = function()
 				local var_289_0 = 1
 
-				if var_289_0 > arg_279_0.apartment.level then
-					return false, i18n("apartment_level_unenough", var_289_0)
-				elseif #arg_279_0.room:getMiniGames() <= 0 then
-					return false, "without minigame config in room:" .. arg_279_0.room.configId
+				return var_289_0 <= arg_280_0.apartment.level, i18n("apartment_level_unenough", var_289_0)
+			end,
+			MiniGame = function()
+				local var_290_0 = 1
+
+				if var_290_0 > arg_280_0.apartment.level then
+					return false, i18n("apartment_level_unenough", var_290_0)
+				elseif #arg_280_0.room:getMiniGames() <= 0 then
+					return false, "without minigame config in room:" .. arg_280_0.room.configId
 				else
 					return true
 				end
@@ -2402,7 +2399,7 @@ function var_0_0.CheckSystemOpen(arg_279_0, arg_279_1)
 			return true
 		end)
 	else
-		return switch(arg_279_1, {
+		return switch(arg_280_1, {
 			Gift = function()
 				return false
 			end,
@@ -2410,14 +2407,14 @@ function var_0_0.CheckSystemOpen(arg_279_0, arg_279_1)
 				return true
 			end,
 			Furniture = function()
-				local var_295_0 = #arg_279_0.room:GetFurnitures() > 0
-				local var_295_1 = #_.filter(arg_279_0.room:GetFurnitureIDList() or {}, function(arg_296_0)
+				local var_296_0 = #arg_280_0.room:GetFurnitures() > 0
+				local var_296_1 = #_.filter(arg_280_0.room:GetFurnitureIDList() or {}, function(arg_297_0)
 					return Dorm3dFurniture.New({
-						configId = arg_296_0
+						configId = arg_297_0
 					}):InShopTime()
 				end) > 0
 
-				return var_295_0 or var_295_1
+				return var_296_0 or var_296_1
 			end,
 			DayNight = function()
 				return false
@@ -2437,9 +2434,9 @@ function var_0_0.CheckSystemOpen(arg_279_0, arg_279_1)
 	end
 end
 
-function var_0_0.CheckLevelUp(arg_302_0)
-	if arg_302_0.apartment:canLevelUp() then
-		arg_302_0:emit(Dorm3dRoomMediator.FAVOR_LEVEL_UP, arg_302_0.apartment.configId)
+function var_0_0.CheckLevelUp(arg_303_0)
+	if arg_303_0.apartment:canLevelUp() then
+		arg_303_0:emit(Dorm3dRoomMediator.FAVOR_LEVEL_UP, arg_303_0.apartment.configId)
 
 		return true
 	end
@@ -2447,78 +2444,78 @@ function var_0_0.CheckLevelUp(arg_302_0)
 	return false
 end
 
-function var_0_0.TempHideUI(arg_303_0, arg_303_1, arg_303_2)
-	local var_303_0 = defaultValue(arg_303_0.hideCount, 0)
+function var_0_0.TempHideUI(arg_304_0, arg_304_1, arg_304_2)
+	local var_304_0 = defaultValue(arg_304_0.hideCount, 0)
 
-	arg_303_0.hideCount = var_303_0 + (arg_303_1 and 1 or -1)
+	arg_304_0.hideCount = var_304_0 + (arg_304_1 and 1 or -1)
 
-	assert(arg_303_0.hideCount >= 0)
+	assert(arg_304_0.hideCount >= 0)
 
-	if arg_303_0.hideCount * var_303_0 > 0 then
-		return existCall(arg_303_2)
-	elseif arg_303_0.hideCount > 0 then
-		arg_303_0:SetUI(arg_303_2, "blank")
+	if arg_304_0.hideCount * var_304_0 > 0 then
+		return existCall(arg_304_2)
+	elseif arg_304_0.hideCount > 0 then
+		arg_304_0:SetUI(arg_304_2, "blank")
 	else
-		arg_303_0:SetUI(arg_303_2, "back")
+		arg_304_0:SetUI(arg_304_2, "back")
 	end
 end
 
-function var_0_0.onBackPressed(arg_304_0)
-	if arg_304_0.exited or arg_304_0.retainCount > 0 then
+function var_0_0.onBackPressed(arg_305_0)
+	if arg_305_0.exited or arg_305_0.retainCount > 0 then
 		-- block empty
-	elseif isActive(arg_304_0.rtLevelUpWindow) then
-		triggerButton(arg_304_0.rtLevelUpWindow:Find("bg"))
-	elseif arg_304_0.uiState ~= "base" then
+	elseif isActive(arg_305_0.rtLevelUpWindow) then
+		triggerButton(arg_305_0.rtLevelUpWindow:Find("bg"))
+	elseif arg_305_0.uiState ~= "base" then
 		-- block empty
 	else
-		arg_304_0:closeView()
+		arg_305_0:closeView()
 	end
 end
 
-function var_0_0.willExit(arg_305_0)
-	if arg_305_0.LTs then
-		underscore.map(arg_305_0.LTs, function(arg_306_0)
-			LeanTween.cancel(arg_306_0)
+function var_0_0.willExit(arg_306_0)
+	if arg_306_0.LTs then
+		underscore.map(arg_306_0.LTs, function(arg_307_0)
+			LeanTween.cancel(arg_307_0)
 		end)
 
-		arg_305_0.LTs = nil
+		arg_306_0.LTs = nil
 	end
 
-	if arg_305_0.accompanyFavorTimer then
-		arg_305_0.accompanyFavorTimer:Stop()
+	if arg_306_0.accompanyFavorTimer then
+		arg_306_0.accompanyFavorTimer:Stop()
 
-		arg_305_0.accompanyFavorTimer = nil
+		arg_306_0.accompanyFavorTimer = nil
 	end
 
-	if arg_305_0.accompanyPerformanceTimer then
-		arg_305_0.accompanyPerformanceTimer:Stop()
+	if arg_306_0.accompanyPerformanceTimer then
+		arg_306_0.accompanyPerformanceTimer:Stop()
 
-		arg_305_0.accompanyPerformanceTimer = nil
+		arg_306_0.accompanyPerformanceTimer = nil
 	end
 
-	arg_305_0.canTriggerAccompanyPerformance = nil
+	arg_306_0.canTriggerAccompanyPerformance = nil
 
-	arg_305_0.videoPlayer:Destroy()
+	arg_306_0.videoPlayer:Destroy()
 
-	if arg_305_0.aimIKView then
-		arg_305_0.aimIKView:Dispose()
+	if arg_306_0.aimIKView then
+		arg_306_0.aimIKView:Dispose()
 
-		arg_305_0.aimIKView = nil
+		arg_306_0.aimIKView = nil
 	end
 
-	if arg_305_0.ikView then
-		arg_305_0.ikView:Dispose()
+	if arg_306_0.ikView then
+		arg_306_0.ikView:Dispose()
 
-		arg_305_0.ikView = nil
+		arg_306_0.ikView = nil
 	end
 
-	if arg_305_0.touchView then
-		arg_305_0.touchView:Dispose()
+	if arg_306_0.touchView then
+		arg_306_0.touchView:Dispose()
 
-		arg_305_0.touchView = nil
+		arg_306_0.touchView = nil
 	end
 
-	var_0_0.super.willExit(arg_305_0)
+	var_0_0.super.willExit(arg_306_0)
 end
 
 return var_0_0

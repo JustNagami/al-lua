@@ -1108,103 +1108,109 @@ function var_0_0.ExistCgChar(arg_106_0)
 	return arg_106_0.cgCharacter > 0
 end
 
-function var_0_0.GetEducateCharacter(arg_107_0)
-	return arg_107_0.educateCharacter
+function var_0_0.AddCgChar(arg_107_0, arg_107_1)
+	if not arg_107_0:ExistCgId(arg_107_1) then
+		table.insert(arg_107_0.cgList, arg_107_1)
+	end
 end
 
-function var_0_0.GetCgCharacter(arg_108_0)
-	return arg_108_0.cgCharacter
+function var_0_0.GetEducateCharacter(arg_108_0)
+	return arg_108_0.educateCharacter
 end
 
-function var_0_0.SetEducateCharacter(arg_109_0, arg_109_1)
-	arg_109_0.educateCharacter = arg_109_1
+function var_0_0.GetCgCharacter(arg_109_0)
+	return arg_109_0.cgCharacter
 end
 
-function var_0_0.SetCgCharacter(arg_110_0, arg_110_1)
-	arg_110_0.cgCharacter = arg_110_1
+function var_0_0.SetEducateCharacter(arg_110_0, arg_110_1)
+	arg_110_0.educateCharacter = arg_110_1
 end
 
-function var_0_0.CanGetResource(arg_111_0, arg_111_1)
-	local var_111_0 = id2res(arg_111_1)
-	local var_111_1
+function var_0_0.SetCgCharacter(arg_111_0, arg_111_1)
+	arg_111_0.cgCharacter = arg_111_1
+end
 
-	if arg_111_1 == 1 then
-		var_111_1 = arg_111_0:getLevelMaxGold()
-	elseif arg_111_1 == 2 then
-		var_111_1 = arg_111_0:getLevelMaxOil()
+function var_0_0.CanGetResource(arg_112_0, arg_112_1)
+	local var_112_0 = id2res(arg_112_1)
+	local var_112_1
+
+	if arg_112_1 == 1 then
+		var_112_1 = arg_112_0:getLevelMaxGold()
+	elseif arg_112_1 == 2 then
+		var_112_1 = arg_112_0:getLevelMaxOil()
 	else
 		assert(false)
 	end
 
-	if var_111_1 <= arg_111_0[var_111_0] then
+	if var_112_1 <= arg_112_0[var_112_0] then
 		return false
 	end
 
 	return true
 end
 
-function var_0_0.GetExtendStoreCost(arg_112_0)
-	local var_112_0 = pg.mail_storeroom[arg_112_0.mailStoreLevel]
-	local var_112_1 = {}
+function var_0_0.GetExtendStoreCost(arg_113_0)
+	local var_113_0 = pg.mail_storeroom[arg_113_0.mailStoreLevel]
+	local var_113_1 = {}
 
-	if var_112_0.upgrade_gem > 0 then
-		var_112_1.diamond = Drop.New({
+	if var_113_0.upgrade_gem > 0 then
+		var_113_1.diamond = Drop.New({
 			type = DROP_TYPE_RESOURCE,
 			id = PlayerConst.ResDiamond,
-			count = var_112_0.upgrade_gem
+			count = var_113_0.upgrade_gem
 		})
 	end
 
-	if var_112_0.upgrade_gold > 0 then
-		var_112_1.gold = Drop.New({
+	if var_113_0.upgrade_gold > 0 then
+		var_113_1.gold = Drop.New({
 			type = DROP_TYPE_RESOURCE,
 			id = PlayerConst.ResGold,
-			count = var_112_0.upgrade_gold
+			count = var_113_0.upgrade_gold
 		})
 	end
 
-	return var_112_1.diamond, var_112_1.gold
+	return var_113_1.diamond, var_113_1.gold
 end
 
-function var_0_0.IsStoreLevelMax(arg_113_0)
-	return not pg.mail_storeroom[arg_113_0.mailStoreLevel + 1]
+function var_0_0.IsStoreLevelMax(arg_114_0)
+	return not pg.mail_storeroom[arg_114_0.mailStoreLevel + 1]
 end
 
-function var_0_0.updateMedalList(arg_114_0, arg_114_1)
-	for iter_114_0, iter_114_1 in ipairs(arg_114_1) do
-		local var_114_0 = iter_114_1.key
-		local var_114_1 = iter_114_1.value
-		local var_114_2 = pg.activity_medal_template[var_114_0].group
+function var_0_0.updateMedalList(arg_115_0, arg_115_1)
+	for iter_115_0, iter_115_1 in ipairs(arg_115_1) do
+		local var_115_0 = iter_115_1.key
+		local var_115_1 = iter_115_1.value
+		local var_115_2 = pg.activity_medal_template[var_115_0].group
 
-		arg_114_0.activityMedalGroupList[var_114_2] = arg_114_0.activityMedalGroupList[var_114_2] or ActivityMedalGroup.New(var_114_2)
+		arg_115_0.activityMedalGroupList[var_115_2] = arg_115_0.activityMedalGroupList[var_115_2] or ActivityMedalGroup.New(var_115_2)
 
-		arg_114_0.activityMedalGroupList[var_114_2]:UpdateMedal(var_114_0, var_114_1)
+		arg_115_0.activityMedalGroupList[var_115_2]:UpdateMedal(var_115_0, var_115_1)
 	end
 end
 
-function var_0_0.getActivityMedalExist(arg_115_0, arg_115_1)
-	local var_115_0 = pg.activity_medal_template[arg_115_1].group
+function var_0_0.getActivityMedalExist(arg_116_0, arg_116_1)
+	local var_116_0 = pg.activity_medal_template[arg_116_1].group
 
-	return arg_115_0.activityMedalGroupList[var_115_0] and arg_115_0.activityMedalGroupList[var_115_0]:OwnMedel(arg_115_1)
+	return arg_116_0.activityMedalGroupList[var_116_0] and arg_116_0.activityMedalGroupList[var_116_0]:OwnMedel(arg_116_1)
 end
 
-function var_0_0.getActivityMedalGroup(arg_116_0)
-	return arg_116_0.activityMedalGroupList
+function var_0_0.getActivityMedalGroup(arg_117_0)
+	return arg_117_0.activityMedalGroupList
 end
 
-function var_0_0.GetGuideIndex(arg_117_0, arg_117_1)
-	if arg_117_1 then
-		return arg_117_0.newGuideIndex
-	else
-		return arg_117_0.guideIndex
-	end
-end
-
-function var_0_0.UpdateGuideIndex(arg_118_0, arg_118_1, arg_118_2)
+function var_0_0.GetGuideIndex(arg_118_0, arg_118_1)
 	if arg_118_1 then
-		arg_118_0.newGuideIndex = arg_118_2
+		return arg_118_0.newGuideIndex
 	else
-		arg_118_0.guideIndex = arg_118_2
+		return arg_118_0.guideIndex
+	end
+end
+
+function var_0_0.UpdateGuideIndex(arg_119_0, arg_119_1, arg_119_2)
+	if arg_119_1 then
+		arg_119_0.newGuideIndex = arg_119_2
+	else
+		arg_119_0.guideIndex = arg_119_2
 	end
 end
 

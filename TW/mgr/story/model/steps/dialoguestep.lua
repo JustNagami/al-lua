@@ -455,6 +455,14 @@ function var_0_0.GetCustomActorName(arg_45_0)
 	if type(arg_45_0.actorName) == "number" and arg_45_0.actorName == 0 and getProxy(PlayerProxy) then
 		return getProxy(PlayerProxy):getRawData().name
 	elseif type(arg_45_0.actorName) == "number" then
+		if arg_45_0:ShouldReplaceDorm() then
+			local var_45_0 = pg.dorm3d_dorm_template[arg_45_0.actorName]
+
+			if var_45_0 and var_45_0.name then
+				return var_45_0.name
+			end
+		end
+
 		return ShipGroup.getDefaultShipNameByGroupID(arg_45_0.actorName)
 	elseif type(arg_45_0.actorName) == "string" then
 		return arg_45_0.actorName

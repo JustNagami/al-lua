@@ -2,6 +2,7 @@ local var_0_0 = class("RoomIKSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.ENTER_IK = "RoomIKSystem.ENTER_IK"
 var_0_0.REPLACE_IK_STATUS = "RoomIKSystem.REPLACE_IK_STATUS"
+var_0_0.PLAY_EFFECT = "RoomIKSystem.PLAY_EFFECT"
 var_0_0.EXIT_IK_WITH_RETURN = "RoomIKSystem.EXIT_IK_WITH_RETURN"
 var_0_0.ENTER_STOCKING_IK_MODE = "RoomIKSystem.ENTER_STOCKING_IK_MODE"
 var_0_0.EXIT_STOCKING_IK_MODE = "RoomIKSystem.EXIT_STOCKING_IK_MODE"
@@ -135,6 +136,10 @@ end
 
 function var_0_0.OnDispose(arg_27_0)
 	arg_27_0.transitionSerial = arg_27_0.transitionSerial + 1
+
+	if arg_27_0.modeState ~= var_0_0.MODE_STATE.IDLE then
+		arg_27_0:Emit(DormEffectSystem.CLEAR_EFFECT)
+	end
 
 	local var_27_0 = arg_27_0:GetCurrentLadyEnv()
 
@@ -747,6 +752,7 @@ function var_0_0.SetIKStatus(arg_89_0, arg_89_1, arg_89_2, arg_89_3, arg_89_4, a
 	arg_89_0:Emit(Dorm3dRoomTemplateScene.EXTRA_PLAY_ENTER_SCENE_ANIM, arg_89_2.enter_scene_anim, true)
 	arg_89_0:Emit(Dorm3dRoomTemplateScene.EXTRA_PLAY_ENTER_EXTRA_ITEM, arg_89_1, arg_89_2.enter_extra_item, true)
 	arg_89_0:Emit(Dorm3dRoomTemplateScene.EXTRA_HIDE_SCENE_ITEM, arg_89_2.hide_scene_item)
+	arg_89_0:Emit(DormEffectSystem.PLAY_EFFECT, arg_89_2.effect)
 	onNextTick(function()
 		if not arg_89_0.session:IsCurrent(var_89_2) then
 			return
@@ -765,6 +771,9 @@ end
 
 function var_0_0.ClearIKStatusRuntime(arg_95_0, arg_95_1, arg_95_2)
 	arg_95_2 = arg_95_2 or {}
+
+	arg_95_0:Emit(DormEffectSystem.STOP_EFFECT)
+
 	arg_95_0.session.enableIKTip = false
 
 	arg_95_0:CancelControlInput()
@@ -803,6 +812,8 @@ end
 
 function var_0_0.ClearIKRuntime(arg_97_0, arg_97_1, arg_97_2)
 	arg_97_2 = arg_97_2 or {}
+
+	arg_97_0:Emit(DormEffectSystem.CLEAR_EFFECT)
 
 	if arg_97_0.session.ikSwitchSkinId then
 		local var_97_0 = arg_97_0:GetApartment():GetConfigID()

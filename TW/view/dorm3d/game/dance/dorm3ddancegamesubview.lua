@@ -77,7 +77,7 @@ function var_0_0.FlushCamera(arg_10_0)
 end
 
 function var_0_0.Flush(arg_11_0)
-	local var_11_0 = ShipGroup.getDefaultShipNameByGroupID(arg_11_0.contextData.groupId)
+	local var_11_0 = Apartment.GetName(arg_11_0.contextData.groupId)
 
 	setText(arg_11_0._tf:Find("main/hint"), i18n("dorm3d_cafe_minigame2", var_11_0))
 

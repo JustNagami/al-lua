@@ -64,6 +64,7 @@ function var_0_0.init(arg_4_0)
 					setActive(var_5_2, var_5_3)
 				end
 
+				arg_4_0:OnToggleUpdate(arg_5_2, var_5_0)
 				onToggle(arg_4_0, arg_5_2, function(arg_7_0)
 					if arg_7_0 then
 						arg_4_0:selectActivity(var_5_0)
@@ -319,6 +320,10 @@ end
 
 function var_0_0.getActClass(arg_37_0, arg_37_1)
 	return _G[arg_37_1]
+end
+
+function var_0_0.OnToggleUpdate(arg_38_0, arg_38_1, arg_38_2)
+	return
 end
 
 return var_0_0

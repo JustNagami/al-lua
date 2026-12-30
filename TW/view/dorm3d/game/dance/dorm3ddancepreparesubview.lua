@@ -9,7 +9,7 @@ function var_0_0.Init(arg_1_0)
 
 	setText(arg_1_0.songText, arg_1_0.gameConfig.song_name)
 
-	local var_1_0 = ShipGroup.getDefaultShipNameByGroupID(arg_1_0.contextData.groupId)
+	local var_1_0 = Apartment.GetName(arg_1_0.contextData.groupId)
 
 	setText(arg_1_0.performerText, i18n("dorm3d_cafe_minigame1", var_1_0))
 	setText(arg_1_0.hintText, i18n("dorm3d_cafe_minigame2", var_1_0))

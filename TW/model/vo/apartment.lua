@@ -329,22 +329,32 @@ function var_0_0.getIconTip(arg_45_0, arg_45_1)
 	end
 end
 
-function var_0_0.getGroupConfig(arg_46_0, arg_46_1)
-	if not arg_46_1 or arg_46_1 == "" then
+function var_0_0.GetName(arg_46_0)
+	local var_46_0 = pg.dorm3d_dorm_template[arg_46_0]
+
+	if var_46_0 and var_46_0.name then
+		return var_46_0.name
+	end
+
+	return ShipGroup.getDefaultShipNameByGroupID(arg_46_0)
+end
+
+function var_0_0.getGroupConfig(arg_47_0, arg_47_1)
+	if not arg_47_1 or arg_47_1 == "" then
 		return nil
 	end
 
-	for iter_46_0, iter_46_1 in ipairs(arg_46_1) do
-		if iter_46_1[1] == arg_46_0 then
-			return iter_46_1[2]
+	for iter_47_0, iter_47_1 in ipairs(arg_47_1) do
+		if iter_47_1[1] == arg_47_0 then
+			return iter_47_1[2]
 		end
 	end
 
 	return nil
 end
 
-function var_0_0.GetAllModelIds(arg_47_0)
-	return pg.dorm3d_resource.get_id_list_by_ship_group[arg_47_0.configId] or {}
+function var_0_0.GetAllModelIds(arg_48_0)
+	return pg.dorm3d_resource.get_id_list_by_ship_group[arg_48_0.configId] or {}
 end
 
 function var_0_0.CheckAllCollectionTrack()
@@ -352,49 +362,49 @@ function var_0_0.CheckAllCollectionTrack()
 		return
 	end
 
-	local var_48_0 = 0
-	local var_48_1 = {}
+	local var_49_0 = 0
+	local var_49_1 = {}
 
-	for iter_48_0, iter_48_1 in ipairs(pg.dorm3d_recall.all) do
-		local var_48_2 = pg.dorm3d_recall[iter_48_1].story_id
-		local var_48_3 = pg.dorm3d_dialogue_group[var_48_2].char_id
+	for iter_49_0, iter_49_1 in ipairs(pg.dorm3d_recall.all) do
+		local var_49_2 = pg.dorm3d_recall[iter_49_1].story_id
+		local var_49_3 = pg.dorm3d_dialogue_group[var_49_2].char_id
 
-		if var_48_1[var_48_3] == nil then
-			var_48_1[var_48_3] = getProxy(ApartmentProxy):getApartment(var_48_3) or false
+		if var_49_1[var_49_3] == nil then
+			var_49_1[var_49_3] = getProxy(ApartmentProxy):getApartment(var_49_3) or false
 		end
 
-		if not var_48_1[var_48_3] or not var_48_1[var_48_3].talkDic[var_48_2] then
-			var_48_0 = -1
+		if not var_49_1[var_49_3] or not var_49_1[var_49_3].talkDic[var_49_2] then
+			var_49_0 = -1
 
 			break
 		else
-			var_48_0 = var_48_0 + 1
+			var_49_0 = var_49_0 + 1
 		end
 	end
 
-	if var_48_0 < 0 then
+	if var_49_0 < 0 then
 		return
 	end
 
-	local var_48_4 = getProxy(ApartmentProxy).shopCount
+	local var_49_4 = getProxy(ApartmentProxy).shopCount
 
-	for iter_48_2, iter_48_3 in ipairs(pg.dorm3d_shop_template.all) do
-		local var_48_5 = pg.dorm3d_shop_template[iter_48_3]
+	for iter_49_2, iter_49_3 in ipairs(pg.dorm3d_shop_template.all) do
+		local var_49_5 = pg.dorm3d_shop_template[iter_49_3]
 
-		if var_48_5.room_id ~= 0 then
-			if var_48_5.type == 2 then
-				if defaultValue(var_48_4.permanentGift[var_48_5.item_id], 0) > 0 then
-					var_48_0 = var_48_0 + 1
+		if var_49_5.room_id ~= 0 then
+			if var_49_5.type == 2 then
+				if defaultValue(var_49_4.permanentGift[var_49_5.item_id], 0) > 0 then
+					var_49_0 = var_49_0 + 1
 				else
-					var_48_0 = -1
+					var_49_0 = -1
 
 					break
 				end
-			elseif var_48_5.type == 1 then
-				if defaultValue(var_48_4.permanentFurniture[var_48_5.item_id], 0) > 0 then
-					var_48_0 = var_48_0 + 1
+			elseif var_49_5.type == 1 then
+				if defaultValue(var_49_4.permanentFurniture[var_49_5.item_id], 0) > 0 then
+					var_49_0 = var_49_0 + 1
 				else
-					var_48_0 = -1
+					var_49_0 = -1
 
 					break
 				end
@@ -402,11 +412,11 @@ function var_0_0.CheckAllCollectionTrack()
 		end
 	end
 
-	local var_48_6 = getProxy(PlayerProxy):getRawData().id
+	local var_49_6 = getProxy(PlayerProxy):getRawData().id
 
-	if var_48_0 > PlayerPrefs.GetInt("APARTMENT_ALL_COLLECTION:" .. var_48_6, 0) then
-		PlayerPrefs.SetInt("APARTMENT_ALL_COLLECTION:" .. var_48_6, var_48_0)
-		pg.GameTrackerMgr.GetInstance():Record(GameTrackerBuilder.BuildAllCollection(20002, var_48_0))
+	if var_49_0 > PlayerPrefs.GetInt("APARTMENT_ALL_COLLECTION:" .. var_49_6, 0) then
+		PlayerPrefs.SetInt("APARTMENT_ALL_COLLECTION:" .. var_49_6, var_49_0)
+		pg.GameTrackerMgr.GetInstance():Record(GameTrackerBuilder.BuildAllCollection(20002, var_49_0))
 	end
 end
 

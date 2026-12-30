@@ -616,7 +616,7 @@ function var_0_0.UpdateFailedPainting(arg_63_0, arg_63_1)
 
 		local var_64_0 = arg_64_0
 
-		setParent(var_64_0.transform, arg_63_0.paintingTr, true)
+		setParent(var_64_0.transform, arg_63_0.paintingTr)
 		var_64_0.transform:SetAsFirstSibling()
 		arg_63_1()
 	end)

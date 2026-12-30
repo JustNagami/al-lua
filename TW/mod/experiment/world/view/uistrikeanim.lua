@@ -23,112 +23,123 @@ function var_0_0.Setup(arg_1_0, arg_1_1, arg_1_2)
 end
 
 function var_0_0.LoadBack(arg_2_0)
-	if arg_2_0.transform and arg_2_0.painting and arg_2_0.char then
+	if arg_2_0.transform and arg_2_0.painting and arg_2_0.char and arg_2_0.char:isComplete() then
 		arg_2_0:Init()
 		arg_2_0:DispatchEvent(var_0_0.EventLoaded)
 	end
 end
 
 function var_0_0.Load(arg_3_0)
-	var_0_0.super.Load(arg_3_0)
+	if arg_3_0.requestLoad then
+		arg_3_0:GetLoader():CancelRequest(arg_3_0.requestLoad)
+
+		arg_3_0.requestLoad = nil
+	end
+
+	arg_3_0.requestLoad = arg_3_0:GetLoader():GetPrefab("ui/" .. arg_3_0.prefab, "", true, function(arg_4_0)
+		arg_3_0.transform = arg_4_0.transform
+
+		arg_3_0:LoadBack()
+	end)
+
 	arg_3_0:ReloadShip(arg_3_0.shipVO)
 end
 
-function var_0_0.ReloadShip(arg_4_0, arg_4_1)
-	arg_4_0.shipVO = arg_4_1
-	arg_4_0.aniEvent = nil
-	arg_4_0.painting = nil
-	arg_4_0.char = nil
+function var_0_0.ReloadShip(arg_5_0, arg_5_1)
+	arg_5_0.shipVO = arg_5_1
+	arg_5_0.aniEvent = nil
+	arg_5_0.painting = nil
+	arg_5_0.char = nil
 
-	assert(not arg_4_0.requestPainting)
+	assert(not arg_5_0.requestPainting)
 
-	arg_4_0.requestPainting = arg_4_0:GetLoader():GetPainting(arg_4_1:getPainting(), true, function(arg_5_0)
-		arg_4_0.painting = arg_5_0
+	arg_5_0.requestPainting = arg_5_0:GetLoader():GetPainting(arg_5_1:getPainting(), true, function(arg_6_0)
+		arg_5_0.painting = arg_6_0
 
-		ShipExpressionHelper.SetExpression(arg_4_0.painting, arg_4_1:getPainting())
-		arg_4_0:LoadBack()
+		ShipExpressionHelper.SetExpression(arg_5_0.painting, arg_5_1:getPainting())
+		arg_5_0:LoadBack()
 	end)
-	arg_4_0.char = SpineAnimChar.New()
+	arg_5_0.char = SpineAnimChar.New()
 
-	arg_4_0.char:SetPaint(arg_4_1:getPrefab())
-	arg_4_0.char:Load(true, function(arg_6_0)
-		arg_4_0.char = arg_6_0
+	arg_5_0.char:SetPaint(arg_5_1:getPrefab())
+	arg_5_0.char:Load(true, function(arg_7_0)
+		arg_5_0.char = arg_7_0
 
-		arg_4_0.char:SetLocalScale(Vector3.one)
-		arg_4_0:LoadBack()
+		arg_5_0.char:SetLocalScale(Vector3.one)
+		arg_5_0:LoadBack()
 	end)
 end
 
-function var_0_0.UnloadShipVO(arg_7_0)
-	local var_7_0 = arg_7_0.shipVO
+function var_0_0.UnloadShipVO(arg_8_0)
+	local var_8_0 = arg_8_0.shipVO
 
-	if arg_7_0.requestPainting then
-		arg_7_0:GetLoader():CancelRequest(arg_7_0.requestPainting)
+	if arg_8_0.requestPainting then
+		arg_8_0:GetLoader():CancelRequest(arg_8_0.requestPainting)
 
-		arg_7_0.requestPainting = nil
+		arg_8_0.requestPainting = nil
 	end
 
-	arg_7_0.char:Dispose()
+	arg_8_0.char:Dispose()
 
-	arg_7_0.shipVO = nil
-	arg_7_0.painting = nil
-	arg_7_0.char = nil
+	arg_8_0.shipVO = nil
+	arg_8_0.painting = nil
+	arg_8_0.char = nil
 end
 
-function var_0_0.Play(arg_8_0, arg_8_1)
-	arg_8_0.playing = true
+function var_0_0.Play(arg_9_0, arg_9_1)
+	arg_9_0.playing = true
 
-	function arg_8_0.onStart(arg_9_0)
-		arg_8_0.char:SetAction("attack", 0)
+	function arg_9_0.onStart(arg_10_0)
+		arg_9_0.char:SetAction("attack", 0)
 
-		arg_8_0.skelegraph.freeze = true
+		arg_9_0.skelegraph.freeze = true
 	end
 
-	function arg_8_0.onTrigger(arg_10_0)
-		arg_8_0.skelegraph.freeze = false
+	function arg_9_0.onTrigger(arg_11_0)
+		arg_9_0.skelegraph.freeze = false
 
-		arg_8_0.char:SetActionCallBack(function(arg_11_0)
-			if arg_11_0 == "action" then
+		arg_9_0.char:SetActionCallBack(function(arg_12_0)
+			if arg_12_0 == "action" then
 				-- block empty
-			elseif arg_11_0 == "finish" then
-				arg_8_0.skelegraph.freeze = true
+			elseif arg_12_0 == "finish" then
+				arg_9_0.skelegraph.freeze = true
 			end
 		end)
 	end
 
-	arg_8_0.onEnd = arg_8_1
+	arg_9_0.onEnd = arg_9_1
 
-	arg_8_0:Update()
+	arg_9_0:Update()
 end
 
-function var_0_0.Stop(arg_12_0)
-	arg_12_0.playing = false
-
-	arg_12_0:Update()
-
-	if arg_12_0.skelegraph then
-		arg_12_0.skelegraph.freeze = false
-	end
-
-	arg_12_0:UnloadShipVO()
-end
-
-function var_0_0.Init(arg_13_0)
-	setActive(arg_13_0.transform, false)
-
-	local var_13_0 = arg_13_0.transform:Find("torpedo")
-	local var_13_1 = arg_13_0.transform:Find("mask/painting")
-	local var_13_2 = arg_13_0.transform:Find("ship")
-
-	setParent(arg_13_0.painting, var_13_1:Find("fitter"), false)
-	arg_13_0.char:SetParent(var_13_2)
-	setActive(var_13_2, false)
-	setActive(var_13_0, false)
-
-	arg_13_0.skelegraph = arg_13_0.char:GetSkeletonGraphic()
-	arg_13_0.aniEvent = arg_13_0.transform:GetComponent("DftAniEvent")
+function var_0_0.Stop(arg_13_0)
+	arg_13_0.playing = false
 
 	arg_13_0:Update()
+
+	if arg_13_0.skelegraph then
+		arg_13_0.skelegraph.freeze = false
+	end
+
+	arg_13_0:UnloadShipVO()
+end
+
+function var_0_0.Init(arg_14_0)
+	setActive(arg_14_0.transform, false)
+
+	local var_14_0 = arg_14_0.transform:Find("torpedo")
+	local var_14_1 = arg_14_0.transform:Find("mask/painting")
+	local var_14_2 = arg_14_0.transform:Find("ship")
+
+	setParent(arg_14_0.painting, var_14_1:Find("fitter"), false)
+	arg_14_0.char:SetParent(var_14_2)
+	setActive(var_14_2, false)
+	setActive(var_14_0, false)
+
+	arg_14_0.skelegraph = arg_14_0.char:GetSkeletonGraphic()
+	arg_14_0.aniEvent = arg_14_0.transform:GetComponent("DftAniEvent")
+
+	arg_14_0:Update()
 end
 
 return var_0_0

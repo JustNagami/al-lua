@@ -91,6 +91,10 @@ function var_0_7.IsOutRange(arg_10_0)
 end
 
 function var_0_7.OutRange(arg_11_0, arg_11_1)
+	if arg_11_0._disposed then
+		return
+	end
+
 	local var_11_0 = {
 		UID = arg_11_1
 	}

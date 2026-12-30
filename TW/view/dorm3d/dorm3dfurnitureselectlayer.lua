@@ -589,6 +589,14 @@ function var_0_0.UpdateViewFurnitureItem(arg_66_0, arg_66_1)
 
 			arg_66_0:UpdateView()
 		end
+
+		local var_68_1 = var_66_1.template:getConfig("camera")
+
+		if var_68_1 and var_68_1 ~= "" then
+			arg_66_0.scene:SwitchFurnitureCamera(var_68_1)
+		elseif arg_66_0.normalZones[arg_66_0.zoneIndex] then
+			arg_66_0.scene:SwitchFurnitureZone(arg_66_0.normalZones[arg_66_0.zoneIndex])
+		end
 	end)
 
 	local var_66_10 = var_66_1.count == 0 and var_66_1.template:GetShopID() or 0

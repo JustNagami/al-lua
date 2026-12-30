@@ -19,6 +19,7 @@ end
 
 function var_0_0.OnClickItem(arg_3_0, arg_3_1)
 	arg_3_0.msgBox:ExecuteAction("Show", {
+		show_type = Msgbox4LinkCollectGuide.SHOW_TYPE_LIMIT,
 		drop_type = arg_3_1.config.type,
 		drop_id = arg_3_1.config.drop_id,
 		count = arg_3_1.count,
@@ -66,6 +67,7 @@ function var_0_0.AddSpecialBtnListener(arg_4_0)
 
 		onButton(arg_4_0, arg_4_0.equipSkinBoxBtn, function()
 			arg_4_0.msgBox:ExecuteAction("Show", {
+				show_type = Msgbox4LinkCollectGuide.SHOW_TYPE_NORMAL,
 				drop_type = var_4_0.equipskin_box_link.drop_type,
 				drop_id = var_4_0.equipskin_box_link.drop_id,
 				count = var_4_1,

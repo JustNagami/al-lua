@@ -706,7 +706,15 @@ end
 function var_0_7.AddBullet(arg_52_0, arg_52_1)
 	local var_52_0 = arg_52_1:GetBulletData()
 
+	if arg_52_1.__name == var_0_0.Battle.BattleScaleBullet.__name then
+		arg_52_1:TraceLifecycle("scene.add.begin", arg_52_0)
+	end
+
 	arg_52_0._bulletList[var_52_0:GetUniqueID()] = arg_52_1
+
+	if arg_52_1.__name == var_0_0.Battle.BattleScaleBullet.__name then
+		arg_52_1:TraceLifecycle("scene.add.registered", arg_52_0)
+	end
 
 	local var_52_1 = arg_52_1:GetGO()
 
@@ -725,12 +733,20 @@ function var_0_7.RemoveBullet(arg_53_0, arg_53_1)
 	local var_53_0 = arg_53_0._bulletList[arg_53_1]
 
 	if var_53_0 then
+		if var_53_0.__name == var_0_0.Battle.BattleScaleBullet.__name then
+			var_53_0:TraceLifecycle("scene.remove.begin", arg_53_0)
+		end
+
 		arg_53_0._particleBulletList[var_53_0] = nil
 
 		var_53_0:GetFactory():RemoveBullet(var_53_0)
 	end
 
 	arg_53_0._bulletList[arg_53_1] = nil
+
+	if var_53_0 and var_53_0.__name == var_0_0.Battle.BattleScaleBullet.__name then
+		var_53_0:TraceLifecycle("scene.remove.end", arg_53_0)
+	end
 end
 
 function var_0_7.GetBulletRoot(arg_54_0)

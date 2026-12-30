@@ -49,6 +49,11 @@ function var_0_0.init(arg_2_0)
 	arg_2_0.btnZone = arg_2_0._tf:Find("Center/Zone")
 	arg_2_0.btnAr = arg_2_0._tf:Find("Center/Ar")
 	arg_2_0.ARchecker = GetComponent(arg_2_0.btnAr.gameObject, "ARChecker")
+
+	if PLATFORM == PLATFORM_OPENHARMONY then
+		setActive(arg_2_0.btnAr, false)
+	end
+
 	arg_2_0.btnAnimSpeed = arg_2_0._tf:Find("Center/AnimSpeed")
 	arg_2_0.listAnimSpeed = arg_2_0.btnAnimSpeed:Find("Bar")
 

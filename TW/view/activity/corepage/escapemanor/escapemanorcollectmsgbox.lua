@@ -26,9 +26,16 @@ function var_0_0.Show(arg_3_0, arg_3_1)
 
 	changeToScrollText(arg_3_0.title, var_3_1.name)
 	setText(arg_3_0.desc, var_3_0.desc)
-	setActive(arg_3_0.owner, false)
-	setActive(arg_3_0.ownerLimit, true)
-	setText(arg_3_0.ownerLimit:Find("Text"), arg_3_1.count .. "/" .. (arg_3_1.count_limit or 0))
+
+	if arg_3_1.show_type == Msgbox4LinkCollectGuide.SHOW_TYPE_NORMAL then
+		setActive(arg_3_0.owner, true)
+		setActive(arg_3_0.ownerLimit, false)
+		setText(arg_3_0.owner:Find("Text"), arg_3_1.count)
+	elseif arg_3_1.show_type == Msgbox4LinkCollectGuide.SHOW_TYPE_LIMIT then
+		setActive(arg_3_0.owner, false)
+		setActive(arg_3_0.ownerLimit, true)
+		setText(arg_3_0.ownerLimit:Find("Text"), arg_3_1.count .. "/" .. (arg_3_1.count_limit or 0))
+	end
 
 	local var_3_2 = #arg_3_1.skipable_list
 

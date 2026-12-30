@@ -290,7 +290,7 @@ function var_0_0.updateRecoverTime(arg_32_0, arg_32_1)
 	local var_32_0 = findTF(arg_32_0.seasonInfoPanel, "recover_container/time")
 
 	if arg_32_1 == 0 then
-		setText(var_32_0, "")
+		setTextWithFontRuns(var_32_0, "", true)
 
 		return
 	end
@@ -299,11 +299,15 @@ function var_0_0.updateRecoverTime(arg_32_0, arg_32_1)
 		local var_33_0 = arg_32_1 - pg.TimeMgr.GetInstance():GetServerTime()
 
 		if var_33_0 > 0 then
-			setText(var_32_0, i18n("exercise_count_recover_tip", pg.TimeMgr.GetInstance():DescCDTime(var_33_0)))
+			local var_33_1 = i18n("exercise_count_recover_tip", pg.TimeMgr.GetInstance():DescCDTime(var_33_0))
+
+			setTextWithFontRuns(var_32_0, var_33_1, true)
 		else
 			arg_32_0.recoverTimer:Stop()
 
 			arg_32_0.recoverTimer = nil
+
+			setTextWithFontRuns(var_32_0, "", true)
 		end
 	end, 1, -1)
 

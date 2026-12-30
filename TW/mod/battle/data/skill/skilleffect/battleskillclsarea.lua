@@ -131,7 +131,7 @@ function var_0_4.doCLS(arg_4_0, arg_4_1)
 					local var_8_2 = var_8_1:GetCurrentOxyState()
 					local var_8_3 = math.floor(arg_4_0._damageDiveDMGRate[var_8_2] * var_4_8)
 
-					var_4_0:HandleDirectDamage(var_8_1, var_4_8)
+					var_4_0:HandleDirectDamage(var_8_1, var_8_3)
 					var_0_0.Battle.PlayBattleSFX(arg_4_0._damageSFX)
 
 					if arg_4_0._damageBuffID and var_8_1:IsAlive() then

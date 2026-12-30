@@ -235,13 +235,6 @@ temp()
 
 function temp()
 	var_0_1.奇 = {
-		尔 = {
-			沙 = {
-				治 = {
-					this = true
-				}
-			}
-		},
 		爾 = {
 			沙 = {
 				治 = {

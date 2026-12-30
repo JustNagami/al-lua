@@ -30,22 +30,25 @@ function var_0_0.OnDataSetting(arg_3_0)
 	arg_3_0.isAchieved = arg_3_0.activity.data1
 	arg_3_0.playCount = arg_3_0.activity.data2
 	arg_3_0.startTimestamp = arg_3_0.activity.data3
-	arg_3_0.maxDay = arg_3_0.activity:getConfig("config_id")
+
+	local var_3_0 = arg_3_0.activity:getConfig("config_id")
+
+	arg_3_0.maxDay = pg.activity_event_count[var_3_0].total_num
 	arg_3_0.dayFromStart = pg.TimeMgr.GetInstance():DiffDay(arg_3_0.startTimestamp, pg.TimeMgr.GetInstance():GetServerTime()) + 1
 	arg_3_0.curDay = math.clamp(arg_3_0.dayFromStart, 1, arg_3_0.maxDay)
 	arg_3_0.storyIDTable = {}
 
-	local var_3_0 = arg_3_0.activity:getConfig("config_client")
+	local var_3_1 = arg_3_0.activity:getConfig("config_client")
 
-	if var_3_0 and type(var_3_0) == "table" then
-		local var_3_1 = var_3_0.story
+	if var_3_1 and type(var_3_1) == "table" then
+		local var_3_2 = var_3_1.story
 
-		if var_3_1 then
-			for iter_3_0, iter_3_1 in ipairs(var_3_1) do
-				local var_3_2 = iter_3_1[1]
+		if var_3_2 then
+			for iter_3_0, iter_3_1 in ipairs(var_3_2) do
+				local var_3_3 = iter_3_1[1]
 
-				if var_3_2 then
-					arg_3_0.storyIDTable[iter_3_0] = var_3_2
+				if var_3_3 then
+					arg_3_0.storyIDTable[iter_3_0] = var_3_3
 				end
 			end
 		end
@@ -78,7 +81,7 @@ function var_0_0.OnFirstFlush(arg_4_0)
 		end
 	end, SFX_PANEL)
 	onButton(arg_4_0, arg_4_0.goBtn, function()
-		pg.m02:sendNotification(GAME.GO_MINI_GAME, var_0_0.GO_MINI_GAME_ID, {})
+		pg.m02:sendNotification(GAME.GO_MINI_GAME, arg_4_0.GO_MINI_GAME_ID, {})
 	end, SFX_PANEL)
 
 	local var_4_1 = {}
