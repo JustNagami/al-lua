@@ -24,7 +24,7 @@ function var_0_0.OnUpdateFlush(arg_4_0)
 end
 
 function var_0_0.updateTip(arg_5_0)
-	local var_5_0 = arg_5_0.activity:getConfig("config_client").medalGroupId
+	local var_5_0 = arg_5_0.activity:getConfig("config_client").medal_group_id
 	local var_5_1 = getProxy(ActivityProxy):getActivityById(var_5_0):readyToAchieve()
 
 	setActive(arg_5_0.rpManual, var_5_1)

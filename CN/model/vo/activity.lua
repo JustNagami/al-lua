@@ -981,14 +981,12 @@ function var_0_0.IsShowTipByClient(arg_91_0)
 		local var_91_1 = getProxy(ActivityProxy):getActivityById(var_91_0.sub_act_id)
 
 		return var_91_1 and not var_91_1:isEnd() and var_91_1:readyToAchieve()
-	elseif var_91_0.is_showMedal then
-		local var_91_2 = var_91_0.medal_group_id
-
-		return ActivityMedalGroup.showTip(var_91_2)
+	elseif var_91_0.medal_group_id then
+		return ActivityMedalGroup.showTip(var_91_0.medal_group_id)
 	elseif var_91_0.is_clickOnce then
-		local var_91_3 = Activity.GetPlayerActivyIDKey(arg_91_0:getConfig("id"))
+		local var_91_2 = Activity.GetPlayerActivyIDKey(arg_91_0:getConfig("id"))
 
-		return PlayerPrefs.GetInt(var_91_3, 0) == 0
+		return PlayerPrefs.GetInt(var_91_2, 0) == 0
 	else
 		return false
 	end

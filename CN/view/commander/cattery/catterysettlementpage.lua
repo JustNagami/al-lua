@@ -65,9 +65,7 @@ function var_0_0.SetPainting(arg_9_0)
 	arg_9_0._loader:GetPaintingPrefab({
 		arg_9_0.painting,
 		var_9_0,
-		"jiesuan",
-		nil,
-		"commanderpainting/"
+		"jiesuan"
 	}, true, nil)
 end
 
