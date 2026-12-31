@@ -689,6 +689,13 @@ function temp()
 					}
 				}
 			}
+		},
+		르 = {
+			망 = {
+				디 = {
+					this = true
+				}
+			}
 		}
 	}
 end

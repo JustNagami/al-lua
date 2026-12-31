@@ -159,6 +159,20 @@ end
 temp()
 
 function temp()
+	var_0_1.奇 = {
+		尔 = {
+			沙 = {
+				治 = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+function temp()
 	var_0_1.펠 = {
 		릭 = {
 			스 = {

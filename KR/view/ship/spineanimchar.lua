@@ -72,6 +72,7 @@ end
 function var_0_0.SetParent(arg_11_0, arg_11_1, arg_11_2)
 	if not arg_11_0:isComplete() then
 		arg_11_0.loadedParent = arg_11_1
+		arg_11_0.loadedParentFlag = arg_11_2
 
 		return
 	end
@@ -238,21 +239,29 @@ function var_0_0.start(arg_31_0, arg_31_1)
 	arg_31_0._skeletonAnimation = arg_31_1:GetComponent("SkeletonAnimation")
 
 	if arg_31_0.loadedParent then
-		arg_31_0:setParent(arg_31_1, arg_31_0.parent)
+		local var_31_0 = arg_31_0.loadedParent
+		local var_31_1 = arg_31_0.loadedParentFlag
 
 		arg_31_0.loadedParent = nil
+		arg_31_0.loadedParentFlag = nil
+
+		arg_31_0:SetParent(var_31_0, var_31_1)
 	end
 
 	if arg_31_0.loadedScale then
-		arg_31_0:setScale(arg_31_0.loadedScale)
+		local var_31_2 = arg_31_0.loadedScale
 
 		arg_31_0.loadedScale = nil
+
+		arg_31_0:SetLocalScale(var_31_2)
 	end
 
 	if arg_31_0.loadedPosition then
-		arg_31_0:setPosition(arg_31_0.loadedPosition)
+		local var_31_3 = arg_31_0.loadedPosition
 
 		arg_31_0.loadedPosition = nil
+
+		arg_31_0:SetLocalPosition(var_31_3)
 	end
 end
 

@@ -35,20 +35,22 @@ function var_0_0.OnLoaded(arg_3_0)
 end
 
 function var_0_0.OnReturn(arg_4_0)
-	local var_4_0 = go(arg_4_0.target)
-	local var_4_1 = var_4_0:GetComponent("SkeletonGraphic")
+	local var_4_0 = arg_4_0.data or arg_4_0.target
 
-	var_4_0.transform.localPosition = Vector3.New(0, 0, 0)
-	var_4_0.transform.localScale = Vector3.New(0.5, 0.5, 1)
-	var_4_0.transform.localRotation = Quaternion.identity
+	if arg_4_0.data and not IsNil(arg_4_0.target) then
+		local var_4_1 = go(arg_4_0.target)
 
-	PoolUtil.Destroy(var_4_0)
+		var_4_1.transform.localPosition = Vector3.New(0, 0, 0)
+		var_4_1.transform.localScale = Vector3.New(0.5, 0.5, 1)
+		var_4_1.transform.localRotation = Quaternion.identity
+
+		PoolUtil.Destroy(var_4_1)
+	end
 
 	local var_4_2 = "char/" .. arg_4_0.name
-	local var_4_3, var_4_4 = HXSet.autoHxShiftPath(var_4_2, arg_4_0.name)
-	local var_4_5 = var_4_4 .. "_SkeletonData"
+	local var_4_3 = HXSet.autoHxShiftPath(var_4_2, arg_4_0.name)
 
-	pg.PoolMgr.GetInstance():ReturnPoolAsset(var_4_3, "", arg_4_0.data)
+	pg.PoolMgr.GetInstance():ReturnPoolAsset(var_4_3, "", var_4_0)
 end
 
 return var_0_0

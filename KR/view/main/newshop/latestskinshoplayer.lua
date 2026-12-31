@@ -188,6 +188,7 @@ function var_0_0.init(arg_11_0)
 	arg_11_0.dynamicIcon = arg_11_0.adapt:Find("right/functionsAndTags/dynamic/icon")
 	arg_11_0.showBgToggle = arg_11_0.adapt:Find("right/functionsAndTags/showBg")
 	arg_11_0.dynamicResToggle = arg_11_0.adapt:Find("right/functionsAndTags/dynamic/l2d_res_state")
+	arg_11_0.npcFlag = arg_11_0.adapt:Find("top/title/npc")
 	arg_11_0.tagList = UIItemList.New(arg_11_0.adapt:Find("right/functionsAndTags/tags"), arg_11_0.adapt:Find("right/functionsAndTags/tags/tag"))
 	arg_11_0.giftPackBtn = arg_11_0.adapt:Find("right/giftPackBtn")
 	arg_11_0.price = arg_11_0.adapt:Find("right/price")
@@ -498,6 +499,10 @@ function var_0_0.GetGiftPackCommodities(arg_30_0)
 end
 
 function var_0_0.SetSkinScroll(arg_31_0)
+	if not arg_31_0.scrollrect then
+		return
+	end
+
 	arg_31_0.scrollrect.isNewLoadingMethod = true
 
 	function arg_31_0.scrollrect.onInitItem(arg_32_0)
@@ -512,6 +517,10 @@ function var_0_0.SetSkinScroll(arg_31_0)
 end
 
 function var_0_0.Refresh(arg_34_0, arg_34_1)
+	if not arg_34_0.commodities or #arg_34_0.commodities == 0 then
+		return
+	end
+
 	arg_34_0:ClearCards()
 
 	arg_34_0.cards = {}
@@ -997,6 +1006,7 @@ function var_0_0.UpdateMainView(arg_54_0, arg_54_1)
 	arg_54_0:FlushPrice(arg_54_1)
 	arg_54_0:FlushObtainBtn(arg_54_1)
 	arg_54_0:FlushGifgPackBtn(arg_54_1)
+	setActive(arg_54_0.npcFlag, arg_54_0.shipSkin:AvailableForNpc())
 
 	arg_54_0.showingCommodity = arg_54_1
 end
@@ -1499,12 +1509,15 @@ function var_0_0.ClearMeshPainting(arg_81_0, arg_81_1)
 		end
 	end
 
-	if arg_81_1 then
+	if arg_81_1 and arg_81_0._paintingManager then
 		arg_81_0._paintingManager:SetPaintingFadeOut(function()
 			var_81_0()
 		end)
 	else
-		arg_81_0._paintingManager:SetPaintingAlpha(0)
+		if arg_81_0._paintingManager then
+			arg_81_0._paintingManager:SetPaintingAlpha(0)
+		end
+
 		var_81_0()
 	end
 end
@@ -2829,6 +2842,10 @@ end
 function var_0_0.CheckDownloadSkinList(arg_168_0, arg_168_1)
 	local var_168_0 = {}
 
+	if not arg_168_0.commodities then
+		arg_168_0.commodities = {}
+	end
+
 	for iter_168_0, iter_168_1 in ipairs(arg_168_0.commodities) do
 		PaintingGroupConst.AddPaintingNameBySkinID(var_168_0, iter_168_1:getSkinId())
 	end
@@ -2891,6 +2908,8 @@ function var_0_0.willExit(arg_169_0)
 
 	if arg_169_0._paintingManager then
 		arg_169_0._paintingManager:Dispose()
+
+		arg_169_0._paintingManager = nil
 	end
 
 	if arg_169_0.interactionPreview then
